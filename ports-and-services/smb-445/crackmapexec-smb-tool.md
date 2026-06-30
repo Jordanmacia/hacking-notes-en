@@ -1,10 +1,11 @@
 ---
 icon: network-wired
+description: SMB enumeration with CrackMapExec for hosts, users, credentials, shares, elevated access, and RID brute force.
 ---
 
-# CrackMapExec (SMB tool)
+# CrackMapExec (SMB Tool)
 
-> CrackMapExec (CME) is a post-exploitation security auditing tool designed to simplify Active Directory infrastructure testing. It allows you to manage, execute and test credentials, detect vulnerabilities, and execute remote commands on Windows environments. CME is widely used in pentesting to automate common tasks on Microsoft networks.
+> CrackMapExec (CME) is a post-exploitation security auditing tool for Active Directory environments. It validates credentials, enumerates SMB exposure, detects common weaknesses, and can execute remote commands when sufficient privileges are available.
 
 ### **System enumeration**
 
@@ -88,7 +89,7 @@ emily.oscars
 
 #### User validation
 
-We test the found password for all users:
+Test the discovered password against all enumerated users:
 
 ```bash
 crackmapexec smb 10.10.11.35 -u users.txt -p 'Cicada$M6Corpb*@Lp#nZp!8'

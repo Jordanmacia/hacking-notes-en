@@ -1,5 +1,6 @@
 ---
 icon: circle-nodes
+description: SNMP password disclosure by converting leaked hexadecimal values to readable ASCII.
 ---
 
 # SNMP - Information Disclosure (password)
@@ -8,7 +9,7 @@ icon: circle-nodes
 
 {% embed url="https://book.hacktricks.xyz/network-services-pentesting/pentesting-snmp" %}
 
-We use **snmpbulkwalk** to enumerate the SNMP services exposed on port **161**:
+Use **snmpbulkwalk** to enumerate the SNMP service exposed on port **161**:
 
 ```bash
 snmpbulkwalk -c public -v2c 10.10.11.107 .

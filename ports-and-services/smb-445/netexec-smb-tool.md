@@ -1,16 +1,17 @@
 ---
 icon: network-wired
+description: SMB user enumeration with NetExec to identify Active Directory account descriptions and leaked credentials.
 ---
 
-# NetExec (SMB tool)
+# NetExec (SMB Tool)
 
 {% hint style="info" %}
 **NetExec** is a post-exploitation tool used primarily in penetration testing. It allows remote commands to be executed on Windows machines via SMB or WinRM sessions. NetExec is often used to automate the execution of scripts or commands in environments where administrative access is already granted.
 {% endhint %}
 
-### Enumeration Description
+### User Description Enumeration
 
-The NetExec tool is used to **enumerate more information about Active Directory (AD) users**. In this case, we found a password in a description.
+Use NetExec to enumerate Active Directory user details. In this case, a password is found in a user description.
 
 ```bash
 netexec smb 10.10.11.35 -u 'michael.wrightson' -p 'Cicada$M6Corpb*@Lp#nZp!8' --users

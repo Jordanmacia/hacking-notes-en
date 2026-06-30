@@ -1,5 +1,6 @@
 ---
 icon: folder-open
+description: FTP anonymous login enumeration with Nmap and manual credential validation.
 ---
 
 # FTP - Anonymous Access

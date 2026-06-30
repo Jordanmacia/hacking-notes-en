@@ -1,8 +1,9 @@
 ---
 icon: windows
+description: WinRM brute force and remote execution checks with CrackMapExec and Metasploit.
 ---
 
-# Evil-WinRM - Brute force
+# Evil-WinRM - Brute Force
 
 **CrackMapExec** is used to perform brute force attacks on WinRM:
 

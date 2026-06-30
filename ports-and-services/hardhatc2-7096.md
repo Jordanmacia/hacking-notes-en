@@ -1,5 +1,6 @@
 ---
 icon: helmet-safety
+description: HardHatC2 authentication bypass, forged JWT generation, TeamLead user creation, and implant reverse shell execution.
 ---
 
 # HardHatC2 - 7096
@@ -14,7 +15,7 @@ HardHatC2 is a multi-user command and control (C2) framework based on C# and .NE
 
 {% embed url="https://blog.sth.sh/hardhatc2-0-days-rce-authn-bypass-96ba683d9dd7" %}
 
-We use the following script to bypass authentication and create a new user:
+Use the following script to bypass authentication and create a new user:
 
 ```python
 import jwt  
@@ -66,7 +67,7 @@ The script generates the `jordan` user with the `TeamLead` role.
 
 <figure><img src="../.gitbook/assets/{E9238EDA-497D-4012-8749-D86F6DDA1C96}.png" alt=""><figcaption></figcaption></figure>
 
-## Hardhat C2 (RCE)
+## HardHat C2 RCE
 
 In the `ImplantInteract` section, terminal access is available. Running `whoami` shows that the current user is `sergej`.
 

@@ -1,5 +1,6 @@
 ---
 icon: chart-simple
+description: Elasticsearch index enumeration, data exposure review, keyword filtering, and base64 credential recovery.
 ---
 
 # Elasticsearch - 9200
@@ -8,9 +9,9 @@ icon: chart-simple
 Elasticsearch is a real-time search and analytics engine used to quickly index and search large volumes of data. It integrates into the ELK stack to provide advanced data visualization and analysis capabilities.
 {% endhint %}
 
-### ElasticSearch - Information Leak
+### Elasticsearch - Information Leak
 
-#### Port 9200 hosts ElasticSearch version 6.4.2.
+#### Port 9200 hosts Elasticsearch version 6.4.2.
 
 <figure><img src="../.gitbook/assets/image (2346).png" alt="" width="563"><figcaption></figcaption></figure>
 
@@ -34,7 +35,7 @@ curl -s -X GET "http://haystack.htb:9200/quotes/_search?pretty=true&size=1000" |
 
 **Decoding Base64 Encoded Strings**
 
-We get two base64 encoded strings which, when decoded, reveal the identifying information:
+Two base64-encoded strings are recovered. Decoding them reveals the credentials:
 
 ```bash
 echo -n "cGFzczogc3BhbmlzaC5pcy5rZXk=" | base64 -d; echo

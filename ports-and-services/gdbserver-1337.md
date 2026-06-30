@@ -1,5 +1,6 @@
 ---
 icon: bug
+description: gdbserver exploitation with Searchsploit, msfvenom payload generation, and reverse shell execution.
 ---
 
 # gdbserver - 1337
@@ -10,7 +11,7 @@ An exploit for gdbserver is available on **Searchsploit**:
 
 <figure><img src="../.gitbook/assets/image (948).png" alt=""><figcaption></figcaption></figure>
 
-**Operation of gdbserver:**
+**gdbserver exploitation workflow:**
 
 ```bash
 searchsploit -m linux/remote/50539.py

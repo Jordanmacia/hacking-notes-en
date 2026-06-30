@@ -1,5 +1,6 @@
 ---
 icon: envelope
+description: Apache James enumeration across NNTP, remote administration, POP3 mailbox access, password reset abuse, and credential discovery.
 ---
 
 # James Server - 4555/119/110
@@ -26,7 +27,7 @@ telnet 10.10.10.51 4555
 
 <figure><img src="../.gitbook/assets/image (2582).png" alt=""><figcaption></figcaption></figure>
 
-After searching for the default credentials, we find:
+Default credentials are found:
 
 * **Username** : root
 * **Password** : root
@@ -61,12 +62,12 @@ setpassword mailadmin mailadmin
 
 > Port 110 is the standard port used for **POP3** (Post Office Protocol version 3). Email clients use this protocol to retrieve messages from a server.
 
-We now connect to the POP3 client via Telnet:
+Connect to the POP3 service via Telnet:
 
 <pre class="language-bash"><code class="lang-bash"><strong>telnet 10.10.10.51 110
 </strong></code></pre>
 
-To log in, we use the following commands:
+Log in with the following commands:
 
 ```ada
 USER <user>

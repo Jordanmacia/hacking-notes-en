@@ -1,5 +1,6 @@
 ---
 icon: ticket
+description: Kerberoasting with Impacket GetUserSPNs.py to request and crack TGS tickets for SPN accounts.
 ---
 
 # GetUserSPNs - Tool
@@ -14,7 +15,7 @@ Example:
 GetUserSPNs.py domain.local/username:password
 ```
 
-This command recovers a Grant-Ticketing Service (TGS) ticket exploiting the vulnerability.
+This command recovers a Ticket Granting Service (TGS) ticket for offline cracking.
 
 ```bash
 GetUserSPNs.py active.htb/SVC_TGS:GPPstillStandingStrong2k18

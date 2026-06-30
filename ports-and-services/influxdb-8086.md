@@ -1,10 +1,11 @@
 ---
 icon: globe
+description: InfluxDB CVE-2019-20933 authentication bypass, database enumeration, and credential discovery.
 ---
 
 # InfluxDB - 8086
 
-The service on port 8086 is InfluxDB, version 1.7.5. We identify an RCE (Remote Code Execution) vulnerability in InfluxDB:
+Port 8086 exposes InfluxDB version 1.7.5. The target is affected by an InfluxDB authentication bypass issue:
 
 <figure><img src="../.gitbook/assets/{317A43DB-B062-4926-AC09-41A23065BA7F}.png" alt=""><figcaption></figcaption></figure>
 
@@ -20,7 +21,7 @@ This vulnerability allows authentication bypass by exploiting a JWT token whose 
 
 #### Access to the Database
 
-Once connected to InfluxDB, we list the available databases:
+Once connected to InfluxDB, list the available databases:
 
 ```sql
 SHOW DATABASES;
@@ -46,4 +47,4 @@ SELECT * FROM "user" LIMIT 10;
 
 <table data-header-hidden><thead><tr><th width="357"></th><th></th></tr></thead><tbody><tr><td><strong>password</strong></td><td><strong>username</strong></td></tr><tr><td>WillyWonka2021</td><td>wilhelm</td></tr><tr><td>woBeeYareedahc7Oogeephies7Aiseci</td><td>catherine</td></tr><tr><td>RoyalQueenBee$</td><td>charles</td></tr></tbody></table>
 
-The password for user _catherine_ is **`woBeeYareedahc7Oogeephies7Aiseci`**, which allows us to retrieve the user **flag**.
+The password for _catherine_ is **`woBeeYareedahc7Oogeephies7Aiseci`**, which allows access to the user **flag**.

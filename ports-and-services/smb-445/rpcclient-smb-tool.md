@@ -1,8 +1,9 @@
 ---
 icon: network-wired
+description: SMB and Active Directory enumeration with rpcclient for users, groups, RIDs, descriptions, and null sessions.
 ---
 
-# rpcclient (SMB tool)
+# rpcclient (SMB Tool)
 
 > An **RPCClient** is a program for making remote procedure calls. It allows a client to execute functions or methods on a remote server, as if they were executed locally. The client sends a request to the server over a network, and the server performs the requested function and returns the result to the client. This communication is commonly used in distributed architectures to facilitate interaction between different systems.
 
@@ -69,7 +70,7 @@ rpcclient -U "<password>" 10.10.10.10 -c 'querydispinfo'
 
 <div data-full-width="true"><figure><img src="../../.gitbook/assets/image (2097).png" alt=""><figcaption></figcaption></figure></div>
 
-### Domain enumeration:
+### Domain enumeration
 
 **1. Logging in to the domain with credentials**\
 Connecting to the domain controller with credentials:

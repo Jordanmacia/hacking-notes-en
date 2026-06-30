@@ -1,5 +1,6 @@
 ---
 icon: windows
+description: Evil-WinRM credentialed access and Pass-the-Hash authentication against WinRM.
 ---
 
 # Evil-WinRM - Credentials

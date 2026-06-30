@@ -1,5 +1,6 @@
 ---
 icon: terminal
+description: SSH user enumeration checks against OpenSSH versions older than 7.7.
 ---
 
 # SSH - User Enumeration (< 7.7)

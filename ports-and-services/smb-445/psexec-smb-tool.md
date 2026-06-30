@@ -1,12 +1,13 @@
 ---
 icon: network-wired
+description: SMB remote command execution with PsExec, Impacket psexec.py, Metasploit, and Pass-the-Hash.
 ---
 
-# PsExec (SMB tool)
+# PsExec (SMB Tool)
 
 > **PsExec** is a tool in Microsoft's Sysinternals suite, used to run commands or programs remotely on Windows computers. It allows interactive or background access to a remote machine, often with elevated privileges, without the need to physically connect or use an RDP client. This is particularly useful for network administration, security testing or task automation.
 
-If we receive the message:
+If the following message appears:
 
 > "Signing enabled but not required"
 
@@ -76,9 +77,9 @@ hashdump
 
 <figure><img src="../../.gitbook/assets/{236A0A77-CDC7-40C4-8C79-392823E8481D}.png" alt=""><figcaption></figcaption></figure>
 
-### **Pass-The-Hash - PsExec**
+### **Pass-the-Hash - PsExec**
 
-PsExec can also be used to exploit a Pass-The-Hash attack by providing an NTLM v2 hash instead of a password. This allows you to connect to a target machine with administrative privileges. Example:
+PsExec can also be used for Pass-the-Hash by providing an NTLM hash instead of a password. This can provide administrative access when the hash belongs to a privileged account:
 
 ```bash
 psexec.py <domain>/<user>@<ip_address> -hashes :<ntlm_hash>

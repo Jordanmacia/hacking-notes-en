@@ -1,5 +1,6 @@
 ---
 icon: folder-open
+description: FTP brute force testing with Hydra and Nmap version enumeration.
 ---
 
 # FTP - Brute Force Attack
@@ -10,7 +11,7 @@ icon: folder-open
 nmap -sCV -p21 127.0.0.1
 ```
 
-2. The installed version is **7.93** and no vulnerabilities are detected.
+2. The installed version is **7.93** and no known vulnerabilities are detected.
 
 <figure><img src="../../.gitbook/assets/Pasted image 20230808192334.png" alt=""><figcaption></figcaption></figure>
 
@@ -20,7 +21,7 @@ nmap -sCV -p21 127.0.0.1
 hydra -l jordan -P /usr/share/wordlists/rockyou.txt ftp://127.0.0.1 -t 15
 ```
 
-4. Valid credentials found.
+4. Valid credentials are found.
 
 <div data-full-width="false"><figure><img src="../../.gitbook/assets/Pasted image 20230808193422.png" alt=""><figcaption></figcaption></figure></div>
 

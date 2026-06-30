@@ -1,8 +1,9 @@
 ---
 icon: network-wired
+description: SMB share permission review, recursive listing, file discovery, and file download with SMBMap.
 ---
 
-# SMBMap (SMB tool)
+# SMBMap (SMB Tool)
 
 > SMBMap is a useful tool for interacting with SMB shares and evaluating the permissions and content of available files. It allows you to list files, explore directories, search for specific files and download files of interest. Here are some commonly used commands:
 

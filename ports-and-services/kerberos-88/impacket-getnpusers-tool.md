@@ -1,5 +1,6 @@
 ---
 icon: ticket
+description: AS-REP roasting with impacket-GetNPUsers against accounts without Kerberos pre-authentication.
 ---
 
 # impacket-GetNPUsers - Tool

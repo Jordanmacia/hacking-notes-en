@@ -1,8 +1,9 @@
 ---
 icon: network-wired
+description: SMB share enumeration and null-session access with smbclient.
 ---
 
-# smbclient (SMB tool)
+# smbclient (SMB Tool)
 
 > `smbclient` is a command-line tool for interacting with SMB/CIFS servers. Similar to an FTP client, it allows you to access network shares, navigate directories, transfer files, and list available resources.
 

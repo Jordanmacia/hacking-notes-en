@@ -1,10 +1,11 @@
 ---
 icon: terminal
+description: SSH public key access by generating an id_rsa key and appending the public key to authorized_keys.
 ---
 
 # SSH - id_rsa Key Creation
 
-We generate a new SSH key using the following command:
+Generate a new SSH key:
 
 {% code overflow="wrap" %}
 ```bash

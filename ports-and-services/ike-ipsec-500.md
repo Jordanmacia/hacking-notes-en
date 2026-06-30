@@ -1,12 +1,13 @@
 ---
 icon: lock
+description: IKE/IPsec aggressive mode enumeration with ike-scan, PSK hash capture, hashcat cracking, and SSH access.
 ---
 
 # IKE/IPsec - 500
 
 ### IKE/IPsec VPN Exploitation
 
-Port 500 UDP indicates a key exchange service (IKE). We are attempting to capture the Pre-Shared Key (PSK) using aggressive mode.
+Port 500 UDP indicates an IKE key exchange service. Attempt to capture the Pre-Shared Key (PSK) using aggressive mode.
 
 #### Identify the ID
 

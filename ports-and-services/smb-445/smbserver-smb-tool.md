@@ -1,8 +1,9 @@
 ---
 icon: network-wired
+description: Creating a temporary SMB file share with smbserver.py for file transfer during penetration tests.
 ---
 
-# SMBServer (SMB tool)
+# SMBServer (SMB Tool)
 
 > **SMB (Server Message Block)** is a file sharing protocol used primarily in Windows networks. It allows a client to access files, printers, and other resources on a server. `smbserver` creates an SMB server on a machine and exposes local directories over the network. This is useful for SMB configuration testing and controlled security assessments.
 

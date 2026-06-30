@@ -1,8 +1,9 @@
 ---
 icon: floppy-disk
+description: NFS export enumeration and site_backups mount review for Umbraco configuration and credential discovery.
 ---
 
-# NFS Service (site\_backups)
+# NFS Service - site_backups
 
 List exported shares with `showmount`:
 

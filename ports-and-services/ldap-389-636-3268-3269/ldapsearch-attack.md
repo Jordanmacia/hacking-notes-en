@@ -1,14 +1,15 @@
 ---
 icon: folder-tree
+description: LDAP enumeration with ldapsearch for naming contexts, domain objects, users, groups, and sensitive attributes.
 ---
 
-# ldapsearch attack
+# ldapsearch Enumeration
 
 > The **ldapsearch** tool allows you to query an LDAP server to retrieve information about the domain structure, users, groups, and other objects stored in the directory. It is particularly useful for enumeration in an Active Directory environment.
 
 ### **Retrieval of naming contexts**
 
-This command allows you to obtain the **naming contexts** (LDAP roots), i.e. the entry points for exploring the structure of the domain
+This command obtains the **naming contexts** (LDAP roots), which are the entry points for exploring the domain structure:
 
 ```bash
 ldapsearch -x -H ldap://<SERVER_IP> -s base namingcontexts
@@ -75,7 +76,7 @@ ldapsearch -x -H ldap://10.10.11.174 -D 'support.htb\ldap' -w 'nvEfEK16^1aM4$e7A
 
 ### **Search for specific information (advanced filtering)**
 
-To search for specific information, such as a password stored in a field, we apply an additional filter
+To search for specific information, such as a password stored in a field, apply an additional filter:
 
 ```bash
 ldapsearch -x -H ldap://<SERVER_IP> -D '<USER>@<DOMAIN>' -w '<PASSWORD>' -b '<BASE_DN>' | grep -i "<ATTRIBUTE>" -B <LINES_BEFORE>

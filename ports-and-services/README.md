@@ -1,20 +1,29 @@
 ---
 description: >-
-  Common ports and exposed services with enumeration methods, attack paths, and practical exploitation notes.
+  Port and service enumeration notes for penetration testing, including FTP,
+  SSH, SMB, Kerberos, LDAP, SNMP, WinRM, RDP, databases, C2 panels, and exposed
+  management services.
 icon: network-wired
 ---
 
 # Ports and Services
 
-This section groups practical notes for enumerating exposed services, validating misconfigurations, identifying credentials, and choosing realistic attack paths during penetration tests and CTF assessments.
+Practical service enumeration and exploitation notes for penetration testing and CTF workflows. Use this section to move from open ports to verified attack paths: anonymous access, weak credentials, exposed files, default configurations, known CVEs, remote command execution, and lateral movement.
 
 ## Service Enumeration Workflow
 
-1. Identify open ports and service versions.
-2. Check anonymous access, weak authentication, and exposed management panels.
-3. Enumerate service-specific data such as shares, banners, users, databases, or directory objects.
-4. Validate credentials, known CVEs, default configurations, and dangerous features.
-5. Move from enumeration to exploitation only when the service behavior confirms a viable path.
+1. Identify open ports, protocol versions, and exposed products.
+2. Check anonymous access, default credentials, weak authentication, and management panels.
+3. Enumerate service-specific data: shares, users, banners, tickets, databases, OIDs, mailboxes, or directory objects.
+4. Validate known CVEs, dangerous features, credential reuse, and misconfigurations.
+5. Convert findings into a clean attack path: file read, credential discovery, remote command execution, reverse shell, privilege escalation, or lateral movement.
+
+## High-Value Checks
+
+* **Identity services:** Kerberos, LDAP, SMB, WinRM, and RDP often expose users, tickets, hashes, and administrative paths.
+* **File and data services:** FTP, SMB, NFS, MongoDB, MSSQL, Elasticsearch, and InfluxDB commonly reveal credentials or sensitive files.
+* **Remote execution surfaces:** distcc, gdbserver, Consul, C2 panels, MSSQL `xp_cmdshell`, and vulnerable SMB services can lead directly to code execution.
+* **Remote access services:** SSH, RDP, VNC, and WinRM are useful for credential validation, tunneling, and lateral movement.
 
 ## Service Notes
 
