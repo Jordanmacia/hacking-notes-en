@@ -1,10 +1,8 @@
 ---
 icon: key
-noIndex: true
 ---
 
-
-# Brute Force Attacks
+# Brute force attacks
 
 ## Brute Force Attacks
 

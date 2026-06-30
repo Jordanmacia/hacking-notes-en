@@ -1,10 +1,8 @@
 ---
 icon: network-wired
-noIndex: true
 ---
 
-
-# DNS et sous-domaines
+# DNS and subdomains
 
 ## DNS
 

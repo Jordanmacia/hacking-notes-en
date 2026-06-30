@@ -1,6 +1,8 @@
 ---
 description: >-
-  Grandpa HackTheBox Easy Windows machine writeup covering Microsoft IIS 6.0 - WebDAV 'ScStoragePathFromUrl' Remote Buffer Overflow [RCE] and Token Kidnapping - Churrasco [privilege escalation], with practical commands, foothold analysis, and privilege escalation notes.
+  Grandpa HackTheBox Easy Windows machine writeup covering Microsoft IIS 6.0 -
+  WebDAV 'ScStoragePathFromUrl' Remote Buffer Overflow [RCE] and Token
+  Kidnapping - Churrasco [privilege escalation], with pr
 icon: windows
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # Grandpa HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/Grandpa" %}
 
 {% hint style="warning" %}
@@ -263,7 +267,7 @@ To exploit this flaw, we will use **churrasco.exe**, an exploit to obtain SYSTEM
 
 {% embed url="https://github.com/Re4son/Churrasco/raw/master/churrasco.exe" %}
 
-** Windows File Transfer (SMB)**
+\*\* Windows File Transfer (SMB)\*\*
 
 > We use **smbserver.py** to share a directory containing the exploit file 40627.exe This file is then copied to the target machine.
 

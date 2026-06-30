@@ -1,10 +1,8 @@
 ---
 icon: key
-noIndex: true
 ---
 
-
-# Authentication Bypasses
+# Authentication bypasses
 
 ## Authentication Bypass via Direct Access
 

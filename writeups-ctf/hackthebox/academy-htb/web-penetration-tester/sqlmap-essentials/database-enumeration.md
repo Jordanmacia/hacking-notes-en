@@ -1,10 +1,8 @@
 ---
 icon: database
-noIndex: true
 ---
 
-
-# Database Enumeration
+# Database enumeration
 
 ## Database Enumeration
 

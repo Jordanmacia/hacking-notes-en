@@ -1,6 +1,8 @@
 ---
 description: >-
-  Heal HackTheBox Medium Linux machine writeup covering LFI (local file inclusion), RCE (remote code execution) in LimeSurvey, Hash Cracking with Hashcat, and User Pivoting, with practical commands, foothold analysis, and privilege escalation notes.
+  Heal HackTheBox Medium Linux machine writeup covering LFI (local file
+  inclusion), RCE (remote code execution) in LimeSurvey, Hash Cracking with
+  Hashcat, and User Pivoting, with practical commands, foo
 icon: linux
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # Heal HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/640" %}
 
 {% hint style="warning" %}

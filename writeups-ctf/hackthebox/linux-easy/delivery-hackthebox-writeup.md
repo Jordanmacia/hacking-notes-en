@@ -1,6 +1,8 @@
 ---
 description: >-
-  Delivery HackTheBox Easy Linux machine writeup covering Virtual Hosting enumeration, abusing Support Ticket System, Access to MatterMost, and information leakage, with practical commands, foothold analysis, and privilege escalation notes.
+  Delivery HackTheBox Easy Linux machine writeup covering Virtual Hosting
+  enumeration, abusing Support Ticket System, Access to MatterMost, and
+  information leakage, with practical commands, foothold ana
 icon: linux
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # Delivery HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/Delivery" %}
 
 {% hint style="warning" %}

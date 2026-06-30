@@ -1,6 +1,8 @@
 ---
 description: >-
-  Return HackTheBox Easy Windows machine writeup covering Network Printer Abuse, abusing Server Operators Group, and Service Configuration Manipulation, with practical commands, foothold analysis, and privilege escalation notes.
+  Return HackTheBox Easy Windows machine writeup covering Network Printer Abuse,
+  abusing Server Operators Group, and Service Configuration Manipulation, with
+  practical commands, foothold analysis, and p
 icon: windows
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # Return HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/Return" %}
 
 {% hint style="warning" %}

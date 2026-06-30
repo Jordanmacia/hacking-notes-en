@@ -1,10 +1,8 @@
 ---
 icon: key
-noIndex: true
 ---
 
-
-# Failure to authenticate
+# Broken Authentication
 
 <table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-key" style="color:$primary;">:key:</i></h3></td><td><h4>Brute Force Attacks</h4></td><td></td><td><a href="brute-force-attacks.md">brute-force-attacks.md</a></td></tr><tr><td><h3><i class="fa-key" style="color:$primary;">:key:</i></h3></td><td><h4>Password Attacks</h4></td><td></td><td><a href="password-attacks.md">password-attacks.md</a></td></tr><tr><td><h3><i class="fa-key" style="color:$primary;">:key:</i></h3></td><td><h4>Authentication Bypasses</h4></td><td></td><td><a href="authentication-bypasses.md">authentication-bypasses.md</a></td></tr><tr><td><h3><i class="fa-key" style="color:$primary;">:key:</i></h3></td><td><h4>Session Attacks</h4></td><td></td><td><a href="session-attacks.md">session-attacks.md</a></td></tr><tr><td><h3><i class="fa-key" style="color:$primary;">:key:</i></h3></td><td><h4>Skills Assessment</h4></td><td></td><td><a href="skill-assessment.md">skill-assessment.md</a></td></tr></tbody></table>
 

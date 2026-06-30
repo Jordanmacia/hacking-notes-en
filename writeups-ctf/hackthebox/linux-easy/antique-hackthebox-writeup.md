@@ -1,6 +1,8 @@
 ---
 description: >-
-  Antique HackTheBox Easy Linux machine writeup covering SNMP enumeration, Network Printer Abuse, CUPS Administration exploitation (ErrorLog), and (DirtyPipe) [CVE-2022-0847], with practical commands, foothold analysis, and privilege escalation notes.
+  Antique HackTheBox Easy Linux machine writeup covering SNMP enumeration,
+  Network Printer Abuse, CUPS Administration exploitation (ErrorLog), and
+  (DirtyPipe) [CVE-2022-0847], with practical commands, f
 icon: linux
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # Antique HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/400" %}
 
 {% hint style="warning" %}
@@ -230,7 +234,7 @@ Finally, just run the script:
 ./exploit
 ```
 
-This allows us to gain `root`** access to the machine
+This allows us to gain `root`\*\* access to the machine
 
 <figure><img src="../../../.gitbook/assets/image (1028).png" alt=""><figcaption></figcaption></figure>
 

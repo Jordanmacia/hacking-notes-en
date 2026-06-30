@@ -1,6 +1,8 @@
 ---
 description: >-
-  Forest HackTheBox Easy Windows machine writeup covering AXFR - Domain Zone Transfer Attack (Failed), RPC enumeration - Getting valid domain users, Performing an AS-RepRoast attack with the obtained users, and hash cracking, with practical commands, foothold analysis, and privilege escalation notes.
+  Forest HackTheBox Easy Windows machine writeup covering AXFR - Domain Zone
+  Transfer Attack (Failed), RPC enumeration - Getting valid domain users,
+  Performing an AS-RepRoast attack with the obtained us
 icon: windows
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # Forest HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/212" %}
 
 {% hint style="warning" %}
@@ -91,11 +95,12 @@ crackmapexec cmb 10.10.10.161
 
 <div data-full-width="true"><figure><img src="../../../.gitbook/assets/image (1564).png" alt=""><figcaption></figcaption></figure></div>
 
-To resolve domain names to IP addresses via DNS, the domain name associated with its IP address<br> is inserted into the `/etc/hosts` file.
+To resolve domain names to IP addresses via DNS, the domain name associated with its IP address\
+is inserted into the `/etc/hosts` file.
 
 <figure><img src="../../../.gitbook/assets/image (1566).png" alt=""><figcaption></figcaption></figure>
 
-**Exploration of SMB shares on the network to identify shared resources but no results. **
+\*\*Exploration of SMB shares on the network to identify shared resources but no results. \*\*
 
 ```bash
 crackmapexec smb 10.10.10.161 --shares
@@ -184,7 +189,7 @@ neo4j console &> /dev/null & disown
 lsof -i:7474
 ```
 
-**Log in to Bloodhound with the names neo4j:neo4j. **
+\*\*Log in to Bloodhound with the names neo4j:neo4j. \*\*
 
 ![](https://hacking-notes-jordan.gitbook.io/~gitbook/image?url=https:%2F%2F3892280740-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FOeqybfPyWliD6m1hbKa3%252Fuploads%252F5FZcDczkNZW0GsV9GveF%252Fimage.png%3Falt=media%26token=5de0c395-08b3-4abc-b373-683dddae7528\&width=300\&dpr=4\&quality=100\&sign=24bf837c04919e72ec25399b5eb63e0e4c1ea9abe1362606119b2c5ac4d8fd74)
 
@@ -228,7 +233,7 @@ download C:\Users\svc-alfresco\Desktop\bh\20240329121547_BloodHound.zip data.zip
 
 <figure><img src="../../../.gitbook/assets/image (2123).png" alt=""><figcaption></figcaption></figure>
 
-**Import zip file in Bloodhound. **
+\*\*Import zip file in Bloodhound. \*\*
 
 <figure><img src="../../../.gitbook/assets/image (1555).png" alt=""><figcaption></figcaption></figure>
 

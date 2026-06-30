@@ -1,10 +1,8 @@
 ---
 icon: magnifying-glass
-noIndex: true
 ---
 
-
-# Fuzzing d'hôtes virtuels et de sous-domaines
+# Virtual Host and Subdomain Fuzzing
 
 ## Virtual Host and Subdomain Fuzzing
 

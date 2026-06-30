@@ -1,8 +1,6 @@
 ---
 icon: display
-noIndex: true
 ---
-
 
 # Introduction to Web Applications
 

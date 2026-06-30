@@ -1,6 +1,8 @@
 ---
 description: >-
-  Traverxec HackTheBox Easy Linux machine writeup covering Nostromo exploitation, abusing Nostromo HomeDirs Configuration, and Exploiting Journalctl (privilege escalation), with practical commands, foothold analysis, and privilege escalation notes.
+  Traverxec HackTheBox Easy Linux machine writeup covering Nostromo
+  exploitation, abusing Nostromo HomeDirs Configuration, and Exploiting
+  Journalctl (privilege escalation), with practical commands, foot
 icon: linux
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # Traverxec HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/217" %}
 
 {% hint style="warning" %}

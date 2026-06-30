@@ -1,6 +1,8 @@
 ---
 description: >-
-  Backfire HackTheBox Medium Linux machine writeup covering information leakage (Yaotl file), Havoc-C2 exploitation (Port 40046), SSH Key Creation, and Pivoting (User: Sergej), with practical commands, foothold analysis, and privilege escalation notes.
+  Backfire HackTheBox Medium Linux machine writeup covering information leakage
+  (Yaotl file), Havoc-C2 exploitation (Port 40046), SSH Key Creation, and
+  Pivoting (User: Sergej), with practical commands,
 icon: linux
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # Backfire HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/643" %}
 
 {% hint style="warning" %}

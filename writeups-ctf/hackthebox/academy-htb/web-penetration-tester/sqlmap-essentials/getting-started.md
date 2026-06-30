@@ -1,8 +1,6 @@
 ---
 icon: database
-noIndex: true
 ---
-
 
 # Getting Started
 

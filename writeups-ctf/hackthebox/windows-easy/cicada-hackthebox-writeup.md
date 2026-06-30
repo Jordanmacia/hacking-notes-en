@@ -1,6 +1,8 @@
 ---
 description: >-
-  Cicada HackTheBox Easy Windows machine writeup covering SMB enumeration (RID-Brute), information leakage (User Description) [netexec], privilege escalation (SeBackupPrivilege), and SAM Extraction [pypykatz], with practical commands, foothold analysis, and privilege escalation notes.
+  Cicada HackTheBox Easy Windows machine writeup covering SMB enumeration
+  (RID-Brute), information leakage (User Description) [netexec], privilege
+  escalation (SeBackupPrivilege), and SAM Extraction [pyp
 icon: windows
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # Cicada HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/Cicada" %}
 
 {% hint style="warning" %}
@@ -125,7 +129,7 @@ The file contains a password
 crackmapexec smb 10.10.11.35 -u 'Guest' -p "" --rid-brute
 ```
 
-> The `--rid-brute` parameter is used to perform a ** gross force attack** on **RID (Related Identifiers)** users in a Windows domain. A RID is part of a user's unique identifier in a Windows system and is generally used to identify user accounts and groups
+> The `--rid-brute` parameter is used to perform a \*\* gross force attack\*\* on **RID (Related Identifiers)** users in a Windows domain. A RID is part of a user's unique identifier in a Windows system and is generally used to identify user accounts and groups
 
 <figure><img src="../../../.gitbook/assets/{2A5D72BB-3931-490A-A31B-C3A9D1B42C52}.png" alt=""><figcaption></figcaption></figure>
 
@@ -172,11 +176,11 @@ This reveals the user's clear password **david.orelious**:
 * username: `david.orelious`
 * password: `aRt$Lp#7t*VQ!3`
 
-**Validation and SMB enumeration with the credentials in &#x20; ** **david.orelious** 
+\*\*Validation and SMB enumeration with the credentials in \*\* **david.orelious**
 
 ### Pivoting User David
 
-We validate  david.orelious  IDs with  CrackMapExec:
+We validate david.orelious IDs with CrackMapExec:
 
 ```bash
 crackmapexec smb 10.10.11.35 -u 'david.orelious' -p 'aRt$Lp#7t*VQ!3'
@@ -184,7 +188,7 @@ crackmapexec smb 10.10.11.35 -u 'david.orelious' -p 'aRt$Lp#7t*VQ!3'
 
 <figure><img src="../../../.gitbook/assets/image (808).png" alt=""><figcaption></figcaption></figure>
 
-Then we explore the SMB shares accessible on the target with  smbmap:
+Then we explore the SMB shares accessible on the target with smbmap:
 
 ```bash
 smbmap -H 10.10.11.35 -u david.orelious
@@ -192,32 +196,32 @@ smbmap -H 10.10.11.35 -u david.orelious
 
 <figure><img src="../../../.gitbook/assets/image (809).png" alt=""><figcaption></figcaption></figure>
 
-We then connect to  DEV  sharing with  smbclient:
+We then connect to DEV sharing with smbclient:
 
 ```bash
 smbclient //10.10.11.35/DEV -U david.orelious
 ```
 
-In this sharing we find a script named  backup\ script.ps1.
+In this sharing we find a script named backup\ script.ps1.
 
 <figure><img src="../../../.gitbook/assets/{DD71513F-0CE1-4AC7-BC20-E1974106A32A}.png" alt=""><figcaption></figcaption></figure>
 
 ### Pivoting User Emily
 
-We download the  backup\ script.ps1  script with the  get  command and discover user IDs  emily.oscars 
+We download the backup\ script.ps1 script with the get command and discover user IDs emily.oscars
 
 * username: emily.oscars
 * password: Q!3@Lp#M6b\*7t\*Vt
 
 <figure><img src="../../../.gitbook/assets/image (810).png" alt=""><figcaption></figcaption></figure>
 
-We validate these credentials with  CrackMapExec:
+We validate these credentials with CrackMapExec:
 
 ```bash
 crackmapexec smb 10.10.11.35 -u 'emily.oscars' -p 'Q!3@Lp#M6b*7t*Vt'
 ```
 
-Then we connect to the machine with  Evil-WinRM:
+Then we connect to the machine with Evil-WinRM:
 
 ```bash
 evil-winrm -i 10.10.11.35 -u 'emily.oscars' -p 'Q!3@Lp#M6b*7t*Vt'
@@ -227,7 +231,7 @@ evil-winrm -i 10.10.11.35 -u 'emily.oscars' -p 'Q!3@Lp#M6b*7t*Vt'
 
 ### Flag user.txt
 
-We retrieve the flag from the  user.txt  file.
+We retrieve the flag from the user.txt file.
 
 <figure><img src="../../../.gitbook/assets/image (812).png" alt=""><figcaption></figcaption></figure>
 

@@ -1,6 +1,8 @@
 ---
 description: >-
-  Toolbox HackTheBox Easy Windows machine writeup covering PostgreSQL Injection (RCE), Pivoting, and abusing boot2docker [Docker-Toolbox], with practical commands, foothold analysis, and privilege escalation notes.
+  Toolbox HackTheBox Easy Windows machine writeup covering PostgreSQL Injection
+  (RCE), Pivoting, and abusing boot2docker [Docker-Toolbox], with practical
+  commands, foothold analysis, and privilege escal
 icon: windows
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # Toolbox HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/339" %}
 
 {% hint style="warning" %}

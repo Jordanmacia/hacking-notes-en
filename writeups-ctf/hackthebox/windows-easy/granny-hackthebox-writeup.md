@@ -1,6 +1,8 @@
 ---
 description: >-
-  Granny HackTheBox Easy Windows machine writeup covering abusing PUT & MOVE Methods - Uploading Aspx WebShell, Microsoft IIS 6.0 - WebDAV 'ScStoragePathFromUrl' Remote Buffer Overflow [RCE], and Token Kidnapping - Churrasco [privilege escalation], with practical commands, foothold analysis, and privilege escalation notes.
+  Granny HackTheBox Easy Windows machine writeup covering abusing PUT & MOVE
+  Methods - Uploading Aspx WebShell, Microsoft IIS 6.0 - WebDAV
+  'ScStoragePathFromUrl' Remote Buffer Overflow [RCE], and Token
 icon: windows
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # Granny HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/14" %}
 
 {% hint style="warning" %}
@@ -188,7 +192,7 @@ To circumvent this limitation, we will use the **churrasco.exe** tool.
 
 {% embed url="https://github.com/Re4son/Churrasco/raw/master/churrasco.exe" %}
 
-** Windows File Transfer (SMB)**
+\*\* Windows File Transfer (SMB)\*\*
 
 > We use **smbserver.py** to share a directory containing the exploit file 40627.exe This file is then copied to the target machine.
 

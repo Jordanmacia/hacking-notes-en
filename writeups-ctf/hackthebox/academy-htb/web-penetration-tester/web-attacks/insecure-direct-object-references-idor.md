@@ -1,10 +1,8 @@
 ---
 icon: user-lock
-noIndex: true
 ---
 
-
-# Unsecured Direct Object References (IDOR)
+# Insecure Direct Object References (IDOR)
 
 ## Intro to IDOR
 

@@ -1,8 +1,6 @@
 ---
 icon: plug
-noIndex: true
 ---
-
 
 # Skills assessment
 

@@ -1,10 +1,8 @@
 ---
 icon: shield-halved
-noIndex: true
 ---
 
-
-# Bypassing Filters
+# Bypassing filters
 
 ## Identifying Filters
 

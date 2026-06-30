@@ -1,6 +1,8 @@
 ---
 description: >-
-  Optium HackTheBox Easy Windows machine writeup covering HttpFileServer 2.3 exploitation [RCE], System Recognition - Windows Exploit Suggester, and Windows Server 12 (MS16-032) [privilege escalation], with practical commands, foothold analysis, and privilege escalation notes.
+  Optium HackTheBox Easy Windows machine writeup covering HttpFileServer 2.3
+  exploitation [RCE], System Recognition - Windows Exploit Suggester, and
+  Windows Server 12 (MS16-032) [privilege escalation],
 icon: windows
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # Optium HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/6" %}
 
 {% hint style="warning" %}

@@ -1,6 +1,8 @@
 ---
 description: >-
-  Cat HackTheBox Medium Linux machine writeup covering Directory Fuzzing (.git file), Source Code Analysis (Git Repository Dump), Stored XSS exploitation & Session Hijacking, and SQL Injection (SQLite) using sqlmap, with practical commands, foothold analysis, and privilege escalation notes.
+  Cat HackTheBox Medium Linux machine writeup covering Directory Fuzzing (.git
+  file), Source Code Analysis (Git Repository Dump), Stored XSS exploitation &
+  Session Hijacking, and SQL Injection (SQLite)
 icon: linux
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # Cat HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/646" %}
 
 {% hint style="warning" %}

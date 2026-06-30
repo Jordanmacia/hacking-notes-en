@@ -1,6 +1,8 @@
 ---
 description: >-
-  Jerry HackTheBox Easy Windows machine writeup covering information leakage and abusing Tomcat [Intrusion & privilege escalation], with practical commands, foothold analysis, and privilege escalation notes.
+  Jerry HackTheBox Easy Windows machine writeup covering information leakage and
+  abusing Tomcat [Intrusion & privilege escalation], with practical commands,
+  foothold analysis, and privilege escalation n
 icon: windows
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # Jerry HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/Jerry" %}
 
 {% hint style="warning" %}
@@ -89,7 +93,7 @@ We try to access the `/manager/html` panel with default credentials (e.g. `admin
 
 {% embed url="https://github.com/bl4de/security-tools/blob/master/apache-tomcat-login-bruteforce.py" %}
 
-** Brute Force Attack on Identifiers**
+\*\* Brute Force Attack on Identifiers\*\*
 
 We use the SecLists `tomcat-betterdefaultpasslist.txt` dictionary to perform a raw force attack on the credentials:
 

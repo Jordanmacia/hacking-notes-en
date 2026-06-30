@@ -1,6 +1,8 @@
 ---
 description: >-
-  Hawk HackTheBox Medium Linux machine writeup covering OpenSSL Cipher Brute Force and Decryption, Drupal enumeration/exploitation, and H2 Database exploitation, with practical commands, foothold analysis, and privilege escalation notes.
+  Hawk HackTheBox Medium Linux machine writeup covering OpenSSL Cipher Brute
+  Force and Decryption, Drupal enumeration/exploitation, and H2 Database
+  exploitation, with practical commands, foothold analys
 icon: linux
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # Hawk HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/146" %}
 
 {% hint style="warning" %}
@@ -318,7 +322,7 @@ This will allow you to access a normal Bash shell from the Python interpreter.
 
 ## Explotation H2 Database
 
-** Analysis of open ports**
+\*\* Analysis of open ports\*\*
 
 To begin with, we list open ports internally using the following command:
 
@@ -364,7 +368,7 @@ python3 45506.py -H 127.0.0.1:8082
 
 ### Flag root.txt :)
 
-The script allows us to execute commands on the target machine. By navigating the system, we recover the **flag root.txt**. 
+The script allows us to execute commands on the target machine. By navigating the system, we recover the **flag root.txt**.
 
 <figure><img src="../../../.gitbook/assets/image (2688).png" alt="" width="563"><figcaption></figcaption></figure>
 

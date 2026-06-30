@@ -1,6 +1,8 @@
 ---
 description: >-
-  Code HackTheBox Easy Linux machine writeup covering SSTI Exploit – Python Code Editor, SQLite Database Extraction & Hash Cracking, backy.sh Bypass via Path Manipulation [privilege escalation], and Tar Archive Extraction from Root Directory, with practical commands, foothold analysis, and privilege escalation notes.
+  Code HackTheBox Easy Linux machine writeup covering SSTI Exploit – Python Code
+  Editor, SQLite Database Extraction & Hash Cracking, backy.sh Bypass via Path
+  Manipulation [privilege escalation], and Tar
 icon: linux
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # Code HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/653" %}
 
 {% hint style="warning" %}

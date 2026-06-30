@@ -1,10 +1,8 @@
 ---
 icon: magnifying-glass
-noIndex: true
 ---
 
-
-# Fuzzing of parameters and values
+# Parameter and Value Fuzzing
 
 Building upon the discovery of hidden directories and files, we now delve into parameter and value fuzzing. This technique focuses on manipulating the parameters and their values within web requests to uncover vulnerabilities in how the application processes input.
 

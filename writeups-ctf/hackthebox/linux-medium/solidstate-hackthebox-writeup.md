@@ -1,6 +1,8 @@
 ---
 description: >-
-  Solidstate HackTheBox Medium Linux machine writeup covering abusing James Remote Administration Tool, Changing a user's email password, information leakage, and Escaping Restricted Bash (rbash), with practical commands, foothold analysis, and privilege escalation notes.
+  Solidstate HackTheBox Medium Linux machine writeup covering abusing James
+  Remote Administration Tool, Changing a user's email password, information
+  leakage, and Escaping Restricted Bash (rbash), with
 icon: linux
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # Solidstate HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/85" %}
 
 {% hint style="warning" %}

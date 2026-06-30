@@ -1,6 +1,8 @@
 ---
 description: >-
-  Monitorsthree HackTheBox Medium Linux machine writeup covering Subdomain enumeration, SQLI - Manual Time Based Blind Injection (Python Scripting), hash cracking, and Cacti exploitation (CVE-2024-25642) - Malicious Package Import, with practical commands, foothold analysis, and privilege escalation notes.
+  Monitorsthree HackTheBox Medium Linux machine writeup covering Subdomain
+  enumeration, SQLI - Manual Time Based Blind Injection (Python Scripting), hash
+  cracking, and Cacti exploitation (CVE-2024-25642
 icon: linux
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # MonitorsThree HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/622" %}
 
 {% hint style="warning" %}
@@ -93,7 +97,7 @@ gobuster dir -u http://monitorsthree.htb -w /usr/share/SecLists/Discovery/Web-Co
 
 <figure><img src="../../../.gitbook/assets/image (1332).png" alt=""><figcaption></figcaption></figure>
 
-** Search for files with specific extensions (PHP, HTML, TXT) in the admin directory:**
+\*\* Search for files with specific extensions (PHP, HTML, TXT) in the admin directory:\*\*
 
 ```bash
 gobuster dir -u http://monitorsthree.htb/admin/ -w /usr/share/SecLists/Discovery/Web-Content/quickhits.txt -t 50 -b '' -x html,php,txt -s 200
@@ -645,7 +649,7 @@ We used **CrackStation** to crack hash passwords. The following credentials were
 
 <figure><img src="../../../.gitbook/assets/{99A84365-CAC2-4F99-B4C2-9ABCD5058FC7}.png" alt=""><figcaption></figcaption></figure>
 
-### ** List of sub-domains:**
+### \*\* List of sub-domains:\*\*
 
 Using the Gobuster command to enumerate subdomains:
 
@@ -973,7 +977,7 @@ Selection of folder **`/source/home/marcus/`** as a source of restoration.
 
 ### Flag root.txt :)
 
-After restoration, we explore the files and discover **`root.txt`**! 
+After restoration, we explore the files and discover **`root.txt`**!
 
 <figure><img src="../../../.gitbook/assets/{BB28CC4D-9D4B-43E6-B897-344EE8FD4633}.png" alt=""><figcaption></figcaption></figure>
 

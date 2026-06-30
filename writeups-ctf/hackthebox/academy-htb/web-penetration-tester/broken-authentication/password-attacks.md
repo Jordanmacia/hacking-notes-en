@@ -1,8 +1,6 @@
 ---
 icon: key
-noIndex: true
 ---
-
 
 # Password attacks
 

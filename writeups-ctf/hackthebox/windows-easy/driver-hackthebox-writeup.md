@@ -1,6 +1,8 @@
 ---
 description: >-
-  Driver HackTheBox Easy Windows machine writeup covering Password Guessing, SCF Malicious File, and Print Spooler Local privilege escalation (PrintNightmare) [CVE-2021-1675], with practical commands, foothold analysis, and privilege escalation notes.
+  Driver HackTheBox Easy Windows machine writeup covering Password Guessing, SCF
+  Malicious File, and Print Spooler Local privilege escalation (PrintNightmare)
+  [CVE-2021-1675], with practical commands, f
 icon: windows
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # Driver HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/387" %}
 
 {% hint style="warning" %}
@@ -136,7 +140,7 @@ crackmapexec smb 10.10.10.106 -u 'tony' -p 'liltony'
 
 <figure><img src="../../../.gitbook/assets/image (2368).png" alt=""><figcaption></figcaption></figure>
 
-** WinRM** connection with CrackMapExec:
+\*\* WinRM\*\* connection with CrackMapExec:
 
 ```bash
 crackmapexec winrm 10.10.11.106 -u 'tony' -p 'liltony'

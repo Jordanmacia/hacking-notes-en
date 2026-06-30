@@ -1,6 +1,8 @@
 ---
 description: >-
-  PermX HackTheBox Easy Linux machine writeup covering Subdomain enumeration, Chamilo exploitation, LINpeas enumeration system, and Sudoers escalation privilege (permissions changed /etc/sudoers file), with practical commands, foothold analysis, and privilege escalation notes.
+  PermX HackTheBox Easy Linux machine writeup covering Subdomain enumeration,
+  Chamilo exploitation, LINpeas enumeration system, and Sudoers escalation
+  privilege (permissions changed /etc/sudoers file),
 icon: linux
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # PermX HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/PermX" %}
 
 {% hint style="warning" %}

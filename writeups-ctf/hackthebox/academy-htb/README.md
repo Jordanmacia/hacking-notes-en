@@ -1,8 +1,7 @@
 ---
+noRobotsIndex: true
 icon: cube
-noIndex: true
 ---
-
 
 # HTB Academy
 

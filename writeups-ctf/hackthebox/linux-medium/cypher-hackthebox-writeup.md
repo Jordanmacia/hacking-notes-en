@@ -1,6 +1,8 @@
 ---
 description: >-
-  Cypher HackTheBox Medium Linux machine writeup covering Java .jar file reverse engineering with JD-GUI, Vulnerability analysis of custom Java code, Cypher injection in Neo4j, and remote code execution (RCE) through unsanitized input, with practical commands, foothold analysis, and privilege escalation notes.
+  Cypher HackTheBox Medium Linux machine writeup covering Java .jar file reverse
+  engineering with JD-GUI, Vulnerability analysis of custom Java code, Cypher
+  injection in Neo4j, and remote code execution
 icon: linux
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # Cypher HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/650" %}
 
 {% hint style="warning" %}
@@ -108,7 +112,7 @@ String[] command = { "/bin/sh", "-c", "curl -s -o /dev/null --connect-timeout 1 
 
 <figure><img src="../../../.gitbook/assets/image (533).png" alt=""><figcaption></figcaption></figure>
 
-**Vulnerability**: URL is not escaped, allowing a ** shell** injection.
+**Vulnerability**: URL is not escaped, allowing a \*\* shell\*\* injection.
 
 ## Injection Neo4j Cypher
 

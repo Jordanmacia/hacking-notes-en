@@ -1,6 +1,8 @@
 ---
 description: >-
-  Horizontall HackTheBox Easy Linux machine writeup covering information leakage, Port Forwarding, Strapi CMS exploitation, and Laravel exploitation, with practical commands, foothold analysis, and privilege escalation notes.
+  Horizontall HackTheBox Easy Linux machine writeup covering information
+  leakage, Port Forwarding, Strapi CMS exploitation, and Laravel exploitation,
+  with practical commands, foothold analysis, and priv
 icon: linux
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # Horizontall HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/Horizontall" %}
 
 {% hint style="warning" %}

@@ -1,6 +1,8 @@
 ---
 description: >-
-  Poison HackTheBox Medium Linux machine writeup covering local file inclusion (LFI), Cracking ZIP file, and abusing VNC - vncviewer [privilege escalation], with practical commands, foothold analysis, and privilege escalation notes.
+  Poison HackTheBox Medium Linux machine writeup covering local file inclusion
+  (LFI), Cracking ZIP file, and abusing VNC - vncviewer [privilege escalation],
+  with practical commands, foothold analysis, a
 icon: linux
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # Poison HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/Poison" %}
 
 {% hint style="warning" %}
@@ -165,7 +169,7 @@ We test the reuse of the password previously discovered:
 
 <figure><img src="../../../.gitbook/assets/image (2829).png" alt=""><figcaption></figcaption></figure>
 
-*Success! **
+\*Success! \*\*
 
 `secret` file contains strange characters, suggesting an access key
 

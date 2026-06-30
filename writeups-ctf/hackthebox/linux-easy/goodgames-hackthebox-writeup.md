@@ -1,6 +1,8 @@
 ---
 description: >-
-  GoodGames HackTheBox Easy Linux machine writeup covering Exploiting Union-Based SQL Injections, Hash Cracking Weak Algorithms, Password Reuse, and Exploiting SSTI, with practical commands, foothold analysis, and privilege escalation notes.
+  GoodGames HackTheBox Easy Linux machine writeup covering Exploiting
+  Union-Based SQL Injections, Hash Cracking Weak Algorithms, Password Reuse, and
+  Exploiting SSTI, with practical commands, foothold an
 icon: linux
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # GoodGames HackTheBox Writeup
+
 {% embed url="https://www.google.com/url?q=https://app.hackthebox.com/machines/446&sa=D&source=calendar&usd=2&usg=AOvVaw2ko0ihHJ569fSXeaF46YAQ" %}
 
 {% hint style="warning" %}

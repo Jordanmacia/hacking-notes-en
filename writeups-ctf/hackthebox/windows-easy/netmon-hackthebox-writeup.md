@@ -1,6 +1,8 @@
 ---
 description: >-
-  Netmon HackTheBox Easy Windows machine writeup covering FTP enumeration, Information leakage, PRTG Network Monitor credential disclosure, and PRTG notification command execution, with practical commands, foothold analysis, and privilege escalation notes.
+  Netmon HackTheBox Easy Windows machine writeup covering FTP enumeration,
+  Information leakage, PRTG Network Monitor credential disclosure, and PRTG
+  notification command execution, with practical comman
 icon: windows
 layout:
   width: default
@@ -21,6 +23,7 @@ layout:
   actions:
     visible: true
 ---
+
 # Netmon HackTheBox Writeup
 
 {% embed url="https://app.hackthebox.com/machines/Netmon" %}
@@ -71,7 +74,7 @@ Port 80 exposes a **PRTG Network Monitor** web interface.
 
 Review the configuration directory:
 
-```text
+```
 ProgramData\Paessler\PRTG Network Monitor\
 ```
 
@@ -79,7 +82,7 @@ ProgramData\Paessler\PRTG Network Monitor\
 
 The backup configuration file leaves credentials:
 
-```text
+```
 PRTG Configuration.old.bak
 ```
 
@@ -94,7 +97,7 @@ Recovered credentials:
 
 Because the file is an old backup, test the updated year in the password. Access is valid with:
 
-```text
+```
 PrTg@dmin2019
 ```
 

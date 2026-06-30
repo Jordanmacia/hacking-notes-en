@@ -1,8 +1,6 @@
 ---
-noIndex: true
-icon: users
+icon: cube
 ---
-
 
 # Web Penetration Testing
 

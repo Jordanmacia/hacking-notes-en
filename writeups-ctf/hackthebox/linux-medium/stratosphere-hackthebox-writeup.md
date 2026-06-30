@@ -1,6 +1,8 @@
 ---
 description: >-
-  Stratosphere HackTheBox Medium Linux machine writeup covering Apache Struts exploitation (CVE-2017-5638) and Python Library Hijacking (privilege escalation), with practical commands, foothold analysis, and privilege escalation notes.
+  Stratosphere HackTheBox Medium Linux machine writeup covering Apache Struts
+  exploitation (CVE-2017-5638) and Python Library Hijacking (privilege
+  escalation), with practical commands, foothold analysis
 icon: linux
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # Stratosphere HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/437" %}
 
 {% hint style="warning" %}
@@ -73,7 +77,7 @@ nmap -sCV -p22,80,8080 10.10.10.64 -oN targeted
 
 <figure><img src="../../../.gitbook/assets/{41D954D6-ADEE-408F-B7EC-6A5EB45F634E}.png" alt=""><figcaption></figcaption></figure>
 
-### **Exploration of web services (Ports 80 and 8080) **
+### \*\*Exploration of web services (Ports 80 and 8080) \*\*
 
 Ports 80 and 8080 host the same website.
 

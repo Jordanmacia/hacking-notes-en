@@ -1,10 +1,8 @@
 ---
 icon: magnifying-glass
-noIndex: true
 ---
 
-
-# Validation of results
+# Validating Findings
 
 ## Validating Findings
 

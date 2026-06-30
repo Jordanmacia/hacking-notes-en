@@ -1,8 +1,6 @@
 ---
 icon: code
-noIndex: true
 ---
-
 
 # Skills assessment
 

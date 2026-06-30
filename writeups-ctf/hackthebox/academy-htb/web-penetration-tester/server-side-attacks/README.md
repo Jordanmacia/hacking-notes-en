@@ -1,8 +1,6 @@
 ---
 icon: print
-noIndex: true
 ---
-
 
 # Server-side attacks
 

@@ -1,6 +1,8 @@
 ---
 description: >-
-  Blocky HackTheBox Easy Linux machine writeup covering WordPress enumeration, information leakage, Analyzing a jar file - JD-Gui + SSH Access, and abusing Sudoers Privilege [privilege escalation], with practical commands, foothold analysis, and privilege escalation notes.
+  Blocky HackTheBox Easy Linux machine writeup covering WordPress enumeration,
+  information leakage, Analyzing a jar file - JD-Gui + SSH Access, and abusing
+  Sudoers Privilege [privilege escalation], with
 icon: linux
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # Blocky HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/48" %}
 
 {% hint style="warning" %}

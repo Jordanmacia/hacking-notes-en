@@ -1,6 +1,8 @@
 ---
 description: >-
-  Bolt HackTheBox Medium Linux machine writeup covering information leakage, Subdomain enumeration, SSTI (Server Side Template Injection), and abusing PassBolt, with practical commands, foothold analysis, and privilege escalation notes.
+  Bolt HackTheBox Medium Linux machine writeup covering information leakage,
+  Subdomain enumeration, SSTI (Server Side Template Injection), and abusing
+  PassBolt, with practical commands, foothold analysi
 icon: linux
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # Bolt HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/384" %}
 
 {% hint style="warning" %}

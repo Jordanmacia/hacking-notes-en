@@ -1,10 +1,8 @@
 ---
 icon: code
-noIndex: true
 ---
 
-
-# Prevention XSS
+# XSS Prevention
 
 ## XSS Prevention
 

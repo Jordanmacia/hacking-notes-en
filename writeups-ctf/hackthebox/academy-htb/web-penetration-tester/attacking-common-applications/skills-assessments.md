@@ -1,10 +1,8 @@
 ---
 icon: shield-halved
-noIndex: true
 ---
 
-
-# Assessment of competencies
+# Skills assessment
 
 ## Attacking Common Applications - Skills Assessment I
 

@@ -1,8 +1,6 @@
 ---
 icon: diagram-project
-noIndex: true
 ---
-
 
 # Attacking GraphQL
 

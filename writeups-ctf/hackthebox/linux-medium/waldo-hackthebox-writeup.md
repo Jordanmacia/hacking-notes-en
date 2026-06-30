@@ -1,6 +1,8 @@
 ---
 description: >-
-  Waldo HackTheBox Medium Linux machine writeup covering LFI (local file inclusion) - Filter Bypass, Obtaining a user's SSH private key through the LFI, Escaping from a container, and Restricted Shell Bypass, with practical commands, foothold analysis, and privilege escalation notes.
+  Waldo HackTheBox Medium Linux machine writeup covering LFI (local file
+  inclusion) - Filter Bypass, Obtaining a user's SSH private key through the
+  LFI, Escaping from a container, and Restricted Shell B
 icon: linux
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # Waldo HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/Waldo" %}
 
 {% hint style="warning" %}

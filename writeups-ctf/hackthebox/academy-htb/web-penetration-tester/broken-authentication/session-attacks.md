@@ -1,10 +1,8 @@
 ---
 icon: key
-noIndex: true
 ---
 
-
-# Session Attacks
+# Session attacks
 
 ## Attacking Session Tokens
 

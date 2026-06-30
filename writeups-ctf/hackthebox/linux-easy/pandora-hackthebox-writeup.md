@@ -1,6 +1,8 @@
 ---
 description: >-
-  Pandora HackTheBox Easy Linux machine writeup covering SNMP Fast enumeration, information leakage, Local Port Forwarding, and SQL Injection - Admin Session Hijacking, with practical commands, foothold analysis, and privilege escalation notes.
+  Pandora HackTheBox Easy Linux machine writeup covering SNMP Fast enumeration,
+  information leakage, Local Port Forwarding, and SQL Injection - Admin Session
+  Hijacking, with practical commands, foothold
 icon: linux
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # Pandora HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/Pandora" %}
 
 {% hint style="warning" %}
@@ -274,7 +278,7 @@ To understand how the binary works, we used **`ltrace`** (a system call tracing 
 ltrace /usr/bin/pandora_backup
 ```
 
-This allowed us to see that the binary was executing the **KEEP_0__** command without using an absolute path to the executable, which creates a potential vulnerability. In other words, if we modify our **`PATH`** to include a directory containing a malicious executable called `tar`, this would be executed instead of the original.
+This allowed us to see that the binary was executing the **KEEP\_0\_\_** command without using an absolute path to the executable, which creates a potential vulnerability. In other words, if we modify our **`PATH`** to include a directory containing a malicious executable called `tar`, this would be executed instead of the original.
 
 <figure><img src="../../../.gitbook/assets/image (977).png" alt=""><figcaption></figcaption></figure>
 

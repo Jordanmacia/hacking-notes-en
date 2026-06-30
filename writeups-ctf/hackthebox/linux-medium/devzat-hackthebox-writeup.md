@@ -1,6 +1,8 @@
 ---
 description: >-
-  Devzat HackTheBox Medium Linux machine writeup covering Fuzzing Directory, Web Injection (RCE), abusing InfluxDB (CVE-2019-20933), and abusing Devzat Chat /file command (privilege escalation), with practical commands, foothold analysis, and privilege escalation notes.
+  Devzat HackTheBox Medium Linux machine writeup covering Fuzzing Directory, Web
+  Injection (RCE), abusing InfluxDB (CVE-2019-20933), and abusing Devzat Chat
+  /file command (privilege escalation), with pr
 icon: linux
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # Devzat HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/398" %}
 
 {% hint style="warning" %}
@@ -342,7 +346,7 @@ SELECT * FROM "user" LIMIT 10;
 
 <table data-header-hidden><thead><tr><th width="357"></th><th></th></tr></thead><tbody><tr><td><strong>password</strong></td><td><strong>username</strong></td></tr><tr><td>WillyWonka2021</td><td>wilhelm</td></tr><tr><td>woBeeYareedahc7Oogeephies7Aiseci</td><td>catherine</td></tr><tr><td>RoyalQueenBee$</td><td>charles</td></tr></tbody></table>
 
-The password of the  catherine  user is **`woBeeYareedahc7Oogeephies7Aiseci`**, which allows us to recover the **flag** user.
+The password of the catherine user is **`woBeeYareedahc7Oogeephies7Aiseci`**, which allows us to recover the **flag** user.
 
 ### Flag user.txt :)
 
@@ -358,13 +362,13 @@ Port 8443 is dedicated to an instance of Devzat in production. We note that a `f
 
 <figure><img src="../../../.gitbook/assets/image (1061).png" alt=""><figcaption></figcaption></figure>
 
-We try to use  catherine  password, but it fails. We now need to search for files that  catherine  can read on the system.
+We try to use catherine password, but it fails. We now need to search for files that catherine can read on the system.
 
 <figure><img src="../../../.gitbook/assets/{A4E497F5-2B49-410F-90C9-4D82F636AE17}.png" alt="" width="538"><figcaption></figcaption></figure>
 
 ### Search for Accessible Files by Catherine
 
-We use the following command to search for all  catherine-readable files:
+We use the following command to search for all catherine-readable files:
 
 ```bash
 find / -user catherine -readable 2>/dev/null | grep -vE "cgroup|proc"

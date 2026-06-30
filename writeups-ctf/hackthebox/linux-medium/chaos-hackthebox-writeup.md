@@ -1,6 +1,8 @@
 ---
 description: >-
-  Chaos HackTheBox Medium Linux machine writeup covering Password Guessing, abusing e-mail service (claws-mail), Crypto Challenge (Decrypt Secret Message - AES Encrypted), and LaTeX Injection (RCE), with practical commands, foothold analysis, and privilege escalation notes.
+  Chaos HackTheBox Medium Linux machine writeup covering Password Guessing,
+  abusing e-mail service (claws-mail), Crypto Challenge (Decrypt Secret Message
+  - AES Encrypted), and LaTeX Injection (RCE), wit
 icon: linux
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # Chaos HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/Chaos" %}
 
 {% hint style="warning" %}
@@ -186,7 +190,7 @@ Message reveals a LaTeX service on `http://chaos.htb/J00_w1ll_f1Nd_n07H1n9_H3r3`
 >
 > Please discover our new service that creates PDFs.
 >
-> P.S. – As you advised me, I encrypted the important message. 
+> P.S. – As you advised me, I encrypted the important message.
 >
 > [http://chaos.htb/J00\_w1ll\_f1Nd\_n07H1n9\_H3r3](http://chaos.htb/J00_w1ll_f1Nd_n07H1n9_H3r3)
 >

@@ -1,6 +1,8 @@
 ---
 description: >-
-  Infovore 1 VulnHub Linux machine writeup covering Web enumeration, LFI (local file inclusion), abusing file_uploads visible in info.php (LFI2RCE via phpinfo() + Race Condition), and System enumeration (Linpeas), with practical commands, foothold analysis, and privilege escalation notes.
+  Infovore 1 VulnHub Linux machine writeup covering Web enumeration, LFI (local
+  file inclusion), abusing file_uploads visible in info.php (LFI2RCE via
+  phpinfo() + Race Condition), and System enumeration
 icon: linux
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # Infovore: 1 VulnHub Writeup
+
 {% embed url="https://www.vulnhub.com/entry/infovore-1,496/" %}
 
 {% hint style="warning" %}
@@ -118,7 +122,7 @@ After locating the "info.php" file, explore the possibility of downloading files
 
 **Interception avec BurpSuite:**
 
-Use Burp Suite to intercept the request. Change the method from "GET" to "POST". <br>
+Use Burp Suite to intercept the request. Change the method from "GET" to "POST".<br>
 
 <figure><img src="../../../.gitbook/assets/image (1981).png" alt=""><figcaption></figcaption></figure>
 
@@ -246,7 +250,7 @@ mv .oldkeys.tgz oldkeys.tgz
 tar -xf oldkeys.tgz
 ```
 
-### ** Private Protected SSH Key Crack:**
+### \*\* Private Protected SSH Key Crack:\*\*
 
 #### Identification of private SSH key
 

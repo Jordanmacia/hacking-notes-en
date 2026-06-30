@@ -1,8 +1,6 @@
 ---
 icon: file-code
-noIndex: true
 ---
-
 
 # XML External Entity Injection (XXE)
 

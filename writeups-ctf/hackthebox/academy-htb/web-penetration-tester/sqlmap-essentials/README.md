@@ -1,8 +1,6 @@
 ---
 icon: helmet-safety
-noIndex: true
 ---
-
 
 # SQLMap Essentials
 

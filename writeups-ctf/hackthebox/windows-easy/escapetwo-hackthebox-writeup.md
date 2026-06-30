@@ -1,6 +1,8 @@
 ---
 description: >-
-  EscapeTwo HackTheBox Easy Windows machine writeup covering SMB enumeration, Information Password Leakage (zip, Excel file), MSSQL (Microsoft SQL) exploitation RCE, and BloodHund enumeration, with practical commands, foothold analysis, and privilege escalation notes.
+  EscapeTwo HackTheBox Easy Windows machine writeup covering SMB enumeration,
+  Information Password Leakage (zip, Excel file), MSSQL (Microsoft SQL)
+  exploitation RCE, and BloodHund enumeration, with prac
 icon: windows
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # EscapeTwo HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/642" %}
 
 {% hint style="warning" %}
@@ -112,7 +116,7 @@ crackmapexec smb 10.10.11.51 -u 'rose' -p 'KxEPkKe6R8su' --shares
 
 <figure><img src="../../../.gitbook/assets/image (2724).png" alt=""><figcaption></figcaption></figure>
 
-** Connect to SMB sharing with smbclient**
+\*\* Connect to SMB sharing with smbclient\*\*
 
 We access **Accounting Department**:
 

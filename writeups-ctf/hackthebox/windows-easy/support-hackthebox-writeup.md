@@ -1,6 +1,8 @@
 ---
 description: >-
-  Support HackTheBox Easy Windows machine writeup covering SMB enumeration, EXE Binary Analysis, Debugging with DNSpy, and Setting breakpoints and getting an LDAP password in clear text (DNSpy), with practical commands, foothold analysis, and privilege escalation notes.
+  Support HackTheBox Easy Windows machine writeup covering SMB enumeration, EXE
+  Binary Analysis, Debugging with DNSpy, and Setting breakpoints and getting an
+  LDAP password in clear text (DNSpy), with pr
 icon: windows
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # Support HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/484" %}
 
 {% hint style="warning" %}
@@ -119,7 +123,7 @@ We discover an interesting zip file called "UserInfo-exe-zip". To proceed, we us
 
 <figure><img src="../../../.gitbook/assets/image (1554).png" alt=""><figcaption></figcaption></figure>
 
-### ** Windows binary file analysis:**
+### \*\* Windows binary file analysis:\*\*
 
 We will launch a Windows executable on a machine equipped with Windows.
 
@@ -264,7 +268,7 @@ Connect to the target system via Evil-WinRM using the identified information obt
 
 ### **Review of current privileges:**<br>
 
-Using the `whoami /priv` command to check user privileges, without success. <br>
+Using the `whoami /priv` command to check user privileges, without success.<br>
 
 <figure><img src="../../../.gitbook/assets/image (2140).png" alt=""><figcaption></figcaption></figure>
 
@@ -351,7 +355,7 @@ impacket-getST -spn cifs/dc.support.htb -impersonate Administrator -dc-ip 10.10.
 
 <figure><img src="../../../.gitbook/assets/image (2149).png" alt=""><figcaption></figcaption></figure>
 
-#### Configure the Administrator Kerberos environment by exporting `KRB5CCNAME`, then connect to the target system using Impacket `psexec`. <br>
+#### Configure the Administrator Kerberos environment by exporting `KRB5CCNAME`, then connect to the target system using Impacket `psexec`.<br>
 
 ```bash
 export KRB5CCNAME=Administrator.ccache

@@ -1,6 +1,8 @@
 ---
 description: >-
-  Hospital HackTheBox Medium Windows machine writeup covering Web enumeration, abusing file_uploads p0wny-shell, Cracking Protected Hash Password, and File command injection type .eps, with practical commands, foothold analysis, and privilege escalation notes.
+  Hospital HackTheBox Medium Windows machine writeup covering Web enumeration,
+  abusing file_uploads p0wny-shell, Cracking Protected Hash Password, and File
+  command injection type .eps, with practical co
 icon: windows
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # Hospital HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/Hospital" %}
 
 {% hint style="warning" %}

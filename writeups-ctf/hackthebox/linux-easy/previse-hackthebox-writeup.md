@@ -1,6 +1,8 @@
 ---
 description: >-
-  Previse HackTheBox Easy Linux machine writeup covering Web enumeration, Execution After Redirect (EAR) Vulnerability - Skipping Redirects, PHP Source Code Analysis, and Command Injection (RCE), with practical commands, foothold analysis, and privilege escalation notes.
+  Previse HackTheBox Easy Linux machine writeup covering Web enumeration,
+  Execution After Redirect (EAR) Vulnerability - Skipping Redirects, PHP Source
+  Code Analysis, and Command Injection (RCE), with p
 icon: linux
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # Previse HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/Previse" %}
 
 {% hint style="warning" %}

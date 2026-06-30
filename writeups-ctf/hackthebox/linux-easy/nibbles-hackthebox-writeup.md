@@ -1,6 +1,8 @@
 ---
 description: >-
-  Nibbles HackTheBox Easy Linux machine writeup covering abusing Nibbleblog - remote code execution via File Upload and abusing Sudoers Privilege [privilege escalation], with practical commands, foothold analysis, and privilege escalation notes.
+  Nibbles HackTheBox Easy Linux machine writeup covering abusing Nibbleblog -
+  remote code execution via File Upload and abusing Sudoers Privilege [privilege
+  escalation], with practical commands, foothol
 icon: linux
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # Nibbles HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/121" %}
 
 {% hint style="warning" %}

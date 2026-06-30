@@ -1,6 +1,8 @@
 ---
 description: >-
-  Lame HackTheBox Easy Linux machine writeup covering exploitation Port 3632 - distcc [CVE-2004-2687} and abusing SUID Nmap (privilege escalation), with practical commands, foothold analysis, and privilege escalation notes.
+  Lame HackTheBox Easy Linux machine writeup covering exploitation Port 3632 -
+  distcc [CVE-2004-2687} and abusing SUID Nmap (privilege escalation), with
+  practical commands, foothold analysis, and privil
 icon: linux
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # Lame HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/Lame" %}
 
 {% hint style="warning" %}

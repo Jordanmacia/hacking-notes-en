@@ -1,8 +1,6 @@
 ---
 icon: brackets-curly
-noIndex: true
 ---
-
 
 # SSTI
 

@@ -1,6 +1,8 @@
 ---
 description: >-
-  Usage HackTheBox Easy Linux machine writeup covering Subdomain enumeration, SQLI - Boolean-Based Blind Injection (MANUAL) + BurpSuite Tips, Python Scripting in order to exploit SQLI, and hash cracking, with practical commands, foothold analysis, and privilege escalation notes.
+  Usage HackTheBox Easy Linux machine writeup covering Subdomain enumeration,
+  SQLI - Boolean-Based Blind Injection (MANUAL) + BurpSuite Tips, Python
+  Scripting in order to exploit SQLI, and hash cracking
 icon: linux
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # Usage HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/597" %}
 
 {% hint style="warning" %}

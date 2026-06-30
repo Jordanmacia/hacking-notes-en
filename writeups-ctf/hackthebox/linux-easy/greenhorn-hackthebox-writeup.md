@@ -1,6 +1,8 @@
 ---
 description: >-
-  Greenhorn HackTheBox Easy Linux machine writeup covering Discovering embedded passwords in Git repositories, Unhashed SHA-512 passwords, Pluck exploitation, and Decrypting pixelated passwords (using DEPIX), with practical commands, foothold analysis, and privilege escalation notes.
+  Greenhorn HackTheBox Easy Linux machine writeup covering Discovering embedded
+  passwords in Git repositories, Unhashed SHA-512 passwords, Pluck exploitation,
+  and Decrypting pixelated passwords (using D
 icon: linux
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # Greenhorn HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/GreenHorn" %}
 
 {% hint style="warning" %}

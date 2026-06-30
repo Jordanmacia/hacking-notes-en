@@ -1,6 +1,8 @@
 ---
 description: >-
-  Blunder HackTheBox Easy Linux machine writeup covering Bludit CMS exploitation, Bypassing IP Blocking (X-Forwarded-For Header), Directory Traversal Image File Upload (Playing with .htaccess), and abusing sudo privilege (CVE-2019-14287), with practical commands, foothold analysis, and privilege escalation notes.
+  Blunder HackTheBox Easy Linux machine writeup covering Bludit CMS
+  exploitation, Bypassing IP Blocking (X-Forwarded-For Header), Directory
+  Traversal Image File Upload (Playing with .htaccess), and abus
 icon: linux
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # Blunder HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/Blunder" %}
 
 {% hint style="warning" %}

@@ -1,6 +1,8 @@
 ---
 description: >-
-  Timelapse HackTheBox Easy Windows machine writeup covering SMB enumeration, Cracking ZIp Password Protected File (fcrackzip), Cracking and reading .PFX File (crackpkcs12), and Gaining SSL access with Evil-WinRM, with practical commands, foothold analysis, and privilege escalation notes.
+  Timelapse HackTheBox Easy Windows machine writeup covering SMB enumeration,
+  Cracking ZIp Password Protected File (fcrackzip), Cracking and reading .PFX
+  File (crackpkcs12), and Gaining SSL access with
 icon: windows
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # TimeLapse HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/452" %}
 
 {% hint style="warning" %}

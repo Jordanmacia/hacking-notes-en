@@ -1,6 +1,8 @@
 ---
 description: >-
-  LinkVortex HackTheBox Easy Linux machine writeup covering Subdomain enumeration, Extracting Information from .git Directory (Git-Dumper), information leakage, and LFI exploitation (Ghost), with practical commands, foothold analysis, and privilege escalation notes.
+  LinkVortex HackTheBox Easy Linux machine writeup covering Subdomain
+  enumeration, Extracting Information from .git Directory (Git-Dumper),
+  information leakage, and LFI exploitation (Ghost), with practi
 icon: linux
 layout:
   width: default
@@ -21,7 +23,9 @@ layout:
   actions:
     visible: true
 ---
+
 # LinkVortex HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/638" %}
 
 {% hint style="warning" %}

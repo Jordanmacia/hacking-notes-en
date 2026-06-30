@@ -1,8 +1,6 @@
 ---
 icon: magnifying-glass
-noIndex: true
 ---
-
 
 # Skills assessment
 
