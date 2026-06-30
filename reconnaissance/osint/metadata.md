@@ -53,7 +53,7 @@ Images can also be used to perform reverse searches and obtain additional inform
 
 ### TinEye :
 
-> [TinEye ](https://tineye.com/) is an advanced reverse search platform specializing in tracking images across the web. She is recognized for her accuracy in identifying original sources.
+> [TinEye](https://tineye.com/) is an advanced reverse search platform specializing in tracking images across the web. It is known for accurately identifying original sources.
 
 <figure><img src="../../.gitbook/assets/{11BEF53C-3570-44B7-936B-D5562FA1C439}.png" alt=""><figcaption></figcaption></figure>
 
@@ -71,6 +71,6 @@ Recognizing faces in images is a frequent use case in surveys. Specialized tools
 
 ### Pimeyes
 
-> Ce[logiciel ](https://pimeyes.com/) uses artificial intelligence to find photos linked to a person based on their face. This is a powerful tool for facial reconnaissance.
+> [PimEyes](https://pimeyes.com/) uses artificial intelligence to find photos linked to a person based on their face. This is a powerful tool for facial recognition research.
 
 <figure><img src="../../.gitbook/assets/{1A5C4309-CE26-4909-B43F-4DFF764E86DF}.png" alt=""><figcaption></figcaption></figure>
