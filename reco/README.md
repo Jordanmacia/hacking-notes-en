@@ -1,7 +1,7 @@
 ---
 description: >-
-  Méthodologie de reconnaissance pour cartographier une cible, ses services, ses
-  sous-domaines et son exposition web.
+  Reconnaissance methodology for mapping a target, its services, subdomains, and
+  web exposure.
 icon: magnifying-glass
 ---
 
