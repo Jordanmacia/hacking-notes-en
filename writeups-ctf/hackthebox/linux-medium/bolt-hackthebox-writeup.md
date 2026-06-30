@@ -1,9 +1,27 @@
 ---
+description: >-
+  Bolt HackTheBox Medium Linux machine writeup covering information leakage, Subdomain enumeration, SSTI (Server Side Template Injection), and abusing PassBolt, with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# Bolt HackTheBox (compte-rendu)
-
+# Bolt HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/384" %}
 
 {% hint style="warning" %}
@@ -202,7 +220,7 @@ Nous créons un nouveau compte utilisateur `jordan` avec le mot de passe `Jordan
 
 <figure><img src="../../../.gitbook/assets/{84799957-5B78-48DB-980D-89B8EBE1E8DA}.png" alt=""><figcaption></figcaption></figure>
 
-## Vulnérabilité SSTI :
+## Vulnerability SSTI :
 
 En observant la configuration, nous remarquons que si nous changeons notre nom de configuration, un email de confirmation est envoyé. Cela peut être une opportunité pour une attaque SSTI.
 
@@ -274,7 +292,7 @@ stty rows 44 columns 184
 
 #### Cela permettra de travailler de manière beaucoup plus efficace et surtout plus confortable. <a href="#cela-permettra-de-travailler-de-maniere-beaucoup-plus-efficace-et-surtout-plus-confortable" id="cela-permettra-de-travailler-de-maniere-beaucoup-plus-efficace-et-surtout-plus-confortable"></a>
 
-## Élévation de privilège :
+## Privilege Escalation :
 
 En tant qu'utilisateur `www-data`, nous tentons d'élever nos privilèges pour obtenir un accès root.
 

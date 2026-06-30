@@ -1,9 +1,27 @@
 ---
+description: >-
+  Backdoor HackTheBox Easy Linux machine writeup covering WordPress local file inclusion Vulnerability (LFI), LFI to RCE (abusing /proc/PID/cmdline), Gdbserver RCE Vulnerability, and abusing Screen (privilege escalation) [Session synchronization], with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# Backdoor HackTheBox (compte-rendu)
-
+# Backdoor HackTheBox Writeup
 {% hint style="warning" %}
 **Skills:**
 
@@ -87,7 +105,7 @@ gobuster dir -u http://backdoor.htb/ -w /usr/share/SecLists/Discovery/Web-Conten
 
 <figure><img src="../../../.gitbook/assets/image (940).png" alt=""><figcaption></figcaption></figure>
 
-## Vulnérabilité Ebook-Download - LFI
+## Vulnerability Ebook-Download - LFI
 
 Recherche dans **wp-content/plugins** pour découvrir les plugins actifs :
 
@@ -246,7 +264,7 @@ stty rows 44 columns 184
 
 <figure><img src="../../../.gitbook/assets/image (950).png" alt="" width="563"><figcaption></figcaption></figure>
 
-## Élévation de privilèges
+## Privilege Escalation
 
 ### SUID - Screen:
 

@@ -1,11 +1,13 @@
 ---
+description: >-
+  Love HackTheBox Easy Windows machine writeup covering SQL injection (SQLI), Server Side Request Forgery (SSRF), File Upload Abuse, and Exploiting Voting System, with practical commands, foothold analysis, and privilege escalation notes.
 icon: windows
 layout:
   width: default
   title:
     visible: true
   description:
-    visible: true
+    visible: false
   tableOfContents:
     visible: true
   outline:
@@ -19,9 +21,7 @@ layout:
   actions:
     visible: true
 ---
-
-# Love HackTheBox (compte-rendu)
-
+# Love HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/344" %}
 
 {% hint style="warning" %}
@@ -92,7 +92,7 @@ Dans le répertoire `admin`, nous découvrons un panneau de gestion.
 
 Dans ce cas, il existe deux manières d'exploiter le panneau de gestion du Voting System :
 
-### 1. Vulnérabilité SSRF:
+### 1. Vulnerability SSRF:
 
 Le port 443 révèle un sous-domaine `staging.love.htb` que nous ajoutons à notre fichier `/etc/hosts`.
 
@@ -112,7 +112,7 @@ Note : À l’extérieur, le message "_You don't have permission to access this 
 
 <figure><img src="../../../.gitbook/assets/image (1226).png" alt="" width="563"><figcaption></figcaption></figure>
 
-### **2. Vulnérabilité SQL Injection (**[**SQLi**](../../../web/injection-sql/)**) :**
+### **2. Vulnerability SQL Injection (**[**SQLi**](../../../web/sql-injection/)**) :**
 
 Avec `searchsploit`, nous recherchons des vulnérabilités spécifiques au Voting System et trouvons le payload suivant :
 
@@ -128,7 +128,7 @@ En utilisant Burp Suite, nous accédons au dashboard.
 
 <figure><img src="../../../.gitbook/assets/image (1215).png" alt=""><figcaption></figcaption></figure>
 
-## Vulnérabilité Upload Files:
+## Vulnerability Upload Files:
 
 Une fois dans le dashboard, une option permet de créer un nouvel utilisateur. Nous créons un fichier `cmd.php` qui permettra d’exécuter des commandes sur le serveur :
 
@@ -196,7 +196,7 @@ rlwrap nc -nlvp 4444
 
 <figure><img src="../../../.gitbook/assets/image (1222).png" alt=""><figcaption></figcaption></figure>
 
-## Élévation de privilèges:
+## Privilege Escalation:
 
 ### **Reconnaissance avec WIN-peacex64.exe** <a href="#reconnaissance-avec-win-peacex64.exe" id="reconnaissance-avec-win-peacex64.exe"></a>
 

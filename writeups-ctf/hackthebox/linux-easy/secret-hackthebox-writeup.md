@@ -1,11 +1,13 @@
 ---
+description: >-
+  Secret HackTheBox Easy Linux machine writeup covering privilege escalation, with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
 layout:
   width: default
   title:
     visible: true
   description:
-    visible: true
+    visible: false
   tableOfContents:
     visible: true
   outline:
@@ -19,9 +21,7 @@ layout:
   actions:
     visible: true
 ---
-
-# Secret HackTheBox (compte-rendu)
-
+# Secret HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/408" %}
 
 {% hint style="warning" %}
@@ -244,7 +244,7 @@ En examinant le fichier `privitate.js` et en analysant le code, on constate que 
 
 <figure><img src="../../../.gitbook/assets/image (2313).png" alt=""><figcaption></figcaption></figure>
 
-## Vulnérabilité RCE:
+## Vulnerability RCE:
 
 {% hint style="info" %}
 Ce code présente un problème de sécurité en raison de l'injection de commandes. Étant donné que `file` provient des paramètres de la requête et est inséré directement dans la commande du terminal, un utilisateur malveillant pourrait modifier `file` pour exécuter d'autres commandes. La fonction de cette route est d'exécuter la commande `git log --oneline [file]` sur le système, où `[file]` est un fichier spécifique demandé dans le paramètre de requête de la demande.
@@ -305,7 +305,7 @@ stty rows 44 columns 184
 
 #### Cela permettra de travailler de manière beaucoup plus efficace et surtout plus confortable. <a href="#cela-permettra-de-travailler-de-maniere-beaucoup-plus-efficace-et-surtout-plus-confortable" id="cela-permettra-de-travailler-de-maniere-beaucoup-plus-efficace-et-surtout-plus-confortable"></a>
 
-## Élévation de Privilège (SUID)
+## Privilege Escalation (SUID)
 
 Avec la commande suivante, nous recherchons si notre utilisateur **a des privilèges** SUID :
 

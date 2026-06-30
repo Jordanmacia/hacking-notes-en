@@ -1,9 +1,27 @@
 ---
+description: >-
+  Code HackTheBox Easy Linux machine writeup covering SSTI Exploit – Python Code Editor, SQLite Database Extraction & Hash Cracking, backy.sh Bypass via Path Manipulation [privilege escalation], and Tar Archive Extraction from Root Directory, with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# Code HackTheBox (compte-rendu)
-
+# Code HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/653" %}
 
 {% hint style="warning" %}
@@ -69,7 +87,7 @@ for i in range(500):
         continue
 ```
 
-> Cette boucle Python tente d'exploiter une injection de template côté serveur (SSTI) en cherchant parmi les sous-classes des objets de base de Python (`object`) une qui donne accès à l’environnement global (`__globals__`) de sa méthode `__init__`. À chaque itération, elle tente de récupérer le dictionnaire des fonctions intégrées (`__builtins__`) en reconstruisant son nom pour éviter d’être détecté facilement. Si l’objet obtenu contient la fonction `eval` (très dangereuse car elle permet d’exécuter du code arbitraire), alors l’indice de la classe est affiché. Ce code est souvent utilisé pour localiser une classe qui permet d’accéder à des fonctions critiques comme `eval`, `exec`, `open`, etc., dans le but d’en abuser.
+> Cette boucle Python tente d'exploiter une injection de template côté serveur (SSTI) en cherchant parmi les sous-classes des objets de base de Python (`object`) une qui donne accès à l’environnement global (`__globals__`) de sa méthode `__init__`. À chaque itération, elle tente de récupérer le dictionnaire des fonctions intégrées (`__builtins__`) en reconstruisant son nom pour éviter d’être détecté Easyment. Si l’objet obtenu contient la fonction `eval` (très dangereuse car elle permet d’exécuter du code arbitraire), alors l’indice de la classe est affiché. Ce code est souvent utilisé pour localiser une classe qui permet d’accéder à des fonctions critiques comme `eval`, `exec`, `open`, etc., dans le but d’en abuser.
 
 <figure><img src="../../../.gitbook/assets/image (3008).png" alt=""><figcaption></figcaption></figure>
 
@@ -139,7 +157,7 @@ stty rows 44 columns 184
 
 <figure><img src="../../../.gitbook/assets/image (3012).png" alt="" width="563"><figcaption></figcaption></figure>
 
-## Élévation de privilèges
+## Privilege Escalation
 
 ### Accès SSH avec l'utilisateur `martin`
 

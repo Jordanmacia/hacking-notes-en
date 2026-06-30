@@ -1,11 +1,13 @@
 ---
+description: >-
+  Support HackTheBox Easy Windows machine writeup covering SMB enumeration, EXE Binary Analysis, Debugging with DNSpy, and Setting breakpoints and getting an LDAP password in clear text (DNSpy), with practical commands, foothold analysis, and privilege escalation notes.
 icon: windows
 layout:
   width: default
   title:
     visible: true
   description:
-    visible: true
+    visible: false
   tableOfContents:
     visible: true
   outline:
@@ -19,9 +21,7 @@ layout:
   actions:
     visible: true
 ---
-
-# Support HackTheBox (compte-rendu)
-
+# Support HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/484" %}
 
 {% hint style="warning" %}
@@ -298,7 +298,7 @@ Utilisation de SharpHound, outil complémentaire à BloodHound, pour collecter d
 
 <figure><img src="../../../.gitbook/assets/image (2145).png" alt=""><figcaption></figcaption></figure>
 
-## Vulnérabilité Resource Based Constrained Delegation Attack:
+## Vulnerability Resource Based Constrained Delegation Attack:
 
 {% embed url="https://book.hacktricks.xyz/windows-hardening/active-directory-methodology/resource-based-constrained-delegation" %}
 

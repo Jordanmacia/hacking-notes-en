@@ -1,9 +1,27 @@
 ---
+description: >-
+  Granny HackTheBox Easy Windows machine writeup covering abusing PUT & MOVE Methods - Uploading Aspx WebShell, Microsoft IIS 6.0 - WebDAV 'ScStoragePathFromUrl' Remote Buffer Overflow [RCE], and Token Kidnapping - Churrasco [privilege escalation], with practical commands, foothold analysis, and privilege escalation notes.
 icon: windows
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# Granny HackTheBox (compte-rendu)
-
+# Granny HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/14" %}
 
 {% hint style="warning" %}
@@ -50,7 +68,7 @@ nmap -sCV -p80 10.10.10.15 -oN targeted
 
 <figure><img src="../../../.gitbook/assets/image (876).png" alt=""><figcaption></figcaption></figure>
 
-## Vulnérabilité webDAV
+## Vulnerability webDAV
 
 Le port 80 est ouvert, et le serveur supporte WebDAV. Cela nous permet potentiellement de téléverser des fichiers via la méthode PUT et de les renommer avec MOVE.
 
@@ -150,7 +168,7 @@ Exécutez la commande de reverse shell depuis la WebShell :
 
 <figure><img src="../../../.gitbook/assets/image (885).png" alt=""><figcaption></figcaption></figure>
 
-## **Élévation de privilèges :**
+## **Privilege Escalation :**
 
 ### Explotation du Kernel - Windows Server 2003
 

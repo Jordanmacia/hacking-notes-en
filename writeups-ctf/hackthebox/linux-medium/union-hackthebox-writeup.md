@@ -1,9 +1,27 @@
 ---
-icon: database
+description: >-
+  Union HackTheBox Medium Linux machine writeup covering SQLI (SQL Injection) - UNION Injection, SQLI - Read Files, HTTP Header Command Injection - X-FORWARDED-FOR [RCE], and abusing sudoers privilege [privilege escalation], with practical commands, foothold analysis, and privilege escalation notes.
+icon: linux
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# Union HackTheBox (compte-rendu)
-
+# Union HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/Union" %}
 
 {% hint style="warning" %}
@@ -75,7 +93,7 @@ le fichier challenge nous demande une flag
 
 <figure><img src="../../../.gitbook/assets/image (2762).png" alt=""><figcaption></figcaption></figure>
 
-## Vulnérabilité SQLI - UNION Injection
+## Vulnerability SQLI - UNION Injection
 
 Nous interceptons la requête avec Burp Suite et altérons la variable `player` :
 
@@ -204,7 +222,7 @@ uhc-11qual-global-pw
 
 <figure><img src="../../../.gitbook/assets/image (2768).png" alt=""><figcaption></figcaption></figure>
 
-## **Élévation de privilège**
+## **Privilege Escalation**
 
 ### HTTP Header Command Injection - X-FORWARDED-FOR \[RCE]
 

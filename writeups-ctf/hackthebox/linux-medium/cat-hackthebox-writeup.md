@@ -1,9 +1,27 @@
 ---
+description: >-
+  Cat HackTheBox Medium Linux machine writeup covering Directory Fuzzing (.git file), Source Code Analysis (Git Repository Dump), Stored XSS exploitation & Session Hijacking, and SQL Injection (SQLite) using sqlmap, with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# Cat HackTheBox (compte-rendu)
-
+# Cat HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/646" %}
 
 {% hint style="warning" %}
@@ -97,7 +115,7 @@ En inspectant le code source, on identifie une **vulnérabilité SQL** ainsi qu�
 
 <figure><img src="../../../.gitbook/assets/image (2933).png" alt=""><figcaption></figcaption></figure>
 
-## Vulnérabilité XSS
+## Vulnerability XSS
 
 L’application accepte les champs _nom d’utilisateur_ et _email_ sans filtrage approprié. Cela permet l’injection de scripts malveillants.
 
@@ -229,7 +247,7 @@ Services identifiés
 sudo ssh -L 3000:127.0.0.1:3000 -L 587:127.0.0.1:587 -L 25:127.0.0.1:25 axel@cat.htb
 ```
 
-### Vulnérabilité XSS sur Gitea (v1.22.0)
+### Vulnerability XSS sur Gitea (v1.22.0)
 
 Sur `http://localhost:3000` ➜ **Gitea** accessible.
 
@@ -239,7 +257,7 @@ Connexion avec les identifiants d’Axel.
 
 <figure><img src="../../../.gitbook/assets/image (2942).png" alt=""><figcaption></figcaption></figure>
 
-Vulnérabilité XSS connue.
+Vulnerability XSS connue.
 
 <figure><img src="../../../.gitbook/assets/image (2944).png" alt=""><figcaption></figcaption></figure>
 

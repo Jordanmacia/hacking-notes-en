@@ -1,11 +1,13 @@
 ---
-icon: gauge-high
+description: >-
+  Monitorsthree HackTheBox Medium Linux machine writeup covering Subdomain enumeration, SQLI - Manual Time Based Blind Injection (Python Scripting), hash cracking, and Cacti exploitation (CVE-2024-25642) - Malicious Package Import, with practical commands, foothold analysis, and privilege escalation notes.
+icon: linux
 layout:
   width: default
   title:
     visible: true
   description:
-    visible: true
+    visible: false
   tableOfContents:
     visible: true
   outline:
@@ -19,9 +21,7 @@ layout:
   actions:
     visible: true
 ---
-
-# MonitorsThree HackTheBox (compte-rendu)
-
+# MonitorsThree HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/622" %}
 
 {% hint style="warning" %}
@@ -685,7 +685,7 @@ python3 exploit.py http://cacti.monitorsthree.htb/cacti/ admin greencacti2001 -p
 
 <div data-full-width="true"><figure><img src="../../../.gitbook/assets/image (1169).png" alt=""><figcaption></figcaption></figure></div>
 
-## **Élévation de privilèges :**
+## **Privilege Escalation :**
 
 En explorant le répertoire web `/var/www/html`, nous trouvons des fichiers de base de données dans le dossier `cacti`, notamment le fichier de configuration `config.php` situé dans `/var/www/html/cacti/include/config.php`.
 

@@ -1,9 +1,27 @@
 ---
+description: >-
+  Expressway HackTheBox Easy Linux machine writeup covering Knowledge about enumerating and exploiting the IKE service, Linux system enumeration, and Exploiting CVE-2025-32462, with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# Expressway HackTheBox (compte-rendu)
-
+# Expressway HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/Expressway" %}
 
 {% hint style="warning" %}
@@ -105,7 +123,7 @@ ssh ike@10.129.238.52
 
 Deux vecteurs ont été confirmés pour élever les privilèges au rang de root.
 
-### Méthode 1 : CVE-2025-32463 (Vulnérabilité Sudo)
+### Méthode 1 : CVE-2025-32463 (Vulnerability Sudo)
 
 En vérifiant la version de sudo avec `sudo -V`, nous constatons que la version est la 1.9.17, qui est vulnérable.
 

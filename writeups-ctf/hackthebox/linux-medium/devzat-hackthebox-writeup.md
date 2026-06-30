@@ -1,11 +1,13 @@
 ---
+description: >-
+  Devzat HackTheBox Medium Linux machine writeup covering Fuzzing Directory, Web Injection (RCE), abusing InfluxDB (CVE-2019-20933), and abusing Devzat Chat /file command (privilege escalation), with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
 layout:
   width: default
   title:
     visible: true
   description:
-    visible: true
+    visible: false
   tableOfContents:
     visible: true
   outline:
@@ -19,9 +21,7 @@ layout:
   actions:
     visible: true
 ---
-
-# Devzat HackTheBox (compte-rendu)
-
+# Devzat HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/398" %}
 
 {% hint style="warning" %}
@@ -147,7 +147,7 @@ Nous découvrons le sous-domaine `pets.devzat.htb` et l'ajoutons au fichier `/et
 
 <figure><img src="../../../.gitbook/assets/{4D4BC751-F848-47D2-81B1-86CA8C97ED95}.png" alt=""><figcaption></figcaption></figure>
 
-## **Vulnérabilité (RCE) JSON :**
+## **Vulnerability (RCE) JSON :**
 
 <figure><img src="../../../.gitbook/assets/{14323B7A-C54F-47DC-93DC-83FEE1258AC0}.png" alt=""><figcaption></figcaption></figure>
 
@@ -248,7 +248,7 @@ export SHELL=bash
 stty rows 44 columns 184
 ```
 
-## Élévation de Privilège: <a href="#cela-permettra-de-travailler-de-maniere-beaucoup-plus-efficace-et-surtout-plus-confortable" id="cela-permettra-de-travailler-de-maniere-beaucoup-plus-efficace-et-surtout-plus-confortable"></a>
+## Privilege Escalation: <a href="#cela-permettra-de-travailler-de-maniere-beaucoup-plus-efficace-et-surtout-plus-confortable" id="cela-permettra-de-travailler-de-maniere-beaucoup-plus-efficace-et-surtout-plus-confortable"></a>
 
 Nous constatons qu'une élévation de privilèges est nécessaire. Nous devons effectuer un pivoting pour obtenir l'accès au compte de l'utilisateur `catherine`.
 
@@ -304,7 +304,7 @@ Le service sur le port 8086 est InfluxDB, version 1.7.5. Nous identifions une vu
 
 <figure><img src="../../../.gitbook/assets/{317A43DB-B062-4926-AC09-41A23065BA7F}.png" alt=""><figcaption></figcaption></figure>
 
-**Vulnérabilité :** [CVE-2019-20933](https://nvd.nist.gov/vuln/detail/CVE-2019-20933)
+**Vulnerability :** [CVE-2019-20933](https://nvd.nist.gov/vuln/detail/CVE-2019-20933)
 
 {% embed url="https://github.com/LorenzoTullini/InfluxDB-Exploit-CVE-2019-20933" %}
 

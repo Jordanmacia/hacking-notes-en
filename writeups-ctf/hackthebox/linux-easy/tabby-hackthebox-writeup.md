@@ -1,11 +1,13 @@
 ---
+description: >-
+  Tabby HackTheBox Easy Linux machine writeup covering local file inclusion (LFI), abusing Tomcat Virtual Host Manager, abusing Tomcat Text-Based Manager - Deploy Malicious War (Curl Method), and LXD exploitation (privilege escalation), with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
 layout:
   width: default
   title:
     visible: true
   description:
-    visible: true
+    visible: false
   tableOfContents:
     visible: true
   outline:
@@ -19,9 +21,7 @@ layout:
   actions:
     visible: true
 ---
-
-# Tabby HackTheBox (compte-rendu)
-
+# Tabby HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/259" %}
 
 {% hint style="warning" %}
@@ -101,7 +101,7 @@ gobuster vhost -u http://megahosting.htb -w /usr/share/SecLists/Discovery/DNS/su
 
 <figure><img src="../../../.gitbook/assets/image (2375).png" alt=""><figcaption></figcaption></figure>
 
-## Vulnérabilité LFI:
+## Vulnerability LFI:
 
 Accédez au fichier vulnérable `new.php` via une variable `?file` dans le dossier `statement`.
 
@@ -238,7 +238,7 @@ stty rows 44 columns 184
 
 #### Cela permettra de travailler de manière beaucoup plus efficace et surtout plus confortable. <a href="#cela-permettra-de-travailler-de-maniere-beaucoup-plus-efficace-et-surtout-plus-confortable" id="cela-permettra-de-travailler-de-maniere-beaucoup-plus-efficace-et-surtout-plus-confortable"></a>
 
-## Élévation de privilège:
+## Privilege Escalation:
 
 **Exploration du dossier `/var/www/html`**\
 En examinant le contenu de ce dossier, nous découvrons un dossier `files` contenant un fichier de sauvegarde : `16162020_backup.zip`.

@@ -1,9 +1,27 @@
 ---
+description: >-
+  Cap HackTheBox Easy Linux machine writeup covering Insecure Directory Object Reference (IDOR), information leakage, and abusing Capabilities (Python3.8) [privilege escalation], with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# Cap HackTheBox (compte-rendu)
-
+# Cap HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/Cap" %}
 
 {% hint style="warning" %}
@@ -62,7 +80,7 @@ Nous accédons au service HTTP et découvrons une section intitulée **Security 
 
 <figure><img src="../../../.gitbook/assets/image (2642).png" alt=""><figcaption></figcaption></figure>
 
-## Vulnérabilité IDOR
+## Vulnerability IDOR
 
 **Observation initiale**
 
@@ -106,9 +124,9 @@ Buck3tH4TF0RM3!
 
 <figure><img src="../../../.gitbook/assets/image (2647).png" alt=""><figcaption></figcaption></figure>
 
-## Élévation de privilèges
+## Privilege Escalation
 
-### Vulnérabilité Capabilites Python3.8
+### Vulnerability Capabilites Python3.8
 
 #### Filtrage des **Capabilities**:
 

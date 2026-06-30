@@ -1,9 +1,27 @@
 ---
-icon: gauge-high
+description: >-
+  Pandora HackTheBox Easy Linux machine writeup covering SNMP Fast enumeration, information leakage, Local Port Forwarding, and SQL Injection - Admin Session Hijacking, with practical commands, foothold analysis, and privilege escalation notes.
+icon: linux
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# Pandora HackTheBox (compte-rendu)
-
+# Pandora HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/Pandora" %}
 
 {% hint style="warning" %}
@@ -126,7 +144,7 @@ ssh daniel@10.10.11.136
 
 <figure><img src="../../../.gitbook/assets/image (2541).png" alt=""><figcaption></figcaption></figure>
 
-## **Élévation de Privilèges**
+## **Privilege Escalation**
 
 **Recherche Initiale**
 
@@ -158,7 +176,7 @@ Version détectée : **v7.0NG.742\_FIX\_PERL2020**.
 
 {% embed url="https://github.com/shyam0904a/Pandora_v7.0NG.742_exploit_unauthenticated" %}
 
-Vulnérabilité connue sur `chart_generator.php` via la variable `session_id` :
+Vulnerability connue sur `chart_generator.php` via la variable `session_id` :
 
 <figure><img src="../../../.gitbook/assets/image (2545).png" alt=""><figcaption></figcaption></figure>
 

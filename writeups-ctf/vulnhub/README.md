@@ -1,11 +1,13 @@
 ---
+description: >-
+  VulnHub machine writeups for local vulnerable virtual machines, covering web enumeration, service exploitation, credentials, privilege escalation, and root access.
 icon: square
 layout:
   width: default
   title:
     visible: true
   description:
-    visible: true
+    visible: false
   tableOfContents:
     visible: true
   outline:
@@ -20,8 +22,8 @@ layout:
     visible: true
 ---
 
-# VulnHub
+# VulnHub Machines
 
-{% embed url="http://vulnhub.com" %}
+VulnHub writeups for standalone vulnerable virtual machines and local lab practice.
 
-<table data-card-size="large" data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-linux" style="color:$primary;">:linux:</i></h3></td><td><h4>VulnHub Linux</h4></td><td></td><td><a href="linux-vulnhub/">linux-vulnhub</a></td></tr><tr><td><h3><i class="fa-windows" style="color:$primary;">:windows:</i></h3></td><td><h4>VulnHub Windows</h4></td><td></td><td><a href="windows-vulnhub.md">windows-vulnhub.md</a></td></tr></tbody></table>
+<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-linux" style="color:$primary;">:linux:</i></h3></td><td><h4>VulnHub Linux</h4></td><td>Linux vulnerable VM writeups for local enumeration, exploitation, and root access.</td><td><a href="linux-vulnhub/">linux-vulnhub/</a></td></tr><tr><td><h3><i class="fa-windows" style="color:$primary;">:windows:</i></h3></td><td><h4>VulnHub Windows</h4></td><td>Windows vulnerable VM writeups and local lab notes.</td><td><a href="windows-vulnhub.md">windows-vulnhub.md</a></td></tr></tbody></table>

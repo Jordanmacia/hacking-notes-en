@@ -1,9 +1,27 @@
 ---
+description: >-
+  Lame HackTheBox Easy Linux machine writeup covering exploitation Port 3632 - distcc [CVE-2004-2687} and abusing SUID Nmap (privilege escalation), with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# Lame HackTheBox (compte-rendu)
-
+# Lame HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/Lame" %}
 
 {% hint style="warning" %}
@@ -57,7 +75,7 @@ nmap -sCV -p21,22,139,445,3632 10.10.10.3 -oN targeted
 
 > Distcc est un outil permettant d'accélérer le processus de compilation en utilisant les ressources inutilisées d'autres ordinateurs du réseau. Lorsqu'il est configuré sur une machine, celle-ci peut distribuer ses tâches de compilation à d'autres systèmes exécutant le démon distccd et disposant d'un compilateur compatible.
 
-#### Vulnérabilité identifiée
+#### Vulnerability identifiée
 
 La version 4.2.4 de distccd écoute sur le port 3632 et est vulnérable à CVE-2004-2687. Cette vulnérabilité permet à un attaquant d'exécuter des commandes arbitraires avec les privilèges de l'utilisateur sous lequel le démon s'exécute (souvent un utilisateur non privilégié, mais cela peut varier selon la configuration).
 
@@ -122,7 +140,7 @@ stty rows 44 columns 184
 
 <figure><img src="../../../.gitbook/assets/image (2657).png" alt="" width="563"><figcaption></figcaption></figure>
 
-## Élévation de privilège
+## Privilege Escalation
 
 ### SUID - Nmap
 

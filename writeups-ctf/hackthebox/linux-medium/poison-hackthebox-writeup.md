@@ -1,9 +1,27 @@
 ---
+description: >-
+  Poison HackTheBox Medium Linux machine writeup covering local file inclusion (LFI), Cracking ZIP file, and abusing VNC - vncviewer [privilege escalation], with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# Poison HackTheBox (compte-rendu)
-
+# Poison HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/Poison" %}
 
 {% hint style="warning" %}

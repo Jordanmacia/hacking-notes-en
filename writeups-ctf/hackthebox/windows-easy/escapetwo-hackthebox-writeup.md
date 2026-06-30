@@ -1,9 +1,27 @@
 ---
+description: >-
+  EscapeTwo HackTheBox Easy Windows machine writeup covering SMB enumeration, Information Password Leakage (zip, Excel file), MSSQL (Microsoft SQL) exploitation RCE, and BloodHund enumeration, with practical commands, foothold analysis, and privilege escalation notes.
 icon: windows
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# EscapeTwo HackTheBox (compte-rendu)
-
+# EscapeTwo HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/642" %}
 
 {% hint style="warning" %}
@@ -281,7 +299,7 @@ evil-winrm -i 10.10.11.51 -u 'ryan' -p 'WqSZAF6CysDQbGb3'
 
 <figure><img src="../../../.gitbook/assets/image (796).png" alt=""><figcaption></figcaption></figure>
 
-## Élévation de Privilèges
+## Privilege Escalation
 
 ### BloodHund-python Enumeration
 

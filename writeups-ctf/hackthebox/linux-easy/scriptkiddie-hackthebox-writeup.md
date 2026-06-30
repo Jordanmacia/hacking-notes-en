@@ -1,9 +1,27 @@
 ---
+description: >-
+  Scriptkiddie HackTheBox Easy Linux machine writeup covering Msfvenom exploitation [CVE-2020-7384] [RCE], abusing Logs + Cron Job [Command Injection / User Pivoting], and abusing Sudoers Privilege [Msfconsole privilege escalation], with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# ScriptKiddie HackTheBox (compte-rendu)
-
+# Scriptkiddie HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/ScriptKiddie" %}
 
 {% hint style="warning" %}
@@ -181,7 +199,7 @@ stty rows 44 columns 184
 
 <figure><img src="../../../.gitbook/assets/image (676).png" alt="" width="563"><figcaption></figcaption></figure>
 
-## **Élévation de Privilèges**
+## **Privilege Escalation**
 
 ### Pivoting utilisateur pwn
 

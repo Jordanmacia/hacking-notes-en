@@ -1,11 +1,13 @@
 ---
+description: >-
+  Optium HackTheBox Easy Windows machine writeup covering HttpFileServer 2.3 exploitation [RCE], System Recognition - Windows Exploit Suggester, and Windows Server 12 (MS16-032) [privilege escalation], with practical commands, foothold analysis, and privilege escalation notes.
 icon: windows
 layout:
   width: default
   title:
     visible: true
   description:
-    visible: true
+    visible: false
   tableOfContents:
     visible: true
   outline:
@@ -19,9 +21,7 @@ layout:
   actions:
     visible: true
 ---
-
-# Optium HackTheBox (compte-rendu)
-
+# Optium HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/6" %}
 
 {% hint style="warning" %}
@@ -161,7 +161,7 @@ rlwrap nc -nlvp 4444
 
 <figure><img src="../../../.gitbook/assets/{57879AB5-FF32-420A-86D7-FD92EE985043}.png" alt="" width="563"><figcaption></figcaption></figure>
 
-## **Élévation de Privilèges**
+## **Privilege Escalation**
 
 ### **Reconnaissance winPEAS** <a href="#reconnaissance-avec-win-peacex64.exe" id="reconnaissance-avec-win-peacex64.exe"></a>
 
@@ -233,7 +233,7 @@ Une fois le fichier transféré, nous avons réussi à établir une session Mete
 
 <figure><img src="../../../.gitbook/assets/{E5EC4AAC-05B1-49B0-A905-6BE38E958335}.png" alt=""><figcaption></figcaption></figure>
 
-### **Exploitation Vulnérabilité MS16-032**
+### **Exploitation Vulnerability MS16-032**
 
 Après avoir obtenu l'accès à la machine, nous avons recherché l'exploit vulnérable dans Metasploit :
 

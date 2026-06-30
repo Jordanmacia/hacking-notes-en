@@ -1,9 +1,27 @@
 ---
+description: >-
+  Apocalyst HackTheBox Medium Linux machine writeup covering Wordpress enumeration, Image Stego Challenge - Steghide, information leakage - User enumeration, and WordPress exploitation - Theme Editor [RCE], with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# Apocalyst HackTheBox (compte-rendu)
-
+# Apocalyst HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/Apocalyst" %}
 
 {% hint style="warning" %}
@@ -237,7 +255,7 @@ stty rows 44 columns 184
 
 <figure><img src="../../../.gitbook/assets/{3ED8C5CC-DB9E-41DF-89DD-CCCB457B9041}.png" alt="" width="563"><figcaption></figcaption></figure>
 
-## **Élévation de privilèges**
+## **Privilege Escalation**
 
 ### **Gestion des droits (/etc/passwd)**
 

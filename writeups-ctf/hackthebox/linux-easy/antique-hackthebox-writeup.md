@@ -1,9 +1,27 @@
 ---
+description: >-
+  Antique HackTheBox Easy Linux machine writeup covering SNMP enumeration, Network Printer Abuse, CUPS Administration exploitation (ErrorLog), and (DirtyPipe) [CVE-2022-0847], with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# Antique HackTheBox (compte-rendu)
-
+# Antique HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/400" %}
 
 {% hint style="warning" %}
@@ -167,7 +185,7 @@ stty rows 44 columns 184
 
 <figure><img src="../../../.gitbook/assets/{C9056F09-01CC-4112-AD5B-C8545FBBDE24}.png" alt="" width="561"><figcaption></figcaption></figure>
 
-## Élévation de Privilèges
+## Privilege Escalation
 
 ## 1. Exploitation DirtyPipe
 
@@ -262,7 +280,7 @@ Puis, sur la machine victime, nous avons configuré le client Chisel pour rediri
 
 Cela nous permet d'accéder à l'interface web CUPS de la machine cible via un tunnel sécurisé.
 
-### Exploitation Vulnérabilité CUPS 1.6.1
+### Exploitation Vulnerability CUPS 1.6.1
 
 {% embed url="https://github.com/rapid7/metasploit-framework/blob/master/modules/post/multi/escalate/cups_root_file_read.rb" %}
 

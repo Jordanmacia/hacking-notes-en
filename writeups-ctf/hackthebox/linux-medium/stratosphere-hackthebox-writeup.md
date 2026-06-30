@@ -1,9 +1,27 @@
 ---
+description: >-
+  Stratosphere HackTheBox Medium Linux machine writeup covering Apache Struts exploitation (CVE-2017-5638) and Python Library Hijacking (privilege escalation), with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# Stratosphere HackTheBox (compte-rendu)
-
+# Stratosphere HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/437" %}
 
 {% hint style="warning" %}
@@ -231,7 +249,7 @@ ssh richard@10.10.10.64
 
 <figure><img src="../../../.gitbook/assets/{C790783B-58F8-400E-81D6-1D6375AC5C52}.png" alt="" width="563"><figcaption></figcaption></figure>
 
-## Élévation de privilèges
+## Privilege Escalation
 
 ### Python Library Hijacking Privilege Escalation
 

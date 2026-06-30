@@ -1,9 +1,27 @@
 ---
+description: >-
+  Delivery HackTheBox Easy Linux machine writeup covering Virtual Hosting enumeration, abusing Support Ticket System, Access to MatterMost, and information leakage, with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# Delivery HackTheBox (compte-rendu)
-
+# Delivery HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/Delivery" %}
 
 {% hint style="warning" %}
@@ -161,7 +179,7 @@ ssh maildeliverer@delivery.htb
 
 <figure><img src="../../../.gitbook/assets/{53F43C13-99E5-4DE3-8182-78E8398EAD51}.png" alt="" width="563"><figcaption></figcaption></figure>
 
-## **Élévation de privilèges**
+## **Privilege Escalation**
 
 Nous allons à la racine du système, dans le dossier `/var/www/html/osticket`, et nous filtrons par le mot **password** :
 

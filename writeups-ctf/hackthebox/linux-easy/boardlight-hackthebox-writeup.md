@@ -1,9 +1,27 @@
 ---
+description: >-
+  BoardLight HackTheBox Easy Linux machine writeup covering Subdomain enumeration, Dolibarr 17.0.0 exploitation - CVE-2023-30253, information leakage (User Pivoting), and Enlightenment SUID Binary exploitation [privilege escalation], with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# BoardLight HackTheBox (compte-rendu)
-
+# BoardLight HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/BoardLight" %}
 
 {% hint style="warning" %}
@@ -93,7 +111,7 @@ Nous l’ajoutons à `/etc/hosts`
 
 <figure><img src="../../../.gitbook/assets/image (783).png" alt="" width="563"><figcaption></figcaption></figure>
 
-## Vulnérabilité CMS Dolibarr
+## Vulnerability CMS Dolibarr
 
 <figure><img src="../../../.gitbook/assets/{82BF6075-0650-49E9-804E-8A4335B3352E}.png" alt=""><figcaption></figcaption></figure>
 
@@ -210,7 +228,7 @@ ssh larissa@10.10.11.11
 
 <figure><img src="../../../.gitbook/assets/image (792).png" alt=""><figcaption></figcaption></figure>
 
-## Élévation de privilèges
+## Privilege Escalation
 
 ### SUID - Enlightenment
 

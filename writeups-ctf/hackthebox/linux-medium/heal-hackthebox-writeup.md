@@ -1,9 +1,27 @@
 ---
+description: >-
+  Heal HackTheBox Medium Linux machine writeup covering LFI (local file inclusion), RCE (remote code execution) in LimeSurvey, Hash Cracking with Hashcat, and User Pivoting, with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# Heal HackTheBox (compte-rendu)
-
+# Heal HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/640" %}
 
 {% hint style="warning" %}
@@ -68,7 +86,7 @@ Une fois connecté, on découvre une fonctionnalité permettant **d’exporter u
 
 <figure><img src="../../../.gitbook/assets/image (556).png" alt=""><figcaption></figcaption></figure>
 
-## Vulnérabilité LFI (Local File Inclusion)
+## Vulnerability LFI (Local File Inclusion)
 
 #### Exploitation LFI via `resume`
 
@@ -127,7 +145,7 @@ hashcat -m 3200 hash /usr/share/wordlists/rockyou.txt
 
 Un nouveau sous-domaine apparaît dans l’application. On l’ajoute à notre fichier hosts
 
-## Vulnérabilité LimeSurvey CMS
+## Vulnerability LimeSurvey CMS
 
 {% embed url="https://nasirli.medium.com/limesurvey-6-6-4-rce-0a54c2c09c5e" %}
 
@@ -226,7 +244,7 @@ Avec ces identifiants, nous avons pu accéder au compte de **ron**, ce qui nous 
 
 <figure><img src="../../../.gitbook/assets/image (2972).png" alt="" width="563"><figcaption></figcaption></figure>
 
-## **Élévation de Privilèges**
+## **Privilege Escalation**
 
 ### Découverte du Port 8500 (Consul)
 

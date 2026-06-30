@@ -1,9 +1,27 @@
 ---
+description: >-
+  Mirai HackTheBox Easy Linux machine writeup covering Identifying an IoT device and Forensic file recovery, with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# Mirai HackTheBox (compte-rendu)
-
+# Mirai HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/64" %}
 
 {% hint style="warning" %}
@@ -84,7 +102,7 @@ La connexion est réussie.
 
 <figure><img src="../../../.gitbook/assets/image (992).png" alt="" width="563"><figcaption></figcaption></figure>
 
-## **Élévation de privilèges :**
+## **Privilege Escalation :**
 
 **Groupe Sudo :** En vérifiant les groupes d'utilisateurs, nous constatons que l'utilisateur "pi" appartient au groupe sudo. Étant donné que nous connaissons déjà son mot de passe, nous pouvons obtenir les privilèges root.
 

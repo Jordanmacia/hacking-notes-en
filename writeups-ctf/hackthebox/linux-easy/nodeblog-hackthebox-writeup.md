@@ -1,9 +1,27 @@
 ---
-icon: pen-to-square
+description: >-
+  NodeBlog HackTheBox Easy Linux machine writeup covering NoSQL Injection (Authentication Bypass), XXE File Read, NodeJS Deserialization Attack (IIFE abusing), and Mongo Database enumeration, with practical commands, foothold analysis, and privilege escalation notes.
+icon: linux
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# NodeBlog HackTheBox (compte-rendu)
-
+# NodeBlog HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/NodeBlog" %}
 
 {% hint style="warning" %}
@@ -52,7 +70,7 @@ nmap -sCV -p22,5000 10.10.11.139 -oN targeted
 
 <figure><img src="../../../.gitbook/assets/image (2885).png" alt=""><figcaption></figcaption></figure>
 
-## Vulnérabilité NoSQL Injection (Bypass d'authentification)
+## Vulnerability NoSQL Injection (Bypass d'authentification)
 
 Interception de la requête avec Burp Suite.
 
@@ -185,7 +203,7 @@ tcpdump -i tun0 icmp -n
 
 <figure><img src="../../../.gitbook/assets/image (2900).png" alt=""><figcaption></figcaption></figure>
 
-### RCE - Vulnérabilité Deserialization (nodejs)
+### RCE - Vulnerability Deserialization (nodejs)
 
 Création d'un script de reverse shell `index.html` :
 
@@ -230,7 +248,7 @@ Résultat : Accès shell obtenu.
 
 <figure><img src="../../../.gitbook/assets/{FACA0D49-E8B1-4BC8-9B44-700ECB4257D2}.png" alt="" width="563"><figcaption></figcaption></figure>
 
-## Élévation de Privilèges
+## Privilege Escalation
 
 ### Mongo Database Enumeration
 

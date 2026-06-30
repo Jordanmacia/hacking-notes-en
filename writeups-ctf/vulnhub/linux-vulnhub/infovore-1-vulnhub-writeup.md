@@ -1,11 +1,13 @@
 ---
+description: >-
+  Infovore 1 VulnHub Linux machine writeup covering Web enumeration, LFI (local file inclusion), abusing file_uploads visible in info.php (LFI2RCE via phpinfo() + Race Condition), and System enumeration (Linpeas), with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
 layout:
   width: default
   title:
     visible: true
   description:
-    visible: true
+    visible: false
   tableOfContents:
     visible: true
   outline:
@@ -19,9 +21,7 @@ layout:
   actions:
     visible: true
 ---
-
-# Infovore: 1 VulnHub (compte-rendu)
-
+# Infovore: 1 VulnHub Writeup
 {% embed url="https://www.vulnhub.com/entry/infovore-1,496/" %}
 
 {% hint style="warning" %}
@@ -110,7 +110,7 @@ On peut observer qu'il n'y a aucune fonction désactivée.
 
 <figure><img src="../../../.gitbook/assets/image (1978).png" alt=""><figcaption></figcaption></figure>
 
-## Vulnérabilité File Upload:
+## Vulnerability File Upload:
 
 Après avoir localisé le fichier "info.php", explorez la possibilité de télécharger des fichiers sur le serveur.
 
@@ -180,7 +180,7 @@ Malheureusement, nous ne parvenons pas à lister le contenu du fichier cmd.php e
 
 <figure><img src="../../../.gitbook/assets/image (1986).png" alt=""><figcaption></figcaption></figure>
 
-## Vulnérabilité Race Condition:
+## Vulnerability Race Condition:
 
 Nous utilisons un [script automatisé](https://www.insomniasec.com/downloads/publications/phpinfolfi.py) pour exploiter la race condition dans le processus.
 
@@ -211,7 +211,7 @@ export SHELL=bash
 stty rows 44 columns 184
 ```
 
-## Élévation de privilèges:
+## Privilege Escalation:
 
 Nous observons que nous sommes dans un conteneur et utilisons la commande pour trouver l'adresse du conteneur réel (192.168.150.1). Ensuite, nous vérifions si le port 22 est ouvert sur cette machine.
 
@@ -290,7 +290,7 @@ Nous tentons de migrer vers une autre machine en utilisant la configuration de k
 
 <figure><img src="../../../.gitbook/assets/image (2002).png" alt=""><figcaption></figcaption></figure>
 
-### **Abus du Groupe Docker (Élévation de Privilèges):**
+### **Abus du Groupe Docker (Privilege Escalation):**
 
 #### Appartenance au groupe [docker](../../../privesc/groupes-utilisateurs/#exemple-de-groupe-docker):
 

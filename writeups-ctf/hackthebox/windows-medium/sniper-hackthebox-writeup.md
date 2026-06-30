@@ -1,9 +1,27 @@
 ---
+description: >-
+  Sniper HackTheBox Medium Windows machine writeup covering local file inclusion (LFI), Remote File Inclusion (RFI) [Failed], Remote File Inclusion through SMB Server (net usershare technique) [Success], and Creating a webshell and achieving remote command execution [RCE], with practical commands, foothold analysis, and privilege escalation notes.
 icon: windows
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# Sniper HackTheBox (compte-rendu)
-
+# Sniper HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/211" %}
 
 {% hint style="warning" %}
@@ -73,7 +91,7 @@ http://10.10.10.151 [200 OK] Bootstrap[3.0.0], Country[RESERVED][ZZ], HTML5, HTT
 ```
 {% endcode %}
 
-## **Vulnérabilité LFI :**
+## **Vulnerability LFI :**
 
 Sur la page de changement de langue, il y avait un paramètre `lang` permettant de charger des fichiers PHP différents selon la langue choisie.
 
@@ -191,7 +209,7 @@ Nous avons ainsi obtenu un reverse shell vers notre machine.
 
 <figure><img src="../../../.gitbook/assets/{54444252-CE2B-492D-8A2D-7B143D3AB383}.png" alt="" width="563"><figcaption></figcaption></figure>
 
-## Élévation de privilèges
+## Privilege Escalation
 
 **Recherche de fichiers sensibles :**\
 Nous avons cherché des informations sensibles dans les fichiers PHP et avons trouvé le fichier `db.php` contenant des identifiants pour la base de données :

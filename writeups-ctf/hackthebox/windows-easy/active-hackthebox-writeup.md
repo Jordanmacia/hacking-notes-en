@@ -1,11 +1,13 @@
 ---
+description: >-
+  Active HackTheBox Easy Windows machine writeup covering SMB enumeration and privilege escalation, with practical commands, foothold analysis, and privilege escalation notes.
 icon: windows
 layout:
   width: default
   title:
     visible: true
   description:
-    visible: true
+    visible: false
   tableOfContents:
     visible: true
   outline:
@@ -19,9 +21,7 @@ layout:
   actions:
     visible: true
 ---
-
-# Active HackTheBox (compte-rendu)
-
+# Active HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/148" %}
 
 {% hint style="warning" %}
@@ -214,7 +214,7 @@ rpcclient -U "SVC_TGS%GPPstillStandingStrong2k18" 10.10.10.100 -c 'querydispinfo
 
 <div data-full-width="true"><figure><img src="../../../.gitbook/assets/image (2097).png" alt=""><figcaption></figcaption></figure></div>
 
-## Vulnérabilité [Kerberoast](https://book.hacktricks.xyz/windows-hardening/active-directory-methodology/kerberoast):
+## Vulnerability [Kerberoast](https://book.hacktricks.xyz/windows-hardening/active-directory-methodology/kerberoast):
 
 La vulnérabilité Kerberoast est exploitée avec succès via la commande suivante :
 

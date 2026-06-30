@@ -1,9 +1,27 @@
 ---
+description: >-
+  Chaos HackTheBox Medium Linux machine writeup covering Password Guessing, abusing e-mail service (claws-mail), Crypto Challenge (Decrypt Secret Message - AES Encrypted), and LaTeX Injection (RCE), with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# Chaos HackTheBox (compte-rendu)
-
+# Chaos HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/Chaos" %}
 
 {% hint style="warning" %}
@@ -255,7 +273,7 @@ Injection du payload :
 
 <figure><img src="../../../.gitbook/assets/{E55FC9DB-C9E4-4D6E-9449-1FB79DC8AB03}.png" alt=""><figcaption></figcaption></figure>
 
-## **Élévation de Privilège**
+## **Privilege Escalation**
 
 ### **Pivoting User Ayush - Bypass rbash**
 

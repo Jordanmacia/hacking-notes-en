@@ -1,11 +1,13 @@
 ---
+description: >-
+  Haystack HackTheBox Easy Linux machine writeup covering LFI, CVE exploitation, and privilege escalation, with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
 layout:
   width: default
   title:
     visible: true
   description:
-    visible: true
+    visible: false
   tableOfContents:
     visible: true
   outline:
@@ -19,9 +21,7 @@ layout:
   actions:
     visible: true
 ---
-
-# Haystack HackTheBox (compte-rendu)
-
+# Haystack HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/195" %}
 
 {% hint style="warning" %}
@@ -167,7 +167,7 @@ stty rows 44 columns 184
 
 **Cela permettra de travailler de manière beaucoup plus efficace et surtout plus confortable.**
 
-## Élévation de privilège :
+## Privilege Escalation :
 
 ### Kibana (Redirection de port)
 

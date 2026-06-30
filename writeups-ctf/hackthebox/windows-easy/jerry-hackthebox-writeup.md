@@ -1,9 +1,27 @@
 ---
+description: >-
+  Jerry HackTheBox Easy Windows machine writeup covering information leakage and abusing Tomcat [Intrusion & privilege escalation], with practical commands, foothold analysis, and privilege escalation notes.
 icon: windows
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# Jerry HackTheBox (compte-rendu)
-
+# Jerry HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/Jerry" %}
 
 {% hint style="warning" %}
@@ -88,7 +106,7 @@ python3 apache-tomcat-login-bruteforce.py -H 10.10.10.95 -p 8080 -P http
 
 <figure><img src="../../../.gitbook/assets/image (1007).png" alt=""><figcaption></figcaption></figure>
 
-### Vulnérabilité Tomcat:
+### Vulnerability Tomcat:
 
 **1. Génération d’un Fichier WAR :**\
 Nous utilisons `msfvenom` pour créer un fichier WAR contenant un shell inversé :

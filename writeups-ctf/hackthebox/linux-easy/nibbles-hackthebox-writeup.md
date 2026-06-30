@@ -1,9 +1,27 @@
 ---
-icon: pen-to-square
+description: >-
+  Nibbles HackTheBox Easy Linux machine writeup covering abusing Nibbleblog - remote code execution via File Upload and abusing Sudoers Privilege [privilege escalation], with practical commands, foothold analysis, and privilege escalation notes.
+icon: linux
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# Nibbles HackTheBox (compte-rendu)
-
+# Nibbles HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/121" %}
 
 {% hint style="warning" %}
@@ -92,7 +110,7 @@ Cela fonctionne et nous accédons à l'interface d'administration.
 
 <figure><img src="../../../.gitbook/assets/image (2571).png" alt=""><figcaption></figcaption></figure>
 
-## Vulnérabilité Nibbleblog - File Upload
+## Vulnerability Nibbleblog - File Upload
 
 Nous découvrons une fonctionnalité permettant de télécharger des images :
 
@@ -152,7 +170,7 @@ stty rows 44 columns 184
 
 <figure><img src="../../../.gitbook/assets/image (2574).png" alt=""><figcaption></figcaption></figure>
 
-## Élévation de Privilèges :
+## Privilege Escalation :
 
 ### Sudo - monitor.sh (no such file)
 

@@ -1,11 +1,13 @@
 ---
+description: >-
+  Blunder HackTheBox Easy Linux machine writeup covering Bludit CMS exploitation, Bypassing IP Blocking (X-Forwarded-For Header), Directory Traversal Image File Upload (Playing with .htaccess), and abusing sudo privilege (CVE-2019-14287), with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
 layout:
   width: default
   title:
     visible: true
   description:
-    visible: true
+    visible: false
   tableOfContents:
     visible: true
   outline:
@@ -19,9 +21,7 @@ layout:
   actions:
     visible: true
 ---
-
-# Blunder HackTheBox (compte-rendu)
-
+# Blunder HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/Blunder" %}
 
 {% hint style="warning" %}
@@ -109,7 +109,7 @@ Utilisez `searchsploit` pour trouver des vulnérabilités connues :
 
 <figure><img src="../../../.gitbook/assets/image (2461).png" alt=""><figcaption></figcaption></figure>
 
-#### Vulnérabilité détectée : **CVE-2019-17240**
+#### Vulnerability détectée : **CVE-2019-17240**
 
 {% hint style="info" %}
 L'exploit vise à exploiter une vulnérabilité dans la mitigation des attaques par force brute sur Bludit, une plateforme CMS (Content Management System). La vulnérabilité, identifiée comme **CVE-2019-17240**, permet à un attaquant de contourner les protections contre les attaques par force brute mises en œuvre dans les versions de Bludit antérieures ou égales à la 3.9.2.
@@ -343,7 +343,7 @@ export SHELL=bash
 stty rows 44 columns 184
 ```
 
-## Élévation de privilèges
+## Privilege Escalation
 
 En explorant les fichiers, on découvre un fichier `users.php` dans le dossier `databases` contenant des identifiants hachés pour les utilisateurs `fergus` et `admin` :
 

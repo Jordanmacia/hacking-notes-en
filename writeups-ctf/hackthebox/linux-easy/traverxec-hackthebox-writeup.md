@@ -1,9 +1,27 @@
 ---
+description: >-
+  Traverxec HackTheBox Easy Linux machine writeup covering Nostromo exploitation, abusing Nostromo HomeDirs Configuration, and Exploiting Journalctl (privilege escalation), with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# Traverxec HackTheBox (compte-rendu)
-
+# Traverxec HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/217" %}
 
 {% hint style="warning" %}
@@ -148,7 +166,7 @@ export SHELL=bash
 stty rows 44 columns 184
 ```
 
-## Élévation de privilège: <a href="#elevation-de-privileges-suid" id="elevation-de-privileges-suid"></a>
+## Privilege Escalation: <a href="#elevation-de-privileges-suid" id="elevation-de-privileges-suid"></a>
 
 **Accès aux Fichiers de Configuration de Nostromo** :
 
@@ -240,7 +258,7 @@ Nous avons trouvé un script, `server-stats.sh`, dans le répertoire `/bin`. Ce 
 
 <figure><img src="../../../.gitbook/assets/image (1141).png" alt=""><figcaption></figcaption></figure>
 
-**Recherche de Vulnérabilité dans GTFOBins :**
+**Recherche de Vulnerability dans GTFOBins :**
 
 * En consultant GTFOBins, nous découvrons que `journalctl` peut être utilisé pour élever des privilèges en lançant une commande shell.
 

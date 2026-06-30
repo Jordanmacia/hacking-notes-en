@@ -1,9 +1,27 @@
 ---
+description: >-
+  Solidstate HackTheBox Medium Linux machine writeup covering abusing James Remote Administration Tool, Changing a user's email password, information leakage, and Escaping Restricted Bash (rbash), with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# SolidState HackTheBox (compte-rendu)
-
+# Solidstate HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/85" %}
 
 {% hint style="warning" %}
@@ -166,7 +184,7 @@ Nous utilisons ces identifiants pour nous connecter via SSH et obtenir le flag `
 
 <figure><img src="../../../.gitbook/assets/image (2591).png" alt=""><figcaption></figcaption></figure>
 
-## Élévation de Privilège :
+## Privilege Escalation :
 
 ### **Escape de Rbash vers Bash :**
 

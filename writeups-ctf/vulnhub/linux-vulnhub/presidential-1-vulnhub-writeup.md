@@ -1,11 +1,13 @@
 ---
+description: >-
+  Presidential 1 VulnHub Linux machine writeup covering Web enumeration, information leakage, Virtual Hosting, and Subdomain enumeration, with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
 layout:
   width: default
   title:
     visible: true
   description:
-    visible: true
+    visible: false
   tableOfContents:
     visible: true
   outline:
@@ -19,9 +21,7 @@ layout:
   actions:
     visible: true
 ---
-
-# Presidential: 1 VulnHub (compte-rendu)
-
+# Presidential: 1 VulnHub Writeup
 {% embed url="https://www.vulnhub.com/entry/presidential-1,500/" %}
 
 {% hint style="warning" %}
@@ -173,7 +173,7 @@ Après avoir découvert que la version de phpMyAdmin est vulnérable (4.8.1), ut
 
 <figure><img src="../../../.gitbook/assets/image (1959).png" alt=""><figcaption></figcaption></figure>
 
-## Vulnérabilité RCE:
+## Vulnerability RCE:
 
 Utilisez la vulnérabilité RCE en injectant le script suivant dans l'URL pour lire le fichier "/etc/passwd":
 
@@ -223,7 +223,7 @@ En explorant le script, identifiez un répertoire contenant les sessions phpMyAd
 
 <figure><img src="../../../.gitbook/assets/image (1965).png" alt=""><figcaption></figcaption></figure>
 
-## Vulnérabilité phpmyadmin (injection de commandes)
+## Vulnerability phpmyadmin (injection de commandes)
 
 **Utilisation du cookie de session phpMyAdmin pour une injection de commande**
 
@@ -296,7 +296,7 @@ Utilisez le mot de passe déchiffré pour l'utilisateur "admin" et connectez-vou
 
 <figure><img src="../../../.gitbook/assets/image (1748).png" alt=""><figcaption></figcaption></figure>
 
-## Élévation de privilèges (Capabilities)
+## Privilege Escalation (Capabilities)
 
 ```bash
 getcap -r / 2>/dev/null

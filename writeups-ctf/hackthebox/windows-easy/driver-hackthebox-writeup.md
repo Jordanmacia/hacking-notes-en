@@ -1,9 +1,27 @@
 ---
+description: >-
+  Driver HackTheBox Easy Windows machine writeup covering Password Guessing, SCF Malicious File, and Print Spooler Local privilege escalation (PrintNightmare) [CVE-2021-1675], with practical commands, foothold analysis, and privilege escalation notes.
 icon: windows
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# Driver HackTheBox (compte-rendu)
-
+# Driver HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/387" %}
 
 {% hint style="warning" %}
@@ -138,7 +156,7 @@ evil-winrm -i 10.10.11.106 -u 'tony' -p 'liltony'
 
 <figure><img src="../../../.gitbook/assets/{83DBB4B7-3735-441E-BAEC-536EB7A44ACD}.png" alt=""><figcaption></figcaption></figure>
 
-## Élévation de Privilège :
+## Privilege Escalation :
 
 ### **1. Énumération avec PowerUp :**
 

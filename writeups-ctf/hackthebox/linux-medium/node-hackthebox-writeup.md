@@ -1,9 +1,27 @@
 ---
+description: >-
+  Node HackTheBox Medium Linux machine writeup covering information leakage, API enumeration, hash cracking, and Cracking ZIP file, with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# Node HackTheBox (compte-rendu)
-
+# Node HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/Node" %}
 
 {% hint style="warning" %}
@@ -310,7 +328,7 @@ stty rows 44 columns 184
 
 <figure><img src="../../../.gitbook/assets/image (846).png" alt="" width="563"><figcaption></figcaption></figure>
 
-## Élévation de Privilège
+## Privilege Escalation
 
 ### SUID - Binaire (backup)
 

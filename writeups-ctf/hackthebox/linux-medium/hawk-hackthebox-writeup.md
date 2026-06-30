@@ -1,9 +1,27 @@
 ---
+description: >-
+  Hawk HackTheBox Medium Linux machine writeup covering OpenSSL Cipher Brute Force and Decryption, Drupal enumeration/exploitation, and H2 Database exploitation, with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# Hawk HackTheBox (compte-rendu)
-
+# Hawk HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/146" %}
 
 {% hint style="warning" %}
@@ -215,7 +233,7 @@ stty rows 44 columns 184
 
 <figure><img src="../../../.gitbook/assets/image (871).png" alt="" width="563"><figcaption></figcaption></figure>
 
-## **Élévation de privilèges**
+## **Privilege Escalation**
 
 En explorant le répertoire web situé à `/var/www/html`, on remarque plusieurs fichiers de configuration. Parmi eux, un fichier intéressant est identifié :
 

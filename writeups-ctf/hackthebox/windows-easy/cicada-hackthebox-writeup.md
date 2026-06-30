@@ -1,9 +1,27 @@
 ---
+description: >-
+  Cicada HackTheBox Easy Windows machine writeup covering SMB enumeration (RID-Brute), information leakage (User Description) [netexec], privilege escalation (SeBackupPrivilege), and SAM Extraction [pypykatz], with practical commands, foothold analysis, and privilege escalation notes.
 icon: windows
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# Cicada HackTheBox (compte-rendu)
-
+# Cicada HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/Cicada" %}
 
 {% hint style="warning" %}
@@ -213,7 +231,7 @@ Nous récupérons le flag dans le fichier _user.txt_.
 
 <figure><img src="../../../.gitbook/assets/image (812).png" alt=""><figcaption></figcaption></figure>
 
-## Élévation de privilège
+## Privilege Escalation
 
 ### whoami /priv - SeBackupPrivilege
 

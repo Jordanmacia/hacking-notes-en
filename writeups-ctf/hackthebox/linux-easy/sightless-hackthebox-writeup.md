@@ -1,11 +1,13 @@
 ---
+description: >-
+  Sightless HackTheBox Easy Linux machine writeup covering CVE exploitation and privilege escalation, with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
 layout:
   width: default
   title:
     visible: true
   description:
-    visible: true
+    visible: false
   tableOfContents:
     visible: true
   outline:
@@ -19,9 +21,7 @@ layout:
   actions:
     visible: true
 ---
-
-# Sightless HackTheBox (compte-rendu)
-
+# Sightless HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/Sightless" %}
 
 {% hint style="warning" %}
@@ -84,10 +84,10 @@ On trouve un mail potentiel "`sales@sightless.htb`"
 
 <figure><img src="../../../.gitbook/assets/image (1367).png" alt="" width="563"><figcaption></figcaption></figure>
 
-## Vulnérabilité SQLPad:
+## Vulnerability SQLPad:
 
 {% hint style="info" %}
-**SQLPad** est un outil open-source qui permet d'exécuter, de visualiser et de partager facilement des requêtes SQL via une interface web conviviale. Il est idéal pour les équipes de données ou les développeurs.
+**SQLPad** est un outil open-source qui permet d'exécuter, de visualiser et de partager Easyment des requêtes SQL via une interface web conviviale. Il est idéal pour les équipes de données ou les développeurs.
 {% endhint %}
 
 <figure><img src="../../../.gitbook/assets/image (1368).png" alt="" width="563"><figcaption></figcaption></figure>
@@ -121,7 +121,7 @@ Nous restons à l'écoute sur le port 443 avec `nc`, et obtenons un accès.
 
 <figure><img src="../../../.gitbook/assets/image (1372).png" alt=""><figcaption></figcaption></figure>
 
-## Élévation de privilèges: <a href="#elevation-de-privileges" id="elevation-de-privileges"></a>
+## Privilege Escalation: <a href="#elevation-de-privileges" id="elevation-de-privileges"></a>
 
 En accédant à la racine du système, nous trouvons deux utilisateurs : `michael` et `node`, ainsi qu'un script nommé `linpeas.sh`. Ce dernier sert à faire une énumération du système pour détecter des vulnérabilités potentielles.
 
@@ -198,7 +198,7 @@ De cette façon, nous avons exposé en externe le service qui tournait en intern
 `admin:ForlorfroxAdmin`
 
 {% hint style="info" %}
-Froxlor est un panneau de contrôle de gestion d'hébergement web qui permet aux utilisateurs de gérer facilement leurs serveurs et leurs services d'hébergement. Il fournit une interface conviviale pour la configuration et l'administration des ressources serveur, telles que les domaines, les bases de données, les comptes FTP, et les services de messagerie.
+Froxlor est un panneau de contrôle de gestion d'hébergement web qui permet aux utilisateurs de gérer Easyment leurs serveurs et leurs services d'hébergement. Il fournit une interface conviviale pour la configuration et l'administration des ressources serveur, telles que les domaines, les bases de données, les comptes FTP, et les services de messagerie.
 {% endhint %}
 
 **Creation new PHP version :**

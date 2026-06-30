@@ -1,11 +1,13 @@
 ---
+description: >-
+  Remote HackTheBox Easy Windows machine writeup covering SMB enumeration and privilege escalation, with practical commands, foothold analysis, and privilege escalation notes.
 icon: windows
 layout:
   width: default
   title:
     visible: true
   description:
-    visible: true
+    visible: false
   tableOfContents:
     visible: true
   outline:
@@ -19,9 +21,7 @@ layout:
   actions:
     visible: true
 ---
-
-# Remote HackTheBox (compte-rendu)
-
+# Remote HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/234" %}
 
 {% hint style="warning" %}
@@ -189,7 +189,7 @@ crackmapexec smb 10.10.10.180 -u 'administrator' -p 'baconandcheese'
 
 <figure><img src="../../../.gitbook/assets/{9A568C00-E4DD-4EBF-B476-5DF9D0C1C44A}.png" alt=""><figcaption></figcaption></figure>
 
-## Vulnérabilité RCE (Umbraco CMS)
+## Vulnerability RCE (Umbraco CMS)
 
 Nous trouvons un panel d'administration et allons essayer l'authentification de l'utilisateur admin :
 
@@ -260,7 +260,7 @@ Accès au fichier `user.txt` et constatation que TeamViewer est installé
 
 <figure><img src="../../../.gitbook/assets/image (1293).png" alt=""><figcaption></figcaption></figure>
 
-## Élévation de privilège:
+## Privilege Escalation:
 
 Si l’on observe les tâches en cours d’exécution, on peut voir TeamViewer version 7.
 

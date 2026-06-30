@@ -1,11 +1,13 @@
 ---
+description: >-
+  Usage HackTheBox Easy Linux machine writeup covering Subdomain enumeration, SQLI - Boolean-Based Blind Injection (MANUAL) + BurpSuite Tips, Python Scripting in order to exploit SQLI, and hash cracking, with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
 layout:
   width: default
   title:
     visible: true
   description:
-    visible: true
+    visible: false
   tableOfContents:
     visible: true
   outline:
@@ -19,9 +21,7 @@ layout:
   actions:
     visible: true
 ---
-
-# Usage HackTheBox (compte-rendu)
-
+# Usage HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/597" %}
 
 {% hint style="warning" %}
@@ -84,7 +84,7 @@ Sur le port 80, nous allons créer un compte utilisateur avec un e-mail fictif "
 
 <figure><img src="../../../.gitbook/assets/{B0B7A0B7-F05B-4487-A90F-D1E9B6E553CA}.png" alt=""><figcaption></figcaption></figure>
 
-## Vulnérabilité [SQLI](../../../web/injection-sql/):
+## Vulnerability [SQLI](../../../web/sql-injection/):
 
 Nous découvrons un panneau de réinitialisation de mot de passe vulnérable à une injection SQL
 
@@ -521,7 +521,7 @@ Une fois les identifiants trouvés, il est possible de se connecter au panel adm
 
 <figure><img src="../../../.gitbook/assets/{89C865F0-B2DF-4986-B392-D99CEAB9DF7A}.png" alt=""><figcaption></figcaption></figure>
 
-## Vulnérabilité File Upload (Laravel-admin)
+## Vulnerability File Upload (Laravel-admin)
 
 Dans l'application Laravel-admin, une section permet de télécharger un avatar. En exploitant cette fonctionnalité, nous pouvons envoyer un fichier malveillant pour obtenir un accès non autorisé au serveur.
 
@@ -572,7 +572,7 @@ stty rows 44 columns 184
 
 <figure><img src="../../../.gitbook/assets/image (1117).png" alt="" width="563"><figcaption></figcaption></figure>
 
-## Élévation de privilège:
+## Privilege Escalation:
 
 ### Information leakage
 

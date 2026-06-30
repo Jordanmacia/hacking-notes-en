@@ -1,11 +1,13 @@
 ---
+description: >-
+  GoodGames HackTheBox Easy Linux machine writeup covering Exploiting Union-Based SQL Injections, Hash Cracking Weak Algorithms, Password Reuse, and Exploiting SSTI, with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
 layout:
   width: default
   title:
     visible: true
   description:
-    visible: true
+    visible: false
   tableOfContents:
     visible: true
   outline:
@@ -19,9 +21,7 @@ layout:
   actions:
     visible: true
 ---
-
-# GoodGames HackTheBox (compte-rendu)
-
+# GoodGames HackTheBox Writeup
 {% embed url="https://www.google.com/url?q=https://app.hackthebox.com/machines/446&sa=D&source=calendar&usd=2&usg=AOvVaw2ko0ihHJ569fSXeaF46YAQ" %}
 
 {% hint style="warning" %}
@@ -94,7 +94,7 @@ on trouve un repertoire signup
 
 <figure><img src="../../../.gitbook/assets/image (1312).png" alt=""><figcaption></figcaption></figure>
 
-## Vulnérabilité Sql Injection:
+## Vulnerability Sql Injection:
 
 En utilisant **Burp Suite**, on peut intercepter la requête nous permettant de tester l'injection SQL.
 
@@ -202,7 +202,7 @@ On peut utiliser **CrackStation** pour décrypter le hash MD5 obtenu et récupé
 
 <figure><img src="../../../.gitbook/assets/image (1330).png" alt=""><figcaption></figcaption></figure>
 
-## Vulnérabilité SSTI:
+## Vulnerability SSTI:
 
 ### Accès à un Sous-domaine
 
@@ -258,7 +258,7 @@ nc -nlvp 443
 
 <figure><img src="../../../.gitbook/assets/image (1297).png" alt=""><figcaption></figcaption></figure>
 
-## Élévation de privilèges :
+## Privilege Escalation :
 
 Une fois que vous avez accès au serveur Linux, voici les commandes à effectuer pour le traitement dans le terminal :
 

@@ -1,9 +1,27 @@
 ---
+description: >-
+  Underpass HackTheBox Easy Linux machine writeup covering UDP enumeration, Default Credentials [DaloRADIUS], password cracking, and privilege escalation via SUDO (mosh-server), with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# UnderPass HackTheBox (compte-rendu)
-
+# Underpass HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/641" %}
 
 {% hint style="warning" %}
@@ -153,7 +171,7 @@ underwaterfriends
 
 <figure><img src="../../../.gitbook/assets/image (855).png" alt="" width="563"><figcaption></figcaption></figure>
 
-## Élévation de privilèges
+## Privilege Escalation
 
 ### SUDO - Mosh-Server
 

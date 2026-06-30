@@ -1,11 +1,13 @@
 ---
+description: >-
+  Greenhorn HackTheBox Easy Linux machine writeup covering Discovering embedded passwords in Git repositories, Unhashed SHA-512 passwords, Pluck exploitation, and Decrypting pixelated passwords (using DEPIX), with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
 layout:
   width: default
   title:
     visible: true
   description:
-    visible: true
+    visible: false
   tableOfContents:
     visible: true
   outline:
@@ -19,9 +21,7 @@ layout:
   actions:
     visible: true
 ---
-
-# GreenHorn HackTheBox (compte-rendu)
-
+# Greenhorn HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/GreenHorn" %}
 
 {% hint style="warning" %}
@@ -103,7 +103,7 @@ Ce hash est en SHA512. Après décryptage, nous obtenons le mot de passe **`ilov
 
 <figure><img src="../../../.gitbook/assets/image (1432).png" alt=""><figcaption></figcaption></figure>
 
-## Vulnérabilité Pluck (cms): <a href="#vulnerabilite-chamilo-gestionnaire-de-contenu" id="vulnerabilite-chamilo-gestionnaire-de-contenu"></a>
+## Vulnerability Pluck (cms): <a href="#vulnerabilite-chamilo-gestionnaire-de-contenu" id="vulnerabilite-chamilo-gestionnaire-de-contenu"></a>
 
 Sur le port 80, nous trouvons un service web Pluck.
 
@@ -160,7 +160,7 @@ En inspectant le fichier `/etc/passwd`, nous découvrons l'utilisateur "junior".
 
 <figure><img src="../../../.gitbook/assets/image (2255).png" alt="" width="563"><figcaption></figcaption></figure>
 
-## Élévation de privilèges: <a href="#elevation-de-privileges" id="elevation-de-privileges"></a>
+## Privilege Escalation: <a href="#elevation-de-privileges" id="elevation-de-privileges"></a>
 
 1. Nous localisons le fichier PDF : `Using OpenVAS.pdf`.
 2. Transfer le fichier à l'aide de Python 3 en exécutant:

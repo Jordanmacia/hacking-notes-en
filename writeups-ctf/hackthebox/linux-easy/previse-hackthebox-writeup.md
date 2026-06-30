@@ -1,9 +1,27 @@
 ---
+description: >-
+  Previse HackTheBox Easy Linux machine writeup covering Web enumeration, Execution After Redirect (EAR) Vulnerability - Skipping Redirects, PHP Source Code Analysis, and Command Injection (RCE), with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# Previse HackTheBox (compte-rendu)
-
+# Previse HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/Previse" %}
 
 {% hint style="warning" %}
@@ -67,7 +85,7 @@ Nous trouvons une page de connexion nécessitant un login et un mot de passe.
 gobuster dir -u http://10.10.11.104/ -w /usr/share/SecLists/Discovery/Web-Content/directory-list-2.3-medium.txt -t 100 -x php
 ```
 
-## **Vulnérabilité EAR (Execution After Redirect) - Skipping Redirects**
+## **Vulnerability EAR (Execution After Redirect) - Skipping Redirects**
 
 Nous trouvons plusieurs pages contenant du contenu mais redirigeant vers la page de connexion.
 
@@ -168,7 +186,7 @@ export SHELL=bash
 stty rows 44 columns 184
 ```
 
-### **Élévation de privilèges**
+### **Privilege Escalation**
 
 ### Pivoting utilisateur m4lwhere
 

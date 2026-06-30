@@ -1,9 +1,27 @@
 ---
+description: >-
+  Toolbox HackTheBox Easy Windows machine writeup covering PostgreSQL Injection (RCE), Pivoting, and abusing boot2docker [Docker-Toolbox], with practical commands, foothold analysis, and privilege escalation notes.
 icon: windows
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# Toolbox HackTheBox (compte-rendu)
-
+# Toolbox HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/339" %}
 
 {% hint style="warning" %}
@@ -84,7 +102,7 @@ Après investigation, le site hébergé propose un panneau d’administration ac
 
 <figure><img src="../../../.gitbook/assets/{0F089FC8-BDAE-4B9F-8623-DEBCFAAA9D87}.png" alt=""><figcaption></figcaption></figure>
 
-## Vulnérabilité PostgreSQL Injection:
+## Vulnerability PostgreSQL Injection:
 
 {% hint style="info" %}
 PostgreSQL est un système de gestion de base de données relationnelle orienté objet puissant et open source qui est capable de prendre en charge en toute sécurité les charges de travail de données les plus complexes.

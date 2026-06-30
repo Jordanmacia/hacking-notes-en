@@ -1,11 +1,13 @@
 ---
+description: >-
+  PermX HackTheBox Easy Linux machine writeup covering Subdomain enumeration, Chamilo exploitation, LINpeas enumeration system, and Sudoers escalation privilege (permissions changed /etc/sudoers file), with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
 layout:
   width: default
   title:
     visible: true
   description:
-    visible: true
+    visible: false
   tableOfContents:
     visible: true
   outline:
@@ -19,9 +21,7 @@ layout:
   actions:
     visible: true
 ---
-
-# PermX HackTheBox (compte-rendu)
-
+# PermX HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/PermX" %}
 
 {% hint style="warning" %}
@@ -81,7 +81,7 @@ Pour résoudre les noms de domaine en adresses IP via DNS, on insère dans le fi
 
 **Recherche de répertoires possibles avec Gobuster :**
 
-Utilisation de Gobuster pour scanner les répertoires possibles sur le site Web avec le fichier de liste de répertoires moyen.
+Utilisation de Gobuster pour scanner les répertoires possibles sur le site Web avec le fichier de liste de répertoires Medium.
 
 ```bash
 gobuster dir -u http://permx.htb/ -w /usr/share/SecLists/Discovery/Web-Content/directory-list-2.3-medium.txt -t 20
@@ -119,7 +119,7 @@ Assurez-vous de mettre à jour le fichier `/etc/hosts` pour inclure les sous-dom
 
 <figure><img src="../../../.gitbook/assets/image (1459).png" alt=""><figcaption></figcaption></figure>
 
-## Vulnérabilité Chamilo (gestionnaire de contenu):
+## Vulnerability Chamilo (gestionnaire de contenu):
 
 Chamilo présente une vulnérabilité, identifiée sous CVE-2023-4220, permettant l'exécution de code à distance (RCE). Pour exploiter cette faille, vous pouvez utiliser le script suivant disponible sur GitHub :
 
@@ -170,7 +170,7 @@ nc -nlvp 4444
 
 <figure><img src="../../../.gitbook/assets/image (1448).png" alt="" width="563"><figcaption></figcaption></figure>
 
-## Élévation de privilèges: <a href="#elevation-de-privileges" id="elevation-de-privileges"></a>
+## Privilege Escalation: <a href="#elevation-de-privileges" id="elevation-de-privileges"></a>
 
 **Énumération du Système (**[**LINpeas**](https://github.com/carlospolop/PEASS-ng/tree/master/linPEAS)**):**
 

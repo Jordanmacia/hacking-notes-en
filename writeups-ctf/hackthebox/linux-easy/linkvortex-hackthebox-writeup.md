@@ -1,9 +1,27 @@
 ---
+description: >-
+  LinkVortex HackTheBox Easy Linux machine writeup covering Subdomain enumeration, Extracting Information from .git Directory (Git-Dumper), information leakage, and LFI exploitation (Ghost), with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# LinkVortex HackTheBox (compte-rendu)
-
+# LinkVortex HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/638" %}
 
 {% hint style="warning" %}
@@ -143,7 +161,7 @@ Avec ce mot de passe, nous tentons de nous connecter au panneau d'administration
 
 <figure><img src="../../../.gitbook/assets/image (2608).png" alt=""><figcaption></figcaption></figure>
 
-## Vulnérabilité GHost - LFI
+## Vulnerability GHost - LFI
 
 {% embed url="https://github.com/0xyassine/CVE-2023-40028" %}
 

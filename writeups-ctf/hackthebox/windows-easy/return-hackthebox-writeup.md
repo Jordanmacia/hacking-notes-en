@@ -1,11 +1,13 @@
 ---
+description: >-
+  Return HackTheBox Easy Windows machine writeup covering Network Printer Abuse, abusing Server Operators Group, and Service Configuration Manipulation, with practical commands, foothold analysis, and privilege escalation notes.
 icon: windows
 layout:
   width: default
   title:
     visible: true
   description:
-    visible: true
+    visible: false
   tableOfContents:
     visible: true
   outline:
@@ -19,9 +21,7 @@ layout:
   actions:
     visible: true
 ---
-
-# Return HackTheBox (compte-rendu)
-
+# Return HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/Return" %}
 
 {% hint style="warning" %}
@@ -122,7 +122,7 @@ Utilisation de `evil-winrm` pour obtenir une session shell avec `svc-printer` :
 
 <figure><img src="../../../.gitbook/assets/image (2450).png" alt="" width="563"><figcaption></figcaption></figure>
 
-## Élévation de privilèges (Integrity Levels):
+## Privilege Escalation (Integrity Levels):
 
 {% embed url="https://book.hacktricks.xyz/windows-hardening/windows-local-privilege-escalation/integrity-levels" %}
 
@@ -131,7 +131,7 @@ La commande `whoami /groups` indique que l’utilisateur appartient au groupe `M
 
 <figure><img src="../../../.gitbook/assets/image (2451).png" alt=""><figcaption></figcaption></figure>
 
-**Manipulation de Services pour l'Élévation de Privilèges**\
+**Manipulation de Services pour l'Privilege Escalation**\
 L'utilisateur peut potentiellement modifier un service et le redémarrer pour exécuter une commande avec des privilèges plus élevés.
 
 <figure><img src="../../../.gitbook/assets/image (1102).png" alt=""><figcaption></figcaption></figure>

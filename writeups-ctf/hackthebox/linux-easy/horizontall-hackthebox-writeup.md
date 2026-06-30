@@ -1,13 +1,31 @@
 ---
+description: >-
+  Horizontall HackTheBox Easy Linux machine writeup covering information leakage, Port Forwarding, Strapi CMS exploitation, and Laravel exploitation, with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# Horizontall HackTheBox (compte-rendu)
-
+# Horizontall HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/Horizontall" %}
 
 {% hint style="warning" %}
-S**kills:**
+**Skills:**
 
 * Information Leakage
 * Port Forwarding
@@ -178,7 +196,7 @@ stty rows 44 columns 184
 
 <figure><img src="../../../.gitbook/assets/image (687).png" alt="" width="563"><figcaption></figcaption></figure>
 
-## Élévation de Privilèges
+## Privilege Escalation
 
 Nous avons ensuite listé les ports ouverts sur la machine cible pour vérifier la présence du port 8000 :
 

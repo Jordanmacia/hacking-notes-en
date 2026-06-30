@@ -1,11 +1,13 @@
 ---
+description: >-
+  Sea HackTheBox Easy Linux machine writeup covering XSS, LFI, CVE exploitation, and privilege escalation, with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
 layout:
   width: default
   title:
     visible: true
   description:
-    visible: true
+    visible: false
   tableOfContents:
     visible: true
   outline:
@@ -19,9 +21,7 @@ layout:
   actions:
     visible: true
 ---
-
-# Sea HackTheBox (compte-rendu)
-
+# Sea HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/Sea" %}
 
 {% hint style="warning" %}
@@ -123,7 +123,7 @@ Nous filtrons les réponses en fonction de leur taille pour identifier celles qu
 
 <figure><img src="../../../.gitbook/assets/image (1396).png" alt=""><figcaption></figcaption></figure>
 
-## Vulnérabilité Wonder ([CSRF](../../../web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-cross-site-request-forgery-csrf/)): (XSS to RCE) <a href="#vulnerabilite-chamilo-gestionnaire-de-contenu" id="vulnerabilite-chamilo-gestionnaire-de-contenu"></a>
+## Vulnerability Wonder ([CSRF](../../../web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-cross-site-request-forgery-csrf/)): (XSS to RCE) <a href="#vulnerabilite-chamilo-gestionnaire-de-contenu" id="vulnerabilite-chamilo-gestionnaire-de-contenu"></a>
 
 **Recherche de répertoires :**\
 Nous utilisons Gobuster pour rechercher des répertoires sur le site :
@@ -257,7 +257,7 @@ stty rows 44 columns 184
 
 #### Cela permettra de travailler de manière beaucoup plus efficace et surtout plus confortable. <a href="#cela-permettra-de-travailler-de-maniere-beaucoup-plus-efficace-et-surtout-plus-confortable" id="cela-permettra-de-travailler-de-maniere-beaucoup-plus-efficace-et-surtout-plus-confortable"></a>
 
-## Élévation de privilèges:
+## Privilege Escalation:
 
 En tant qu'utilisateur _www-data_, nous allons filtrer le contenu en utilisant la commande `find` pour rechercher uniquement les fichiers contenant le mot "**password**" dans le répertoire du serveur web `/var/www/sea`.
 
@@ -326,7 +326,7 @@ Ce fichier ne peut être ouvert que par l'utilisateur `root`.
 
 <figure><img src="../../../.gitbook/assets/image (1384).png" alt=""><figcaption></figcaption></figure>
 
-### Vulnérabilité [(LFI - RCE) Log Poisoning](../../../web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-local-file-inclusion-to-remote-code-execution-lfi-to-rce/):
+### Vulnerability [(LFI - RCE) Log Poisoning](../../../web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-local-file-inclusion-to-remote-code-execution-lfi-to-rce/):
 
 Si nous essayons de lister un fichier comme `/etc/passwd`, par exemple :
 

@@ -1,9 +1,27 @@
 ---
+description: >-
+  TwoMillion HackTheBox Easy Linux machine writeup covering abusing the API to generate a valid invite code, abusing the API to elevate our privilege to administrator, Command injection via poorly designed API functionality, and information leakage, with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# TwoMillion HackTheBox (compte-rendu)
-
+# TwoMillion HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/TwoMillion" %}
 
 {% hint style="warning" %}

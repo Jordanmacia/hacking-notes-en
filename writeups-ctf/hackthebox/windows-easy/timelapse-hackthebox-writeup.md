@@ -1,11 +1,13 @@
 ---
-icon: key
+description: >-
+  Timelapse HackTheBox Easy Windows machine writeup covering SMB enumeration, Cracking ZIp Password Protected File (fcrackzip), Cracking and reading .PFX File (crackpkcs12), and Gaining SSL access with Evil-WinRM, with practical commands, foothold analysis, and privilege escalation notes.
+icon: windows
 layout:
   width: default
   title:
     visible: true
   description:
-    visible: true
+    visible: false
   tableOfContents:
     visible: true
   outline:
@@ -19,9 +21,7 @@ layout:
   actions:
     visible: true
 ---
-
-# TimeLapse HackTheBox (compte-rendu)
-
+# TimeLapse HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/452" %}
 
 {% hint style="warning" %}
@@ -175,7 +175,7 @@ Acquisition du premier flag "user.txt"
 
 <figure><img src="../../../.gitbook/assets/image (1636).png" alt=""><figcaption></figcaption></figure>
 
-## Élévation de privilèges:
+## Privilege Escalation:
 
 **Liste des utilisateurs et des privilèges du DC avec net users et whoami /priv**
 

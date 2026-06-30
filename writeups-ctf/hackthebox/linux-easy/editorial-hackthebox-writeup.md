@@ -1,11 +1,13 @@
 ---
+description: >-
+  Editorial HackTheBox Easy Linux machine writeup covering SSRF, Git Log, and Git Python, with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
 layout:
   width: default
   title:
     visible: true
   description:
-    visible: true
+    visible: false
   tableOfContents:
     visible: true
   outline:
@@ -19,9 +21,7 @@ layout:
   actions:
     visible: true
 ---
-
-# Editorial HackTheBox (compte-rendu)
-
+# Editorial HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/Editorial" %}
 
 {% hint style="warning" %}
@@ -78,7 +78,7 @@ Pour résoudre les noms de domaine en adresses IP via DNS, on insère dans le fi
 
 <figure><img src="../../../.gitbook/assets/{5A3E0C8C-D1A1-4B9E-87F0-BFC9F3511BE6}.png" alt=""><figcaption></figcaption></figure>
 
-## Vulnérabilité [SSRF](../../../web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-server-side-request-forgery-ssrf.md):
+## Vulnerability [SSRF](../../../web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-server-side-request-forgery-ssrf.md):
 
 Le bouton "Parcourir" nous permet de télécharger un fichier supposé être une image représentant la couverture d'un livre. Tandis que le champ de texte "URL de couverture liée à votre livre" permet de saisir une URL afin qu'elle soit consultée par le service et qu'une image puisse être téléchargée.
 
@@ -120,7 +120,7 @@ Nous tentons alors de nous connecter en `SSH` via le port 22, qui est bien ouver
 
 <figure><img src="../../../.gitbook/assets/image (2239).png" alt=""><figcaption></figcaption></figure>
 
-## Élévation de privilèges: <a href="#elevation-de-privileges" id="elevation-de-privileges"></a>
+## Privilege Escalation: <a href="#elevation-de-privileges" id="elevation-de-privileges"></a>
 
 #### Après avoir accédé au serveur Linux, il est recommandé d'exécuter les commandes suivantes dans le terminal pour optimiser l'efficacité et le confort de travail :
 

@@ -1,9 +1,27 @@
 ---
+description: >-
+  Nunchucks HackTheBox Easy Linux machine writeup covering NodeJS SSTI (Server Side Template Injection) and AppArmor Profile Bypass (privilege escalation), with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# Nunchucks HackTheBox (compte-rendu)
-
+# Nunchucks HackTheBox Writeup
 {% hint style="warning" %}
 **Skills:**
 
@@ -71,7 +89,7 @@ Nous trouvons le sous-domaine **store.nunchucks.htb**.
 
 <figure><img src="../../../.gitbook/assets/image (692).png" alt=""><figcaption></figcaption></figure>
 
-## Vulnérabilité SSTI (Node.js)
+## Vulnerability SSTI (Node.js)
 
 Nous remarquons une fonctionnalité permettant d'entrer un email pour s'abonner à une newsletter. La réponse du serveur affiche directement notre entrée, ce qui suggère une possible **Server-Side Template Injection (SSTI)**.
 
@@ -154,7 +172,7 @@ export SHELL=bash
 stty rows 44 columns 184
 ```
 
-## Élévation de privilègeS
+## Privilege EscalationS
 
 ### Exploitation des **Capabilities** sur Perl
 

@@ -1,9 +1,27 @@
 ---
+description: >-
+  Knife HackTheBox Easy Linux machine writeup covering PHP 8.1.0-dev - 'User-Agent' remote code execution [RCE] and abusing Sudoers Privilege (Knife Binary) [privilege escalation], with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# Knife HackTheBox (compte-rendu)
-
+# Knife HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/347" %}
 
 {% hint style="warning" %}
@@ -118,7 +136,7 @@ stty rows 44 columns 184
 
 <figure><img src="../../../.gitbook/assets/image (971).png" alt=""><figcaption></figcaption></figure>
 
-## Élévation de privilèges
+## Privilege Escalation
 
 **Analyse des permissions Sudo**
 

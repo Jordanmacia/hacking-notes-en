@@ -1,11 +1,13 @@
 ---
+description: >-
+  Hospital HackTheBox Medium Windows machine writeup covering Web enumeration, abusing file_uploads p0wny-shell, Cracking Protected Hash Password, and File command injection type .eps, with practical commands, foothold analysis, and privilege escalation notes.
 icon: windows
 layout:
   width: default
   title:
     visible: true
   description:
-    visible: true
+    visible: false
   tableOfContents:
     visible: true
   outline:
@@ -19,9 +21,7 @@ layout:
   actions:
     visible: true
 ---
-
-# Hospital HackTheBox (compte-rendu)
-
+# Hospital HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/Hospital" %}
 
 {% hint style="warning" %}
@@ -87,7 +87,7 @@ Création d'un utilisateur pour établir un accès potentiel à la machine cible
 
 <figure><img src="../../../.gitbook/assets/image (1724).png" alt=""><figcaption></figcaption></figure>
 
-## Vulnérabilité File Upload:
+## Vulnerability File Upload:
 
 <figure><img src="../../../.gitbook/assets/image (1731).png" alt=""><figcaption></figcaption></figure>
 
@@ -195,7 +195,7 @@ john -w:/usr/share/wordlists/rockyou.txt hash.txt
 
 <figure><img src="../../../.gitbook/assets/image (1708).png" alt=""><figcaption></figcaption></figure>
 
-## Vulnérabilité : Injection de fichiers .eps
+## Vulnerability : Injection de fichiers .eps
 
 #### Tester les informations d'identification sur le site accessible via le port 443.
 
@@ -255,9 +255,9 @@ Découverte et récupération de la première flag user.txt.
 
 <figure><img src="../../../.gitbook/assets/image (1665).png" alt=""><figcaption></figcaption></figure>
 
-## Élévation de privilèges Active Directory :
+## Privilege Escalation Active Directory :
 
-#### Élévation de privilèges en se dirigeant vers le serveur web XAMPP.
+#### Privilege Escalation en se dirigeant vers le serveur web XAMPP.
 
 <figure><img src="../../../.gitbook/assets/image (1666).png" alt=""><figcaption></figcaption></figure>
 

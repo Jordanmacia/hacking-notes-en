@@ -1,13 +1,31 @@
 ---
+description: >-
+  Blocky HackTheBox Easy Linux machine writeup covering WordPress enumeration, information leakage, Analyzing a jar file - JD-Gui + SSH Access, and abusing Sudoers Privilege [privilege escalation], with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# Blocky HackTheBox (compte-rendu)
-
+# Blocky HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/48" %}
 
 {% hint style="warning" %}
-S**kills:**
+**Skills:**
 
 * WordPress Enumeration
 * Information Leakage
@@ -109,7 +127,7 @@ Nous utilisons le mot de passe **`8YsqfCTnvxAUeduzjNSXe22`** pour l'utilisateur 
 
 <figure><img src="../../../.gitbook/assets/image (962).png" alt=""><figcaption></figcaption></figure>
 
-## Élévation de privilèges
+## Privilege Escalation
 
 Nous remarquons que l'utilisateur appartient au groupe **sudo**, ce qui nous permet d'utiliser **sudo** pour élever nos privilèges
 

