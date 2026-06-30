@@ -32,19 +32,19 @@ layout:
 * Exploiting CVE-2025-32462
 {% endhint %}
 
-#### **Creation of the workspace:**
+#### **Workspace Setup:**
 
-We will establish our workspace by creating three folders to store important content, exploits and reconnaissance results using Nmap.
+Set up the workspace by creating three folders to store important content, exploits, and Nmap reconnaissance results.
 
 <figure><img src="../../../.gitbook/assets/image (52).png" alt="" width="563"><figcaption></figcaption></figure>
 
 #### **VPN Connectivity Check**
 
-Checking the VPN connection to ensure stable communication with the target machine.
+Check VPN connectivity to ensure stable communication with the target machine.
 
 <figure><img src="../../../.gitbook/assets/image (53).png" alt="" width="563"><figcaption></figcaption></figure>
 
-#### **Searching for open ports with Nmap:**
+#### **Open Port Discovery with Nmap:**
 
 The first step is to identify the exposed services. We perform a quick scan of TCP and UDP ports.
 
@@ -62,7 +62,7 @@ nmap -sU --top-ports 100 --open -vvv -n 10.129.238.52 -oG allPortsUDP
 
 <figure><img src="../../../.gitbook/assets/image (54).png" alt=""><figcaption></figcaption></figure>
 
-#### Scan des versions et services
+#### Service and Version Scan
 
 After identifying the ports, we dig deeper into specific services:
 

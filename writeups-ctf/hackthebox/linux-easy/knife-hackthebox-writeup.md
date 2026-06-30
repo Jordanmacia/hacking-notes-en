@@ -31,23 +31,23 @@ Skills:
 * Abusing Sudoers Privilege (Knife Binary) \[Privilege Escalation]
 {% endhint %}
 
-## Reconnaissance
+## Recognition
 
-**Creation of the workspace:**
+**Workspace Setup:**
 
-We will establish our workspace by creating three folders to store important content, exploits and reconnaissance results using Nmap.
+Set up the workspace by creating three folders to store important content, exploits, and Nmap reconnaissance results.
 
 <figure><img src="../../../.gitbook/assets/{EE253AC9-7772-41F8-9BF0-FEEA0B28310E}.png" alt="" width="563"><figcaption></figcaption></figure>
 
 **VPN Connectivity Check**
 
-Checking the VPN connection to ensure stable communication with the target machine.
+Check VPN connectivity to ensure stable communication with the target machine.
 
 <figure><img src="../../../.gitbook/assets/image (965).png" alt="" width="563"><figcaption></figcaption></figure>
 
-**Searching for open ports with Nmap:**
+**Open Port Discovery with Nmap:**
 
-Exploring open ports and exporting to the "allPorts" file in the Nmap directory:
+Enumerate open ports and export the results to the "allPorts" file in the Nmap directory:
 
 ```bash
 nmap -p- --open -sS -n -Pn --min-rate 5000 10.10.10.242 -oG allPorts
@@ -55,15 +55,15 @@ nmap -p- --open -sS -n -Pn --min-rate 5000 10.10.10.242 -oG allPorts
 
 <figure><img src="../../../.gitbook/assets/{6265CB65-8828-40B2-8808-99EB369C51DA}.png" alt=""><figcaption></figcaption></figure>
 
-**Scanning open ports with extractPorts:**
+**Open Port Analysis with extractPorts:**
 
-Using the extractPorts function to synthetically display open ports and copy them to the clipboard (22.80)
+Use the extractPorts function to display open ports in a concise format and copy them to the clipboard (22.80)
 
 <figure><img src="../../../.gitbook/assets/{6B2860F0-3B0F-47EE-BA9E-A790D67446EE}.png" alt="" width="563"><figcaption></figcaption></figure>
 
-**Port version scan with Nmap:**
+**Port Version Scan with Nmap:**
 
-Using Nmap to scan the port version and extract the information into the "targeted" file:
+Use Nmap to scan service versions and save the output in the "targeted" file:
 
 ```bash
 nmap -sCV 10.10.10.242 -oN targeted
@@ -79,7 +79,7 @@ With the **WhatWeb** tool, we identify a vulnerable version of PHP:
 
 ```bash
 whatweb http://10.10.10.242
-# Résultat : PHP 8.1.0-dev
+# Result: PHP 8.1.0-dev
 ```
 
 <div data-full-width="true"><figure><img src="../../../.gitbook/assets/image (967).png" alt=""><figcaption></figcaption></figure></div>

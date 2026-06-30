@@ -39,21 +39,21 @@ layout:
 
 ## Reconnaissance:
 
-**Creation of the workspace:**
+**Workspace Setup:**
 
-We will establish our workspace by creating three folders to store important content, exploits and reconnaissance results using Nmap.
+Set up the workspace by creating three folders to store important content, exploits, and Nmap reconnaissance results.
 
 <figure><img src="../../../.gitbook/assets/image (2802).png" alt="" width="563"><figcaption></figcaption></figure>
 
 **VPN Connectivity Check**
 
-Checking the VPN connection to ensure stable communication with the target machine.
+Check VPN connectivity to ensure stable communication with the target machine.
 
 <figure><img src="../../../.gitbook/assets/image (2803).png" alt="" width="563"><figcaption></figcaption></figure>
 
-**Searching for open ports with Nmap:**
+**Open Port Discovery with Nmap:**
 
-Exploring open ports and exporting to the "allPorts" file in the Nmap directory:
+Enumerate open ports and export the results to the "allPorts" file in the Nmap directory:
 
 ```bash
 nmap -p- --open -sS -n -Pn --min-rate 5000 -vvv 10.10.11.49 -oN allPorts
@@ -63,7 +63,7 @@ nmap -p- --open -sS -n -Pn --min-rate 5000 -vvv 10.10.11.49 -oN allPorts
 
 Port version scan with Nmap: (22,443,8000)
 
-Using Nmap to scan the port version and extract the information into the "targeted" file:
+Use Nmap to scan service versions and save the output in the "targeted" file:
 
 ```bash
 nmap -sCV -p22,443,8000 10.10.11.49 -oN targeted
@@ -92,7 +92,7 @@ We add this hostname in our `/etc/hosts` file for easier access.
 
 <figure><img src="../../../.gitbook/assets/image (2808).png" alt="" width="563"><figcaption></figcaption></figure>
 
-The **disable\_tls.path** file contains a patch to disable TLS on the WebSocket management port (40056) in Havoc. This patch replaces "wss://" with "ws://" and removes the SSL configuration for both client and server. The author justifies this change by specifying that this port only accepts local connections via SSH forwarding, thus reducing security risks. This patch also seems to be an irony on user **sergej**'s lack of work.
+The **disable\ tls.path** file contains a patch to disable TLS on the WebSocket management port (40056) in Havoc. This patch replace "wss://" with "ws://" and removes the SSL configuration for both client and server. The author justifies this change by specifying that this port only accepts local connections via SSH forwarding, these reducing security risks. This patch also seems to be an irony on user **sergej**'s quick of work.
 
 <figure><img src="../../../.gitbook/assets/image (2809).png" alt=""><figcaption></figcaption></figure>
 

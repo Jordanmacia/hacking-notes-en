@@ -34,21 +34,21 @@ layout:
 * Privilege Escalation via Kernel Exploitation (CVE-2023-0386) - OverlayFS Vulnerability
 {% endhint %}
 
-**Creation of the workspace:**
+**Workspace Setup:**
 
-We will establish our workspace by creating three folders to store important content, exploits and reconnaissance results using Nmap.
+Set up the workspace by creating three folders to store important content, exploits, and Nmap reconnaissance results.
 
 <figure><img src="../../../.gitbook/assets/image (3013).png" alt="" width="563"><figcaption></figcaption></figure>
 
 **VPN Connectivity Check**
 
-Checking the VPN connection to ensure stable communication with the target machine.
+Check VPN connectivity to ensure stable communication with the target machine.
 
 <figure><img src="../../../.gitbook/assets/image (3014).png" alt="" width="563"><figcaption></figcaption></figure>
 
-**Searching for open ports with Nmap:**
+**Open Port Discovery with Nmap:**
 
-Exploring open ports and exporting to the "allPorts" file in the Nmap directory:
+Enumerate open ports and export the results to the "allPorts" file in the Nmap directory:
 
 ```bash
 nmap -p- --open -sS -n -Pn --min-rate 5000 10.10.11.221 -oG allPorts
@@ -56,9 +56,9 @@ nmap -p- --open -sS -n -Pn --min-rate 5000 10.10.11.221 -oG allPorts
 
 <figure><img src="../../../.gitbook/assets/image (3015).png" alt=""><figcaption></figcaption></figure>
 
-**Port version scan with Nmap:**
+**Port Version Scan with Nmap:**
 
-Using Nmap to scan the port version and extract the information into the "targeted" file:
+Use Nmap to scan service versions and save the output in the "targeted" file:
 
 ```bash
 nmap -sCV -p22,80 2million.htb-oN targeted
@@ -295,7 +295,7 @@ This bad practice allows us to obtain an **SSH connection**:
 
 <figure><img src="../../../.gitbook/assets/image (470).png" alt=""><figcaption></figcaption></figure>
 
-À la connexion, un message nous informe de la présence d’un **nouveau mail**. By reading it, we obtain crucial information:
+When connecting, a message informs us of the presence of a **new email**. By reading it, we obtain crucial information:
 
 > Hey admin,
 >

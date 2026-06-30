@@ -33,21 +33,21 @@ layout:
 * Abusing Sudoers Privilege \[Privilege Escalation]
 {% endhint %}
 
-## Reconnaissance
+## Recognition
 
-**Creation of the workspace:**
+**Workspace Setup:**
 
-We will establish our workspace by creating three folders to store important content, exploits and reconnaissance results using Nmap.
+Set up the workspace by creating three folders to store important content, exploits, and Nmap reconnaissance results.
 
 <figure><img src="../../../.gitbook/assets/image (952).png" alt=""><figcaption></figcaption></figure>
 
 **VPN Connectivity Check**
 
-Checking the VPN connection to ensure stable communication with the target machine.
+Check VPN connectivity to ensure stable communication with the target machine.
 
 <figure><img src="../../../.gitbook/assets/image (953).png" alt=""><figcaption></figcaption></figure>
 
-**Searching for open ports with Nmap:** Exploring open ports and exporting to the "allPorts" file in the Nmap directory:
+**Open Port Discovery with Nmap:** Enumerate open ports and export the results to the "allPorts" file in the Nmap directory:
 
 ```bash
 nmap -p- --open -sS -n -Pn --min-rate 5000 10.10.10.37 -oG allPorts

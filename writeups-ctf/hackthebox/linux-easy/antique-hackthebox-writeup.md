@@ -35,7 +35,7 @@ Skills:
 
 ## Reconnaissance:
 
-**Creation of the workspace:**
+**Workspace Setup:**
 
 We will establish our workspace by creating three folders to store important content, exploits and reconnaissance results using Nmap
 
@@ -43,13 +43,13 @@ We will establish our workspace by creating three folders to store important con
 
 **VPN Connectivity Check**
 
-Checking the VPN connection to ensure stable communication with the target machine.
+Check VPN connectivity to ensure stable communication with the target machine.
 
 <figure><img src="../../../.gitbook/assets/image (2498).png" alt="" width="563"><figcaption></figcaption></figure>
 
 ### Scan TCP:
 
-Exploring open ports and exporting to the "allPorts" file in the Nmap directory:
+Enumerate open ports and export the results to the "allPorts" file in the Nmap directory:
 
 ```bash
 nmap -p- --open -sS -n -Pn -vvv -min-rate 5000 10.10.11.107 -oG allPorts
@@ -57,15 +57,15 @@ nmap -p- --open -sS -n -Pn -vvv -min-rate 5000 10.10.11.107 -oG allPorts
 
 <figure><img src="../../../.gitbook/assets/{DEF431B0-F0DE-4462-AC3C-38F8E3C217B6}.png" alt="" width="563"><figcaption></figcaption></figure>
 
-**Scanning open ports with extractPorts:**
+**Open Port Analysis with extractPorts:**
 
-Using the extractPorts function to synthetically display open ports and copy them to the clipboard (23.7777)
+Use the extractPorts function to display open ports in a concise format and copy them to the clipboard (23.7777)
 
 <figure><img src="../../../.gitbook/assets/image (2499).png" alt="" width="563"><figcaption></figcaption></figure>
 
-**Port version scan with Nmap:**
+**Port Version Scan with Nmap:**
 
-Using Nmap to scan the port version and extract the information into the "targeted" file:
+Use Nmap to scan service versions and save the output in the "targeted" file:
 
 ```bash
 nmap -sCV -p23,7777 10.10.11.107 -oN targeted
@@ -75,7 +75,7 @@ nmap -sCV -p23,7777 10.10.11.107 -oN targeted
 
 ### Scan UDP:
 
-**Searching for open ports with Nmap:**
+**Open Port Discovery with Nmap:**
 
 We also perform a scan on UDP ports with **Nmap**:
 

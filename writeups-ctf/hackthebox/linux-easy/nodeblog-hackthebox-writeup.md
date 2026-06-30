@@ -33,17 +33,17 @@ layout:
 * Mongo Database Enumeration
 {% endhint %}
 
-## Reconnaissance
+## Recognition
 
 **VPN Connectivity Check**
 
-Checking the VPN connection to ensure stable communication with the target machine.
+Check VPN connectivity to ensure stable communication with the target machine.
 
 <figure><img src="../../../.gitbook/assets/image (2881).png" alt=""><figcaption></figcaption></figure>
 
-**Searching for open ports with Nmap:**
+**Open Port Discovery with Nmap:**
 
-Exploring open ports and exporting to the "allPorts" file in the Nmap directory:
+Enumerate open ports and export the results to the "allPorts" file in the Nmap directory:
 
 ```bash
 nmap -p- --open -sS -n -Pn --min-rate 5000 -vvv 10.10.11.139
@@ -53,7 +53,7 @@ nmap -p- --open -sS -n -Pn --min-rate 5000 -vvv 10.10.11.139
 
 Port version scan with Nmap 22.5000
 
-Using Nmap to scan the port version and extract the information into the "targeted" file:
+Use Nmap to scan service versions and save the output in the "targeted" file:
 
 ```bash
 nmap -sCV -p22,5000 10.10.11.139 -oN targeted

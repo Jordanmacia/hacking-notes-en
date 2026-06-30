@@ -36,21 +36,21 @@ layout:
 
 ## Reconnaissance: <a href="#reconnaissance" id="reconnaissance"></a>
 
-**Creation of the workspace:**
+**Workspace Setup:**
 
-We will establish our workspace by creating three folders to store important content, exploits and reconnaissance results using Nmap.
+Set up the workspace by creating three folders to store important content, exploits, and Nmap reconnaissance results.
 
 <figure><img src="../../../.gitbook/assets/image (1359).png" alt=""><figcaption></figcaption></figure>
 
 **VPN Connectivity Check**
 
-Checking the VPN connection to ensure stable communication with the target machine.
+Check VPN connectivity to ensure stable communication with the target machine.
 
 <figure><img src="../../../.gitbook/assets/image (1360).png" alt="" width="563"><figcaption></figcaption></figure>
 
-**Searching for open ports with Nmap:**
+**Open Port Discovery with Nmap:**
 
-Exploring open ports and exporting to the "allPorts" file in the Nmap directory:
+Enumerate open ports and export the results to the "allPorts" file in the Nmap directory:
 
 ```bash
 nmap -p- --open -sS --min-rate 5000 -vvv -n -Pn 10.10.11.32 -oG allPorts
@@ -58,15 +58,15 @@ nmap -p- --open -sS --min-rate 5000 -vvv -n -Pn 10.10.11.32 -oG allPorts
 
 <figure><img src="../../../.gitbook/assets/image (1361).png" alt=""><figcaption></figcaption></figure>
 
-**Scanning open ports with extractPorts:**
+**Open Port Analysis with extractPorts:**
 
-Using the extractPorts function to synthetically display open ports and copy them to the clipboard (21,22,80)
+Use the extractPorts function to display open ports in a concise format and copy them to the clipboard (21,22,80)
 
 <figure><img src="../../../.gitbook/assets/image (1362).png" alt="" width="563"><figcaption></figcaption></figure>
 
 Port version scan with Nmap:
 
-Using Nmap to scan the port version and extract the information into the "targeted" file:
+Use Nmap to scan service versions and save the output in the "targeted" file:
 
 ```bash
 nmap -sCV -p80,22,21 10.10.11.32 -oN targeted
@@ -98,7 +98,7 @@ On trouve un mail potentiel "`sales@sightless.htb`"
 
 **Vulnerable version:**
 
-The instance at [__KEEP_0__](__KEEP_1__) uses version 6.10.0, which has a known vulnerability.
+The instance at `http://admin.sightless.htb` uses SQLPad 6.10.0, which has a known vulnerability.
 
 <figure><img src="../../../.gitbook/assets/image (1371).png" alt=""><figcaption></figcaption></figure>
 
@@ -127,7 +127,7 @@ Accessing the system root, we find two users: `michael` and `node`, as well as a
 
 <figure><img src="../../../.gitbook/assets/image (1373).png" alt=""><figcaption></figcaption></figure>
 
-### **System Enumeration (**[**LINpeas**](__KEEP_0__)**):** <a href="#enumeration-du-systeme-linpeas" id="enumeration-du-systeme-linpeas"></a>
+### **System Enumeration (**[**LinPEAS**](https://github.com/carlospolop/PEASS-ng/tree/master/linPEAS)**):** <a href="#enumeration-du-systeme-linpeas" id="enumeration-du-systeme-linpeas"></a>
 
 <figure><img src="../../../.gitbook/assets/image (1375).png" alt=""><figcaption></figcaption></figure>
 
@@ -201,7 +201,7 @@ In this way, we externally exposed the service that was running internally on po
 Froxlor is a web hosting management control panel that allows users to easily manage their servers and hosting services. It provides a user-friendly interface for configuring and administering server resources, such as domains, databases, FTP accounts, and email services.
 {% endhint %}
 
-**Creation new PHP version :**
+**Create a New PHP Version :**
 
 After logging in, go to the “PHP” section, then “PHP-FPM Versions” and create a new version. In the PHP-FPM restart command field, enter the following command: `cp /root/root.txt /tmp/root.txt`
 

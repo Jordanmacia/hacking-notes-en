@@ -34,17 +34,17 @@ layout:
 * Abusing Sudo Privileges via Script (Double Symbolic Link)
 {% endhint %}
 
-## Reconnaissance
+## Recognition
 
-**Creation of the workspace:**
+**Workspace Setup:**
 
-We will establish our workspace by creating three folders to store important content, exploits and reconnaissance results using Nmap.
+Set up the workspace by creating three folders to store important content, exploits, and Nmap reconnaissance results.
 
 <figure><img src="../../../.gitbook/assets/image (2594).png" alt=""><figcaption></figcaption></figure>
 
 **VPN Connectivity Check**
 
-Checking the VPN connection to ensure stable communication with the target machine.
+Check VPN connectivity to ensure stable communication with the target machine.
 
 <figure><img src="../../../.gitbook/assets/image (2595).png" alt=""><figcaption></figcaption></figure>
 
@@ -54,9 +54,9 @@ We add the target's IP address to our `/etc/hosts` file to facilitate local DNS 
 
 <figure><img src="../../../.gitbook/assets/image (2596).png" alt=""><figcaption></figcaption></figure>
 
-**Searching for open ports with Nmap:**
+**Open Port Discovery with Nmap:**
 
-Exploring open ports and exporting to the "allPorts" file in the Nmap directory:
+Enumerate open ports and export the results to the "allPorts" file in the Nmap directory:
 
 ```bash
 nmap -p- --open -sS -n -Pn -vvv --min-rate 5000 linkvortex.htb -oG allPorts
@@ -64,9 +64,9 @@ nmap -p- --open -sS -n -Pn -vvv --min-rate 5000 linkvortex.htb -oG allPorts
 
 <figure><img src="../../../.gitbook/assets/image (2597).png" alt=""><figcaption></figcaption></figure>
 
-**Scanning open ports with extractPorts:**
+**Open Port Analysis with extractPorts:**
 
-Using the extractPorts function to synthetically display open ports and copy them to the clipboard (22.80)
+Use the extractPorts function to display open ports in a concise format and copy them to the clipboard (22.80)
 
 <figure><img src="../../../.gitbook/assets/image (2598).png" alt=""><figcaption></figcaption></figure>
 
@@ -74,9 +74,9 @@ Using the extractPorts function to synthetically display open ports and copy the
 
 <figure><img src="../../../.gitbook/assets/{E29B337D-5425-4FF6-BD1D-313C611421AD}.png" alt=""><figcaption></figcaption></figure>
 
-**Port version scan with Nmap:**
+**Port Version Scan with Nmap:**
 
-Using Nmap to scan the port version and extract the information into the "targeted" file:
+Use Nmap to scan service versions and save the output in the "targeted" file:
 
 ```bash
 nmap -sCV -p22,80 linkvortex.htb -oN targeted

@@ -34,23 +34,23 @@ layout:
 * Abusing misconfigured permissions \[Privilege Escalation]
 {% endhint %}
 
-## Reconnaissance
+## Recognition
 
-**Creation of the workspace:**
+**Workspace Setup:**
 
-We will establish our workspace by creating three folders to store important content, exploits and reconnaissance results using Nmap.
+Set up the workspace by creating three folders to store important content, exploits, and Nmap reconnaissance results.
 
 <figure><img src="../../../.gitbook/assets/image (733).png" alt="" width="563"><figcaption></figcaption></figure>
 
 **VPN Connectivity Check**
 
-Checking the VPN connection to ensure stable communication with the target machine.
+Check VPN connectivity to ensure stable communication with the target machine.
 
 <figure><img src="../../../.gitbook/assets/{367CF993-72FC-4986-8BB6-3B2937652F18}.png" alt="" width="563"><figcaption></figcaption></figure>
 
-**Searching for open ports with Nmap:**
+**Open Port Discovery with Nmap:**
 
-Exploring open ports and exporting to the "allPorts" file in the Nmap directory:
+Enumerate open ports and export the results to the "allPorts" file in the Nmap directory:
 
 ```bash
 nmap -p- --open -sS -n -Pn --min-rate 5000 -vvv 10.10.10.46 -oG allPorts
@@ -60,7 +60,7 @@ nmap -p- --open -sS -n -Pn --min-rate 5000 -vvv 10.10.10.46 -oG allPorts
 
 **Port version scan with Nmap (22.80):**
 
-Using Nmap to scan the port version and extract the information into the "targeted" file:
+Use Nmap to scan service versions and save the output in the "targeted" file:
 
 ```bash
 nmap -sCV -p22,80 10.10.10.46 -oN targeted
@@ -78,7 +78,7 @@ We add the following entry to _/etc/hosts_:
 
 <figure><img src="../../../.gitbook/assets/image (735).png" alt="" width="563"><figcaption></figcaption></figure>
 
-## **Exploration du site WordPress**
+## **Exploration of the WordPress site**
 
 <figure><img src="../../../.gitbook/assets/{736E53A1-C4FE-4F12-B449-75353059F74A}.png" alt=""><figcaption></figcaption></figure>
 
@@ -138,7 +138,7 @@ No interesting results.
 
 <figure><img src="../../../.gitbook/assets/{A38C8B07-0498-402A-83EB-16FDC60D6437}.png" alt=""><figcaption></figcaption></figure>
 
-### **Personalized Dictionary Creation - CEWL** <a href="#dictionnaire-personnalise" id="dictionnaire-personnalise"></a>
+### **Personalized Dictionary Creation - CEWL** <a href="#custom-dictionary" id="custom-dictionary"></a>
 
 We generate a dictionary based on the website:
 

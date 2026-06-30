@@ -33,23 +33,23 @@ layout:
 * Tar Archive Extraction from Root Directory
 {% endhint %}
 
-## Reconnaissance
+## Recognition
 
-**Creation of the workspace:**
+**Workspace Setup:**
 
-We will establish our workspace by creating three folders to store important content, exploits and reconnaissance results using Nmap.
+Set up the workspace by creating three folders to store important content, exploits, and Nmap reconnaissance results.
 
 <figure><img src="../../../.gitbook/assets/image (3002).png" alt="" width="563"><figcaption></figcaption></figure>
 
 **VPN Connectivity Check**
 
-Checking the VPN connection to ensure stable communication with the target machine.
+Check VPN connectivity to ensure stable communication with the target machine.
 
 <figure><img src="../../../.gitbook/assets/image (3003).png" alt="" width="563"><figcaption></figcaption></figure>
 
-**Searching for open ports with Nmap:**
+**Open Port Discovery with Nmap:**
 
-Exploring open ports and exporting to the "allPorts" file in the Nmap directory:
+Enumerate open ports and export the results to the "allPorts" file in the Nmap directory:
 
 ```bash
 nmap -p- --open -sS -n -Pn -vvv --min-rate 5000 10.10.11.62 -oG allPorts
@@ -57,9 +57,9 @@ nmap -p- --open -sS -n -Pn -vvv --min-rate 5000 10.10.11.62 -oG allPorts
 
 <figure><img src="../../../.gitbook/assets/image (3004).png" alt=""><figcaption></figcaption></figure>
 
-**Scanning open ports with extractPorts:**
+**Open Port Analysis with extractPorts:**
 
-Using the extractPorts function to synthetically display open ports and copy them to the clipboard (22.5000)
+Use the extractPorts function to display open ports in a concise format and copy them to the clipboard (22.5000)
 
 ```bash
 nmap -sCV -p22,5000 10.10.11.62 -oN targeted
@@ -115,7 +115,7 @@ nc -nvlp 443
 
 #### Script de reverse shell :
 
-Creation of a `index.html` file containing:
+Create an `index.html` file containing:
 
 {% code overflow="wrap" %}
 ```bash
@@ -173,7 +173,7 @@ sqlite3 database.db
 
 <figure><img src="../../../.gitbook/assets/image (534).png" alt=""><figcaption></figcaption></figure>
 
-Crack passwords with [CrackStation](__KEEP_0__), then connect:
+Crack the passwords with [CrackStation](https://crackstation.net/), then connect:
 
 {% embed url="https://crackstation.net/" %}
 

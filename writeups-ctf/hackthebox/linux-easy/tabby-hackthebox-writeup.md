@@ -33,23 +33,23 @@ layout:
 * LXD Exploitation (Privilege Escalation)
 {% endhint %}
 
-## Reconnaissance
+## Recognition
 
-**Creation of the workspace:**
+**Workspace Setup:**
 
-We will establish our workspace by creating three folders to store important content, exploits and reconnaissance results using Nmap.
+Set up the workspace by creating three folders to store important content, exploits, and Nmap reconnaissance results.
 
 <figure><img src="../../../.gitbook/assets/image (2370).png" alt="" width="563"><figcaption></figcaption></figure>
 
 **VPN Connectivity Check**
 
-Checking the VPN connection to ensure stable communication with the target machine.
+Check VPN connectivity to ensure stable communication with the target machine.
 
 <figure><img src="../../../.gitbook/assets/image (2371).png" alt="" width="563"><figcaption></figcaption></figure>
 
-**Searching for open ports with Nmap:**
+**Open Port Discovery with Nmap:**
 
-Exploring open ports and exporting to the "allPorts" file in the Nmap directory:
+Enumerate open ports and export the results to the "allPorts" file in the Nmap directory:
 
 ```bash
 nmap -p- --open -sS --min-rate 5000 -vvv -n -Pn 10.10.10.194 -oG allPorts
@@ -57,15 +57,15 @@ nmap -p- --open -sS --min-rate 5000 -vvv -n -Pn 10.10.10.194 -oG allPorts
 
 <figure><img src="../../../.gitbook/assets/image (2372).png" alt="" width="563"><figcaption></figcaption></figure>
 
-**Scanning open ports with extractPorts:**
+**Open Port Analysis with extractPorts:**
 
-Using the extractPorts function to synthetically display open ports and copy them to the clipboard.
+Use the extractPorts function to display open ports in a concise format and copy them to the clipboard.
 
 <figure><img src="../../../.gitbook/assets/{BFA1CD5D-7748-4641-9C03-DFAD8AB69D96}.png" alt="" width="563"><figcaption></figcaption></figure>
 
-**Port version scan with Nmap:**
+**Port Version Scan with Nmap:**
 
-Using Nmap to scan the port version and extract the information into the "targeted" file:
+Use Nmap to scan service versions and save the output in the "targeted" file:
 
 ```bash
 nmap -sCV -p22,80,8080 10.10.10.194 -oN targeted
@@ -135,7 +135,7 @@ awk 'NR>1 {
     # Toma el campo local_address
     split($2, addr_port, ":");
     
-    # Convierte la dirección a formato IP
+    # Convert the address to IP format
     hex_addr = addr_port[1];
     ip = sprintf("%d.%d.%d.%d", 
                  strtonum("0x" substr(hex_addr, 7, 2)), 
@@ -155,7 +155,7 @@ awk 'NR>1 {
 
 <figure><img src="../../../.gitbook/assets/image (2379).png" alt="" width="563"><figcaption></figcaption></figure>
 
-### **Exploitation du Virtual Host Manager de Tomcat (Port 8080)**
+### **Tomcat Virtual Host Manager Exploitation (Port 8080)**
 
 **Accessing Tomcat** via port 8080 and looking for authentication information. By default, these are stored in `/etc/tomcat9/tomcat-users.xml` or `usr/share/tomcat9/etc/tomcat-users.xml`
 
@@ -179,7 +179,7 @@ awk 'NR>1 {
 
 <figure><img src="../../../.gitbook/assets/{41962656-3540-4B34-80B9-647AA6E89572}.png" alt=""><figcaption></figcaption></figure>
 
-### **Exploitation du Text-Based Manager de Tomcat**
+### **Tomcat Text-Based Manager Exploitation**
 
 **List command line applications**:
 

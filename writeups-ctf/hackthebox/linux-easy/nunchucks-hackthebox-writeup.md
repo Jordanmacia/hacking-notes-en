@@ -29,21 +29,21 @@ layout:
 * AppArmor Profile Bypass (Privilege Escalation)
 {% endhint %}
 
-## Reconnaissance
+## Recognition
 
-**Creation of the workspace:**
+**Workspace Setup:**
 
-We will establish our workspace by creating three folders to store important content, exploits and reconnaissance results using Nmap.
+Set up the workspace by creating three folders to store important content, exploits, and Nmap reconnaissance results.
 
 <figure><img src="../../../.gitbook/assets/image (714).png" alt="" width="563"><figcaption></figcaption></figure>
 
 **VPN Connectivity Check**
 
-Checking the VPN connection to ensure stable communication with the target machine.
+Check VPN connectivity to ensure stable communication with the target machine.
 
 <figure><img src="../../../.gitbook/assets/image (715).png" alt="" width="563"><figcaption></figcaption></figure>
 
-**Searching for open ports with Nmap:** Exploring open ports and exporting to the "allPorts" file in the Nmap directory:
+**Open Port Discovery with Nmap:** Enumerate open ports and export the results to the "allPorts" file in the Nmap directory:
 
 ```bash
 nmap -p- --open -sS -n -Pn -vvv --min-rate 5000 10.10.11.122 -oG allPorts
@@ -210,7 +210,7 @@ Un binaire `/usr/bin/perl` est restreint par **AppArmor**
 
 <figure><img src="../../../.gitbook/assets/image (708).png" alt=""><figcaption></figcaption></figure>
 
-We exploit a known [bug ](__KEEP_0__)of AppArmor to bypass the restriction by creating a script:
+Exploit a known [AppArmor bug](https://bugs.launchpad.net/apparmor/+bug/1911431) to bypass the restriction by creating a script:
 
 ```basic
 #!/usr/bin/perl

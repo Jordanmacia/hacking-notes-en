@@ -34,14 +34,14 @@ layout:
 
 ## Reconaisssance
 
-**Creation of the workspace:**
+**Workspace Setup:**
 
-We will establish our workspace by creating three folders to store important content, exploits and reconnaissance results using Nmap.
+Set up the workspace by creating three folders to store important content, exploits, and Nmap reconnaissance results.
 
 <figure><img src="../../../.gitbook/assets/image (2858).png" alt="" width="563"><figcaption></figcaption></figure>
 
 **VPN Connectivity Check**\
-Checking the VPN connection to ensure stable communication with the target machine.
+Check VPN connectivity to ensure stable communication with the target machine.
 
 <figure><img src="../../../.gitbook/assets/image (2859).png" alt="" width="563"><figcaption></figcaption></figure>
 
@@ -160,7 +160,7 @@ This reveals unreadable characters. An online search leads us to a likely passwo
 
 <figure><img src="../../../.gitbook/assets/image (725).png" alt="" width="563"><figcaption></figcaption></figure>
 
-**Résultat**: red porridge with cream
+**Result**: red porridge with cream
 
 <figure><img src="../../../.gitbook/assets/image (726).png" alt="" width="563"><figcaption></figcaption></figure>
 

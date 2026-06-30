@@ -36,21 +36,21 @@ layout:
 
 ## Reconnaissance: <a href="#reconnaissance" id="reconnaissance"></a>
 
-**Creation of the workspace:**
+**Workspace Setup:**
 
-We will establish our workspace by creating three folders to store important content, exploits and reconnaissance results using Nmap.
+Set up the workspace by creating three folders to store important content, exploits, and Nmap reconnaissance results.
 
 <figure><img src="../../../.gitbook/assets/image (1401).png" alt="" width="563"><figcaption></figcaption></figure>
 
 **VPN Connectivity Check**
 
-Checking the VPN connection to ensure stable communication with the target machine.
+Check VPN connectivity to ensure stable communication with the target machine.
 
 <figure><img src="../../../.gitbook/assets/image (1402).png" alt="" width="563"><figcaption></figcaption></figure>
 
-**Searching for open ports with Nmap:**
+**Open Port Discovery with Nmap:**
 
-Exploring open ports and exporting to the "allPorts" file in the Nmap directory:
+Enumerate open ports and export the results to the "allPorts" file in the Nmap directory:
 
 ```bash
 nmap -p- --open -sS --min-rate 5000 -vvv -n -Pn 10.10.11.28 -oG allPorts
@@ -58,15 +58,15 @@ nmap -p- --open -sS --min-rate 5000 -vvv -n -Pn 10.10.11.28 -oG allPorts
 
 <figure><img src="../../../.gitbook/assets/image (1403).png" alt="" width="563"><figcaption></figcaption></figure>
 
-**Scanning open ports with extractPorts:**
+**Open Port Analysis with extractPorts:**
 
-Using the extractPorts function to synthetically display open ports and copy them to the clipboard (22.80)
+Use the extractPorts function to display open ports in a concise format and copy them to the clipboard (22.80)
 
 <figure><img src="../../../.gitbook/assets/image (1404).png" alt="" width="563"><figcaption></figcaption></figure>
 
-**Port version scan with Nmap:**
+**Port Version Scan with Nmap:**
 
-Using Nmap to scan the port version and extract the information into the "targeted" file:
+Use Nmap to scan service versions and save the output in the "targeted" file:
 
 ```bash
 nmap -sCV -p80,22 10.10.11.28 -oN targeted
@@ -147,7 +147,7 @@ We find the **/bike** subdirectory.
 
 <figure><img src="../../../.gitbook/assets/image (1398).png" alt=""><figcaption></figcaption></figure>
 
-**Filtrage par extensions de fichiers :**\
+**Filtering by File Extensions:**\
 We use _ffuf_ to filter files with certain extensions (php, html, png, etc.) in the **/bike** directory:
 
 ```bash
@@ -242,7 +242,7 @@ nc -nlvp 4444
 
 <figure><img src="../../../.gitbook/assets/image (2273).png" alt=""><figcaption></figcaption></figure>
 
-#### Once you have access to the Linux server, here are the commands to perform for terminal processing: <a href="#une-fois-que-vous-avez-acces-au-serveur-linux-voici-les-commandes-a-effectuer-pour-le-traitement-en" id="une-fois-que-vous-avez-acces-au-serveur-linux-voici-les-commandes-a-effectuer-pour-le-traitement-en"></a>
+#### Once you have access to the Linux server, use the following commands to stabilize the terminal: <a href="#terminal-stabilization" id="terminal-stabilization"></a>
 
 ```bash
 script /dev/null -c bash

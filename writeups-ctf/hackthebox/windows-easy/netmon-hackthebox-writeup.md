@@ -35,7 +35,7 @@ layout:
 * PowerShell reverse shell delivery
 {% endhint %}
 
-## Reconnaissance
+## Recognition
 
 Create the workspace and run the full TCP scan:
 
@@ -77,7 +77,7 @@ ProgramData\Paessler\PRTG Network Monitor\
 
 <figure><img src="../../../.gitbook/assets/image (2627).png" alt=""><figcaption></figcaption></figure>
 
-The backup configuration file leaks credentials:
+The backup configuration file leaves credentials:
 
 ```text
 PRTG Configuration.old.bak
