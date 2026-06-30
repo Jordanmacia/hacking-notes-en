@@ -1,4 +1,7 @@
 ---
+description: >-
+  Phone number OSINT techniques for analyzing carriers, temporary numbers,
+  public traces, and identity information linked to phone numbers.
 icon: mobile-screen-button
 ---
 

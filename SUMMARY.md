@@ -1,11 +1,11 @@
 # Table of contents
 
-* [Welcome](README.md)
+* [Offensive Cybersecurity Notes](README.md)
 * [Reconnaissance](reco/README.md)
   * [Nmap](reco/nmap.md)
-  * [Fuzzing Web](reco/fuzzing-web.md)
+  * [Web Fuzzing](reco/fuzzing-web.md)
   * [Subdomains](reco/sous-domaines.md)
-  * [Profilage Web](reco/profilage-web.md)
+  * [Web Profiling](reco/profilage-web.md)
   * [Google Dorking](reco/google-dorking.md)
   * [OSINT](reco/osint/README.md)
     * [Emails](reco/osint/emails.md)

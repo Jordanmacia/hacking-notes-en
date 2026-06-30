@@ -1,11 +1,14 @@
 ---
+description: >-
+  Nmap reconnaissance notes for port scanning, service detection, NSE scripts,
+  host discovery, firewall evasion, and vulnerability scanning.
 icon: eye
 layout:
   width: default
   title:
     visible: true
   description:
-    visible: false
+    visible: true
   tableOfContents:
     visible: true
   outline:

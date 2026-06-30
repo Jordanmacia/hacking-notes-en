@@ -1,4 +1,7 @@
 ---
+description: >-
+  OSINT techniques for finding, validating, and correlating email addresses
+  linked to a domain or organization during reconnaissance.
 icon: envelope-open
 ---
 

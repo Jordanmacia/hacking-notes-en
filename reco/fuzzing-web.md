@@ -1,4 +1,7 @@
 ---
+description: >-
+  Web fuzzing methodology for discovering hidden directories, files, extensions,
+  parameters, and exposed resources with tools such as Gobuster and Wfuzz.
 icon: folder-open
 layout:
   width: default
@@ -20,7 +23,7 @@ layout:
     visible: true
 ---
 
-# Fuzzing Web
+# Web Fuzzing
 
 {% hint style="info" %}
 There are many tools and methods for discovering directories and files on websites, either from the command line or through online resources. Here are the main approaches and the most useful tools:

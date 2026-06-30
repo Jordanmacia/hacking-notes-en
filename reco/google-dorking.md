@@ -1,4 +1,7 @@
 ---
+description: >-
+  Google Dorking techniques for finding indexed sensitive files, exposed panels,
+  backups, leaks, and public information during reconnaissance.
 icon: google
 ---
 
@@ -12,7 +15,7 @@ There are a wide variety of methods for discovering information exposed on websi
 
 > To find confidential information exposed on Google, we can use the **Pentest-tools** website, which offers different **Dorks**. Just enter the website name, and the tool automatically applies the necessary filters.
 
-Voici quelques exemples :
+Some examples:
 
 * `site:website.com`: displays only pages belonging to this domain.
 * `website.com filetype:txt`: searches for files in the format`.txt`.

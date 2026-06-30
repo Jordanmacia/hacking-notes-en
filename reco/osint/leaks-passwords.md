@@ -1,4 +1,7 @@
 ---
+description: >-
+  OSINT notes for checking exposed credentials, data breaches, leaked passwords,
+  password strength, and hash cracking resources.
 icon: unlock-keyhole
 ---
 

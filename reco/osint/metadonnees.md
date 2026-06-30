@@ -1,4 +1,7 @@
 ---
+description: >-
+  Metadata analysis techniques for extracting EXIF data, geolocation, document
+  properties, and image traces during OSINT investigations.
 icon: image
 ---
 

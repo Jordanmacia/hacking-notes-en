@@ -1,4 +1,7 @@
 ---
+description: >-
+  Subdomain enumeration techniques for discovering public DNS records,
+  certificate transparency entries, indexed hosts, and exposed infrastructure.
 icon: earth-europe
 layout:
   width: default
