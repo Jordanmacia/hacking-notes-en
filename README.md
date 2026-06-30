@@ -29,7 +29,7 @@ layout:
 
 <h2 align="center">Offensive Security Notes</h2>
 
-<p align="center"><em><mark style="color:$primary;">"To better protect, you must first understand the art of attack."</mark></em></p>
+<p align="center"><em><mark style="color:$primary;">"To defend right, learn how attackers fight."</mark></em></p>
 
 <p align="center"><a href="mailto:jordanmacia@protonmail.com" class="button secondary" data-icon="paper-plane">Contact me</a> <a href="https://www.linkedin.com/in/jordanmacia/">@jordanmacia</a></p>
 
