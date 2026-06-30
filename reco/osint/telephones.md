@@ -2,51 +2,51 @@
 icon: mobile-screen-button
 ---
 
-# Téléphones
+# Phones
 
 {% hint style="warning" %}
-L'analyse des numéros de téléphone est un outil clé dans les enquêtes OSINT (Open Source Intelligence). Voici un guide optimisé et enrichi pour maximiser l'utilisation des ressources dans ce type d'investigations.
+Phone number analysis is a key tool in Open Source Intelligence (OSINT) investigations. Here is an optimized and enriched guide to maximize the use of resources in this type of investigation.
 {% endhint %}
 
-## Numéros temporaires
+## Temporary numbers
 
-> Si vous avez besoin d'effectuer des tests ou de protéger votre vie privée pendant une enquête, vous pouvez utiliser des numéros de téléphone temporaires. Ces services permettent de recevoir des messages SMS ou même de passer des appels sans exposer votre numéro réel.
+> If you need to run tests or protect your privacy during an investigation, you can use temporary phone numbers. These services allow you to receive SMS messages or even make calls without exposing your real number.
 
-### **Plateformes recommandées** :
+### **Recommended platforms**:
 
-* **Twilio** : Une plateforme qui permet de louer des numéros pour une durée limitée, idéale pour des projets plus avancés.
-* **TextNow** : Génère des numéros gratuits pour recevoir des messages et des appels via l'application.
-* **Receive-SMS** : Un service gratuit pour recevoir des SMS sur des numéros publics.
-* **Hushed** : Idéal pour louer des numéros temporaires avec un niveau de sécurité plus élevé.
-* **Google Voice** : Utile pour obtenir un numéro virtuel aux États-Unis, lié à votre compte Google.
+* **Twilio**: A platform that allows you to rent numbers for a limited time, ideal for more advanced projects.
+* **TextNow**: Generates toll-free numbers to receive messages and calls through the app.
+* **Receive-SMS**: A free service to receive SMS messages on public numbers.
+* **Hushed**: Ideal for renting temporary numbers with a higher level of security.
+* **Google Voice**: Useful to obtain a virtual number in the United States, linked to your Google account.
 
 <figure><img src="../../.gitbook/assets/{4D0A263D-BAFE-42B1-A74C-1979333056A0}.png" alt=""><figcaption></figcaption></figure>
 
-## Analyse des informations d’un numéro
+## Analysis of information from a number
 
 {% hint style="info" %}
-Il existe des outils et des plateformes dédiées à l’obtention d’informations associées à des numéros de téléphone. Ceux-ci peuvent révéler des détails tels que des noms, des localisations approximatives ou si un numéro est lié à des plateformes spécifiques.
+There are tools and platforms dedicated to obtaining information associated with telephone numbers. These can reveal details such as names, approximate locations or whether a number is linked to specific platforms.
 {% endhint %}
 
 ### [**Truecaller**](https://sync.me/es/)**:**
 
 {% embed url="https://sync.me/" %}
 
-> Permet d’identifier les informations associées à un numéro, comme les noms et les données connexes. Utile pour déterminer si un numéro appartient à une entreprise ou à un particulier. Fonctionne avec des recherches internationales.
+> Helps identify information associated with a number, such as names and related data. Useful to determine if a number belongs to a business or an individual. Works with international searches.
 
 ### [WhoCallelMe](https://who-called.co.uk/):
 
-> Spécialisé dans l’identification des numéros qui pourraient être du spam ou des arnaques. Permet de consulter les commentaires et les évaluations d’autres utilisateurs concernant le numéro.
+> Specializing in identifying numbers that might be spam or scams. Allows you to view comments and ratings from other users regarding the number.
 
 ## Bots Telegram :
 
 {% hint style="info" %}
-Telegram est un excellent allié dans les enquêtes OSINT grâce à ses bots. Certains bots spécialisés pour les numéros de téléphone incluent :
+Telegram is a great ally in OSINT investigations thanks to its bots. Some specialized bots for phone numbers include:
 {% endhint %}
 
 ### Truecaller
 
-> Permet d’effectuer des recherches rapides sur des numéros inconnus. Il suffit d’envoyer le numéro pour obtenir des informations.
+> Allows you to perform quick searches on unknown numbers. Just send the number for information.
 
 {% embed url="https://github.com/ni554n/truecallerjs_bot" %}
 
@@ -54,7 +54,7 @@ Telegram est un excellent allié dans les enquêtes OSINT grâce à ses bots. Ce
 
 ### **OSINT\_BOT**
 
-> Multifonctionnel, il permet de rechercher des informations non seulement sur les numéros, mais aussi sur les adresses e-mail et les réseaux sociaux.
+> Multifunctional, it allows you to search for information not only on numbers, but also on email addresses and social networks.
 
 {% embed url="https://github.com/The-Osint-Toolbox/Telegram-OSINT" %}
 

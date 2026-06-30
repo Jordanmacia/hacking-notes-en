@@ -2,32 +2,32 @@
 icon: fingerprint
 ---
 
-# Profilage Web
+# Web profiling
 
 {% hint style="info" %}
-Il existe de nombreuses façons de découvrir les technologies utilisées par un site web. Grâce à différents outils accessibles depuis la console, à des extensions de navigateur ou à des sites spécialisés, vous pouvez obtenir des informations détaillées sur les technologies employées par une page. Voici plusieurs méthodes pour les identifier :
+There are many ways to learn about the technologies used by a website. Thanks to different tools accessible from the console, browser extensions or specialized sites, you can obtain detailed information on the technologies used by a page. Here are several methods to identify them:
 {% endhint %}
 
 ## WhatWeb:
 
-> WhatWeb est un outil en ligne de commande très populaire pour identifier les technologies utilisées par un site web. Rapide et précis, il peut détecter une large gamme de technologies, notamment les CMS, frameworks, serveurs web, outils d’analyse, etc. Ce qui le distingue, c’est sa capacité à analyser les en-têtes HTTP, le code source et d’autres éléments de la page.
+> WhatWeb is a very popular command line tool for identifying the technologies used by a website. Fast and accurate, it can detect a wide range of technologies, including CMS, frameworks, web servers, analytics tools, etc. What sets it apart is its ability to analyze HTTP headers, source code, and other elements on the page.
 
 ```bash
 whatweb https://website.com
 ```
 
-Cette commande vous fournira un aperçu détaillé des technologies utilisées par le site, y compris le CMS, les bibliothèques JavaScript, les outils d’analyse, et bien plus encore.
+This command will provide you with a detailed overview of the technologies used by the site, including the CMS, JavaScript libraries, analytics tools, and much more.
 
 <figure><img src="../.gitbook/assets/image (1083).png" alt=""><figcaption></figcaption></figure>
 
 ## BuiltWith:
 
-> [BuiltWith](https://builtwith.com) est l’un des outils les plus détaillés pour analyser les technologies d’un site web. Ce service en ligne offre une vue exhaustive des technologies employées, telles que les serveurs, frameworks, bibliothèques, outils de marketing et de sécurité, et même les versions de certaines technologies. Bien que les informations fournies puissent parfois être excessives, cet outil reste idéal pour obtenir une vue complète.
+> [BuiltWith](https://builtwith.com) is one of the most detailed tools for analyzing website technologies. This online service offers a comprehensive view of the technologies used, such as servers, frameworks, libraries, marketing and security tools, and even versions of certain technologies. Although the information provided can sometimes be excessive, this tool is still great for getting a complete view.
 
 <figure><img src="../.gitbook/assets/{C791C4A5-25E0-42EC-877D-1C68EF98D1C9}.png" alt=""><figcaption></figcaption></figure>
 
 ## Wappalyzer:
 
-> [Wappalyzer ](https://www.wappalyzer.com/)est une extension de navigateur qui se distingue par sa simplicité et son efficacité. Dès que vous accédez à un site web, l’extension détecte automatiquement les technologies utilisées, y compris les CMS, serveurs web, bibliothèques JavaScript, et bien plus. Une des forces de Wappalyzer réside dans sa rapidité, notamment pour fournir des informations essentielles instantanément. De plus, il peut parfois afficher les versions des technologies détectées.
+> [Wappalyzer ](https://www.wappalyzer.com/) is a browser extension that stands out for its simplicity and efficiency. As soon as you access a website, the extension automatically detects the technologies used, including CMS, web servers, JavaScript libraries, and more. One of Wappalyzer's strengths lies in its speed, particularly in providing essential information instantly. Additionally, it can sometimes display the versions of detected technologies.
 
 <figure><img src="../.gitbook/assets/{8EB1F383-5F8F-4264-A525-B2532475C9EC}.png" alt=""><figcaption></figcaption></figure>

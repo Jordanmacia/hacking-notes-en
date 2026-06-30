@@ -23,10 +23,10 @@ layout:
 # Nmap
 
 {% hint style="info" %}
-**Nmap**, qui signifie "_Network Mapper_", est un outil open source utilisé pour explorer et auditer les réseaux, ainsi que pour découvrir les hôtes et les services sur un réseau. Il a été initialement créé par Gordon Lyon, également connu sous le nom de Fyodor Vaskovich. Nmap fournit des fonctionnalités de balayage de réseau qui permettent aux utilisateurs de découvrir les dispositifs connectés à un réseau, d'identifier les services en cours d'exécution sur ces dispositifs et d'obtenir des informations détaillées sur la configuration du réseau.
+**Nmap**, which stands for "_Network Mapper_", is an open source tool used to explore and audit networks, as well as discover hosts and services on a network. It was originally created by Gordon Lyon, also known as Fyodor Vaskovich. Nmap provides network scanning capabilities that allow users to discover devices connected to a network, identify services running on those devices, and obtain detailed information about the network configuration.
 {% endhint %}
 
-#### Commandes courantes et explication des paramètres :
+#### Common commands and explanation of parameters:
 
 ## **Scan de ports**
 
@@ -34,126 +34,126 @@ layout:
 nmap --open -p- -sS --min-rate 5000 -vvv -n -Pn 192.168.0.1 -oG allPorts
 ```
 
-### **Explication des paramètres :**
+### **Explanation of parameters:**
 
-* `--open` : Affiche uniquement les ports ouverts.
-* `-p-` : Scanne tous les ports (0-65535).
-* `-sS` : Réalise un scan TCP SYN (rapide et discret).
-* `--min-rate 5000` : Fixe un débit minimal de 5000 paquets par seconde.
-* `-vvv` : Affiche des informations détaillées en temps réel pendant le scan.
-* `-n` : Désactive la résolution DNS pour accélérer le scan.
-* `-Pn` : Suppose que les hôtes sont actifs, en sautant le ping initial.
-* `-oG` : Sauvegarde les résultats dans un format exploitable par grep.
+* `--open`: Shows only open ports.
+* `-p-`: Scans all ports (0-65535).
+* `-sS`: Performs a TCP SYN scan (fast and discreet).
+* `--min-rate 5000`: Sets a minimum rate of 5000 packets per second.
+* `-vvv`: Shows detailed information in real time during scanning.
+* `-n`: Disables DNS resolution to speed up scanning.
+* `-Pn`: Assumes hosts are active, skipping the initial ping.
+* `-oG`: Saves the results in a format usable by grep.
 
 <figure><img src="https://hacking-notes.jord4n.pro/~gitbook/image?url=https%3A%2F%2F3467118603-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FwJ00xYl3QY03Wq54i4By%252Fuploads%252Fe6BGuXp1hLil6uT3Jtic%252Fimage.png%3Falt%3Dmedia%26token%3D96d46423-ca25-4471-a563-42daeae3be1e&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=bcba8a61&#x26;sv=1" alt=""><figcaption></figcaption></figure>
 
-### **Scan spécifique:**
+### **Specific scan:**
 
-* **`nmap -O`** : identifie le système d’exploitation (Linux, Windows, etc.).
-* **`nmap -sT`** Scan des services TCP : Plus lent mais utile si vous n’avez pas les permissions pour effectuer un scan SYN.
-* **`nmap -sU`** Scan des services UDP :
-* **`nmap --top-ports 100`** Scan des ports les plus communs
+* **`nmap -O`**: identifies the operating system (Linux, Windows, etc.).
+* **`nmap -sT`** TCP Services Scan: Slower but useful if you do not have permissions to perform a SYN scan.
+* **`nmap -sU`** UDP service scan:
+* **`nmap --top-ports 100`** Scan the most common ports
 
-## **Scan des versions des ports**
+## **Port version scan**
 
 ```bash
 nmap -p22,80,443 -sCV 192.168.0.1 -oN targeted
 ```
 
-**Explication des paramètres :**
+**Explanation of parameters:**
 
-* `-p22,80,443` : Spécifie les ports ciblés.
-* `-sV` : Détecte les versions des services sur les ports spécifiés.
-* `-sC` : Lance des scripts de reconnaissance basiques.
-* `-oN targeted` : Sauvegarde les résultats dans un format lisible.
+* `-p22,80,443`: Specifies the targeted ports.
+* `-sV`: Detects service versions on specified ports.
+* `-sC`: Runs basic reconnaissance scripts.
+* `-oN targeted`: Saves results in a readable format.
 
 <figure><img src="https://hacking-notes.jord4n.pro/~gitbook/image?url=https%3A%2F%2F3467118603-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FwJ00xYl3QY03Wq54i4By%252Fuploads%252F2MsfGLpxVpuiWEE7sRjJ%252Fimage.png%3Falt%3Dmedia%26token%3D767e772a-f3ea-4fee-b266-0c73398b7a4f&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=b468a586&#x26;sv=1" alt=""><figcaption></figcaption></figure>
 
-## **Identification des appareils connectés au réseau**
+## **Identification of devices connected to the network**
 
 ```bash
 nmap -sn 192.168.0.1/24
 ```
 
-**Explication des paramètres :**
+**Explanation of parameters:**
 
-* `-sn` : Réalise un scan de ping sans analyser les ports. Identifie les appareils répondant au ping.
-* `192.168.0.1/24` : Définit la plage d’adresses à scanner, ici de 192.168.0.1 à 192.168.0.254.
-* `-oG devices.grepable` : Sauvegarde les résultats pour analyse ultérieure.
+* `-sn`: Performs a ping scan without scanning ports. Identifies devices responding to the ping.
+* `192.168.0.1/24`: Defines the range of addresses to scan, here from 192.168.0.1 to 192.168.0.254.
+* `-oG devices.grepable`: Saves results for later analysis.
 
 <figure><img src="https://hacking-notes.jord4n.pro/~gitbook/image?url=https%3A%2F%2F3467118603-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FwJ00xYl3QY03Wq54i4By%252Fuploads%252FEFDeAo8BSjtTrsirRHC8%252Fimage.png%3Falt%3Dmedia%26token%3D679e4610-aa84-4b59-80e0-1a08f0c9140b&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=753ed2d0&#x26;sv=1" alt=""><figcaption></figcaption></figure>
 
-## Évasion des pare-feu avec Nmap
+## Evading firewalls with Nmap
 
 {% hint style="info" %}
-Il existe plusieurs méthodes pour contourner un pare-feu à l'aide de l'outil Nmap. Vous trouverez ci-dessous quelques-unes des techniques les plus utilisées et efficaces à cet effet
+There are several methods to bypass a firewall using the Nmap tool. Below are some of the most used and effective techniques for this purpose
 {% endhint %}
 
-### Ajuster la taille des paquets envoyés
+### Adjust the size of sent packets
 
-> La technique d'évasion MTU ou « Maximum Transmission Unit » consiste à ajuster la taille des paquets envoyés afin d'éviter leur détection par le pare-feu. Nmap permet de configurer manuellement la taille maximale des paquets afin de s'assurer que les paquets sont suffisamment petits pour passer à travers le pare-feu sans être détectés.
+> The MTU or "Maximum Transmission Unit" evasion technique consists of adjusting the size of the packets sent in order to avoid their detection by the firewall. Nmap allows you to manually configure the maximum packet size to ensure that packets are small enough to pass through the firewall without being detected.
 
 ```bash
 nmap 192.168.0.1 -mtu 8
 ```
 
-### Ajuster la taille des paquets envoyés
+### Adjust the size of sent packets
 
-> Cette technique consiste à modifier la longueur des données envoyées afin qu'elles soient suffisamment courtes pour ne pas être détectées par le pare-feu. Nmap permet aux utilisateurs de configurer manuellement la longueur des données envoyées pour échapper à la détection.
+> This technique involves changing the length of the data sent so that it is short enough not to be detected by the firewall. Nmap allows users to manually configure the length of data sent to evade detection.
 
 ```bash
 nmap -p22 192.168.0.1 -data-length 21
 ```
 
-### Définir manuellement le numéro de port source
+### Manually set the source port number
 
-> Cette technique consiste à configurer manuellement le numéro de port source des paquets envoyés pour éviter la détection. Avec Nmap, les utilisateurs peuvent spécifier un port source aléatoire ou un port spécifique pour contourner le pare-feu.
+> This technique involves manually configuring the source port number of sent packets to avoid detection. With Nmap, users can specify a random source port or a specific port to bypass the firewall.
 
 ```bash
 nmap -p22 192.168.0.1 --source-port 53
 ```
 
-### Envoi de faux paquets au réseau
+### Sending fake packets to the network
 
-> Cette technique d'évasion permet d'envoyer des paquets usurpés sur le réseau afin de confondre les systèmes de détection d'intrusion et d'éviter la détection par le pare-feu. Avec l'option `-D`, Nmap envoie des paquets usurpés avec des paquets réels pour cacher l'activité de l'utilisateur.
+> This evasion technique allows spoofed packets to be sent across the network in order to confuse intrusion detection systems and avoid detection by the firewall. With the `-D` option, Nmap sends spoofed packets with real packets to hide user activity.
 
 ```bash
 nmap -p22 192.168.0.1 -D 192.168.0.100,192.168.0.152
 ```
 
-### Fragmentation des paquets envoyés
+### Fragmentation of sent packets
 
-> Cette technique consiste à fragmenter les paquets envoyés afin que le pare-feu ne puisse pas identifier le trafic comme un scan. L'option `-f` de Nmap permet de fragmenter les paquets et de les envoyer par morceaux pour échapper à la détection.
+> This technique involves fragmenting sent packets so that the firewall cannot identify the traffic as a scan. Nmap's `-f` option allows packets to be fragmented and sent in pieces to evade detection.
 
 ```bash
 nmap -p22 192.168.0.1 -f
 ```
 
-### Modifier l'adresse MAC du paquet
+### Change packet MAC address
 
-> Cette technique d'évasion consiste à modifier l'adresse MAC du paquet pour éviter sa détection par le pare-feu. Nmap permet de configurer manuellement l'adresse MAC pour déguiser le trafic.
+> This evasion technique consists of modifying the MAC address of the packet to avoid its detection by the firewall. Nmap allows you to manually configure the MAC address to disguise traffic.
 
 ```bash
 nmap -p22 192.168.0.1 --spoff-mac f4:69:42:f4:a7:d0
 ```
 
-### Effectuer des balayages furtifs
+### Perform stealth scans
 
-> Cette technique, l'une des plus utilisées, permet d'effectuer des balayages furtifs pour éviter la détection par le pare-feu. Avec l'option `-sS`, Nmap effectue un scan SYN sans établir de connexion complète, ce qui permet d'éviter la détection.
+> This technique, one of the most used, allows you to perform stealth scans to avoid detection by the firewall. With the `-sS` option, Nmap performs a SYN scan without establishing a full connection, which helps avoid detection.
 
 ```bash
 nmap -p22 192.168.0.1 -sS
 ```
 
-## Scan de vulnérabilités avec les scripts Nmap
+## Vulnerability scanning with Nmap scripts
 
 ```bash
 nmap --script "vuln and safe" -p445 10.10.10.10 -oN vulnScan
 ```
 
-> Ce script Nmap permet d’analyser les vulnérabilités d’un hôte spécifique. En exécutant les scripts de la catégorie **vuln** (vulnérabilités) et **safe** (scans sûrs), il identifie d’éventuelles failles de sécurité. Les résultats sont sauvegardés dans un fichier nommé **vulnScan** pour une analyse ultérieure.
+> This Nmap script allows you to analyze the vulnerabilities of a specific host. By running scripts from the **vuln** (vulnerabilities) and **safe** (safe scans) category, it identifies possible security vulnerabilities. The results are saved in a file named **vulnScan** for later analysis.
 
-**Enumération Linux (sans identifiants)**
+**Linux enumeration (without Credentials)**
 
 ```bash
 enum4linux -a 10.10.10.10
@@ -161,7 +161,7 @@ enum4linux -a 10.10.10.10
 
 <figure><img src="../.gitbook/assets/image (600).png" alt=""><figcaption></figcaption></figure>
 
-**Enumération Linux avec identifiants**
+**Linux enumeration with Credentials**
 
 ```bash
 enum4linux -a 10.10.10.10 -u admin -p password1

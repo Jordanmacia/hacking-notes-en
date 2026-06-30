@@ -23,71 +23,71 @@ layout:
 # Fuzzing Web
 
 {% hint style="info" %}
-Il existe de nombreux outils et méthodes pour découvrir des répertoires et des fichiers sur des sites web, que ce soit en ligne de commande ou via des ressources en ligne. Voici les principales approches et les outils les plus utiles :
+There are many tools and methods for discovering directories and files on websites, either from the command line or through online resources. Here are the main approaches and the most useful tools:
 {% endhint %}
 
 ## Gobuster:
 
-> Gobuster est un outil rapide et efficace pour effectuer des attaques par force brute sur les répertoires et les fichiers d’un site web.
+> Gobuster is a fast and effective tool for performing brute force attacks on website directories and files.
 
-### **Uniquement Répertoires :**
+### **Directories only:**
 
 ```bash
 gobuster dir -u http://website.com/ -w /usr/share/SecLists/Discovery/Web-Content/directory-list-2.3-medium.txt -t 100
 ```
 
-* **-u** : URL du site cible.
-* **-w** : Chemin du fichier contenant la liste de mots-clés (wordlist).
-* **-t** : Nombre de threads utilisés pour la recherche.
+* **-u**: URL of the target site.
+* **-w**: Path of the file containing the list of keywords (wordlist).
+* **-t**: Number of threads used for searching.
 
-### **Fichiers avec extensions spécifiques :**
+### **Files with specific extensions:**
 
 ```bash
 gobuster dir -u http://website.com/ -w /usr/share/SecLists/Discovery/Web-Content/quickhits.txt -t 100 -x html,php,txt
 ```
 
-* **-x** : Spécifie les extensions à rechercher.
+* **-x**: Specifies the extensions to search for.
 
-### **Ajouter des filtres spécifiques aux réponses :**
+### **Add specific filters to responses:**
 
-* **-hh** : Filtre par taille du corps en octets.
-* **-hc** : Exclut les réponses avec des codes de statut spécifiques (par exemple, 404).
+* **-hh**: Filter by body size in bytes.
+* **-hc**: Excludes responses with specific status codes (for example, 404).
 
 <figure><img src="../.gitbook/assets/image (1080).png" alt=""><figcaption></figcaption></figure>
 
 ## Wfuzz:
 
-> Wfuzz permet d'effectuer des recherches avancées et configurables via des attaques par force brute, que ce soit pour les répertoires ou les paramètres dans les URL.
+> Wfuzz allows for advanced and configurable searches via brute force attacks, whether for directories or parameters in URLs.
 
-### **Uniquement Répertoires :**
+### **Directories only:**
 
 ```bash
 wfuzz -c -t 100 -w /usr/share/SecLists/Discovery/Web-Content/directory-list-2.3-medium.txt http://website.com/FUZZ
 ```
 
-* **-c** : Affiche la sortie en couleur.
-* **FUZZ** : Indique l'endroit où les mots-clés seront injectés.
+* **-c**: Shows output in color.
+* **FUZZ**: Indicates where the keywords will be injected.
 
-### **Fichiers avec extensions spécifiques :**
+### **Files with specific extensions:**
 
 ```bash
 wfuzz -c -t 100 -w /usr/share/SecLists/Discovery/Web-Content/quickhits.tx -z list,html-txt-php http://website.com/
 ```
 
-* **-z** : Définit des extensions supplémentaires à utiliser dans la recherche (list permet de définir plusieurs extensions).
+* **-z**: Defines additional extensions to use in the search (list allows you to define multiple extensions).
 
-### **Valeurs de paramètres dynamiques (`?product_id=`) :**
+### **Dynamic parameter values ​​(`?product_id=`) :**
 
 ```bash
 wfuzz -c -t 100 -z range,1-200000 'http://website.com/shop/buy/detail?product_id=FUZZ'
 ```
 
-* **-z range,1-200000** : Effectue une attaque par force brute avec une plage de nombres de 1 à 200 000.
+* **-z range,1-200000**: Performs a brute force attack with a number range of 1 to 200,000.
 
 <figure><img src="../.gitbook/assets/image (1079).png" alt=""><figcaption></figcaption></figure>
 
-## **Méthodes supplémentaires:**
+## **Additional Methods:**
 
 ### Phonebook:
 
-> Si vous préférez des méthodes visuelles, vous pouvez utiliser des outils en ligne comme **Phonebook** pour rechercher des répertoires liés à un domaine spécifique.
+> If you prefer visual methods, you can use online tools like **Phonebook** to search directories related to a specific domain.

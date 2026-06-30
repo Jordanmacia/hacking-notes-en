@@ -4,29 +4,29 @@ icon: unlock-keyhole
 
 # Leaks & Passwords
 
-## Mots de passe sécurisés:
+## Secure passwords:
 
 {% embed url="https://www.security.org/how-secure-is-my-password/" %}
 
-> **Cette section permet d'évaluer la sécurité de vos mots de passe.** Vous pouvez entrer un mot de passe (de manière sécurisée, car il n'est pas stocké), et l'outil fournit une estimation du temps qu’un attaquant mettrait à le craquer avec des techniques courantes. Il offre également des conseils pour améliorer la robustesse de vos mots de passe.
+> **This section allows you to evaluate the security of your passwords.** You can enter a password (securely, because it is not stored), and the tool provides an estimate of how long it would take an attacker to crack it with common techniques. It also offers tips for improving the strength of your passwords.
 
 <figure><img src="../../.gitbook/assets/{588CFBB5-A586-4396-8F34-B087DDF7AE14}.png" alt=""><figcaption></figcaption></figure>
 
-## Adresses e-mail exposées:
+## Exposed email addresses:
 
 {% embed url="https://haveibeenpwned.com/" %}
 
-> Ce site vérifie si votre adresse e-mail ou votre numéro de téléphone a été impliqué dans des fuites de données connues. Il peut également vérifier si des mots de passe spécifiques ont été compromis lors d’attaques. C’est un outil fiable pour déterminer si vous devez mettre à jour vos identifiants.
+> This site checks to see if your email address or phone number has been involved in known data leaks. It can also check if specific passwords have been compromised in attacks. This is a reliable tool for determining whether you need to update your credentials.
 
 <figure><img src="../../.gitbook/assets/{CA54C687-C544-4CA8-85DC-55A410083F23}.png" alt=""><figcaption></figcaption></figure>
 
-## Mots de passe exposés :
+## Exposed passwords:
 
 ### DeHashed
 
 {% embed url="https://www.dehashed.com/" %}
 
-> DeHashed permet de rechercher des informations dans des bases de données divulguées. C'est un outil avancé pour trouver des identifiants compromis, des adresses IP, et d'autres données liées aux violations de sécurité.
+> DeHashed allows you to search for information in leaked databases. It is an advanced tool for finding compromised credentials, IP addresses, and other data related to security breaches.
 
 <figure><img src="../../.gitbook/assets/{0E6DF955-4898-4A4B-B77B-3E7146E710F5}.png" alt=""><figcaption></figcaption></figure>
 
@@ -34,30 +34,30 @@ icon: unlock-keyhole
 
 {% embed url="https://phonebook.cz/" %}
 
-> Ce site agit comme un annuaire pour rechercher des informations associées à des adresses e-mails, des numéros de téléphone, et d'autres bases de données publiques. Il est utile pour identifier les informations personnelles disponibles en ligne.
+> This site acts as a directory to search for information associated with email addresses, phone numbers, and other public databases. It is useful for identifying personal information available online.
 
 <figure><img src="../../.gitbook/assets/image (1086).png" alt=""><figcaption></figcaption></figure>
 
-## Craquer des mots de passe :
+## Crack passwords:
 
 ### CrackStation
 
 {% embed url="https://crackstation.net/" %}
 
-> CrackStation est un outil gratuit permettant de décrypter des mots de passe hachés à l’aide d’une vaste base de données de _hashes_ précalculés (_rainbow tables_). Il prend en charge des algorithmes de hachage populaires tels que MD5, SHA-1 et SHA-256. C'est un outil utile pour tester la sécurité des mots de passe lors d’audits ou d’évaluations éthiques.
+> CrackStation is a free tool for decrypting hashed passwords using a large database of pre-computed hashes (rainbow tables). It supports popular hashing algorithms such as MD5, SHA-1 and SHA-256. It is a useful tool for testing password security during audits or ethics reviews.
 
 <figure><img src="../../.gitbook/assets/image (1088).png" alt=""><figcaption></figcaption></figure>
 
 ### John the Ripper
 
-> John the Ripper est un outil avancé de craquage de mots de passe qui prend en charge une grande variété de _hashes_ et de méthodes d’attaque, incluant les attaques par dictionnaire, par force brute et par combinaisons personnalisées. Hautement personnalisable, il est idéal pour les tests d’intrusion et les audits de sécurité. Sa flexibilité permet de l’intégrer à des dictionnaires externes (comme ceux de Weakpass) et de l’adapter à différents systèmes et scénarios.
+> John the Ripper is an advanced password cracking tool that supports a wide variety of hashes and attack methods, including dictionary, brute force, and custom combination attacks. Highly customizable, it is ideal for penetration testing and security audits. Its flexibility allows it to be integrated with external dictionaries (like those of Weakpass) and adapted to different systems and scenarios.
 
 <figure><img src="../../.gitbook/assets/image (1089).png" alt=""><figcaption></figcaption></figure>
 
-## Dictionnaires de mots de passe volumineux
+## Large password dictionaries
 
 {% embed url="https://weakpass.com/" %}
 
-> **Weakpass** propose une collection de dictionnaires conçus pour les attaques par force brute. Ces dictionnaires incluent des listes de mots de passe courants, des motifs culturels et d’autres combinaisons fréquemment utilisées. Les fichiers sont classés par taille et par objectif, ce qui facilite leur utilisation avec des outils comme Hashcat ou John the Ripper.
+> **Weakpass** offers a collection of dictionaries designed for brute force attacks. These dictionaries include lists of common passwords, cultural patterns, and other frequently used combinations. Files are categorized by size and purpose, making them easy to use with tools like Hashcat or John the Ripper.
 
 <figure><img src="../../.gitbook/assets/{1C9753F5-6629-4A38-BF74-EF9F0867D90F}.png" alt=""><figcaption></figcaption></figure>
