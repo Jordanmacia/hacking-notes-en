@@ -1,6 +1,9 @@
 ---
 icon: lock
 description: IKE/IPsec aggressive mode enumeration with ike-scan, PSK hash capture, hashcat cracking, and SSH access.
+layout:
+  description:
+    visible: false
 ---
 
 # IKE/IPsec - 500

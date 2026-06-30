@@ -1,6 +1,9 @@
 ---
 icon: terminal
 description: SSH brute force testing with Hydra against fixed usernames and wordlists.
+layout:
+  description:
+    visible: false
 ---
 
 # SSH - Brute Force Attack

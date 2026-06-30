@@ -1,6 +1,9 @@
 ---
 icon: windows
 description: Extracting private keys and certificates from PFX files for Evil-WinRM certificate authentication.
+layout:
+  description:
+    visible: false
 ---
 
 # Evil-WinRM - OpenSSL

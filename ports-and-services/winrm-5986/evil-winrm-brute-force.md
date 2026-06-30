@@ -1,6 +1,9 @@
 ---
 icon: windows
 description: WinRM brute force and remote execution checks with CrackMapExec and Metasploit.
+layout:
+  description:
+    visible: false
 ---
 
 # Evil-WinRM - Brute Force

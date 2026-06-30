@@ -1,6 +1,9 @@
 ---
 icon: network-wired
 description: SMB and Active Directory enumeration with rpcclient for users, groups, RIDs, descriptions, and null sessions.
+layout:
+  description:
+    visible: false
 ---
 
 # rpcclient (SMB Tool)

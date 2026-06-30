@@ -1,6 +1,9 @@
 ---
 icon: chart-simple
 description: Elasticsearch index enumeration, data exposure review, keyword filtering, and base64 credential recovery.
+layout:
+  description:
+    visible: false
 ---
 
 # Elasticsearch - 9200

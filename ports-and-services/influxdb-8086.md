@@ -1,6 +1,9 @@
 ---
 icon: globe
 description: InfluxDB CVE-2019-20933 authentication bypass, database enumeration, and credential discovery.
+layout:
+  description:
+    visible: false
 ---
 
 # InfluxDB - 8086

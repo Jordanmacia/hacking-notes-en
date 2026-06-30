@@ -1,6 +1,9 @@
 ---
 icon: server
 description: Consul REST API exposure and malicious service check registration for reverse shell execution.
+layout:
+  description:
+    visible: false
 ---
 
 # Consul - 8500

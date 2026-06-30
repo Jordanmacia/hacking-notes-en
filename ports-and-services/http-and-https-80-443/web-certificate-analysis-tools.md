@@ -1,6 +1,9 @@
 ---
 icon: globe
 description: TLS certificate inspection with openssl, sslyze, sslscan, and Nmap ssl-heartbleed checks.
+layout:
+  description:
+    visible: false
 ---
 
 # Web Certificate Scanning Tools

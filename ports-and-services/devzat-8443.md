@@ -1,6 +1,9 @@
 ---
 icon: globe
 description: Devzat file parameter abuse, backup discovery, path traversal, shadow file read, and root SSH key access.
+layout:
+  description:
+    visible: false
 ---
 
 # Devzat - 8443

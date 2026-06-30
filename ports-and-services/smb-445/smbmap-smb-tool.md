@@ -1,6 +1,9 @@
 ---
 icon: network-wired
 description: SMB share permission review, recursive listing, file discovery, and file download with SMBMap.
+layout:
+  description:
+    visible: false
 ---
 
 # SMBMap (SMB Tool)

@@ -1,6 +1,9 @@
 ---
 icon: floppy-disk
 description: NFS export enumeration and site_backups mount review for Umbraco configuration and credential discovery.
+layout:
+  description:
+    visible: false
 ---
 
 # NFS Service - site_backups

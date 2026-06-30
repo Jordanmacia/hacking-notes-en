@@ -1,6 +1,9 @@
 ---
 icon: folder-tree
 description: LDAP enumeration with ldapsearch for naming contexts, domain objects, users, groups, and sensitive attributes.
+layout:
+  description:
+    visible: false
 ---
 
 # ldapsearch Enumeration

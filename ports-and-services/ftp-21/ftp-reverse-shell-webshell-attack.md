@@ -1,6 +1,9 @@
 ---
 icon: folder-open
 description: FTP file upload abuse with an ASPX web shell and nc.exe reverse shell.
+layout:
+  description:
+    visible: false
 ---
 
 # FTP - Reverse Shell and Web Shell Attack

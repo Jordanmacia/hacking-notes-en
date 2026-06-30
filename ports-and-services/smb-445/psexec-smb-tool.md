@@ -1,6 +1,9 @@
 ---
 icon: network-wired
 description: SMB remote command execution with PsExec, Impacket psexec.py, Metasploit, and Pass-the-Hash.
+layout:
+  description:
+    visible: false
 ---
 
 # PsExec (SMB Tool)

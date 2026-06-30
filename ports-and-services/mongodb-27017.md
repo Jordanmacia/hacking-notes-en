@@ -1,6 +1,9 @@
 ---
 icon: database
 description: MongoDB unauthenticated access, database enumeration, command injection through app.js, and reverse shell execution.
+layout:
+  description:
+    visible: false
 ---
 
 # MongoDB - 27017

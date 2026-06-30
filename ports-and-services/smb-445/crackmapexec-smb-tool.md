@@ -1,6 +1,9 @@
 ---
 icon: network-wired
 description: SMB enumeration with CrackMapExec for hosts, users, credentials, shares, elevated access, and RID brute force.
+layout:
+  description:
+    visible: false
 ---
 
 # CrackMapExec (SMB Tool)

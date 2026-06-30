@@ -2,23 +2,8 @@
 icon: globe
 description: HTTP and HTTPS service notes for TLS inspection, certificate review, Heartbleed checks, and web-facing attack surface validation.
 layout:
-  width: default
-  title:
-    visible: true
   description:
-    visible: true
-  tableOfContents:
-    visible: true
-  outline:
-    visible: true
-  pagination:
     visible: false
-  metadata:
-    visible: true
-  tags:
-    visible: true
-  actions:
-    visible: true
 ---
 
 # HTTP & HTTPS - 80/443

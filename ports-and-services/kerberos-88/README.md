@@ -1,6 +1,9 @@
 ---
 icon: ticket
 description: Kerberos enumeration notes for AS-REP roasting, Kerberoasting, user discovery, and Active Directory authentication attacks.
+layout:
+  description:
+    visible: false
 ---
 
 # Kerberos - 88

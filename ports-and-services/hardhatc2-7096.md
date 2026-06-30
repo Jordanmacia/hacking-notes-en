@@ -1,6 +1,9 @@
 ---
 icon: helmet-safety
 description: HardHatC2 authentication bypass, forged JWT generation, TeamLead user creation, and implant reverse shell execution.
+layout:
+  description:
+    visible: false
 ---
 
 # HardHatC2 - 7096

@@ -1,6 +1,9 @@
 ---
 icon: bug
 description: gdbserver exploitation with Searchsploit, msfvenom payload generation, and reverse shell execution.
+layout:
+  description:
+    visible: false
 ---
 
 # gdbserver - 1337

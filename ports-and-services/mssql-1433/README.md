@@ -1,6 +1,9 @@
 ---
 icon: database
 description: MSSQL exploitation notes for credential testing, mssqlclient access, xp_cmdshell, PowerShell payload delivery, and reverse shells.
+layout:
+  description:
+    visible: false
 ---
 
 # MSSQL - 1433

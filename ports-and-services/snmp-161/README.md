@@ -1,6 +1,9 @@
 ---
 icon: circle-nodes
 description: SNMP enumeration notes for community strings, OID walking, information disclosure, credentials, and scheduled task leaks.
+layout:
+  description:
+    visible: false
 ---
 
 # SNMP - 161

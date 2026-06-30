@@ -1,6 +1,9 @@
 ---
 icon: gears
 description: distcc CVE-2004-2687 validation and remote command execution with Nmap, Python exploit code, and reverse shells.
+layout:
+  description:
+    visible: false
 ---
 
 # distcc - 3632

@@ -1,6 +1,9 @@
 ---
 icon: share-nodes
 description: NFS enumeration notes for exported shares, mount permissions, readable backups, configuration files, and credential discovery.
+layout:
+  description:
+    visible: false
 ---
 
 # NFS - 2049

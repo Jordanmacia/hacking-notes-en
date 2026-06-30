@@ -1,6 +1,9 @@
 ---
 icon: circle-nodes
 description: SNMP information disclosure through snmpbulkwalk output containing credentials and cron-related data.
+layout:
+  description:
+    visible: false
 ---
 
 # SNMP - Information Disclosure (cron job)

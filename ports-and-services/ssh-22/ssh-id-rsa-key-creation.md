@@ -1,6 +1,9 @@
 ---
 icon: terminal
 description: SSH public key access by generating an id_rsa key and appending the public key to authorized_keys.
+layout:
+  description:
+    visible: false
 ---
 
 # SSH - id_rsa Key Creation

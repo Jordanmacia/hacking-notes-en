@@ -1,6 +1,9 @@
 ---
 icon: network-wired
 description: Creating a temporary SMB file share with smbserver.py for file transfer during penetration tests.
+layout:
+  description:
+    visible: false
 ---
 
 # SMBServer (SMB Tool)

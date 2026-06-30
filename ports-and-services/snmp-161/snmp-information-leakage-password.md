@@ -1,6 +1,9 @@
 ---
 icon: circle-nodes
 description: SNMP password disclosure by converting leaked hexadecimal values to readable ASCII.
+layout:
+  description:
+    visible: false
 ---
 
 # SNMP - Information Disclosure (password)

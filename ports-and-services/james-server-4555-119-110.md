@@ -1,6 +1,9 @@
 ---
 icon: envelope
 description: Apache James enumeration across NNTP, remote administration, POP3 mailbox access, password reset abuse, and credential discovery.
+layout:
+  description:
+    visible: false
 ---
 
 # James Server - 4555/119/110

@@ -2,23 +2,8 @@
 icon: terminal
 description: SSH enumeration notes for brute force testing, user enumeration, key-based access, and credential validation.
 layout:
-  width: default
-  title:
-    visible: true
   description:
-    visible: true
-  tableOfContents:
-    visible: true
-  outline:
-    visible: true
-  pagination:
     visible: false
-  metadata:
-    visible: true
-  tags:
-    visible: true
-  actions:
-    visible: true
 ---
 
 # SSH - 22

@@ -1,6 +1,9 @@
 ---
 icon: network-wired
 description: SMB user enumeration with NetExec to identify Active Directory account descriptions and leaked credentials.
+layout:
+  description:
+    visible: false
 ---
 
 # NetExec (SMB Tool)

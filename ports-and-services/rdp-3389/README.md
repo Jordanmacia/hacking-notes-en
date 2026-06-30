@@ -1,6 +1,9 @@
 ---
 icon: desktop
 description: RDP notes for brute force checks, credential validation, BlueKeep detection, and remote desktop access during penetration tests.
+layout:
+  description:
+    visible: false
 ---
 
 # RDP - 3389

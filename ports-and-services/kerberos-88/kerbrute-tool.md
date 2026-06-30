@@ -1,6 +1,9 @@
 ---
 icon: ticket
 description: Kerberos user enumeration with Kerbrute and generated username wordlists.
+layout:
+  description:
+    visible: false
 ---
 
 # Kerbrute - Tool

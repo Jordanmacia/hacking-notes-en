@@ -1,6 +1,9 @@
 ---
 icon: desktop
 description: RDP brute force testing with Hydra and credentialed access with xfreerdp.
+layout:
+  description:
+    visible: false
 ---
 
 # RDP - Brute Force Attack

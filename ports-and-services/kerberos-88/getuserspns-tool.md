@@ -1,6 +1,9 @@
 ---
 icon: ticket
 description: Kerberoasting with Impacket GetUserSPNs.py to request and crack TGS tickets for SPN accounts.
+layout:
+  description:
+    visible: false
 ---
 
 # GetUserSPNs - Tool

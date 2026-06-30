@@ -1,6 +1,9 @@
 ---
 icon: folder-open
 description: FTP brute force testing with Hydra and Nmap version enumeration.
+layout:
+  description:
+    visible: false
 ---
 
 # FTP - Brute Force Attack

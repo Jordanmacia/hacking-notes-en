@@ -1,6 +1,9 @@
 ---
 icon: network-wired
 description: SMB share enumeration and null-session access with smbclient.
+layout:
+  description:
+    visible: false
 ---
 
 # smbclient (SMB Tool)

@@ -2,23 +2,8 @@
 icon: folder-open
 description: FTP enumeration notes for anonymous access, brute force checks, file upload abuse, web shells, and reverse shells.
 layout:
-  width: default
-  title:
-    visible: true
   description:
-    visible: true
-  tableOfContents:
-    visible: true
-  outline:
-    visible: true
-  pagination:
     visible: false
-  metadata:
-    visible: true
-  tags:
-    visible: true
-  actions:
-    visible: true
 ---
 
 # FTP - 21

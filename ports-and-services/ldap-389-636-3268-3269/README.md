@@ -1,6 +1,9 @@
 ---
 icon: folder-tree
 description: LDAP enumeration notes for naming contexts, Active Directory objects, users, groups, authenticated binds, and sensitive attributes.
+layout:
+  description:
+    visible: false
 ---
 
 # LDAP - 389/636/3268/3269

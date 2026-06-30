@@ -1,9 +1,12 @@
 ---
+icon: network-wired
 description: >-
   Port and service enumeration notes for penetration testing, including FTP,
   SSH, SMB, Kerberos, LDAP, SNMP, WinRM, RDP, databases, C2 panels, and exposed
   management services.
-icon: network-wired
+layout:
+  description:
+    visible: false
 ---
 
 # Ports and Services

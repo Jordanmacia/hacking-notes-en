@@ -1,6 +1,9 @@
 ---
 icon: windows
 description: WinRM notes for Evil-WinRM access, brute force testing, Pass-the-Hash, certificate authentication, and remote PowerShell administration.
+layout:
+  description:
+    visible: false
 ---
 
 # WinRM - 5986
