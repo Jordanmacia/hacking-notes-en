@@ -25,13 +25,15 @@ layout:
 
 # Nmap
 
+Nmap is used during reconnaissance to identify live hosts, open ports, service versions, operating systems, NSE script results, and potential attack paths.
+
 {% hint style="info" %}
 **Nmap**, which stands for "_Network Mapper_", is an open source tool used to explore and audit networks, as well as discover hosts and services on a network. It was originally created by Gordon Lyon, also known as Fyodor Vaskovich. Nmap provides network scanning capabilities that allow users to discover devices connected to a network, identify services running on those devices, and obtain detailed information about the network configuration.
 {% endhint %}
 
 #### Common commands and explanation of parameters:
 
-## **Scan de ports**
+## **Port scan**
 
 ```bash
 nmap --open -p- -sS --min-rate 5000 -vvv -n -Pn 192.168.0.1 -oG allPorts

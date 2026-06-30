@@ -7,6 +7,8 @@ icon: unlock-keyhole
 
 # Leaks & Passwords
 
+Credential leak analysis helps identify exposed emails, reused passwords, breached accounts, hashes, and password patterns that may affect the target organization.
+
 ## Secure passwords:
 
 {% embed url="https://www.security.org/how-secure-is-my-password/" %}

@@ -27,7 +27,7 @@ layout:
 
 # Offensive Cybersecurity Notes
 
-<h2 align="center">Offensive Security Knowledge Base</h2>
+<h2 align="center">Offensive Security Notes</h2>
 
 <p align="center"><em><mark style="color:$primary;">"To better protect, you must first understand the art of attack."</mark></em></p>
 

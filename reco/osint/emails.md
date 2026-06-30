@@ -7,6 +7,8 @@ icon: envelope-open
 
 # Emails
 
+Email OSINT helps identify valid addresses, naming patterns, employee accounts, exposed inboxes, and potential usernames for password spraying or phishing simulations.
+
 ## Location of email addresses:
 
 {% hint style="info" %}

@@ -7,6 +7,8 @@ icon: fingerprint
 
 # Web Profiling
 
+Web profiling identifies the target technology stack, including CMS, frameworks, web servers, JavaScript libraries, analytics tools, security products, and exposed versions.
+
 {% hint style="info" %}
 There are many ways to learn about the technologies used by a website. Thanks to different tools accessible from the console, browser extensions or specialized sites, you can obtain detailed information on the technologies used by a page. Here are several methods to identify them:
 {% endhint %}

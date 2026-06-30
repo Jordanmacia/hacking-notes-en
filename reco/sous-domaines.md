@@ -25,6 +25,8 @@ layout:
 
 # Subdomains
 
+Subdomain enumeration expands the target attack surface by discovering public hosts, DNS records, virtual hosts, certificate transparency entries, and indexed infrastructure.
+
 {% hint style="info" %}
 There are various techniques for discovering the subdomains associated with a website. These techniques can be performed using online tools or directly from the console, and vary depending on the objectives and available resources. Here are several tools you can use for this task, with detailed example commands.
 {% endhint %}

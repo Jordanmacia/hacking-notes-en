@@ -25,6 +25,8 @@ layout:
 
 # Web Fuzzing
 
+Web fuzzing helps discover hidden directories, files, extensions, parameters, virtual hosts, and exposed resources during web application reconnaissance.
+
 {% hint style="info" %}
 There are many tools and methods for discovering directories and files on websites, either from the command line or through online resources. Here are the main approaches and the most useful tools:
 {% endhint %}

@@ -7,6 +7,8 @@ icon: image
 
 # Metadata
 
+Metadata analysis extracts hidden information from files and images, including EXIF data, geolocation, usernames, software versions, timestamps, and document properties.
+
 ## Locating photographs by metadata:
 
 ### Exiftool: <a href="#exiftool" id="exiftool"></a>

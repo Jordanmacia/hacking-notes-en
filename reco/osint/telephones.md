@@ -7,6 +7,8 @@ icon: mobile-screen-button
 
 # Phones
 
+Phone number OSINT can reveal carriers, regions, temporary numbers, spam reports, linked profiles, business records, and other identity traces.
+
 {% hint style="warning" %}
 Phone number analysis is a key tool in Open Source Intelligence (OSINT) investigations. Here is an optimized and enriched guide to maximize the use of resources in this type of investigation.
 {% endhint %}
@@ -41,7 +43,7 @@ There are tools and platforms dedicated to obtaining information associated with
 
 > Specializing in identifying numbers that might be spam or scams. Allows you to view comments and ratings from other users regarding the number.
 
-## Bots Telegram :
+## Telegram bots:
 
 {% hint style="info" %}
 Telegram is a great ally in OSINT investigations thanks to its bots. Some specialized bots for phone numbers include:
