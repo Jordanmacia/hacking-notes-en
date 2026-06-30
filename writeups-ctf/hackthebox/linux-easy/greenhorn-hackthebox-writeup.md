@@ -35,21 +35,21 @@ layout:
 
 ## Reconnaissance: <a href="#reconnaissance" id="reconnaissance"></a>
 
-**Création de l'espace de travail :**
+**Creation of the workspace:**
 
-Nous établirons notre espace de travail en créant trois dossiers pour stocker les contenus importants, les exploits et les résultats de la reconnaissance à l'aide de Nmap.
+We will establish our workspace by creating three folders to store important content, exploits and reconnaissance results using Nmap.
 
 <figure><img src="../../../.gitbook/assets/image (1433).png" alt="" width="563"><figcaption></figcaption></figure>
 
-**Vérification de la Connectivité VPN**
+**VPN Connectivity Check**
 
-Vérification de la connexion VPN pour assurer une communication stable avec la machine cible.
+Checking the VPN connection to ensure stable communication with the target machine.
 
 <figure><img src="../../../.gitbook/assets/image (1434).png" alt="" width="563"><figcaption></figcaption></figure>
 
-**Recherche des ports ouverts avec Nmap :**
+**Searching for open ports with Nmap:**
 
-Exploration des ports ouverts et exportation dans le fichier "allPorts" dans le répertoire Nmap:
+Exploring open ports and exporting to the "allPorts" file in the Nmap directory:
 
 ```bash
 nmap -p- --open -sS --min-rate 5000 -vvv -n -Pn 10.10.11.25 -oG allPorts
@@ -57,15 +57,15 @@ nmap -p- --open -sS --min-rate 5000 -vvv -n -Pn 10.10.11.25 -oG allPorts
 
 <figure><img src="../../../.gitbook/assets/image (1435).png" alt=""><figcaption></figcaption></figure>
 
-**Analyse des ports ouverts avec extractPorts:**
+**Scanning open ports with extractPorts:**
 
-Utilisation de la fonction extractPorts pour afficher de manière synthétique les ports ouverts et les copier dans le clipboard (22,80,3000)
+Using the extractPorts function to synthetically display open ports and copy them to the clipboard (22,80,3000)
 
 <figure><img src="../../../.gitbook/assets/image (1436).png" alt="" width="563"><figcaption></figcaption></figure>
 
-**Scan de la version des ports avec Nmap:**
+**Port version scan with Nmap:**
 
-Utilisation de Nmap pour scanner la version des ports et extraction des informations dans le fichier "targeted" :
+Using Nmap to scan the port version and extract the information into the "targeted" file:
 
 ```bash
 nmap -sCV -p80,22,3000 10.10.11.25 -oN targeted
@@ -73,21 +73,21 @@ nmap -sCV -p80,22,3000 10.10.11.25 -oN targeted
 
 <figure><img src="../../../.gitbook/assets/image (1437).png" alt=""><figcaption></figcaption></figure>
 
-Pour résoudre les noms de domaine en adresses IP via DNS, on insère dans le fichier `/etc/hosts` le nom de domaine associé à son adresse IP
+To resolve domain names into IP addresses via DNS, insert the domain name associated with its IP address into the `/etc/hosts` file.
 
 <figure><img src="../../../.gitbook/assets/image (1438).png" alt="" width="563"><figcaption></figcaption></figure>
 
-### **Découverte de mots de passe :**
+### **Password Discovery:**
 
-Sur le port 3000, nous trouvons un service exposé de type Git, similaire à GitHub, mais destiné à un usage interne en entreprise
+On port 3000 we find a Git-like exposed service, similar to GitHub, but intended for internal corporate use
 
 <figure><img src="../../../.gitbook/assets/image (1440).png" alt=""><figcaption></figcaption></figure>
 
-Nous procédons à la création d'un compte
+We proceed to create an account
 
 <figure><img src="../../../.gitbook/assets/image (1427).png" alt=""><figcaption></figcaption></figure>
 
-Parmi les fichiers du projet, nous trouvons un fichier contenant un mot de passe dans "`pass.php`" :
+Among the project files we find a file containing a password in "`pass.php`":
 
 <figure><img src="../../../.gitbook/assets/image (1425).png" alt=""><figcaption></figcaption></figure>
 
@@ -97,7 +97,7 @@ d5443aef1b64544f3685bf112f6c405218c573c7279a831b1fe9612e3a4d770486743c5580556c0d
 
 <figure><img src="../../../.gitbook/assets/image (1424).png" alt=""><figcaption></figcaption></figure>
 
-Ce hash est en SHA512. Après décryptage, nous obtenons le mot de passe **`iloveyou1`**.
+This hash is in SHA512. After decryption, we obtain the password **`iloveyou1`**.
 
 {% embed url="https://10015.io/tools/sha512-encrypt-decrypt" %}
 
@@ -105,15 +105,15 @@ Ce hash est en SHA512. Après décryptage, nous obtenons le mot de passe **`ilov
 
 ## Vulnerability Pluck (cms): <a href="#vulnerabilite-chamilo-gestionnaire-de-contenu" id="vulnerabilite-chamilo-gestionnaire-de-contenu"></a>
 
-Sur le port 80, nous trouvons un service web Pluck.
+On port 80 we find a Pluck web service.
 
 <figure><img src="../../../.gitbook/assets/image (1439).png" alt=""><figcaption></figcaption></figure>
 
-Le fichier `login.php` demande un mot de passe pour accéder à l'interface du gestionnaire.
+The `login.php` file requires a password to access the manager interface.
 
 <figure><img src="../../../.gitbook/assets/image (1422).png" alt=""><figcaption></figcaption></figure>
 
-Le gestionnaire de contenue a une version `4.7.18`, vulnérable à une exécution de code à distance (RCE).
+The content manager has a version `4.7.18`, vulnerable to remote code execution (RCE).
 
 <figure><img src="../../../.gitbook/assets/image (1423).png" alt=""><figcaption></figcaption></figure>
 
@@ -121,24 +121,24 @@ Le gestionnaire de contenue a une version `4.7.18`, vulnérable à une exécutio
 
 ### Fase d'exploitation:
 
-1. Cloner le dépôt contenant le script d'exploit :
+1. Clone the repository containing the exploit script:
 
 ```bash
 git clone https://github.com/Rai2en/CVE-2023-50564_Pluck-v4.7.18_PoC.git
 cd CVE-2023-50564_Pluck-v4.7.18_PoC
 ```
 
-2. Nous modifions le script `poc.py` avec l'adresse IP du serveur et le mot de passe "_iloveyou1_".
+2. We modify the `poc.py` script with the server IP address and the password "_iloveyou1_".
 
 <figure><img src="../../../.gitbook/assets/image (2254).png" alt=""><figcaption></figcaption></figure>
 
-2. Ensuite, nous créons un fichier `payload.zip` contenant [`shell.php`](https://raw.githubusercontent.com/pentestmonkey/php-reverse-shell/refs/heads/master/php-reverse-shell.php), avec les champs \<your\_ip> et ajustés pour correspondre à notre IP et au port d'écoute.
+2. Next, we create a file `payload.zip` containing [__KEEP_1__](__KEEP_2__), with the fields \<your\_ip> and adjusted to match our IP and listening port.
 
 <figure><img src="../../../.gitbook/assets/image (1429).png" alt="" width="563"><figcaption></figcaption></figure>
 
 <figure><img src="../../../.gitbook/assets/image (1430).png" alt="" width="512"><figcaption></figcaption></figure>
 
-5. Nous exécutons le script d'exploitation :
+5. We run the exploitation script:
 
 ```bash
 python poc.py
@@ -148,11 +148,11 @@ python poc.py
 
 <figure><img src="../../../.gitbook/assets/image (1420).png" alt=""><figcaption></figcaption></figure>
 
-En parallèle, nous ouvrons une session d'écoute sur le port `4444` avec Netcat et obtenons l'accès au serveur en tant qu'utilisateur `www-data`.
+At the same time, we open a listening session on port `4444` with Netcat and gain access to the server as user `www-data`.
 
 <figure><img src="../../../.gitbook/assets/image (1421).png" alt=""><figcaption></figcaption></figure>
 
-En inspectant le fichier `/etc/passwd`, nous découvrons l'utilisateur "junior". Nous réussissons à nous connecter avec le mot de passe **iloveyou1** :
+By inspecting the `/etc/passwd` file, we discover the user "junior". We succeed in connecting with the password **iloveyou1**:
 
 <figure><img src="../../../.gitbook/assets/image (1419).png" alt=""><figcaption></figcaption></figure>
 
@@ -162,8 +162,8 @@ En inspectant le fichier `/etc/passwd`, nous découvrons l'utilisateur "junior".
 
 ## Privilege Escalation: <a href="#elevation-de-privileges" id="elevation-de-privileges"></a>
 
-1. Nous localisons le fichier PDF : `Using OpenVAS.pdf`.
-2. Transfer le fichier à l'aide de Python 3 en exécutant:
+1. We locate the PDF file: `Using OpenVAS.pdf`.
+2. Transfer the file using Python 3 by running:
 
 ```bash
 python3 -m http.server 1234
@@ -171,20 +171,20 @@ python3 -m http.server 1234
 
 <figure><img src="../../../.gitbook/assets/image (2256).png" alt="" width="563"><figcaption></figcaption></figure>
 
-3. Nous téléchargeons le fichier PDF avec la commande suivante :
+3. We download the PDF file with the following command:
 
 <pre class="language-bash"><code class="lang-bash"><strong>wget http://10.10.11.25:1234/Using%20OpenVAS.pdf
 </strong></code></pre>
 
 <figure><img src="../../../.gitbook/assets/image (2257).png" alt=""><figcaption></figcaption></figure>
 
-À l'ouverture de ce fichier, nous découvrons le mot de passe pixelisé pour le compte administrateur
+When opening this file, we discover the pixelated password for the administrator account
 
 <figure><img src="../../../.gitbook/assets/image (2258).png" alt=""><figcaption></figcaption></figure>
 
-### Décryptage du mot de passe :
+### Password decryption:
 
-Pour déchiffrer le mot de passe masqué, nous utilisons le logiciel Depix :
+To crack the hidden password, we use Depix software:
 
 {% embed url="https://github.com/spipm/Depix" %}
 
@@ -195,7 +195,7 @@ git clone https://github.com/spipm/Depix
 cd Depix
 ```
 
-Ensuite, nous exécutons la commande :
+Next, we execute the command:
 
 ```bash
 python3 depix.py \
@@ -206,13 +206,13 @@ python3 depix.py \
 
 <figure><img src="../../../.gitbook/assets/image (2260).png" alt=""><figcaption></figcaption></figure>
 
-Le mot de passe déchiffré est :
+The decrypted password is:
 
 <figure><img src="../../../.gitbook/assets/image (2265).png" alt=""><figcaption></figcaption></figure>
 
 `sidefromsidetheothersidesidefromsidetheotherside`
 
-Nous nous connectons en tant qu'utilisateur root avec ce mot de passe.
+We log in as root user with this password.
 
 <figure><img src="../../../.gitbook/assets/image (2262).png" alt="" width="554"><figcaption></figcaption></figure>
 

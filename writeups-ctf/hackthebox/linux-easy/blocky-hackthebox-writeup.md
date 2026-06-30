@@ -35,19 +35,19 @@ layout:
 
 ## Reconnaissance
 
-**Création de l'espace de travail :**
+**Creation of the workspace:**
 
-Nous établirons notre espace de travail en créant trois dossiers pour stocker les contenus importants, les exploits et les résultats de la reconnaissance à l'aide de Nmap.
+We will establish our workspace by creating three folders to store important content, exploits and reconnaissance results using Nmap.
 
 <figure><img src="../../../.gitbook/assets/image (952).png" alt=""><figcaption></figcaption></figure>
 
-**Vérification de la Connectivité VPN**
+**VPN Connectivity Check**
 
-Vérification de la connexion VPN pour assurer une communication stable avec la machine cible.
+Checking the VPN connection to ensure stable communication with the target machine.
 
 <figure><img src="../../../.gitbook/assets/image (953).png" alt=""><figcaption></figcaption></figure>
 
-**Recherche des ports ouverts avec Nmap :** Exploration des ports ouverts et exportation dans le fichier "allPorts" dans le répertoire Nmap :
+**Searching for open ports with Nmap:** Exploring open ports and exporting to the "allPorts" file in the Nmap directory:
 
 ```bash
 nmap -p- --open -sS -n -Pn --min-rate 5000 10.10.10.37 -oG allPorts
@@ -55,11 +55,11 @@ nmap -p- --open -sS -n -Pn --min-rate 5000 10.10.10.37 -oG allPorts
 
 <figure><img src="../../../.gitbook/assets/{D8CC492B-5DFE-40C4-9CB5-074FECAB3AF3}.png" alt=""><figcaption></figcaption></figure>
 
-**Analyse des ports ouverts avec extractport :** Utilisation de la fonction extractport pour afficher de manière synthétique les ports ouverts et les copier dans le presse-papiers. (21.22.80,25565)
+**Analysis of open ports with extractport:** Using the extractport function to synthetically display open ports and copy them to the clipboard. (21.22.80,25565)
 
 <figure><img src="../../../.gitbook/assets/image (954).png" alt=""><figcaption></figcaption></figure>
 
-**Scan de la version des ports avec Nmap :** Utilisation de Nmap pour scanner la version des ports et extraction des informations dans le fichier "targeted" :
+**Scanning the port version with Nmap:** Using Nmap to scan the port version and extracting the information into the "targeted" file:
 
 ```bash
 nmap -sCV -p21,22,80,25565 10.10.10.37 -oN targeted
@@ -73,9 +73,9 @@ nmap -sCV -p21,22,80,25565 10.10.10.37 -oN targeted
 
 <figure><img src="../../../.gitbook/assets/{FFA085C0-2D66-45F3-9B65-AEC3E396A7E2}.png" alt=""><figcaption></figcaption></figure>
 
-**Énumération des répertoires avec Gobuster :**
+**Enumeration of directories with Gobuster:**
 
-Nous utilisons **Gobuster** pour énumérer les répertoires sur le serveur web de la machine cible.
+We use **Gobuster** to enumerate directories on the target machine's web server.
 
 ```bash
 gobuster dir -u http://blocky.htb/ -w /usr/share/SecLists/Discovery/Web-Content/directory-list-2.3-medium.txt -t 100
@@ -83,27 +83,27 @@ gobuster dir -u http://blocky.htb/ -w /usr/share/SecLists/Discovery/Web-Content/
 
 <figure><img src="../../../.gitbook/assets/image (957).png" alt=""><figcaption></figcaption></figure>
 
-Nous découvrons un répertoire nommé **plugins**.
+We discover a directory named **plugins**.
 
 <figure><img src="../../../.gitbook/assets/image (958).png" alt=""><figcaption></figcaption></figure>
 
-**Téléchargement et extraction du fichier BlockyCore.jar :**
+**Downloading and extracting the BlockyCore.jar file:**
 
-Nous téléchargeons le fichier **BlockyCore.jar**, qui semble être un plugin personnalisé. Ensuite, nous extrayons son contenu.
+We download the **BlockyCore.jar** file, which appears to be a custom plugin. Then we extract its contents.
 
 ```java
 jar xf BlockyCore.jar
 ```
 
-#### Décompilation du fichier BlockyCore.class
+#### Decompiling the BlockyCore.class file
 
-Dans le fichier extrait, nous trouvons un fichier **BlockyCore.class**. Nous le décompilons à l'aide de **javap** pour examiner son contenu
+In the extracted file we find a **BlockyCore.class** file. We decompile it using **javap** to examine its contents
 
 ```bash
 javap -c BlockyCore.class
 ```
 
-Nous trouvons un ensemble de crédentiels pour la base de données :
+We find a set of credentials for the database:
 
 * **localhost**
 * **root**
@@ -111,15 +111,15 @@ Nous trouvons un ensemble de crédentiels pour la base de données :
 
 <figure><img src="../../../.gitbook/assets/image (959).png" alt=""><figcaption></figcaption></figure>
 
-#### Accès à la base de données via PhpMyAdmin
+#### Database access via PhpMyAdmin
 
-En utilisant les informations d'identification extraites, nous nous connectons à **PhpMyAdmin** et découvrons une table dans la base de données contenant un utilisateur nommé **notch**.
+Using the extracted credentials, we log in to **PhpMyAdmin** and discover a table in the database containing a user named **notch**.
 
 <figure><img src="../../../.gitbook/assets/image (960).png" alt=""><figcaption></figcaption></figure>
 
-**Connexion par SSH :**
+**Connection by SSH:**
 
-Nous utilisons le mot de passe **`8YsqfCTnvxAUeduzjNSXe22`** pour l'utilisateur **notch** et réussissons à nous connecter.
+We use the password **`8YsqfCTnvxAUeduzjNSXe22`** for user **notch** and successfully log in.
 
 <figure><img src="../../../.gitbook/assets/image (961).png" alt=""><figcaption></figcaption></figure>
 
@@ -129,12 +129,12 @@ Nous utilisons le mot de passe **`8YsqfCTnvxAUeduzjNSXe22`** pour l'utilisateur 
 
 ## Privilege Escalation
 
-Nous remarquons que l'utilisateur appartient au groupe **sudo**, ce qui nous permet d'utiliser **sudo** pour élever nos privilèges
+We notice that the user belongs to the **sudo** group, which allows us to use **sudo** to elevate our privileges
 
 <figure><img src="../../../.gitbook/assets/image (963).png" alt=""><figcaption></figcaption></figure>
 
-**Exécution de la commande sudo su :**\
-Nous exécutons la commande suivante pour obtenir un shell root :
+**Running the sudo su command:**\
+We run the following command to get a root shell:
 
 ```bash
 sudo su

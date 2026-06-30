@@ -33,21 +33,21 @@ layout:
 
 ## Reconnaissance:
 
-**Création de l'espace de travail :**
+**Creation of the workspace:**
 
-Nous établirons notre espace de travail en créant trois dossiers pour stocker les contenus importants, les exploits et les résultats de la reconnaissance à l'aide de Nmap.
+We will establish our workspace by creating three folders to store important content, exploits and reconnaissance results using Nmap.
 
 <figure><img src="../../../.gitbook/assets/image (982).png" alt=""><figcaption></figcaption></figure>
 
-**Vérification de la Connectivité VPN**
+**VPN Connectivity Check**
 
-Vérification de la connexion VPN pour assurer une communication stable avec la machine cible.
+Checking the VPN connection to ensure stable communication with the target machine.
 
 <figure><img src="../../../.gitbook/assets/image (983).png" alt=""><figcaption></figcaption></figure>
 
-**Recherche des ports ouverts avec Nmap :**
+**Searching for open ports with Nmap:**
 
-Exploration des ports ouverts et exportation dans le fichier "allPorts" dans le répertoire Nmap:
+Exploring open ports and exporting to the "allPorts" file in the Nmap directory:
 
 ```bash
 nmap -p- --open -sS -n -Pn --min-rate 5000 10.10.10.48 -oG allPorts
@@ -55,15 +55,15 @@ nmap -p- --open -sS -n -Pn --min-rate 5000 10.10.10.48 -oG allPorts
 
 <figure><img src="../../../.gitbook/assets/image (984).png" alt=""><figcaption></figcaption></figure>
 
-**Analyse des ports ouverts avec extractPorts:**
+**Scanning open ports with extractPorts:**
 
-Utilisation de la fonction extractPorts pour afficher de manière synthétique les ports ouverts et les copier dans le clipboard (22,53,80,1178,32400,32469)
+Using the extractPorts function to synthetically display open ports and copy them to the clipboard (22,53,80,1178,32400,32469)
 
 <figure><img src="../../../.gitbook/assets/image (985).png" alt="" width="563"><figcaption></figcaption></figure>
 
-Scan de la version des ports avec Nmap:
+Port version scan with Nmap:
 
-Utilisation de Nmap pour scanner la version des ports et extraction des informations dans le fichier "targeted" :
+Using Nmap to scan the port version and extract the information into the "targeted" file:
 
 ```bash
 nmap -sCV -p22,53,80,1178,32400,32469 10.10.10.48 -oN targeted
@@ -73,28 +73,28 @@ nmap -sCV -p22,53,80,1178,32400,32469 10.10.10.48 -oN targeted
 
 ## Port 80 - Pi-hole
 
-Lors de l'analyse du port 80, l'outil Wappalyzer ne révèle aucune information significative.
+When scanning port 80, the Wappalyzer tool does not reveal any significant information.
 
 <figure><img src="../../../.gitbook/assets/image (987).png" alt=""><figcaption></figcaption></figure>
 
-Cependant, après avoir effectué un peu de fuzzing, nous découvrons un répertoire "`admin`" associé à Pi-hole, contenant un panneau de connexion.
+However, after doing a bit of fuzzing, we discover a directory "`admin`" associated with Pi-hole, containing a login panel.
 
 <figure><img src="../../../.gitbook/assets/image (988).png" alt=""><figcaption></figcaption></figure>
 
-Nous recherchons alors des identifiants par défaut sur Internet et trouvons les informations suivantes :
+We then search the Internet for default credentials and find the following information:
 
 * **Utilisateur :** pi
-* **Mot de passe :** raspberry
+* **Password:** raspberry
 
 <figure><img src="../../../.gitbook/assets/image (989).png" alt=""><figcaption></figcaption></figure>
 
-Nous tentons de nous connecter via SSH, car le port 22 est ouvert :
+We are trying to connect via SSH because port 22 is open:
 
 ```bash
 ssh pi@10.10.10.48
 ```
 
-La connexion est réussie.
+The connection is successful.
 
 <figure><img src="../../../.gitbook/assets/image (990).png" alt=""><figcaption></figcaption></figure>
 
@@ -104,7 +104,7 @@ La connexion est réussie.
 
 ## **Privilege Escalation :**
 
-**Groupe Sudo :** En vérifiant les groupes d'utilisateurs, nous constatons que l'utilisateur "pi" appartient au groupe sudo. Étant donné que nous connaissons déjà son mot de passe, nous pouvons obtenir les privilèges root.
+**Sudo Group:** Checking the user groups, we see that the user "pi" belongs to the sudo group. Since we already know its password, we can gain root privileges.
 
 ```bash
 id
@@ -112,7 +112,7 @@ id
 
 <figure><img src="../../../.gitbook/assets/image (991).png" alt=""><figcaption></figcaption></figure>
 
-Ensuite, nous exécutons `sudo su` et saisissons le mot de passe de l'utilisateur "pi" :
+Next, we run `sudo su` and enter the password for user "pi":
 
 ```bash
 sudo su
@@ -120,11 +120,11 @@ sudo su
 
 ### Flag root.txt
 
-**Récupération du fichier root.txt :** L'attaquant nous informe qu'il a perdu le fichier `root.txt` et qu'il faut le chercher dans une sauvegarde sur une clé USB.
+**Recovery of the root.txt file:** The attacker informs us that he has lost the `root.txt` file and that we must look for it in a backup on a USB key.
 
 <figure><img src="../../../.gitbook/assets/image (993).png" alt=""><figcaption></figcaption></figure>
 
-Nous procédons à une recherche des périphériques USB connectés et trouvons un disque `/dev/sdb`
+We search for connected USB devices and find a `/dev/sdb` disk
 
 ```bash
 df -h 
@@ -132,7 +132,7 @@ df -h
 
 <figure><img src="../../../.gitbook/assets/image (994).png" alt="" width="563"><figcaption></figcaption></figure>
 
-En tentant de lire directement ce disque, les données sont illisibles. Toutefois, après avoir utilisé la commande `strings`, nous parvenons à récupérer des informations lisibles à partir du périphérique :
+When attempting to read this disc directly, the data is unreadable. However, after using the `strings` command, we are able to recover readable information from the device:
 
 <figure><img src="../../../.gitbook/assets/image (995).png" alt=""><figcaption></figcaption></figure>
 

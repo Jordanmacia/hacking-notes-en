@@ -34,21 +34,21 @@ Skills:
 
 ## Reconnaissance
 
-**Création de l'espace de travail :**
+**Creation of the workspace:**
 
-Nous établirons notre espace de travail en créant trois dossiers pour stocker les contenus importants, les exploits et les résultats de la reconnaissance à l'aide de Nmap.
+We will establish our workspace by creating three folders to store important content, exploits and reconnaissance results using Nmap.
 
 <figure><img src="../../../.gitbook/assets/image (2635).png" alt="" width="563"><figcaption></figcaption></figure>
 
-**Vérification de la Connectivité VPN**
+**VPN Connectivity Check**
 
-Vérification de la connexion VPN pour assurer une communication stable avec la machine cible.
+Checking the VPN connection to ensure stable communication with the target machine.
 
 <figure><img src="../../../.gitbook/assets/image (2636).png" alt="" width="563"><figcaption></figcaption></figure>
 
-**Recherche des ports ouverts avec Nmap :**
+**Searching for open ports with Nmap:**
 
-Exploration des ports ouverts et exportation dans le fichier "allPorts" dans le répertoire Nmap:
+Exploring open ports and exporting to the "allPorts" file in the Nmap directory:
 
 ```bash
 nmap -p- --open -sS -n -Pn -vvv --min-rate 5000 10.10.10.245 -oG allPorts
@@ -56,15 +56,15 @@ nmap -p- --open -sS -n -Pn -vvv --min-rate 5000 10.10.10.245 -oG allPorts
 
 <figure><img src="../../../.gitbook/assets/image (2638).png" alt=""><figcaption></figcaption></figure>
 
-**Analyse des ports ouverts avec extractPorts:**
+**Scanning open ports with extractPorts:**
 
-Utilisation de la fonction extractPorts pour afficher de manière synthétique les ports ouverts et les copier dans le clipboard (21,22,80)
+Using the extractPorts function to synthetically display open ports and copy them to the clipboard (21,22,80)
 
 <figure><img src="../../../.gitbook/assets/image (2639).png" alt=""><figcaption></figcaption></figure>
 
-#### Scan de la version des ports avec Nmap:
+#### Port version scan with Nmap:
 
-Utilisation de Nmap pour scanner la version des ports et extraction des informations dans le fichier "targeted" :
+Using Nmap to scan the port version and extract the information into the "targeted" file:
 
 ```bash
 nmap -sCV -p21,22,80 10.10.10.245 -oN targeted
@@ -76,7 +76,7 @@ nmap -sCV -p21,22,80 10.10.10.245 -oN targeted
 
 <figure><img src="../../../.gitbook/assets/image (2641).png" alt=""><figcaption></figcaption></figure>
 
-Nous accédons au service HTTP et découvrons une section intitulée **Security Snapshot**. Cette section permet de créer et de télécharger des fichiers **pcap** contenant des logs du système.
+We access the HTTP service and discover a section called **Security Snapshot**. This section allows you to create and download **pcap** files containing system logs.
 
 <figure><img src="../../../.gitbook/assets/image (2642).png" alt=""><figcaption></figcaption></figure>
 
@@ -84,38 +84,38 @@ Nous accédons au service HTTP et découvrons une section intitulée **Security 
 
 **Observation initiale**
 
-Après analyse des fichiers **pcap** avec Wireshark, aucun contenu directement exploitable n'est trouvé.
+After analyzing the **pcap** files with Wireshark, no directly usable content was found.
 
 <figure><img src="../../../.gitbook/assets/image (2643).png" alt=""><figcaption></figcaption></figure>
 
-Cependant, nous remarquons qu'à chaque téléchargement d'un fichier, un **snapshot** est créé. L'URL correspondante contient un paramètre indiquant l'identifiant du snapshot, par exemple : `snapshot_data=2`.
+However, we notice that each time a file is downloaded, a **snapshot** is created. The corresponding URL contains a parameter indicating the snapshot identifier, for example: `snapshot_data=2`.
 
 <figure><img src="../../../.gitbook/assets/image (2644).png" alt=""><figcaption></figcaption></figure>
 
-En modifiant manuellement le paramètre de l'URL pour accéder au snapshot 0, nous obtenons un fichier contenant des informations sensibles.
+By manually changing the URL parameter to access snapshot 0, we obtain a file containing sensitive information.
 
-### **Analyse avec Wireshark**
+### **Analysis with Wireshark**
 
-En examinant les trames du fichier **pcap**, nous identifions les crédentials d'un utilisateur :
+By examining the frames in the **pcap** file, we identify a user's credentials:
 
 * username: `nathan`
 * password: `Buck3tH4TF0RM3!`
 
 <figure><img src="../../../.gitbook/assets/image (2645).png" alt=""><figcaption></figcaption></figure>
 
-#### Exploitation des crédentials
+#### Use of credentials
 
-**Accès FTP**
+**FTP access**
 
-Nous utilisons les crédentials pour nous connecter au service FTP :
+We use credentials to connect to the FTP service:
 
-Connexion réussie. Nous récupérons le fichier **user.txt** contenant la première flag.
+Connection successful. We retrieve the **user.txt** file containing the first flag.
 
 <figure><img src="../../../.gitbook/assets/image (2646).png" alt=""><figcaption></figcaption></figure>
 
-**Accès SSH**
+**SSH access**
 
-En testant les mêmes crédentials pour une connexion SSH, nous obtenons un accès complet :
+By testing the same credentials for an SSH connection, we obtain full access:
 
 ```bash
 ssh nathan@10.10.10.245
@@ -130,7 +130,7 @@ Buck3tH4TF0RM3!
 
 #### Filtrage des **Capabilities**:
 
-Si nous filtrons par les capacités, Python 3.8 apparaît :
+If we filter by capabilities, Python 3.8 appears:
 
 ```bash
 getcap -r / 2>/dev/null
@@ -138,7 +138,7 @@ getcap -r / 2>/dev/null
 
 <figure><img src="../../../.gitbook/assets/image (890).png" alt="" width="554"><figcaption></figcaption></figure>
 
-Nous utilisons le site web [gtfobins](https://gtfobins.github.io/#+capabilities) pour obtenir de l'aide.
+We use the [gtfobins](__KEEP_0__) website for help.
 
 ```bash
 python3.8 -c 'import os; os.setuid(0); os.system("/bin/sh")'

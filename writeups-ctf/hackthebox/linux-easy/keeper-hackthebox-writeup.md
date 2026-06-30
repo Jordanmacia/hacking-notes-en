@@ -34,18 +34,18 @@ layout:
 
 ## Reconaisssance
 
-**Création de l'espace de travail :**
+**Creation of the workspace:**
 
-Nous établirons notre espace de travail en créant trois dossiers pour stocker les contenus importants, les exploits et les résultats de la reconnaissance à l'aide de Nmap.
+We will establish our workspace by creating three folders to store important content, exploits and reconnaissance results using Nmap.
 
 <figure><img src="../../../.gitbook/assets/image (2858).png" alt="" width="563"><figcaption></figcaption></figure>
 
-**Vérification de la Connectivité VPN**\
-Vérification de la connexion VPN pour assurer une communication stable avec la machine cible.
+**VPN Connectivity Check**\
+Checking the VPN connection to ensure stable communication with the target machine.
 
 <figure><img src="../../../.gitbook/assets/image (2859).png" alt="" width="563"><figcaption></figcaption></figure>
 
-**Recherche des ports ouverts avec Nmap : 22,80**
+**Searching for open ports with Nmap: 22.80**
 
 ```bash
 nmap -p- --open -n -Pn -vvv --min-rate 5000 10.10.11.227 -oG allPorts 
@@ -53,7 +53,7 @@ nmap -p- --open -n -Pn -vvv --min-rate 5000 10.10.11.227 -oG allPorts
 
 <figure><img src="../../../.gitbook/assets/image (2860).png" alt=""><figcaption></figcaption></figure>
 
-**Scan de la version des ports avec Nmap :** Utilisation de Nmap pour scanner la version des ports et extraction des informations dans le fichier "targeted" :
+**Scanning the port version with Nmap:** Using Nmap to scan the port version and extracting the information into the "targeted" file:
 
 ```bash
 nmap -sCV -p22,80 10.10.11.227 -oN targeted
@@ -63,21 +63,21 @@ nmap -sCV -p22,80 10.10.11.227 -oN targeted
 
 ### Port 80
 
-Nous découvrons le domaine **keeper.htb** et un sous-domaine **tickets.keeper.htb**.
+We discover the domain **keeper.htb** and a subdomain **tickets.keeper.htb**.
 
 <figure><img src="../../../.gitbook/assets/image (2862).png" alt=""><figcaption></figcaption></figure>
 
-Nous les ajoutons au fichier `/etc/hosts` :
+We add them to the `/etc/hosts` file:
 
 <figure><img src="../../../.gitbook/assets/image (2863).png" alt=""><figcaption></figcaption></figure>
 
 ## Request Tracker CMS
 
-En visitant **tickets.keeper.htb**, nous trouvons un panneau d'administration.
+Visiting **tickets.keeper.htb** we find an admin panel.
 
 <figure><img src="../../../.gitbook/assets/image (2864).png" alt=""><figcaption></figcaption></figure>
 
-Nous testons les identifiants par défaut de **Request Tracker** :
+We test the default credentials of **Request Tracker**:
 
 ```plaintext
 Username: root  
@@ -86,20 +86,20 @@ Password: password
 
 <figure><img src="../../../.gitbook/assets/image (2865).png" alt=""><figcaption></figcaption></figure>
 
-Connexion réussie !
+Connection successful!
 
 <figure><img src="../../../.gitbook/assets/image (2866).png" alt=""><figcaption></figcaption></figure>
 
-Dans la section **Admin → Users**, nous trouvons un compte utilisateur :
+In the **Admin → Users** section we find a user account:
 
 * User: Inorgaard@keeper.htb
 * Password: Welcome2023!
 
 <figure><img src="../../../.gitbook/assets/image (2867).png" alt=""><figcaption></figcaption></figure>
 
-#### Connexion SSH
+#### SSH connection
 
-Nous utilisons les identifiants trouvés pour nous connecter en SSH :
+We use the credentials found to connect via SSH:
 
 ```bash
 ssh Inorgaard@keeper.htb
@@ -113,9 +113,9 @@ ssh Inorgaard@keeper.htb
 
 ## Privilege Escalation
 
-### **Dump de la base de données KeePass**
+### **KeePass database dump**
 
-Nous trouvons un fichier ZIP `RT30000.zip` que nous téléchargeons sur notre machine :
+We find a ZIP file `RT30000.zip` which we download to our machine:
 
 ```bash
 python3 -m http.server 8080
@@ -127,62 +127,62 @@ wget http://10.10.11.227:8080/RT30000.zip
 
 <figure><img src="../../../.gitbook/assets/image (721).png" alt=""><figcaption></figcaption></figure>
 
-Après extraction, nous obtenons :
+After extraction, we obtain:
 
 * **KeePassDumpFull.dmp**
 * **passcodes.kdbx**
 
 <figure><img src="../../../.gitbook/assets/image (723).png" alt=""><figcaption></figcaption></figure>
 
-Nous tentons d'ouvrir `passcodes.kdbx` avec KeePassXC :
+We are trying to open `passcodes.kdbx` with KeePassXC:
 
 ```bash
 keepassxc passcodes.kdbx
 ```
 
-Il demande un mot de passe. Nous tentons un bruteforce avec **John The Ripper**, sans succès.
+It asks for a password. We try a bruteforce with **John The Ripper**, without success.
 
 <figure><img src="../../../.gitbook/assets/image (722).png" alt=""><figcaption></figcaption></figure>
 
-### **Keepass - analyse du dump mémoire**
+### **Keepass - memory dump analysis**
 
 {% embed url="https://github.com/matro7sh/keepass-dump-masterkey" %}
 
-Nous exploitons le fichier `.dmp` avec un script Python :
+We exploit the `.dmp` file with a Python script:
 
 ```bash
 python3 poc.py KeePassDumpFull.dmp
 ```
 
-Cela révèle des caractères non lisibles. Une recherche en ligne nous mène à un mot de passe probable :
+This reveals unreadable characters. An online search leads us to a likely password:
 
 <figure><img src="../../../.gitbook/assets/image (724).png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../../../.gitbook/assets/image (725).png" alt="" width="563"><figcaption></figcaption></figure>
 
-**Résultat**: rødgrød med fløde
+**Résultat**: red porridge with cream
 
 <figure><img src="../../../.gitbook/assets/image (726).png" alt="" width="563"><figcaption></figcaption></figure>
 
-Nous utilisons ce mot de passe pour déverrouiller KeePass, ce qui nous donne une **clé chiffrée PuTTY et un mot de passe root**.
+We use this password to unlock KeePass, giving us a **PuTTY encrypted key and root password**.
 
 <figure><img src="../../../.gitbook/assets/image (727).png" alt=""><figcaption></figcaption></figure>
 
-### Convertir la clé PuTTY en format OpenSSH
+### Convert PuTTY key to OpenSSH format
 
-Nous devons convertir la clé PuTTY en format OpenSSH:
+We need to convert the PuTTY key to OpenSSH format:
 
 ```bash
 puttygen key.ppk -O private-openssh -o id_rsa
 ```
 
-Ensuite, assurez-vous que votre clé privée a les bonnes permissions :
+Next, make sure your private key has the right permissions:
 
 ```bash
 chmod 600 id_rsa
 ```
 
-#### **Se connecter au serveur SSH**
+#### **Connect to SSH server**
 
 ```bash
 ssh -i id_rsa root@10.10.11.227
