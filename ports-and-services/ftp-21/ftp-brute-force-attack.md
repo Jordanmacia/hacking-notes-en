@@ -2,29 +2,29 @@
 icon: folder-open
 ---
 
-# FTP - Attaque par force brute
+# FTP - Brute Force Attack
 
-1. Nous lançons la commande suivante avec [Nmap ](../../reco/nmap.md)pour vérifier la version FTP et s'il présente des vulnérabilités :
+1. Run the following command with [Nmap](../../reconnaissance/nmap.md) to check the FTP version and look for known vulnerabilities:
 
 ```bash
 nmap -sCV -p21 127.0.0.1
 ```
 
-2. La version installée est la **7.93** et aucune vulnérabilité n'est détectée.
+2. The installed version is **7.93** and no vulnerabilities are detected.
 
 <figure><img src="../../.gitbook/assets/Pasted image 20230808192334.png" alt=""><figcaption></figcaption></figure>
 
-2. Nous exécutons une technique de force brute en utilisant l'outil **Hydra** (si "l" ou "p" sont en minuscules, cela signifie que l'utilisateur ou le mot de passe est inconnu ; s'ils sont en majuscules, ils sont connus).
+3. Run a brute force attack with **Hydra**. Lowercase `-l` or `-p` means the username or password is fixed; uppercase `-L` or `-P` means Hydra reads values from a file.
 
 ```bash
 hydra -l jordan -P /usr/share/wordlists/rockyou.txt ftp://127.0.0.1 -t 15
 ```
 
-4. Pwned :)
+4. Valid credentials found.
 
 <div data-full-width="false"><figure><img src="../../.gitbook/assets/Pasted image 20230808193422.png" alt=""><figcaption></figcaption></figure></div>
 
-**Attaque par force brute FTP**
+**FTP brute force with common user and password wordlists**
 
 {% code overflow="wrap" %}
 ```bash

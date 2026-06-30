@@ -2,11 +2,11 @@
 icon: windows
 ---
 
-# Evil-WinRM - openSSL
+# Evil-WinRM - OpenSSL
 
-### **Obtention de la clé privée et du certificat à partir du fichier .PFX**
+### **Extracting a private key and certificate from a .PFX file**
 
-**Récupération de la clé privée**
+**Private key recovery**
 
 ```bash
 openssl pkcs12 -in legacyy_dev_auth.pfx -nocerts -out priv-key.pem -nodes
@@ -14,9 +14,9 @@ openssl pkcs12 -in legacyy_dev_auth.pfx -nocerts -out priv-key.pem -nodes
 
 <figure><img src="../../.gitbook/assets/image (1632).png" alt=""><figcaption></figcaption></figure>
 
-**Récupération du certificat**
+**Certificate recovery**
 
-Pour extraire le certificat du fichier **.PFX**, utilise la commande suivante :
+To extract the certificate from the **.PFX** file, use the following command:
 
 ```bash
 openssl pkcs12 -in legacyy_dev_auth.pfx -nokeys -out certificate.pem
@@ -24,11 +24,11 @@ openssl pkcs12 -in legacyy_dev_auth.pfx -nokeys -out certificate.pem
 
 <figure><img src="../../.gitbook/assets/image (1633).png" alt=""><figcaption></figcaption></figure>
 
-### **Connexion SSL avec Evil-WinRM en utilisant la clé privée et le certificat**
+### **SSL connection with Evil-WinRM using private key and certificate**
 
 <figure><img src="../../.gitbook/assets/image (1634).png" alt=""><figcaption></figcaption></figure>
 
-Une fois la clé privée et le certificat extraits, tu peux établir une connexion sécurisée avec **Evil-WinRM** en utilisant les fichiers générés
+Once the private key and certificate are extracted, establish a secure **Evil-WinRM** connection using the generated files:
 
 ```bash
 evil-winrm -i 10.10.11.152 -c certificate.pem -k priv-key.pem -S

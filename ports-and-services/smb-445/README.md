@@ -22,6 +22,6 @@ layout:
 
 # SMB - 445
 
-### Toutes les notes
+### All Notes
 
 <table><thead><tr><th data-type="content-ref"></th></tr></thead><tbody><tr><td><a href="crackmapexec-smb-tool.md">crackmapexec-smb-tool.md</a></td></tr><tr><td><a href="eternalblue-exploitation.md">eternalblue-exploitation.md</a></td></tr><tr><td><a href="netexec-smb-tool.md">netexec-smb-tool.md</a></td></tr><tr><td><a href="psexec-smb-tool.md">psexec-smb-tool.md</a></td></tr><tr><td><a href="rpcclient-smb-tool.md">rpcclient-smb-tool.md</a></td></tr><tr><td><a href="smbclient-smb-tool.md">smbclient-smb-tool.md</a></td></tr><tr><td><a href="smbmap-smb-tool.md">smbmap-smb-tool.md</a></td></tr><tr><td><a href="smbserver-smb-tool.md">smbserver-smb-tool.md</a></td></tr></tbody></table>

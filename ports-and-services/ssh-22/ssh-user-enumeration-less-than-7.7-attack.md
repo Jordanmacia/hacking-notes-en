@@ -2,13 +2,13 @@
 icon: terminal
 ---
 
-# SSH - Énumération d'utilisateurs (< 7.7)
+# SSH - User Enumeration (< 7.7)
 
 <div data-full-width="true"><figure><img src="../../.gitbook/assets/image (1905).png" alt=""><figcaption></figcaption></figure></div>
 
-#### Identification de la vulnérabilité SSH :
+#### Identify the SSH vulnerability
 
-Vérification de la version SSH pour déterminer la vulnérabilité et la validité de l'utilisateur Achilles.
+Check the SSH version to determine whether the target is vulnerable and whether the `Achilles` user is valid.
 
 <figure><img src="../../.gitbook/assets/image (1906).png" alt=""><figcaption></figcaption></figure>
 

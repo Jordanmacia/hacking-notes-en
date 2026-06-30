@@ -2,13 +2,13 @@
 icon: folder-tree
 ---
 
-# Attaque ldapsearch
+# ldapsearch attack
 
-> L'outil **ldapsearch** permet d'interroger un serveur LDAP pour récupérer des informations sur la structure du domaine, les utilisateurs, les groupes et d'autres objets stockés dans l'annuaire. Il est particulièrement utile pour l'énumération dans un environnement Active Directory.
+> The **ldapsearch** tool allows you to query an LDAP server to retrieve information about the domain structure, users, groups, and other objects stored in the directory. It is particularly useful for enumeration in an Active Directory environment.
 
-### **Récupération des contextes de nommage (naming contexts)**
+### **Retrieval of naming contexts**
 
-Cette commande permet d’obtenir les **naming contexts** (racines LDAP), c'est-à-dire les points d'entrée pour explorer la structure du domaine
+This command allows you to obtain the **naming contexts** (LDAP roots), i.e. the entry points for exploring the structure of the domain
 
 ```bash
 ldapsearch -x -H ldap://<SERVER_IP> -s base namingcontexts
@@ -18,16 +18,16 @@ ldapsearch -x -H ldap://<SERVER_IP> -s base namingcontexts
 ldapsearch -x -H ldap://10.10.10.175 -s base namingcontexts
 ```
 
-* `-x` : Utilisation de l'authentification simple (anonyme).
-* `-H ldap://10.10.10.175` : Spécifie le protocole LDAP et l'adresse IP du serveur cible.
-* `-s base` : Limite la recherche à la racine du domaine.
-* `namingcontexts` : Attribut demandé pour afficher les racines disponibles.
+* `-x`: Using simple (anonymous) authentication.
+* `-H ldap://10.10.10.175`: Specifies the LDAP protocol and IP address of the target server.
+* `-s base`: Limits the search to the root of the domain.
+* `namingcontexts`: Attribute requested to display the available roots.
 
 <figure><img src="../../.gitbook/assets/image (1595).png" alt=""><figcaption></figcaption></figure>
 
-### **Analyse de la structure du domaine**
+### **Domain structure analysis**
 
-Cette commande explore la structure LDAP pour identifier les utilisateurs, groupes ou autres objets:
+This command explores the LDAP structure to identify users, groups, or other objects:
 
 ```bash
 ldapsearch -x -H ldap://<SERVER_IP> -b '<BASE_DN>'
@@ -37,12 +37,12 @@ ldapsearch -x -H ldap://<SERVER_IP> -b '<BASE_DN>'
 ldapsearch -x -H ldap://10.10.10.175 -b 'DC=EGOTISTICAL-BANK,DC=LOCAL
 ```
 
-* `-b 'DC=EGOTISTICAL-BANK,DC=LOCAL'` : Définit la base de recherche (le point d’entrée LDAP).
-* Cette commande retourne toutes les informations accessibles avec les droits actuels.
+* `-b 'DC=EGOTISTICAL-BANK,DC=LOCAL'`: Defines the search base (the LDAP entry point).
+* This command returns all information accessible with current rights.
 
-### **Filtrage pour les utilisateurs**
+### **Filtering for users**
 
-Pour extraire uniquement les utilisateurs du domaine, on applique un filtrage supplémentaire avec `grep` et `sed` :
+To extract only domain users, apply additional filtering with `grep` and `sed`:
 
 ```bash
 ldapsearch -x -H ldap://<SERVER_IP> -b '<BASE_DN>' "(objectClass=user)" | grep "dn: CN=" | sed 's/dn: CN=//;s/,.*//'
@@ -52,14 +52,14 @@ ldapsearch -x -H ldap://<SERVER_IP> -b '<BASE_DN>' "(objectClass=user)" | grep "
 ldapsearch -x -H ldap://10.10.10.175 -b 'DC=EGOTISTICAL-BANK,DC=LOCAL' | grep "dn: CN=" | sed 's/dn: CN=//;s/,DC=EGOTISTICAL-BANK,DC=LOCAL//'
 ```
 
-* `grep "dn: CN="` : Filtre les lignes contenant les noms communs (CN) des utilisateurs.
-* `sed` : Nettoie les résultats pour afficher uniquement les noms d'utilisateurs.
+* `grep "dn: CN="`: Filters lines containing common names (CN) of users.
+* `sed`: Cleans up the results to show only user names.
 
 <div data-full-width="true"><figure><img src="../../.gitbook/assets/image (1596).png" alt=""><figcaption></figcaption></figure></div>
 
-### **Recherche LDAP avec authentification**
+### **LDAP search with authentication**
 
-Cette commande utilise un compte pour s'authentifier et interroger le serveur LDAP:
+This command uses an account to authenticate and query the LDAP server:
 
 ```bash
 ldapsearch -x -H ldap://<SERVER_IP> -D '<DOMAIN>\<USER>' -w '<PASSWORD>' -b '<BASE_DN>'
@@ -69,13 +69,13 @@ ldapsearch -x -H ldap://<SERVER_IP> -D '<DOMAIN>\<USER>' -w '<PASSWORD>' -b '<BA
 ldapsearch -x -H ldap://10.10.11.174 -D 'support.htb\ldap' -w 'nvEfEK16^1aM4$e7AclUf8x$tRWxPWO1%lmz' -b "DC=<1_SUBDOMAIN>,DC=<TLD>"
 ```
 
-* `-D 'support.htb\ldap'` : Spécifie le compte utilisateur pour l'authentification.
-* `-w 'password'` : Mot de passe du compte utilisé.
-* Cette commande retourne toutes les données accessibles avec ce compte.
+* `-D 'support.htb\ldap'`: Specifies the user account for authentication.
+* `-w 'password'`: Password of the account used.
+* This command returns all data accessible with this account.
 
-### **Recherche d’informations spécifiques (filtrage avancé)**
+### **Search for specific information (advanced filtering)**
 
-Pour rechercher des informations précises, comme un mot de passe stocké dans un champ, on applique un filtre supplémentaire
+To search for specific information, such as a password stored in a field, we apply an additional filter
 
 ```bash
 ldapsearch -x -H ldap://<SERVER_IP> -D '<USER>@<DOMAIN>' -w '<PASSWORD>' -b '<BASE_DN>' | grep -i "<ATTRIBUTE>" -B <LINES_BEFORE>
@@ -85,7 +85,7 @@ ldapsearch -x -H ldap://<SERVER_IP> -D '<USER>@<DOMAIN>' -w '<PASSWORD>' -b '<BA
 ldapsearch -x -H ldap://10.10.11.174 -D 'ldap@support.htb' -w 'nvEfEK16^1aM4$e7AclUf8x$tRWxPWO1%lmz' -b "DC=support,DC=htb" | grep -i "info:" -B 20
 ```
 
-* `grep -i "info:"` : Filtre les lignes contenant l’attribut `info` (par exemple, une note ou un mot de passe).
-* `-B 20` : Affiche 20 lignes avant chaque résultat pour contextualiser.
+* `grep -i "info:"`: Filters lines containing the `info` attribute, for example a note or a password.
+* `-B 20`: Displays 20 lines before each result to contextualize.
 
 <figure><img src="../../.gitbook/assets/image (1547).png" alt=""><figcaption></figcaption></figure>

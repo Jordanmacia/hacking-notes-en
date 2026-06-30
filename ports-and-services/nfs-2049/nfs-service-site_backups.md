@@ -4,17 +4,17 @@ icon: floppy-disk
 
 # NFS Service (site\_backups)
 
-Pour lister les fichiers avec `mount` :
+List exported shares with `showmount`:
 
 ```bash
 showmount -e 10.10.10.180
 ```
 
-On observe un `/site_backups` qui peut être vu par tout le monde.
+The `/site_backups` export is visible to everyone.
 
 <figure><img src="../../.gitbook/assets/image (1275).png" alt="" width="563"><figcaption></figcaption></figure>
 
-Pour importer ce fichier, il faut créer un répertoire et monter sur notre machine comme suit :
+To access this export, create a directory and mount it locally:
 
 ```bash
 mkdir /mnt/mounted_files
@@ -24,26 +24,26 @@ mount -t nfs 10.10.10.180:/site_backups /mnt/mounted_files
 
 <figure><img src="../../.gitbook/assets/image (1276).png" alt=""><figcaption></figcaption></figure>
 
-Avec `tree`, nous allons lister tous les dossiers de la monture pour avoir une idée :
+Use `tree` to list the mounted directory structure:
 
 ```
 tree -L 2
 ```
 
-Nous voyons un dossier `.config` de configuration et `sdf` de la base de données Umbraco (un CMS) du port 80.
+The mount contains a `.config` configuration directory and an `sdf` file from the Umbraco database used by the CMS on port 80.
 
 <figure><img src="../../.gitbook/assets/image (1278).png" alt=""><figcaption></figcaption></figure>
 
-Le fichier `.conf` ne contient rien d'intéressant, et le `umbraco.sdf` est un fichier binaire.
+The `.conf` file contains nothing interesting, and `umbraco.sdf` is a binary file.
 
 <figure><img src="../../.gitbook/assets/image (1279).png" alt=""><figcaption></figcaption></figure>
 
-Nous allons utiliser `strings` pour afficher les caractères visibles et les mettre dans notre répertoire pour une analyse détaillée :
+Use `strings` to extract readable characters and save them for detailed analysis:
 
 ```bash
 strings Umbraco.sdf > /home/jordan/Desktop/htb/remote/content/output
 ```
 
-Nous trouvons des mots de passe "admin" et un utilisateur "smith".
+The output reveals the password `admin` and the user `smith`.
 
 <figure><img src="../../.gitbook/assets/image (1281).png" alt=""><figcaption></figcaption></figure>

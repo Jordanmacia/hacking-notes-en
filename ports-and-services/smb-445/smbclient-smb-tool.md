@@ -2,13 +2,13 @@
 icon: network-wired
 ---
 
-# SMBClient (outil SMB)
+# smbclient (SMB tool)
 
-> `smbclient` est un outil en ligne de commande permettant d'interagir avec des serveurs SMB/CIFS. Similaire à un client FTP, il permet d'accéder à des partages réseau, de naviguer dans les répertoires, de transférer des fichiers et de lister les ressources disponibles.
+> `smbclient` is a command-line tool for interacting with SMB/CIFS servers. Similar to an FTP client, it allows you to access network shares, navigate directories, transfer files, and list available resources.
 
-### **Ressources Partagées**
+### **Shared resources**
 
-Pour obtenir une liste des ressources disponibles sur un serveur SMB :
+To obtain a list of resources available on an SMB server:
 
 ```bash
 smbclient -L 127.0.0.1 -N
@@ -16,10 +16,10 @@ smbclient -L 127.0.0.1 -N
 
 <figure><img src="../../.gitbook/assets/image (1645).png" alt=""><figcaption></figcaption></figure>
 
-### **Se connecter à un partage SMB avec une session null**
+### **Connect to an SMB share with a null session**
 
-Pour accéder à un partage SMB sans fournir de credentials :
+To access an SMB share without providing credentials:
 
 ```bash
-smbclient //serveur/partage -N
+smbclient //server/share -N
 ```

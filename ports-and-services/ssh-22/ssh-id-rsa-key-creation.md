@@ -2,9 +2,9 @@
 icon: terminal
 ---
 
-# SSH - Création clé id\_rsa
+# SSH - id_rsa Key Creation
 
-Nous générons une nouvelle clé SSH en utilisant la commande suivante :
+We generate a new SSH key using the following command:
 
 {% code overflow="wrap" %}
 ```bash
@@ -14,17 +14,17 @@ ssh-keygen -t rsa -b 4096 -f ~/.ssh/id_rsa
 
 <figure><img src="../../.gitbook/assets/{AA9D8671-4A32-4556-A9F3-3289AB78EC50}.png" alt=""><figcaption></figcaption></figure>
 
-Nous modifions ensuite le fichier `authorized_keys` pour y ajouter notre clé publique :
+Then modify the `authorized_keys` file to add the public key:
 
 {% code overflow="wrap" %}
 ```bash
-echo "YOU KEY" | tee -a ~/.ssh/authorized_keys
+echo "YOUR KEY" | tee -a ~/.ssh/authorized_keys
 ```
 {% endcode %}
 
 <figure><img src="../../.gitbook/assets/image (761).png" alt=""><figcaption></figcaption></figure>
 
-Nous nous connectons ensuite à la machine cible en utilisant SSH :
+Then connect to the target machine using SSH:
 
 ```bash
 ssh ilya@backfire.htb

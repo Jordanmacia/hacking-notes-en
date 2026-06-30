@@ -2,15 +2,15 @@
 icon: network-wired
 ---
 
-# NetExec (outil SMB)
+# NetExec (SMB tool)
 
 {% hint style="info" %}
-**NetExec** est un outil de post-exploitation utilisé principalement dans les tests d'intrusion. Il permet d'exécuter des commandes à distance sur des machines Windows via les sessions SMB ou WinRM. NetExec est souvent utilisé pour automatiser l'exécution de scripts ou de commandes dans des environnements où l'accès administratif est déjà obtenu.
+**NetExec** is a post-exploitation tool used primarily in penetration testing. It allows remote commands to be executed on Windows machines via SMB or WinRM sessions. NetExec is often used to automate the execution of scripts or commands in environments where administrative access is already granted.
 {% endhint %}
 
-### Énumération Description
+### Enumeration Description
 
-On utilise l'outil NetExec pour **énumérer davantage d'informations sur les utilisateurs de l'Active Directory (AD)**. Dans ce cas, nous avons trouvé un mot de passe dans une description.
+The NetExec tool is used to **enumerate more information about Active Directory (AD) users**. In this case, we found a password in a description.
 
 ```bash
 netexec smb 10.10.11.35 -u 'michael.wrightson' -p 'Cicada$M6Corpb*@Lp#nZp!8' --users

@@ -2,77 +2,77 @@
 icon: network-wired
 ---
 
-# CrackMapExec (outil SMB)
+# CrackMapExec (SMB tool)
 
-> CrackMapExec (CME) est un outil d'audit de sécurité post-exploitation conçu pour simplifier les tests d'infrastructure Active Directory. Il permet de gérer, d'exécuter et de tester des identifiants, de détecter des failles, et d'exécuter des commandes à distance sur des environnements Windows. CME est très utilisé en pentesting pour automatiser des tâches courantes sur des réseaux Microsoft.
+> CrackMapExec (CME) is a post-exploitation security auditing tool designed to simplify Active Directory infrastructure testing. It allows you to manage, execute and test credentials, detect vulnerabilities, and execute remote commands on Windows environments. CME is widely used in pentesting to automate common tasks on Microsoft networks.
 
-### **Énumération des Systèmes**
+### **System enumeration**
 
-Pour identifier les systèmes sur le réseau et découvrir le nom de domaine :
+To identify systems on the network and discover the domain name:
 
 ```bash
 crackmapexec smb 10.10.10.10
 ```
 
-Cela permet d'obtenir des informations sur le serveur SMB cible, notamment le domaine et les services disponibles.
+This provides information about the target SMB server, including the domain and available services.
 
 <figure><img src="../../.gitbook/assets/image (1643).png" alt=""><figcaption></figcaption></figure>
 
-#### Énumération Users
+#### User enumeration
 
 ```bash
 crackmapexec smb 10.10.10.10 -u '' -p '' --users
 ```
 
-### **Validation des Identifiants**
+### **Credential validation**
 
-Pour vérifier si un couple utilisateur/mot de passe est valide :
+To check if a user/password pair is valid:
 
 ```bash
 crackmapexec smb 10.10.10.10 -u '<user>' -p '<password>'
 ```
 
-Si les identifiants sont corrects, CME confirmera l'accès au système cible.
+If the credentials are correct, CME will confirm access to the target system.
 
 <figure><img src="../../.gitbook/assets/image (1652).png" alt=""><figcaption></figcaption></figure>
 
-### **Validation des Identifiants avec Accès Avancé (PWNED)**
+### **Credential validation with elevated access (PWNED)**
 
-Dans le cas où l'utilisateur appartient au groupe **Remote Management Users**, il peut se connecter directement au système cible. Pour valider ces identifiants :
+If the user belongs to the **Remote Management Users** group, the account can connect directly to the target system. To validate these credentials:
 
 ```bash
 crackmapexec smb 10.10.10.10 -u '<user>' -p '<password>'
 ```
 
-Une réponse indiquant un accès PWNED signifie que l'utilisateur a des permissions élevées, permettant potentiellement une exécution à distance.
+A response indicating PWNED access means that the user has elevated permissions, potentially allowing remote execution.
 
 <figure><img src="../../.gitbook/assets/image (2103).png" alt=""><figcaption></figcaption></figure>
 
-### **Exploration des Permissions**
+### **Share and permission enumeration**
 
-Pour explorer les permissions et les partages réseau accessibles avec les identifiants fournis :
+To explore the permissions and network shares accessible with the credentials provided:
 
 ```bash
 crackmapexec smb 10.10.10.10 -u '<user>' -p '<password>' --shares
 ```
 
-Cela affiche les partages disponibles et les permissions associées à l'utilisateur.
+This displays the available shares and permissions associated with the user.
 
 <figure><img src="../../.gitbook/assets/image (1654).png" alt=""><figcaption></figcaption></figure>
 
-### Attaque RID-Brute
+### RID brute force
 
-#### Pour identifier les utilisateurs du domaine, nous lançons une attaque RID-Brute :
+#### To identify domain users, launch a RID brute force attack:
 
 ```bash
 crackmapexec smb 10.10.11.35 -u 'Guest' -p "" --rid-brute
 ```
 
-> Le paramètre `--rid-brute` est utilisé pour effectuer une **attaque par force brute** sur les **RID (Relative Identifiers)** des utilisateurs dans un domaine Windows. Un RID est une partie de l'identifiant unique d'un utilisateur dans un système Windows et est généralement utilisé pour identifier les comptes utilisateurs et les groupes
+> The `--rid-brute` parameter performs a **brute force attack** against **RIDs (Relative Identifiers)** in a Windows domain. A RID is part of a Windows security identifier and is commonly used to identify user and group accounts.
 
 <figure><img src="../../.gitbook/assets/{2A5D72BB-3931-490A-A31B-C3A9D1B42C52}.png" alt=""><figcaption></figcaption></figure>
 
-Voici la liste des utilisateurs trouvés :
+Here is the list of users found:
 
 ```
 Administrator
@@ -86,14 +86,14 @@ david.orelious
 emily.oscars
 ```
 
-#### Validation des utilisateurs
+#### User validation
 
-Nous testons le mot de passe trouvé pour tous les utilisateurs :
+We test the found password for all users:
 
 ```bash
 crackmapexec smb 10.10.11.35 -u users.txt -p 'Cicada$M6Corpb*@Lp#nZp!8'
 ```
 
-L'utilisateur **michael.wrightson** utilise ce mot de passe.
+The user **michael.wrightson** uses this password.
 
 <figure><img src="../../.gitbook/assets/image (807).png" alt=""><figcaption></figcaption></figure>

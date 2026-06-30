@@ -22,6 +22,6 @@ layout:
 
 # HTTP & HTTPS - 80/443
 
-### Toutes les notes
+### All Notes
 
-<table><thead><tr><th data-type="content-ref"></th></tr></thead><tbody><tr><td><a href="http-https-vulnerabilite-heartbleed.md">http-https-vulnerabilite-heartbleed.md</a></td></tr><tr><td><a href="outils-analyse-certificats-web.md">outils-analyse-certificats-web.md</a></td></tr></tbody></table>
+<table><thead><tr><th data-type="content-ref"></th></tr></thead><tbody><tr><td><a href="http-https-heartbleed-vulnerability.md">http-https-heartbleed-vulnerability.md</a></td></tr><tr><td><a href="web-certificate-analysis-tools.md">web-certificate-analysis-tools.md</a></td></tr></tbody></table>

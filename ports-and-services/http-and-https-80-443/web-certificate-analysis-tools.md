@@ -2,24 +2,24 @@
 icon: globe
 ---
 
-# Outils d'analyse des certificats Web
+# Web Certificate Scanning Tools
 
-### Openssl (inspecter le certificat) :
+### Openssl (inspect certificate):
 
 ```bash
 openssl s_client -connect website.com:443
 ```
 
-Avec cette commande, nous pouvons inspecter le certificat SSL d'un serveur web. La commande se connecte au serveur sur le port 443 et affiche des informations détaillées sur le certificat SSL, telles que la validité du certificat, la date d'expiration, le type de chiffrement, etc.
+This command inspects a web server SSL certificate. It connects to the server on port 443 and displays details such as certificate validity, expiration date, and encryption type.
 
-### Sslyze (Analyse de sécurité SSL) :
+### Sslyze (SSL Security Scan):
 
 <pre class="language-bash"><code class="lang-bash"><strong>sslyze website.com
 </strong></code></pre>
 
 <figure><img src="../../.gitbook/assets/Pasted image 20230809203926.png" alt="" width="563"><figcaption></figcaption></figure>
 
-### Sslscan (Analyse de sécurité SSL) :
+### Sslscan (SSL Security Scan):
 
 ```bash
 sslscan website.com
@@ -27,9 +27,9 @@ sslscan website.com
 
 <figure><img src="../../.gitbook/assets/Pasted image 20230809204125.png" alt=""><figcaption></figcaption></figure>
 
-### Nmap (Vulnérable à Heartbleed) :
+### Nmap (Vulnerable to Heartbleed):
 
-1. Dans ce cas, nous utiliserons le script de certification "SSL-Heartbleed"
+1. Use the `ssl-heartbleed` Nmap script:
 
 ```bash
 nmap --script ssl-heartbleed -p8443 127.0.0.1

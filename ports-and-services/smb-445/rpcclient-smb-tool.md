@@ -2,21 +2,21 @@
 icon: network-wired
 ---
 
-# RPCClient (outil SMB)
+# rpcclient (SMB tool)
 
-> Un **RPCClient** est un programme permettant d'effectuer des appels de procédure à distance. Il permet à un client d'exécuter des fonctions ou des méthodes sur un serveur distant, comme si elles étaient exécutées localement. Le client envoie une requête au serveur via un réseau, et le serveur exécute la fonction demandée et renvoie le résultat au client. Cette communication est couramment utilisée dans les architectures distribuées pour faciliter l'interaction entre différents systèmes.
+> An **RPCClient** is a program for making remote procedure calls. It allows a client to execute functions or methods on a remote server, as if they were executed locally. The client sends a request to the server over a network, and the server performs the requested function and returns the result to the client. This communication is commonly used in distributed architectures to facilitate interaction between different systems.
 
-### **Connexion au Contrôleur de Domaine:**
+### **Connection to the domain controller**
 
-**1. Connexion initiale sans authentification**\
-Commande pour se connecter au contrôleur de domaine sans fournir de mot de passe (utilisation de l'option `-N` pour ne pas envoyer de mot de passe) :
+**1. Initial login without authentication**\
+Command to connect to the domain controller without providing a password. The `-N` option tells `rpcclient` not to send a password:
 
 ```bash
 rpcclient -U "" 10.10.10.175 -N
 ```
 
-**2. Énumération des utilisateurs du domaine**\
-Pour lister les utilisateurs du domaine:
+**2. Enumeration of domain users**\
+To list domain users:
 
 ```bash
 enumdomusers
@@ -24,8 +24,8 @@ enumdomusers
 
 <figure><img src="../../.gitbook/assets/image (1567).png" alt=""><figcaption></figcaption></figure>
 
-**3. Liste des groupes du domaine**\
-Commande pour lister les groupes du domaine :
+**3. List of domain groups**\
+Command to list domain groups:
 
 ```bash
 rpcclient -U "" 10.10.10.161 -N -c 'enumdomgroups'
@@ -33,10 +33,10 @@ rpcclient -U "" 10.10.10.161 -N -c 'enumdomgroups'
 
 <figure><img src="../../.gitbook/assets/image (1569).png" alt=""><figcaption></figcaption></figure>
 
-### **Exploration des utilisateurs et groupes**
+### **Exploration of users and groups**
 
-**1. Connexion avec un mot de passe**\
-Connexion au contrôleur de domaine avec un mot de passe spécifique :
+**1. Login with password**\
+Connecting to the domain controller with a specific password:
 
 ```bash
 rpcclient -U "<password>" 10.10.10.10
@@ -44,15 +44,15 @@ rpcclient -U "<password>" 10.10.10.10
 
 <figure><img src="../../.gitbook/assets/image (2095).png" alt=""><figcaption></figcaption></figure>
 
-**2. Identifier les membres du groupe administrateur**\
-Pour identifier les membres du groupe administrateur (identifiant `0x200`) :
+**2. Identify members of the Administrators group**\
+To identify members of the Administrators group (RID `0x200`):
 
 ```bash
 rpcclient -U "<password>" 10.10.10.10 -c 'querygroupmem 0x200'
 ```
 
-**3. Obtenir les utilisateurs dans un groupe spécifique**\
-Pour obtenir les utilisateurs dans un groupe particulier (identifiant `0x1f4`) :
+**3. Get users in a specific group**\
+To get users in a specific group (RID `0x1f4`):
 
 ```bash
 rpcclient -U "<password>" 10.10.10.10 -c 'queryuser 0x1f4'
@@ -60,8 +60,8 @@ rpcclient -U "<password>" 10.10.10.10 -c 'queryuser 0x1f4'
 
 <figure><img src="../../.gitbook/assets/image (2096).png" alt=""><figcaption></figcaption></figure>
 
-**4. Énumérer les descriptions des utilisateurs**\
-Pour énumérer les descriptions de tous les utilisateurs :
+**4. List user descriptions**\
+To list descriptions for all users:
 
 ```bash
 rpcclient -U "<password>" 10.10.10.10 -c 'querydispinfo'
@@ -69,18 +69,18 @@ rpcclient -U "<password>" 10.10.10.10 -c 'querydispinfo'
 
 <div data-full-width="true"><figure><img src="../../.gitbook/assets/image (2097).png" alt=""><figcaption></figcaption></figure></div>
 
-### Énumération du domaine:
+### Domain enumeration:
 
-**1. Connexion au domaine avec des informations d'authentification**\
-Connexion au contrôleur de domaine avec des informations d'authentification :
+**1. Logging in to the domain with credentials**\
+Connecting to the domain controller with credentials:
 
 ```bash
 rpcclient -U 'ldap%nvEfEK16^1aM4$e7AclUf8x$tRWxPWO1%lmz' 10.10.11.174
 ```
 
-**2. Liste des utilisateurs du domaine**
+**2. List of domain users**
 
-Pour lister les utilisateur du domaine
+To list domain users:
 
 ```
 enumdomusers
@@ -88,8 +88,8 @@ enumdomusers
 
 <figure><img src="../../.gitbook/assets/image (1541).png" alt=""><figcaption></figcaption></figure>
 
-**3. Liste des groupes du domaine**\
-Pour lister les groupes du domaine :
+**3. List of domain groups**\
+To list the groups in the domain:
 
 ```bash
 enumdomgroups
@@ -97,8 +97,8 @@ enumdomgroups
 
 <figure><img src="../../.gitbook/assets/image (1543).png" alt=""><figcaption></figcaption></figure>
 
-**4. Description des utilisateurs**\
-Pour obtenir la description des utilisateurs :
+**4. Description of users**\
+To get user descriptions:
 
 ```bash
 querydispinfo
@@ -106,8 +106,8 @@ querydispinfo
 
 <figure><img src="../../.gitbook/assets/image (1544).png" alt=""><figcaption></figcaption></figure>
 
-**5. Insertion des utilisateurs valides dans un fichier**\
-Pour insérer tous les utilisateurs valides dans un fichier :
+**5. Inserting valid users into a file**\
+To insert all valid users into a file:
 
 ```bash
 rpcclient -U 'ldap%nvEfEK16^1aM4$e7AclUf8x$tRWxPWO1%lmz' 10.10.11.174 -c 'enumdomusers' | grep -oP '\[.*?\]' | grep -v 0x |tr -d '[]'

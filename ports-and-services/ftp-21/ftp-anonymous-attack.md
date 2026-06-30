@@ -2,18 +2,18 @@
 icon: folder-open
 ---
 
-# FTP - Attaque anonyme
+# FTP - Anonymous Access
 
-1. Nous lançons la commande suivante avec Nmap pour vérifier si le FTP présente une vulnérabilité :
+1. Run the following Nmap command to check whether anonymous FTP access is enabled:
 
 ```bash
 nmap --script ftp-anon -p21 127.0.0.1
 ```
 
-2. Il détecte la vulnérabilité Anonymous.
+2. Anonymous access is detected.
 
 <figure><img src="../../.gitbook/assets/Pasted image 20230808195047.png" alt=""><figcaption></figcaption></figure>
 
-3. Nous utilisons simplement les identifiants suivants : **utilisateur** : "anonymous" | **mot de passe** "on appuie sur Entrée"
+3. Log in with the following credentials: **user**: `anonymous` | **password**: press Enter.
 
 <figure><img src="../../.gitbook/assets/Pasted image 20230808194951.png" alt="" width="397"><figcaption></figcaption></figure>

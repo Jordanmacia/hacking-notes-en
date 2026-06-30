@@ -5,26 +5,26 @@ icon: chart-simple
 # Elasticsearch - 9200
 
 {% hint style="info" %}
-Elasticsearch est un moteur de recherche et d'analyse en temps réel, utilisé pour indexer et rechercher rapidement de grands volumes de données. Il s'intègre dans le stack ELK pour offrir des fonctionnalités avancées de visualisation et d'analyse des données.
+Elasticsearch is a real-time search and analytics engine used to quickly index and search large volumes of data. It integrates into the ELK stack to provide advanced data visualization and analysis capabilities.
 {% endhint %}
 
-### ElasticSearch - Fuite d'Informations
+### ElasticSearch - Information Leak
 
-#### Le port 9200 héberge ElasticSearch en version 6.4.2.
+#### Port 9200 hosts ElasticSearch version 6.4.2.
 
 <figure><img src="../.gitbook/assets/image (2346).png" alt="" width="563"><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/image (2342).png" alt=""><figcaption></figcaption></figure>
 
-En accédant à l'URL `/_cat/indices?`, nous obtenons une liste d'indices avec leurs UUID. Pour extraire le contenu d'un indice, nous utilisons l'URL suivante :
+Accessing the `/_cat/indices?` URL returns a list of indices with their UUIDs. To extract the contents of an index, use the following URL:
 
 `http://haystack.htb:9200/<index>/_search?pretty=true&size=1000`
 
 <figure><img src="../.gitbook/assets/image (2350).png" alt=""><figcaption></figcaption></figure>
 
-**Filtrage des Données avec Curl**
+**Data Filtering with Curl**
 
-En utilisant l'indice `quotes` et en filtrant sur le mot clé _clave_, nous trouvons des informations pertinentes :
+Using the `quotes` index and filtering on the keyword _clave_, relevant information is found:
 
 ```bash
 curl -s -X GET "http://haystack.htb:9200/quotes/_search?pretty=true&size=1000" | jq | grep -Ei "clave"
@@ -32,9 +32,9 @@ curl -s -X GET "http://haystack.htb:9200/quotes/_search?pretty=true&size=1000" |
 
 <figure><img src="../.gitbook/assets/image (2351).png" alt=""><figcaption></figcaption></figure>
 
-**Décodage des Chaînes Encodées en base64**
+**Decoding Base64 Encoded Strings**
 
-Nous obtenons deux chaînes encodées en base64 qui, une fois décodées, révèlent les informations d'identification :
+We get two base64 encoded strings which, when decoded, reveal the identifying information:
 
 ```bash
 echo -n "cGFzczogc3BhbmlzaC5pcy5rZXk=" | base64 -d; echo
@@ -43,5 +43,5 @@ echo -n "dXNlcjogc2VjdXJpdHkg" | base64 -d; echo
 
 <figure><img src="../.gitbook/assets/image (2347).png" alt=""><figcaption></figcaption></figure>
 
-**Utilisateur :** `security`\
-**Mot de Passe :** `spanish.is.key`
+**User:** `security`\
+**Password:** `spanish.is.key`

@@ -2,13 +2,13 @@
 icon: network-wired
 ---
 
-# SMBMap (outil SMB)
+# SMBMap (SMB tool)
 
-> SMBMap est un outil utile pour interagir avec des partages SMB et évaluer les permissions et le contenu des fichiers disponibles. Il permet de lister les fichiers, explorer des répertoires, rechercher des fichiers spécifiques et télécharger des fichiers d’intérêt. Voici quelques commandes couramment utilisées :
+> SMBMap is a useful tool for interacting with SMB shares and evaluating the permissions and content of available files. It allows you to list files, explore directories, search for specific files and download files of interest. Here are some commonly used commands:
 
-### Lister les fichiers avec une null session
+### List files with a null session
 
-Pour lister les fichiers disponibles sur un hôte SMB sans authentification :
+To list files available on an SMB host without authentication:
 
 ```bash
 smbmap -H <ip> -u 'null'
@@ -17,9 +17,9 @@ smbmap -H <ip> -u none
 
 <figure><img src="../../.gitbook/assets/image (1621).png" alt=""><figcaption></figcaption></figure>
 
-### Lister les permissions
+### List permissions
 
-Pour obtenir une vue d’ensemble des permissions sur un hôte :
+To get an overview of permissions on a host:
 
 ```bash
 smbmap -H <ip>
@@ -27,9 +27,9 @@ smbmap -H <ip>
 
 <figure><img src="../../.gitbook/assets/image (1646).png" alt=""><figcaption></figcaption></figure>
 
-### Recherche de fichiers spécifiques
+### Search for specific files
 
-Pour explorer les répertoires et rechercher des fichiers spécifiques :
+To explore directories and search for specific files:
 
 ```bash
 smbmap -H <ip> -r <directory>
@@ -37,9 +37,9 @@ smbmap -H <ip> -r <directory>
 
 <figure><img src="../../.gitbook/assets/image (1647).png" alt=""><figcaption></figcaption></figure>
 
-### Télécharger des fichiers
+### Download files
 
-Pour télécharger des fichiers identifiés comme pertinents, comme le fichier `groups.xml` qui peut contenir des informations confidentielles:
+To download relevant files, such as `Groups.xml`, which may contain sensitive information:
 
 ```bash
 smbmap -H <ip> --download <path_to_file>/Groups.xml
