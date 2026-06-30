@@ -1,6 +1,6 @@
 ---
 description: >-
-  Laravel CVE-2021-3129 command execution and reverse shell exploitation notes.
+  Laravel exploitation notes for CVE-2021-3129 RCE, PHP Ignition command execution, id validation, Netcat listener setup, and root reverse shell access.
 icon: laravel
 layout:
   width: default
