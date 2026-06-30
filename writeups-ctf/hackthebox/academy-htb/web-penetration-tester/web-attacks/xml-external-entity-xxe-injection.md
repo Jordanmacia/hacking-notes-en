@@ -1,8 +1,10 @@
 ---
 icon: file-code
+noIndex: true
 ---
 
-# Injection d'entité externe XML (XXE)
+
+# XML External Entity Injection (XXE)
 
 ## Intro to XXE
 

@@ -1,8 +1,10 @@
 ---
 icon: database
+noIndex: true
 ---
 
-# Construction des attaques
+
+# Building Attacks
 
 ## Running SQLMap on an HTTP Request
 

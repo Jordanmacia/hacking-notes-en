@@ -1,6 +1,8 @@
 ---
 icon: users
+noIndex: true
 ---
 
-# Requêtes web
+
+# Web Requests
 

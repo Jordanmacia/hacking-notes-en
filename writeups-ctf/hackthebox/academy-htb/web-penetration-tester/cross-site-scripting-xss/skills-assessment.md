@@ -1,8 +1,10 @@
 ---
 icon: code
+noIndex: true
 ---
 
-# Évaluation des compétences
+
+# Skills assessment
 
 We are performing a Web Application Penetration Testing task for a company that hired you, which just released their new `Security Blog`. In our Web Application Penetration Testing plan, we reached the part where you must test the web application against Cross-Site Scripting vulnerabilities (XSS).
 

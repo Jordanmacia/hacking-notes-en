@@ -1,8 +1,10 @@
 ---
 icon: shield-halved
+noIndex: true
 ---
 
-# Évaluation des compétences
+
+# Skills assessment
 
 ## Web Attacks - Skills Assessment
 

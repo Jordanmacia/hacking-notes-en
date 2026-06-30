@@ -1,8 +1,10 @@
 ---
 icon: shield-halved
+noIndex: true
 ---
 
-# Mise en place
+
+# Setting the Stage
 
 ## Introduction to Attacking Common Applications
 

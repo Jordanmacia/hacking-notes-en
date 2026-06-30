@@ -1,6 +1,8 @@
 ---
 icon: magnifying-glass
+noIndex: true
 ---
+
 
 # Filtrage de la sortie du fuzzing
 

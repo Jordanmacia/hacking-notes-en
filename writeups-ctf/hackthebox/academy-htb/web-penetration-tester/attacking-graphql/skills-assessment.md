@@ -1,8 +1,10 @@
 ---
 icon: diagram-project
+noIndex: true
 ---
 
-# Évaluation des compétences
+
+# Skills assessment
 
 ## Skills Assessment
 

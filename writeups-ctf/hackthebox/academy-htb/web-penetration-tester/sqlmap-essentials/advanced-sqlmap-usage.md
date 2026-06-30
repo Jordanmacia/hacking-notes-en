@@ -1,8 +1,10 @@
 ---
 icon: database
+noIndex: true
 ---
 
-# Utilisation avancée de SQLMap
+
+# Advanced use of sqlmap
 
 ## Bypassing Web Application Protections
 

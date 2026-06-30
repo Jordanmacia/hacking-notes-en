@@ -1,6 +1,8 @@
 ---
 icon: network-wired
+noIndex: true
 ---
+
 
 # DNS et sous-domaines
 
@@ -621,7 +623,7 @@ jordanmacia@htb[/htb]$ gobuster vhost -u http://<target_IP_address> -w <wordlist
 
 In newer versions of Gobuster, the --append-domain flag is required to append the base domain to each word in the wordlist when performing virtual host discovery. This flag ensures that Gobuster correctly constructs the full virtual hostnames, which is essential for the accurate enumeration of potential subdomains. In older versions of Gobuster, this functionality was handled differently, and the --append-domain flag was not necessary. Users of older versions might not find this flag available or needed, as the tool appended the base domain by default or employed a different mechanism for virtual host generation.
 
-`Gobuster` will output potential virtual hosts as it discovers them. Analyse the results carefully, noting any unusual or interesting findings. Further investigation might be needed to confirm the existence and functionality of the discovered virtual hosts.
+`Gobuster` will output potential virtual hosts as it discovers them. Analyze the results carefully, noting any unusual or interesting findings. Further investigation might be needed to confirm the existence and functionality of the discovered virtual hosts.
 
 There are a couple of other arguments that are worth knowing:
 

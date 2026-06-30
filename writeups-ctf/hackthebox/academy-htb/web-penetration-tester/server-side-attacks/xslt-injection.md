@@ -1,8 +1,10 @@
 ---
 icon: shield-halved
+noIndex: true
 ---
 
-# Injection XSLT
+
+# XSLT Injection
 
 ## Intro to XSLT Injection
 

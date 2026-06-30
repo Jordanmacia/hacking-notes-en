@@ -1,8 +1,10 @@
 ---
 icon: shield-halved
+noIndex: true
 ---
 
-# Systèmes de gestion de contenu (CMS)
+
+# Content Management Systems (CMS)
 
 ## WordPress - Discovery & Enumeration
 

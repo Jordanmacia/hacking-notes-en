@@ -1,8 +1,10 @@
 ---
 icon: database
+noIndex: true
 ---
 
-# Premiers pas
+
+# Getting Started
 
 ## SQLMap Overview
 

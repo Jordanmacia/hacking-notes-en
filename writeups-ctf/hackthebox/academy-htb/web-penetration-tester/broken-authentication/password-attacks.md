@@ -1,8 +1,10 @@
 ---
 icon: key
+noIndex: true
 ---
 
-# Attaques par mot de passe
+
+# Password attacks
 
 ## Default Credentials
 

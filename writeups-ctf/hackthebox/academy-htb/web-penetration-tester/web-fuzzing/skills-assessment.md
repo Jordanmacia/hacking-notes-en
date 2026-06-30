@@ -1,8 +1,10 @@
 ---
 icon: magnifying-glass
+noIndex: true
 ---
 
-# Évaluation des compétences
+
+# Skills assessment
 
 ## Skills Assessment
 

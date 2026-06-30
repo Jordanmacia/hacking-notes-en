@@ -1,8 +1,10 @@
 ---
 icon: plug
+noIndex: true
 ---
 
-# Évaluation des compétences
+
+# Skills assessment
 
 ## Skills Assessment
 

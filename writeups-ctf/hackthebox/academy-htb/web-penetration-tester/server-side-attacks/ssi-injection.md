@@ -1,8 +1,10 @@
 ---
 icon: shield-halved
+noIndex: true
 ---
 
-# Injection SSI
+
+# SSI Injection
 
 ## Introduction to SSI Injection
 

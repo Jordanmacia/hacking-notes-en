@@ -1,8 +1,10 @@
 ---
 icon: shield-halved
+noIndex: true
 ---
 
-# Bases de données
+
+# Databases
 
 ## Intro to Databases
 

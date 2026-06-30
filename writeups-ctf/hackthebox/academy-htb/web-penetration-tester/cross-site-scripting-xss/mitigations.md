@@ -1,8 +1,10 @@
 ---
 icon: shield-halved
+noIndex: true
 ---
 
-# Mesures d'atténuation
+
+# Mitigation measures
 
 ## Mitigating SQL Injection
 

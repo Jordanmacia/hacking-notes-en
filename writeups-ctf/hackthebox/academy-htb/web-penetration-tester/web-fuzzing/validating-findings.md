@@ -1,8 +1,10 @@
 ---
 icon: magnifying-glass
+noIndex: true
 ---
 
-# Validation des résultats
+
+# Validation of results
 
 ## Validating Findings
 
@@ -71,7 +73,7 @@ Code: html
 <thead><tr><th class="n">Name</th><th class="m">Last Modified</th><th class="s">Size</th><th class="t">Type</th></tr></thead>
 <tbody>
 <tr class="d"><td class="n"><a href="../">..</a>/</td><td class="m">&nbsp;</td><td class="s">- &nbsp;</td><td class="t">Directory</td></tr>
-<tr><td class="n"><a href="backup.sql">backup.sql</a></td><td class="m">2024-Jun-12 14:00:46</td><td class="s">0.2K</td><td class="t">application/octet-stream</td></tr>
+
 </tbody>
 </table>
 </div>

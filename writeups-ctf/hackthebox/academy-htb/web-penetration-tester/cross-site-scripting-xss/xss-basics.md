@@ -1,8 +1,10 @@
 ---
 icon: code
+noIndex: true
 ---
 
-# Bases de XSS
+
+# XSS Basics
 
 ## Introduction
 

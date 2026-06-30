@@ -1,8 +1,10 @@
 ---
 icon: shield-halved
+noIndex: true
 ---
 
-# Évaluation des compétencess
+
+# Assessment of competencies
 
 ## Attacking Common Applications - Skills Assessment I
 

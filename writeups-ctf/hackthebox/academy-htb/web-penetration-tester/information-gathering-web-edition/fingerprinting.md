@@ -1,6 +1,8 @@
 ---
 icon: print
+noIndex: true
 ---
+
 
 # Fingerprinting
 

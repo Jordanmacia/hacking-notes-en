@@ -1,6 +1,8 @@
 ---
 icon: database
+noIndex: true
 ---
+
 
 # MySQL
 

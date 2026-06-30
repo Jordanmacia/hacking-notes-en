@@ -1,8 +1,10 @@
 ---
 icon: magnifying-glass
+noIndex: true
 ---
 
-# Fuzzing de répertoires et de fichiers
+
+# Fuzing directories and files
 
 Web applications often have directories and files that are not directly linked or visible to users. These hidden resources may contain sensitive information, backup files, configuration files, or even old, vulnerable application versions. Directory and file fuzzing aims to uncover these hidden assets, providing attackers with potential entry points or valuable information for further exploitation.
 

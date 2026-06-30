@@ -1,8 +1,10 @@
 ---
 icon: display
+noIndex: true
 ---
 
-# Introduction aux applications web
+
+# Introduction to Web Applications
 
 ## Web Application Layout
 

@@ -1,8 +1,10 @@
 ---
 icon: key
+noIndex: true
 ---
 
-# Attaques par force brute
+
+# Brute Force Attacks
 
 ## Brute Force Attacks
 

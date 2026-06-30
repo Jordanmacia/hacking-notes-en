@@ -1,8 +1,10 @@
 ---
 icon: shield-halved
+noIndex: true
 ---
 
-# Évaluation des compétences
+
+# Skills assessment
 
 Skills Assessment - Using Web Proxies
 

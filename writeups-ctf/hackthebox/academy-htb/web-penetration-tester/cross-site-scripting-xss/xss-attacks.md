@@ -1,8 +1,10 @@
 ---
 icon: code
+noIndex: true
 ---
 
-# Attaques XSS
+
+# XSS Attacks
 
 ## Defacing
 

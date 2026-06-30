@@ -1,6 +1,8 @@
 ---
 icon: server
+noIndex: true
 ---
+
 
 # SSRF
 

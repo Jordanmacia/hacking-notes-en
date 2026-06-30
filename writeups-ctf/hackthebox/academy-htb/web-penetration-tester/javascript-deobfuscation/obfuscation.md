@@ -1,6 +1,0 @@
----
-icon: code
----
-
-# Obfuscation JavaScript
-

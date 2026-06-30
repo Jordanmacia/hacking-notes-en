@@ -1,6 +1,8 @@
 ---
 icon: key
+noIndex: true
 ---
+
 
 # Medusa
 

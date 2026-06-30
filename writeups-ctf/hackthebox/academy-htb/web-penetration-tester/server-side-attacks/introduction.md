@@ -1,6 +1,0 @@
----
-icon: globe
----
-
-# Introduction
-

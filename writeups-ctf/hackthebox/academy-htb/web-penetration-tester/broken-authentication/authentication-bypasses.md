@@ -1,8 +1,10 @@
 ---
 icon: key
+noIndex: true
 ---
 
-# Contournements d'authentification
+
+# Authentication Bypasses
 
 ## Authentication Bypass via Direct Access
 

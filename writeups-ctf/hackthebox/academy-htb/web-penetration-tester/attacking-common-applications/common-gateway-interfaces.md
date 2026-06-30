@@ -1,8 +1,10 @@
 ---
 icon: shield-halved
+noIndex: true
 ---
 
-# Interfaces passerelle communes
+
+# Common Gateway Interfaces
 
 ## Attacking Tomcat CGI
 

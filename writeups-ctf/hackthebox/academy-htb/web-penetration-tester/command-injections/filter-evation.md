@@ -1,8 +1,10 @@
 ---
 icon: shield-halved
+noIndex: true
 ---
 
-# Contournement des filtres
+
+# Bypassing Filters
 
 ## Identifying Filters
 
