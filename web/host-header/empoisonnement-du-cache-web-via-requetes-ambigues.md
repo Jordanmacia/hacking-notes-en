@@ -103,7 +103,7 @@ alert(document.cookie);
 
 <figure><img src="../../.gitbook/assets/{2DC4AD49-6C97-43E6-A6F7-608EA00968E0}.png" alt=""><figcaption></figcaption></figure>
 
-**Empoisonnement du cache**
+**Cache Poisoning**
 
 A new query is sent with two `Host` headers, the second pointing to the operating server:
 

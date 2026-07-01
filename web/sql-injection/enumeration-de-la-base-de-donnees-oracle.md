@@ -72,9 +72,9 @@ Note:  Oracle normalizes names not listed in MAJUSCULES.
 
 Adjust order/types; use `TO_CHAR`, `CAST` or `NULL` to match types if necessary.
 
-6. **Connexion admin**
+6. **Admin Login**
 
-* Use the exfiled identifiers on the login page.
+* Use the exfiled credentials on the login page.
 * Or, if necessary, execute an authentication bypass once the columns have been confirmed.
 
 Useful technical details

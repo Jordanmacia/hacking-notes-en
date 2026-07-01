@@ -27,13 +27,13 @@ layout:
 
 {% embed url="https://portswigger.net/web-security/race-conditions/lab-race-conditions-multi-endpoint" %}
 
-### **Contexte Du Lab**
+### **Lab Context**
 
 The site purchase process includes a ** race condition between several endpoints**. By using the timing between queries, a purchase can be validated **at an unplanned price** (or with an inconsistent shopping cart status). \
 Purpose: buy the **Lightweight L33t Leather Jacket** while normally the server blocks with:\
 * Not enough store credit for this purchase**.
 
-Identifiers: `wiener:peter`
+Credentials: `wiener:peter`
 
 <figure><img src="../../.gitbook/assets/{B47E8373-ECD4-494A-9AA6-A888E3EAE15C}.png" alt=""><figcaption></figcaption></figure>
 

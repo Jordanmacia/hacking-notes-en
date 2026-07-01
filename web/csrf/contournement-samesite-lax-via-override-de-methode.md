@@ -32,7 +32,7 @@ The lab's e-email address change feature is vulnerable to a CSRF attack. The sit
 ** Objective**\
 Hosting a charge (exploited) on the exploit server that performs a request for change of email to the victim's name to resolve the lab.
 
-**Identifiers (test account)**\
+**Credentials (test account)**\
 `wiener: peter`
 
 <figure><img src="../../.gitbook/assets/{2A75D4A2-7EC1-4A62-9294-5A892446CA45}.png" alt=""><figcaption></figcaption></figure>

@@ -27,7 +27,7 @@ layout:
 
 {% embed url="https://portswigger.net/web-security/web-cache-deception/lab-wcd-exploiting-path-delimiters" %}
 
-#### Contexte
+#### Context
 
 **Lab:**  Operation path limits for web cache deception \
 **Objective:** recover the ** API key** from user **carlos**. \

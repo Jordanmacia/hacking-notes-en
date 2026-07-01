@@ -104,9 +104,9 @@ After decoding, the complete history of the cat is reconstituted:
 
 #### Result
 
-The sensitive information recovered allows identification of the victim's identifiers:
+The sensitive information recovered allows identification of the victim's credentials:
 
 * **User**: carlos
 * **Password**: `bijj9k61m8bjv18ug67u`
 
-These identifiers can then be used to connect to Carlos' account and validate the lab.
+These credentials can then be used to connect to Carlos' account and validate the lab.

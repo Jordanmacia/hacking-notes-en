@@ -29,7 +29,7 @@ layout:
 
 This lab has an administration panel accessible via **/admin**, which determines whether a user is an administrator based on a cookie **easily falsifiable**. \
 The goal is to access the administration panel and then delete the user **carlos**. \
-You can connect with the following identifiers: **wiener:peter**.
+You can connect with the following credentials: **wiener:peter**.
 
 <figure><img src="../../.gitbook/assets/image (262).png" alt=""><figcaption></figcaption></figure>
 

@@ -35,7 +35,7 @@ However, it is possible to bypass this validation by using a **run condition** d
 The goal is to upload a web shell PHP, then use it to read the sensitive file:\
 `/home/carlos/secret`.
 
-**Contexte**
+**Context**
 
 * Authentication possible with: `wiener:peter`
 * Only **JPG** and **PNG** files are allowed

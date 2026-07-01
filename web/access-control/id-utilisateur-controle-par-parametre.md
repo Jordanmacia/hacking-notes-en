@@ -29,7 +29,7 @@ layout:
 
 This lab presents a vulnerability of horizontal elevation of privileges** on the user account page. \
 To resolve the lab, you need to recover the **user API key&#x20;** **carlos**  and submit it as a solution. \
-You can connect with the following identifiers: **wiener:peter**.
+You can connect with the following credentials: **wiener:peter**.
 
 <figure><img src="../../.gitbook/assets/image (266).png" alt=""><figcaption></figcaption></figure>
 

@@ -27,7 +27,7 @@ layout:
 
 {% embed url="https://portswigger.net/web-security/llm-attacks/lab-indirect-prompt-injection" %}
 
-#### 1) Contexte Du Lab
+#### 1) Lab Context
 
 * The lab is vulnerable to a ** indirect injection of prompt** via the live cat.
 * The user **carlos** often uses the cat to request information about the product **Lightweight "l33t" Leather Jacket**.

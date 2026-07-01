@@ -30,7 +30,7 @@ layout:
 #### Lab Context
 
 The email change feature is vulnerable to a CSRF attack. A defence is present, but it is only applied to certain types of requests. Purpose: Host a page on the exploit server that forces the victim to change his email address. \
-Identifiers provided for tests: `wiener:peter`.
+Credentials provided for tests: `wiener:peter`.
 
 #### Constat
 

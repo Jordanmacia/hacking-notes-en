@@ -29,7 +29,7 @@ layout:
 
 #### Lab Context
 
-User management features are based on a **GraphQL** endpoint. The lab contains a weak access control: it is possible to **force the API to reveal sensitive fields** (identifiers / passwords). \
+User management features are based on a **GraphQL** endpoint. The lab contains a weak access control: it is possible to **force the API to reveal sensitive fields** (credentials / passwords). \
 Purpose: **Login as admin** and then **Delete user `carlos`**.
 
 #### GraphQL Query Observed

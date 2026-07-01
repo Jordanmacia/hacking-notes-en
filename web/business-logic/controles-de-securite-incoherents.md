@@ -67,7 +67,7 @@ A confirmation email is received with a link containing a token.
 
 <figure><img src="../../.gitbook/assets/image (226).png" alt=""><figcaption></figcaption></figure>
 
-The identifiers used are:
+The credentials used are:
 
 * **User**: `DontWannaCry`
 * **Password**: `jordan`

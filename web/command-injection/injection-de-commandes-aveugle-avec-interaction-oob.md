@@ -31,7 +31,7 @@ This lab presents a vulnerability to injection of blind system commands into fee
 The application executes a shell command built from the data provided by the user. This execution is **asynchronous** and does not influence the response returned by the application**. \
 It is not possible to redirect the output of the command to an accessible location. On the other hand, it is possible to cause **off-band interactions (OOB)** to an external domain.
 
-The purpose of the lab is to use this injection to force the application to perform a ** DNS** request to a Burp Collaborator domain.
+The goal of the lab is to use this injection to force the application to perform a ** DNS** request to a Burp Collaborator domain.
 
 #### **Approche**
 

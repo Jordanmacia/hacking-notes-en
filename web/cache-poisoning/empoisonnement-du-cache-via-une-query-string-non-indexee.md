@@ -1,6 +1,6 @@
 ---
 description: >-
-  Empoisonnement Du Cache via Une Query String Non Indexee notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Web Cache Poisoning via an Unkeyed Query String notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: face-woozy
 layout:
   width: default
@@ -21,7 +21,7 @@ layout:
   actions:
     visible: true
 ---
-# Empoisonnement Du Cache via Une Query String Non Indexee
+# Web Cache Poisoning via an Unkeyed Query String
 
 ### Web Cache Poisoning via an Unkeyed Query String
 

@@ -31,7 +31,7 @@ layout:
 
 This lab is based on **Node.js** and the framework **Express**. The application is vulnerable to a **server-side prototype pollution** because it unsecuredly merges user-controlled data into server-side JavaScript objects.
 
-Because of this configuration it is possible to pollute `Object.prototype` in order to inject and execute **arbitrary system controls**.
+Because of this configuration it is possible to pollute `Object.prototype` in order to inject and execute **arbitrary system commands**.
 
 Lab objectives:
 
@@ -42,7 +42,7 @@ Lab objectives:
 
 Administrator access is already available. Connection possible with:
 
-* **Identifiers**: `wiener:peter`
+* **Credentials**: `wiener:peter`
 
 <figure><img src="../../.gitbook/assets/{7DC6F887-C737-46B2-8CED-20BF49B4C475}.png" alt=""><figcaption></figcaption></figure>
 

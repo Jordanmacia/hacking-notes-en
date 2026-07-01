@@ -32,7 +32,7 @@ The objective is to connect as **carlos**.
 
 <figure><img src="../../.gitbook/assets/{277C3925-0B53-477E-B629-508C83C44FBC}.png" alt=""><figcaption></figcaption></figure>
 
-#### Contexte Initial
+#### Context Initial
 
 There is a feature **Forgot password**.
 
@@ -66,7 +66,7 @@ It is observed that adding the `$where` field is interpreted by the server:
 * If `$where` is `1` → account remains blocked
 * If `$where` is worth `0` → blocking disappears
 
-Exemple :
+Example:
 
 ```json
 {

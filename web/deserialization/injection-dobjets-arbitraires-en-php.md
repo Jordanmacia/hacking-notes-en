@@ -39,7 +39,7 @@ Identifier provided:
 
 **Connecting and observing the session**
 
-After connecting to the provided identifiers, a **session cookie** is set. \
+After connecting to the provided credentials, a **session cookie** is set. \
 Its content is a serialized PHP object of type `User`, for example:
 
 {% code overflow="wrap" %}

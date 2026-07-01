@@ -31,7 +31,7 @@ The application introduces two-factor authentication: \
 After login/password, a **code 2FA** is sent by **email**. \
 We have:
 
-* Our identifiers: `wiener:peter`
+* Our credentials: `wiener:peter`
 * The victim's username: `carlos`
 
 <figure><img src="../../.gitbook/assets/{EADD372C-6B83-488A-A6BF-33E63F7E8275}.png" alt=""><figcaption></figcaption></figure>

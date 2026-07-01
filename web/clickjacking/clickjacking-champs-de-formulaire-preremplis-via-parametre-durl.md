@@ -29,7 +29,7 @@ layout:
 
 Change a user's email address by taking advantage of a form on the account page that accepts a `email` parameter in the URL. The attack consists of displaying the targeted page in a `iframe` (nearly invisible) and encouraging the victim to click on a fake element 的Click me The lab is resolved when the account email has been changed.
 
-#### Identifiers Provided
+#### Credentials Provided
 
 * User: `wiener`
 * Password: `peter`

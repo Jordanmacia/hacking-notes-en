@@ -27,9 +27,9 @@ layout:
 
 {% embed url="https://portswigger.net/web-security/access-control/lab-method-based-access-control-can-be-circumvented" %}
 
-In this lab, access controls are partly based on the HTTP method used. After connecting with _administrator:admin_ identifiers, the administration panel can be freely observed.
+In this lab, access controls are partly based on the HTTP method used. After connecting with _administrator:admin_ credentials, the administration panel can be freely observed.
 
-The goal is to connect with _wiener:peter_ identifiers and exploit the wrong implementation of the control to assign the role of administrator.
+The goal is to connect with _wiener:peter_ credentials and exploit the wrong implementation of the control to assign the role of administrator.
 
 <figure><img src="../../.gitbook/assets/{8AB498A1-1904-4707-905C-D860EE732248}.png" alt=""><figcaption></figcaption></figure>
 

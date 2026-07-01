@@ -27,7 +27,7 @@ layout:
 
 {% embed url="https://portswigger.net/web-security/server-side-template-injection/exploiting/lab-server-side-template-injection-with-information-disclosure-via-user-supplied-objects" %}
 
-The purpose of the lab is to use an SSTI caused by the way an object has passed to the template to retrieve sensitive data, especially the secret key of the framework. \
+The goal of the lab is to use an SSTI caused by the way an object has passed to the template to retrieve sensitive data, especially the secret key of the framework. \
 We have an account: `content-manager: C0nt3ntM4n4g3r`.
 
 #### Analysis and Identification of ITST

@@ -35,7 +35,7 @@ The email change functionality of this lab is vulnerable to a CSRF attack. The s
 
 Hosting an HTML page on your **server** that, when the visitor displays, will automatically submit a POST request to change its e-email address (resolve the lab).
 
-#### Access (identifiers)
+#### Access (credentials)
 
 You can connect with: `wiener: peter`
 

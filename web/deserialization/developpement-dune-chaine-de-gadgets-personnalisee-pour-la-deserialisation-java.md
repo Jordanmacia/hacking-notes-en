@@ -417,7 +417,7 @@ rO0ABXNyACNkYXRhLnByb2R1Y3RjYXRhbG9nLlByb2R1Y3RUZW1wbGF0ZQAAAAAAAAABAgABTAACaWR0
 
 <figure><img src="../../.gitbook/assets/{FB0087E5-5892-4F80-9AD5-7509DA31B49E}.png" alt=""><figcaption></figcaption></figure>
 
-1. **Extraction of identifiers**
+1. **Extraction of credentials**
 
 {% code overflow="wrap" %}
 ```java
@@ -472,7 +472,7 @@ users-- -");
 
 **Result achieved**
 
-After sending the serialized cookie, the server response reveals the identifiers:
+After sending the serialized cookie, the server response reveals the credentials:
 
 ```wit
 administrator:sa47nyh8ebw4q0h7dvhn

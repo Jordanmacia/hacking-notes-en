@@ -34,7 +34,7 @@ A NoSQL injection vulnerability allows you to display **unpublished products**.
 
 The aim is to exploit this vulnerability in order to force the application to return all products, including those that should not be visible.
 
-**Contexte de l’application**
+**Application Context**
 
 * e-commerce page with one filter by category.
 * Example of normal request

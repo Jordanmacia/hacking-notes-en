@@ -27,7 +27,7 @@ layout:
 
 {% embed url="https://portswigger.net/web-security/csrf/bypassing-samesite-restrictions/lab-samesite-strict-bypass-via-sibling-domain" %}
 
-Lab: Live chat functionality is vulnerable to cross-site WebSocket hijacking (CSWSH). The objective of the lab is to access the victim's account by extracting the chat history to the default Burp Collaborator server; the history contains clear identifiers.
+Lab: Live chat functionality is vulnerable to cross-site WebSocket hijacking (CSWSH). The objective of the lab is to access the victim's account by extracting the chat history to the default Burp Collaborator server; the history contains clear credentials.
 
 Use the exploit server provided to launch a CSWSH attack that exfils the history of the victim's cat.
 
@@ -111,7 +111,7 @@ echo "eyJ1c2VyIjoiQ09OTkVDVEVEIiwiY29udGVudCI6Ii0tIE5vdyBjaGF0dGluZyB3aXRoIEhhbC
 
 <figure><img src="../../.gitbook/assets/{ED87981F-0C21-4DF7-97AD-DCC251F79623}.png" alt=""><figcaption></figcaption></figure>
 
-By injecting from the authenticated context (CMS subdomain), the script transmitted messages containing user conversations and, in this case, a message containing the identifiers in plain language.
+By injecting from the authenticated context (CMS subdomain), the script transmitted messages containing user conversations and, in this case, a message containing the credentials in plain language.
 
 {% code overflow="wrap" %}
 ```
@@ -127,9 +127,9 @@ https://cms-0a5900a203763a50c2810c7a0074009d.web-security-academy.net/login?user
 ```
 {% endcode %}
 
-#### Extracted Identifiers (as Noted)
+#### Extracted Credentials (as Noted)
 
-* `carlos:hdf3fkk8h7tnltupqs5t` (identifiers found in cat history)
+* `carlos:hdf3fkk8h7tnltupqs5t` (credentials found in cat history)
 
 {% code overflow="wrap" %}
 ```json

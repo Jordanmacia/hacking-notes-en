@@ -27,7 +27,7 @@ layout:
 
 {% embed url="https://portswigger.net/web-security/csrf/bypassing-samesite-restrictions/lab-samesite-strict-bypass-via-cookie-refresh" %}
 
-The email modification function of the application is vulnerable to a CSRF attack. The purpose of the lab is to force the change of email address of a victim user by hosting the demonstration on the provided exploit server.
+The email modification function of the application is vulnerable to a CSRF attack. The goal of the lab is to force the change of email address of a victim user by hosting the demonstration on the provided exploit server.
 
 <figure><img src="../../.gitbook/assets/image (374).png" alt="" width="563"><figcaption></figcaption></figure>
 

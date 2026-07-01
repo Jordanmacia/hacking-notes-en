@@ -36,7 +36,7 @@ The vulnerable application contains an injection of blind commands into feedback
 * It is **impossible** to redirect the exit to an accessible location.
 * However, it is possible to trigger **OOB** interactions, including DNS queries sent to Burp Collaborator.
 
-The purpose of the lab is to run `whoami` and to exfil the result via a DNS query and then provide the user name obtained to validate the exercise.
+The goal of the lab is to run `whoami` and to exfil the result via a DNS query and then provide the user name obtained to validate the exercise.
 
 #### Payload Used
 

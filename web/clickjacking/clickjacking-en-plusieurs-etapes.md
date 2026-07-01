@@ -29,7 +29,7 @@ layout:
 
 **Objective:** fool the user to click on the  Delete account  button and then confirm the confirmation dialog by clicking successively on two lures: **"Click me first"** then **"Click me next"**.
 
-**Identifiers provided to connect to the account (lab):** `wiener:peter`
+**Credentials provided to connect to the account (lab):** `wiener:peter`
 
 * The page contains a **remove account** button followed by a confirmation box ("Are you sure?") — so you have to trigger two successive actions.
 

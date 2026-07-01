@@ -83,9 +83,9 @@ The **`mustang`** password produces a different **response** (e.g. length or con
 
 <figure><img src="../../.gitbook/assets/{E01944EF-74C1-4ACD-B148-FF4EB5AD9631}.png" alt=""><figcaption></figcaption></figure>
 
-#### 3. Connexion Finale
+#### 3. Final Login
 
-Valid identifiers are:
+Valid credentials are:
 
 * **Username :** `apollo`
-* **Passord :** `mustang`
+* **Password :** `mustang`

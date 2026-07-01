@@ -30,7 +30,7 @@ layout:
 This lab contains an administration panel located at **/admin**, accessible only to connected users with a **roleid = 2**. \
 The mission is to modify our own role, access the admin interface and delete user **carlos**.
 
-1. We connect with the identifiers provided:\
+1. We connect with the credentials provided:\
 **wiener: peter**
 2. In the profile section, the email address change is sent via a JSON request, for example:
 

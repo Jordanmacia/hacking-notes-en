@@ -27,7 +27,7 @@ layout:
 
 {% embed url="https://portswigger.net/web-security/cross-site-scripting/exploiting/lab-perform-csrf" %}
 
-This lab contains an XSS vulnerability stored in the blog comment feature. The aim is to exploit this vulnerability to steal the CSRF token from a user who consults the comments and then uses it to change the email address of that account. You can connect with the following identifiers: `wiener:peter`.
+This lab contains an XSS vulnerability stored in the blog comment feature. The aim is to exploit this vulnerability to steal the CSRF token from a user who consults the comments and then uses it to change the email address of that account. You can connect with the following credentials: `wiener:peter`.
 
 * There is a field on the page to update the email.
 

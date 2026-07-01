@@ -31,7 +31,7 @@ layout:
 * Use this poisoning to access the `/admin` administration panel.
 * Recover the admin query (and thus its session cookie) when it connects, then delete the `carlos` user.
 
-#### Contexte Technique
+#### Technical Context
 
 * The application accepts requests **HTTP/2** front-end side.
 * The front-end **downgrades** these HTTP/2 requests to HTTP/1, even when the length is ambiguous.

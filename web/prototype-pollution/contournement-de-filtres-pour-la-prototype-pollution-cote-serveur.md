@@ -35,7 +35,7 @@ layout:
 1. Find a **source** pollution allowing to add properties to `Object.prototype`.
 2. Find a **gadget property** for **elevate privileges**.
 3. Go to the admin panel and delete user **carlos**.
-* Identifiers: `wiener:peter`
+* Credentials: `wiener:peter`
 
 <figure><img src="../../.gitbook/assets/{94E65A9B-DA6C-4AAE-840C-D0130BFCB008}.png" alt=""><figcaption></figcaption></figure>
 

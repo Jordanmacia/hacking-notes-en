@@ -27,14 +27,14 @@ layout:
 
 {% embed url="https://portswigger.net/web-security/sql-injection/examining-the-database/lab-listing-database-contents-non-oracle" %}
 
-#### Contexte
+#### Context
 
 * Vulnerable parameter: `category` filter (injection via `WHERE`).
 * The application returns SQL results in the answer, allowing `UNION`-based extraction.
 
 #### Objective
 
-* Identify the name of the table containing the identifiers, discover its columns, extract `username` / `password` pairs and connect as `administrator`.
+* Identify the name of the table containing the credentials, discover its columns, extract `username` / `password` pairs and connect as `administrator`.
 
 #### Metodología (concise Phases)
 
@@ -93,7 +93,7 @@ Example (columns identified password\ qxbwwb, username\ lidnwi):
 #### Expected Result
 
 * List of table names, columns, then dump credentials.
-* Successful connection as `administrator` using exfilted identifiers.
+* Successful connection as `administrator` using exfilted credentials.
 
 #### Impact
 

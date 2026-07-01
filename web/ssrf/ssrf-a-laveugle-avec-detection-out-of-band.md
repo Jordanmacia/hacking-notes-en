@@ -27,7 +27,7 @@ layout:
 
 {% embed url="https://portswigger.net/web-security/ssrf/blind/lab-out-of-band-detection" %}
 
-This lab uses an analysis module that performs an HTTP request to the URL in the **Refer** header when a product page is loaded. \
+This lab uses an analysis module that performs an HTTP request to the URL in the **Referer** header when a product page is loaded. \
 To solve the lab, you must use this behavior to trigger a request to the public server **Burp Collaborator**.
 
 <figure><img src="../../.gitbook/assets/image (344).png" alt=""><figcaption></figcaption></figure>

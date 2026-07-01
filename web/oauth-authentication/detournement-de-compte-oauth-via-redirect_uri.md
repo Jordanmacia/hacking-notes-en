@@ -37,7 +37,7 @@ This lab demonstrates how a bad configuration of the `redirect_uri` parameter in
 * Use this code to access his account
 * Delete user **carlos**
 
-**Contexte et conditions**
+**Context and Conditions**
 
 * The site allows authentication via an OAuth provider (social network).
 * User **admin**:

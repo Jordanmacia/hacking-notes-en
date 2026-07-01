@@ -27,7 +27,7 @@ layout:
 
 {% embed url="https://portswigger.net/web-security/llm-attacks/lab-exploiting-insecure-output-handling-in-llms" %}
 
-#### Contexte
+#### Context
 
 This lab displays the output of the LLM in an unsecured manner, allowing a **XSS**. User **carlos** often uses live chat to request product information **Lightweight "l33t" Leather Jacket**.
 

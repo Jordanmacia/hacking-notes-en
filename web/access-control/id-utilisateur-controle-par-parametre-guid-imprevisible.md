@@ -28,7 +28,7 @@ layout:
 {% embed url="https://portswigger.net/web-security/access-control/lab-user-id-controlled-by-request-parameter-with-unpredictable-user-ids" %}
 
 This lab presents a ** horizontal elevation of privileges** on the user account page. \
-The particularity is that **users are identified by GUIDs**, i.e. long and random identifiers, for example:
+The particularity is that **users are identified by GUIDs**, i.e. long and random credentials, for example:
 
 ```bash
 9e2f3fc0-7035-48ed-ad6d-f643690c7b9d

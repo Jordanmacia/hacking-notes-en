@@ -27,14 +27,14 @@ layout:
 
 {% embed url="https://portswigger.net/web-security/access-control/lab-referer-based-access-control" %}
 
-This lab applies a control of access to administration features based on the header **Refer**. \
-You can first explore the administration panel by connecting with **administrator:admin** identifiers.
+This lab applies a access control to administration features based on the header **Referer**. \
+You can first explore the administration panel by connecting with **administrator:admin** credentials.
 
 To solve the lab, you need to log in with user **wiener:peter** and use the wrong validation of the Referer to get an admin role.
 
-#### **1. Contexte**
+#### **1. Context**
 
-* Cookie de session de _wiener_
+* Session cookie for _wiener_
 
 ```bash
 cIA2AyZn2GhizvLK7VR8SUCMcdezZcFl
@@ -52,9 +52,9 @@ Cookie: session=cIA2AyZn2GhizvLK7VR8SUCMcdezZcFl
 
 The answer indicates that the user does not have the necessary rights.
 
-#### **2. Contouring the Referer Control**
+#### **2. Bypassing the Referer Check**
 
-If one adds a header **Refer** pointing to a legitimate admin page, the application accepts the operation
+If one adds a header **Referer** pointing to a legitimate admin page, the application accepts the operation
 
 ```bash
 Referer: https://0a19008c034b40de834b14e0009a0062.web-security-academy.net/admin

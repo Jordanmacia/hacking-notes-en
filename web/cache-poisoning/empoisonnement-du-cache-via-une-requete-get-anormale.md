@@ -1,6 +1,6 @@
 ---
 description: >-
-  Empoisonnement Du Cache via Une Requete Get Anormale notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Web Cache Poisoning via a Fat GET Request notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: face-woozy
 layout:
   width: default
@@ -21,13 +21,13 @@ layout:
   actions:
     visible: true
 ---
-# Empoisonnement Du Cache via Une Requete Get Anormale
+# Web Cache Poisoning via a Fat GET Request
 
 ### Web Cache Poisoning via a Fat GET Request
 
 {% embed url="https://portswigger.net/web-security/web-cache-poisoning/exploiting-implementation-flaws/lab-web-cache-poisoning-fat-get" %}
 
-This lab is vulnerable to poisoning of the web cache because it accepts requests **GET with a body (body)**, but **the body is not included in the cache key**. \
+This lab is vulnerable to poisoning of the web cache because it accepts **GET requests with a body**, but **the body is not included in the cache key**. \
 A user regularly visits the home page of the site with Chrome. \
 The goal is to poison the cache so that the response runs `alert(1)` in the victim's browser.
 
@@ -48,7 +48,7 @@ This cookie is generated from the JavaScript file loaded by the page:
 
 **Analysis of `geolocate.js`**
 
-Accessing directly to:\
+Accessing the following directly:\
 `/js/geolocate.js?callback=setCountryCookie`
 
 The following code is obtained:
@@ -65,10 +65,10 @@ setCountryCookie"({"country":"United Kingdom"});
 ```
 {% endcode %}
 
-On constate que :
+We observe that:
 
 * The `callback` parameter is used to define the function called.
-* The past value is then executed on the client side.
+* The passed value is then executed on the client side.
 
 **Exploitation of vulnerability**
 

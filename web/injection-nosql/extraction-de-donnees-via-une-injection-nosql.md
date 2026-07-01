@@ -56,7 +56,7 @@ GET /user/lookup?user=
 
 This query lists information about users.
 
-* Exemple :
+* Example:
 
 ```bash
 GET /user/lookup?user=administrator

@@ -35,13 +35,13 @@ It is vulnerable to ** NoSQL injections via MongoDB** operators.
 ** Target:**\
 Connect to the application as **user `administrator`** without knowing its password.
 
-Valid identifiers are provided for a standard user:
+Valid credentials are provided for a standard user:
 
 * **wiener : peter**
 
 <figure><img src="../../.gitbook/assets/{20190601-DCE3-410B-8676-26CEE7EAFFF2}.png" alt=""><figcaption></figcaption></figure>
 
-**Fonctionnement du formulaire de connexion**
+**Login Form Behavior**
 
 A login panel is present. \
 The request sent to the server via **POST** is in JSON format:

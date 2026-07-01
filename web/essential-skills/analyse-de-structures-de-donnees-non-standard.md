@@ -39,7 +39,7 @@ Identifier provided:
 
 **Step 1 – Authentication**
 
-Connect to the application via the login page with the provided identifiers.
+Connect to the application via the login page with the provided credentials.
 
 <figure><img src="../../.gitbook/assets/image (3116).png" alt=""><figcaption></figcaption></figure>
 

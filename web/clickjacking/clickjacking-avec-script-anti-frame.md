@@ -29,7 +29,7 @@ layout:
 
 Perform a clickjacking attack that changes the user's email address despite the presence of a "frame buster". The lab is solved when the account email has been changed.
 
-#### Identifiers Provided
+#### Credentials Provided
 
 * User: `wiener`
 * Password: `peter`

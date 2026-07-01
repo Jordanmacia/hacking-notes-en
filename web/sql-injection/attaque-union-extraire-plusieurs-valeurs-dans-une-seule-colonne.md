@@ -81,7 +81,7 @@ ou
 2. Confirm `UNION SELECT` with `NULL`/constants.
 3. Injects the concatenation payload adapted to the GBS and the number of columns.
 4. Finds in the answer the `username:password` lines.
-5. Identifies `administrator:…` input and uses these identifiers to connect to the authentication page.
+5. Identifies `administrator:…` input and uses these credentials to connect to the authentication page.
 
 #### 4) Remarques Pratiques
 

@@ -53,7 +53,7 @@ It contains ** Java code** explained.
 <figure><img src="../../.gitbook/assets/image (202).png" alt=""><figcaption></figcaption></figure>
 
 **Disclosed code analysis**\
-The file reveals login information to a **PostgreSQL** database, with hardcoded identifiers.
+The file reveals login information to a **PostgreSQL** database, with hardcoded credentials.
 
 <figure><img src="../../.gitbook/assets/image (203).png" alt=""><figcaption></figcaption></figure>
 

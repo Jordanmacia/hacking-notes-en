@@ -27,7 +27,7 @@ layout:
 
 {% embed url="https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-jquery-selector-hash-change-event" %}
 
-This lab contains a client-side XSS vulnerability on the homepage. The code uses the `$()` selector function of jQuery to automatically target an article whose title has passed via `location.hash`. The purpose of the lab is to obtain an exploit that, when a visitor opens it, calls `print()` in his browser.
+This lab contains a client-side XSS vulnerability on the homepage. The code uses the `$()` selector function of jQuery to automatically target an article whose title has passed via `location.hash`. The goal of the lab is to obtain an exploit that, when a visitor opens it, calls `print()` in his browser.
 
 {% code overflow="wrap" %}
 ```javascript

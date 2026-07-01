@@ -74,7 +74,7 @@ If it has **3 columns**, place `NULL` for the unused column, e.g. (second positi
     ```
 4. **Check output** — the response must contain `username`/`password` pairs.
 * Find the `administrator` line and record its password.
-* Use these identifiers on the login page.
+* Use these credentials on the login page.
 5. **Alternative (if exfiltration fails)** — bypass d
 
     ```sql
@@ -92,4 +92,4 @@ If it has **3 columns**, place `NULL` for the unused column, e.g. (second positi
 
 #### Summary Impact
 
-* Identifiers (administrator), application control, data exfiltration/ alteration.
+* Credentials (administrator), application control, data exfiltration/ alteration.

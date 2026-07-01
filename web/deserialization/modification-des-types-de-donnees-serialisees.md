@@ -34,14 +34,14 @@ The purpose is to modify the serialized object contained in the session cookie t
 
 **Initial access**
 
-You can connect with the following identifiers:
+You can connect with the following credentials:
 
 * **User**: `wiener`
 * **Password**: `peter`
 
 After the connection, the server returns a session cookie containing a serialized object encoded in Base64.
 
-**Cookie de session obtenu**
+**Session Cookie Obtained**
 
 The session cookie has the following value:
 

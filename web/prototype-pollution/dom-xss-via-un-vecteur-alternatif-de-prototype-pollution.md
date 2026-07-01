@@ -76,7 +76,7 @@ Retourne bien `bar`.
 
 <figure><img src="../../.gitbook/assets/image (118).png" alt="" width="563"><figcaption></figcaption></figure>
 
-`Object.prototype` pollution works with this format, indicating that the parser accepts `__proto__.clé` notation.
+`Object.prototype` pollution works with this format, indicating that the parser accepts `__proto__.key` notation.
 
 #### Identification Du Gadget
 

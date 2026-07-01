@@ -31,7 +31,7 @@ Using an overly permissive CORS configuration (the server trusts any origin) to 
 
 <figure><img src="../../.gitbook/assets/{E93C2481-C3DD-4491-9718-04255A525A5E}.png" alt=""><figcaption></figcaption></figure>
 
-* Identifiers provided to connect: `wiener:peter`.
+* Credentials provided to connect: `wiener:peter`.
 * The page side code recovers the API key from `/accountDetails` and displays:
 
 ```javascript

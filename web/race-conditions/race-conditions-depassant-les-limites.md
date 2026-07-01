@@ -35,7 +35,7 @@ Buy successfully the **Lightweight L33t Leather Jacket**.
 
 #### Data / Prerequisites
 
-* Identifiers: `wiener:peter`
+* Credentials: `wiener:peter`
 * Discount code (20%): `PROMO20`
 * Credit available: **$50**
 

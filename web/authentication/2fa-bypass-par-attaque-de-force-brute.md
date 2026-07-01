@@ -36,7 +36,7 @@ The objective is to force the MFA code in order to access the account of **Carlo
 
 <figure><img src="../../.gitbook/assets/{4DED2AEE-EA63-4072-9E04-BAF3CFC206DC}.png" alt=""><figcaption></figcaption></figure>
 
-**Contexte de l’authentification 2FA**
+**2FA Authentication Context**
 
 After a successful connection with the username and password, the application requires an MFA code.
 

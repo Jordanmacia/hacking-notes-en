@@ -32,7 +32,7 @@ The user **carlos** systematically clicks on the links contained in the emails h
 
 Final objective: **access the carlos account**.
 
-* Valid identifiers:
+* Valid credentials:
 * `wiener:peter`
 * Emails sent to our account can be accessed via the ** email client of the exploit server**.
 

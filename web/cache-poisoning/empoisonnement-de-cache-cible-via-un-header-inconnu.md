@@ -62,7 +62,7 @@ alert(document.cookie)
 
 <figure><img src="../../.gitbook/assets/{FDD754D4-AA57-4933-8D7B-9D7635E6D4D4}.png" alt=""><figcaption></figcaption></figure>
 
-#### Empoisonnement Du Cache (ciblage via X-Host)
+#### Cache Poisoning Targeting X-Host
 
 * The request is returned with:
 

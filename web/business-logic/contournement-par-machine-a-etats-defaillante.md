@@ -42,7 +42,7 @@ The application assumes that all steps are executed in the order and that each r
 
 **Operation stages**
 
-1. Connection with valid `wiener:peter` identifiers.
+1. Connection with valid `wiener:peter` credentials.
 2. After login, the application proposes a step of **role selection**.
 
 <figure><img src="../../.gitbook/assets/{63EBA66C-DEAF-415F-9D3E-EC96C18DCCD6}.png" alt=""><figcaption></figcaption></figure>
