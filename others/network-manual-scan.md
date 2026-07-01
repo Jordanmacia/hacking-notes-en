@@ -1,14 +1,35 @@
 ---
+description: >-
+  Offensive security notes for Manual Network Scanning, with practical commands,
+  exploitation workflow, validation steps, and pentesting context.
 icon: magnifying-glass
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Scan réseau manuel
+# Manual Network Scanning
 
 {% hint style="info" %}
-Ce document détaille des techniques de scan réseau manuel sans outils automatisés comme Nmap. Vous apprendrez à utiliser des commandes simples et efficaces (comme `/dev/tcp`, `ping`, `netcat`, etc.) pour identifier des hôtes actifs, vérifier l'ouverture de ports, et diagnostiquer les services sur un réseau. Idéal pour comprendre les bases du diagnostic réseau et personnaliser vos analyses selon vos besoins.
+This document details manual network scanning techniques without automated tools like Nmap. You will learn to use simple and effective commands (like `/dev/tcp`, `ping`, `netcat`, etc.) to identify active hosts, check for open ports, and diagnose services on a network. Ideal for understanding the basics of network diagnostics and customizing your analyzes according to your needs.
 {% endhint %}
 
-## Port spécifique (HTTP - port 80)
+## Specific port (HTTP - port 80)
 
 ```bash
 echo '' > /dev/tcp/192.168.1.1/80 && echo "[+] HTTP Open" || echo "[-] HTTP Closed"
@@ -16,7 +37,7 @@ echo '' > /dev/tcp/192.168.1.1/80 && echo "[+] HTTP Open" || echo "[-] HTTP Clos
 
 ## Plusieurs ports (SSH, HTTP, HTTPS)
 
-Une commande simple pour tester une liste de ports :
+A simple command to test a list of ports:
 
 ```bash
 for port in 22 80 443; do
@@ -26,7 +47,7 @@ done
 
 ## Liste d'IP et d'un port unique
 
-Pour vérifier si un port donné (par exemple, 22) est ouvert sur plusieurs IP :
+To check if a given port (for example, 22) is open on multiple IPs:
 
 ```bash
 for ip in 192.168.1.1 192.168.1.2 192.168.1.3; do
@@ -34,9 +55,9 @@ for ip in 192.168.1.1 192.168.1.2 192.168.1.3; do
 done
 ```
 
-## Boucle pour scanner une plage de ports
+## Loop to scan a range of ports
 
-Pour scanner les ports d'une machine sur une plage spécifique :
+To scan a machine's ports over a specific range:
 
 ```bash
 for port in {20..30}; do
@@ -44,9 +65,9 @@ for port in {20..30}; do
 done
 ```
 
-## Service sur plusieurs IP et ports
+## Service over multiple IPs and ports
 
-Pour tester un ensemble d'IP et plusieurs ports :
+To test a set of IPs and multiple ports:
 
 ```bash
 for ip in 192.168.1.1 192.168.1.2; do
@@ -56,9 +77,9 @@ for ip in 192.168.1.1 192.168.1.2; do
 done
 ```
 
-## Script avancé pour diagnostiquer un réseau
+## Advanced script to diagnose a network
 
-Créer un petit script pour scanner des ports sur une cible et sauvegarder les résultats dans un fichier :
+Create a small script to scan ports on a target and save the results to a file:
 
 ```bash
 #!/bin/bash

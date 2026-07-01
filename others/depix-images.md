@@ -1,20 +1,41 @@
 ---
+description: >-
+  Offensive security notes for Depix Images, with practical commands,
+  exploitation workflow, validation steps, and pentesting context.
 icon: image
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Images Depix
+# Depix Images
 
-Nous localisons le fichier PDF : `Using OpenVAS.pdf`.
+We locate the PDF file: `Using OpenVAS.pdf`.
 
 <figure><img src="../.gitbook/assets/image (2256).png" alt="" width="563"><figcaption></figcaption></figure>
 
-À l'ouverture de ce fichier, nous découvrons le mot de passe pixelisé pour le compte administrateur
+When opening this file, we discover the pixelated password for the administrator account
 
 <figure><img src="../.gitbook/assets/image (2258).png" alt=""><figcaption></figcaption></figure>
 
-### Décryptage du mot de passe :
+### Password decryption:
 
-Pour déchiffrer le mot de passe masqué, nous utilisons le logiciel Depix :
+To crack the hidden password, we use Depix software:
 
 {% embed url="https://github.com/spipm/Depix" %}
 
@@ -25,7 +46,7 @@ git clone https://github.com/spipm/Depix
 cd Depix
 ```
 
-Ensuite, nous exécutons la commande :
+Then execute the command:
 
 ```bash
 python3 depix.py \
@@ -36,12 +57,12 @@ python3 depix.py \
 
 <figure><img src="../.gitbook/assets/image (2260).png" alt=""><figcaption></figcaption></figure>
 
-Le mot de passe déchiffré est :
+The decrypted password is:
 
 <figure><img src="../.gitbook/assets/image (2265).png" alt=""><figcaption></figcaption></figure>
 
 `sidefromsidetheothersidesidefromsidetheotherside`
 
-Nous nous connectons en tant qu'utilisateur root avec ce mot de passe.
+We log in as root user with this password.
 
 <figure><img src="../.gitbook/assets/image (2262).png" alt="" width="554"><figcaption></figcaption></figure>

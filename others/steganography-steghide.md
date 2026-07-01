@@ -1,22 +1,43 @@
 ---
+description: >-
+  Offensive security notes for Steganography - Steghide, with practical
+  commands, exploitation workflow, validation steps, and pentesting context.
 icon: image
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Stéganographie - Steghide
+# Steganography - Steghide
 
 {% hint style="info" %}
-La stéganographie est la technique consistant à dissimuler une information sensible dans un media de couverture d'apparence anodine, qui n'éveillera pas les soupçons même s'il est à la vue de tous : seul un destinataire légitime saura qu'il y a là une information pour lui.
+Steganography is the technique of hiding sensitive information in seemingly innocuous cover media, which will not arouse suspicion even if it is in plain sight: only a legitimate recipient will know that there is information there for them.
 {% endhint %}
 
-### **Analyse de stéganographie avec Steghide**
+### **Steganography analysis with Steghide**
 
-Nous enregistrons l'image et l’analysons :
+We save the image and analyze it:
 
-1. Vérification si l’image contient des données cachées :
+1. Checking if the image contains hidden data:
 
 <figure><img src="../.gitbook/assets/{BF3E2B46-EBEB-41D5-AB60-F14D12C229A1}.png" alt=""><figcaption></figcaption></figure>
 
-Vérification si l’image contient des données cachées :
+Checking if the image contains hidden data:
 
 ```bash
 steghide info image.jpg
@@ -24,7 +45,7 @@ steghide info image.jpg
 
 <figure><img src="../.gitbook/assets/{B61AC2D5-D35E-4808-9E7E-C44BA34BA105}.png" alt="" width="563"><figcaption></figcaption></figure>
 
-Extraction des données cachées :
+Extraction of hidden data:
 
 ```bash
 steghide extract -sf image.jpg

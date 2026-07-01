@@ -1,10 +1,32 @@
 ---
+description: >-
+  Offensive security notes for Hash Type Identification with hashid, with
+  practical commands, exploitation workflow, validation steps, and pentesting
+  context.
 icon: key
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Type de hash - hashid
+# Hash Type Identification with hashid
 
-Nous utilisons **hashid** pour identifier le type de hash :
+We use **hashid** to identify the hash type:
 
 ```bash
 hashid hash

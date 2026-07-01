@@ -1,11 +1,14 @@
 ---
+description: >-
+  Offensive security notes for Boot Linux Without a Password, with practical
+  commands, exploitation workflow, validation steps, and pentesting context.
 icon: key
 layout:
   width: default
   title:
     visible: true
   description:
-    visible: true
+    visible: false
   tableOfContents:
     visible: true
   outline:
@@ -20,10 +23,10 @@ layout:
     visible: true
 ---
 
-# Démarrer Linux sans mot de passe
+# Boot Linux Without a Password
 
 {% hint style="info" %}
-La commande **`rw init=/bin/bash`** permet un démarrage sans mot de passe sur un système Linux dans des situations spécifiques, comme la perte de mots de passe. Toutefois, il est important de noter que cette méthode ne fonctionne pas sur un disque chiffré, en raison des mécanismes de sécurité associés. Lorsque le disque est chiffré, cette approche ne permet pas d'accéder au système sans authentification.
+The **`rw init=/bin/bash`** command allows you to uninstall without any pass on a Linux system in specific situations, such as the part of the pass. However, it is important to note that this method does not function on an encrypted disk, in reason of associated security mechanisms. When the disk is encrypted, this approach does not allow access to the system without authentication.
 {% endhint %}
 
 <figure><img src="../.gitbook/assets/Pasted image 20231113230147.png" alt=""><figcaption></figcaption></figure>

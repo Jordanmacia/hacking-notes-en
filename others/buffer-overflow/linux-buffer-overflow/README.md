@@ -1,12 +1,27 @@
 ---
 description: >-
-  Linux buffer overflow exploitation notes covering custom binaries, SUID
-  abuse, GDB analysis, offset discovery, ASLR behavior, ret2libc, and practical
+  Linux buffer overflow exploitation notes covering custom binaries, SUID abuse,
+  GDB analysis, offset discovery, ASLR behavior, ret2libc, and practical
   privilege escalation workflows.
 icon: linux
 layout:
+  width: default
+  title:
+    visible: true
   description:
     visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
 # Linux Buffer Overflow

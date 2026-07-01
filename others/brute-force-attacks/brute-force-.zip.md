@@ -1,19 +1,40 @@
 ---
+description: >-
+  Offensive security notes for Brute Force - ZIP Archive, with practical
+  commands, exploitation workflow, validation steps, and pentesting context.
 icon: folder-tree
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Force brute (.zip)
+# Brute Force - ZIP Archive
 
 ### Zip2john
 
-**Décompression du fichier `.zip` - Bruteforce du mot de passe**\
-Le fichier `.zip` est protégé par un mot de passe.
+**Unpacking the `.zip` file - Password Bruteforce**\
+The `.zip` file is password protected.
 
 <figure><img src="../../.gitbook/assets/image (1148).png" alt="" width="563"><figcaption></figcaption></figure>
 
-**Extraction du hash avec `zip2john`** :
+**Hash extraction with `zip2john`**:
 
-Nous allons donc utiliser zip2john pour extraire le hash
+So we will use zip2john to extract the hash
 
 ```bash
 zip2john 16162020_backup.zip > hash
@@ -21,20 +42,20 @@ zip2john 16162020_backup.zip > hash
 
 <figure><img src="../../.gitbook/assets/image (1149).png" alt=""><figcaption></figcaption></figure>
 
-**Cracking du mot de passe avec `john`** :
+**Password cracking with `john`**:
 
 <pre class="language-bash"><code class="lang-bash"><strong>john -w:/usr/share/SecLists/Passwords/Leaked-Databases/rockyou.txt hash
 </strong></code></pre>
 
-**Résultat** : Mot de passe trouvé - `admin@it`.
+**Result**: Password found - `admin@it`.
 
 <figure><img src="../../.gitbook/assets/image (1150).png" alt=""><figcaption></figcaption></figure>
 
 ### **fcrackzip**
 
-#### **Crack du fichier ZIP avec fcrackzip**
+#### **Crack ZIP file with fcrackzip**
 
-Utilisation de fcrackzip pour tenter de trouver le mot de passe du fichier ZIP.
+Using fcrackzip to try to find the password for the ZIP file.
 
 ```bash
 fcrackzip -v -u -D -p /usr/share/wordlists/rockyou.txt winrm_backup.zip

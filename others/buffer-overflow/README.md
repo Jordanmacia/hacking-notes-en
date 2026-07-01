@@ -5,8 +5,23 @@ description: >-
   Immunity Debugger, GDB, and ret2libc workflows.
 icon: microchip
 layout:
+  width: default
+  title:
+    visible: true
   description:
     visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
 # Buffer Overflow

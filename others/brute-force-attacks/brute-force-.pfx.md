@@ -1,8 +1,29 @@
 ---
+description: >-
+  Offensive security notes for Brute Force - PFX Certificate, with practical
+  commands, exploitation workflow, validation steps, and pentesting context.
 icon: folder-tree
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Force brute (.pfx)
+# Brute Force - PFX Certificate
 
 <figure><img src="../../.gitbook/assets/image (1627).png" alt=""><figcaption></figcaption></figure>
 
@@ -12,7 +33,7 @@ openssl pkcs12 -in legacyy_dev_auth.pfx -nocerts -out priv-key.pem -nodes
 
 <figure><img src="../../.gitbook/assets/image (1628).png" alt=""><figcaption></figcaption></figure>
 
-#### Pour cracker à un fichier pfx en craquant le mot de passe, on utilisera l'outil crackpkcs12.
+#### To crack a pfx file by cracking the password, we will use the crackpkcs12 tool.
 
 {% embed url="https://github.com/crackpkcs12/crackpkcs12" %}
 
@@ -22,13 +43,13 @@ crackpkcs12 -d /usr/share/wordlists/rockyou.txt legacyy_dev_auth.pfx
 
 <figure><img src="../../.gitbook/assets/image (1630).png" alt=""><figcaption></figcaption></figure>
 
-### **Obtention de la clé privée et du certificat à partir du fichier .PFX**
+### **Obtaining the private license and certificate from the.PFX file**
 
-Récupération de la clé privée
+Recovery of private clergy
 
 <figure><img src="../../.gitbook/assets/image (1632).png" alt=""><figcaption></figcaption></figure>
 
-Récupération du certificat
+Retrieving the certificate
 
 ```bash
 openssl pkcs12 -in legacyy_dev_auth.pfx -nokeys -out certificate.pem

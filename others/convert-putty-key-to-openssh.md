@@ -1,24 +1,45 @@
 ---
+description: >-
+  Offensive security notes for Convert a PuTTY key to OpenSSH, with practical
+  commands, exploitation workflow, validation steps, and pentesting context.
 icon: terminal
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Convertir une clé PuTTY en OpenSSH
+# Convert a PuTTY key to OpenSSH
 
-### Convertir la clé PuTTY au format OpenSSH
+### Convert PuTTY key to OpenSSH format
 
-Nous devons convertir la clé PuTTY en format OpenSSH:
+Here we convert the PuTTY key to OpenSSH format:
 
 ```bash
 puttygen key.ppk -O private-openssh -o id_rsa
 ```
 
-Ensuite, assurez-vous que votre clé privée a les bonnes permissions :
+Next, make sure your private key has the right permissions:
 
 ```bash
 chmod 600 id_rsa
 ```
 
-#### **Se connecter au serveur SSH**
+#### **Connect to SSH server**
 
 ```bash
 ssh -i id_rsa root@10.10.11.227

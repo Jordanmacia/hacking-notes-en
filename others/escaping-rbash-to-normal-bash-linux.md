@@ -1,16 +1,38 @@
 ---
+description: >-
+  Offensive security notes for Switching from RBash to normal Bash - Linux, with
+  practical commands, exploitation workflow, validation steps, and pentesting
+  context.
 icon: terminal
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Sortir de RBash vers Bash normal - Linux
+# Switching from RBash to normal Bash - Linux
 
 ### SSH rbash :
 
-L'utilisateur `mindy` utilise actuellement un shell `rbash` qui limite l'exécution de nombreuses commandes.
+User `mindy` is currently using a `rbash` shell that restricts the execution of many commands.
 
 <figure><img src="../.gitbook/assets/image (2592).png" alt=""><figcaption></figcaption></figure>
 
-Pour contourner cette restriction, nous utilisons la commande suivante lors de la connexion SSH pour obtenir un shell Bash :
+To avoid this restriction, we can use the command that requires the SSH connection to obtain a Bash shell:
 
 ```bash
 ssh mindy@10.10.10.51 -t "bash --noprofile"
@@ -20,7 +42,7 @@ ssh mindy@10.10.10.51 -t "bash --noprofile"
 
 ### **Contournement de rbash - tar**
 
-Nous nous connectons en tant qu’Ayush, mais nous sommes limités à une shell `rbash`.
+We log in as Ayush, but we are limited to a `rbash` shell.
 
 <figure><img src="../.gitbook/assets/{E7269D07-4C20-424B-9EF7-9E712E9408C2}.png" alt=""><figcaption></figcaption></figure>
 
@@ -30,7 +52,7 @@ Liste des commandes disponibles :
 compgen -c
 ```
 
-Nous trouvons `tar` et contournons `rbash` avec :
+We find `tar` and bypass `rbash` with:
 
 <figure><img src="../.gitbook/assets/image (2878).png" alt="" width="279"><figcaption></figcaption></figure>
 

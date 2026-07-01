@@ -1,16 +1,37 @@
 ---
+description: >-
+  Offensive security notes for Brute Force - OpenSSH ENC Key, with practical
+  commands, exploitation workflow, validation steps, and pentesting context.
 icon: terminal
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Force brute - OpenSSH (.enc)
+# Brute Force - OpenSSH ENC Key
 
-> L'extension **.enc** indique généralement un fichier **chiffré** (encrypted). Elle est utilisée pour signifier que le contenu du fichier a été protégé par un algorithme de chiffrement, rendant les données illisibles sans la clé ou le mot de passe approprié. Ces fichiers peuvent contenir n'importe quel type de données (texte, images, vidéos, etc.) et sont couramment utilisés pour sécuriser des informations sensibles.
+> The **.enc** extension generally indicates a **cipher** (encrypted) file. It is used to mean that the content of the file is protected by a data protection algorithm, allowing the data to be illegible without the code or the appropriate pass code. These files may contain the amount of the type of data (text, images, videos, etc.) and are used to secure sensitive information.
 
-Le fichier `.enc` est chiffré avec un algorithme **AES-256-CBC** et encodé en **Base64**.
+The `.enc` file is encrypted with an **AES-256-CBC** algorithm and encoded in **Base64**.
 
 <figure><img src="../../.gitbook/assets/image (2673).png" alt=""><figcaption></figcaption></figure>
 
-**Étape 1 : Décodage Base64**
+**Step 1: Base64 Decoding**
 
 ```bash
 cat .drupal.txt.enc | base64 -d > file_decoded.enc
@@ -18,9 +39,9 @@ cat .drupal.txt.enc | base64 -d > file_decoded.enc
 
 <figure><img src="../../.gitbook/assets/image (2674).png" alt=""><figcaption></figcaption></figure>
 
-**Étape 2 : Décryptage avec OpenSSL**
+**Step 2: Decryption with OpenSSL**
 
-Pour déchiffrer le fichier, nous avons besoin d'un mot de passe. Voici la commande pour tenter un décryptage manuel :
+To decrypt the file, we Kissin' a password. Voice the command to attempt manual decryption:
 
 ```bash
 openssl enc -aes-256-cbc -d -in .drupal.txt.enc -out .drupal.txt -base64
@@ -28,9 +49,9 @@ openssl enc -aes-256-cbc -d -in .drupal.txt.enc -out .drupal.txt -base64
 
 <figure><img src="../../.gitbook/assets/image (2675).png" alt=""><figcaption></figcaption></figure>
 
-**Étape 3 : Script d'automatisation pour brute force**
+**Step 3: Automation script for brute force**
 
-Nous utilisons un script Bash pour tester une liste de mots de passe (exemple : `rockyou.txt`).
+We use a Bash script to test a list of passwords (example: `rockyou.txt`).
 
 ```bash
 #!/bin/bash
@@ -54,15 +75,15 @@ for password in $(cat /usr/share/wordlists/rockyou.txt); do
 done; tput cnorm
 ```
 
-**Résultat :**
+**Result:**
 
-Le mot de passe trouvé est : **friends**
+The password found is: **friends**
 
 <figure><img src="../../.gitbook/assets/image (2676).png" alt=""><figcaption></figcaption></figure>
 
-#### **Message décrypté**
+#### **Decrypted message**
 
-Le fichier décrypté contient un nouveau mot de passe :
+The decrypted file contains a new password:
 
 ```bash
 openssl enc -aes-256-cbc -d -in .drupal.txt.enc -out .drupal.txt -base64

@@ -1,16 +1,37 @@
 ---
+description: >-
+  Offensive security notes for Brute Force - Hashed Password, with practical
+  commands, exploitation workflow, validation steps, and pentesting context.
 icon: key
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Force brute (mot de passe haché)
+# Brute Force - Hashed Password
 
 ## JOHN:
 
 `david:$1$e7NfNpNi$A6nCwOTqrNR2oDuIKirRZ/`
 
-**Décryptage du Mot de Passe** :
+**Password Decryption**:
 
-Utilise `john` pour déchiffrer le mot de passe :
+Use `john` to crack the password:
 
 ```bash
 john --wordlist=/usr/share/wordlists/rockyou.txt hash
@@ -22,7 +43,7 @@ john --wordlist=/usr/share/wordlists/rockyou.txt hash
 
 ## gpp-decrypt:
 
-Utiliser `gpp-decrypt` pour décrypter les mots de passe stockés.
+Use `gpp-decrypt` to decrypt stored passwords.
 
 ```bash
 gpp-decrypt 'edBSHOwhZLTjt/QS9FeIcJ83mjWA98gw9guKOhJOdcqh+ZGMeXOsQbCpZ3xUjTLfCuNH8pG5aSVYdYw/NglVmQ'

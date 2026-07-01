@@ -1,25 +1,46 @@
 ---
+description: >-
+  Offensive security notes for KeePass memory dump (.mdp), with practical
+  commands, exploitation workflow, validation steps, and pentesting context.
 icon: key
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Dump mémoire KeePass (.mdp)
+# KeePass memory dump (.mdp)
 
-### **Keepass - analyse du dump mémoire**
+### **KeePass - memory dump analysis**
 
 {% embed url="https://github.com/matro7sh/keepass-dump-masterkey" %}
 
-Nous exploitons le fichier `.dmp` avec un script Python :
+We use the `.dmp` file with a Python script:
 
 ```bash
 python3 poc.py KeePassDumpFull.dmp
 ```
 
-Cela révèle des caractères non lisibles. Une recherche en ligne nous mène à un mot de passe probable :
+This reveals unreadable characters. An online search leads us to a likely password:
 
 <figure><img src="../.gitbook/assets/image (724).png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/image (725).png" alt="" width="563"><figcaption></figcaption></figure>
 
-**Résultat**: rødgrød med fløde
+**Result**: rødgrød med fløde
 
 <figure><img src="../.gitbook/assets/image (726).png" alt="" width="563"><figcaption></figcaption></figure>

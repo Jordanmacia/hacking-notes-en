@@ -1,18 +1,39 @@
 ---
+description: >-
+  Offensive security notes for Brute Force - GPG Message, with practical
+  commands, exploitation workflow, validation steps, and pentesting context.
 icon: folder-tree
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Force brute - Message (GPG)
+# Brute Force - GPG Message
 
-**Fichier trouvé** : Un fichier de journal contenant des clés SSH potentielles :
+**File found**: A log file containing potential SSH keys:
 
 `/home/eddie/.config/google-chrome/Default/Local Extension Settings/didegimhafipceonhjepacocaffmoppf/000003.log`
 
 <figure><img src="../../.gitbook/assets/image (2477).png" alt=""><figcaption></figcaption></figure>
 
-### Décryptage du message avec GPG
+### Decrypting the message with GPG
 
-**Clé privée GPG** : Nous utilisons l'outil **GPG** pour importer la clé privée et tenter de déchiffrer le message chiffré dans la table `secrets` de la base de données `passboltdb`.
+**GPG private key**: We use the **GPG** tool to import the private key and attempt to encrypt the encrypted message in the `secrets` table of the `passboltdb` database.
 
 ```
 -----BEGIN PGP PRIVATE KEY BLOCK-----
@@ -82,9 +103,9 @@ PSwYYWlAywj5
 -----END PGP PRIVATE KEY BLOCK-----
 ```
 
-#### Extraction du hash de la clé privée
+#### Extraction of hash from private key
 
-Pour pouvoir utiliser la clé privée, nous devons d'abord obtenir son **hash**. Nous utilisons l'outil **gpg2john** pour extraire le hash de la clé privée :
+To be able to use the private key, we must first obtain its **hash**. We use the **gpg2john** tool to extract the hash from the private key:
 
 ```bash
 gpg2john private.key > hash
@@ -92,21 +113,21 @@ gpg2john private.key > hash
 
 <figure><img src="../../.gitbook/assets/{CE528E3F-E6E1-4DE6-94D9-8329FED9A827}.png" alt=""><figcaption></figcaption></figure>
 
-**Brute force du mot de passe de la clé privée avec `john`**
+**Brute force private key password with `john`**
 
-Nous utilisons **John the Ripper** pour effectuer une attaque par dictionnaire et découvrir le mot de passe de la clé privée. Nous utilisons la liste de mots **rockyou.txt** pour cela :
+We use **John the Ripper** to perform a dictionary attack and discover the private key password. We'll use the **rockyou.txt** wordlist for this:
 
 ```bash
 john -wordlist=/usr/share/wordlists/rockyou.txt hash
 ```
 
-**Mot de passe trouvé** : `merrychristmas`
+**Password found**: `merrychristmas`
 
 <figure><img src="../../.gitbook/assets/image (2478).png" alt=""><figcaption></figcaption></figure>
 
-#### Importation de la clé privée et décryptage du message
+#### Importation of the private key and decryption of the message
 
-Nous importons la clé privée avec **gpg**
+We import the private key with **gpg**
 
 ```bash
 gpg --import private.key
@@ -114,12 +135,12 @@ gpg --import private.key
 
 <figure><img src="../../.gitbook/assets/{5EA14975-3046-488B-A1E8-E7F78D4264F6}.png" alt=""><figcaption></figcaption></figure>
 
-Puis, nous décryptons le message chiffré (probablement contenu dans le fichier `message.txt` récupéré de la base de données `secrets`) :
+So, now we have decrypted the message below (probably containing the file `message.txt` recovered from the database `secrets`):
 
 ```bash
 gpg --decrypt message.txt
 ```
 
-**Mot de passe de root trouvé** : `Z(2rmxsNW(Z?3=p/9s`
+**Root password found**: `Z(2rmxsNW(Z?3=p/9s`
 
 <figure><img src="../../.gitbook/assets/image (2479).png" alt=""><figcaption></figcaption></figure>

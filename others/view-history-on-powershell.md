@@ -1,12 +1,33 @@
 ---
+description: >-
+  Offensive security notes for View history in PowerShell, with practical
+  commands, exploitation workflow, validation steps, and pentesting context.
 icon: server
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Voir l'historique dans PowerShell
+# View history in PowerShell
 
-> L'**historique PowerShell** fait référence à un enregistrement des commandes et scripts exécutés dans une session PowerShell. Il permet de suivre les actions effectuées dans l'environnement, facilitant ainsi l'audit, le dépannage et la réutilisation des commandes. L'historique est généralement stocké dans un fichier spécifique, mais il peut être manipulé ou désactivé pour des raisons de sécurité, car il peut contenir des informations sensibles, comme des mots de passe ou des chemins d'accès à des ressources.
+> PowerShell history records commands and scripts executed during a PowerShell session. It helps track user activity, audit actions, troubleshoot issues, and reuse previous commands. The history is usually stored in a specific file and can contain sensitive information, including credentials or access methods.
 
-#### **Obtention du mot de passe de l'utilisateur "svc\_deploy" en lisant l'historique PowerShell**
+#### **Obtaining password for user "svc\_deploy" by reading PowerShell history**
 
 ```bash
 type AppData\Roaming\Microsoft\Windows\PowerShell\PSReadline\ConsoleHost_history.txt

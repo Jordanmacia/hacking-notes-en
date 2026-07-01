@@ -1,12 +1,33 @@
 ---
+description: >-
+  Offensive security notes for Brute Force - SSH Key, with practical commands,
+  exploitation workflow, validation steps, and pentesting context.
 icon: terminal
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Force brute (clé SSH)
+# Brute Force - SSH Key
 
-### **Décryptage de la Clé SSH :**
+### **SSH Key Decryption:**
 
-La clé SSH extraite est protégée par un mot de passe. Nous utilisons `ssh2john` pour convertir la clé au format utilisable par `john` et lançons une attaque par force brute :
+The extracted SSH key is protected by a passcode. New uses `ssh2john` to convert the key to a usable format by `john` and links to an attack by brute force:
 
 <figure><img src="../../.gitbook/assets/{5368B79E-2E0F-45B7-8896-89E2EADC84F9}.png" alt="" width="371"><figcaption></figcaption></figure>
 
@@ -22,7 +43,7 @@ john -w:/usr/share/SecLists/Passwords/Leaked-Databases/rockyou.txt id_rsa.hash
 
 <figure><img src="../../.gitbook/assets/image (2420).png" alt="" width="563"><figcaption></figcaption></figure>
 
-Mot de passe trouvé : `hunter`.
+Password found: `hunter`.
 
 ```bash
 ssh -i id_rsa david@10.10.10.165

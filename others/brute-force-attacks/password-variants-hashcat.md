@@ -1,12 +1,33 @@
 ---
+description: >-
+  Offensive security notes for Password Variants with Hashcat, with practical
+  commands, exploitation workflow, validation steps, and pentesting context.
 icon: key
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Variantes de mot de passe - Hashcat
+# Password Variants with Hashcat
 
-**Génération de variantes avec Hashcat**
+**Generation of variants with Hashcat**
 
-Avec **hashcat**, nous allons créer des variantes du mot de passe :
+With **Hashcat**, we will create variations of the password:
 
 ```bash
 hashcat --stdout -r /usr/share/hashcat/rules/best64.rule password
@@ -14,12 +35,12 @@ hashcat --stdout -r /usr/share/hashcat/rules/best64.rule password
 
 <figure><img src="../../.gitbook/assets/image (741).png" alt=""><figcaption></figcaption></figure>
 
-Nous allons ensuite tenter de cracker le hash en utilisant **hashcat** et le nouveau dictionnaire :
+We will then attempt to crack the hash using **Hashcat** and the new dictionary:
 
 ```bash
 hashcat -m 3200 -a 0 hash passwords
 ```
 
-Le mot de passe trouvé est : **PleaseSubscribe!21**
+The password found is: **PleaseSubscribe!21**
 
 <figure><img src="../../.gitbook/assets/image (742).png" alt=""><figcaption></figcaption></figure>

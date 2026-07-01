@@ -1,26 +1,47 @@
 ---
+description: >-
+  Offensive security notes for Alternate Data Streams (ADS), with practical
+  commands, exploitation workflow, validation steps, and pentesting context.
 icon: folder-tree
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Flux de données alternatifs (ADS)
+# Alternate Data Streams (ADS)
 
-> Les flux de données alternatifs (ADS) sont une fonctionnalité des systèmes de fichiers **NTFS** sous Windows qui permet d'associer plusieurs flux de données à un seul fichier. Ces flux supplémentaires peuvent contenir des informations cachées qui ne sont pas visibles lors de l'inspection traditionnelle du fichier. Nous allons exploiter cette fonctionnalité pour découvrir le **flag root**.
+> Alternate Data Streams (ADS) is a feature of **NTFS** file systems on Windows that allows multiple data streams to be associated with a single file. These additional streams may contain hidden information that is not visible during traditional inspection of the file. We will exploit this functionality to discover the **root flag**.
 
-Les attaquants et les pentesters peuvent utiliser les ADS pour :
+Attackers and pentesters can use ADS to:
 
-* **Cacher des fichiers malveillants** (ex : un exécutable caché dans un fichier texte).
-* **Éviter la détection par les antivirus** et certains outils de sécurité.
-* **Maintenir une persistance** sur une machine compromise.
+***Hide malicious files** (eg: an executable hidden in a text file).
+***Avoid detection by antivirus** and certain security tools.
+***Maintain persistence** on a compromised machine.
 
-**Exemple avec Notepad** :
+**Example with Notepad**:
 
 ```sh
 notepad test.txt:secret.txt
 ```
 
-Ici, `secret.txt` est un fichier caché attaché à `test.txt`.
+Here, `secret.txt` is a hidden file attached to `test.txt`.
 
-Les fichiers cachés ne sont pas visibles avec `dir`, mais tu peux les lister avec :
+Hidden files are not visible with `dir`, but you can list them with:
 
 ```sh
 dir /r
@@ -28,25 +49,25 @@ dir /r
 
 <figure><img src="../.gitbook/assets/image (2920).png" alt=""><figcaption></figcaption></figure>
 
-**Autre exemple : injection d’un exécutable dans un ADS** :
+**Another example: injection of an executable into an ADS**:
 
 ```bash
 type payload.exe > windowslog.txt:winpeas.txt
 ```
 
-Cela insère `payload.exe` dans le flux alternatif `winpeas.txt` attaché à `windowslog.txt`.
+This inserts `payload.exe` into the alternate stream `winpeas.txt` attached to `windowslog.txt`.
 
-**Exécution du fichier caché** :
+**Executing the hidden file**:
 
 ```sh
 start windowslog.txt:winpeas.exe
 ```
 
-Cela exécute `winpeas.exe`, bien qu’il soit caché dans un ADS.
+This runs `winpeas.exe`, although it is hidden in an ADS.
 
-**Création d’un Lien Symbolique pour Exécution Cachée**
+**Creating a Symbolic Link for Hidden Execution**
 
-Un lien symbolique peut être utilisé pour tromper un utilisateur en lui faisant exécuter un binaire caché.
+A symbolic link can be used to trick a user into executing a hidden binary.
 
 **Exemple** :
 
@@ -54,40 +75,40 @@ Un lien symbolique peut être utilisé pour tromper un utilisateur en lui faisan
 mklink wupadate.exe C:\Temp\windowslog.txt:winpeas.exe
 ```
 
-Ce lien symbolique `wupdate.exe` pointe vers le fichier ADS caché.
+This symbolic link `wupdate.exe` points to the hidden ADS file.
 
 ```bash
 wupdate 
 ```
 
-Si un utilisateur tape `wupdate`, le programme `winpeas.exe` s’exécutera.
+If a user types `wupdate`, the `winpeas.exe` program will run.
 
 <figure><img src="../.gitbook/assets/image (2921).png" alt=""><figcaption></figcaption></figure>
 
-### **Visualisation du contenu - ADS**
+### **Viewing ADS Content**
 
 <figure><img src="../.gitbook/assets/image (2618).png" alt=""><figcaption></figcaption></figure>
 
-#### **1. Vérification des flux de données alternatifs (ADS)**
+#### **1. Checking Alternative Data Streams (ADS)**
 
-Nous commençons par vérifier si le fichier **hm.txt** situé sur le bureau de l'utilisateur **Administrator** contient des flux de données alternatifs. Pour cela, nous utilisons la commande suivante :
+Check whether the **hm.txt** file on the **Administrator** desktop contains alternate data streams. Use the following command:
 
 ```bash
 dir /r C:\Users\Administrator\Desktop\hm.txt
 ```
 
-Cette commande liste tous les flux de données alternatifs associés au fichier **hm.txt**. Si un flux de données alternatif est présent, il sera affiché.
+This command lists all alternative data streams associated with the **hm.txt** file. If an alternative data stream is present, it will be displayed.
 
 <figure><img src="../.gitbook/assets/image (2619).png" alt=""><figcaption></figcaption></figure>
 
-#### **2. Visualisation du contenu d'un flux de données alternatif**
+#### **2. Viewing the contents of an alternate data stream**
 
-Si nous trouvons un flux de données alternatif associé au fichier, nous pouvons afficher son contenu avec la commande suivante :
+If we find a flow of alternative resources associated with the file, our options are contained with the following command:
 
 ```powershell
 more < C:\Users\Administrator\Desktop\hm.txt:root.txt
 ```
 
-Cela nous permet de lire le contenu du flux **root.txt** et de récupérer le **flag root :)**
+This allows us to read the contents of the **root.txt** stream and retrieve the **root flag:)**
 
 <figure><img src="../.gitbook/assets/{9BEF4608-9E98-4CFF-9CDA-891D64DD7959}.png" alt=""><figcaption></figcaption></figure>

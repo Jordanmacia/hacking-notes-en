@@ -1,8 +1,29 @@
 ---
+description: >-
+  Offensive security notes for Brute Force - Salted Hashes, with practical
+  commands, exploitation workflow, validation steps, and pentesting context.
 icon: key
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Force brute des hachages salés
+# Brute Force - Salted Hashes
 
 ### Bruteforce des Salted Hashes
 
@@ -18,7 +39,7 @@ e531d398946137baea70ed6a680a54385ecff131309c0bd8f225f284406b7cbc8efc5dbef30bf168
 b8dc26d526439f6f2f4523fa8ea522a2
 ```
 
-On utilise un script Python pour casser le hash :
+We use a Python script to break the hash:
 
 ```python
 import hashlib
@@ -56,6 +77,6 @@ dictionary_file = '/usr/share/wordlists/rockyou.txt'
 find_matching_password(dictionary_file, target_hash, salt)
 ```
 
-#### - Le mot de passe trouvé est **25282528**.
+#### - The password found is **25282528**.
 
 <figure><img src="../../.gitbook/assets/image (590).png" alt=""><figcaption></figcaption></figure>

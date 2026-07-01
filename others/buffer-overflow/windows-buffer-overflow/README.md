@@ -1,12 +1,27 @@
 ---
 description: >-
-  Windows buffer overflow exploitation notes for SLMail and MiniShare,
-  including fuzzing, EIP control, bad character detection, Mona, JMP ESP,
-  shellcode generation, and reverse shell payloads.
+  Windows buffer overflow exploitation notes for SLMail and MiniShare, including
+  fuzzing, EIP control, bad character detection, Mona, JMP ESP, shellcode
+  generation, and reverse shell payloads.
 icon: microsoft
 layout:
+  width: default
+  title:
+    visible: true
   description:
     visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
 # Windows Buffer Overflow
