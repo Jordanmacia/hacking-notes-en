@@ -25,7 +25,7 @@ layout:
 
 ### Unprotected Admin Functionality with Unpredictable URL
 
-{% embed url="https://portswigger.net/web-security/access-control/lab-unprotected-admin-functionality-with-unpredictable-url" %}
+{% embed URL="https://portswigger.net/web-security/access-control/lab-unprotected-admin-functionality-with-unpredictable-URL" %}
 
 This lab contains an unprotected administration panel. This is at a URL that is difficult to guess, but the location is revealed somewhere in the application.
 

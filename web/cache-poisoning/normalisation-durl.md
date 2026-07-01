@@ -1,6 +1,6 @@
 ---
 description: >-
-  Normalisation Durl notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  URL Normalization notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: face-woozy
 layout:
   width: default
@@ -21,11 +21,11 @@ layout:
   actions:
     visible: true
 ---
-# Normalisation Durl
+# URL Normalization
 
 ### URL Normalization
 
-{% embed url="https://portswigger.net/web-security/web-cache-poisoning/exploiting-implementation-flaws/lab-web-cache-poisoning-normalization" %}
+{% embed URL="https://portswigger.net/web-security/web-cache-poisoning/exploiting-implementation-flaws/lab-web-cache-poisoning-normalization" %}
 
 This lab contains a **XSS** vulnerability that is not directly exploitable, as the browser applies an automatic **dURL** encoding. \
 Therefore, the **Cache URL normalization process** must be used to exploit this flaw.
@@ -34,7 +34,7 @@ The goal is to inject a payload that runs `alert(1)` into the victim's browser a
 
 <figure><img src="../../.gitbook/assets/{52591DD1-9E12-45A2-812C-3E47D549F1AB}.png" alt=""><figcaption></figcaption></figure>
 
-#### 1) Identification Du Point D’injection
+#### 1) Injection Point Identification
 
 When you access a non-existent page (e.g. `/test`), the site returns a **error page** that re-uses the requested path in the HTML response.
 

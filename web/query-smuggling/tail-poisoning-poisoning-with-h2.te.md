@@ -1,6 +1,6 @@
 ---
 description: >-
-  Tail Poisoning Poisoning with H2.TE notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Queue Poisoning with H2.TE notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
 layout:
   width: default
@@ -21,11 +21,11 @@ layout:
   actions:
     visible: true
 ---
-# Tail Poisoning Poisoning with H2.TE
+# Queue Poisoning with H2.TE
 
 ### Response Queue Poisoning via H2.TE Request Smuggling
 
-{% embed url="https://portswigger.net/web-security/request-smuggling/advanced/response-queue-poisoning/lab-request-smuggling-h2-response-queue-poisoning-via-te-request-smuggling" %}
+{% embed URL="https://portswigger.net/web-security/request-smuggling/advanced/response-queue-poisoning/lab-request-smuggling-h2-response-queue-poisoning-via-te-request-smuggling" %}
 
 * Take advantage of  request smuggling  vulnerability to poison the response queue.
 * Use this poisoning to access the `/admin` administration panel.

@@ -21,11 +21,11 @@ layout:
   actions:
     visible: true
 ---
-# Custom String for Php Deserialization Gadget Chain
+# Custom String for PHP Deserialization Gadget Chain
 
 ### Developing a Custom Gadget Chain for PHP Deserialization
 
-{% embed url="https://portswigger.net/web-security/deserialization/exploiting/lab-deserialization-developing-a-custom-gadget-chain-for-php-deserialization" %}
+{% embed URL="https://portswigger.net/web-security/deserialization/exploiting/lab-deserialization-developing-a-custom-gadget-chain-for-php-deserialization" %}
 
 The application stores the session in a serialised **cookie + encoded in Base64**. During deserialization, some **magic methods** run automatically (notably `__wakeup()`), opening the way for a gadgets chain leading to command execution.
 

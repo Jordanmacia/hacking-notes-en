@@ -25,7 +25,7 @@ layout:
 
 ### HTTP/2 Request Splitting via CRLF Injection
 
-{% embed url="https://portswigger.net/web-security/request-smuggling/advanced/lab-request-smuggling-h2-request-splitting-via-crlf-injection" %}
+{% embed URL="https://portswigger.net/web-security/request-smuggling/advanced/lab-request-smuggling-h2-request-splitting-via-crlf-injection" %}
 
 The front-end downgrades HTTP/2 requests to HTTP/1 and does not properly clean the headers. \
 This flaw allows a  request splitting  attack, used here to poison the response line and access the administration panel to remove user **carlos**. \

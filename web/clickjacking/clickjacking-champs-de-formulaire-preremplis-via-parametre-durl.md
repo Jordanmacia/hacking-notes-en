@@ -25,7 +25,7 @@ layout:
 
 ### Clickjacking with Form Input Data Prefilled from a URL Parameter
 
-{% embed url="https://portswigger.net/web-security/clickjacking/lab-prefilled-form-input" %}
+{% embed URL="https://portswigger.net/web-security/clickjacking/lab-prefilled-form-input" %}
 
 Change a user's email address by taking advantage of a form on the account page that accepts a `email` parameter in the URL. The attack consists of displaying the targeted page in a `iframe` (nearly invisible) and encouraging the victim to click on a fake element 的Click me The lab is resolved when the account email has been changed.
 

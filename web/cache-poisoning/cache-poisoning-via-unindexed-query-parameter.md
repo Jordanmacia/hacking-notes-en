@@ -25,7 +25,7 @@ layout:
 
 ### Web Cache Poisoning via an Unkeyed Query Parameter
 
-{% embed url="https://portswigger.net/web-security/web-cache-poisoning/exploiting-implementation-flaws/lab-web-cache-poisoning-unkeyed-param" %}
+{% embed URL="https://portswigger.net/web-security/web-cache-poisoning/exploiting-implementation-flaws/lab-web-cache-poisoning-unkeyed-param" %}
 
 This lab is vulnerable to a web cache poisoning attack as a query parameter is not included in the cache key. \
 A user regularly visits the home page of the site using Chrome. \
@@ -38,7 +38,7 @@ The goal is to poison the cache so that the home page serves a reply running `al
 
 <figure><img src="../../.gitbook/assets/{F524D9FB-B23A-4150-81DA-8F20E7419FC7}.png" alt=""><figcaption></figcaption></figure>
 
-En injectant un payload comme :
+Injecting a payload like:
 
 ```bash
 /?test'/><script>alert(1)</script>

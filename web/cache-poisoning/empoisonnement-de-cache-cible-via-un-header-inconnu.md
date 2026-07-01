@@ -1,6 +1,6 @@
 ---
 description: >-
-  Empoisonnement De Cache Cible via Un Header Inconnu notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Targeted Cache Poisoning via an Unknown Header notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: face-woozy
 layout:
   width: default
@@ -21,7 +21,7 @@ layout:
   actions:
     visible: true
 ---
-# Empoisonnement De Cache Cible via Un Header Inconnu
+# Targeted Cache Poisoning via an Unknown Header
 
 ### Targeted Web Cache Poisoning Using an Unknown Header
 

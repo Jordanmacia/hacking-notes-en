@@ -25,7 +25,7 @@ layout:
 
 ### Web Cache Poisoning via Ambiguous Requests
 
-{% embed url="https://portswigger.net/web-security/host-header/exploiting/lab-host-header-web-cache-poisoning-via-ambiguous-requests" %}
+{% embed URL="https://portswigger.net/web-security/host-header/exploiting/lab-host-header-web-cache-poisoning-via-ambiguous-requests" %}
 
 **Description of lab**
 

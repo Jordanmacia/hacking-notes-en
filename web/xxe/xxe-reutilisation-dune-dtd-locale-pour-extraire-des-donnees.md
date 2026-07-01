@@ -25,7 +25,7 @@ layout:
 
 ### Exploiting XXE to Retrieve Data by Repurposing a Local DTD
 
-{% embed url="https://portswigger.net/web-security/xxe/blind/lab-xxe-trigger-error-message-by-repurposing-local-dtd" %}
+{% embed URL="https://portswigger.net/web-security/XXE/blind/lab-XXE-trigger-error-message-by-repurposing-local-dtd" %}
 
 Operating a XXE vulnerability on  Check stock  functionality: the server scans XML but does not show the result directly. The approach is to refer to a local DTD present on the server and redefine an entity to cause an error containing `/etc/passwd` content.
 

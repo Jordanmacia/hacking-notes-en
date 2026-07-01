@@ -25,7 +25,7 @@ layout:
 
 ### DOM XSS in document.write Sink Using Source location.search Inside a Select Element
 
-{% embed url="https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-document-write-sink-inside-select-element" %}
+{% embed URL="https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-document-write-sink-inside-select-element" %}
 
 <figure><img src="../../.gitbook/assets/{0535C86B-0FED-496A-9F37-4E188329FB70}.png" alt=""><figcaption></figcaption></figure>
 

@@ -25,7 +25,7 @@ layout:
 
 ### Cache Key Injection
 
-{% embed url="https://portswigger.net/web-security/web-cache-poisoning/exploiting-implementation-flaws/lab-web-cache-poisoning-cache-key-injection" %}
+{% embed URL="https://portswigger.net/web-security/web-cache-poisoning/exploiting-implementation-flaws/lab-web-cache-poisoning-cache-key-injection" %}
 
 ### Injection Into the Cache Key
 
@@ -35,7 +35,7 @@ We need to combine multiple faults (including **cache key injection**) to execut
 
 #### Reconnaissance
 
-1\) Comportement du login
+1\) Login behavior
 
 * We have a connection panel.
 * After login, we are redirected to **`/login/?lang=en`**.
@@ -88,7 +88,7 @@ Pragma: x-get-cache-key
 
 And we get the key:
 
-* `X-Cache-Key: /js/localize.js?lang=en&cors=0$$`
+* `X-Cache-Key: /js/localize.js?lang=en&CORS=0$$`
 
 <figure><img src="../../.gitbook/assets/{3354A351-D591-4D44-A0AB-4E95DDDAF7FA}.png" alt=""><figcaption></figcaption></figure>
 

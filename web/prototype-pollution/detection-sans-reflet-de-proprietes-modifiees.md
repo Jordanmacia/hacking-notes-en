@@ -25,7 +25,7 @@ layout:
 
 ### Detecting Server-side Prototype Pollution without Polluted Property Reflection
 
-{% embed url="https://portswigger.net/web-security/prototype-pollution/server-side/lab-detecting-server-side-prototype-pollution-without-polluted-property-reflection" %}
+{% embed URL="https://portswigger.net/web-security/prototype-pollution/server-side/lab-detecting-server-side-prototype-pollution-without-polluted-property-reflection" %}
 
 **Lab Context**
 

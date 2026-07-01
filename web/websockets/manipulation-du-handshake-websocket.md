@@ -25,7 +25,7 @@ layout:
 
 ### Manipulating the WebSocket Handshake to Exploit Vulnerabilities
 
-{% embed url="https://portswigger.net/web-security/websockets/lab-manipulating-handshake-to-exploit-vulnerabilities" %}
+{% embed URL="https://portswigger.net/web-security/websockets/lab-manipulating-handshake-to-exploit-vulnerabilities" %}
 
 This online shop has real-time chat functionality based on **WebSockets**. \
 An XSS filter is present: it is aggressive but has exploitable faults.

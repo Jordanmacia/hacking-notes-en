@@ -25,7 +25,7 @@ layout:
 
 ### Offline Password Cracking
 
-{% embed url="https://portswigger.net/web-security/authentication/other-mechanisms/lab-offline-password-cracking" %}
+{% embed URL="https://portswigger.net/web-security/authentication/other-mechanisms/lab-offline-password-cracking" %}
 
 This lab stores a **pass password in a cookie**. In addition, the comment functionality has a **XSS** vulnerability. \
 Purpose: to retrieve the **carlos**  stay-logged-in  cookie, to break its offline password, and then log in as it to delete its account.
@@ -37,7 +37,7 @@ Purpose: to retrieve the **carlos**  stay-logged-in  cookie, to break its offlin
 
 <figure><img src="../../.gitbook/assets/{8D6D842C-F790-48A4-AC29-DCAC18AD2362}.png" alt=""><figcaption></figcaption></figure>
 
-### 2. Fonctionnement Du Cookie _stay-logged-in_
+### 2. How the _stay-logged-in_ Cookie Works
 
 When  stay logged in  is checked, the request sent contains:
 
@@ -73,7 +73,7 @@ In Burp, you can create a payload using:
 
 <figure><img src="../../.gitbook/assets/{121E2E1E-D243-46BB-A5B6-6027CE044D09}.png" alt="" width="563"><figcaption></figcaption></figure>
 
-1. **Encodage Base64 du tout**
+1. **Base64-encode the whole value**
 
 <figure><img src="../../.gitbook/assets/{70A810DA-ECB0-4348-97E3-023F3348DD28}.png" alt="" width="563"><figcaption></figcaption></figure>
 
@@ -129,7 +129,7 @@ Decoding →
 
 After sending the hash to CrackStation, he returns:
 
-{% embed url="https://crackstation.net/" %}
+{% embed URL="https://crackstation.net/" %}
 
 ### 7. Finalisation
 

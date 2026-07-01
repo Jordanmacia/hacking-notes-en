@@ -25,7 +25,7 @@ layout:
 
 ### File Path Traversal, Traversal Sequences Blocked with Absolute Path Bypass
 
-{% embed url="https://portswigger.net/web-security/file-path-traversal/lab-absolute-path-bypass" %}
+{% embed URL="https://portswigger.net/web-security/file-path-traversal/lab-absolute-path-bypass" %}
 
 The application blocks the crossover sequences (`../`), but treats the filename provided as relating to a default work directory.
 

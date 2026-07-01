@@ -25,7 +25,7 @@ layout:
 
 ### Flawed Enforcement of Business Rules
 
-{% embed url="https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-flawed-enforcement-of-business-rules" %}
+{% embed URL="https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-flawed-enforcement-of-business-rules" %}
 
 This lab contains a logical flaw in the purchasing process. \
 The objective is to exploit this weakness in order to buy a **

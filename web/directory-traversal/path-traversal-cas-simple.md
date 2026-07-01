@@ -25,7 +25,7 @@ layout:
 
 ### File Path Traversal, Simple Case
 
-{% embed url="https://portswigger.net/web-security/file-path-traversal/lab-simple" %}
+{% embed URL="https://portswigger.net/web-security/file-path-traversal/lab-simple" %}
 
 This lab presents a vulnerability of  path traversal  when displaying product images. \
 To resolve this, simply access the contents of the **/etc/passwd** file.

@@ -25,7 +25,7 @@ layout:
 
 ### User Role Can Be Modified in User Profile
 
-{% embed url="https://portswigger.net/web-security/access-control/lab-user-role-can-be-modified-in-user-profile" %}
+{% embed URL="https://portswigger.net/web-security/access-control/lab-user-role-can-be-modified-in-user-profile" %}
 
 This lab contains an administration panel located at **/admin**, accessible only to connected users with a **roleid = 2**. \
 The mission is to modify our own role, access the admin interface and delete user **carlos**.

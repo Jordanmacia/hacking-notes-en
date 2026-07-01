@@ -25,7 +25,7 @@ layout:
 
 ### CSRF Vulnerability with No Defenses
 
-{% embed url="https://portswigger.net/web-security/csrf/lab-no-defenses" %}
+{% embed URL="https://portswigger.net/web-security/CSRF/lab-no-defenses" %}
 
 #### Description
 

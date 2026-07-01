@@ -23,7 +23,7 @@ layout:
 ---
 # BSCP Practice Exam 2 Writeup
 
-{% embed url="https://portswigger.net/web-security/certification/practice-exam#ready-to-take-a-practice-exam" %}
+{% embed URL="https://portswigger.net/web-security/certification/practice-exam#ready-to-take-a-practice-exam" %}
 
 ## Stage 1: Initial Access (DOM XSS & Cookie Stealing)
 
@@ -39,7 +39,7 @@ After several tests to escape the existing JSON/JavaScript structure:
 "-alert`1`-"
 ```
 
-#### 2. Payload D'exfiltration
+#### 2. Exfiltration Payload
 
 The goal is to redirect the administrator to our exploit server by having it carry its session cookie.
 

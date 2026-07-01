@@ -25,7 +25,7 @@ layout:
 
 ### Visible Error-based SQL Injection
 
-{% embed url="https://portswigger.net/web-security/sql-injection/blind/lab-sql-injection-visible-error-based" %}
+{% embed URL="https://portswigger.net/web-security/SQL-injection/blind/lab-SQL-injection-visible-error-based" %}
 
 **Short context:** the application concatenates the value of the `TrackingId` cookie in an SQL query. By causing a ** conversion error / function** on the contents of a column (username/password), some DBMSs return an error message containing the value — this message becomes an exfiltration string. Objective: To retrieve the `administrator` password and then log in.
 

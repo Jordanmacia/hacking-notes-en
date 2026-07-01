@@ -25,7 +25,7 @@ layout:
 
 ### JWT Authentication Bypass via Flawed Signature Verification
 
-{% embed url="https://portswigger.net/web-security/jwt/lab-jwt-authentication-bypass-via-flawed-signature-verification" %}
+{% embed URL="https://portswigger.net/web-security/JWT/lab-JWT-authentication-bypass-via-flawed-signature-verification" %}
 
 **Lab Background**
 
@@ -54,7 +54,7 @@ eyJraWQiOiJhZTJhMTg3MS05MDJkLTQ2YTctYWFiOC1mOTU1OGJiMGU2NGUiLCJhbGciOiJSUzI1NiJ9
 * **Payload**: `wiener` user
 * **Signature**: original and valid
 
-**Modification du payload**
+**Payload Modification**
 
 The goal is to pretend to be an administrator. \
 The `sub` field is modified in the payload:

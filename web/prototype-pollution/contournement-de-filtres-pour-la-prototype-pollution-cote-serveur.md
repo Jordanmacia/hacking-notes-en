@@ -25,7 +25,7 @@ layout:
 
 ### Bypassing Flawed Input Filters for Server-side Prototype Pollution
 
-{% embed url="https://portswigger.net/web-security/prototype-pollution/server-side/lab-bypassing-flawed-input-filters-for-server-side-prototype-pollution" %}
+{% embed URL="https://portswigger.net/web-security/prototype-pollution/server-side/lab-bypassing-flawed-input-filters-for-server-side-prototype-pollution" %}
 
 #### Lab Context
 
@@ -64,11 +64,11 @@ The answer indicates a status of the type:
 
 The app **locks the `__proto__` key, which prevents direct pollution via this property.
 
-{% embed url="https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Prototype%20Pollution#prototype-pollution-via-json-input" %}
+{% embed URL="https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Prototype%20Pollution#prototype-pollution-via-json-input" %}
 
 #### Filter Bypass: `constructor.prototype` Path
 
-Au lieu d’utiliser `__proto__`, on passe par :
+Instead of using `__proto__`, use:
 
 * `constructor` → `prototype`
 

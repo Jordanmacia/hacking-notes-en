@@ -25,7 +25,7 @@ layout:
 
 ### Source Code Disclosure via Backup Files
 
-{% embed url="https://portswigger.net/web-security/information-disclosure/exploiting/lab-infoleak-via-backup-files" %}
+{% embed URL="https://portswigger.net/web-security/information-disclosure/exploiting/lab-infoleak-via-backup-files" %}
 
 **Description of lab**
 

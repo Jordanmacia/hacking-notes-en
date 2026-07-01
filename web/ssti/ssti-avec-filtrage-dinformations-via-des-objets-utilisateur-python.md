@@ -25,7 +25,7 @@ layout:
 
 ### Server-side Template Injection with Information Disclosure via User-supplied Objects
 
-{% embed url="https://portswigger.net/web-security/server-side-template-injection/exploiting/lab-server-side-template-injection-with-information-disclosure-via-user-supplied-objects" %}
+{% embed URL="https://portswigger.net/web-security/server-side-template-injection/exploiting/lab-server-side-template-injection-with-information-disclosure-via-user-supplied-objects" %}
 
 The goal of the lab is to use an SSTI caused by the way an object has passed to the template to retrieve sensitive data, especially the secret key of the framework. \
 We have an account: `content-manager: C0nt3ntM4n4g3r`.
@@ -42,7 +42,7 @@ The first step is to cause an error in the template engine with the following ex
 
 * This confirms that we can inject server-side template code.
 
-{% embed url="https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Server%20Side%20Template%20Injection/Python.md#django---basic-injection" %}
+{% embed URL="https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Server%20Side%20Template%20Injection/Python.md#django---basic-injection" %}
 
 Then try to display more debugging information by injecting:\
 `{% debug %}`

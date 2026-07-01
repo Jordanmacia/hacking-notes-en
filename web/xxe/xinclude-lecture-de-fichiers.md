@@ -25,7 +25,7 @@ layout:
 
 ### Exploiting XInclude to Retrieve Files
 
-{% embed url="https://portswigger.net/web-security/xxe/lab-xinclude-attack" %}
+{% embed URL="https://portswigger.net/web-security/XXE/lab-xinclude-attack" %}
 
 The lab has a **Check stock** feature that inserts the input provided by the user into a server-side XML document, then the scan. You do not control the entire XML document, so it is impossible to define a DTD for a classic XXE.
 
@@ -45,7 +45,7 @@ productId=test&storeId=1
 
 <figure><img src="../../.gitbook/assets/{235A9544-6E3B-4CD1-BB05-A2504926ACEB}.png" alt=""><figcaption></figcaption></figure>
 
-{% embed url="https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/XXE%20Injection#xinclude-attacks" %}
+{% embed URL="https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/XXE%20Injection#xinclude-attacks" %}
 
 Injection of an XInclude inclusion into `productId` to force the playback of a local file.
 

@@ -25,7 +25,7 @@ layout:
 
 ### CSRF Where Token Is Duplicated in Cookie
 
-{% embed url="https://portswigger.net/web-security/csrf/bypassing-token-validation/lab-token-duplicated-in-cookie" %}
+{% embed URL="https://portswigger.net/web-security/CSRF/bypassing-token-validation/lab-token-duplicated-in-cookie" %}
 
 #### Description
 
@@ -39,7 +39,7 @@ Hosting an HTML page on your **server** that, when the visitor displays, will au
 
 You can connect with: `wiener: peter`
 
-#### Observations Importantes (issues Des Essais)
+#### Important Observations from Testing
 
 * The value of the CSRF token in the form and the cookie value are identical.
 

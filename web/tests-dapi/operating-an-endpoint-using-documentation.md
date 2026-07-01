@@ -1,6 +1,6 @@
 ---
 description: >-
-  Operating an Endpoint Using Documentation notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Operating an Endpoint Exploiting an Endpoint Using Documentation notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: plug
 layout:
   width: default
@@ -25,7 +25,7 @@ layout:
 
 ### Exploiting an API Endpoint Using Documentation
 
-{% embed url="https://portswigger.net/web-security/api-testing/lab-exploiting-api-endpoint-using-documentation" %}
+{% embed URL="https://portswigger.net/web-security/api-testing/lab-exploiting-api-endpoint-using-documentation" %}
 
 **Lab objective**
 

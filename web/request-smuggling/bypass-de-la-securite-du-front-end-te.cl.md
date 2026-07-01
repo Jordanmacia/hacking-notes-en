@@ -25,7 +25,7 @@ layout:
 
 ### Exploiting HTTP Request Smuggling to Bypass Front-end Security Controls, TE.CL Vulnerability
 
-{% embed url="https://portswigger.net/web-security/request-smuggling/exploiting/lab-bypass-front-end-controls-te-cl" %}
+{% embed URL="https://portswigger.net/web-security/request-smuggling/exploiting/lab-bypass-front-end-controls-te-cl" %}
 
 The system is based on a front-end server and back-end server. \
 Back-end **does not handle chunked encoding**, while front-end **locks access to /admin**. \

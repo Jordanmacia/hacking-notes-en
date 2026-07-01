@@ -25,7 +25,7 @@ layout:
 
 ### CSRF Where Token Is Tied to Non-session Cookie
 
-{% embed url="https://portswigger.net/web-security/csrf/bypassing-token-validation/lab-token-tied-to-non-session-cookie" %}
+{% embed URL="https://portswigger.net/web-security/CSRF/bypassing-token-validation/lab-token-tied-to-non-session-cookie" %}
 
 The email change feature is vulnerable to CSRF. It uses chips, but they are not fully integrated into the session mechanism. Accounts provided: `wiener:peter` and `carlos:montoya`.
 

@@ -1,6 +1,6 @@
 ---
 description: >-
-  Customer Side Pollution Prototype via Defective Sanitation notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Client-Side Prototype Pollution via Flawed Sanitization notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code-branch
 layout:
   width: default
@@ -21,11 +21,11 @@ layout:
   actions:
     visible: true
 ---
-# Customer Side Pollution Prototype via Defective Sanitation
+# Client-Side Prototype Pollution via Flawed Sanitization
 
 ### Client-side Prototype Pollution via Flawed Sanitization
 
-{% embed url="https://portswigger.net/web-security/prototype-pollution/client-side/lab-prototype-pollution-client-side-prototype-pollution-via-flawed-sanitization" %}
+{% embed URL="https://portswigger.net/web-security/prototype-pollution/client-side/lab-prototype-pollution-client-side-prototype-pollution-via-flawed-sanitization" %}
 
 #### (1) Background and General Idea
 

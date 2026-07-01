@@ -25,7 +25,7 @@ layout:
 
 ### Combining Web Cache Poisoning Vulnerabilities
 
-{% embed url="https://portswigger.net/web-security/web-cache-poisoning/exploiting-design-flaws/lab-web-cache-poisoning-combining-vulnerabilities" %}
+{% embed URL="https://portswigger.net/web-security/web-cache-poisoning/exploiting-design-flaws/lab-web-cache-poisoning-combining-vulnerabilities" %}
 
 We must **poison the cache of the home page** with a version that runs **`alert(document.cookie)`** in the visitor's browser. The victim passes on `/` about **every minute** and **the victim's language is English (`lang=en` cookie)**.
 
@@ -268,7 +268,7 @@ X-Original-Url: /test
 
 We send another query to `/` with:
 
-* `X-Original-Url: /test` → `404 Not Found`
+* `X-Original-URL: /test` → `404 Not Found`
 
 <figure><img src="../../.gitbook/assets/{6273E951-346B-4585-8BC2-6732D2C9A311}.png" alt=""><figcaption></figcaption></figure>
 
@@ -278,7 +278,7 @@ The cache serves an answer that defines `lang=es` for visitors.
 X-Original-Url: /setlang\es
 ```
 
-`X-Original-Url: /setlang\es` → `302 Found`
+`X-Original-URL: /setlang\es` → `302 Found`
 
 This road:
 

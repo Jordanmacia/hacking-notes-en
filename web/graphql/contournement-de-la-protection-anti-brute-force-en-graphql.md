@@ -25,7 +25,7 @@ layout:
 
 ### Bypassing GraphQL Brute Force Protections
 
-{% embed url="https://portswigger.net/web-security/graphql/lab-graphql-brute-force-protection-bypass" %}
+{% embed URL="https://portswigger.net/web-security/GraphQL/lab-GraphQL-brute-force-protection-bypass" %}
 
 #### Lab Context
 

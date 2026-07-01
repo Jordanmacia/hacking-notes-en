@@ -25,7 +25,7 @@ layout:
 
 ### SameSite Lax Bypass via Cookie Refresh
 
-{% embed url="https://portswigger.net/web-security/csrf/bypassing-samesite-restrictions/lab-samesite-strict-bypass-via-cookie-refresh" %}
+{% embed URL="https://portswigger.net/web-security/CSRF/bypassing-samesite-restrictions/lab-samesite-strict-bypass-via-cookie-refresh" %}
 
 The email modification function of the application is vulnerable to a CSRF attack. The goal of the lab is to force the change of email address of a victim user by hosting the demonstration on the provided exploit server.
 

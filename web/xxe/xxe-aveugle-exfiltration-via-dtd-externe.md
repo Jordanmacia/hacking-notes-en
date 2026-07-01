@@ -1,6 +1,6 @@
 ---
 description: >-
-  XXE Aveugle Exfiltration via DTD Externe notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Blind XXE Exfiltration via External DTD notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: file-code
 layout:
   width: default
@@ -21,11 +21,11 @@ layout:
   actions:
     visible: true
 ---
-# XXE Aveugle Exfiltration via DTD Externe
+# Blind XXE Exfiltration via External DTD
 
 ### Exploiting Blind XXE to Exfiltrate Data Using a Malicious External DTD
 
-{% embed url="https://portswigger.net/web-security/xxe/blind/lab-xxe-with-out-of-band-exfiltration" %}
+{% embed URL="https://portswigger.net/web-security/XXE/blind/lab-XXE-with-out-of-band-exfiltration" %}
 
 Lab: feature **"Check stock"** which analyzes XML but **does not show** injected content (blue XXE / OOB). \
 Observed behaviour: The parser accepts a DOCTYPE statement linking an external DTD and makes requests to it.

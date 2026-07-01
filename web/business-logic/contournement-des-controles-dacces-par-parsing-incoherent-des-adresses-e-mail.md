@@ -25,7 +25,7 @@ layout:
 
 ### Bypassing Access Controls Using Email Address Parsing Discrepancies
 
-{% embed url="https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-bypassing-access-controls-using-email-address-parsing-discrepancies" %}
+{% embed URL="https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-bypassing-access-controls-using-email-address-parsing-discrepancies" %}
 
 #### Lab Description
 
@@ -36,7 +36,7 @@ Using this difference in parsing, it is possible to sign up with an external ema
 
 <figure><img src="../../.gitbook/assets/{A30B519C-BDA0-4443-9FDD-5282BFBEA35E}.png" alt=""><figcaption></figcaption></figure>
 
-#### Contrainte Sur L’inscription
+#### Registration Constraint
 
 When attempting to register with a classic address like:
 
@@ -62,7 +62,7 @@ Please check your emails for your account registration link
 
 It is therefore necessary to receive this e-mail to finalize the registration.
 
-{% embed url="https://portswigger.net/research/splitting-the-email-atom" %}
+{% embed URL="https://portswigger.net/research/splitting-the-email-atom" %}
 
 #### Origin of Vulnerability
 
@@ -102,13 +102,13 @@ Principe :
 
 * Encode a character in UTF-16
 
-{% embed url="https://gchq.github.io/CyberChef/#recipe=Encode_text(" %}
+{% embed URL="https://gchq.github.io/CyberChef/#recipe=Encode_text(" %}
 
 <figure><img src="../../.gitbook/assets/{6A6E4381-B010-4CA5-AC1A-F12DA40DA498}.png" alt=""><figcaption></figcaption></figure>
 
 * Convert this result to Base64
 
-{% embed url="https://gchq.github.io/CyberChef/#recipe=Encode_text(" %}
+{% embed URL="https://gchq.github.io/CyberChef/#recipe=Encode_text(" %}
 
 <figure><img src="../../.gitbook/assets/{AF647B10-FDF7-4366-A51A-81F8C1C9BA3A}.png" alt=""><figcaption></figcaption></figure>
 
@@ -136,7 +136,7 @@ Adresse de l’attaquant :
 attacker@exploit-0ad8006c04c7300d8050fcb8013600a0.exploit-server.net
 ```
 
-Construction du payload :
+Payload construction:
 
 * `&AEA-` represents `@`
 * `&ACA-` represents a space, preventing a strict interpretation of the final domain
@@ -160,7 +160,7 @@ jordan@exploit-0ad8006c04c7300d8050fcb8013600a0.exploit-server.net @ginandjuice.
 
 #### Result
 
-* L’application valide l’adresse car elle se termine par `@ginandjuice.shop`
+* The application validates the address because it ends with `@ginandjuice.shop`
 
 <figure><img src="../../.gitbook/assets/{5F863F7F-DE66-4C63-B07F-D8DEDD642BEA}.png" alt=""><figcaption></figcaption></figure>
 

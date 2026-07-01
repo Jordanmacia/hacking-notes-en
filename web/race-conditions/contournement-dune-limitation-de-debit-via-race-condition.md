@@ -1,6 +1,6 @@
 ---
 description: >-
-  Circumvention of a Rate Limit via Race Condition notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Rate Limit Bypass via Race Condition notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: stopwatch
 layout:
   width: default
@@ -21,11 +21,11 @@ layout:
   actions:
     visible: true
 ---
-# Circumvention of a Rate Limit via Race Condition
+# Rate Limit Bypass via Race Condition
 
 ### Bypassing Rate Limits via Race Conditions
 
-{% embed url="https://portswigger.net/web-security/race-conditions/lab-race-conditions-bypassing-rate-limits" %}
+{% embed URL="https://portswigger.net/web-security/race-conditions/lab-race-conditions-bypassing-rate-limits" %}
 
 The authentication mechanism sets up a **limit of the number of attempts** to prevent brute force attacks. \
 However, ** it is observed** that this protection can be circumvented because of a **race condition** when processing simultaneous requests.
@@ -77,7 +77,7 @@ baseball
 
 When sending the login form, ** it is observed** that a POST request is transmitted with the following parameters:
 
-* `csrf`
+* `CSRF`
 * `username`
 * `password`
 

@@ -25,7 +25,7 @@ layout:
 
 ### Exploiting HTTP Request Smuggling to Perform Web Cache Poisoning
 
-{% embed url="https://portswigger.net/web-security/request-smuggling/exploiting/lab-perform-web-cache-poisoning" %}
+{% embed URL="https://portswigger.net/web-security/request-smuggling/exploiting/lab-perform-web-cache-poisoning" %}
 
 The front-end and back-end treat HTTP requests differently. \
 The front-end **does not support chunked encoding** and some responses are **cached**.
@@ -34,7 +34,7 @@ The objective is to carry out an attack of **request smuggling** allowing to poi
 
 The lab automatically simulates a victim user: all the few POST requests we send, the victim makes his own request.
 
-#### Payload Sur L’exploit Server
+#### Payload On Server
 
 We prepare the malicious JavaScript response:
 

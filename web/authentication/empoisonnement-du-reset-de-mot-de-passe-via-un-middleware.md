@@ -25,7 +25,7 @@ layout:
 
 ### Password Reset Poisoning via Middleware
 
-{% embed url="https://portswigger.net/web-security/authentication/other-mechanisms/lab-password-reset-poisoning-via-middleware" %}
+{% embed URL="https://portswigger.net/web-security/authentication/other-mechanisms/lab-password-reset-poisoning-via-middleware" %}
 
 This lab is vulnerable to an attack of **password reset poisoning**. \
 The user **carlos** systematically clicks on the links contained in the emails he receives.

@@ -25,7 +25,7 @@ layout:
 
 #### User ID Controlled by Parameter
 
-{% embed url="https://portswigger.net/web-security/access-control/lab-user-id-controlled-by-request-parameter-with-unpredictable-user-ids" %}
+{% embed URL="https://portswigger.net/web-security/access-control/lab-user-id-controlled-by-request-parameter-with-unpredictable-user-ids" %}
 
 This lab presents a ** horizontal elevation of privileges** on the user account page. \
 The particularity is that **users are identified by GUIDs**, i.e. long and random credentials, for example:

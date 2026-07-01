@@ -1,6 +1,6 @@
 ---
 description: >-
-  Poisoning of the Cache with an Unindexed Head notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Cache Poisoning with an Unkeyed Header notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: face-woozy
 layout:
   width: default
@@ -21,11 +21,11 @@ layout:
   actions:
     visible: true
 ---
-# Poisoning of the Cache with an Unindexed Head
+# Cache Poisoning with an Unkeyed Header
 
 ### Web Cache Poisoning with an Unkeyed Header
 
-{% embed url="https://portswigger.net/web-security/web-cache-poisoning/exploiting-design-flaws/lab-web-cache-poisoning-with-an-unkeyed-header" %}
+{% embed URL="https://portswigger.net/web-security/web-cache-poisoning/exploiting-design-flaws/lab-web-cache-poisoning-with-an-unkeyed-header" %}
 
 This application is vulnerable to a **web cache poisoning** because it deals dangerously with an entry from a **unkeyed header**. \
 A legitimate user regularly visits the home page of the site.
@@ -93,7 +93,7 @@ X-Forwarded-Host: exploit-0a1c0025035a473c807ce8e901e3001a.exploit-server.net
 
 The application then seeks to load the following resource:
 
-**Injection du payload malveillant**
+**Malicious Payload Injection**
 
 * On the operating server, you create the file:
 

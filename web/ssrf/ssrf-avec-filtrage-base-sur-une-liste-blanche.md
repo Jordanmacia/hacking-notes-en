@@ -25,7 +25,7 @@ layout:
 
 ### SSRF with Whitelist-based Input Filter
 
-{% embed url="https://portswigger.net/web-security/ssrf/lab-ssrf-with-whitelist-filter" %}
+{% embed URL="https://portswigger.net/web-security/SSRF/lab-SSRF-with-whitelist-filter" %}
 
 The stock check feature sends requests to an internal system. \
 The objective is to modify the URL used in the `stockApi` parameter to reach the administration interface located on [**HTTP://localhost/admin**](HTTP://localhost/admin], then delete the user **carlos**. \

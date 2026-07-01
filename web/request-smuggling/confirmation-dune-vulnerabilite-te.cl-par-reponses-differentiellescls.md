@@ -25,7 +25,7 @@ layout:
 
 ### HTTP Request Smuggling, Confirming a TE.CL Vulnerability via Differential Responses
 
-{% embed url="https://portswigger.net/web-security/request-smuggling/finding/lab-confirming-te-cl-via-differential-responses" %}
+{% embed URL="https://portswigger.net/web-security/request-smuggling/finding/lab-confirming-te-cl-via-differential-responses" %}
 
 The **front-end** server accepts  chunked encoding, while the **back-end** does not support it. \
 The goal is to inject a masked query to the internal server, then send a request to **/** to cause a response **404 Not Found**, thus confirming the desynchronization.

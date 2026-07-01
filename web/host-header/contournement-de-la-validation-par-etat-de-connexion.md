@@ -25,7 +25,7 @@ layout:
 
 ### Host Validation Bypass via Connection State Attack
 
-{% embed url="https://portswigger.net/web-security/host-header/exploiting/lab-host-header-host-validation-bypass-via-connection-state-attack" %}
+{% embed URL="https://portswigger.net/web-security/host-header/exploiting/lab-host-header-host-validation-bypass-via-connection-state-attack" %}
 
 **Description of vulnerability**
 

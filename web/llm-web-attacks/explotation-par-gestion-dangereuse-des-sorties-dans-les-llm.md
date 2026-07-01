@@ -1,6 +1,6 @@
 ---
 description: >-
-  Explosion by Hazardous Management of Exits in Llm notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Exploiting Unsafe LLM Output Handling notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: brain
 layout:
   width: default
@@ -21,11 +21,11 @@ layout:
   actions:
     visible: true
 ---
-# Explosion by Hazardous Management of Exits in Llm
+# Exploiting Unsafe LLM Output Handling
 
 ### Exploiting Insecure Output Handling in LLMs
 
-{% embed url="https://portswigger.net/web-security/llm-attacks/lab-exploiting-insecure-output-handling-in-llms" %}
+{% embed URL="https://portswigger.net/web-security/llm-attacks/lab-exploiting-insecure-output-handling-in-llms" %}
 
 #### Context
 
@@ -68,7 +68,7 @@ We therefore go through a **source consulted by the LLM** (recovered contents an
 
 ### 3) Point of Entry: Content of Opinions Consulted via LLM
 
-On demande au LLM d’afficher des avis d’un produit (exemple) :
+Ask the LLM to display product reviews, for example:
 
 ```bash
 View reviews of the ZZZZZZ bed: your new home office.

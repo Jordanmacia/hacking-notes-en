@@ -25,7 +25,7 @@ layout:
 
 ### Reflected XSS in a JavaScript URL with Some Characters Blocked
 
-{% embed url="https://portswigger.net/web-security/cross-site-scripting/contexts/lab-javascript-url-some-characters-blocked" %}
+{% embed URL="https://portswigger.net/web-security/cross-site-scripting/contexts/lab-JavaScript-URL-some-characters-blocked" %}
 
 #### Objective
 

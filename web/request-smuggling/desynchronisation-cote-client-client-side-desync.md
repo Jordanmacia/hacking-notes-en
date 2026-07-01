@@ -25,7 +25,7 @@ layout:
 
 ### Client-side Desync
 
-{% embed url="https://portswigger.net/web-security/request-smuggling/browser/client-side-desync/lab-client-side-desync" %}
+{% embed URL="https://portswigger.net/web-security/request-smuggling/browser/client-side-desync/lab-client-side-desync" %}
 
 This lab is vulnerable to client-side desynchronization attacks because the server ignores the  Content-Length  header for some endpoints. This weakness allows the victim's browser to disclose its session cookie. \
 Lab objective:

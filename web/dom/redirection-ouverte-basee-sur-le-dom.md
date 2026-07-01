@@ -25,7 +25,7 @@ layout:
 
 ### DOM-based Open Redirection
 
-{% embed url="https://portswigger.net/web-security/dom-based/open-redirection/lab-dom-open-redirection" %}
+{% embed URL="https://portswigger.net/web-security/dom-based/open-redirection/lab-dom-open-redirection" %}
 
 This lab contains an open redirection vulnerability on the DOM side. The goal is to exploit this vulnerability to redirect the victim to the exploit server.
 

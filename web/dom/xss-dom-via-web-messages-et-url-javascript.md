@@ -1,6 +1,6 @@
 ---
 description: >-
-  XSS DOM via Web Messages Et URL JavaScript notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  DOM XSS via Web Messages and a JavaScript URL notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code-branch
 layout:
   width: default
@@ -21,11 +21,11 @@ layout:
   actions:
     visible: true
 ---
-# XSS DOM via Web Messages Et URL JavaScript
+# DOM XSS via Web Messages and a JavaScript URL
 
 ### DOM XSS Using Web Messages and a JavaScript URL
 
-{% embed url="https://portswigger.net/web-security/dom-based/controlling-the-web-message-source/lab-dom-xss-using-web-messages-and-a-javascript-url" %}
+{% embed URL="https://portswigger.net/web-security/dom-based/controlling-the-web-message-source/lab-dom-XSS-using-web-messages-and-a-JavaScript-URL" %}
 
 Lab demonstrating DOM vulnerability causing redirection/execution via `postMessage`. The goal: build an HTML page on the exploit server that sends a message to run `print()` in the target page.
 

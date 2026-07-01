@@ -1,6 +1,6 @@
 ---
 description: >-
-  Circumvention of a Limitation via Race Condition notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Limit Bypass via Race Condition notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: stopwatch
 layout:
   width: default
@@ -21,11 +21,11 @@ layout:
   actions:
     visible: true
 ---
-# Circumvention of a Limitation via Race Condition
+# Limit Bypass via Race Condition
 
 ### Multi-endpoint Race Conditions
 
-{% embed url="https://portswigger.net/web-security/race-conditions/lab-race-conditions-multi-endpoint" %}
+{% embed URL="https://portswigger.net/web-security/race-conditions/lab-race-conditions-multi-endpoint" %}
 
 ### **Lab Context**
 

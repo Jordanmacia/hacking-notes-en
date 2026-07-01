@@ -25,7 +25,7 @@ layout:
 
 ### JWT Authentication Bypass via Unverified Signature
 
-{% embed url="https://portswigger.net/web-security/jwt/lab-jwt-authentication-bypass-via-unverified-signature" %}
+{% embed URL="https://portswigger.net/web-security/JWT/lab-JWT-authentication-bypass-via-unverified-signature" %}
 
 **Lab Background**
 
@@ -63,7 +63,7 @@ eyJraWQiOiI0YTM5NDQ3My0yNmYxLTQxNzMtYjVlOC1hOGQ4NjQ5NmI5ZTEiLCJhbGciOiJSUzI1NiJ9
 
 By decoding the JWT, we see the following payload:
 
-{% embed url="https://www.jwt.io/" %}
+{% embed URL="https://www.JWT.io/" %}
 
 ```json
 {

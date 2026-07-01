@@ -25,13 +25,13 @@ layout:
 
 ### Accessing Private GraphQL Posts
 
-{% embed url="https://portswigger.net/web-security/graphql/lab-graphql-reading-private-posts" %}
+{% embed URL="https://portswigger.net/web-security/GraphQL/lab-GraphQL-reading-private-posts" %}
 
 #### Objective of the Lab
 
 The blog page contains an article **hidden** (not listed) containing a **secret password**. To validate the lab, you must **find this private post** and then **submit the password**.
 
-### 1) Reconnaissance Du Trafic GraphQL
+### 1) GraphQL Traffic Reconnaissance
 
 Upon arriving on the main blog page, a GraphQL request is sent in the background (via the **Network** or **Burp** tab):
 

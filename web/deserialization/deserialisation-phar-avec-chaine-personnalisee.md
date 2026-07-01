@@ -25,7 +25,7 @@ layout:
 
 ### Using PHAR Deserialization to Deploy a Custom Gadget Chain
 
-{% embed url="https://portswigger.net/web-security/deserialization/exploiting/lab-deserialization-using-phar-deserialization-to-deploy-a-custom-gadget-chain" %}
+{% embed URL="https://portswigger.net/web-security/deserialization/exploiting/lab-deserialization-using-phar-deserialization-to-deploy-a-custom-gadget-chain" %}
 
 This lab does **no** de-erialization "classic" explicitly. The idea is to **provoke** deserialization by exploiting PHP's behavior with the wrapper **`phar://`**, in order to reach a **RCE** via a **gadget chain custom**, then delete:
 
@@ -174,7 +174,7 @@ class CustomTemplate {
 
 Payload Twig used:
 
-{% embed url="https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Server%20Side%20Template%20Injection/PHP.md#twig---basic-injection" %}
+{% embed URL="https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Server%20Side%20Template%20Injection/PHP.md#twig---basic-injection" %}
 
 Objective: to execute `rm /home/carlos/morale.txt`.
 
@@ -190,7 +190,7 @@ Solution: Create a **polyglot** file:
 * Valid as **JPEG**
 * but containing a **PHAR** (tar/phar format) with **metadata** serialized
 
-{% embed url="https://github.com/kunte0/phar-jpg-polyglot" %}
+{% embed URL="https://github.com/kunte0/phar-jpg-polyglot" %}
 
 Why does it work?
 
@@ -271,7 +271,7 @@ file_put_contents($outfile, generate_base_phar($payload, $prefix));
 
 ```
 
-### 5) Chaîne (gadget Chain) Construite
+### 5) Built Gadget Chain
 
 Tu fabriques :
 

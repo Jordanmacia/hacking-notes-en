@@ -25,7 +25,7 @@ layout:
 
 ### 2FA Broken Logic
 
-{% embed url="https://portswigger.net/web-security/authentication/multi-factor/lab-2fa-broken-logic" %}
+{% embed URL="https://portswigger.net/web-security/authentication/multi-factor/lab-2fa-broken-logic" %}
 
 The application introduces two-factor authentication: \
 After login/password, a **code 2FA** is sent by **email**. \
@@ -56,7 +56,7 @@ Cookie: session=cNFHPofUz1wxXQpsZZN7yIiKQklG1Ygd; verify=carlos
 
 Here, we force the `verify` cookie to `carlos` so that the 2FA check is done on the victim's account.
 
-#### Exploitation Par Force Brute Du Code 2FA
+#### Brute-Forcing the 2FA Code
 
 1. The 2FA validation request is sent to **Intruder** (or equivalent) by targeting the request containing:
 

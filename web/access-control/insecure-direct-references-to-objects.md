@@ -25,7 +25,7 @@ layout:
 
 ### Insecure Direct Object References
 
-{% embed url="https://portswigger.net/web-security/access-control/lab-insecure-direct-object-references" %}
+{% embed URL="https://portswigger.net/web-security/access-control/lab-insecure-direct-object-references" %}
 
 **Lab target:** User chat logs are stored directly on the server file system and recovered via static URLs. The goal is to find the user's password **carlos** and then log in to his account.
 

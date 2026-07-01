@@ -23,9 +23,9 @@ layout:
 ---
 # JWT Authentication Bypass via kid Path Traversal
 
-### JWT Authentication Bypass via Kid Header Path Traversal
+### JWT Authentication Bypass via kid Header Path Traversal
 
-{% embed url="https://portswigger.net/web-security/jwt/lab-jwt-authentication-bypass-via-kid-header-path-traversal" %}
+{% embed URL="https://portswigger.net/web-security/JWT/lab-JWT-authentication-bypass-via-kid-header-path-traversal" %}
 
 #### Lab Context
 

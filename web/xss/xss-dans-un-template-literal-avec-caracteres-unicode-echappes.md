@@ -25,13 +25,13 @@ layout:
 
 ### Reflected XSS Into a Template Literal with Angle Brackets, Single, Double Quotes, Backslash and Backticks Unicode-escaped
 
-{% embed url="https://portswigger.net/web-security/cross-site-scripting/contexts/lab-javascript-template-literal-angle-brackets-single-double-quotes-backslash-backticks-escaped" %}
+{% embed URL="https://portswigger.net/web-security/cross-site-scripting/contexts/lab-JavaScript-template-literal-angle-brackets-single-double-quotes-backslash-backticks-escaped" %}
 
 XSS reflected in a literal template (backticks) where `<` and `>` angle brackets as well as single and double quotes are encoded, and the backtick is escaped in Unicode. The objective: cause the execution of `alert()` within the string template.
 
 The search parameter is reflected in a JavaScript literal template. The template string must be broken to run `alert()` from the reflected value.
 
-<pre class="language-javascript"><code class="lang-javascript">var message = `2 search results for 'test'`;
+<pre class="language-JavaScript"><code class="lang-JavaScript">var message = `2 search results for 'test'`;
 <strong>document.getElementById('searchMessage').innerText = message;
 </strong></code></pre>
 

@@ -25,7 +25,7 @@ layout:
 
 ### JForced OAuth Profile Linking
 
-{% embed url="https://portswigger.net/web-security/oauth/lab-oauth-forced-oauth-profile-linking" %}
+{% embed URL="https://portswigger.net/web-security/OAuth/lab-OAuth-forced-OAuth-profile-linking" %}
 
 **Description of lab**
 

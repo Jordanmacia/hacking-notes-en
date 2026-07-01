@@ -25,7 +25,7 @@ layout:
 
 ### Exploiting NoSQL Operator Injection to Bypass Authentication
 
-{% embed url="https://portswigger.net/web-security/nosql-injection/lab-nosql-injection-bypass-authentication" %}
+{% embed URL="https://portswigger.net/web-security/NoSQL-injection/lab-NoSQL-injection-bypass-authentication" %}
 
 **Lab Background**
 

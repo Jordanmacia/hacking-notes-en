@@ -25,13 +25,13 @@ layout:
 
 ### Basic Server-side Template Injection
 
-{% embed url="https://portswigger.net/web-security/server-side-template-injection/exploiting/lab-server-side-template-injection-basic" %}
+{% embed URL="https://portswigger.net/web-security/server-side-template-injection/exploiting/lab-server-side-template-injection-basic" %}
 
 The application uses ERB templates unsecured, making it vulnerable to a **Server-Side Template Injection (SSTI)**.\
 The objective is to execute arbitrary code for **delete file** `morale.txt` located in Carlos' home:\
 `/home/carlos/morale.txt`.
 
-{% embed url="https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Server%20Side%20Template%20Injection/Ruby.md" %}
+{% embed URL="https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Server%20Side%20Template%20Injection/Ruby.md" %}
 
 #### 1. Identification of the Vulnerable Parameter
 

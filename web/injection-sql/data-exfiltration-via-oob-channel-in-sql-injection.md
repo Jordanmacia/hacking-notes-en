@@ -1,6 +1,6 @@
 ---
 description: >-
-  Data Exfiltration via OOB String in SQL Injection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  SQL Injection Data Exfiltration via an OOB String notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
 layout:
   width: default
@@ -21,11 +21,11 @@ layout:
   actions:
     visible: true
 ---
-# Data Exfiltration via OOB String in SQL Injection
+# SQL Injection Data Exfiltration via an OOB String
 
 ### Blind SQL Injection with Out-of-band Data Exfiltration
 
-{% embed url="https://portswigger.net/web-security/sql-injection/blind/lab-out-of-band-data-exfiltration" %}
+{% embed URL="https://portswigger.net/web-security/SQL-injection/blind/lab-out-of-band-data-exfiltration" %}
 
 This lab contains a blind SQL injection vulnerability. The application uses a tracking cookie for the analytics and executes an SQL query containing the value of the submitted cookie. \
 The SQL query is executed asynchronously and does not affect the application response. However, it is possible to trigger out-of-band interactions with an external domain. \

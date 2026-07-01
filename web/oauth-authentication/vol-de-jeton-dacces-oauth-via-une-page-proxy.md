@@ -25,7 +25,7 @@ layout:
 
 ### Stealing OAuth Access Tokens via a Proxy Page
 
-{% embed url="https://portswigger.net/web-security/oauth/lab-oauth-stealing-oauth-access-tokens-via-a-proxy-page" %}
+{% embed URL="https://portswigger.net/web-security/OAuth/lab-OAuth-stealing-OAuth-access-tokens-via-a-proxy-page" %}
 
 **Lab objective**
 
@@ -132,7 +132,7 @@ window.addEventListener('message', function(e) {
 
 ```
 
-Fonctionnement :
+Operation:
 
 * Liframe triggers the implicit OAuth flow.
 * The token is injected into the URL fragment.

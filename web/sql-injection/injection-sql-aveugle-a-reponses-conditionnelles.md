@@ -25,7 +25,7 @@ layout:
 
 ### Blind SQL Injection with Conditional Responses
 
-{% embed url="https://portswigger.net/web-security/sql-injection/blind/lab-conditional-responses" %}
+{% embed URL="https://portswigger.net/web-security/SQL-injection/blind/lab-conditional-responses" %}
 
 **Context / vulnerability:** the value of a tracking cookie (`TrackingId`) is injected into a server-side SQL query. The query does not directly return any result or errors, but the page displays **"Welcome back!"** if the query returns at least one line. This allows a **SQLi blind by conditions** (boolean-based): we question true/false assertions and we observe the presence/absence of the message to extract data.
 

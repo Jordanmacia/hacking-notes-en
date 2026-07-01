@@ -1,6 +1,6 @@
 ---
 description: >-
-  Client Side Desync notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Client-Side Desync notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
 layout:
   width: default
@@ -21,11 +21,11 @@ layout:
   actions:
     visible: true
 ---
-# Client Side Desync
+# Client-Side Desync
 
 ### Client-side Desync
 
-{% embed url="https://portswigger.net/web-security/request-smuggling/browser/client-side-desync/lab-client-side-desync" %}
+{% embed URL="https://portswigger.net/web-security/request-smuggling/browser/client-side-desync/lab-client-side-desync" %}
 
 This lab is vulnerable to client-side desynchronization attacks because the server ignores the  Content-Length  header for some endpoints. This weakness allows the victim's browser to disclose its session cookie. \
 Lab objective:

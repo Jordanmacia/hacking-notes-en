@@ -1,6 +1,6 @@
 ---
 description: >-
-  Poisoning with Cookie Non Index notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Cache Poisoning with an Unkeyed Cookie notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: face-woozy
 layout:
   width: default
@@ -21,11 +21,11 @@ layout:
   actions:
     visible: true
 ---
-# Poisoning with Cookie Non Index
+# Cache Poisoning with an Unkeyed Cookie
 
 ### Web Cache Poisoning with an Unkeyed Cookie
 
-{% embed url="https://portswigger.net/web-security/web-cache-poisoning/exploiting-design-flaws/lab-web-cache-poisoning-with-an-unkeyed-cookie" %}
+{% embed URL="https://portswigger.net/web-security/web-cache-poisoning/exploiting-design-flaws/lab-web-cache-poisoning-with-an-unkeyed-cookie" %}
 
 This lab is vulnerable to  web cache poisoning  as cookies are not included in the cache key. A legitimate user regularly visits the home page. \
 The goal is to poison the cache with a response that executes `alert(1)` in the victim's browser.
@@ -47,7 +47,7 @@ The goal is to poison the cache with a response that executes `alert(1)` in the 
 
 * The `frontend` field is the value of a cookie sent by the browser
 
-#### Observation Du Cookie
+#### Cookie Observation
 
 * In the query, a cookie named `fehost` is present:
 
@@ -59,7 +59,7 @@ fehost=prod-cache-01
 
 <figure><img src="../../.gitbook/assets/{07D90C20-F8F7-4821-95C8-7142DBB12738}.png" alt=""><figcaption></figcaption></figure>
 
-#### Manipulation Du Cookie
+#### Cookie Manipulation
 
 * By changing the value of the `fehost` cookie, the answer immediately reflects the new value:
 

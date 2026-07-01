@@ -25,7 +25,7 @@ layout:
 
 ### File Path Traversal, Traversal Sequences Stripped with Superfluous URL-decode
 
-{% embed url="https://portswigger.net/web-security/file-path-traversal/lab-superfluous-url-decode" %}
+{% embed URL="https://portswigger.net/web-security/file-path-traversal/lab-superfluous-URL-decode" %}
 
 This lab presents a vulnerability of  path traversal  when displaying the images produced. \
 The application blocks the crossover sequences in the filename provided by the user, then applies an additional URL decoding before using this value.

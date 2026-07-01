@@ -25,7 +25,7 @@ layout:
 
 ### Brute-forcing a Stay-logged-in Cookie
 
-{% embed url="https://portswigger.net/web-security/authentication/other-mechanisms/lab-brute-forcing-a-stay-logged-in-cookie" %}
+{% embed URL="https://portswigger.net/web-security/authentication/other-mechanisms/lab-brute-forcing-a-stay-logged-in-cookie" %}
 
 This lab allows users to stay connected even after they have closed their browsers. The cookie used for this feature is vulnerable to brute force. \
 To solve the lab, you need to brute-force Carlos' cookie to access its  My account  page.
@@ -33,7 +33,7 @@ To solve the lab, you need to brute-force Carlos' cookie to access its  My accou
 **Provided credentials:** `wiener:peter`\
 ** Name of victim:** `carlos`
 
-{% embed url="https://portswigger.net/web-security/authentication/auth-lab-passwords" %}
+{% embed URL="https://portswigger.net/web-security/authentication/auth-lab-passwords" %}
 
 ### **Analysis of the Mechanism
 
@@ -63,13 +63,13 @@ wiener:51dc30ddc473d43a6011e9ebba6ca770
 
 The cookie structure is therefore:
 
-{% embed url="https://crackstation.net/" %}
+{% embed URL="https://crackstation.net/" %}
 
 By checking the hash via CrackStation, we discover that it corresponds to the value **peter** in MD5.
 
 <figure><img src="../../.gitbook/assets/{D57F01BA-3A29-45F7-941E-1FB71CEC1E8A}.png" alt=""><figcaption></figcaption></figure>
 
-### **Mise En Place Du Brute-force**
+### **Brute-Force Setup**
 
 1. Send the cookie query to **Burp Intruder** and select the cookie value as the injection area.
 

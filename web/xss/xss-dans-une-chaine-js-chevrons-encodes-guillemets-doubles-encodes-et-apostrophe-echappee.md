@@ -25,7 +25,7 @@ layout:
 
 ### Reflected XSS Into a JavaScript String with Angle Brackets and Double Quotes HTML-encoded and Single Quotes Escaped
 
-{% embed url="https://portswigger.net/web-security/cross-site-scripting/contexts/lab-javascript-string-angle-brackets-double-quotes-encoded-single-quotes-escaped" %}
+{% embed URL="https://portswigger.net/web-security/cross-site-scripting/contexts/lab-JavaScript-string-angle-brackets-double-quotes-encoded-single-quotes-escaped" %}
 
 This lab contains a reflected XSS vulnerability: the search value is inserted into a JavaScript string. `<`/`>` and double quotes are HTML-encoded, and single quotes are escaped. Target: Get out of the JavaScript string and call `alert()`.
 

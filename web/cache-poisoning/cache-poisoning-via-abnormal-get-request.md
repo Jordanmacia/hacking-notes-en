@@ -25,7 +25,7 @@ layout:
 
 ### Web Cache Poisoning via a Fat GET Request
 
-{% embed url="https://portswigger.net/web-security/web-cache-poisoning/exploiting-implementation-flaws/lab-web-cache-poisoning-fat-get" %}
+{% embed URL="https://portswigger.net/web-security/web-cache-poisoning/exploiting-implementation-flaws/lab-web-cache-poisoning-fat-get" %}
 
 This lab is vulnerable to poisoning of the web cache because it accepts **GET requests with a body**, but **the body is not included in the cache key**. \
 A user regularly visits the home page of the site with Chrome. \
@@ -35,7 +35,7 @@ The goal is to poison the cache so that the response runs `alert(1)` in the vict
 
 By intercepting the request to the home page, we observe the presence of the following cookie
 
-<pre class="language-http"><code class="lang-http"><strong>Cookie: country=[object Object]
+<pre class="language-HTTP"><code class="lang-HTTP"><strong>Cookie: country=[object Object]
 </strong></code></pre>
 
 This cookie is generated from the JavaScript file loaded by the page:

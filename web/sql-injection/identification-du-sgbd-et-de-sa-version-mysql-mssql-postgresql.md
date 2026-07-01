@@ -25,7 +25,7 @@ layout:
 
 ### SQL Injection Attack, Querying the Database Type and Version on MySQL and Microsoft
 
-{% embed url="https://portswigger.net/web-security/sql-injection/examining-the-database/lab-querying-database-version-mysql-microsoft" %}
+{% embed URL="https://portswigger.net/web-security/SQL-injection/examining-the-database/lab-querying-database-version-mysql-microsoft" %}
 
 * **Context / Vulnerability:** `category` filter vulnerable to SQL injection; application concate the user value in `WHERE` clause. Using `ORDER BY` / `UNION` allows to enumerate the number of columns and then extract a version value.
 * **Got:** show the GBS release string.

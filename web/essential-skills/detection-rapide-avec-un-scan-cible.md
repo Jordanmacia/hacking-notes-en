@@ -25,7 +25,7 @@ layout:
 
 ### Discovering Vulnerabilities Quickly with Targeted Scanning
 
-{% embed url="https://portswigger.net/web-security/essential-skills/using-burp-scanner-during-manual-testing/lab-discovering-vulnerabilities-quickly-with-targeted-scanning" %}
+{% embed URL="https://portswigger.net/web-security/essential-skills/using-burp-scanner-during-manual-testing/lab-discovering-vulnerabilities-quickly-with-targeted-scanning" %}
 
 #### Lab Context
 
@@ -54,7 +54,7 @@ Run a targeted scan via **Burp Scanner** on this specific query.
 
 <figure><img src="../../.gitbook/assets/image (3108).png" alt=""><figcaption></figcaption></figure>
 
-#### Configuration Du Scan Burp
+#### Burp Scan Configuration
 
 * Type of scan selected: **Crawl and Audit**
 
@@ -82,7 +82,7 @@ Initial Payload detected by Burp Scanner:
 
 This confirms that the server processes **XInclude** entities without restriction.
 
-#### Exploitation : Lecture De `/etc/passwd`
+#### Exploitation: Reading `/etc/passwd`
 
 The payload is modified to include a local system file:
 

@@ -25,7 +25,7 @@ layout:
 
 ### Reflected XSS Into HTML Context with All Tags Blocked Except Custom Ones
 
-{% embed url="https://portswigger.net/web-security/cross-site-scripting/contexts/lab-html-context-with-all-standard-tags-blocked" %}
+{% embed URL="https://portswigger.net/web-security/cross-site-scripting/contexts/lab-HTML-context-with-all-standard-tags-blocked" %}
 
 This application blocks all "classic" HTML tags; Only custom elements are allowed. The goal of the lab is to inject a custom tag that automatically executes `alert(document.cookie)` (here you want to steal the session cookie via the alert).
 

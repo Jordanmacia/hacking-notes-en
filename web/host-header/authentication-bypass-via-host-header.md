@@ -25,7 +25,7 @@ layout:
 
 ### Host Header Authentication Bypass
 
-{% embed url="https://portswigger.net/web-security/host-header/exploiting/lab-host-header-authentication-bypass" %}
+{% embed URL="https://portswigger.net/web-security/host-header/exploiting/lab-host-header-authentication-bypass" %}
 
 **Description of lab**
 

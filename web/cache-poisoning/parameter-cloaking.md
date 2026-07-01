@@ -25,7 +25,7 @@ layout:
 
 ### Parameter Cloaking
 
-{% embed url="https://portswigger.net/web-security/web-cache-poisoning/exploiting-implementation-flaws/lab-web-cache-poisoning-param-cloaking" %}
+{% embed URL="https://portswigger.net/web-security/web-cache-poisoning/exploiting-implementation-flaws/lab-web-cache-poisoning-param-cloaking" %}
 
 This lab is vulnerable to **web cache poisoning** because a specific parameter is excluded from the cache key. \
 In addition, there is a **incoherence in the interpretation of parameters** between the cache system and the back-end. \
@@ -100,7 +100,7 @@ This indicates that the back-end interprets the parameters differently from the 
 
 <figure><img src="../../.gitbook/assets/{8770FD66-DE7B-489B-918D-FD164C725FD0}.png" alt=""><figcaption></figcaption></figure>
 
-**Injection par parameter cloaking**
+**Injection via Parameter Cloaking**
 
 This parsing difference is exploited by injecting a **second parameter callback** masked by `utm_content`:
 

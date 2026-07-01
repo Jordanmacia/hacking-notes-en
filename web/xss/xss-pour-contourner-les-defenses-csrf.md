@@ -25,7 +25,7 @@ layout:
 
 ### Exploiting XSS to Bypass CSRF Defenses
 
-{% embed url="https://portswigger.net/web-security/cross-site-scripting/exploiting/lab-perform-csrf" %}
+{% embed URL="https://portswigger.net/web-security/cross-site-scripting/exploiting/lab-perform-CSRF" %}
 
 This lab contains an XSS vulnerability stored in the blog comment feature. The aim is to exploit this vulnerability to steal the CSRF token from a user who consults the comments and then uses it to change the email address of that account. You can connect with the following credentials: `wiener:peter`.
 

@@ -25,7 +25,7 @@ layout:
 
 ### SQL Injection with Filter Bypass via XML Encoding
 
-{% embed url="https://portswigger.net/web-security/sql-injection/lab-sql-injection-with-filter-bypass-via-xml-encoding" %}
+{% embed URL="https://portswigger.net/web-security/SQL-injection/lab-SQL-injection-with-filter-bypass-via-XML-encoding" %}
 
 This lab contains an SQL injection vulnerability in the stock verification feature. The results of the request are returned in the application response; So we can use a `UNION` attack to recover data from other tables. \
 The database contains a `users` table containing the user names and passwords of registered users. To solve the lab, perform a SQL injection attack to retrieve admin user IDs, then log in to its account.

@@ -25,7 +25,7 @@ layout:
 
 ### Blind XXE with Out-of-band Interaction
 
-{% embed url="https://portswigger.net/web-security/xxe/blind/lab-xxe-with-out-of-band-interaction" %}
+{% embed URL="https://portswigger.net/web-security/XXE/blind/lab-XXE-with-out-of-band-interaction" %}
 
 The  Check stock  feature accepts an XML but **does not display** the answer. This is a XXE  blind: you do not see directly the content returned by the parser. To detect and exploit vulnerability, out-of-band interactions (OOB) are generated — for example, a DNS lookup or an HTTP query to a controlled domain (Burp Collaborator / OAST) — to see if the parser performs external queries.
 

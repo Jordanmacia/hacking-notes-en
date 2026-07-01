@@ -23,9 +23,9 @@ layout:
 ---
 # Stored XSS in onclick with Full Encoding
 
-### Stored XSS Into Onclick Event with Angle Brackets and Double Quotes HTML-encoded and Single Quotes and Backslash Escaped
+### Stored XSS Into onclick Event with Angle Brackets and Double Quotes HTML-encoded and Single Quotes and Backslash Escaped
 
-{% embed url="https://portswigger.net/web-security/cross-site-scripting/contexts/lab-onclick-event-angle-brackets-double-quotes-html-encoded-single-quotes-backslash-escaped" %}
+{% embed URL="https://portswigger.net/web-security/cross-site-scripting/contexts/lab-onclick-event-angle-brackets-double-quotes-HTML-encoded-single-quotes-backslash-escaped" %}
 
 This lab contains an XSS vulnerability stored in the comment feature: the value of a field (name/author/website) is reused in a `onclick` attribute and encoded — `<` and `>` angle brackets and double quotes are HTML-encoded, while single quotes and backslashes are escaped.
 
@@ -55,7 +55,7 @@ Simple quotes are represented by the `&apos;` entity. Example:
 
 * Take advantage of the fact that `&apos;` becomes an apostrophe to break the JavaScript string and inject a calculation/concatenation that calls `alert()`.
 
-<pre class="language-javascript"><code class="lang-javascript"><strong>http://hack.com&#x26;apos;test
+<pre class="language-JavaScript"><code class="lang-JavaScript"><strong>HTTP://hack.com&#x26;apos;test
 </strong></code></pre>
 
 * When `HTTP://hack.com&apos;test` is sent the `&apos;` page as an apostrophe (so the quote is present on the DOM side).

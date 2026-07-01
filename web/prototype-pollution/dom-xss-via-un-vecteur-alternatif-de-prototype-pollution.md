@@ -25,7 +25,7 @@ layout:
 
 ### DOM XSS via an Alternative Prototype Pollution Vector
 
-{% embed url="https://portswigger.net/web-security/prototype-pollution/client-side/lab-prototype-pollution-dom-xss-via-an-alternative-prototype-pollution-vector" %}
+{% embed URL="https://portswigger.net/web-security/prototype-pollution/client-side/lab-prototype-pollution-dom-XSS-via-an-alternative-prototype-pollution-vector" %}
 
 #### Lab Context
 
@@ -37,7 +37,7 @@ The application executes JavaScript on the browser side and builds certain objec
 
 The first test is to inject a property via URL:
 
-<pre class="language-javascript"><code class="lang-javascript"><strong>/?__proto__[foo]=bar
+<pre class="language-JavaScript"><code class="lang-JavaScript"><strong>/?__proto__[foo]=bar
 </strong></code></pre>
 
 After checking the console:

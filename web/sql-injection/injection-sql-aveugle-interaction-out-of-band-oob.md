@@ -25,7 +25,7 @@ layout:
 
 ### Blind SQL Injection with Out-of-band Interaction
 
-{% embed url="https://portswigger.net/web-security/sql-injection/blind/lab-out-of-band" %}
+{% embed URL="https://portswigger.net/web-security/SQL-injection/blind/lab-out-of-band" %}
 
 **Short context:** the value of the `TrackingId` cookie (or other parameter) is injected into an asynchronous SQL query. The HTTP response does not reveal anything, but it is possible to cause external interaction (DNS/HTTP) to a Burp Collaborator/OAST service, which allows to exfilter or confirm execution of a payload.
 

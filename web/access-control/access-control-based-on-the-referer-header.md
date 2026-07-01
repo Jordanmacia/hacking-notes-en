@@ -25,7 +25,7 @@ layout:
 
 ### Referer-based Access Control
 
-{% embed url="https://portswigger.net/web-security/access-control/lab-referer-based-access-control" %}
+{% embed URL="https://portswigger.net/web-security/access-control/lab-referer-based-access-control" %}
 
 This lab applies a access control to administration features based on the header **Referer**. \
 You can first explore the administration panel by connecting with **administrator:admin** credentials.

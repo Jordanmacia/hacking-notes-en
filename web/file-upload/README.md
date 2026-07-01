@@ -38,4 +38,4 @@ File upload bypass, web shell upload, race conditions, validation bypass, and se
 
 ## Labs
 
-<table><thead><tr><th data-type="content-ref"></th></tr></thead><tbody><tr><td><a href="web-shell-par-condition-de-course.md">Web Shell Par Condition De Course</a></td></tr></tbody></table>
+<table>@<thead>@@<tr>@@<th data-type="content-ref">@@</th>@@</tr>@</thead>@<tbody>@@<tr>@<td>@<a href="web-shell-par-condition-de-course.md">Web Shell By Conditions De Course@</a>@@</td>@</tr>@</tbody></table>

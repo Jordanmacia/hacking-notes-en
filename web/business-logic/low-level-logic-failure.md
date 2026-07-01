@@ -25,7 +25,7 @@ layout:
 
 ### Flawed Enforcement of Business Rules
 
-{% embed url="https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-low-level" %}
+{% embed URL="https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-low-level" %}
 
 **Description of lab**
 
@@ -74,7 +74,7 @@ This allows you to adjust the basket until you get a positive but very low final
 
 <figure><img src="../../.gitbook/assets/image (3104).png" alt=""><figcaption></figcaption></figure>
 
-**Ajustement du calcul final**
+**Final Calculation Adjustment**
 
 To obtain an amount ** above $0 and below $100**, the following calculation is made:
 
@@ -86,13 +86,13 @@ To obtain an amount ** above $0 and below $100**, the following calculation is m
     14 018 329 / 1337 ≈ 10 484 fois
     ```
 
-Envoi par lots (quantity = 99) :
+Batch submission (`quantity = 99`):
 
 ```bash
 10 484 / 99 ≈ 105 envois
 ```
 
-**Composition finale du panier**
+**Final Cart Composition**
 
 To obtain a valid total after overflow:
 

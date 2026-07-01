@@ -1,6 +1,6 @@
 ---
 description: >-
-  SQL Injection in Clause Where notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  SQL Injection in the WHERE Clause notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
 layout:
   width: default
@@ -21,11 +21,11 @@ layout:
   actions:
     visible: true
 ---
-# SQL Injection in Clause Where
+# SQL Injection in the WHERE Clause
 
 ### SQL Injection Vulnerability in WHERE Clause Allowing Retrieval of Hidden Data
 
-{% embed url="https://portswigger.net/web-security/sql-injection/lab-retrieve-hidden-data" %}
+{% embed URL="https://portswigger.net/web-security/SQL-injection/lab-retrieve-hidden-data" %}
 
 * **Background / Vulnerability:** Category filter vulnerable to SQL injection. The typical request executed on the server:\
 `SELECT * FROM products WHERE category = 'Gifts' AND released = 1`

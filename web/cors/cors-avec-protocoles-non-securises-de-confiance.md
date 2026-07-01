@@ -1,6 +1,6 @@
 ---
 description: >-
-  CORS with Insecure Confidence Protocols notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  CORS with Trusted Insecure Protocols notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: shuffle
 layout:
   width: default
@@ -21,11 +21,11 @@ layout:
   actions:
     visible: true
 ---
-# CORS with Insecure Confidence Protocols
+# CORS with Trusted Insecure Protocols
 
 ### CORS Vulnerability with Trusted Insecure Protocols
 
-{% embed url="https://portswigger.net/web-security/cors/lab-breaking-https-attack" %}
+{% embed URL="https://portswigger.net/web-security/CORS/lab-breaking-https-attack" %}
 
 The site has a vulnerable CORS configuration: it trusts all **subdomains**, even when using **HTTP**. The goal is to retrieve the administrator's API key via CORS and to extract it to the operating server.
 
@@ -82,7 +82,7 @@ This item reflects `productId` → ** HTML/JS** injection possible:
 
 <figure><img src="../../.gitbook/assets/{09CEDAD3-B9FB-430C-AEC1-5E4B705090F5}.png" alt=""><figcaption></figcaption></figure>
 
-#### Exploitation (lecture De /accountDetails Et Exfiltration)
+#### Exploitation: Reading `/accountDetails` and Exfiltration
 
 XHR Script used (sent via subdomain):
 

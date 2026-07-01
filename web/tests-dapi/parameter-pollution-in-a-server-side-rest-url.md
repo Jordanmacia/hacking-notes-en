@@ -1,6 +1,6 @@
 ---
 description: >-
-  Parameter Pollution in a Server Side Rest URL notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Server-Side Parameter Pollution in a REST URL notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: plug
 layout:
   width: default
@@ -21,11 +21,11 @@ layout:
   actions:
     visible: true
 ---
-# Parameter Pollution in a Server Side Rest URL
+# Server-Side Parameter Pollution in a REST URL
 
 ### Exploiting Server-side Parameter Pollution in a REST URL
 
-{% embed url="https://portswigger.net/web-security/api-testing/server-side-parameter-pollution/lab-exploiting-server-side-parameter-pollution-in-rest-url" %}
+{% embed URL="https://portswigger.net/web-security/api-testing/server-side-parameter-pollution/lab-exploiting-server-side-parameter-pollution-in-rest-URL" %}
 
 **Lab objective**\
 Log in as an administrator** and delete user**carlos**.
@@ -176,7 +176,7 @@ Answer:  Not Found  error from API server.
 
 #### 4. OpenAPI Documentation Discovery
 
-{% embed url="https://gist.githubusercontent.com/rodnt/250dd33af97d228cc94cd11504abef06/raw/fff03a47c9315644ee20dcedf34f4a1988fdb529/paths.txt" %}
+{% embed URL="https://gist.githubusercontent.com/rodnt/250dd33af97d228cc94cd11504abef06/raw/fff03a47c9315644ee20dcedf34f4a1988fdb529/paths.txt" %}
 
 Combining directory crossing and `#` character:
 
@@ -206,7 +206,7 @@ The server returns an error containing **OpenAPI** documentation, revealing avai
 /api/internal/v1/users/administrator/field/{field}
 ```
 
-#### 5. Exploitation De L’API Interne
+#### 5. Internal API Exploitation
 
 The `username` parameter is adjusted to target the API directly:
 

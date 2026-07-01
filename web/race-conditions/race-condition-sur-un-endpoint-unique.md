@@ -25,7 +25,7 @@ layout:
 
 ### Single-endpoint Race Conditions
 
-{% embed url="https://portswigger.net/web-security/race-conditions/lab-race-conditions-single-endpoint" %}
+{% embed URL="https://portswigger.net/web-security/race-conditions/lab-race-conditions-single-endpoint" %}
 
 ### Lab Context
 

@@ -25,7 +25,7 @@ layout:
 
 ### Basic Server-side Template Injection (code Context)
 
-{% embed url="https://portswigger.net/web-security/server-side-template-injection/exploiting/lab-server-side-template-injection-basic-code-context" %}
+{% embed URL="https://portswigger.net/web-security/server-side-template-injection/exploiting/lab-server-side-template-injection-basic-code-context" %}
 
 This lab presents a vulnerability **Server-Side Template Injection (SSTI)** due to unsecured use of a **Tornadotemplate**. \
 The goal is to run arbitrary code via the template engine, then delete the `morale.txt` file located in Carlos' personal directory.
@@ -48,7 +48,7 @@ blog-post-author-display=user.JAAJAJAJ&csrf=mrMPde6YeaY1AVSQZizKC9IKWI3VFNoj
 
 <figure><img src="../../.gitbook/assets/image (287).png" alt=""><figcaption></figcaption></figure>
 
-{% embed url="https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Server%20Side%20Template%20Injection/Python.md#tornado---basic-injection" %}
+{% embed URL="https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Server%20Side%20Template%20Injection/Python.md#tornado---basic-injection" %}
 
 #### **Tests D'injection Basique**
 

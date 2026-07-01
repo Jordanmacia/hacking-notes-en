@@ -25,7 +25,7 @@ layout:
 
 ### SQL Injection Attack, Listing the Database Contents on Non-Oracle Databases
 
-{% embed url="https://portswigger.net/web-security/sql-injection/examining-the-database/lab-listing-database-contents-non-oracle" %}
+{% embed URL="https://portswigger.net/web-security/SQL-injection/examining-the-database/lab-listing-database-contents-non-oracle" %}
 
 #### Context
 

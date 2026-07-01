@@ -25,7 +25,7 @@ layout:
 
 ### Excessive Trust in Client-side Controls
 
-{% embed url="https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-excessive-trust-in-client-side-controls" %}
+{% embed URL="https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-excessive-trust-in-client-side-controls" %}
 
 **Description of lab**
 

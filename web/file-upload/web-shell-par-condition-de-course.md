@@ -1,6 +1,6 @@
 ---
 description: >-
-  Web Shell Par Condition De Course notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Web Shell via Race Condition notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: file-arrow-up
 layout:
   width: default
@@ -21,11 +21,11 @@ layout:
   actions:
     visible: true
 ---
-# Web Shell Par Condition De Course
+# Web Shell via Race Condition
 
 ### Web Shell Upload via Race Condition
 
-{% embed url="https://portswigger.net/web-security/file-upload/lab-file-upload-web-shell-upload-via-race-condition" %}
+{% embed URL="https://portswigger.net/web-security/file-upload/lab-file-upload-web-shell-upload-via-race-condition" %}
 
 **Lab objective**
 
@@ -94,7 +94,7 @@ At some point, the file is accessible **before** validation invalidates
 
 <figure><img src="../../.gitbook/assets/{3062563A-C86B-48E3-8D98-A81862460BB1}.png" alt=""><figcaption></figcaption></figure>
 
-**Exploitation du web shell**
+**Web Shell Exploitation**
 
 Once executed, you can read the secret file:
 

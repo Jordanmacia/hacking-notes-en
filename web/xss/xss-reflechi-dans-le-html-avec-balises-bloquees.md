@@ -25,7 +25,7 @@ layout:
 
 ### Reflected XSS Into HTML Context with Most Tags and Attributes Blocked
 
-{% embed url="https://portswigger.net/web-security/cross-site-scripting/contexts/lab-html-context-with-most-tags-and-attributes-blocked" %}
+{% embed URL="https://portswigger.net/web-security/cross-site-scripting/contexts/lab-HTML-context-with-most-tags-and-attributes-blocked" %}
 
 This lab contains a reflected XSS vulnerability in the search feature, but an Application Firewall (WAF) blocks the most common XSS vectors. \
 To solve the lab, you must bypass the WAF and trigger the `print()` function.
@@ -75,7 +75,7 @@ I copied the types of event attributes (event handlers) and tested several of th
 
 Payload tested and operated:
 
-* Injection directe : `<body onresize=alert(0)>` — en redimensionnant (zoom molette) l’alerte apparaît.
+* Direct injection: `<body onresize=alert(0)>` — by resize (zoom wheel) alert appears.
 
 <figure><img src="../../.gitbook/assets/{1D3850E3-B9F1-4B5B-8B33-8E81B9D72F93}.png" alt=""><figcaption></figcaption></figure>
 

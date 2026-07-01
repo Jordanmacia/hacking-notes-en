@@ -25,7 +25,7 @@ layout:
 
 ### Authentication Bypass via Encryption Oracle
 
-{% embed url="https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-authentication-bypass-via-encryption-oracle" %}
+{% embed URL="https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-authentication-bypass-via-encryption-oracle" %}
 
 **Description of lab**
 
@@ -139,7 +139,7 @@ This clearly indicates the use of **AES with padding**, operating in blocks of *
 
 <figure><img src="../../.gitbook/assets/{A6A7EDD6-E0F9-4DDC-99CE-CA4AFBE3E432}.png" alt=""><figcaption></figcaption></figure>
 
-#### Manipulation Des Blocs De Chiffrement
+#### Cipher Block Manipulation
 
 The problem encountered is the presence of invalid padding characters at the end of the message. \
 To remedy this, the injected chain is preceded by filling characters to align the blocks correctly:

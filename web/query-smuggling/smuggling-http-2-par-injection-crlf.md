@@ -25,7 +25,7 @@ layout:
 
 ### HTTP/2 Request Smuggling via CRLF Injection
 
-{% embed url="https://portswigger.net/web-security/request-smuggling/advanced/lab-request-smuggling-h2-request-smuggling-via-crlf-injection" %}
+{% embed URL="https://portswigger.net/web-security/request-smuggling/advanced/lab-request-smuggling-h2-request-smuggling-via-crlf-injection" %}
 
 This lab is vulnerable to the request smuggling because the front server converts HTTP/2 requests to HTTP/1 and does not properly clean up some incoming headers.
 

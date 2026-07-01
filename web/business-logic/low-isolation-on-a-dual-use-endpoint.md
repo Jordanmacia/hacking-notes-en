@@ -25,7 +25,7 @@ layout:
 
 ### Weak Isolation on Dual-use Endpoint
 
-{% embed url="https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-weak-isolation-on-dual-use-endpoint" %}
+{% embed URL="https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-weak-isolation-on-dual-use-endpoint" %}
 
 **Description of lab**
 

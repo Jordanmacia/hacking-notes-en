@@ -25,7 +25,7 @@ layout:
 
 ### Reflected DOM XSS
 
-{% embed url="https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-dom-xss-reflected" %}
+{% embed URL="https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-dom-XSS-reflected" %}
 
 This lab shows a thoughtful DOM vulnerability. The data sent in the query is returned by the server, then a client-side script treats them dangerously and writes them in a `eval`, opening the door to code execution.
 
@@ -115,7 +115,7 @@ if (this.readyState == 4 && this.status == 200) {
 
 <figure><img src="../../.gitbook/assets/{EB7F238F-3FD6-4FE3-BA0D-C1E9F61D721B}.png" alt=""><figcaption></figcaption></figure>
 
-{% embed url="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval" %}
+{% embed URL="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval" %}
 
 The use of `eval('var searchResultsObj = ' + this.responseText)` is critical: if the controlled response contains specially formed text, it is possible to break the expected syntax and inject the JavaScript code that will be executed during the evaluation.
 

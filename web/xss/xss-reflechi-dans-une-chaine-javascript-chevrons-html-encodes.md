@@ -25,7 +25,7 @@ layout:
 
 ### Reflected XSS Into a JavaScript String with Angle Brackets HTML Encoded
 
-{% embed url="https://portswigger.net/web-security/cross-site-scripting/contexts/lab-javascript-string-angle-brackets-html-encoded" %}
+{% embed URL="https://portswigger.net/web-security/cross-site-scripting/contexts/lab-JavaScript-string-angle-brackets-HTML-encoded" %}
 
 This lab contains a XSS-type vulnerability reflected in the search query tracking mechanism: the angle brackets (`<` and `>`) are encoded in HTML, but the reflected value is inserted inside a ** JavaScript string**. The goal is to get out of this JS string and call `alert()`.
 

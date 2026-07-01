@@ -25,7 +25,7 @@ layout:
 
 ### Username Enumeration via Account Lock
 
-{% embed url="https://portswigger.net/web-security/authentication/password-based/lab-username-enumeration-via-account-lock" %}
+{% embed URL="https://portswigger.net/web-security/authentication/password-based/lab-username-enumeration-via-account-lock" %}
 
 The application sets up an account lock after several failed attempts, but the logic is imperfect. It can be used to:
 
@@ -35,9 +35,9 @@ The application sets up an account lock after several failed attempts, but the l
 
 The lists provided are:
 
-{% embed url="https://portswigger.net/web-security/authentication/auth-lab-usernames" %}
+{% embed URL="https://portswigger.net/web-security/authentication/auth-lab-usernames" %}
 
-{% embed url="https://portswigger.net/web-security/authentication/auth-lab-passwords" %}
+{% embed URL="https://portswigger.net/web-security/authentication/auth-lab-passwords" %}
 
 * The **locking of the account** occurs ** only if the username is valid**.
 * For non-existent users, even after several attempts, the behavior remains different (no real lock, same message/response).

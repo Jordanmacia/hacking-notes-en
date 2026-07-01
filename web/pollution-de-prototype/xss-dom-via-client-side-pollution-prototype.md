@@ -1,6 +1,6 @@
 ---
 description: >-
-  XSS DOM via Client Side Pollution Prototype notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  DOM XSS via Client-Side Prototype Pollution notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code-branch
 layout:
   width: default
@@ -21,11 +21,11 @@ layout:
   actions:
     visible: true
 ---
-# XSS DOM via Client Side Pollution Prototype
+# DOM XSS via Client-Side Prototype Pollution
 
 #### DOM XSS via Client-side Prototype Pollution
 
-{% embed url="https://portswigger.net/web-security/prototype-pollution/client-side/lab-prototype-pollution-dom-xss-via-client-side-prototype-pollution" %}
+{% embed URL="https://portswigger.net/web-security/prototype-pollution/client-side/lab-prototype-pollution-dom-XSS-via-client-side-prototype-pollution" %}
 
 #### Lab Context
 
@@ -38,7 +38,7 @@ Purpose: **polute `Object.prototype`** with a useful property, find a **gadget**
 
 Properties can be injected into `__proto__` via the parameters:
 
-<pre class="language-javascript"><code class="lang-javascript"><strong>/?__proto__[foo]=bar
+<pre class="language-JavaScript"><code class="lang-JavaScript"><strong>/?__proto__[foo]=bar
 </strong></code></pre>
 
 #### Control in Console

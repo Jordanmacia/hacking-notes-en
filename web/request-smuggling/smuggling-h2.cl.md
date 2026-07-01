@@ -25,7 +25,7 @@ layout:
 
 ### H2.CL Request Smuggling
 
-{% embed url="https://portswigger.net/web-security/request-smuggling/advanced/lab-request-smuggling-h2-cl-request-smuggling" %}
+{% embed URL="https://portswigger.net/web-security/request-smuggling/advanced/lab-request-smuggling-h2-cl-request-smuggling" %}
 
 This lab is vulnerable to **request smuggling** because the front-end server downgrades **HTTP/2** requests even when they have an ambiguous length.
 
@@ -65,7 +65,7 @@ The page automatically loads a script:
 This script generates a random identifier and sends a query to:
 
 ```javascript
-/analytics?id=<valeur aléatoire>
+/analytics?id=<random value>
 ```
 
 <figure><img src="../../.gitbook/assets/{D9860077-F17F-43EA-A3C6-9F38AC3C193D}.png" alt=""><figcaption></figcaption></figure>

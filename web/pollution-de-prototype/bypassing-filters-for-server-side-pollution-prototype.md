@@ -1,6 +1,6 @@
 ---
 description: >-
-  Bypassing Filters for Server Side Pollution Prototype notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Bypassing Filters for Server-Side Prototype Pollution notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code-branch
 layout:
   width: default
@@ -21,11 +21,11 @@ layout:
   actions:
     visible: true
 ---
-# Bypassing Filters for Server Side Pollution Prototype
+# Bypassing Filters for Server-Side Prototype Pollution
 
 ### Bypassing Flawed Input Filters for Server-side Prototype Pollution
 
-{% embed url="https://portswigger.net/web-security/prototype-pollution/server-side/lab-bypassing-flawed-input-filters-for-server-side-prototype-pollution" %}
+{% embed URL="https://portswigger.net/web-security/prototype-pollution/server-side/lab-bypassing-flawed-input-filters-for-server-side-prototype-pollution" %}
 
 #### Lab Context
 
@@ -64,11 +64,11 @@ The answer indicates a status of the type:
 
 The app **locks the `__proto__` key, which prevents direct pollution via this property.
 
-{% embed url="https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Prototype%20Pollution#prototype-pollution-via-json-input" %}
+{% embed URL="https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Prototype%20Pollution#prototype-pollution-via-json-input" %}
 
 #### Filter Bypass: `constructor.prototype` Path
 
-Au lieu d’utiliser `__proto__`, on passe par :
+Instead of using `__proto__`, use:
 
 * `constructor` → `prototype`
 

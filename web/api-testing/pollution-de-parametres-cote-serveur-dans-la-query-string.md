@@ -25,7 +25,7 @@ layout:
 
 ### Exploiting Server-side Parameter Pollution in a Query String
 
-{% embed url="https://portswigger.net/web-security/api-testing/server-side-parameter-pollution/lab-exploiting-server-side-parameter-pollution-in-query-string" %}
+{% embed URL="https://portswigger.net/web-security/api-testing/server-side-parameter-pollution/lab-exploiting-server-side-parameter-pollution-in-query-string" %}
 
 **Lab objective**\
 Log in as administrator and then delete user **carlos**.

@@ -25,7 +25,7 @@ layout:
 
 ### Reflected XSS with AngularJS Sandbox Escape and CSP
 
-{% embed url="https://portswigger.net/web-security/cross-site-scripting/contexts/client-side-template-injection/lab-angular-sandbox-escape-and-csp" %}
+{% embed URL="https://portswigger.net/web-security/cross-site-scripting/contexts/client-side-template-injection/lab-angular-sandbox-escape-and-CSP" %}
 
 Conduct a reflective cross-site scripting attack that bypasses the Content Security Policy, escapes from the AngularJS sandbox and runs `alert(document.cookie)`.
 
@@ -40,7 +40,7 @@ default-src 'self'; script-src 'self'; style-src 'unsafe-inline' 'self'
 
 By consulting the PortSwigger cheat sheet, we identify a functional AngularJS vector that forces the evaluation via a `orderBy` filter applied to the `$event.composedPath()` event.
 
-{% embed url="https://portswigger.net/web-security/cross-site-scripting/cheat-sheet" %}
+{% embed URL="https://portswigger.net/web-security/cross-site-scripting/cheat-sheet" %}
 
 <figure><img src="../../.gitbook/assets/image (400).png" alt=""><figcaption></figcaption></figure>
 

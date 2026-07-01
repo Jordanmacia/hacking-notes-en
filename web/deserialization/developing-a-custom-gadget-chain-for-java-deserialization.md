@@ -25,7 +25,7 @@ layout:
 
 ### Developing a Custom Gadget Chain for Java Deserialization
 
-{% embed url="https://portswigger.net/web-security/deserialization/exploiting/lab-deserialization-developing-a-custom-gadget-chain-for-java-deserialization" %}
+{% embed URL="https://portswigger.net/web-security/deserialization/exploiting/lab-deserialization-developing-a-custom-gadget-chain-for-java-deserialization" %}
 
 **Lab objective**
 
@@ -189,7 +189,7 @@ public class ProductTemplate implements Serializable
 
 ```
 
-**Construction du payload Java**
+**Java Payload Construction**
 
 To generate a valid serialized object, a local Java project is created:
 
@@ -205,7 +205,7 @@ Main.java
 
 Classes are voluntarily simplified to allow only **serialization**, without internal logic.
 
-{% embed url="https://github.com/PortSwigger/serialization-examples/blob/master/java/solution/Main.java" %}
+{% embed URL="https://github.com/PortSwigger/serialization-examples/blob/master/java/solution/Main.java" %}
 
 ```java
 import data.productcatalog.ProductTemplate;
@@ -348,7 +348,7 @@ rO0ABXNyACNkYXRhLnByb2R1Y3RjYXRhbG9nLlByb2R1Y3RUZW1wbGF0ZQAAAAAAAAABAgABTAACaWR0
 
 <figure><img src="../../.gitbook/assets/{EC9B7599-4C6F-458F-BF7E-036BF4B39C31}.png" alt=""><figcaption></figcaption></figure>
 
-**Exploitation de l’injection SQL**
+**SQL Injection Exploitation**
 
 1. **Determination of number of columns**\
 → 8 columns identified

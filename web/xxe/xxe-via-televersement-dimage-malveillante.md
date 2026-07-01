@@ -25,7 +25,7 @@ layout:
 
 ### Exploiting XXE via Image File Upload
 
-{% embed url="https://portswigger.net/web-security/xxe/lab-xxe-via-file-upload" %}
+{% embed URL="https://portswigger.net/web-security/XXE/lab-XXE-via-file-upload" %}
 
 Exploiting a XXE vulnerability by sending a malicious image (SVG) which, during processing by the Apache Batik library, reveals the content of a local file. The exercise requires to upload an SVG avatar displaying `/etc/hostname` content and then submit the host name as a solution.
 
@@ -35,7 +35,7 @@ The site offers a form to add d的avatar for comments. By intercepting the d
 
 <figure><img src="../../.gitbook/assets/{DC74CA07-F8EC-417A-8DF2-5749BFA83626}.png" alt=""><figcaption></figcaption></figure>
 
-{% embed url="https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/XXE%20Injection" %}
+{% embed URL="https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/XXE%20Injection" %}
 
 Create a SVG file containing a `<!DOCTYPE>` statement that defines an external entity pointing to `file:///etc/hostname` and then insert that entity into the SVG text so that, once rendered/processed, the contents of the file are injected into the displayed image.
 

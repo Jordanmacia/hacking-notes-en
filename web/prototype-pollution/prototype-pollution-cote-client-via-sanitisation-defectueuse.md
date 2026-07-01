@@ -25,7 +25,7 @@ layout:
 
 ### Client-side Prototype Pollution via Flawed Sanitization
 
-{% embed url="https://portswigger.net/web-security/prototype-pollution/client-side/lab-prototype-pollution-client-side-prototype-pollution-via-flawed-sanitization" %}
+{% embed URL="https://portswigger.net/web-security/prototype-pollution/client-side/lab-prototype-pollution-client-side-prototype-pollution-via-flawed-sanitization" %}
 
 #### (1) Background and General Idea
 

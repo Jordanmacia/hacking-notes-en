@@ -25,7 +25,7 @@ layout:
 
 ### Web Cache Poisoning via an Unkeyed Query String
 
-{% embed url="https://portswigger.net/web-security/web-cache-poisoning/exploiting-implementation-flaws/lab-web-cache-poisoning-unkeyed-query" %}
+{% embed URL="https://portswigger.net/web-security/web-cache-poisoning/exploiting-implementation-flaws/lab-web-cache-poisoning-unkeyed-query" %}
 
 This lab presents a vulnerability to poisoning of the web cache due to the fact that the **query string is not included in the cache key**. A legitimate user regularly visits the home page of the site using **Google Chrome**.
 
@@ -68,7 +68,7 @@ The `<h1>` tag is correctly interpreted by the browser, demonstrating a usable *
 
 **Step 4: JavaScript Injection (Cache poisoning)**
 
-On remplace l’injection HTML par un script JavaScript :
+Replace the HTML injection with a JavaScript payload:
 
 ```bash
 /?test'/><script>alert(1)</script>

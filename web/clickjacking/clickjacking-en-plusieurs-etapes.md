@@ -25,7 +25,7 @@ layout:
 
 ### Multistep Clickjacking
 
-{% embed url="https://portswigger.net/web-security/clickjacking/lab-multistep" %}
+{% embed URL="https://portswigger.net/web-security/clickjacking/lab-multistep" %}
 
 **Objective:** fool the user to click on the  Delete account  button and then confirm the confirmation dialog by clicking successively on two lures: **"Click me first"** then **"Click me next"**.
 

@@ -25,7 +25,7 @@ layout:
 
 ### Partial Construction Race Conditions
 
-{% embed url="https://portswigger.net/web-security/race-conditions/lab-race-conditions-partial-construction" %}
+{% embed URL="https://portswigger.net/web-security/race-conditions/lab-race-conditions-partial-construction" %}
 
 #### Objective of the Lab
 
@@ -148,7 +148,7 @@ POST /confirm?token=token
 
 #### Contouring Protection (alternative Interpretation)
 
-{% embed url="https://portswigger.net/web-security/race-conditions#partial-construction-race-conditions" %}
+{% embed URL="https://portswigger.net/web-security/race-conditions#partial-construction-race-conditions" %}
 
 Nouvelle tentative :
 

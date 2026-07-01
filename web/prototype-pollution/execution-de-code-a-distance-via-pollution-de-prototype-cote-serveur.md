@@ -25,7 +25,7 @@ layout:
 
 ### Remote Code Execution via Server-side Prototype Pollution
 
-{% embed url="https://portswigger.net/web-security/prototype-pollution/server-side/lab-remote-code-execution-via-server-side-prototype-pollution" %}
+{% embed URL="https://portswigger.net/web-security/prototype-pollution/server-side/lab-remote-code-execution-via-server-side-prototype-pollution" %}
 
 #### Lab Context
 
@@ -103,7 +103,7 @@ And the server answers with:
 
 Key observation: in the background, it seems that a Node.js process launches these tasks via a **child\ process** mechanism.
 
-{% embed url="https://nodejs.org/api/child_process.html" %}
+{% embed URL="https://nodejs.org/api/child_process.HTML" %}
 
 #### Exploitation : Injecter Des Arguments Node via `execArgv`
 

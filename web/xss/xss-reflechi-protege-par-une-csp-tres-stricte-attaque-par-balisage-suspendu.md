@@ -25,7 +25,7 @@ layout:
 
 ### Reflected XSS Protected by Very Strict CSP, with Dangling Markup Attack
 
-{% embed url="https://portswigger.net/web-security/cross-site-scripting/content-security-policy/lab-very-strict-csp-with-dangling-markup-attack" %}
+{% embed URL="https://portswigger.net/web-security/cross-site-scripting/content-security-policy/lab-very-strict-CSP-with-dangling-markup-attack" %}
 
 #### Lab Objective
 

@@ -25,7 +25,7 @@ layout:
 
 ### CORS Vulnerability with Basic Origin Reflection
 
-{% embed url="https://portswigger.net/web-security/cors/lab-basic-origin-reflection-attack" %}
+{% embed URL="https://portswigger.net/web-security/CORS/lab-basic-origin-reflection-attack" %}
 
 Using an overly permissive CORS configuration (the server trusts any origin) to retrieve the API key from the administrator via a cross-origin query with `credentials` and send the response to our exploit server. Exercise is resolved when the API administrator key is submitted to the exploit server.
 

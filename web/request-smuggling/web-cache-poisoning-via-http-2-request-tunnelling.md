@@ -25,7 +25,7 @@ layout:
 
 ### Web Cache Poisoning via HTTP/2 Request Tunnelling
 
-{% embed url="https://portswigger.net/web-security/request-smuggling/advanced/request-tunnelling/lab-request-smuggling-h2-web-cache-poisoning-via-request-tunnelling" %}
+{% embed URL="https://portswigger.net/web-security/request-smuggling/advanced/request-tunnelling/lab-request-smuggling-h2-web-cache-poisoning-via-request-tunnelling" %}
 
 This lab is vulnerable to the  request smuggling  because the frontal server downgrades HTTP/2 requests to HTTP/1.1 and does not properly clean some incoming headers. \
 The goal is to poison the cache so that when the victim visits the home page, his browser runs `alert(1)`. \

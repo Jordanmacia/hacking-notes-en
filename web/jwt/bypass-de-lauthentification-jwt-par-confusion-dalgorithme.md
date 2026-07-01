@@ -25,7 +25,7 @@ layout:
 
 ### JWT Authentication Bypass via Algorithm Confusion
 
-{% embed url="https://portswigger.net/web-security/jwt/algorithm-confusion/lab-jwt-authentication-bypass-via-algorithm-confusion" %}
+{% embed URL="https://portswigger.net/web-security/JWT/algorithm-confusion/lab-JWT-authentication-bypass-via-algorithm-confusion" %}
 
 **Description of lab**
 
@@ -81,7 +81,7 @@ Returned Content (JWKS):
 
 <figure><img src="../../.gitbook/assets/image (148).png" alt=""><figcaption></figcaption></figure>
 
-**Modification du payload**
+**Payload Modification**
 
 The JWT payload is modified to usurp the admin account:
 

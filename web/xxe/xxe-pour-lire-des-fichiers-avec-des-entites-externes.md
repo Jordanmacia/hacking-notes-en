@@ -1,6 +1,6 @@
 ---
 description: >-
-  XXE to Play Files with External Entries notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  XXE File Read via External Entities notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: file-code
 layout:
   width: default
@@ -21,11 +21,11 @@ layout:
   actions:
     visible: true
 ---
-# XXE to Play Files with External Entries
+# XXE File Read via External Entities
 
 ### Exploiting XXE Using External Entities to Retrieve Files
 
-{% embed url="https://portswigger.net/web-security/xxe/lab-exploiting-xxe-to-retrieve-files" %}
+{% embed URL="https://portswigger.net/web-security/XXE/lab-exploiting-XXE-to-retrieve-files" %}
 
 Exploit a XXE vulnerability by declaring an external entity to recover the content of a file (here `/etc/passwd`) from the **Check stock** feature that parses from XML and returns unexpected values.
 

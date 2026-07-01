@@ -25,7 +25,7 @@ layout:
 
 ### JWT Authentication Bypass via JWK Header Injection
 
-{% embed url="https://portswigger.net/web-security/jwt/lab-jwt-authentication-bypass-via-jwk-header-injection" %}
+{% embed URL="https://portswigger.net/web-security/JWT/lab-JWT-authentication-bypass-via-jwk-header-injection" %}
 
 **Description of lab**
 
@@ -97,7 +97,7 @@ This pair of keys is fully controlled by the attacker.
 
 <figure><img src="../../.gitbook/assets/image (131).png" alt=""><figcaption></figcaption></figure>
 
-**Modification du payload**
+**Payload Modification**
 
 The `sub` field is modified to usurp the administrator's identity:
 
@@ -125,7 +125,7 @@ The server accepts this key without checking its origin.
 
 <figure><img src="../../.gitbook/assets/image (132).png" alt=""><figcaption></figcaption></figure>
 
-**Signature du token**
+**Token Signing**
 
 The JWT is signed with the previously generated private key. \
 The signature is therefore valid **according to the JWK key embedded** in the header.

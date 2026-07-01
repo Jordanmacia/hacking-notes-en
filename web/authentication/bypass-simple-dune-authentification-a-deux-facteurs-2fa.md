@@ -25,7 +25,7 @@ layout:
 
 ### 2FA Simple Bypass
 
-{% embed url="https://portswigger.net/web-security/authentication/multi-factor/lab-2fa-simple-bypass" %}
+{% embed URL="https://portswigger.net/web-security/authentication/multi-factor/lab-2fa-simple-bypass" %}
 
 This lab uses two-factor authentication that can be bypassed. We already have a valid user name and password, but we do not have access to the 2FA code sent to the victim. The goal is to access Carlos' account page.
 

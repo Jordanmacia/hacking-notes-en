@@ -25,7 +25,7 @@ layout:
 
 ### 0.CL Request Smuggling
 
-{% embed url="https://portswigger.net/web-security/request-smuggling/advanced/lab-request-smuggling-0cl-request-smuggling" %}
+{% embed URL="https://portswigger.net/web-security/request-smuggling/advanced/lab-request-smuggling-0cl-request-smuggling" %}
 
 #### **Lab Summary**
 

@@ -25,7 +25,7 @@ layout:
 
 ### Modifying Serialized Objects
 
-{% embed url="https://portswigger.net/web-security/deserialization/exploiting/lab-deserialization-modifying-serialized-objects" %}
+{% embed URL="https://portswigger.net/web-security/deserialization/exploiting/lab-deserialization-modifying-serialized-objects" %}
 
 This lab uses a session mechanism based on **serialization** and presents a vulnerability allowing a **elevation of privileges**. \
 The goal is to modify the serialized object stored in the session cookie to get admin privileges, then delete user **carlos**.

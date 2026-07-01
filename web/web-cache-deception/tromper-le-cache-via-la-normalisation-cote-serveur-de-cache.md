@@ -1,6 +1,6 @@
 ---
 description: >-
-  Cheating Cache via Cache Server-side Normalization notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Web Cache Deception via Cache Server-Side Normalization notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: shield-halved
 layout:
   width: default
@@ -21,18 +21,18 @@ layout:
   actions:
     visible: true
 ---
-# Cheating Cache via Cache Server-side Normalization
+# Web Cache Deception via Cache Server-Side Normalization
 
 ### Exploiting Cache Server Normalization for Web Cache Deception
 
-{% embed url="https://portswigger.net/web-security/web-cache-deception/lab-wcd-exploiting-cache-server-normalization" %}
+{% embed URL="https://portswigger.net/web-security/web-cache-deception/lab-wcd-exploiting-cache-server-normalization" %}
 
 #### Objective of the Lab
 
 Recover the ** API key** from user **carlos** by abusing a **URL normalization behavior** (difference of interpretation between application and cache server). \
 Connection available: **wiener:peter**.
 
-{% embed url="https://portswigger.net/web-security/web-cache-deception/wcd-lab-delimiter-list" %}
+{% embed URL="https://portswigger.net/web-security/web-cache-deception/wcd-lab-delimiter-list" %}
 
 #### Observation Initiale
 
@@ -73,7 +73,7 @@ Tests :
 
 ```bash
 GET /my-account#/../resources
-# Version encodée (celle qui “passe” le mieux ici)
+# Encoded version (celle qui “passe” le mieux ici)
 GET /my-account%23%2f%2e%2e%2fresources
 ```
 

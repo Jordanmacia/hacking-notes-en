@@ -25,7 +25,7 @@ layout:
 
 ### CSRF Where Token Validation Depends on Request Method
 
-{% embed url="https://portswigger.net/web-security/csrf/bypassing-token-validation/lab-token-validation-depends-on-request-method" %}
+{% embed URL="https://portswigger.net/web-security/CSRF/bypassing-token-validation/lab-token-validation-depends-on-request-method" %}
 
 #### Lab Context
 

@@ -25,13 +25,13 @@ layout:
 
 ### Reflected XSS with AngularJS Sandbox Escape without Strings
 
-{% embed url="https://portswigger.net/web-security/cross-site-scripting/contexts/client-side-template-injection/lab-angular-sandbox-escape-without-strings" %}
+{% embed URL="https://portswigger.net/web-security/cross-site-scripting/contexts/client-side-template-injection/lab-angular-sandbox-escape-without-strings" %}
 
 Reflected XSS on AngularJS **1.4.4** — escape the sandbox and run `alert(1)` without `$eval` or string literals.
 
 <figure><img src="../../.gitbook/assets/image (3055).png" alt="" width="563"><figcaption></figcaption></figure>
 
-{% embed url="https://portswigger.net/web-security/cross-site-scripting/cheat-sheet" %}
+{% embed URL="https://portswigger.net/web-security/cross-site-scripting/cheat-sheet" %}
 
 <figure><img src="../../.gitbook/assets/image (3056).png" alt=""><figcaption></figcaption></figure>
 

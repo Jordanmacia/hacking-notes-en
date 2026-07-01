@@ -25,7 +25,7 @@ layout:
 
 ### DOM XSS in document.write Sink Using Source location.search
 
-{% embed url="https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-document-write-sink" %}
+{% embed URL="https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-document-write-sink" %}
 
 This lab contains an XSS-side DOM vulnerability in the search query tracking feature. The page uses `document.write` to write data from `location.search` into the DOM, which can be controlled via URL.
 

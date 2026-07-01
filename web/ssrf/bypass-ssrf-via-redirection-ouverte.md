@@ -1,6 +1,6 @@
 ---
 description: >-
-  Bypass SSRF via Redirection Ouverte notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  SSRF Bypass via Open Redirect notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: server
 layout:
   width: default
@@ -21,11 +21,11 @@ layout:
   actions:
     visible: true
 ---
-# Bypass SSRF via Redirection Ouverte
+# SSRF Bypass via Open Redirect
 
 ### SSRF with Filter Bypass via Open Redirection Vulnerability
 
-{% embed url="https://portswigger.net/web-security/ssrf/lab-ssrf-filter-bypass-via-open-redirection" %}
+{% embed URL="https://portswigger.net/web-security/SSRF/lab-SSRF-filter-bypass-via-open-redirection" %}
 
 This lab uses a stock verification feature that recovers data from an internal system. \
 The objective is to modify the URL used by the stock checker to reach the administration interface located on: [**HTTP://192.168.0.12:8080/admin**](HTTP://192.168.0.12:8080/admin] Then delete  carlos  user.

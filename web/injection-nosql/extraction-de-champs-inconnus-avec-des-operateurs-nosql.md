@@ -25,7 +25,7 @@ layout:
 
 ### Exploiting NoSQL Operator Injection to Extract Unknown Fields
 
-{% embed url="https://portswigger.net/web-security/nosql-injection/lab-nosql-injection-extract-unknown-fields" %}
+{% embed URL="https://portswigger.net/web-security/NoSQL-injection/lab-NoSQL-injection-extract-unknown-fields" %}
 
 The user search functionality of this lab is based on a MongoDB NoSQL database. She is vulnerable to a NoSQL injection. \
 The objective is to connect as **carlos**.
@@ -164,7 +164,7 @@ Based on the length of the response (**Content-Length**):
 "$where": "Object.keys(this)[4].match('^.{X}Y.*')"
 ```
 
-#### Confirmation Du Champ `passwordReset`
+#### Confirmation of the `passwordReset` Field
 
 <figure><img src="../../.gitbook/assets/image (86).png" alt=""><figcaption></figcaption></figure>
 

@@ -25,7 +25,7 @@ layout:
 
 ### Clobbering DOM Attributes to Bypass HTML Filters
 
-{% embed url="https://portswigger.net/web-security/dom-based/dom-clobbering/lab-dom-clobbering-attributes-to-bypass-html-filters" %}
+{% embed URL="https://portswigger.net/web-security/dom-based/dom-clobbering/lab-dom-clobbering-attributes-to-bypass-HTML-filters" %}
 
 Use a weakness in the **HTMLJanitor** library (used by `loadCommentsWithHtmlJanitor`) to bypass HTML filtering via **DOM clobbering** and force `print()` execution in the victim's browser. Automatic execution may require the use of the exploit server.
 

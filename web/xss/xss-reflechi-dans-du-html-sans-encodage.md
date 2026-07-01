@@ -25,7 +25,7 @@ layout:
 
 ### Reflected XSS Into HTML Context with Nothing Encoded
 
-{% embed url="https://portswigger.net/web-security/cross-site-scripting/reflected/lab-html-context-nothing-encoded" %}
+{% embed URL="https://portswigger.net/web-security/cross-site-scripting/reflected/lab-HTML-context-nothing-encoded" %}
 
 The lab has a basic XSS reflected vulnerability in the search function. The string returned by the application inserts into the HTML context without any transformation.
 

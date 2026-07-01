@@ -25,7 +25,7 @@ layout:
 
 ### Exploiting NoSQL Injection to Extract Data
 
-{% embed url="https://portswigger.net/web-security/nosql-injection/lab-nosql-injection-extract-data" %}
+{% embed URL="https://portswigger.net/web-security/NoSQL-injection/lab-NoSQL-injection-extract-data" %}
 
 **Lab Background**
 

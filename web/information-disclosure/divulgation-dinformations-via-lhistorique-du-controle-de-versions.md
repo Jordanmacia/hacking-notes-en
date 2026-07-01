@@ -25,7 +25,7 @@ layout:
 
 ### Information Disclosure in Version Control History
 
-{% embed url="https://portswigger.net/web-security/information-disclosure/exploiting/lab-infoleak-in-version-control-history" %}
+{% embed URL="https://portswigger.net/web-security/information-disclosure/exploiting/lab-infoleak-in-version-control-history" %}
 
 **Description of lab**
 
@@ -40,7 +40,7 @@ By exploring the application, we see the presence of a directory **`.git`** acce
 
 This indicates that the complete Git repository is publicly displayed, potentially enabling the source and history of the changes to be retrieved.
 
-{% embed url="https://github.com/arthaud/git-dumper" %}
+{% embed URL="https://github.com/arthaud/git-dumper" %}
 
 **Exploitation**
 

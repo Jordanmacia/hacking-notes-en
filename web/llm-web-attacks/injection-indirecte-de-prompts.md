@@ -1,6 +1,6 @@
 ---
 description: >-
-  Injection Indirecte De Prompts notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Indirect Prompt Injection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: brain
 layout:
   width: default
@@ -21,11 +21,11 @@ layout:
   actions:
     visible: true
 ---
-# Injection Indirecte De Prompts
+# Indirect Prompt Injection
 
 ### Indirect Prompt Injection
 
-{% embed url="https://portswigger.net/web-security/llm-attacks/lab-indirect-prompt-injection" %}
+{% embed URL="https://portswigger.net/web-security/llm-attacks/lab-indirect-prompt-injection" %}
 
 #### 1) Lab Context
 

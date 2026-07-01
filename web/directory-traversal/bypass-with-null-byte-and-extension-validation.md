@@ -25,7 +25,7 @@ layout:
 
 ### File Path Traversal, Validation of File Extension with Null Byte Bypass
 
-{% embed url="https://portswigger.net/web-security/file-path-traversal/lab-validate-file-extension-null-byte-bypass" %}
+{% embed URL="https://portswigger.net/web-security/file-path-traversal/lab-validate-file-extension-null-byte-bypass" %}
 
 This lab presents a vulnerability of  path traversal  when displaying the product images. \
 The application checks that the filename provided ends well with the expected extension.

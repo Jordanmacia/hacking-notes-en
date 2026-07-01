@@ -25,7 +25,7 @@ layout:
 
 ### Reflected XSS Protected by CSP, with CSP Bypass
 
-{% embed url="https://portswigger.net/web-security/cross-site-scripting/content-security-policy/lab-csp-bypass" %}
+{% embed URL="https://portswigger.net/web-security/cross-site-scripting/content-security-policy/lab-CSP-bypass" %}
 
 #### Lab Description
 

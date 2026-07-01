@@ -1,6 +1,6 @@
 ---
 description: >-
-  Privilege Escalation by Server Side Pollution Prototype notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Privilege Escalation via Server-Side Prototype Pollution notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code-branch
 layout:
   width: default
@@ -21,11 +21,11 @@ layout:
   actions:
     visible: true
 ---
-# Privilege Escalation by Server Side Pollution Prototype
+# Privilege Escalation via Server-Side Prototype Pollution
 
 ### Privilege Escalation via Server-side Prototype Pollution
 
-{% embed url="https://portswigger.net/web-security/prototype-pollution/server-side/lab-privilege-escalation-via-server-side-prototype-pollution" %}
+{% embed URL="https://portswigger.net/web-security/prototype-pollution/server-side/lab-privilege-escalation-via-server-side-prototype-pollution" %}
 
 #### Lab Context
 

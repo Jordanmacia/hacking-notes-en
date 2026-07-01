@@ -1,6 +1,6 @@
 ---
 description: >-
-  Front End Security Bypass TE.CL notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Front-End Security Bypass via TE.CL notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
 layout:
   width: default
@@ -21,11 +21,11 @@ layout:
   actions:
     visible: true
 ---
-# Front End Security Bypass TE.CL
+# Front-End Security Bypass via TE.CL
 
 ### Exploiting HTTP Request Smuggling to Bypass Front-end Security Controls, TE.CL Vulnerability
 
-{% embed url="https://portswigger.net/web-security/request-smuggling/exploiting/lab-bypass-front-end-controls-te-cl" %}
+{% embed URL="https://portswigger.net/web-security/request-smuggling/exploiting/lab-bypass-front-end-controls-te-cl" %}
 
 The system is based on a front-end server and back-end server. \
 Back-end **does not handle chunked encoding**, while front-end **locks access to /admin**. \

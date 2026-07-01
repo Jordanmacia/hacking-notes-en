@@ -25,7 +25,7 @@ layout:
 
 ### High-level Logic Vulnerability
 
-{% embed url="https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-high-level" %}
+{% embed URL="https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-high-level" %}
 
 **Description of lab**
 

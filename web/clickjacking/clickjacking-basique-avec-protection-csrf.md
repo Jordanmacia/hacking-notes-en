@@ -25,7 +25,7 @@ layout:
 
 ### Basic Clickjacking with CSRF Token Protection
 
-{% embed url="https://portswigger.net/web-security/clickjacking/lab-basic-csrf-protected" %}
+{% embed URL="https://portswigger.net/web-security/clickjacking/lab-basic-CSRF-protected" %}
 
 This lab contains a connection feature as well as a  Delete account  button protected by a **CRF token**. \
 The aim is to encourage the user to click on an item displaying the word "Click" on a lure site, so as to delete his account.
@@ -54,7 +54,7 @@ This step allows us to display the target page in our own site.
 
 <figure><img src="../../.gitbook/assets/image (360).png" alt=""><figcaption></figcaption></figure>
 
-On place un texte trompeur (« Click ») exactement au-dessus du bouton _Delete account_ :
+Place misleading text ("Click") exactly above the _Delete account_ button:
 
 ```html
 <style>

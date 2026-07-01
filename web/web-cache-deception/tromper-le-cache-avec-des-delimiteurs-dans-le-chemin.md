@@ -1,6 +1,6 @@
 ---
 description: >-
-  Deceive the Cache with Delimiters in the Path notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Web Cache Deception with Path Delimiters notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: shield-halved
 layout:
   width: default
@@ -21,11 +21,11 @@ layout:
   actions:
     visible: true
 ---
-# Deceive the Cache with Delimiters in the Path
+# Web Cache Deception with Path Delimiters
 
 ### Exploiting Path Delimiters for Web Cache Deception
 
-{% embed url="https://portswigger.net/web-security/web-cache-deception/lab-wcd-exploiting-path-delimiters" %}
+{% embed URL="https://portswigger.net/web-security/web-cache-deception/lab-wcd-exploiting-path-delimiters" %}
 
 #### Context
 
@@ -34,7 +34,7 @@ layout:
 **Access provided:** possible connection with `wiener:peter`. \
 **Help:** a list of possible delimiters is provided by the lab.
 
-{% embed url="https://portswigger.net/web-security/web-cache-deception/wcd-lab-delimiter-list" %}
+{% embed URL="https://portswigger.net/web-security/web-cache-deception/wcd-lab-delimiter-list" %}
 
 <figure><img src="../../.gitbook/assets/{1E6EFECE-A0F3-4DF6-9D0E-1A6EBE6482B1}.png" alt=""><figcaption></figcaption></figure>
 

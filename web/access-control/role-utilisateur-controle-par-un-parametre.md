@@ -25,7 +25,7 @@ layout:
 
 ### User Role Controlled by Request Parameter
 
-{% embed url="https://portswigger.net/web-security/access-control/lab-user-role-controlled-by-request-parameter" %}
+{% embed URL="https://portswigger.net/web-security/access-control/lab-user-role-controlled-by-request-parameter" %}
 
 This lab has an administration panel accessible via **/admin**, which determines whether a user is an administrator based on a cookie **easily falsifiable**. \
 The goal is to access the administration panel and then delete the user **carlos**. \

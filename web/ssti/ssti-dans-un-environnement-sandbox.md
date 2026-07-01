@@ -25,7 +25,7 @@ layout:
 
 ### Server-side Template Injection in a Sandboxed Environment
 
-{% embed url="https://portswigger.net/web-security/server-side-template-injection/exploiting/lab-server-side-template-injection-in-a-sandboxed-environment" %}
+{% embed URL="https://portswigger.net/web-security/server-side-template-injection/exploiting/lab-server-side-template-injection-in-a-sandboxed-environment" %}
 
 This lab uses the **Freemarker** template engine with a poorly configured sandbox, allowing a server-side template injection. \
 Purpose: to bypass the sandbox to read the `my_password.txt` file in Carlos' personal folder, then submit its contents.

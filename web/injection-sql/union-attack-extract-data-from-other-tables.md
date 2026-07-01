@@ -25,7 +25,7 @@ layout:
 
 ### SQL Injection UNION Attack, Retrieving Data from Other Tables
 
-{% embed url="https://portswigger.net/web-security/sql-injection/union-attacks/lab-retrieve-data-from-other-tables" %}
+{% embed URL="https://portswigger.net/web-security/SQL-injection/union-attacks/lab-retrieve-data-from-other-tables" %}
 
 **Background:** `category` filter vulnerable to injection; The answer makes SQL results, so a `UNION SELECT` allows to inject and display rows from other tables.
 

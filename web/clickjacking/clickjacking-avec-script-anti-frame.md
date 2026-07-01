@@ -25,7 +25,7 @@ layout:
 
 ### Clickjacking with a Frame Buster Script
 
-{% embed url="https://portswigger.net/web-security/clickjacking/lab-frame-buster-script" %}
+{% embed URL="https://portswigger.net/web-security/clickjacking/lab-frame-buster-script" %}
 
 Perform a clickjacking attack that changes the user's email address despite the presence of a "frame buster". The lab is solved when the account email has been changed.
 

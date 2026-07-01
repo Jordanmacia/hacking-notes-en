@@ -1,6 +1,6 @@
 ---
 description: >-
-  Injection of Blind Commands with Interaction OOB notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Blind OS Command Injection with OOB Interaction notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: terminal
 layout:
   width: default
@@ -21,11 +21,11 @@ layout:
   actions:
     visible: true
 ---
-# Injection of Blind Commands with Interaction OOB
+# Blind OS Command Injection with OOB Interaction
 
 ### Blind OS Command Injection with Out-of-band Interaction
 
-{% embed url="https://portswigger.net/web-security/os-command-injection/lab-blind-out-of-band" %}
+{% embed URL="https://portswigger.net/web-security/os-command-injection/lab-blind-out-of-band" %}
 
 This lab presents a vulnerability to injection of blind system commands into feedback functionality. \
 The application executes a shell command built from the data provided by the user. This execution is **asynchronous** and does not influence the response returned by the application**. \

@@ -25,7 +25,7 @@ layout:
 
 ### Insufficient Workflow Validation
 
-{% embed url="https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-insufficient-workflow-validation" %}
+{% embed URL="https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-insufficient-workflow-validation" %}
 
 **Description of lab**
 

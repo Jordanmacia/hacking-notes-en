@@ -25,7 +25,7 @@ layout:
 
 ### Inconsistent Security Controls
 
-{% embed url="https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-inconsistent-security-controls" %}
+{% embed URL="https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-inconsistent-security-controls" %}
 
 **Lab objective**
 
@@ -59,11 +59,11 @@ After submitting the form, the application indicates:
 
 <figure><img src="../../.gitbook/assets/image (225).png" alt=""><figcaption></figcaption></figure>
 
-**Validation du compte**
+**Account Validation**
 
 A confirmation email is received with a link containing a token.
 
-{% embed url="https://0ac400f2044923b281a81b2300060028.web-security-academy.net/register?temp-registration-token=cnyBSoUY8zSqGW5HAwJ1SDZ7s7JvLRYP" %}
+{% embed URL="https://0ac400f2044923b281a81b2300060028.web-security-academy.net/register?temp-registration-token=cnyBSoUY8zSqGW5HAwJ1SDZ7s7JvLRYP" %}
 
 <figure><img src="../../.gitbook/assets/image (226).png" alt=""><figcaption></figcaption></figure>
 

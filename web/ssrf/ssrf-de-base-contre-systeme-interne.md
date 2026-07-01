@@ -25,7 +25,7 @@ layout:
 
 ## Basic SSRF Against Another Back-end System
 
-{% embed url="https://portswigger.net/web-security/ssrf/lab-basic-ssrf-against-backend-system" %}
+{% embed URL="https://portswigger.net/web-security/SSRF/lab-basic-SSRF-against-backend-system" %}
 
 This lab offers a stock verification feature that questions an internal service. \
 The goal is to use this mechanism to analyze the internal range **192.168.0.X** looking for an administration interface on the port **8080**, then delete the user  carlos.

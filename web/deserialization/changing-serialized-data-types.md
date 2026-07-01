@@ -25,7 +25,7 @@ layout:
 
 ### Modifying Serialized Data Types
 
-{% embed url="https://portswigger.net/web-security/deserialization/exploiting/lab-deserialization-modifying-serialized-data-types" %}
+{% embed URL="https://portswigger.net/web-security/deserialization/exploiting/lab-deserialization-modifying-serialized-data-types" %}
 
 **Lab objective**
 

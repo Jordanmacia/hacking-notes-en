@@ -25,7 +25,7 @@ layout:
 
 ### Privilege Escalation via Server-side Prototype Pollution
 
-{% embed url="https://portswigger.net/web-security/prototype-pollution/server-side/lab-privilege-escalation-via-server-side-prototype-pollution" %}
+{% embed URL="https://portswigger.net/web-security/prototype-pollution/server-side/lab-privilege-escalation-via-server-side-prototype-pollution" %}
 
 #### Lab Context
 

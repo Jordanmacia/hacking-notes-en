@@ -25,7 +25,7 @@ layout:
 
 ### User ID Controlled by Request Parameter with Data Leakage in Redirect
 
-{% embed url="https://portswigger.net/web-security/access-control/lab-user-id-controlled-by-request-parameter-with-data-leakage-in-redirect" %}
+{% embed URL="https://portswigger.net/web-security/access-control/lab-user-id-controlled-by-request-parameter-with-data-leakage-in-redirect" %}
 
 This lab presents an access control vulnerability in which sensitive information is disclosed in the body of a redirect response. \
 The goal is to get the API key from the  carlos  user and submit it in solution. \

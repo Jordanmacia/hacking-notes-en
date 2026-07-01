@@ -25,7 +25,7 @@ layout:
 
 ### OAuth Account Hijacking via Redirect\_uri
 
-{% embed url="https://portswigger.net/web-security/oauth/lab-oauth-account-hijacking-via-redirect-uri" %}
+{% embed URL="https://portswigger.net/web-security/OAuth/lab-OAuth-account-hijacking-via-redirect-uri" %}
 
 **Lab objective**
 

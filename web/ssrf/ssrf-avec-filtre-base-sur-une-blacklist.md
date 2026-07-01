@@ -25,7 +25,7 @@ layout:
 
 ### SSRF with Blacklist-based Input Filter
 
-{% embed url="https://portswigger.net/web-security/ssrf/lab-ssrf-with-blacklist-filter" %}
+{% embed URL="https://portswigger.net/web-security/SSRF/lab-SSRF-with-blacklist-filter" %}
 
 The lab offers a stock verification function that allows recovery of data from an internal system. \
 The objective is to access the administration interface on `HTTP://localhost/admin` and delete the user **carlos**. \

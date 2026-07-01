@@ -25,7 +25,7 @@ layout:
 
 ### Blind SQL Injection with Time Delays
 
-{% embed url="https://portswigger.net/web-security/sql-injection/blind/lab-time-delays" %}
+{% embed URL="https://portswigger.net/web-security/SQL-injection/blind/lab-time-delays" %}
 
 **Background:** the value of the `TrackingId` cookie is inserted in an executed SQL request **synchronously**. The HTTP response does not directly indicate the result of the query, but we can cause **conditional time** (sleep) to deduce information (time-based blind SQLi).
 

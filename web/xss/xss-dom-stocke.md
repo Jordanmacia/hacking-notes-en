@@ -25,7 +25,7 @@ layout:
 
 ### Stored DOM XSS
 
-{% embed url="https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-dom-xss-stored" %}
+{% embed URL="https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-dom-XSS-stored" %}
 
 This lab demonstrates an DOM vulnerability stored in the blog comment feature. To resolve the lab, use this vulnerability to run the `alert()` function.
 

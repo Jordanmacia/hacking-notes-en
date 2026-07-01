@@ -25,7 +25,7 @@ layout:
 
 ### Bypassing Access Controls via HTTP/2 Request Tunnelling
 
-{% embed url="https://portswigger.net/web-security/request-smuggling/advanced/request-tunnelling/lab-request-smuggling-h2-bypass-access-controls-via-request-tunnelling" %}
+{% embed URL="https://portswigger.net/web-security/request-smuggling/advanced/request-tunnelling/lab-request-smuggling-h2-bypass-access-controls-via-request-tunnelling" %}
 
 #### **Description of Lab**
 
@@ -46,7 +46,7 @@ Value:
 ```
 {% endcode %}
 
-<pre class="language-http" data-title="Value:"><code class="lang-http"><strong>value
+<pre class="language-HTTP" data-title="Value:"><code class="lang-HTTP"><strong>value
 </strong></code></pre>
 
 <figure><img src="../../.gitbook/assets/{02EEF99B-E4B8-44D9-B392-1930926643C7}.png" alt=""><figcaption></figcaption></figure>

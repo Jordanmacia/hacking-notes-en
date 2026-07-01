@@ -25,7 +25,7 @@ layout:
 
 ### File Path Traversal, Validation of Start of Path
 
-{% embed url="https://portswigger.net/web-security/file-path-traversal/lab-validate-start-of-path" %}
+{% embed URL="https://portswigger.net/web-security/file-path-traversal/lab-validate-start-of-path" %}
 
 The application transmits the entire file path via a query parameter and only checks that this path **starts** with the expected folder. This validation is insufficient: by adding  after  the allowed prefix, it is possible to access arbitrary files.
 

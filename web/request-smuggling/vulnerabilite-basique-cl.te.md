@@ -25,7 +25,7 @@ layout:
 
 ### HTTP Request Smuggling, Basic CL.TE Vulnerability
 
-{% embed url="https://portswigger.net/web-security/request-smuggling/lab-basic-cl-te" %}
+{% embed URL="https://portswigger.net/web-security/request-smuggling/lab-basic-cl-te" %}
 
 In this lab, the infrastructure consists of a frontal server and a back server. The front server **does not support chunked encoding** and **rejects any query that does not use GET or POST** methods.
 

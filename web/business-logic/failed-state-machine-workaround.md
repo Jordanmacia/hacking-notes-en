@@ -25,7 +25,7 @@ layout:
 
 ### Authentication Bypass via Flawed State Machine
 
-{% embed url="https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-authentication-bypass-via-flawed-state-machine" %}
+{% embed URL="https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-authentication-bypass-via-flawed-state-machine" %}
 
 This lab is based on incorrect assumptions about the sequence of steps in the authentication process. By using this poorly designed state machine it is possible to bypass authentication, access the administration interface and delete the user **carlos**.
 

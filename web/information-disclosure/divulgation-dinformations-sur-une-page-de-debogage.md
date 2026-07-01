@@ -25,7 +25,7 @@ layout:
 
 ### Information Disclosure on Debug Page
 
-{% embed url="https://portswigger.net/web-security/information-disclosure/exploiting/lab-infoleak-on-debug-page" %}
+{% embed URL="https://portswigger.net/web-security/information-disclosure/exploiting/lab-infoleak-on-debug-page" %}
 
 **Description of lab**
 

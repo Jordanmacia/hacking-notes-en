@@ -23,9 +23,9 @@ layout:
 ---
 # Stored XSS in an Anchor href with Encoded Quotes
 
-### Stored XSS Into Anchor Href Attribute with Double Quotes HTML-encoded
+### Stored XSS Into Anchor href Attribute with Double Quotes HTML-encoded
 
-{% embed url="https://portswigger.net/web-security/cross-site-scripting/contexts/lab-href-attribute-double-quotes-html-encoded" %}
+{% embed URL="https://portswigger.net/web-security/cross-site-scripting/contexts/lab-href-attribute-double-quotes-HTML-encoded" %}
 
 This lab contains an XSS vulnerability stored in the comment feature. Double quotes in the `href` attribute are HTML-encoded ("), which affects how to inject payload.
 

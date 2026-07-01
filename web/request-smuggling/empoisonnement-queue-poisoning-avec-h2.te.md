@@ -25,7 +25,7 @@ layout:
 
 ### Response Queue Poisoning via H2.TE Request Smuggling
 
-{% embed url="https://portswigger.net/web-security/request-smuggling/advanced/response-queue-poisoning/lab-request-smuggling-h2-response-queue-poisoning-via-te-request-smuggling" %}
+{% embed URL="https://portswigger.net/web-security/request-smuggling/advanced/response-queue-poisoning/lab-request-smuggling-h2-response-queue-poisoning-via-te-request-smuggling" %}
 
 * Take advantage of  request smuggling  vulnerability to poison the response queue.
 * Use this poisoning to access the `/admin` administration panel.

@@ -25,7 +25,7 @@ layout:
 
 ### SameSite Strict Bypass via Client-side Redirect
 
-{% embed url="https://portswigger.net/web-security/csrf/bypassing-samesite-restrictions/lab-samesite-strict-bypass-via-client-side-redirect" %}
+{% embed URL="https://portswigger.net/web-security/CSRF/bypassing-samesite-restrictions/lab-samesite-strict-bypass-via-client-side-redirect" %}
 
 The  change email  form of the lab is vulnerable to the CSRF. The aim is to change the victim's e-email address by hosting the exploit on the supplied exploit server.
 

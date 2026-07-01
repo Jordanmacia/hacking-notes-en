@@ -1,6 +1,6 @@
 ---
 description: >-
-  To Deceive the Cache by Manipulation of Paths notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Web Cache Deception via Path Manipulation notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: shield-halved
 layout:
   width: default
@@ -21,11 +21,11 @@ layout:
   actions:
     visible: true
 ---
-# To Deceive the Cache by Manipulation of Paths
+# Web Cache Deception via Path Manipulation
 
 ### Exploiting Path Mapping for Web Cache Deception
 
-{% embed url="https://portswigger.net/web-security/web-cache-deception/lab-wcd-exploiting-path-mapping" %}
+{% embed URL="https://portswigger.net/web-security/web-cache-deception/lab-wcd-exploiting-path-mapping" %}
 
 #### Objective of the Lab
 

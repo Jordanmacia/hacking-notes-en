@@ -25,7 +25,7 @@ layout:
 
 ### Cross-site WebSocket Hijacking
 
-{% embed url="https://portswigger.net/web-security/websockets/cross-site-websocket-hijacking/lab" %}
+{% embed URL="https://portswigger.net/web-security/websockets/cross-site-websocket-hijacking/lab" %}
 
 The app is an online store with a **live chat** feature implemented using **WebSockets**. \
 Every time you visit the chat page, **the entire conversation history is automatically loaded**, without strict control of the origin of the query.

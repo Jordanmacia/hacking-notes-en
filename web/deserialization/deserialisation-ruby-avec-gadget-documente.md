@@ -1,6 +1,6 @@
 ---
 description: >-
-  Ruby Deserialization with Document Gadget notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Ruby Deserialization with a Documented Gadget notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: box-open
 layout:
   width: default
@@ -21,11 +21,11 @@ layout:
   actions:
     visible: true
 ---
-# Ruby Deserialization with Document Gadget
+# Ruby Deserialization with a Documented Gadget
 
 ### Exploiting Ruby Deserialization Using a Documented Gadget Chain
 
-{% embed url="https://portswigger.net/web-security/deserialization/exploiting/lab-deserialization-exploiting-ruby-deserialization-using-a-documented-gadget-chain" %}
+{% embed URL="https://portswigger.net/web-security/deserialization/exploiting/lab-deserialization-exploiting-ruby-deserialization-using-a-documented-gadget-chain" %}
 
 **Lab Background**
 
@@ -55,7 +55,7 @@ BAhvOglVc2VyBzoOQHVzZXJuYW1lSSILd2llbmVyBjoGRUY6EkBhY2Nlc3NfdG9rZW5JIiV6YmI1YWVj
 
 This clearly indicates the use of `Marshal.dump` on the server side.
 
-{% embed url="https://devcraft.io/2021/01/07/universal-deserialisation-gadget-for-ruby-2-x-3-x.html" %}
+{% embed URL="https://devcraft.io/2021/01/07/universal-deserialisation-gadget-for-ruby-2-x-3-x.HTML" %}
 
 A documented gadgets string based on the following Ruby classes is used:
 
@@ -68,7 +68,7 @@ A documented gadgets string based on the following Ruby classes is used:
 
 This string triggers a call to `Kernel.system`.
 
-**Construction du payload Ruby**
+**Ruby Payload Construction**
 
 The following code is used to create a serialized object running the target command:
 
@@ -113,7 +113,7 @@ payload = Marshal.dump([Gem::SpecFetcher, Gem::Installer, r])
 puts payload
 ```
 
-{% embed url="https://playground.masteringbackend.com/ruby" %}
+{% embed URL="https://playground.masteringbackend.com/ruby" %}
 
 ```ruby
 [cGem::SpecFetchercGem::InstallerU:Gem::Requirement[o:
@@ -139,7 +139,7 @@ In order to inject payload into the session cookie, it is encoded in Base64:
 puts Base64.encode64(payload)
 ```
 
-Chaîne finale obtenue :
+Final chain obtained:
 
 {% code overflow="wrap" %}
 ```bash

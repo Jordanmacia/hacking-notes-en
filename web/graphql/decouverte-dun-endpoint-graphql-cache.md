@@ -25,7 +25,7 @@ layout:
 
 ### Finding a Hidden GraphQL Endpoint
 
-{% embed url="https://portswigger.net/web-security/graphql/lab-graphql-find-the-endpoint" %}
+{% embed URL="https://portswigger.net/web-security/GraphQL/lab-GraphQL-find-the-endpoint" %}
 
 **Lab Background**
 
@@ -44,7 +44,7 @@ It is not possible to discover this simply by navigating the site, and **PlotQL*
 By navigating the application normally, no visible clues reveal the use of GraphQL. \
 It is therefore necessary to manually test the most common GraphQL paths.
 
-**Tests des routes GraphQL classiques**
+**Testing Common GraphQL Routes**
 
 The following routes are tested
 

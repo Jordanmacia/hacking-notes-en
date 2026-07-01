@@ -25,7 +25,7 @@ layout:
 
 ### Exploiting Path Mapping for Web Cache Deception
 
-{% embed url="https://portswigger.net/web-security/web-cache-deception/lab-wcd-exploiting-path-mapping" %}
+{% embed URL="https://portswigger.net/web-security/web-cache-deception/lab-wcd-exploiting-path-mapping" %}
 
 #### Objective of the Lab
 

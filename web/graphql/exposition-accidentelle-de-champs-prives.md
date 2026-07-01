@@ -25,7 +25,7 @@ layout:
 
 ### Accidental Exposure of Private GraphQL Fields
 
-{% embed url="https://portswigger.net/web-security/graphql/lab-graphql-accidental-field-exposure" %}
+{% embed URL="https://portswigger.net/web-security/GraphQL/lab-GraphQL-accidental-field-exposure" %}
 
 #### Lab Context
 

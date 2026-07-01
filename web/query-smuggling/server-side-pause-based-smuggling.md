@@ -1,6 +1,6 @@
 ---
 description: >-
-  Server Side Pause Based Smuggling notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Server-Side Pause-Based Request Smuggling notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
 layout:
   width: default
@@ -21,11 +21,11 @@ layout:
   actions:
     visible: true
 ---
-# Server Side Pause Based Smuggling
+# Server-Side Pause-Based Request Smuggling
 
 ### Server-side Pause-based Request Smuggling
 
-{% embed url="https://portswigger.net/web-security/request-smuggling/browser/pause-based-desync/lab-server-side-pause-based-request-smuggling" %}
+{% embed URL="https://portswigger.net/web-security/request-smuggling/browser/pause-based-desync/lab-server-side-pause-based-request-smuggling" %}
 
 The lab is vulnerable to a  pause-based server-side request smuggling  attack. The front server transmits requests to the internal server continuously, and the internal server does not close the connection after a delay of inactivity on some endpoints.
 

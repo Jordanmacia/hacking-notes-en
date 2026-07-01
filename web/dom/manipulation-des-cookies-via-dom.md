@@ -25,7 +25,7 @@ layout:
 
 ### DOM-based Cookie Manipulation
 
-{% embed url="https://portswigger.net/web-security/dom-based/cookie-manipulation/lab-dom-cookie-manipulation" %}
+{% embed URL="https://portswigger.net/web-security/dom-based/cookie-manipulation/lab-dom-cookie-manipulation" %}
 
 This lab shows a client-side manipulation (DOM) of cookies allowing to inject a value into the `lastViewedProduct` cookie. Changing this value can cause a content execution (XSS) on another page and call the `print()` function. Exploitation is done by directing the victim via the exploit server to the necessary pages.
 

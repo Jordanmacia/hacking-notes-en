@@ -25,7 +25,7 @@ layout:
 
 ### Client-side Prototype Pollution in Third-party Libraries
 
-{% embed url="https://portswigger.net/web-security/prototype-pollution/client-side/lab-prototype-pollution-client-side-prototype-pollution-in-third-party-libraries" %}
+{% embed URL="https://portswigger.net/web-security/prototype-pollution/client-side/lab-prototype-pollution-client-side-prototype-pollution-in-third-party-libraries" %}
 
 #### Lab Context
 

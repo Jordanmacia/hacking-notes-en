@@ -25,7 +25,7 @@ layout:
 
 ### Exploiting Cross-site Scripting to Steal Cookies
 
-{% embed url="https://portswigger.net/web-security/cross-site-scripting/exploiting/lab-stealing-cookies" %}
+{% embed URL="https://portswigger.net/web-security/cross-site-scripting/exploiting/lab-stealing-cookies" %}
 
 The lab has a XSS vulnerability stored in the blog comment function. A victim user consults the comments after publication. The educational objective is to understand how a client-side injection can lead to the exfiltion of session information and how to protect it.
 

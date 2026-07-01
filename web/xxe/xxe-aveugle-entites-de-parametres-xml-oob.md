@@ -25,7 +25,7 @@ layout:
 
 ### Blind XXE with Out-of-band Interaction via XML Parameter Entities
 
-{% embed url="https://portswigger.net/web-security/xxe/blind/lab-xxe-with-out-of-band-interaction-using-parameter-entities" %}
+{% embed URL="https://portswigger.net/web-security/XXE/blind/lab-XXE-with-out-of-band-interaction-using-parameter-entities" %}
 
 The  Check stock  feature of the lab analyzes XML entries. It **does not show** unexpected values and **locks** standard XML external entities on the server side.
 

@@ -25,7 +25,7 @@ layout:
 
 ### HTTP Request Smuggling, Basic TE.CL Vulnerability
 
-{% embed url="https://portswigger.net/web-security/request-smuggling/lab-basic-te-cl" %}
+{% embed URL="https://portswigger.net/web-security/request-smuggling/lab-basic-te-cl" %}
 
 In this scenario, the application uses a frontal server and an internal server. The **back-end server does not support chunked encoding**, while the **front-end server only accepts GET and POST** methods. This behavior difference allows us to exploit a vulnerability of type **TE.CL**, where the front server interprets the query according to the  Transfer-Encoding  header, while the internal server is based on  Content-Length.
 

@@ -25,7 +25,7 @@ layout:
 
 ### CSRF with Broken Referer Validation
 
-{% embed url="https://portswigger.net/web-security/csrf/bypassing-referer-based-defenses/lab-referer-validation-broken" %}
+{% embed URL="https://portswigger.net/web-security/CSRF/bypassing-referer-based-defenses/lab-referer-validation-broken" %}
 
 The site's email change feature tries to block cross-domain queries by checking the **Referer** header, but the detection logic is bypassable. The objective of the lab: to host on the server an HTML page that creates a CSRF to change the visitor's e-email address.
 

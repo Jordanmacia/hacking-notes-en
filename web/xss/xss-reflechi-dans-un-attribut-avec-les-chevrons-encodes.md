@@ -25,7 +25,7 @@ layout:
 
 ### Reflected XSS Into Attribute with Angle Brackets HTML-encoded
 
-{% embed url="https://portswigger.net/web-security/cross-site-scripting/contexts/lab-attribute-angle-brackets-html-encoded" %}
+{% embed URL="https://portswigger.net/web-security/cross-site-scripting/contexts/lab-attribute-angle-brackets-HTML-encoded" %}
 
 This lab contains a XSS vulnerability reflected in the blog's search feature: the content provided by the user is injected into the value of a `value` attribute of a `<input>`, and the `<` and `>` angle brackets are encoded in HTML (`&lt;`, `&gt;`). The goal is to inject a new attribute that triggers `alert()`.
 

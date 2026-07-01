@@ -25,7 +25,7 @@ layout:
 
 ### Broken Brute-force Protection, Multiple Credentials Per Request
 
-{% embed url="https://portswigger.net/web-security/authentication/password-based/lab-broken-brute-force-protection-multiple-credentials-per-request" %}
+{% embed URL="https://portswigger.net/web-security/authentication/password-based/lab-broken-brute-force-protection-multiple-credentials-per-request" %}
 
 This lab presents a logical flaw in the protection mechanism against brute force attacks. \
 The objective is to **find the password of the user carlos** and access its page **My account**.
@@ -34,11 +34,11 @@ The objective is to **find the password of the user carlos** and access its page
 * **List of candidate passwords**: provided by the lab
 * **Entry point**: login form
 
-{% embed url="https://portswigger.net/web-security/authentication/auth-lab-passwords" %}
+{% embed URL="https://portswigger.net/web-security/authentication/auth-lab-passwords" %}
 
 <figure><img src="../../.gitbook/assets/{23642F1A-A776-47A6-AC12-BC43655196BC}.png" alt=""><figcaption></figcaption></figure>
 
-**Observation du fonctionnement**
+**Behavior Observation**
 
 When analyzing the login form, the request sent to the server is in **JSON** format, with the following fields:
 

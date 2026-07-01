@@ -25,7 +25,7 @@ layout:
 
 ### Method-based Access Control Can Be Circumvented
 
-{% embed url="https://portswigger.net/web-security/access-control/lab-method-based-access-control-can-be-circumvented" %}
+{% embed URL="https://portswigger.net/web-security/access-control/lab-method-based-access-control-can-be-circumvented" %}
 
 In this lab, access controls are partly based on the HTTP method used. After connecting with _administrator:admin_ credentials, the administration panel can be freely observed.
 

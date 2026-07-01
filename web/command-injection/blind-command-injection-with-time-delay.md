@@ -25,7 +25,7 @@ layout:
 
 ### Blind OS Command Injection with Output Redirection
 
-{% embed url="https://portswigger.net/web-security/os-command-injection/lab-blind-time-delays" %}
+{% embed URL="https://portswigger.net/web-security/os-command-injection/lab-blind-time-delays" %}
 
 This lab presents a vulnerability to injection of system commands into feedback functionality. \
 The application executes a shell command built from the data provided by the user. The output of this command ** does not appear in the HTTP response**, which makes it a blind injection. \

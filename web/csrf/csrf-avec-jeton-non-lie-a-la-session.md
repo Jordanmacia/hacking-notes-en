@@ -25,7 +25,7 @@ layout:
 
 ### CSRF Where Token Is Not Tied to User Session
 
-{% embed url="https://portswigger.net/web-security/csrf/bypassing-token-validation/lab-token-not-tied-to-user-session" %}
+{% embed URL="https://portswigger.net/web-security/CSRF/bypassing-token-validation/lab-token-not-tied-to-user-session" %}
 
 #### Lab Objective
 

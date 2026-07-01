@@ -25,7 +25,7 @@ layout:
 
 ### Username Enumeration via Different Responses
 
-{% embed url="https://portswigger.net/web-security/authentication/password-based/lab-username-enumeration-via-different-responses" %}
+{% embed URL="https://portswigger.net/web-security/authentication/password-based/lab-username-enumeration-via-different-responses" %}
 
 The site is vulnerable to:
 
@@ -46,9 +46,9 @@ The aim is:
 * There are lists of **usernames** and **passwords** provided by the lab.
 * The connection request is intercepted to send to **Burp Intruder**.
 
-{% embed url="https://portswigger.net/web-security/authentication/auth-lab-usernames" %}
+{% embed URL="https://portswigger.net/web-security/authentication/auth-lab-usernames" %}
 
-{% embed url="https://portswigger.net/web-security/authentication/auth-lab-passwords" %}
+{% embed URL="https://portswigger.net/web-security/authentication/auth-lab-passwords" %}
 
 #### 1. User List
 

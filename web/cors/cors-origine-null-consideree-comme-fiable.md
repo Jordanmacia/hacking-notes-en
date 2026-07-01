@@ -25,7 +25,7 @@ layout:
 
 ### CORS Vulnerability with Trusted Null Origin
 
-{% embed url="https://portswigger.net/web-security/cors/lab-null-origin-whitelisted-attack" %}
+{% embed URL="https://portswigger.net/web-security/CORS/lab-null-origin-whitelisted-attack" %}
 
 Exploit a vulnerable CORS configuration that trusts the original `"null"`. The objective of the lab is to retrieve the API key from the administrator via a CORS query (with `credentials`) and upload the code to the exploit server. The lab is resolved when the administrator's API key is successfully submitted.
 

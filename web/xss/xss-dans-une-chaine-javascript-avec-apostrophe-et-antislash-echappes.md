@@ -25,7 +25,7 @@ layout:
 
 ### Reflected XSS Into a JavaScript String with Single Quote and Backslash Escaped
 
-{% embed url="https://portswigger.net/web-security/cross-site-scripting/contexts/lab-javascript-string-single-quote-backslash-escaped" %}
+{% embed URL="https://portswigger.net/web-security/cross-site-scripting/contexts/lab-JavaScript-string-single-quote-backslash-escaped" %}
 
 Reflected XSS in the search terms tracking feature. The value reflected is inserted into a JavaScript string; Simple apostrophes and backslashes have escaped, making escape difficult.
 

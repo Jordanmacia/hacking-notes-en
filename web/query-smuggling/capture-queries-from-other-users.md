@@ -25,7 +25,7 @@ layout:
 
 ### Exploiting HTTP Request Smuggling to Capture Other Users' Requests
 
-{% embed url="https://portswigger.net/web-security/request-smuggling/exploiting/lab-capture-other-users-requests" %}
+{% embed URL="https://portswigger.net/web-security/request-smuggling/exploiting/lab-capture-other-users-requests" %}
 
 The lab is setting up a front-end server and a back-end server. The front-end **does not support the chunked encoding**. \
 The objective is to **smuggler** a request to the back-end so that **the next user request** is **stored by the application**. \

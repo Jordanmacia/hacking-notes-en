@@ -1,6 +1,6 @@
 ---
 description: >-
-  Injection De Commandes Cas Simple notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Basic OS Command Injection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: terminal
 layout:
   width: default
@@ -21,11 +21,11 @@ layout:
   actions:
     visible: true
 ---
-# Injection De Commandes Cas Simple
+# Basic OS Command Injection
 
 ### OS Command Injection
 
-{% embed url="https://portswigger.net/web-security/os-command-injection/lab-simple" %}
+{% embed URL="https://portswigger.net/web-security/os-command-injection/lab-simple" %}
 
 This lab presents a vulnerability to injection of system commands into a product's stock verification tool. \
 The application executes a shell command that includes the product and store credentials provided by the user, then directly returns the raw output of this command in the response.

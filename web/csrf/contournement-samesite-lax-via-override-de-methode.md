@@ -25,7 +25,7 @@ layout:
 
 ### SameSite Lax Bypass via Method Override
 
-{% embed url="https://portswigger.net/web-security/csrf/bypassing-samesite-restrictions/lab-samesite-lax-bypass-via-method-override" %}
+{% embed URL="https://portswigger.net/web-security/CSRF/bypassing-samesite-restrictions/lab-samesite-lax-bypass-via-method-override" %}
 
 The lab's e-email address change feature is vulnerable to a CSRF attack. The site uses SameSite=Lax, but it is possible to bypass this protection by forcing the POST method query via a d-override parameter (`&_method=POST`) in the URL.
 
@@ -46,7 +46,7 @@ Hosting a charge (exploited) on the exploit server that performs a request for c
 
 <figure><img src="../../.gitbook/assets/{9E85C77F-0B42-4F43-BE0C-FC97D0E7FE73}.png" alt=""><figcaption></figcaption></figure>
 
-#### **Exploit Serveur D’exploit**
+#### **Exploit Server Payload**
 
 The following script redirects the victim to the change URL of the e-mail by including the override parameter to force a POST:
 

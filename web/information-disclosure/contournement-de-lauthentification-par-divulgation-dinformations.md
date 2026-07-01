@@ -25,7 +25,7 @@ layout:
 
 ### Authentication Bypass via Information Disclosure
 
-{% embed url="https://portswigger.net/web-security/information-disclosure/exploiting/lab-infoleak-authentication-bypass" %}
+{% embed URL="https://portswigger.net/web-security/information-disclosure/exploiting/lab-infoleak-authentication-bypass" %}
 
 The application administration interface includes an authentication bypass mechanism. This is based on a custom HTTP header used by the front-end, but unknown a priori. \
 To solve the lab, you need to identify the name of this header, use it to bypass authentication, access the administration interface and delete user **carlos**.

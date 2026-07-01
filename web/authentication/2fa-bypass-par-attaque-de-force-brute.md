@@ -25,7 +25,7 @@ layout:
 
 ### 2FA Bypass Using a Brute-force Attack
 
-{% embed url="https://portswigger.net/web-security/authentication/multi-factor/lab-2fa-bypass-using-a-brute-force-attack" %}
+{% embed URL="https://portswigger.net/web-security/authentication/multi-factor/lab-2fa-bypass-using-a-brute-force-attack" %}
 
 This lab has two factors that are vulnerable to brute force attack. \
 User IDs are already known, but the 2FA verification code is not accessible. \
@@ -87,7 +87,7 @@ To circumvent this protection, a **macro** is used to automatically regenerate a
 
 The macro is now ready and functional.
 
-**Attaque par force brute du code MFA**
+**MFA Code Brute-Force Attack**
 
 1. Intercept the `POST` query containing the `mfa-code` parameter.
 

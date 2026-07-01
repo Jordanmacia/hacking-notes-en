@@ -25,7 +25,7 @@ layout:
 
 ### SQL Injection UNION Attack, Determining the Number of Columns Returned by the Query
 
-{% embed url="https://portswigger.net/web-security/sql-injection/union-attacks/lab-determine-number-of-columns" %}
+{% embed URL="https://portswigger.net/web-security/SQL-injection/union-attacks/lab-determine-number-of-columns" %}
 
 * **Background:** `category` filter vulnerable to SQL injection; The application response includes SQL results, so a `UNION` allows to inject an additional visible line.
 * **Objective:** find the exact number of columns returned by the original query to build compatible `UNION SELECT`.

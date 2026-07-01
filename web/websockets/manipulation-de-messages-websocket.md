@@ -29,7 +29,7 @@ This online shop has a real-time **chat feature** implemented using **WebSockets
 Messages sent by the user are displayed instantly in the browser of a **support agent**. \
 The lab's goal is to **start a `alert()`** popup in the agent browser by manipulating a WebSocket message.
 
-Un champ de chat est disponible sur l’application.
+A chat field is available on the app.
 
 <figure><img src="../../.gitbook/assets/{4BB30044-5EE6-47A0-B6F3-F645051D0B20}.png" alt=""><figcaption></figcaption></figure>
 

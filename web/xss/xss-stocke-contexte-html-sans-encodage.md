@@ -25,7 +25,7 @@ layout:
 
 ### Stored XSS Into HTML Context with Nothing Encoded
 
-{% embed url="https://portswigger.net/web-security/cross-site-scripting/stored/lab-html-context-nothing-encoded" %}
+{% embed URL="https://portswigger.net/web-security/cross-site-scripting/stored/lab-HTML-context-nothing-encoded" %}
 
 This is a cross-site scripting vulnerability stored in a blog comment feature. The data entered in the comment form is inserted into the HTML without being encoded.
 

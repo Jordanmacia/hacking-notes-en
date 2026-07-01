@@ -25,7 +25,7 @@ layout:
 
 ### Multi-step Process with No Access Control on One Step
 
-{% embed url="https://portswigger.net/web-security/access-control/lab-multi-step-process-with-no-access-control-on-one-step" %}
+{% embed URL="https://portswigger.net/web-security/access-control/lab-multi-step-process-with-no-access-control-on-one-step" %}
 
 The lab offers an administration panel with a multi-step process to change the role of a user. This stream contains a flaw: one of the steps n-aplica no access control. \
 To train, it is possible to first examine the admin panel with the **administrator:admin** credentials. \

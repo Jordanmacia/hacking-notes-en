@@ -25,7 +25,7 @@ layout:
 
 ### Server-side Template Injection Using Documentation
 
-{% embed url="https://portswigger.net/web-security/server-side-template-injection/exploiting/lab-server-side-template-injection-using-documentation" %}
+{% embed URL="https://portswigger.net/web-security/server-side-template-injection/exploiting/lab-server-side-template-injection-using-documentation" %}
 
 This lab presents a vulnerability **SSTI**. The goal is to identify the template engine used, consult its documentation to understand how to execute arbitrary code, and then delete the  moral file. txt  in the Carlos directory. \
 The credentials provided are: **content-manager: C0nt3ntM4n4g3r**.
@@ -53,7 +53,7 @@ ${7*a}
 
 <figure><img src="../../.gitbook/assets/image (292).png" alt=""><figcaption></figcaption></figure>
 
-#### **Lecture De Fichiers**
+#### **File Reading**
 
 To read the  /etc/passwd  file, the methods accessible via the object are used:
 

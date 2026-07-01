@@ -25,7 +25,7 @@ layout:
 
 ### SQL Injection UNION Attack, Retrieving Multiple Values in a Single Column
 
-{% embed url="https://portswigger.net/web-security/sql-injection/union-attacks/lab-retrieve-multiple-values-in-single-column" %}
+{% embed URL="https://portswigger.net/web-security/SQL-injection/union-attacks/lab-retrieve-multiple-values-in-single-column" %}
 
 **Objective:** recover `username` and `password` concatenated in a single column and then authenticate in `administrator`.
 

@@ -25,7 +25,7 @@ layout:
 
 ### DOM XSS in InnerHTML Sink Using Source location.search
 
-{% embed url="https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-innerhtml-sink" %}
+{% embed URL="https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-innerhtml-sink" %}
 
 DOM XSS Vulnerability in the blog search feature. The code recovers the value of `location.search` and inserts directly into the DOM via `innerHTML`, allowing JavaScript to be injected and run when the value comes from the URL.
 

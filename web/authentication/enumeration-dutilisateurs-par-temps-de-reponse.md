@@ -25,7 +25,7 @@ layout:
 
 ### Username Enumeration via Response Timing
 
-{% embed url="https://portswigger.net/web-security/authentication/password-based/lab-username-enumeration-via-response-timing" %}
+{% embed URL="https://portswigger.net/web-security/authentication/password-based/lab-username-enumeration-via-response-timing" %}
 
 This lab is vulnerable to user name enumeration based on response time. To resolve it, you need to identify a valid user name, perform a raw force attack on your password, and then access your account page.
 
@@ -33,9 +33,9 @@ This lab is vulnerable to user name enumeration based on response time. To resol
 Your credentials: wiener:peter
 ```
 
-{% embed url="https://portswigger.net/web-security/authentication/auth-lab-usernames" %}
+{% embed URL="https://portswigger.net/web-security/authentication/auth-lab-usernames" %}
 
-{% embed url="https://portswigger.net/web-security/authentication/auth-lab-passwords" %}
+{% embed URL="https://portswigger.net/web-security/authentication/auth-lab-passwords" %}
 
 ### **Initial Analysis**
 

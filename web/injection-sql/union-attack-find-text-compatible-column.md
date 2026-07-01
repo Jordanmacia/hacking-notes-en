@@ -25,7 +25,7 @@ layout:
 
 ### SQL Injection UNION Attack, Finding a Column Containing Text
 
-{% embed url="https://portswigger.net/web-security/sql-injection/union-attacks/lab-find-column-containing-text" %}
+{% embed URL="https://portswigger.net/web-security/SQL-injection/union-attacks/lab-find-column-containing-text" %}
 
 **Objective:** insert a `UNION` line containing the  test value (`PjNkGQ`) to identify which column accepts strings, then extract text data.
 

@@ -25,7 +25,7 @@ layout:
 
 ### Basic Password Reset Poisoning
 
-{% embed url="https://portswigger.net/web-security/host-header/exploiting/password-reset-poisoning/lab-host-header-basic-password-reset-poisoning" %}
+{% embed URL="https://portswigger.net/web-security/host-header/exploiting/password-reset-poisoning/lab-host-header-basic-password-reset-poisoning" %}
 
 **Description of lab**
 
@@ -71,7 +71,7 @@ csrf=Tk00wDOWaQI4cw34e6fwZ4dXAlXQhXD7&username=wiener
 
 <figure><img src="../../.gitbook/assets/{610E551A-ADF4-44AA-9CAB-1E14A7BE1ADA}.png" alt=""><figcaption></figcaption></figure>
 
-**Test de manipulation du Host**
+**Host Header Manipulation Test**
 
 By replacing the `Host` header value with an arbitrary domain (e.g. `test.com`), the server always processes the request as valid and generates the reset link from this modified Host.
 
@@ -79,7 +79,7 @@ By replacing the `Host` header value with an arbitrary domain (e.g. `test.com`),
 Host: test.com
 ```
 
-vemos que la pagina me lo interpreta igual el contenido de la pagina del host normal
+The page interprets the content the same way as the normal host page.
 
 <figure><img src="../../.gitbook/assets/{18B042AA-CDE1-4AB4-809F-9DCAC6FF7DEF}.png" alt=""><figcaption></figcaption></figure>
 

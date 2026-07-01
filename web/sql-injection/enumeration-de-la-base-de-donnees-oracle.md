@@ -1,6 +1,6 @@
 ---
 description: >-
-  List of the Oracle Database notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Oracle Database Enumeration notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
 layout:
   width: default
@@ -21,11 +21,11 @@ layout:
   actions:
     visible: true
 ---
-# List of the Oracle Database
+# Oracle Database Enumeration
 
 ### SQL Injection Attack, Listing the Database Contents on Oracle
 
-{% embed url="https://portswigger.net/web-security/sql-injection/examining-the-database/lab-listing-database-contents-oracle" %}
+{% embed URL="https://portswigger.net/web-security/SQL-injection/examining-the-database/lab-listing-database-contents-oracle" %}
 
 * **Context / Vulnerability:** `category` filter vulnerable to SQL injection (results returned in response). Using `ORDER BY` / `UNION` allows to enumerate and extract data from Oracle system views.
 * **Objective:** Identify the user table, list its columns, extract `username` / `password` pairs and connect as `administrator`.

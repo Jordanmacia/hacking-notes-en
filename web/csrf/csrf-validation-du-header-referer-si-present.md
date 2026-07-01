@@ -25,7 +25,7 @@ layout:
 
 ### CSRF Where Referer Validation Depends on Header Being Present
 
-{% embed url="https://portswigger.net/web-security/csrf/bypassing-referer-based-defenses/lab-referer-validation-depends-on-header-being-present" %}
+{% embed URL="https://portswigger.net/web-security/CSRF/bypassing-referer-based-defenses/lab-referer-validation-depends-on-header-being-present" %}
 
 The email change functionality of this lab is vulnerable to a CSRF attack. The server tries to block cross-domain queries by checking the header **Referer**, but there is an unsafe fallback management that accepts the query if the Referer header is missing.
 

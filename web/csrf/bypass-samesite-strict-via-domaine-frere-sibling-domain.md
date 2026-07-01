@@ -25,7 +25,7 @@ layout:
 
 ### SameSite Strict Bypass via Sibling Domain
 
-{% embed url="https://portswigger.net/web-security/csrf/bypassing-samesite-restrictions/lab-samesite-strict-bypass-via-sibling-domain" %}
+{% embed URL="https://portswigger.net/web-security/CSRF/bypassing-samesite-restrictions/lab-samesite-strict-bypass-via-sibling-domain" %}
 
 Lab: Live chat functionality is vulnerable to cross-site WebSocket hijacking (CSWSH). The objective of the lab is to access the victim's account by extracting the chat history to the default Burp Collaborator server; the history contains clear credentials.
 

@@ -25,7 +25,7 @@ layout:
 
 ### Exploiting Cross-site Scripting to Capture Passwords
 
-{% embed url="https://portswigger.net/web-security/cross-site-scripting/exploiting/lab-capturing-passwords" %}
+{% embed URL="https://portswigger.net/web-security/cross-site-scripting/exploiting/lab-capturing-passwords" %}
 
 This lab contains a persistent XSS vulnerability in the blog comment feature. A simulated user (victim) consults all comments after publication. The educational objective is to exploit this flaw to exfil the user name and password of the victim and then connect with these credentials.
 

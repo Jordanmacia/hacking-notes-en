@@ -25,7 +25,7 @@ layout:
 
 ### Limit Overrun Race Conditions
 
-{% embed url="https://portswigger.net/web-security/race-conditions/lab-race-conditions-limit-overrun" %}
+{% embed URL="https://portswigger.net/web-security/race-conditions/lab-race-conditions-limit-overrun" %}
 
 The purchase stream contains a **race condition** that allows you to obtain a **unexpected price** at the time of payment.
 
@@ -45,7 +45,7 @@ Buy successfully the **Lightweight L33t Leather Jacket**.
 
 <figure><img src="../../.gitbook/assets/{E59C4756-54D8-443B-A799-75A464062A67}.png" alt=""><figcaption></figcaption></figure>
 
-### Observation Du Comportement
+###behavior observation
 
 1. Add the jacket to the basket.
 2. Apply the `PROMO20` coupon.
@@ -84,7 +84,7 @@ The result is that most requests are **validated**, and the total becomes **\~37
 
 The lab recommends using **Trigger race conditions** (Burp Suite Professional) via a **Custom action**.
 
-{% embed url="https://github.com/PortSwigger/bambdas/blob/main/CustomAction/ProbeForRaceCondition.bambda" %}
+{% embed URL="https://github.com/PortSwigger/bambdas/blob/main/CustomAction/ProbeForRaceCondition.bambda" %}
 
 #### 1) Add Script (Bambda Library)
 

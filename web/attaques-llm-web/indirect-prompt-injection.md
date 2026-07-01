@@ -25,7 +25,7 @@ layout:
 
 ### Indirect Prompt Injection
 
-{% embed url="https://portswigger.net/web-security/llm-attacks/lab-indirect-prompt-injection" %}
+{% embed URL="https://portswigger.net/web-security/llm-attacks/lab-indirect-prompt-injection" %}
 
 #### 1) Lab Context
 

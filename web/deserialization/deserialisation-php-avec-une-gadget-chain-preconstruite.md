@@ -1,6 +1,6 @@
 ---
 description: >-
-  Deserialization Php with a Pre-built Gadget Chain notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  PHP Deserialization with a Prebuilt Gadget Chain notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: box-open
 layout:
   width: default
@@ -21,11 +21,11 @@ layout:
   actions:
     visible: true
 ---
-# Deserialization Php with a Pre-built Gadget Chain
+# PHP Deserialization with a Prebuilt Gadget Chain
 
 ### Exploiting PHP Deserialization with a Pre-built Gadget Chain
 
-{% embed url="https://portswigger.net/web-security/deserialization/exploiting/lab-deserialization-exploiting-php-deserialization-with-a-pre-built-gadget-chain" %}
+{% embed URL="https://portswigger.net/web-security/deserialization/exploiting/lab-deserialization-exploiting-php-deserialization-with-a-pre-built-gadget-chain" %}
 
 This lab uses a session mechanism based on PHP serialization using a signed **cookie**. \
 The application is based on a current PHP **framework**, without access to the source code. \
@@ -91,7 +91,7 @@ From `phpinfo()`:
 
 List of gadgets available with `phpggc`:
 
-{% embed url="https://github.com/ambionics/phpggc" %}
+{% embed URL="https://github.com/ambionics/phpggc" %}
 
 ```bash
 ./phpggc -l

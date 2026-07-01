@@ -25,7 +25,7 @@ layout:
 
 ### Password Brute-force via Password Change
 
-{% embed url="https://portswigger.net/web-security/authentication/other-mechanisms/lab-password-brute-force-via-password-change" %}
+{% embed URL="https://portswigger.net/web-security/authentication/other-mechanisms/lab-password-brute-force-via-password-change" %}
 
 This lab presents a vulnerability in the functionality of **password change**, allowing an attack by **brute force**. \
 The goal is to identify the password of **Carlos**, then to access its page **
@@ -39,7 +39,7 @@ The goal is to identify the password of **Carlos**, then to access its page **
 
 * `carlos`
 
-{% embed url="https://portswigger.net/web-security/authentication/auth-lab-passwords" %}
+{% embed URL="https://portswigger.net/web-security/authentication/auth-lab-passwords" %}
 
 A section allows you to change the password after authentication. \
 When an incorrect **current password** is provided, the application returns a specific error message.

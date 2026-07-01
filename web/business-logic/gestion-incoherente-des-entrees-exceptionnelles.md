@@ -25,7 +25,7 @@ layout:
 
 ### Inconsistent Handling of Exceptional Input
 
-{% embed url="https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-inconsistent-handling-of-exceptional-input" %}
+{% embed URL="https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-inconsistent-handling-of-exceptional-input" %}
 
 **Description of lab**
 

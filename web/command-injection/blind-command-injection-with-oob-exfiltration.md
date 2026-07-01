@@ -25,7 +25,7 @@ layout:
 
 ### Blind OS Command Injection with Out-of-band Interaction
 
-{% embed url="https://portswigger.net/web-security/os-command-injection/lab-blind-out-of-band" %}
+{% embed URL="https://portswigger.net/web-security/os-command-injection/lab-blind-out-of-band" %}
 
 This lab presents a vulnerability to injection of blind system commands into feedback functionality. \
 The application executes a shell command built from the data provided by the user. This execution is **asynchronous** and does not influence the response returned by the application**. \

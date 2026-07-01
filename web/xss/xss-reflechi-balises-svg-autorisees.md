@@ -25,7 +25,7 @@ layout:
 
 ### Reflected XSS with Some SVG Markup Allowed
 
-{% embed url="https://portswigger.net/web-security/cross-site-scripting/contexts/lab-some-svg-markup-allowed" %}
+{% embed URL="https://portswigger.net/web-security/cross-site-scripting/contexts/lab-some-svg-markup-allowed" %}
 
 XSS Vulnerability Think simple. The application blocks common HTML tags but lets pass some SVG tags and certain attributes/events. Objective: to trigger `alert()` via a SVG tag.
 
@@ -34,7 +34,7 @@ XSS Vulnerability Think simple. The application blocks common HTML tags but lets
 * Conventional HTML tags are blocked.
 * A rough force/census of authorized tags is performed.
 
-{% embed url="https://portswigger.net/web-security/cross-site-scripting/cheat-sheet" %}
+{% embed URL="https://portswigger.net/web-security/cross-site-scripting/cheat-sheet" %}
 
 <figure><img src="../../.gitbook/assets/{7DF6EEFF-F047-4412-84A4-168EB1FA742D}.png" alt=""><figcaption></figcaption></figure>
 

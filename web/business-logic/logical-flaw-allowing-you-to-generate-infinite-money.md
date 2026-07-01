@@ -25,7 +25,7 @@ layout:
 
 ### Infinite Money Logic Flaw
 
-{% embed url="https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-infinite-money" %}
+{% embed URL="https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-infinite-money" %}
 
 **Description of lab**
 

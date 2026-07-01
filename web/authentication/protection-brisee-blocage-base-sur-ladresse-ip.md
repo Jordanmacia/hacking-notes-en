@@ -31,7 +31,7 @@ The goal is to **strengthen the victim's password** and then log in to his accou
 * **Provided credentials:** wiener / peter
 * **User name of victim:** carlos
 
-{% embed url="https://portswigger.net/web-security/authentication/auth-lab-passwords" %}
+{% embed URL="https://portswigger.net/web-security/authentication/auth-lab-passwords" %}
 
 #### Observation of the Blocking Mechanism
 

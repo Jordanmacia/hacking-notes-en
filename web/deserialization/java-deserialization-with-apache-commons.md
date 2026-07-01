@@ -25,7 +25,7 @@ layout:
 
 ### Exploiting Java Deserialization with Apache Commons
 
-{% embed url="https://portswigger.net/web-security/deserialization/exploiting/lab-deserialization-exploiting-java-deserialization-with-apache-commons" %}
+{% embed URL="https://portswigger.net/web-security/deserialization/exploiting/lab-deserialization-exploiting-java-deserialization-with-apache-commons" %}
 
 This lab uses a session mechanism based on Java** serialization and loads the **Apache Commons Collections** library. \
 Even without access to the source code, vulnerability can be exploited by using ** pre-built gadgets**.
@@ -55,7 +55,7 @@ The `rO0AB` prefix confirms that it is a serialized Java object.
 
 #### Tool Used: Yesserial
 
-{% embed url="https://github.com/frohoff/ysoserial" %}
+{% embed URL="https://github.com/frohoff/ysoserial" %}
 
 To generate a malicious deserialization payload, we use the third-party tool **ysserial**.
 
@@ -70,7 +70,7 @@ update-alternatives --set java /usr/lib/jvm/java-11-openjdk-amd64/bin/java
 
 #### Generating Malicious Payload
 
-On commence par tester une chaîne de gadgets Apache Commons :
+Start by testing an Apache Commons gadget chain:
 
 ```bash
 /usr/lib/jvm/java-11-openjdk-amd64/bin/java \

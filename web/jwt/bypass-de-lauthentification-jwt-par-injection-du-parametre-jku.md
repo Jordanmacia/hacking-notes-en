@@ -25,7 +25,7 @@ layout:
 
 ### JWT Authentication Bypass via JKU Header Injection
 
-{% embed url="https://portswigger.net/web-security/jwt/lab-jwt-authentication-bypass-via-jku-header-injection" %}
+{% embed URL="https://portswigger.net/web-security/JWT/lab-JWT-authentication-bypass-via-jku-header-injection" %}
 
 **Lab Background**
 
@@ -77,7 +77,7 @@ The public key is converted to JWK format to be served by the Exploit Server.
 
 <figure><img src="../../.gitbook/assets/image (136).png" alt=""><figcaption></figcaption></figure>
 
-Contenu du JWK public :
+Public JWK content:
 
 ```json
 {

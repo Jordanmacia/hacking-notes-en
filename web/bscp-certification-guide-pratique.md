@@ -31,7 +31,7 @@ It assesses the ability to identify and exploit real vulnerabilities using **Bur
 This certification is recognized in the field of **cybersecurity** as proof of technical expertise in offensive security.
 {% endhint %}
 
-<table data-full-width="false"><thead><tr><th data-type="content-ref"></th><th data-type="checkbox">Stage 1: Get Access to Any User</th><th data-type="checkbox">Stage 2: Privilege Escalation</th><th data-type="checkbox">Stage 3: File System Access Goal</th></tr></thead><tbody><tr><td><a href="injection-sql/">injection-sql</a></td><td>false</td><td>true</td><td>true</td></tr><tr><td><a href="xss/">xss</a></td><td>true</td><td>true</td><td>false</td></tr><tr><td><a href="csrf/">csrf</a></td><td>true</td><td>true</td><td>false</td></tr><tr><td><a href="clickjacking/">clickjacking</a></td><td>true</td><td>true</td><td>false</td></tr><tr><td><a href="dom/">dom</a></td><td>true</td><td>true</td><td>false</td></tr><tr><td><a href="cors/">cors</a></td><td>true</td><td>true</td><td>false</td></tr><tr><td><a href="xxe/">xxe</a></td><td>false</td><td>false</td><td>true</td></tr><tr><td><a href="ssrf/">ssrf</a></td><td>false</td><td>false</td><td>true</td></tr><tr><td><a href="query-smuggling/">query-smuggling</a></td><td>true</td><td>true</td><td>false</td></tr><tr><td><a href="command-injection/">command-injection</a></td><td>false</td><td>false</td><td>true</td></tr><tr><td><a href="ssti/">ssti</a></td><td>false</td><td>false</td><td>true</td></tr><tr><td><a href="directory-traversal/">directory-traversal</a></td><td>false</td><td>false</td><td>true</td></tr><tr><td><a href="access-control/">access-control</a></td><td>true</td><td>true</td><td>false</td></tr><tr><td><a href="authentication/">authentication</a></td><td>true</td><td>true</td><td>false</td></tr><tr><td><a href="websockets/">websockets</a></td><td>false</td><td>false</td><td>false</td></tr><tr><td><a href="cache-poisoning/">cache-poisoning</a></td><td>true</td><td>true</td><td>false</td></tr><tr><td><a href="deserialization/">deserialization</a></td><td>false</td><td>false</td><td>true</td></tr><tr><td><a href="information-disclosure/">information-disclosure</a></td><td>false</td><td>false</td><td>false</td></tr><tr><td><a href="business-logic/">business-logic</a></td><td>false</td><td>false</td><td>false</td></tr><tr><td><a href="host-header/">host-header</a></td><td>true</td><td>true</td><td>false</td></tr><tr><td><a href="oauth-authentication/">oauth-authentication</a></td><td>true</td><td>true</td><td>false</td></tr><tr><td><a href="uploading-files/">uploading-files</a></td><td>false</td><td>false</td><td>true</td></tr><tr><td><a href="jwt/">jwt</a></td><td>true</td><td>true</td><td>false</td></tr><tr><td><a href="essential-skills/">essential-skills</a></td><td>false</td><td>false</td><td>false</td></tr><tr><td><a href="pollution-de-prototype/">pollution-de-prototype</a></td><td>false</td><td>false</td><td>false</td></tr><tr><td><a href="graphql/">graphql</a></td><td>false</td><td>false</td><td>false</td></tr><tr><td><a href="race-conditions/">race-conditions</a></td><td>false</td><td>false</td><td>false</td></tr><tr><td><a href="injection-nosql/">injection-nosql</a></td><td>false</td><td>false</td><td>false</td></tr><tr><td><a href="tests-dapi/">tests-dapi</a></td><td>false</td><td>false</td><td>false</td></tr><tr><td><a href="attaques-llm-web/">attaques-llm-web</a></td><td>false</td><td>false</td><td>false</td></tr><tr><td><a href="cache-disillusionment/">cache-disillusionment</a></td><td>false</td><td>false</td><td>false</td></tr></tbody></table>
+<table data-full-width="false"><thead><tr><th data-type="content-ref"></th><th data-type="checkbox">Stage 1: Get Access to Any User</th><th data-type="checkbox">Stage 2: Privilege Escalation</th><th data-type="checkbox">Stage 3: File System Access Goal</th></tr></thead><tbody><tr><td><a href="injection-SQL/">injection-SQL</a></td><td>false</td><td>true</td><td>true</td></tr><tr><td><a href="XSS/">XSS</a></td><td>true</td><td>true</td><td>false</td></tr><tr><td><a href="CSRF/">CSRF</a></td><td>true</td><td>true</td><td>false</td></tr><tr><td><a href="clickjacking/">clickjacking</a></td><td>true</td><td>true</td><td>false</td></tr><tr><td><a href="dom/">dom</a></td><td>true</td><td>true</td><td>false</td></tr><tr><td><a href="CORS/">CORS</a></td><td>true</td><td>true</td><td>false</td></tr><tr><td><a href="XXE/">XXE</a></td><td>false</td><td>false</td><td>true</td></tr><tr><td><a href="SSRF/">SSRF</a></td><td>false</td><td>false</td><td>true</td></tr><tr><td><a href="query-smuggling/">query-smuggling</a></td><td>true</td><td>true</td><td>false</td></tr><tr><td><a href="command-injection/">command-injection</a></td><td>false</td><td>false</td><td>true</td></tr><tr><td><a href="SSTI/">SSTI</a></td><td>false</td><td>false</td><td>true</td></tr><tr><td><a href="directory-traversal/">directory-traversal</a></td><td>false</td><td>false</td><td>true</td></tr><tr><td><a href="access-control/">access-control</a></td><td>true</td><td>true</td><td>false</td></tr><tr><td><a href="authentication/">authentication</a></td><td>true</td><td>true</td><td>false</td></tr><tr><td><a href="websockets/">websockets</a></td><td>false</td><td>false</td><td>false</td></tr><tr><td><a href="cache-poisoning/">cache-poisoning</a></td><td>true</td><td>true</td><td>false</td></tr><tr><td><a href="deserialization/">deserialization</a></td><td>false</td><td>false</td><td>true</td></tr><tr><td><a href="information-disclosure/">information-disclosure</a></td><td>false</td><td>false</td><td>false</td></tr><tr><td><a href="business-logic/">business-logic</a></td><td>false</td><td>false</td><td>false</td></tr><tr><td><a href="host-header/">host-header</a></td><td>true</td><td>true</td><td>false</td></tr><tr><td><a href="OAuth-authentication/">OAuth-authentication</a></td><td>true</td><td>true</td><td>false</td></tr><tr><td><a href="uploading-files/">uploading-files</a></td><td>false</td><td>false</td><td>true</td></tr><tr><td><a href="JWT/">JWT</a></td><td>true</td><td>true</td><td>false</td></tr><tr><td><a href="essential-skills/">essential-skills</a></td><td>false</td><td>false</td><td>false</td></tr><tr><td><a href="pollution-de-prototype/">pollution-de-prototype</a></td><td>false</td><td>false</td><td>false</td></tr><tr><td><a href="GraphQL/">GraphQL</a></td><td>false</td><td>false</td><td>false</td></tr><tr><td><a href="race-conditions/">race-conditions</a></td><td>false</td><td>false</td><td>false</td></tr><tr><td><a href="injection-NoSQL/">injection-NoSQL</a></td><td>false</td><td>false</td><td>false</td></tr><tr><td><a href="tests-dapi/">tests-dapi</a></td><td>false</td><td>false</td><td>false</td></tr><tr><td><a href="attaques-llm-web/">attaques-llm-web</a></td><td>false</td><td>false</td><td>false</td></tr><tr><td><a href="cache-disillusionment/">cache-disillusionment</a></td><td>false</td><td>false</td><td>false</td></tr></tbody></table>
 
 #### Burp Suite — Scan (rappels)
 
@@ -48,27 +48,27 @@ This certification is recognized in the field of **cybersecurity** as proof of t
 
 * **Cheatsheets XSS**
 
-{% embed url="https://portswigger.net/web-security/cross-site-scripting/cheat-sheet" %}
+{% embed URL="https://portswigger.net/web-security/cross-site-scripting/cheat-sheet" %}
 
 * **usernames**
 
-{% embed url="https://portswigger.net/web-security/authentication/auth-lab-usernames" %}
+{% embed URL="https://portswigger.net/web-security/authentication/auth-lab-usernames" %}
 
 * **passwords**
 
-{% embed url="https://portswigger.net/web-security/authentication/auth-lab-passwords" %}
+{% embed URL="https://portswigger.net/web-security/authentication/auth-lab-passwords" %}
 
 * **wordlists**
 
-{% embed url="https://github.com/botesjuan/Burp-Suite-Certified-Practitioner-Exam-Study/tree/main/wordlists" %}
+{% embed URL="https://github.com/botesjuan/Burp-Suite-Certified-Practitioner-Exam-Study/tree/main/wordlists" %}
 
 * **payloads**
 
-{% embed url="https://github.com/botesjuan/Burp-Suite-Certified-Practitioner-Exam-Study/blob/main/payloads/README.md" %}
+{% embed URL="https://github.com/botesjuan/Burp-Suite-Certified-Practitioner-Exam-Study/blob/main/payloads/README.md" %}
 
 * **sqli**
 
-{% embed url="https://portswigger.net/web-security/sql-injection/cheat-sheet" %}
+{% embed URL="https://portswigger.net/web-security/SQL-injection/cheat-sheet" %}
 
 * **sqlmap**
 
@@ -85,7 +85,7 @@ This certification is recognized in the field of **cybersecurity** as proof of t
   --cookie="session=&#x3C;SESSION_COOKIE_VALUE>; _lab=&#x3C;LAB_COOKIE_VALUE>"
 </code></pre>
 
-* -dbms=db\_type --force-dbms
+* -DBMS=db\_type --force-DBMS
 
 </details>
 
@@ -115,7 +115,7 @@ sqlmap -u "https://0a1400b40315d2b281a58fd100800004.web-security-academy.net/fil
 
 * **methodology**
 
-{% embed url="https://github.com/TheGetch/Burp-Suite-Certified-Practitioner-Prep/blob/main/Methodology.md" %}
+{% embed URL="https://github.com/TheGetch/Burp-Suite-Certified-Practitioner-Prep/blob/main/Methodology.md" %}
 
 * **java deserialization (java 8) **
 

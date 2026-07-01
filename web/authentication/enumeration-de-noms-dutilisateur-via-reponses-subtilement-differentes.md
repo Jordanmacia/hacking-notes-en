@@ -25,7 +25,7 @@ layout:
 
 ### Username Enumeration via Subtly Different Respons
 
-{% embed url="https://portswigger.net/web-security/authentication/password-based/lab-username-enumeration-via-subtly-different-responses" %}
+{% embed URL="https://portswigger.net/web-security/authentication/password-based/lab-username-enumeration-via-subtly-different-responses" %}
 
 The site is slightly vulnerable to the enumeration of user names as well as to the gross password force. \
 An account uses a username and password present in the provided wordlists. \
@@ -37,9 +37,9 @@ Purpose: Find a valid user name, brute-force password, and then access the **My 
 * Password Wordlist ( Authentication lab passwords ).
 * Standard login form.
 
-{% embed url="https://portswigger.net/web-security/authentication/auth-lab-usernames" %}
+{% embed URL="https://portswigger.net/web-security/authentication/auth-lab-usernames" %}
 
-{% embed url="https://portswigger.net/web-security/authentication/auth-lab-passwords" %}
+{% embed URL="https://portswigger.net/web-security/authentication/auth-lab-passwords" %}
 
 #### Step 1 – User Name List
 

@@ -25,7 +25,7 @@ layout:
 
 ### Prototype Pollution En El Lado Cliente Usando APIs Del Navegador
 
-{% embed url="https://portswigger.net/web-security/prototype-pollution/client-side/browser-apis/lab-prototype-pollution-client-side-prototype-pollution-via-browser-apis" %}
+{% embed URL="https://portswigger.net/web-security/prototype-pollution/client-side/browser-apis/lab-prototype-pollution-client-side-prototype-pollution-via-browser-apis" %}
 
 #### Lab Context
 
@@ -63,7 +63,7 @@ This confirms that one manages to inject a property into the global prototype.
 
 ### 2) Understanding Impact: Changing the Behavior of Objects
 
-Exemple de modification du prototype via un objet :
+Example prototype modification via an object:
 
 ```javascript
 const jordan = {

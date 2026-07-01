@@ -25,7 +25,7 @@ layout:
 
 ### Exploiting HTTP Request Smuggling to Reveal Front-end Request Rewriting
 
-{% embed url="https://portswigger.net/web-security/request-smuggling/exploiting/lab-reveal-front-end-request-rewriting" %}
+{% embed URL="https://portswigger.net/web-security/request-smuggling/exploiting/lab-reveal-front-end-request-rewriting" %}
 
 The site is based on a front-end server and a back-end server. The front-end** does not accept chunked encoding**. \
 Access to the admin board  /admin  is reserved for users from **127.0.0.1**. \

@@ -25,7 +25,7 @@ layout:
 
 ### Reflected XSS in Canonical Link Tag
 
-{% embed url="https://portswigger.net/web-security/cross-site-scripting/contexts/lab-canonical-link-tag" %}
+{% embed URL="https://portswigger.net/web-security/cross-site-scripting/contexts/lab-canonical-link-tag" %}
 
 `canonical` tag that reflects in its `href` the value provided in the URL (the `<` and `>` angle brackets are escaped). \
 Purpose: Inject an executable **attribute** that calls `alert()` on the home page.

@@ -25,7 +25,7 @@ layout:
 
 ### Scanning Non-standard Data Structures
 
-{% embed url="https://portswigger.net/web-security/essential-skills/using-burp-scanner-during-manual-testing/lab-scanning-non-standard-data-structures" %}
+{% embed URL="https://portswigger.net/web-security/essential-skills/using-burp-scanner-during-manual-testing/lab-scanning-non-standard-data-structures" %}
 
 **Lab Background**
 

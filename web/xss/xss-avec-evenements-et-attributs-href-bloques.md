@@ -23,9 +23,9 @@ layout:
 ---
 # XSS with Blocked Events and href Attributes
 
-### Reflected XSS with Event Handlers and Href Attributes Blocked
+### Reflected XSS with Event Handlers and href Attributes Blocked
 
-{% embed url="https://portswigger.net/web-security/cross-site-scripting/contexts/lab-event-handlers-and-href-attributes-blocked" %}
+{% embed URL="https://portswigger.net/web-security/cross-site-scripting/contexts/lab-event-handlers-and-href-attributes-blocked" %}
 
 Lab d The operation must inject a clickable element with the words **"Click"** (or equivalent) and trigger `alert()` at the click.
 

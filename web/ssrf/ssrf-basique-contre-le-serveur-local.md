@@ -25,7 +25,7 @@ layout:
 
 ### Basic SSRF Against the Local Server
 
-{% embed url="https://portswigger.net/web-security/ssrf/lab-basic-ssrf-against-localhost" %}
+{% embed URL="https://portswigger.net/web-security/SSRF/lab-basic-SSRF-against-localhost" %}
 
 This lab offers a stock verification feature that questions an internal service. \
 The objective is to modify the URL used by this check to access the administration interface available on `HTTP://localhost/admin` and then delete the user **carlos**.

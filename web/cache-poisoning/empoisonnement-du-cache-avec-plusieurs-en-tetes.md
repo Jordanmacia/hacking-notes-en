@@ -1,6 +1,6 @@
 ---
 description: >-
-  Poisoning of the Cache with Several Heads notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Cache Poisoning with Multiple Headers notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: face-woozy
 layout:
   width: default
@@ -21,11 +21,11 @@ layout:
   actions:
     visible: true
 ---
-# Poisoning of the Cache with Several Heads
+# Cache Poisoning with Multiple Headers
 
 ### Web Cache Poisoning with Multiple Headers
 
-{% embed url="https://portswigger.net/web-security/web-cache-poisoning/exploiting-design-flaws/lab-web-cache-poisoning-with-multiple-headers" %}
+{% embed URL="https://portswigger.net/web-security/web-cache-poisoning/exploiting-design-flaws/lab-web-cache-poisoning-with-multiple-headers" %}
 
 This lab presents a vulnerability to poisoning the exploitable web cache only by combining several HTTP headers. \
 A user visits the home page about once a minute. \
@@ -90,7 +90,7 @@ X-Forwarded-Scheme: http
 X-Forwarded-Host: exploit-0a3a002204e750ae80a9206c011700a8.exploit-server.net/exploit
 ```
 
-Sur l’Exploit Server :
+On the exploit server:
 
 * Create a file accessible to URL:
 

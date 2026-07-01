@@ -25,7 +25,7 @@ layout:
 
 ### Authentication Bypass via OAuth Implicit Flow
 
-{% embed url="https://portswigger.net/web-security/oauth/lab-oauth-authentication-bypass-via-oauth-implicit-flow" %}
+{% embed URL="https://portswigger.net/web-security/OAuth/lab-OAuth-authentication-bypass-via-OAuth-implicit-flow" %}
 
 #### Lab Context
 

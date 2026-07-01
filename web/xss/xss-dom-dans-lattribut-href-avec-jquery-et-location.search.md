@@ -23,9 +23,9 @@ layout:
 ---
 # DOM XSS in an href Attribute with jQuery and location.search
 
-### DOM XSS in JQuery Anchor Href Attribute Sink Using location.search Source
+### DOM XSS in JQuery Anchor href Attribute Sink Using location.search Source
 
-{% embed url="https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-jquery-href-attribute-sink" %}
+{% embed URL="https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-jquery-href-attribute-sink" %}
 
 Vulnerability DOM XSS on the feedback page. The site uses the `$` function of jQuery to select a `<a>` element (the back link) and replaces its `href` attribute with a value extracted from `location.search`. This value can be controlled via URL.
 

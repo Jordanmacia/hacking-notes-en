@@ -25,7 +25,7 @@ layout:
 
 ### Exfiltrating Sensitive Data via Server-side Prototype Pollution
 
-{% embed url="https://portswigger.net/web-security/prototype-pollution/server-side/lab-exfiltrating-sensitive-data-via-server-side-prototype-pollution" %}
+{% embed URL="https://portswigger.net/web-security/prototype-pollution/server-side/lab-exfiltrating-sensitive-data-via-server-side-prototype-pollution" %}
 
 **Description of lab**
 
@@ -105,11 +105,11 @@ In the administration panel, a **Run maintenance** option is available. She send
 
 This feature uses `child_process.execSync()` server side. This function includes `shell` and `input` parameters, which is a gadget that can be exploited via prototype pollution.
 
-{% embed url="https://nodejs.org/api/child_process.html#child_processexecsynccommand-options" %}
+{% embed URL="https://nodejs.org/api/child_process.HTML#child_processexecsynccommand-options" %}
 
 <figure><img src="../../.gitbook/assets/{C6B9AA25-EC1C-4351-A275-EFBED764B05C}.png" alt="" width="563"><figcaption></figcaption></figure>
 
-**Injection de commandes via `execSync`**
+**Injection of commands via `execSync`**
 
 In `__proto__` pollutant, it is possible to control the options passed to `execSync`:
 

@@ -25,7 +25,7 @@ layout:
 
 ### Exploiting Origin Server Normalization for Web Cache Deception
 
-{% embed url="https://portswigger.net/web-security/web-cache-deception/lab-wcd-exploiting-origin-server-normalization" %}
+{% embed URL="https://portswigger.net/web-security/web-cache-deception/lab-wcd-exploiting-origin-server-normalization" %}
 
 #### Objective of the Lab
 

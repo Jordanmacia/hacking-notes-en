@@ -1,6 +1,6 @@
 ---
 description: >-
-  Injection of Blind Bone Controls with Output Redirection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Blind OS Command Injection with Output Redirection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: terminal
 layout:
   width: default
@@ -21,13 +21,13 @@ layout:
   actions:
     visible: true
 ---
-# Injection of Blind Bone Controls with Output Redirection
+# Blind OS Command Injection with Output Redirection
 
 ### Blind OS Command Injection with Output Redirection
 
-{% embed url="https://portswigger.net/web-security/os-command-injection/lab-blind-output-redirection" %}
+{% embed URL="https://portswigger.net/web-security/os-command-injection/lab-blind-output-redirection" %}
 
-#### Description Du Lab
+#### Lab Description
 
 * The application presents a vulnerability to injection of system commands **blind** in feedback functionality.
 * User input data is injected into a server-side shell command.

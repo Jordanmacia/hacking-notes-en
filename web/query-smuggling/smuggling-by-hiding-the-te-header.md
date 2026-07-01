@@ -1,6 +1,6 @@
 ---
 description: >-
-  Smuggling by Hiding the Te Header notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  HTTP Request Smuggling by Hiding the TE Header notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
 layout:
   width: default
@@ -21,11 +21,11 @@ layout:
   actions:
     visible: true
 ---
-# Smuggling by Hiding the Te Header
+# HTTP Request Smuggling by Hiding the TE Header
 
 ### HTTP Request Smuggling, Obfuscating the TE Header
 
-{% embed url="https://portswigger.net/web-security/request-smuggling/lab-obfuscating-te-header" %}
+{% embed URL="https://portswigger.net/web-security/request-smuggling/lab-obfuscating-te-header" %}
 
 This lab features a frontal server and an internal server. Both do not treat duplicated HTTP headers in the same way. The front server rejects any request whose method is not **GET** or **POST**.
 

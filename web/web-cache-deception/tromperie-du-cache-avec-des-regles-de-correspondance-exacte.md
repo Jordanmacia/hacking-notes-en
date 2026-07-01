@@ -1,6 +1,6 @@
 ---
 description: >-
-  Deceitful Cache with Exact Match Rules notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Web Cache Deception with Exact-Match Rules notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: shield-halved
 layout:
   width: default
@@ -21,11 +21,11 @@ layout:
   actions:
     visible: true
 ---
-# Deceitful Cache with Exact Match Rules
+# Web Cache Deception with Exact-Match Rules
 
 ### Exploiting Exact-match Cache Rules for Web Cache Deception
 
-{% embed url="https://portswigger.net/web-security/web-cache-deception/lab-wcd-exploiting-exact-match-cache-rules" %}
+{% embed URL="https://portswigger.net/web-security/web-cache-deception/lab-wcd-exploiting-exact-match-cache-rules" %}
 
 #### Objective of the Lab
 
@@ -46,7 +46,7 @@ email=test%40test.com&csrf=Bfo2p16Es7RG8W0XBZxAJSuyJKOHbK0a
 
 #### Delimiter Tests
 
-{% embed url="https://portswigger.net/web-security/web-cache-deception/wcd-lab-delimiter-list" %}
+{% embed URL="https://portswigger.net/web-security/web-cache-deception/wcd-lab-delimiter-list" %}
 
 <figure><img src="../../.gitbook/assets/image (73).png" alt=""><figcaption></figcaption></figure>
 
@@ -76,7 +76,7 @@ Applications used:
 
 ```bash
 GET /my-account;/../robots.txt
-# Version encodée
+# Encoded version
 GET /my-account;%2f%2e%2e%2frobots.txt
 ```
 

@@ -1,6 +1,6 @@
 ---
 description: >-
-  Client Side Pollution Prototype via Browser Apis notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Client-Side Prototype Pollution via Browser APIs notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code-branch
 layout:
   width: default
@@ -21,11 +21,11 @@ layout:
   actions:
     visible: true
 ---
-# Client Side Pollution Prototype via Browser Apis
+# Client-Side Prototype Pollution via Browser APIs
 
 ### Prototype Pollution En El Lado Cliente Usando APIs Del Navegador
 
-{% embed url="https://portswigger.net/web-security/prototype-pollution/client-side/browser-apis/lab-prototype-pollution-client-side-prototype-pollution-via-browser-apis" %}
+{% embed URL="https://portswigger.net/web-security/prototype-pollution/client-side/browser-apis/lab-prototype-pollution-client-side-prototype-pollution-via-browser-apis" %}
 
 #### Lab Context
 
@@ -63,7 +63,7 @@ This confirms that one manages to inject a property into the global prototype.
 
 ### 2) Understanding Impact: Changing the Behavior of Objects
 
-Exemple de modification du prototype via un objet :
+Example prototype modification via an object:
 
 ```javascript
 const jordan = {

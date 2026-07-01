@@ -25,9 +25,9 @@ layout:
 
 ### File Path Traversal, Traversal Sequences Stripped Non-recursively
 
-{% embed url="https://portswigger.net/web-security/file-path-traversal/lab-sequences-stripped-non-recursively" %}
+{% embed URL="https://portswigger.net/web-security/file-path-traversal/lab-sequences-stripped-non-recursively" %}
 
-Un payload fonctionnel utilise donc des chaînes telles que :
+A working payload therefore uses strings such as:
 
 Since the code removes `../` occurrences directly, it is possible to bypass this mechanism by **doubling the points and bars**. When the filtered sequence is removed, there is always a workable part of it.
 

@@ -25,7 +25,7 @@ layout:
 
 ### Detecting NoSQL Injection
 
-{% embed url="https://portswigger.net/web-security/nosql-injection/lab-nosql-injection-detection" %}
+{% embed URL="https://portswigger.net/web-security/NoSQL-injection/lab-NoSQL-injection-detection" %}
 
 **Lab objective**
 
@@ -63,7 +63,7 @@ This error reveals several important elements:
 * User entries are interpreted in a **JavaScript** context on the database side.
 * The application is vulnerable to ** NoSQL** injection.
 
-**Exploitation de l’injection NoSQL**
+**NoSQL Injection Exploitation**
 
 The objective is to manipulate the condition used in the MongoDB request so that it is always true.
 

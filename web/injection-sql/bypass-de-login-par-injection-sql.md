@@ -25,7 +25,7 @@ layout:
 
 ### SQL Injection Vulnerability Allowing Login Bypass
 
-{% embed url="https://portswigger.net/web-security/sql-injection/lab-login-bypass" %}
+{% embed URL="https://portswigger.net/web-security/SQL-injection/lab-login-bypass" %}
 
 * **Context / Vulnerability:** Vulnerable connection function to SQL injection. Typical server-side query:\
 `SELECT * FROM users WHERE username = 'administrator'--' AND password = ''`

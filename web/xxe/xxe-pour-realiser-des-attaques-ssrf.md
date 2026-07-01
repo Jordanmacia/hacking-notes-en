@@ -1,6 +1,6 @@
 ---
 description: >-
-  XXE to Achieve SSRF Attacks notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  XXE to Perform SSRF Attacks notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: file-code
 layout:
   width: default
@@ -21,11 +21,11 @@ layout:
   actions:
     visible: true
 ---
-# XXE to Achieve SSRF Attacks
+# XXE to Perform SSRF Attacks
 
 ### Exploiting XXE to Perform SSRF Attacks
 
-{% embed url="https://portswigger.net/web-security/xxe/lab-exploiting-xxe-to-perform-ssrf" %}
+{% embed URL="https://portswigger.net/web-security/XXE/lab-exploiting-XXE-to-perform-SSRF" %}
 
 Exploit a XXE vulnerability in the **"Check Stock"** feature that accepts XML, to cause a SSRF query to the EC2 metadata point ([HTTP://169.254.169.254/](HTTP://169.254.169.254/)] and recover the secret IAM key from the server.
 

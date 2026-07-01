@@ -25,7 +25,7 @@ layout:
 
 ### SSRF via Flawed Request Parsing
 
-{% embed url="https://portswigger.net/web-security/host-header/exploiting/lab-host-header-ssrf-via-flawed-request-parsing" %}
+{% embed URL="https://portswigger.net/web-security/host-header/exploiting/lab-host-header-SSRF-via-flawed-request-parsing" %}
 
 This lab is vulnerable to a **SSRF based on routing**. The server misinterprets the host actually targeted by the query. The goal is to reach the internal administration panel, then delete the user **carlos**.
 
@@ -58,7 +58,7 @@ The answer confirms this behavior. The server is trying to reach `test.com`.
 
 <figure><img src="../../.gitbook/assets/{A17BCF4B-3432-416A-8F3D-00F5541A022F}.png" alt=""><figcaption></figcaption></figure>
 
-### Recherche De L’hôte Interne
+### Internal Host Discovery
 
 We can now sweep the internal `192.168.0.0/24` range. The simplest is to use **Intruder** on the last byte.
 

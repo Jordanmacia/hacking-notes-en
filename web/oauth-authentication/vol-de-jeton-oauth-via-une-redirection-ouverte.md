@@ -25,7 +25,7 @@ layout:
 
 ### Stealing OAuth Access Tokens via an Open Redirect
 
-{% embed url="https://portswigger.net/web-security/oauth/lab-oauth-stealing-oauth-access-tokens-via-an-open-redirect" %}
+{% embed URL="https://portswigger.net/web-security/OAuth/lab-OAuth-stealing-OAuth-access-tokens-via-an-open-redirect" %}
 
 **Lab objective**
 
@@ -135,7 +135,7 @@ if (!document.location.hash) {
 
 <figure><img src="../../.gitbook/assets/{43ED8A36-E2E5-46F7-A7D2-C7B835386522}.png" alt=""><figcaption></figcaption></figure>
 
-**Exploitation du jeton OAuth**
+**OAuth Token Exploitation**
 
 The stolen token allows you to question the `/me` point of the supplier OAuth:
 

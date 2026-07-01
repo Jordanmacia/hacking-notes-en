@@ -25,7 +25,7 @@ layout:
 
 ### Password Reset Poisoning via Dangling Markup
 
-{% embed url="https://portswigger.net/web-security/host-header/exploiting/password-reset-poisoning/lab-host-header-password-reset-poisoning-via-dangling-markup" %}
+{% embed URL="https://portswigger.net/web-security/host-header/exploiting/password-reset-poisoning/lab-host-header-password-reset-poisoning-via-dangling-markup" %}
 
 **Description of lab**
 

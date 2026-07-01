@@ -66,7 +66,7 @@ Thanks,
 Support team
 ```
 
-#### 3. Soumission Du Formulaire
+#### 3. Form Submission
 
 By accessing this link, the application asks to enter a new password. \
 The parameters sent are similar to:

@@ -25,7 +25,7 @@ layout:
 
 ### Exploiting HTTP Request Smuggling to Perform Web Cache Deception
 
-{% embed url="https://portswigger.net/web-security/request-smuggling/exploiting/lab-perform-web-cache-deception" %}
+{% embed URL="https://portswigger.net/web-security/request-smuggling/exploiting/lab-perform-web-cache-deception" %}
 
 This lab features a front server and a background server. The front server does not support  chunked encoding  and caches some static resources.
 

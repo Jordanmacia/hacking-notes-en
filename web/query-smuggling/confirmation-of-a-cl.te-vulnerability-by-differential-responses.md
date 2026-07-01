@@ -25,7 +25,7 @@ layout:
 
 ### HTTP Request Smuggling, Confirming a CL.TE Vulnerability via Differential Responses
 
-{% embed url="https://portswigger.net/web-security/request-smuggling/finding/lab-confirming-cl-te-via-differential-responses" %}
+{% embed URL="https://portswigger.net/web-security/request-smuggling/finding/lab-confirming-cl-te-via-differential-responses" %}
 
 This lab uses a front server and an internal server. The front server **does not handle chunked** encoding. \
 The objective is to **smuggle a request to the backend** so that the next request to **/** triggers a response **404 Not Found**.

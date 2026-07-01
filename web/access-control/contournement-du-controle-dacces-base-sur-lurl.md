@@ -25,7 +25,7 @@ layout:
 
 ### URL-based Access Control Can Be Circumvented
 
-{% embed url="https://portswigger.net/web-security/access-control/lab-url-based-access-control-can-be-circumvented" %}
+{% embed URL="https://portswigger.net/web-security/access-control/lab-URL-based-access-control-can-be-circumvented" %}
 
 In this exercise, the site has an administration panel located at **/admin**, officially blocked by a frontal filter that prevents external access. \
 However, the back-end application uses a framework that recognizes the **X-Original-URL** header, thus bypassing the restriction.

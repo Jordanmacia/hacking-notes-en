@@ -25,7 +25,7 @@ layout:
 
 ### Routing-based SSRF
 
-{% embed url="https://portswigger.net/web-security/host-header/exploiting/lab-host-header-routing-based-ssrf" %}
+{% embed URL="https://portswigger.net/web-security/host-header/exploiting/lab-host-header-routing-based-SSRF" %}
 
 **Description of lab**
 

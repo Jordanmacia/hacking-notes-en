@@ -25,7 +25,7 @@ layout:
 
 ### Exploiting DOM Clobbering to Enable XSS
 
-{% embed url="https://portswigger.net/web-security/dom-based/dom-clobbering/lab-dom-xss-exploiting-dom-clobbering" %}
+{% embed URL="https://portswigger.net/web-security/dom-based/dom-clobbering/lab-dom-XSS-exploiting-dom-clobbering" %}
 
 Exploit an DOM-clobbering vulnerability. Comment functionality allows a "safe" HTML. The objective is to inject an HTML fragment that overwrites a DOM variable (clobbering) and to string on an XSS execution (`alert()`).
 

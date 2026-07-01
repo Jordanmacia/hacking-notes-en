@@ -25,7 +25,7 @@ layout:
 
 ### SSRF via OpenID Dynamic Client Registration
 
-{% embed url="https://portswigger.net/web-security/oauth/openid/lab-oauth-ssrf-via-openid-dynamic-client-registration" %}
+{% embed URL="https://portswigger.net/web-security/OAuth/openid/lab-OAuth-SSRF-via-openid-dynamic-client-registration" %}
 
 **Lab objective**
 
@@ -33,7 +33,7 @@ This lab operates a dynamic openID** client recording feature. Some of the data 
 
 The goal is to exploit this flaw to access the following internal endpoint and recover the secret ** cloud access key** from OAuth provider:
 
-* [http://169.254.169.254/latest/meta-data/iam/security-credentials/admin/](http://169.254.169.254/latest/meta-data/iam/security-credentials/admin/)
+* [HTTP://169.254.169.254/latest/meta-data/iam/security-credentials/admin/](HTTP://169.254.169.254/latest/meta-data/iam/security-credentials/admin/)
 
 **Initial access**
 
@@ -73,7 +73,7 @@ The key field here is:
 
 It allows dynamic registration of new customers.
 
-{% embed url="https://portswigger.net/web-security/oauth/openid" %}
+{% embed URL="https://portswigger.net/web-security/OAuth/openid" %}
 
 ```http
 {
@@ -92,7 +92,7 @@ It allows dynamic registration of new customers.
 }
 ```
 
-**Enregistrement d’un client OAuth**
+**OAuth Client Registration**
 
 A query is intercepted to `/reg` and converted into a **POST** query with the header:
 

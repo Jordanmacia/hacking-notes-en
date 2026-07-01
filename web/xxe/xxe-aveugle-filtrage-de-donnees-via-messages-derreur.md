@@ -25,7 +25,7 @@ layout:
 
 ### Exploiting Blind XXE to Retrieve Data via Error Messages
 
-{% embed url="https://portswigger.net/web-security/xxe/blind/lab-xxe-with-data-retrieval-via-error-messages" %}
+{% embed URL="https://portswigger.net/web-security/XXE/blind/lab-XXE-with-data-retrieval-via-error-messages" %}
 
 Lab: The  Check stock  feature analyzes an XML without directly displaying the answer. The objective is to use an external entity (DTD hosted on a server) to cause an error that will show the contents of the `/etc/passwd` file in the exception message. The technique of forcing the parser to include file content in a non-existent URI is used so that the exception reveals this content.
 

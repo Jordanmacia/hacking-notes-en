@@ -25,7 +25,7 @@ layout:
 
 ### Internal Cache Poisoning
 
-{% embed url="https://portswigger.net/web-security/web-cache-poisoning/exploiting-implementation-flaws/lab-web-cache-poisoning-internal" %}
+{% embed URL="https://portswigger.net/web-security/web-cache-poisoning/exploiting-implementation-flaws/lab-web-cache-poisoning-internal" %}
 
 This lab is vulnerable to poisoning of the web cache and uses several cache layers. \
 A user regularly visits the home page of the site with Chrome.
@@ -38,7 +38,7 @@ We intercept the request to the root (`/`) and analyze with **Param Miner**
 
 <figure><img src="../../.gitbook/assets/{45C86D99-CFCA-426B-A21B-D50AB40AE16B}.png" alt=""><figcaption></figcaption></figure>
 
-**Observation du comportement**
+**Behavior Observation**
 
 When we add the following header to the query:
 

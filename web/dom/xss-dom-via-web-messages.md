@@ -25,7 +25,7 @@ layout:
 
 ### DOM XSS Using Web Messages
 
-{% embed url="https://portswigger.net/web-security/dom-based/controlling-the-web-message-source/lab-dom-xss-using-web-messages" %}
+{% embed URL="https://portswigger.net/web-security/dom-based/controlling-the-web-message-source/lab-dom-XSS-using-web-messages" %}
 
 Exploit an XSS-based DOM vulnerability based on web messages (`postMessage`) to cause the `print()` function to be called on the target page by sending a load via the operating server.
 
@@ -33,7 +33,7 @@ Exploit an XSS-based DOM vulnerability based on web messages (`postMessage`) to 
 
 The page listens to posted messages and directly injects received content into `#ads` element without disinfection:
 
-<pre class="language-html"><code class="lang-html"><strong>&#x3C;script>
+<pre class="language-HTML"><code class="lang-HTML"><strong>&#x3C;script>
 </strong>   window.addEventListener('message', function(e) {
    document.getElementById('ads').innerHTML = e.data;
    })
@@ -80,7 +80,7 @@ window.parent.postMessage("<img src='0' onerror=print()>");
 
 <figure><img src="../../.gitbook/assets/image (3074).png" alt=""><figcaption></figcaption></figure>
 
-#### Exploit Par Iframe (serveur D’exploit)
+#### Iframe Exploit on the Exploit Server
 
 Example of the HTML hosted on your server that loads the target page into an iframe and then posts the payload to the load of the iframe:
 

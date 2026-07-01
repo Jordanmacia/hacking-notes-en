@@ -25,7 +25,7 @@ layout:
 
 ### JWT Authentication Bypass via Weak Signing Key
 
-{% embed url="https://portswigger.net/web-security/jwt/lab-jwt-authentication-bypass-via-weak-signing-key" %}
+{% embed URL="https://portswigger.net/web-security/JWT/lab-JWT-authentication-bypass-via-weak-signing-key" %}
 
 **Description of lab**
 
@@ -59,7 +59,7 @@ We use a list of common JWT secrets:
 wget https://raw.githubusercontent.com/wallarm/jwt-secrets/refs/heads/master/jwt.secrets.list
 ```
 
-{% embed url="https://raw.githubusercontent.com/wallarm/jwt-secrets/refs/heads/master/jwt.secrets.list" %}
+{% embed URL="https://raw.githubusercontent.com/wallarm/JWT-secrets/refs/heads/master/JWT.secrets.list" %}
 
 Then launch the attack by brute force with **hashcat**:
 
@@ -105,7 +105,7 @@ A key ID (`kid`) is then generated and used to sign the token.
 
 <figure><img src="../../.gitbook/assets/image (181).png" alt=""><figcaption></figcaption></figure>
 
-**Modification du JWT**
+**JWT Modification**
 
 * Interception of the request containing JWT.
 * Change the `sub` field:

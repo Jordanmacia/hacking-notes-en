@@ -25,7 +25,7 @@ layout:
 
 ### Information Disclosure in Error Messages
 
-{% embed url="https://portswigger.net/web-security/information-disclosure/exploiting/lab-infoleak-in-error-messages" %}
+{% embed URL="https://portswigger.net/web-security/information-disclosure/exploiting/lab-infoleak-in-error-messages" %}
 
 **Lab objective**
 

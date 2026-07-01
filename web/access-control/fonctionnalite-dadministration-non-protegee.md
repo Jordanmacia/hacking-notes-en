@@ -25,7 +25,7 @@ layout:
 
 ### Unprotected Admin Functionality
 
-{% embed url="https://portswigger.net/web-security/access-control/lab-unprotected-admin-functionality" %}
+{% embed URL="https://portswigger.net/web-security/access-control/lab-unprotected-admin-functionality" %}
 
 This lab displays an accessible administration panel without any form of access control.
 
