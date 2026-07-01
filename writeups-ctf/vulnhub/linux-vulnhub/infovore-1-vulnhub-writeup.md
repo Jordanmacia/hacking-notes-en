@@ -294,9 +294,9 @@ We try to migrate to another machine using the known\ hosts configuration in the
 
 <figure><img src="../../../.gitbook/assets/image (2002).png" alt=""><figcaption></figcaption></figure>
 
-### **Abus du Groupe Docker (Privilege Escalation):**
+### **Docker Group Abuse (Privilege Escalation):**
 
-#### [docker](../../../privesc/groupes-utilisateurs#exemple-de-groupe-docker) Group Membership:
+#### [docker](../../../privesc/user-groups/docker-group-linux-privilege-escalation.md) Group Membership:
 
 We observe that we are part of the docker group.
 
