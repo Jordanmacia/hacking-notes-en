@@ -1,10 +1,30 @@
 ---
+description: >-
+  Active Directory security notes for Organizational Unit Enumeration, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: magnifying-glass
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Énumération des unités organisationnelles
+# Organizational Unit Enumeration
 
-### Lister les OU
+### List the OUs
 
 {% code overflow="wrap" %}
 ```powershell
@@ -12,15 +32,15 @@ Get-NetOu
 ```
 {% endcode %}
 
-Les OU, ou **Organizational Units**, servent à organiser les objets Active Directory.
+OUs, or **Organizational Units**, are used to organize Active Directory objects.
 
 Elles peuvent contenir :
 
-* utilisateurs ;
+* users;
 * ordinateurs ;
-* groupes ;
-* autres OU.
+* groups;
+* other OUs.
 
 <figure><img src="../../.gitbook/assets/image (3208).png" alt=""><figcaption></figcaption></figure>
 
-Elles sont importantes car des GPO peuvent leur être appliquées.
+They are important because GPOs can be applied to them.

@@ -1,12 +1,32 @@
 ---
+description: >-
+  Active Directory security notes for Domain User Enumeration, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: magnifying-glass
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Énumération des utilisateurs du domaine
+# Domain User Enumeration
 
-### Avec le module Active Directory
+### With the Active Directory module
 
-Lister tous les utilisateurs :
+List all users:
 
 {% code overflow="wrap" %}
 ```powershell
@@ -14,7 +34,7 @@ Get-ADUser -Filter *
 ```
 {% endcode %}
 
-Filtrer les informations intéressantes :
+Filter interesting information:
 
 {% code overflow="wrap" %}
 ```powershell
@@ -24,9 +44,9 @@ Get-ADUser -Filter * | select Name,ObjectClass,ObjectGuid
 
 <figure><img src="../../.gitbook/assets/image (3203).png" alt=""><figcaption></figcaption></figure>
 
-### Avec PowerView
+### With PowerView
 
-Lister les utilisateurs :
+List users:
 
 {% code overflow="wrap" %}
 ```ps
@@ -42,13 +62,13 @@ Get-NetUser | select name, lastlogoff, lastlogon
 ```
 {% endcode %}
 
-PowerView donne souvent davantage d’informations directement exploitables, par exemple :
+PowerView often provides more directly exploitable information, for example:
 
 * nombre de connexions ;
-* dernière connexion ;
-* dernier échec de connexion ;
-* date de création du compte ;
-* date du dernier changement de mot de passe ;
+* last connection;
+* last connection failure;
+* account creation date;
+* date of last password change;
 * attributs du compte.
 
 <figure><img src="../../.gitbook/assets/image (3204).png" alt=""><figcaption></figcaption></figure>

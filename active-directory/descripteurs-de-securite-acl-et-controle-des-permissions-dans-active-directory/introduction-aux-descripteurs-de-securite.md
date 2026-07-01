@@ -1,27 +1,47 @@
 ---
+description: >-
+  Active Directory security notes for Introduction to Security Descriptors, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: shield-halved
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Introduction aux descripteurs de sécurité
+# Introduction to Security Descriptors
 
-Dans Active Directory, chaque objet possède un **descripteur de sécurité**.
+In Active Directory, each object has a **security descriptor**.
 
-Un objet peut être, par exemple :
+An object can be, for example:
 
-* un utilisateur ;
-* un groupe ;
+* a user;
+* a group;
 * un ordinateur ;
-* une unité organisationnelle ;
+* an organizational unit;
 * une GPO ;
-* un conteneur Active Directory.
+* an Active Directory container.
 
-Le descripteur de sécurité définit **qui possède l’objet** et **qui peut effectuer des actions dessus**.
+The security descriptor defines **who owns the object** and **who can perform actions on it**.
 
-Il contient notamment :
+It notably contains:
 
-* le propriétaire de l’objet ;
-* les permissions appliquées à l’objet ;
-* les règles d’audit ;
-* les entrées de contrôle d’accès.
+* the owner of the object;
+* the permissions applied to the object;
+* audit rules;
+* access control entries.
 
 <figure><img src="../../.gitbook/assets/image (3243).png" alt=""><figcaption></figcaption></figure>

@@ -1,29 +1,49 @@
 ---
-icon: microsoft
+description: >-
+  Active Directory security notes for Active Directory Lab, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
+icon: flask
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Laboratoire
+# Active Directory Lab
 
-## Installation et configuration du contrôleur de domaine (DC)
+## Installation and configuration of the domain controller (DC)
 
 #### 1. Installation de Windows Server
 
-* Télécharger l’ISO de **Windows Server 2022**
+* Download **Windows Server 2022** ISO
 
 {% embed url="https://www.microsoft.com/en-us/evalcenter/download-windows-server-2022" %}
 
-* Sélectionner **Windows Server 2022 Standard (Evaluation)**
+* Select **Windows Server 2022 Standard (Evaluation)**
 
 <figure><img src="../.gitbook/assets/{7E996479-527F-40BE-94D6-4840E71F0050}.png" alt=""><figcaption></figcaption></figure>
 
-* Installer le système sur une machine virtuelle
+* Install the system on a virtual machine
 * Installer **VMware Tools**
 
 <figure><img src="../.gitbook/assets/{229AFF00-22A7-4EDB-BD03-AF43AA4A71CF}.png" alt=""><figcaption></figcaption></figure>
 
-#### 2. Configuration initiale
+#### 2. Initial setup
 
-* Modifier le **nom de la machine**
+* Edit **machine name**
 
 <figure><img src="../.gitbook/assets/{062678A8-1C4A-46F0-8CAC-8AC7BFE4C47F}.png" alt=""><figcaption></figcaption></figure>
 
@@ -31,29 +51,29 @@ icon: microsoft
 
 <figure><img src="../.gitbook/assets/{79E50A8D-5B11-4298-BD09-45BDD0E028B7}.png" alt=""><figcaption></figcaption></figure>
 
-#### 3. Installation des rôles
+#### 3. Installing roles
 
-* Installer le rôle :
-  * **Services de domaine Active Directory (AD DS)**
+* Install the role:
+  * **Active Directory Domain Services (AD DS)**
 
 <figure><img src="../.gitbook/assets/image (3172).png" alt=""><figcaption></figcaption></figure>
 
-#### 4. Promotion en contrôleur de domaine
+#### 4. Promotion to domain controller
 
-* Créer une **nouvelle forêt**
-* Nom de domaine : `whoami.local`
+* Create a **new forest**
+* Domain name: `whoami.local`
 
 <figure><img src="../.gitbook/assets/{0AC81069-5284-46B3-8312-27975D0D4FC8}.png" alt=""><figcaption></figcaption></figure>
 
-* Redémarrer la machine virtuelle après configuration
+* Restart the virtual machine after configuration
 
-## Installation des machines Windows 10 dans le domaine
+## Installing Windows 10 machines in the domain
 
 {% embed url="https://software.download.prss.microsoft.com/dbazure/Win10_22H2_Spanish_x64v1.iso?t=8faab265-3c5c-460a-ae83-230703b31fd6&P1=1777739675&P2=601&P3=2&P4=ESZ9seUg91b93n2FgqYLYn08u1otAQpm6KUoqKs%2bPfI%2fRGyaR5gC6Z%2bpXtNfLTnRjZwTh0kYwqPjfq0n6jCpj9JH8gba3jIb3OHetCttHy4inx40XJRc7nvkHlJpxfz9q75MgH%2fJNsc3h9ONnCrJ16sUH9PmqmYXPYzSxRQ%2bVltoOyn%2bgWrRLvWlemNQ3BPk6GRx%2bMaFPHPxZcur%2bobP%2fa2%2bCe%2fnm4Ymh2fbIK4KS1e9mXZMCT4hNto6aLXUoAHE6mkoLtIJVAG0wXB%2bo3koJs%2f3Maq8OTxThJdmIAHaASjxSOdRRuqQzOzDiyjQBpmLtvodrW6VrbRBxNGZ9839Bg%3d%3d" %}
 
-#### 1. Création des machines
+#### 1. Creation of machines
 
-* Créer deux machines :
+* Create two machines:
   * **WS01**
   * **WS02**
 
@@ -67,23 +87,23 @@ icon: microsoft
 
 <figure><img src="../.gitbook/assets/{BEC0C63F-B6D3-4DB5-8579-27188741188E}.png" alt=""><figcaption></figcaption></figure>
 
-Configurer l’adresse IP avec le DNS pointant vers le contrôleur de domaine :
+Configure the IP address with DNS pointing to the domain controller:
 
 * DNS : `172.16.0.100`
 
 <figure><img src="../.gitbook/assets/image (3174).png" alt=""><figcaption></figcaption></figure>
 
-* Modifier les paramètres de **partage avancé** (réseau et découverte)
+* Change **advanced sharing** settings (network and discovery)
 
 <figure><img src="../.gitbook/assets/image (3173).png" alt="" width="563"><figcaption></figcaption></figure>
 
-#### 3. Création des utilisateurs
+#### 3. Creation of users
 
-Dans le **Centre d’administration Active Directory** :
+In the **Active Directory Administration Center**:
 
 <figure><img src="../.gitbook/assets/{1BC3E755-F8B6-4F5C-B3C0-E907C950CE5E}.png" alt=""><figcaption></figcaption></figure>
 
-Créer deux utilisateurs :
+Create two users:
 
 * user1
 * user2
@@ -92,93 +112,93 @@ Créer deux utilisateurs :
 
 <figure><img src="../.gitbook/assets/{691A4287-1B46-455E-8C48-FEF93032F378}.png" alt=""><figcaption></figcaption></figure>
 
-#### 4. Intégration au domaine
+#### 4. Domain Integration
 
-* Aller dans : **Accès professionnel ou scolaire**
+* Go to: **Professional or educational access**
 
 <figure><img src="../.gitbook/assets/image (3175).png" alt=""><figcaption></figcaption></figure>
 
-* Choisir : **Se connecter à un domaine**
-* Entrer le nom de domaine : `whoami.local`
-* S’authentifier avec un compte du domaine
+* Choose: **Connect to a domain**
+* Enter domain name: `whoami.local`
+* Authenticate with a domain account
 
 <figure><img src="../.gitbook/assets/{FAFBED6E-EDD1-450C-8CC8-505C27DE8A3A}.png" alt="" width="535"><figcaption></figcaption></figure>
 
-## Caractéristiques d’Active Directory : Utilisateurs, Groupes et OU
+## Active Directory Features: Users, Groups and OUs
 
-Dans **Utilisateurs et ordinateurs Active Directory**, on peut gérer et modifier la configuration de la forêt et des objets.
+In **Active Directory Users and Computers**, you can manage and modify the configuration of the forest and objects.
 
 <figure><img src="../.gitbook/assets/image (3176).png" alt="" width="466"><figcaption></figcaption></figure>
 
-#### Gestion des utilisateurs et des OU
+#### User and OU management
 
 <figure><img src="../.gitbook/assets/image (3177).png" alt="" width="418"><figcaption></figcaption></figure>
 
-#### Exemple : création d’un département
+#### Example: creation of a department
 
 <figure><img src="../.gitbook/assets/image (3178).png" alt=""><figcaption></figcaption></figure>
 
-Créer une **unité organisationnelle (OU)**, par exemple :
+Create an **organizational unit (OU)**, for example:
 
 * _Toulouse_
-* Déplacer les utilisateurs existants dans cette OU pour organiser la structure.
+* Move existing users into this OU to organize the structure.
 
 <figure><img src="../.gitbook/assets/{2CF10B62-6D8E-4945-9B34-438449D46821}.png" alt=""><figcaption></figcaption></figure>
 
-#### Gestion des groupes
+#### Group management
 
-*   Créer des groupes, par exemple :
+*   Create groups, for example:
 
     * **IT**
 
-    Ajouter des utilisateurs au groupe.
+    Add users to the group.
 
 <figure><img src="../.gitbook/assets/image (3180).png" alt=""><figcaption></figcaption></figure>
 
-Un groupe peut être **membre d’un autre groupe**.
+A group can be **a member of another group**.
 
-* Exemple :
-  * Le groupe _IT_ peut être membre du groupe _Administrateurs_
+* Example:
+  * The _IT_ group can be a member of the _Administrators_ group
 
-Les utilisateurs héritent alors des **permissions** du groupe parent.
+The users then inherit the **permissions** of the parent group.
 
 <figure><img src="../.gitbook/assets/image (3181).png" alt=""><figcaption></figcaption></figure>
 
 #### Gestion des GPO (Group Policy Objects)
 
-Les **GPO** permettent de gérer les politiques de configuration.
+**GPO** allows you to manage configuration policies.
 
 <figure><img src="../.gitbook/assets/{05C91C61-EC64-40CB-A870-8453181CA0CF}.png" alt=""><figcaption></figcaption></figure>
 
-#### Création d’une GPO
+#### Creating a GPO
 
-* Aller dans : **Gestion des stratégies de groupe**
+* Go to: **Group Policy Management**
 
 <figure><img src="../.gitbook/assets/{501F9469-78FB-4BF6-867F-5597B5C99ACE}.png" alt="" width="475"><figcaption></figcaption></figure>
 
-* Cliquer sur l’OU (ex : Toulouse)
-* Créer une nouvelle **GPO**
+* Click the OU, for example **Toulouse**
+* Create a new **GPO**
 
 <figure><img src="../.gitbook/assets/image (3182).png" alt=""><figcaption></figcaption></figure>
 
-* Modifier la politique
+* Edit the policy
 
 <figure><img src="../.gitbook/assets/image (3184).png" alt=""><figcaption></figcaption></figure>
 
-#### Types de politiques
+#### Types of policies
 
-Les GPO peuvent être appliquées selon :
+GPOs can be applied according to:
 
-* **Utilisateur**
+* **User**
 * **Ordinateur**
 
 <figure><img src="../.gitbook/assets/{D1E2524F-382F-46EF-844F-3C6A4AB87EBC}.png" alt=""><figcaption></figcaption></figure>
 
-#### Exemple : exécuter un script au démarrage de session
+#### Example: run a script at session start
 
-* Aller dans :\
-  **Configuration utilisateur → Paramètres Windows → Scripts (Ouverture de session)**
-* Créer un fichier `script.bat` avec le contenu
+* Go to:\
+  **User Configuration → Windows Settings → Scripts (Logon)**
+* Create a `script.bat` file with the contents
 
 {% code overflow="wrap" %}
 ```bash
@@ -188,28 +208,28 @@ calc.exe
 
 <figure><img src="../.gitbook/assets/image (3185).png" alt=""><figcaption></figcaption></figure>
 
-Résultat : la calculatrice s’ouvre à la connexion de l’utilisateur.
+Result: the calculator opens when the user logs in.
 
 <figure><img src="../.gitbook/assets/{1A27CE21-BAB8-44C7-8EFD-773AFDF3D83A}.png" alt=""><figcaption></figcaption></figure>
 
-#### Ressources partagées (SMB)
+#### Shared Resources (SMB)
 
-Création d’un partage
+Creating a share
 
-* Aller dans :\
-  **Gestionnaire de serveur → Services de fichiers et de stockage → Partages**
+* Go to:\
+  **Server Manager → File and Storage Services → Shares**
 
 <figure><img src="../.gitbook/assets/image (3186).png" alt=""><figcaption></figcaption></figure>
 
-* Créer un nouveau partage SMB, par exemple :
+* Create a new SMB share, for example:
   * Dossier local : `C:\Shares\it`
-  * Chemin réseau : `\\DC01\it`
+  * Network path: `\\DC01\it`
 
 <figure><img src="../.gitbook/assets/image (3187).png" alt=""><figcaption></figcaption></figure>
 
-#### Montage automatique via GPO
+#### Automatic mounting via GPO
 
-Pour connecter automatiquement le partage :
+To automatically connect the share:
 
 <figure><img src="../.gitbook/assets/image (3188).png" alt=""><figcaption></figcaption></figure>
 
@@ -223,13 +243,13 @@ net use t: \\172.16.0.100\it
 
 <figure><img src="../.gitbook/assets/image (3189).png" alt=""><figcaption></figcaption></figure>
 
-Résultat : le lecteur réseau apparaît automatiquement sur les postes.
+Result: the network drive automatically appears on the workstations.
 
 <figure><img src="../.gitbook/assets/image (3191).png" alt=""><figcaption></figcaption></figure>
 
-#### Point de vigilance (sécurité)
+#### Point of vigilance (security)
 
-Attention aux dossiers :
+Pay attention to these folders:
 
 * **NETLOGON**
 * **SYSVOL**

@@ -1,24 +1,44 @@
 ---
+description: >-
+  Active Directory security notes for Observing Kerberos with Wireshark, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: ticket
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Observation de Kerberos avec Wireshark
+# Observing Kerberos with Wireshark
 
-### Observation d’une authentification
+### Observing an authentication
 
-On ouvre Wireshark, puis on se connecte avec un utilisateur, par exemple :
+We open Wireshark, then connect with a user, for example:
 
 ```
 user1
 ```
 
-Dans Wireshark, on peut filtrer le trafic Kerberos avec :
+In Wireshark, you can filter Kerberos traffic with:
 
 ```
 kerberos
 ```
 
-On observe alors les échanges :
+We then observe the exchanges:
 
 ```bash
 AS-REQ
@@ -29,15 +49,15 @@ TGS-REP
 
 <figure><img src="../../.gitbook/assets/{BB1E1E17-1E72-4CFA-9A55-5C93C28496AC}.png" alt=""><figcaption></figcaption></figure>
 
-### Exemple avec accès à un partage sans permissions
+### Example with access to a share without permissions
 
-Depuis `user2`, on tente d’accéder à un partage administratif :
+From `user2`, we try to access an administrative share:
 
 ```
 cd \\WS01\C$
 ```
 
-Dans Wireshark, on peut observer :
+In Wireshark, we can observe:
 
 ```
 TGS-REQ
@@ -47,22 +67,22 @@ SMB Access Denied
 
 <figure><img src="../../.gitbook/assets/{BEAA2E5F-3867-4FF0-8690-E2E5E50AF4F8}.png" alt=""><figcaption></figcaption></figure>
 
-Cela signifie que :
+This means that:
 
-1. l’utilisateur demande un ticket de service ;
-2. le KDC délivre le ticket ;
-3. le ticket est présenté au serveur ;
-4. le serveur refuse l’accès à cause des permissions SMB ou NTFS.
+1. the user querys a service ticket;
+2. the KDC issues the ticket;
+3. the ticket is presented to the server;
+4. the server refuses access because of SMB or NTFS permissions.
 
-### Ticket et authenticator
+### Ticket and Authenticator
 
-Lors de l’accès à un service, le client envoie généralement :
+When accessing a service, the client generally sends:
 
-* un ticket de service ;
+* a service ticket;
 * un authenticator.
 
-Le ticket prouve que le KDC a autorisé l’accès au service.
+The ticket proves that the KDC authorized access to the service.
 
-L’authenticator permet de prouver que le client est bien celui qui utilise le ticket.
+The authenticator allows you to prove that the customer is indeed the one using the ticket.
 
 <figure><img src="../../.gitbook/assets/{1F228000-B616-47CB-B34B-20A5DB584B21}.png" alt=""><figcaption></figcaption></figure>

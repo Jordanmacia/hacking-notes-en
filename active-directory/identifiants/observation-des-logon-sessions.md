@@ -1,45 +1,65 @@
 ---
+description: >-
+  Active Directory security notes for Observing login sessions, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: key
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Observation des sessions de connexion
+# Observing login sessions
 
-#### Outil LogonSessions
+#### LogonSessions Tool
 
-Pour voir les sessions de connexion présentes sur la machine, on utilise l’outil :
+To see the connection sessions present on the machine, we use the tool:
 
 ```bash
 .\logonsessions.exe
 ```
 
-Cet outil permet d’observer les différentes sessions actives sur le système.
+This tool allows you to observe the different active sessions on the system.
 
-On peut voir, par exemple :
+We can see, for example:
 
-* une session utilisateur standard ;
+* a standard user session;
 * une session administrateur ;
-* une session réseau ;
+* a network session;
 * une session de service.
 
 <figure><img src="../../.gitbook/assets/image (3290).png" alt=""><figcaption></figcaption></figure>
 
-#### Afficher les processus associés
+#### Show related processes
 
-Pour afficher les processus liés aux logon sessions :
+To view processes related to logon sessions:
 
 ```bash
 .\logonsessions.exe -p
 ```
 
-L’option `-p` permet d’associer les processus aux sessions de connexion.
+The `-p` option allows you to associate processes with login sessions.
 
-Cela permet de comprendre quels processus utilisent quel contexte de sécurité.
+This helps understand which processes use which security context.
 
 <figure><img src="../../.gitbook/assets/image (3291).png" alt=""><figcaption></figcaption></figure>
 
-#### Exemple d’observation
+#### Example observation
 
-Dans le lab, lorsqu’un administrateur du domaine se connecte à un partage distant :
+In the lab, when a domain administrator connects to a remote share:
 
 ```bash
 cd \\WS01\c$
@@ -47,13 +67,13 @@ cd \\WS01\c$
 
 <figure><img src="../../.gitbook/assets/image (3293).png" alt=""><figcaption></figcaption></figure>
 
-On peut observer une session de type :
+We can observe a session of the type:
 
 ```bash
 Logon Type : Network
 Authentication Package : Kerberos
 ```
 
-Cela indique que l’accès réseau a été réalisé via Kerberos.
+This indicates that network access was achieved via Kerberos.
 
 <figure><img src="../../.gitbook/assets/image (3294).png" alt=""><figcaption></figcaption></figure>

@@ -1,142 +1,162 @@
 ---
-icon: microsoft
+description: >-
+  Active Directory security notes for Active Directory Fundamentals, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
+icon: book-open
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Fondamentaux
+# Active Directory Fundamentals
 
 {% hint style="info" %}
-Active Directory stocke des informations sur les ressources d’un réseau et facilite leur organisation, leur recherche et leur gestion par les utilisateurs et les administrateurs.
+Active Directory stores information about a network's resources and makes it easy for users and administrators to organize, find, and manage them.
 
-Il utilise un magasin de données structuré comme base pour une organisation hiérarchique de l’information. Ce magasin est appelé **annuaire (directory)**.
+It uses a structured data store as the basis for a hierarchical organization of information. This store is called **directory**.
 {% endhint %}
 
-Les ressources stockées dans Active Directory incluent généralement :
+Resources stored in Active Directory typically include:
 
 * Serveurs
 * Imprimantes
-* Comptes utilisateurs
-* Équipements réseau
+* User accounts
+* Network equipment
 
-En plus d’un stockage d’informations (base de données), Active Directory est composé d’un ensemble de services.
+In addition to information storage (database), Active Directory is made up of a set of services.
 
 #### Active Directory Domain Services (AD DS)
 
-AD DS correspond à un ensemble de services qui contrôlent différentes opérations dans un environnement informatique (IT) :
+AD DS corresponds to a set of services that control different operations in an IT environment:
 
-* **Authentification** : garantit que chaque entité est bien celle qu’elle prétend être
-* **Autorisation** : garantit que chaque entité a accès uniquement aux données et services qui lui sont permis
-* **Résolution de noms** : permet la communication entre les éléments du réseau via des noms
-* **Gestion centralisée** : permet l’application de stratégies de groupe (Group Policy)
+* **Authentication**: guarantees that each entity is who it claims to be
+* **Authorization**: guarantees that each entity has access only to the data and services that are authorized to it
+* **Name resolution**: allows communication between network elements via names
+* **Centralized management**: allows the application of group policies (Group Policy)
 
 ### Structure d’Active Directory
 
-Les principaux éléments de la structure logique d’Active Directory sont :
+The main elements of the logical structure of Active Directory are:
 
-* **Forêts (Forests)**
+* **Forests**
 * **Domaines (Domains)**
-* **Unités organisationnelles (Organizational Units - OU)**
+* **Organizational Units (OU)**
 
-#### Forêt
+#### Forest
 
-Une forêt est le niveau organisationnel le plus élevé dans Active Directory.\
-Chaque forêt partage un annuaire unique et représente une limite de sécurité.
+A forest is the highest organizational level in Active Directory.\
+Each forest shares a unique directory and represents a security boundary.
 
-#### Domaines
+#### Domains
 
-Les forêts peuvent contenir un ou plusieurs domaines.
+Forests can contain one or more domains.
 
-#### Unités organisationnelles (OU)
+#### Organizational units (OU)
 
-Les domaines peuvent contenir une ou plusieurs unités organisationnelles.
+Domains can contain one or more organizational units.
 
-### Stockage des données
+### Data storage
 
-Les informations des domaines et des unités organisationnelles sont stockées sur un **contrôleur de domaine** spécifique.
+Domain and organizational unit information is stored on a specific **domain controller**.
 
-Ce stockage est appelé **Data Store**.
+This storage is called **Data Store**.
 
-Les informations sont stockées sous forme d’**objets**.\
-Tous les objets sont définis par un **schéma**, et l’annuaire vérifie la validité des données en se basant sur ce schéma.
+Information is stored as **objects**.\
+All objects are defined by a **schema**, and the directory checks the validity of the data based on this schema.
 
-### Qu’est-ce qu’un domaine ?
+### What is a domain?
 
-Un domaine est une **partition logique d’objets** au sein d’une forêt qui partagent des configurations communes en matière d’administration, de sécurité et de réplication.
+A domain is a **logical partition of objects** within a forest that share common administration, security, and replication configurations.
 
-Concrètement, un domaine :
+Concretely, a domain:
 
-* Garantit l’identité d’un utilisateur sur l’ensemble du réseau
-* Fournit des services d’authentification
-* Fournit des services d’autorisation
-* Permet la réplication des informations entre différents contrôleurs de domaine et leur gestion comme une seule unité
-* Permet la création de relations de confiance entre domaines
+* Guarantees the identity of a user across the entire network
+* Provides authentication services
+* Provides authorization services
+* Allows information to be replicated between different domain controllers and managed as a single unit
+* Allows the creation of trust relationships between domains
 
-### Qu’est-ce qu’une unité organisationnelle (OU) ?
+### What is an organizational unit (OU)?
 
-Une unité organisationnelle (OU) est un **objet conteneur** qui permet d’organiser d’autres objets à l’intérieur d’un domaine.
+An organizational unit (OU) is a **container object** that allows you to organize other objects within a domain.
 
-Elle a trois fonctions principales :
+It has three main functions:
 
-* Permet une visualisation organisée des objets du domaine
-* Regroupe des objets auxquels on peut appliquer des stratégies de groupe (Group Policy)
-* Permet de regrouper des objets afin de déléguer des droits de gestion à d’autres utilisateurs ou groupes du domaine
+* Allows organized visualization of domain objects
+* Groups objects to which group policies can be applied (Group Policy)
+* Allows you to group objects in order to delegate management rights to other users or groups in the domain
 
-### Schéma Active Directory (AD Schema)
+### Schema Active Directory (AD Schema)
 
-Tout ce qui est stocké dans Active Directory est représenté sous forme d’**objets**.\
-Le **schéma** définit les attributs de chaque type d’objet.
+Everything stored in Active Directory is represented as **objects**.\
+The **schema** defines the attributes of each object type.
 
-Caractéristiques principales :
+Main features:
 
-* Un seul schéma est défini par forêt
-* Une copie du schéma est présente sur tous les contrôleurs de domaine de la forêt, garantissant une définition cohérente des objets
-* Le **Data Store** utilise le schéma pour assurer l’intégrité des données
+* Only one schema is defined per forest
+* A copy of the schema is present on all domain controllers in the forest, ensuring consistent object definition
+* The **Data Store** uses schema to ensure data integrity
 
-Résultat :
+Result :
 
-Tous les objets sont créés de manière uniforme, indépendamment du contrôleur de domaine qui les crée ou les modifie.
+All objects are created uniformly, regardless of which domain controller creates or modifies them.
 
 ### Active Directory Data Store
 
-Le **Data Store**, généralement appelé **annuaire (directory)**, stocke toutes les informations concernant les objets de la forêt :
+The **Data Store**, generally called **directory**, stores all the information concerning the objects in the forest:
 
-* Utilisateurs
-* Groupes
+* Users
+* Groups
 * Ordinateurs
 * Domaines
-* Unités organisationnelles (OU)
+* Organizational Units (OU)
 
-L’annuaire est stocké sur les **contrôleurs de domaine** et peut être consulté par des applications et des services réseau.
+The directory is stored on **domain controllers** and can be accessed by applications and network services.
 
-S’il existe plusieurs contrôleurs de domaine, chacun possède une **copie complète de l’annuaire** contenant toutes les informations du domaine.
+If there are multiple domain controllers, each has a **full copy of the directory** containing all the domain information.
 
 ***
 
-### Composants du Data Store
+### Data Store Components
 
 #### Interfaces
 
-Les interfaces telles que **LDAP**, **REPL**, **PAMI** et **SAM** fournissent des moyens de communication avec la base de données.
+Interfaces such as **LDAP**, **REPL**, **PAMI**, and **SAM** provide means of communicating with the database.
 
 #### DSA (Directory System Agent)
 
 Le **DSA** permet :
 
-* D’accéder à l’annuaire
-* De maintenir le schéma
-* De garantir l’identité des objets
-* D’imposer les types de données des attributs
+* To access the directory
+* To maintain the pattern
+* To guarantee the identity of objects
+* To impose the data types of the attributes
 
 #### Database Layer
 
-La **couche base de données** est une API qui sert d’interface entre les applications et l’annuaire.
+The **database layer** is an API that serves as an interface between applications and the directory.
 
-Elle empêche les applications d’interagir directement avec la base de données et gère l’accès aux enregistrements individuels du répertoire.
+It prevents applications from interacting directly with the database and manages access to individual directory records.
 
-#### Fichiers de base de données
+#### Database files
 
-Les informations de l’annuaire sont stockées dans un **fichier unique de base de données**.
+Directory information is stored in a **single database file**.
 
-En complément, des **fichiers journaux (logs)** sont utilisés pour :
+In addition, **log files** are used to:
 
-* Gérer les transactions
-* Assurer la récupération en cas de transaction incomplète ou défaillante
+* Manage transactions
+* Ensure recovery in the event of an incomplete or failed transaction

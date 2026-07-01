@@ -1,10 +1,30 @@
 ---
+description: >-
+  Active Directory security notes for Forest Enumeration, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: magnifying-glass
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Énumération de la forêt
+# Forest Enumeration
 
-### Voir les domaines de la forêt
+### See forest areas
 
 {% code overflow="wrap" %}
 ```bash
@@ -12,12 +32,12 @@ Get-NetForestDomain
 ```
 {% endcode %}
 
-Cette commande permet d’identifier les domaines présents dans la forêt Active Directory.
+This command allows you to identify the domains present in the Active Directory forest.
 
-Utile pour repérer :
+Useful to identify:
 
 * des domaines enfants ;
 * des relations inter-domaines ;
-* des surfaces d’attaque plus larges dans un lab multi-domaines.
+* broader attack surfaces in a multi-domain lab.
 
 <figure><img src="../../.gitbook/assets/image (3211).png" alt=""><figcaption></figcaption></figure>

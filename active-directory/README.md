@@ -1,10 +1,29 @@
 ---
 description: >-
-  Méthodologie Active Directory pour l'énumération, Kerberos, les ACL, les
-  identifiants et le mouvement latéral.
+  Active Directory pentesting methodology for domain enumeration, Kerberos attacks, ACL abuse, credential extraction, token abuse, and lateral movement.
 icon: microsoft
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
 # Active Directory
 
-<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-microsoft" style="color:$primary;">:microsoft:</i></h3></td><td><h4>Fondamentaux</h4></td><td>Concepts et structure de base d’Active Directory.</td><td><a href="fondamentaux.md">fondamentaux.md</a></td></tr><tr><td><h3><i class="fa-microsoft" style="color:$primary;">:microsoft:</i></h3></td><td><h4>Laboratoire</h4></td><td>Mise en place d’un laboratoire Active Directory professionnel.</td><td><a href="laboratoire.md">laboratoire.md</a></td></tr><tr><td><h3><i class="fa-magnifying-glass" style="color:$primary;">:magnifying-glass:</i></h3></td><td><h4>Énumération</h4></td><td>Découverte du domaine et flux de reconnaissance.</td><td><a href="enumeration/">enumeration</a></td></tr><tr><td><h3><i class="fa-shield-halved" style="color:$primary;">:shield-halved:</i></h3></td><td><h4>ACL et permissions</h4></td><td>Descripteurs de sécurité et chemins d’abus.</td><td><a href="descripteurs-de-securite-acl-et-controle-des-permissions-dans-active-directory/">descripteurs-de-securite-acl-et-controle-des-permissions-dans-active-directory</a></td></tr><tr><td><h3><i class="fa-ticket" style="color:$primary;">:ticket:</i></h3></td><td><h4>Kerberos</h4></td><td>Flux d’authentification et attaques de roasting.</td><td><a href="kerberos/">kerberos</a></td></tr><tr><td><h3><i class="fa-key" style="color:$primary;">:key:</i></h3></td><td><h4>Identifiants</h4></td><td>Jetons, LSASS, SAM et secrets mis en cache.</td><td><a href="identifiants/">identifiants</a></td></tr><tr><td><h3><i class="fa-right-left" style="color:$primary;">:right-left:</i></h3></td><td><h4>Mouvement latéral</h4></td><td>Pivoter et réutiliser des identifiants dans le domaine.</td><td><a href="mouvement-lateral/">mouvement-lateral</a></td></tr></tbody></table>
+Practical Active Directory notes for offensive security labs and internal penetration testing: discovery, domain mapping, Kerberos, credentials, ACLs, BloodHound paths, and lateral movement.
+
+<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-book-open" style="color:$primary;">:book-open:</i></h3></td><td><h4>Fundamentals</h4></td><td>Core Active Directory concepts: forests, domains, OUs, schemas, domain controllers, and data storage.</td><td><a href="fondamentaux.md">fondamentaux.md</a></td></tr><tr><td><h3><i class="fa-flask" style="color:$primary;">:flask:</i></h3></td><td><h4>Lab Setup</h4></td><td>Build a practical Active Directory lab for enumeration, Kerberos, ACL abuse, and lateral movement practice.</td><td><a href="laboratoire.md">laboratoire.md</a></td></tr><tr><td><h3><i class="fa-magnifying-glass" style="color:$primary;">:magnifying-glass:</i></h3></td><td><h4>Enumeration</h4></td><td>Domain, user, group, computer, GPO, share, ACL, and BloodHound enumeration workflows.</td><td><a href="enumeration/">enumeration/</a></td></tr><tr><td><h3><i class="fa-shield-halved" style="color:$primary;">:shield-halved:</i></h3></td><td><h4>ACL and Permissions</h4></td><td>Security descriptors, DACL/SACL/ACE concepts, dangerous rights, DCSync, and BloodHound abuse paths.</td><td><a href="descripteurs-de-securite-acl-et-controle-des-permissions-dans-active-directory/">descripteurs-de-securite-acl-et-controle-des-permissions-dans-active-directory/</a></td></tr><tr><td><h3><i class="fa-ticket" style="color:$primary;">:ticket:</i></h3></td><td><h4>Kerberos</h4></td><td>Kerberos Protocol notes, AS-REP Roasting, Kerberoasting, password spraying, Rubeus, Impacket, and Wireshark analysis.</td><td><a href="kerberos/">kerberos/</a></td></tr><tr><td><h3><i class="fa-key" style="color:$primary;">:key:</i></h3></td><td><h4>Credentials and Tokens</h4></td><td>Windows authentication, LSASS, SAM, MSCache, access tokens, impersonation, and credential extraction.</td><td><a href="identifiants/">identifiants/</a></td></tr><tr><td><h3><i class="fa-right-left" style="color:$primary;">:right-left:</i></h3></td><td><h4>Lateral Movement</h4></td><td>Pass-the-Hash, Pass-the-Ticket, Overpass-the-Hash, token impersonation, NTLM roasting, and ticket abuse.</td><td><a href="mouvement-lateral/">mouvement-lateral/</a></td></tr></tbody></table>

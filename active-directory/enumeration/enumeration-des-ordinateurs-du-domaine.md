@@ -1,10 +1,30 @@
 ---
+description: >-
+  Active Directory security notes for Domain Computer Enumeration, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: magnifying-glass
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Énumération des ordinateurs du domaine
+# Domain Computer Enumeration
 
-### Avec le module Active Directory
+### With the Active Directory module
 
 Lister tous les ordinateurs :
 
@@ -24,7 +44,7 @@ Get-ADComputer -Filter *  | select DNSHostName, Name, SID
 
 <figure><img src="../../.gitbook/assets/image (3205).png" alt=""><figcaption></figcaption></figure>
 
-### Avec PowerView
+### With PowerView
 
 {% code overflow="wrap" %}
 ```powershell
@@ -32,17 +52,17 @@ Get-NetComputer
 ```
 {% endcode %}
 
-Cette commande permet de récupérer des informations comme :
+This command allows you to retrieve information such as:
 
-* le nom de la machine ;
-* le système d’exploitation ;
+* the name of the machine;
+* the operating system;
 * la version de Windows ;
 * le type de compte SAM ;
-* la date du dernier changement de mot de passe machine.
+* the date of the last machine password change.
 
 <figure><img src="../../.gitbook/assets/image (3206).png" alt=""><figcaption></figcaption></figure>
 
-### Vérifier si les machines sont allumées
+### Check if the machines are turned on
 
 {% code overflow="wrap" %}
 ```powershell
@@ -50,6 +70,6 @@ Get-NetComputer -Ping | select name,operatingsystem
 ```
 {% endcode %}
 
-Cette commande permet d’identifier les machines joignables sur le réseau.
+This command allows you to identify the machines that can be reached on the network.
 
 <figure><img src="../../.gitbook/assets/image (3207).png" alt=""><figcaption></figcaption></figure>

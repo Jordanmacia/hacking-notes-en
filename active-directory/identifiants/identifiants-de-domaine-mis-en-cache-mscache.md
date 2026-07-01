@@ -1,29 +1,49 @@
 ---
+description: >-
+  Active Directory security notes for Cached domain credentials: MSCache, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: key
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Identifiants de domaine mis en cache : MSCache
+# Cached domain credentials: MSCache
 
-### Principe
+### Principle
 
-Windows peut stocker des informations d’identification de domaine en cache.
+Windows can store cached domain credentials.
 
-Cela permet à un utilisateur de se connecter à une machine même si le contrôleur de domaine n’est pas joignable.
+This allows a user to log in to a machine even if the domain controller is not reachable.
 
-Ce mécanisme est appelé :
+This mechanism is called:
 
 ```
 MSCache
 ```
 
-ou plus précisément :
+or more precisely:
 
 ```
 MSCache v2
 ```
 
-### Pourquoi c’est important
+### Why it matters
 
-Si un utilisateur du domaine s’est déjà connecté à une machine, Windows peut conserver un hash spécifique permettant l’authentification hors ligne.
+If a domain user has already logged in to a machine, Windows can maintain a specific hash allowing offline authentication.
 
-Dans un scénario de compromission locale, ces informations peuvent devenir sensibles.
+In a local compromise scenario, this information may become sensitive.

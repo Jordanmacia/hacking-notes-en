@@ -1,40 +1,60 @@
 ---
+description: >-
+  Active Directory security notes for AS-REP Roasting, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: ticket
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
 # AS-REP Roasting
 
-### Principe
+### Principle
 
-L’**AS-REP Roasting** est une technique visant les comptes Active Directory configurés avec l’option :
+**AS-REP Roasting** is a technique targeting Active Directory accounts configured with the option:
 
 ```bash
 Do not require Kerberos preauthentication
 ```
 
-La réponse contient une donnée chiffrée avec une clé dérivée du mot de passe de l’utilisateur.
+The response contains data encrypted with a key derived from the user's password.
 
-Cette donnée peut ensuite être attaquée hors ligne avec un outil comme John the Ripper ou Hashcat.
+This data can then be attacked offline with a tool like John the Ripper or Hashcat.
 
-### Schéma simplifié
+### Simplified diagram
 
 {% code overflow="wrap" %}
 ```bash
-Attaquant
+Attacker
    │
-   ├── AS-REQ vers le KDC
+   ├── AS-REQ to the KDC
    │
-   └── AS-REP chiffré avec une clé liée au mot de passe utilisateur
+   └── AS-REP encrypted with a key derived from the user's password
                     │
-                    └── Crack hors ligne
+                    └── Offline cracking
 ```
 {% endcode %}
 
-### Pourquoi c’est dangereux
+### Why it’s dangerous
 
-Cette attaque est dangereuse car :
+This attack is dangerous because:
 
-* elle ne nécessite pas forcément d’identifiants valides ;
-* elle peut être réalisée à distance contre le KDC ;
-* le crack se fait hors ligne ;
-* elle dépend fortement de la robustesse du mot de passe de l’utilisateur.
+* it does not necessarily require valid credentials;
+* it can be carried out remotely against the KDC;
+* cracking is performed offline;
+* it strongly depends on the strength of the user's password.

@@ -1,10 +1,30 @@
 ---
+description: >-
+  Active Directory security notes for Search for local administrator access, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: magnifying-glass
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Recherche d’accès administrateur local
+# Search for local administrator access
 
-### Trouver les machines où l’utilisateur est admin local
+### Find machines where user is local admin
 
 {% code overflow="wrap" %}
 ```powershell
@@ -12,13 +32,13 @@ Find-LocalAdminAccess -Verbose
 ```
 {% endcode %}
 
-Cette commande teste sur quelles machines l’utilisateur courant possède des droits administrateur locaux.
+This command tests on which machines the current user has local administrator rights.
 
-C’est une commande très utile en phase d’énumération post-compromission dans un lab.
+This is a very useful command in the post-compromise enumeration phase in a lab.
 
 <figure><img src="../../.gitbook/assets/image (3212).png" alt=""><figcaption></figcaption></figure>
 
-### Énumérer les administrateurs locaux sur plusieurs machines
+### List local administrators on multiple machines
 
 {% code overflow="wrap" %}
 ```powershell
@@ -26,11 +46,11 @@ Invoke-EnumerateLocalAdmin -Verbose
 ```
 {% endcode %}
 
-Cette commande permet d’identifier les administrateurs locaux sur plusieurs hôtes du domaine.
+This command allows you to identify local administrators on multiple hosts in the domain.
 
 <figure><img src="../../.gitbook/assets/image (3213).png" alt=""><figcaption></figcaption></figure>
 
-### Chercher les sessions d’utilisateurs d’un groupe
+### Find user sessions in a group
 
 {% code overflow="wrap" %}
 ```powershell
@@ -38,12 +58,12 @@ Invoke-UserHunter -GroupName "RDPUsers"
 ```
 {% endcode %}
 
-Cette commande recherche les sessions établies par des utilisateurs appartenant au groupe `RDPUsers`.
+This command searches for sessions established by users belonging to the `RDPUsers` group.
 
-Cette commande recherche les sessions établies par des utilisateurs appartenant au groupe `RDPUsers`.
+This command searches for sessions established by users belonging to the `RDPUsers` group.
 
-Elle peut permettre d’identifier :
+This can help identify:
 
-* sur quelles machines un groupe est actif ;
-* où sont connectés certains utilisateurs intéressants ;
-* quelles machines méritent une analyse plus poussée.
+* on which machines a group is active;
+* where some interesting users are connected;
+* which machines deserve further analysis.

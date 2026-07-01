@@ -1,12 +1,32 @@
 ---
+description: >-
+  Active Directory security notes for NTDS and Domain Controller Enumeration, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: magnifying-glass
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Énumération NTDS et contrôleurs de domaine
+# NTDS and Domain Controller Enumeration
 
-### Avec le module Active Directory
+### With the Active Directory module
 
-Pour obtenir les informations sur les contrôleurs de domaine :
+To obtain domain controller information:
 
 {% code overflow="wrap" %}
 ```powershell
@@ -14,19 +34,19 @@ Get-ADDomainController
 ```
 {% endcode %}
 
-Cette commande peut retourner :
+This command can return:
 
 * le nom du DC ;
 * son hostname ;
 * son site AD ;
 * son IPv4 ;
 * ses rôles ;
-* son domaine ;
-* sa forêt.
+* his domain;
+* his forest.
 
 <figure><img src="../../.gitbook/assets/image (3202).png" alt=""><figcaption></figcaption></figure>
 
-### Avec PowerView
+### With PowerView
 
 {% code overflow="wrap" %}
 ```powershell
@@ -34,6 +54,6 @@ Get-NetDomainController
 ```
 {% endcode %}
 
-Commande équivalente avec PowerView.
+Equivalent command with PowerView.
 
-Elle permet d’identifier rapidement le ou les contrôleurs de domaine.
+It allows you to quickly identify the domain controller(s).

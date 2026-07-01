@@ -1,10 +1,30 @@
 ---
-icon: diagram-project
+description: >-
+  Active Directory security notes for Analysis with BloodHound, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
+icon: shield-halved
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Analyse avec BloodHound
+# Analysis with BloodHound
 
-Après avoir généré les objets vulnérables, on peut relancer une collecte SharpHound :
+After generating the vulnerable objects, you can restart a SharpHound collection:
 
 {% code overflow="wrap" %}
 ```powershell
@@ -14,7 +34,7 @@ Après avoir généré les objets vulnérables, on peut relancer une collecte Sh
 
 <figure><img src="../../.gitbook/assets/image (3252).png" alt=""><figcaption></figcaption></figure>
 
-SharpHound génère un fichier `.zip`.
+SharpHound generates a `.zip` file.
 
 Ensuite, on lance BloodHound :
 
@@ -24,23 +44,23 @@ bloodhound --no-sandbox &
 ```
 {% endcode %}
 
-Puis on importe le fichier `.zip` dans BloodHound.
+Then we import the `.zip` file into BloodHound.
 
-Après l’import, on peut voir :
+After the import, we can see:
 
-* les nouveaux utilisateurs ;
-* les nouveaux groupes ;
+* new users;
+* new groups;
 * les nouvelles ACL ;
-* les chemins de privilèges ;
+* the paths of privilege;
 * les relations entre objets.
 
 <figure><img src="../../.gitbook/assets/image (3253).png" alt=""><figcaption></figcaption></figure>
 
-### Recherche d’un chemin vers Domain Admin
+### Finding a path to Domain Admin
 
 <figure><img src="../../.gitbook/assets/image (3254).png" alt=""><figcaption></figcaption></figure>
 
-Dans BloodHound, on utilise l’analyse :
+In BloodHound, we use analysis:
 
 {% code overflow="wrap" %}
 ```bash
@@ -50,9 +70,9 @@ Find Shortest Paths to Domain Admins
 
 <figure><img src="../../.gitbook/assets/image (3255).png" alt=""><figcaption></figcaption></figure>
 
-Cette requête permet de trouver les chemins les plus courts vers le groupe des administrateurs du domaine.
+This query finds the shortest paths to the domain administrators group.
 
-Dans le lab, BloodHound montre par exemple un groupe :
+In the lab, BloodHound shows for example a group:
 
 ```bash
 IT ADMINS
@@ -60,7 +80,7 @@ IT ADMINS
 
 <figure><img src="../../.gitbook/assets/image (3256).png" alt=""><figcaption></figcaption></figure>
 
-Ce groupe contient plusieurs utilisateurs, comme :
+This group contains several users, such as:
 
 ```bash
 Deidre Corry
@@ -70,35 +90,35 @@ Gypsy.nelle
 
 <figure><img src="../../.gitbook/assets/image (3257).png" alt=""><figcaption></figcaption></figure>
 
-On peut alors analyser les relations entre les groupes, par exemple :
+We can then analyze the relationships between groups, for example:
 
 ```wasm
-Project Management → IT ADMINS → Admins. du domaine
+Project Management -> IT ADMINS -> Domain Admins
 ```
 
-L’objectif est de comprendre comment une mauvaise configuration de permissions peut mener vers un groupe privilégié.
+The objective is to understand how a misconfiguration of permissions can lead to a privileged group.
 
 <figure><img src="../../.gitbook/assets/image (3259).png" alt=""><figcaption></figcaption></figure>
 
-### Exploitation d’une mauvaise configuration ACL
+### Exploitation of poor ACL configuration
 
-> Cette étape est réalisée uniquement dans un laboratoire autorisé.
+> This step is only carried out in an authorized laboratory.
 
-Dans ce scénario, l’utilisateur `monica.cora` possède un chemin exploitable vers le groupe :
+In this scenario, user `monica.cora` has a usable path to the group:
 
 ```
 IT ADMINS
 ```
 
-On va utiliser ses droits pour prendre le contrôle de ce groupe, puis progresser vers un groupe plus privilégié.
+We will use our rights to take control of this group, then progress towards a more privileged group.
 
 <figure><img src="../../.gitbook/assets/image (3267).png" alt=""><figcaption></figcaption></figure>
 
-### Connexion avec l’utilisateur monica.cora
+### Connection with user monica.cora
 
 <figure><img src="../../.gitbook/assets/image (3268).png" alt=""><figcaption></figcaption></figure>
 
-On se connecte avec l’utilisateur :
+We connect with the user:
 
 {% code overflow="wrap" %}
 ```
@@ -106,28 +126,28 @@ monica.cora
 ```
 {% endcode %}
 
-Mot de passe utilisé dans le lab :
+Password used in the lab:
 
 ```
 Password123$
 ```
 
-On ouvre une session PowerShell avec cet utilisateur :
+We open a PowerShell session with this user:
 
 <pre class="language-powershell" data-overflow="wrap"><code class="lang-powershell">runas /user:whoami\monica.cora /netonly powershell
 
 <strong>. C:\Users\user1\Desktop\PowerView.ps1
 </strong></code></pre>
 
-Explication :
+Explanation:
 
-* `runas` lance un programme avec un autre utilisateur ;
-* `/netonly` utilise ces identifiants uniquement pour les accès réseau ;
+* `runas` starts a program with another user;
+* `/netonly` uses these credentials only for network access;
 * `powershell` ouvre une nouvelle session PowerShell.
 
-### Chargement de PowerView
+### Loading PowerView
 
-Dans la nouvelle session PowerShell :
+In the new PowerShell session:
 
 {% code overflow="wrap" %}
 ```bash
@@ -135,15 +155,15 @@ Set-DomainObjectOwner -Identity "IT ADMINS" -OwnerIdentity monica.cora
 ```
 {% endcode %}
 
-Cela charge PowerView dans la session de `monica.cora`.
+This loads PowerView in `monica.cora`'s session.
 
 <figure><img src="../../.gitbook/assets/image (3269).png" alt=""><figcaption></figcaption></figure>
 
-### Exploitation du droit WriteOwner
+### Exploitation of the WriteOwner right
 
-Le droit **WriteOwner** permet de changer le propriétaire d’un objet Active Directory.
+The **WriteOwner** right allows you to change the owner of an Active Directory object.
 
-Dans ce scénario, `monica.cora` devient propriétaire du groupe :
+In this scenario, `monica.cora` becomes the owner of the group:
 
 ```
 IT ADMINS
@@ -151,7 +171,7 @@ IT ADMINS
 
 <figure><img src="../../.gitbook/assets/image (3270).png" alt=""><figcaption></figcaption></figure>
 
-Commande :
+Order :
 
 {% code overflow="wrap" %}
 ```powershell
@@ -159,7 +179,7 @@ Add-DomainObjectAcl -TargetIdentity "IT ADMINS" -Rights WriteMembers -PrincipalI
 ```
 {% endcode %}
 
-Après cette étape, le propriétaire de l’objet devient :
+After this step, the owner of the object becomes:
 
 ```
 WHOAMI\monica.cora
@@ -167,11 +187,11 @@ WHOAMI\monica.cora
 
 <figure><img src="../../.gitbook/assets/image (3271).png" alt=""><figcaption></figcaption></figure>
 
-### Ajout du droit WriteMembers
+### Added WriteMembers right
 
-Être propriétaire d’un objet permet généralement de modifier sa DACL.
+Being the owner of an object generally allows you to modify its DACL.
 
-On ajoute donc à `monica.cora` le droit de modifier les membres du groupe `IT ADMINS`.
+We therefore add to `monica.cora` the right to modify the members of the `IT ADMINS` group.
 
 {% code overflow="wrap" %}
 ```powershell
@@ -179,13 +199,13 @@ Add-DomainGroupMember -Identity 'IT ADMINS' -Members 'monica.cora'
 ```
 {% endcode %}
 
-Ce droit permet à `monica.cora` d’ajouter des membres dans le groupe `IT ADMINS`.
+This right allows `monica.cora` to add members to the `IT ADMINS` group.
 
 <figure><img src="../../.gitbook/assets/image (3272).png" alt=""><figcaption></figcaption></figure>
 
-### Ajout de monica.cora au groupe IT ADMINS
+### Added monica.cora to the IT ADMINS group
 
-On ajoute maintenant `monica.cora` dans le groupe :
+We now add `monica.cora` to the group:
 
 {% code overflow="wrap" %}
 ```powershell
@@ -193,7 +213,7 @@ Add-DomainGroupMember -Identity 'Admins. del dominio' -Members 'monica.cora'
 ```
 {% endcode %}
 
-Pour vérifier :
+To check:
 
 ```wasm
 Get-DomainGroupMember -Identity "IT ADMINS" | select MemberName

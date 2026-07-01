@@ -1,24 +1,44 @@
 ---
+description: >-
+  Active Directory security notes for Local Machine Enumeration, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: magnifying-glass
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Énumération locale de la machine
+# Local Machine Enumeration
 
-### Informations de base sur l’utilisateur et la machine
+### Basic user and machine information
 
-Afficher le nom de l’utilisateur courant :
+Show current user name:
 
 ```powershell
 $env:Username
 ```
 
-Afficher le domaine de l’utilisateur :
+Show user domain:
 
 ```powershell
 $env:UserDomain
 ```
 
-Afficher le nom de la machine :
+Show machine name:
 
 ```powershell
 $env:ComputerName
@@ -26,62 +46,62 @@ $env:ComputerName
 
 Ces commandes permettent de savoir rapidement :
 
-* avec quel utilisateur on travaille ;
-* sur quelle machine on se trouve ;
-* dans quel domaine ou groupe de travail on est connecté.
+* which user we work with;
+* what machine we are on;
+* in which domain or workgroup you are connected.
 
-### Énumération des groupes locaux
+### Enumeration of local groups
 
-Avec PowerView :
+With PowerView:
 
 ```powershell
 Get-NetLocalGroup
 ```
 
-Avec PowerShell natif :
+With native PowerShell:
 
 ```powershell
 Get-LocalGroup
 ```
 
-Ces commandes affichent les groupes locaux de la machine, par exemple :
+These commands display the machine's local groups, for example:
 
 * `Administrateurs`
-* `Utilisateurs`
-* `Utilisateurs du Bureau à distance`
-* `Invités`
+* `Users`
+* `Remote Desktop Users`
+* `Guests`
 
-### Voir les membres du groupe Administrateurs
+### View members of the Administrators group
 
-Avec PowerView :
+With PowerView:
 
 ```powershell
 Get-NetLocalGroupMember -Groupname Administradores | Select-Object MemberName, IsGroup, IsDomain
 ```
 
-Avec PowerShell natif :
+With native PowerShell:
 
 ```powershell
 Get-LocalGroupMember -Group Administradores
 ```
 
-Cette étape est importante pour identifier :
+This step is important to identify:
 
 * les administrateurs locaux ;
-* les groupes du domaine ajoutés localement ;
-* les utilisateurs avec des privilèges élevés sur la machine.
+* domain groups added locally;
+* users with elevated privileges on the machine.
 
-### Voir les groupes auxquels appartient un utilisateur
+### See the groups a user belongs to
 
-Avec PowerView :
+With PowerView:
 
 ```powershell
 Get-NetGroup -UserName "user1" | select name
 ```
 
-Cela permet de savoir dans quels groupes se trouve un utilisateur précis.
+This allows you to know which groups a specific user is in.
 
-Exemple d’intérêt :
+Example of interest:
 
-* vérifier si `user1` appartient à un groupe privilégié ;
-* identifier des groupes intéressants comme `Administrateurs`, `RDPUsers`, `Executives`, etc.
+* check if `user1` belongs to a privileged group;
+* identify interesting groups like `Administrateurs`, `RDPUsers`, `Executives`, etc.

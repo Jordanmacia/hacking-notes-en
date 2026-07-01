@@ -1,16 +1,36 @@
 ---
+description: >-
+  Active Directory security notes for Rubeus Installation, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: ticket
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Installation de Rubeus
+# Rubeus Installation
 
-### Objectif
+### Objective
 
-**Rubeus** est un outil Windows utilisé pour interagir avec Kerberos.
+**Rubeus** is a Windows tool used to interact with Kerberos.
 
 {% embed url="https://github.com/GhostPack/Rubeus#compile-instructions" %}
 
-Il permet notamment de faire :
+It can notably be used to perform:
 
 * AS-REP Roasting ;
 * Kerberoasting ;
@@ -20,23 +40,23 @@ Il permet notamment de faire :
 
 ### Compilation
 
-Dans ton lab, Rubeus est compilé avec :
+In your lab, Rubeus is compiled with:
 
 ```
 Visual Studio 2019
 ```
 
-Étapes générales :
+General steps:
 
 1. installer Visual Studio 2019 ;
-2. installer les composants .NET nécessaires ;
-3. ouvrir le projet Rubeus dans Visual Studio ;
+2. install the necessary .NET components;
+3. open the Rubeus project in Visual Studio;
 4. compiler le projet ;
-5. récupérer l’exécutable généré.
+5. retrieve the generated executable.
 
 {% embed url="https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/" %}
 
-Chemin de sortie dans ton lab :
+Exit path in your lab:
 
 ```bash
 C:\Users\user1\Desktop\Rubeus-master\Rubeus\bin\Debug\Rubeus.exe
@@ -44,9 +64,9 @@ C:\Users\user1\Desktop\Rubeus-master\Rubeus\bin\Debug\Rubeus.exe
 
 <figure><img src="../../.gitbook/assets/{335B9171-D1AA-4C9A-90FE-C460EFCBCEAE}.png" alt=""><figcaption></figcaption></figure>
 
-### Test de fonctionnement
+### Functional test
 
-Avant l’exécution, dans le lab, l’antivirus peut bloquer l’outil.
+Before execution, in the lab, the antivirus can block the tool.
 
 Test :
 
@@ -56,6 +76,6 @@ Test :
 ```
 {% endcode %}
 
-Si l’aide s’affiche, l’outil fonctionne correctement.
+If the help output is displayed, the tool is working correctly.
 
 <figure><img src="../../.gitbook/assets/{6EE80D8A-929C-4F0F-89EE-1DD3C8402E91}.png" alt=""><figcaption></figcaption></figure>

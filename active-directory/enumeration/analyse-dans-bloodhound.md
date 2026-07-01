@@ -1,12 +1,32 @@
 ---
-icon: diagram-project
+description: >-
+  Active Directory security notes for Analysis in BloodHound, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
+icon: magnifying-glass
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Analyse dans BloodHound
+# Analysis in BloodHound
 
-### Rechercher un utilisateur
+### Search for a user
 
-Dans BloodHound, on peut chercher un utilisateur, par exemple :
+In BloodHound, you can search for a user, for example:
 
 * user1
 
@@ -14,80 +34,80 @@ Dans BloodHound, on peut chercher un utilisateur, par exemple :
 
 BloodHound affiche alors :
 
-* ses groupes ;
+* its groups;
 * ses relations ;
-* ses droits ;
-* les machines liées ;
+* their rights;
+* linked machines;
 * les sessions connues ;
 * les chemins d’attaque possibles.
 
 <figure><img src="../../.gitbook/assets/image (3234).png" alt=""><figcaption></figcaption></figure>
 
-### Voir les membres directs d’un groupe
+### View direct members of a group
 
-On peut sélectionner un groupe du domaine et afficher ses **Direct Members**.
+You can select a domain group and display its **Direct Members**.
 
-Cela permet de savoir quels utilisateurs ou groupes sont directement membres d’un groupe donné.
+This allows you to know which users or groups are direct members of a given group.
 
 <figure><img src="../../.gitbook/assets/image (3235).png" alt=""><figcaption></figcaption></figure>
 
-### Utiliser l’onglet Analysis
+### Use the Analysis tab
 
-L’onglet **Analysis** contient des requêtes prédéfinies très utiles.
+The **Analysis** tab contains very useful predefined queries.
 
 Exemples :
 
 * trouver tous les Domain Admins ;
-* trouver les chemins vers les Domain Admins ;
-* trouver les utilisateurs avec droits administrateur local ;
+* find paths to Domain Admins;
+* find users with local administrator rights;
 * trouver les sessions actives ;
-* trouver les chemins vers les cibles à haute valeur.
+* find paths to high-value targets.
 
 <figure><img src="../../.gitbook/assets/image (3236).png" alt="" width="467"><figcaption></figcaption></figure>
 
-### Exemple avec un groupe `Executives`
+### Example with a group `Executives`
 
-Dans ton lab :
+In your lab:
 
-1. un groupe `Executives` est créé ;
-2. ce groupe est associé au groupe `Administrators` ou à un groupe privilégié ;
-3. l’utilisateur `user4` est ajouté au groupe `Executives`.
+1. a `Executives` group is created;
+2. this group is associated with the `Administrators` group or a privileged group;
+3. user `user4` is added to the `Executives` group.
 
-Dans BloodHound, on peut alors voir que :
+In BloodHound, we can then see that:
 
 user4 → Executives → Administrators
 
 <figure><img src="../../.gitbook/assets/image (3237).png" alt=""><figcaption></figcaption></figure>
 
-Cela montre un chemin de privilèges.
+This shows a privilege path.
 
-### Marquer un utilisateur comme High Value
+### Mark a user as High Value
 
-Dans BloodHound, on peut marquer un utilisateur ou groupe comme **High Value Target**.
+In BloodHound, you can mark a user or group as **High Value Target**.
 
 <figure><img src="../../.gitbook/assets/image (3238).png" alt=""><figcaption></figcaption></figure>
 
-Ensuite, on peut utiliser :
+Then, we can use:
 
 `Shortest Paths to High Value Targets`
 
-BloodHound affiche alors les chemins les plus courts permettant d’atteindre cette cible.
+BloodHound then displays the shortest paths to reach this target.
 
 <figure><img src="../../.gitbook/assets/image (3239).png" alt=""><figcaption></figcaption></figure>
 
 ### Menu Help
 
-BloodHound fournit souvent des explications dans son menu d’aide ou dans les détails des relations.
+BloodHound often provides explanations in its help menu or in relationship details.
 
 <figure><img src="../../.gitbook/assets/image (3241).png" alt=""><figcaption></figcaption></figure>
 
-On peut y trouver :
+You can find there:
 
-* des explications sur le type de relation ;
+* explanations about the relationship type;
 * des exemples de commandes ;
-* des références GitHub ;
-* des références techniques ;
-* parfois des liens vers NIST, blogs ou vidéos.
+* GitHub references;
+* technical references;
+* sometimes links to NIST, blogs or videos.
 
 <figure><img src="../../.gitbook/assets/image (3240).png" alt=""><figcaption></figcaption></figure>
 

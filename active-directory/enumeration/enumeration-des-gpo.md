@@ -1,10 +1,30 @@
 ---
+description: >-
+  Active Directory security notes for GPO enumeration, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: magnifying-glass
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Énumération des GPO
+# GPO enumeration
 
-### Lister les GPO
+### List read GPO
 
 {% code overflow="wrap" %}
 ```ps
@@ -20,20 +40,20 @@ Get-NetGPO | select displayname
 ```
 {% endcode %}
 
-Les GPO, ou **Group Policy Objects**, permettent d’appliquer des politiques de sécurité ou de configuration.
+GPOs, or **Group Policy Objects**, allow you to apply security or configuration policies.
 
 Elles peuvent contenir des informations importantes comme :
 
-* scripts de connexion ;
+* login scripts;
 * configurations locales ;
-* règles de pare-feu ;
-* paramètres de sécurité ;
-* restrictions utilisateur ;
-* groupes locaux configurés par GPO.
+* firewall rules;
+* security settings;
+* user restrictions;
+* local groups configured by GPO.
 
-### GPO liées à un ordinateur
+### GPOs linked to a computer
 
-Cette commande permet d’identifier les GPO appliquées à une machine spécifique.
+This command allows you to identify the GPOs applied to a specific machine.
 
 {% code overflow="wrap" %}
 ```powershell

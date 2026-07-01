@@ -1,24 +1,44 @@
 ---
+description: >-
+  Active Directory security notes for Extraction of the SAM database, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: key
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Extraction de la base SAM
+# Extraction of the SAM database
 
-### Qu’est-ce que la SAM ?
+### What is SAM?
 
-La **SAM**, ou **Security Account Manager**, est une base locale Windows contenant les comptes locaux de la machine.
+The **SAM**, or **Security Account Manager**, is a local Windows database containing the machine's local accounts.
 
-Elle contient notamment des informations liées :
+It contains information related to:
 
-* aux utilisateurs locaux ;
-* aux groupes locaux ;
+* to local users;
+* to local groups;
 * aux hashes des comptes locaux.
 
-### Accès nécessaire
+### Access required
 
-Pour accéder à la SAM, il faut des privilèges élevés.
+To access SAM, elevated privileges are required.
 
-Dans le lab, on utilise :
+In the lab, we use:
 
 ```bash
 privilege::debug
@@ -26,18 +46,18 @@ privilege::debug
 token::elevate
 ```
 
-L’objectif est de passer dans un contexte plus privilégié afin d’accéder aux secrets locaux.
+The objective is to move into a more privileged context in order to access local secrets.
 
 <figure><img src="../../.gitbook/assets/{4114D558-5DFC-47E4-B42F-C62F694DB477}.png" alt=""><figcaption></figcaption></figure>
 
-### Dump de la SAM
+### SAM Dump
 
-Dans le lab :
+In the lab:
 
 ```bash
 lsadump::sam
 ```
 
-Cette commande permet d’extraire les informations de la base SAM locale.
+This command allows you to extract information from the local SAM database.
 
 <figure><img src="../../.gitbook/assets/{9D4AA135-7EFE-4A48-9F49-26BD3789698E}.png" alt=""><figcaption></figcaption></figure>

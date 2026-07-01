@@ -1,31 +1,51 @@
 ---
-icon: diagram-project
+description: >-
+  Active Directory security notes for BloodHound Installation, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
+icon: magnifying-glass
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Installation de BloodHound
+# BloodHound Installation
 
 {% embed url="https://github.com/SpecterOps/BloodHound-Legacy" %}
 
-### Objectif
+### Objective
 
-**BloodHound** est un outil graphique d’analyse Active Directory basé sur des graphes.
+**BloodHound** is a graph-based Active Directory analysis tool.
 
-Il permet de visualiser :
+It can visualize:
 
-* les relations entre utilisateurs, groupes et machines ;
-* les chemins de privilèges ;
+* relationships between users, groups and machines;
+* the paths of privilege;
 * les sessions ;
-* les droits d’administration locale ;
-* les chemins vers les comptes à haute valeur ;
-* les mauvaises configurations Active Directory.
+* local administration rights;
+* pathways to high-value accounts;
+* Bad Active Directory configurations.
 
-C’est l’un des meilleurs outils pour comprendre rapidement les relations de sécurité dans un domaine AD.
+It is one of the best tools for quickly understanding security relationships in an AD domain.
 
-### Installation de Neo4j avec Docker
+### Installing Neo4j with Docker
 
-BloodHound utilise Neo4j comme base de données graphique.
+BloodHound uses Neo4j as its graphics database.
 
-Commande Docker :
+Docker command:
 
 <pre class="language-bash" data-overflow="wrap"><code class="lang-bash"><strong>sudo docker run \
 </strong>    --name neo4j-bloodhound \
@@ -40,12 +60,12 @@ Commande Docker :
 
 Points importants :
 
-| Port   | Utilité                                |
+| Port | Utility |
 | ------ | -------------------------------------- |
 | `7474` | Interface web Neo4j                    |
-| `7687` | Connexion Bolt utilisée par BloodHound |
+| `7687` | Bolt connection used by BloodHound |
 
-Identifiants Neo4j dans l’exemple :
+Neo4j credentials in the example:
 
 ```bash
 neo4j / jordanmacia
@@ -53,7 +73,7 @@ neo4j / jordanmacia
 
 <figure><img src="../../.gitbook/assets/image (3225).png" alt=""><figcaption></figcaption></figure>
 
-### Lancer BloodHound
+### Launch BloodHound
 
 {% code overflow="wrap" %}
 ```bash

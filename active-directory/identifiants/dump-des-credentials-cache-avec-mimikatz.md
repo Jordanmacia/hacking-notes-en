@@ -1,10 +1,30 @@
 ---
+description: >-
+  Active Directory security notes for Extracting the credential cache with Mimikatz, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: key
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Extraction du cache d'identifiants avec Mimikatz
+# Extracting the credential cache with Mimikatz
 
-Dans le lab, on lance :
+In the lab, we run:
 
 ```bash
 .\mimikatz.exe
@@ -15,6 +35,6 @@ token::elevate
 lsadump::cache
 ```
 
-Cette commande permet d’afficher les entrées MSCache v2 présentes sur la machine.
+This command displays the MSCache v2 entries present on the machine.
 
 <figure><img src="../../.gitbook/assets/image (3306).png" alt=""><figcaption></figcaption></figure>

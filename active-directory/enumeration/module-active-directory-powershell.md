@@ -1,12 +1,32 @@
 ---
+description: >-
+  Active Directory security notes for Active Directory PowerShell Module, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: magnifying-glass
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Module PowerShell pour Active Directory
+# Active Directory PowerShell Module
 
-### Objectif
+### Objective
 
-Le module Active Directory permet d’utiliser des commandes comme :
+The Active Directory module allows you to use commands like:
 
 {% code overflow="wrap" %}
 ```powershell
@@ -17,33 +37,33 @@ Get-ADDomainController
 ```
 {% endcode %}
 
-Sur un contrôleur de domaine, ce module est généralement disponible par défaut.
+On a domain controller, this module is generally available by default.
 
-Sur une machine Windows 10 classique, il n’est souvent pas installé.
+On a classic Windows 10 machine, it is often not installed.
 
 <figure><img src="../../.gitbook/assets/image (3200).png" alt=""><figcaption></figcaption></figure>
 
-### Charger les informations du domaine
+### Load domain information
 
-Sur le contrôleur de domaine :
+On the domain controller:
 
 ```bash
 Get-ADDomain
 ```
 
-Cette commande retourne des informations importantes comme :
+This command returns important information such as:
 
-* le nom du domaine ;
-* le SID du domaine ;
-* le mode fonctionnel du domaine ;
-* la forêt ;
-* le contrôleur de domaine principal ;
+* the name of the domain;
+* the SID of the domain;
+* the functional mode of the domain;
+* the forest;
+* the primary domain controller;
 * l’infrastructure master ;
 * les informations de configuration AD.
 
-### Utiliser le module sur une machine sans RSAT
+### Use the module on a machine without RSAT
 
-Le DLL peut être récupéré depuis le DC :
+The DLL can be retrieved from the DC:
 
 {% code overflow="wrap" %}
 ```bash
@@ -51,7 +71,7 @@ C:\Windows\Microsoft.Net\assembly\GAC_64\Microsoft.ActiveDirectory.Management\v4
 ```
 {% endcode %}
 
-On le copie ensuite sur `WS02`, puis on l’importe :
+We then copy it to `WS02`, then import it:
 
 {% code overflow="wrap" %}
 ```powershell
@@ -59,7 +79,7 @@ Import-Module .\Microsoft.ActiveDirectory.Management.dll
 ```
 {% endcode %}
 
-Ensuite, on peut tester :
+Then we can test:
 
 {% code overflow="wrap" %}
 ```powershell
@@ -69,11 +89,11 @@ Get-ADDomain
 
 <figure><img src="../../.gitbook/assets/image (3201).png" alt=""><figcaption></figcaption></figure>
 
-### Alternative avec PowerView
+### Alternative with PowerView
 
-Sans module Active Directory, PowerView propose des commandes équivalentes.
+Without an Active Directory module, PowerView offers equivalent commands.
 
-Obtenir les informations du domaine :
+Obtain domain information:
 
 {% code overflow="wrap" %}
 ```powershell
@@ -81,7 +101,7 @@ Get-NetDomain
 ```
 {% endcode %}
 
-Obtenir la politique du domaine :
+Get the domain policy:
 
 {% code overflow="wrap" %}
 ```powershell
@@ -97,9 +117,9 @@ Afficher la section `SystemAccess` :
 ```
 {% endcode %}
 
-Cela permet d’obtenir des informations comme :
+This allows you to obtain information such as:
 
-* la politique de mot de passe ;
+* password policy;
 * le verrouillage de compte ;
-* l’âge maximum du mot de passe ;
-* les paramètres de sécurité du domaine.
+* the maximum age of the password;
+* domain security settings.

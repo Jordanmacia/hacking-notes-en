@@ -1,16 +1,36 @@
 ---
+description: >-
+  Active Directory security notes for Pywerview, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: magnifying-glass
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
 # Pywerview
 
-### Objectif
+### Objective
 
-**Pywerview** est une alternative en Python à PowerView.
+**Pywerview** is a Python alternative to PowerView.
 
-Il permet d’effectuer de l’énumération Active Directory depuis Linux.
+It allows you to perform Active Directory enumeration from Linux.
 
-### Obtenir les contrôleurs de domaine
+### Get domain controllers
 
 {% code overflow="wrap" %}
 ```bash
@@ -20,7 +40,7 @@ pywerview get-netdomaincontroller -u user1 --dc-ip 172.16.0.100 -p 'password'
 
 <figure><img src="../../.gitbook/assets/image (3217).png" alt=""><figcaption></figcaption></figure>
 
-### Obtenir les utilisateurs
+### Get users
 
 {% code overflow="wrap" %}
 ```bash
@@ -28,7 +48,7 @@ pywerview get-netuser -u user1 --dc-ip 172.16.0.100 -p 'password'
 ```
 {% endcode %}
 
-### Obtenir les groupes
+### Get groups
 
 {% code overflow="wrap" %}
 ```bash

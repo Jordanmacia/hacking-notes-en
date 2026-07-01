@@ -1,35 +1,55 @@
 ---
-icon: key
+description: >-
+  Active Directory security notes for Password Spraying, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
+icon: shield-halved
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Pulvérisation de mots de passe
+# Password Spraying
 
-#### 1. Principe
+#### 1. Principle
 
-Le password spraying consiste à tester un même mot de passe sur plusieurs comptes utilisateurs.
+Password Spraying consists of testing the same password on several user accounts.
 
-Contrairement à une attaque brute force classique, qui teste beaucoup de mots de passe sur un seul utilisateur, le password spraying teste généralement un faible nombre de mots de passe sur beaucoup d’utilisateurs.
+Unlike a classic brute force attack, which tests many passwords on a single user, password spraying generally tests a small number of passwords on many users.
 
-Cette technique est utilisée pour identifier les comptes partageant le même mot de passe.
+This technique is used to identify accounts sharing the same password.
 
-#### 2. Attention en environnement réel
+#### 2. Attention in real environment
 
-En environnement réel, cette technique doit être utilisée avec beaucoup de prudence.
+In a real environment, this technique must be used with great caution.
 
-Des tentatives répétées d’authentification peuvent provoquer :
+Repeated authentication attempts may cause:
 
 * le verrouillage de comptes ;
-* des alertes de sécurité ;
-* une détection par l’EDR, le SIEM ou l’équipe SOC ;
-* un impact opérationnel sur les utilisateurs.
+* security alerts;
+* detection by the EDR, SIEM or SOC team;
+* an operational impact on users.
 
-#### 3. Énumération des descriptions utilisateurs
+#### 3. Listing user descriptions
 
-Avant de lancer un password spraying, il peut être utile de consulter les descriptions des comptes utilisateurs.
+Before launching password spraying, it may be useful to consult the user account descriptions.
 
-Certaines descriptions peuvent contenir des informations sensibles, parfois même des mots de passe laissés par erreur.
+Some descriptions may contain sensitive information, sometimes even passwords left by mistake.
 
-Commande PowerView :
+PowerView command:
 
 {% code overflow="wrap" %}
 ```powershell
@@ -39,7 +59,7 @@ Get-NetUser | select name,description
 
 <figure><img src="../../.gitbook/assets/image (3280).png" alt=""><figcaption></figcaption></figure>
 
-#### 4. Chargement de DomainPasswordSpray
+#### 4. Loading DomainPasswordSpray
 
 {% embed url="https://github.com/dafthack/DomainPasswordSpray/blob/master/DomainPasswordSpray.ps1" %}
 
@@ -49,9 +69,9 @@ Get-NetUser | select name,description
 ```
 {% endcode %}
 
-#### 5. Création d’une liste d’utilisateurs
+#### 5. Creating a list of users
 
-On extrait la liste des utilisateurs du domaine dans un fichier texte :
+We extract the list of domain users into a text file:
 
 {% code overflow="wrap" %}
 ```powershell
@@ -59,9 +79,9 @@ Get-NetUser | Select-Object -ExpandProperty name | Out-File C:\Users\user1\Deskt
 ```
 {% endcode %}
 
-#### 6. Lancement du password spraying
+#### 6. Launching password spraying
 
-On lance ensuite le password spraying avec le mot de passe choisi :
+We then launch password spraying with the chosen password:
 
 {% code overflow="wrap" %}
 ```powershell
@@ -71,6 +91,6 @@ Invoke-DomainPasswordSpray -UserList .\users.txt -Password "Password1@" -Verbose
 
 <figure><img src="../../.gitbook/assets/image (3281).png" alt=""><figcaption></figcaption></figure>
 
-Cette commande teste le mot de passe `Password1@` sur les utilisateurs présents dans le fichier `users.txt`.
+This command tests the `Password1@` password on the users present in the `users.txt` file.
 
-Si certains comptes utilisent ce mot de passe, l’outil les affichera comme authentifications réussies.
+If some accounts use this password, the tool will show them as successful authentications.

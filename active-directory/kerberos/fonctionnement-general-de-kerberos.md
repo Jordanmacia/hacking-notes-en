@@ -1,34 +1,54 @@
 ---
+description: >-
+  Active Directory security notes for General Kerberos Flow, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: ticket
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Fonctionnement général de Kerberos
+# General Kerberos Flow
 
-### Étape 1 — AS-REQ
+### Step 1 — AS-REQ
 
-Lorsqu’un utilisateur se connecte, son client envoie une requête au KDC :
+When a user logs in, their client sends a query to the KDC:
 
 ```bash
 AS-REQ
 ```
 
-Cette requête correspond à la demande d’authentification initiale.
+This query corresponds to the initial authentication query.
 
-### Étape 2 — AS-REP
+### Step 2 — AS-REP
 
-Si l’authentification est valide, le KDC renvoie une réponse :
+If the authentication is valid, the KDC returns a response:
 
 ```bash
 AS-REP
 ```
 
-Cette réponse contient notamment un **TGT**, ou **Ticket Granting Ticket**.
+This response notably contains a **TGT**, or **Ticket Granting Ticket**.
 
-Le TGT peut être vu comme un ticket général permettant ensuite de demander des tickets de service.
+The TGT can be seen as a general ticket allowing you to query service tickets.
 
-### Étape 3 — TGS-REQ
+### Step 3 - TGS-REQ
 
-Quand l’utilisateur veut accéder à une ressource, par exemple un partage réseau, il présente son TGT au KDC.
+When the user wants to access a resource, for example a network share, he presents his TGT to the KDC.
 
 Le client envoie alors :
 
@@ -36,28 +56,28 @@ Le client envoie alors :
 TGS-REQ
 ```
 
-Cette requête demande un ticket pour un service spécifique.
+This query querys a ticket for a specific service.
 
-### Étape 4 — TGS-REP
+### Step 4 — TGS-REP
 
-Le KDC vérifie le TGT et renvoie un ticket de service :
+The KDC checks the TGT and returns a service ticket:
 
 ```bash
 TGS-REP
 ```
 
-Ce ticket est spécifique au service demandé.
+This ticket is specific to the queryed service.
 
-### Étape 5 — Accès à la ressource
+### Step 5 — Access to the resource
 
-Le client présente le ticket de service au serveur cible.
+The client presents the service ticket to the target server.
 
-Par exemple, pour accéder à :
+For example, to access:
 
 ```bash
 \\WS01\C$
 ```
 
-Le client présente un ticket de service au serveur `WS01`.
+The client submits a service ticket to server `WS01`.
 
-Si le ticket est valide mais que l’utilisateur n’a pas les permissions nécessaires sur le partage, l’authentification peut réussir mais l’accès SMB sera refusé.
+If the ticket is valid but the user does not have the necessary permissions on the share, authentication may succeed but SMB access will be denied.

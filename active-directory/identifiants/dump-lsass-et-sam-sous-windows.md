@@ -1,19 +1,39 @@
 ---
+description: >-
+  Active Directory security notes for Extraction of LSASS and SAM on Windows, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: key
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Extraction de LSASS et de SAM sous Windows
+# Extraction of LSASS and SAM on Windows
 
-### Exécution dans le lab
+### Execution in the lab
 
-Dans le lab, on ouvre plusieurs sessions PowerShell :
+In the lab, we open several PowerShell sessions:
 
-* deux sessions avec un administrateur local ;
-* une session avec un administrateur du domaine.
+* two sessions with a local administrator;
+* a session with a domain administrator.
 
 <figure><img src="../../.gitbook/assets/{F97C5D39-C7C3-4FB7-9D35-91D6C6B0DF0B}.png" alt=""><figcaption></figcaption></figure>
 
-Ensuite, on lance l’outil depuis une PowerShell administrateur locale :
+Then, we launch the tool from a local administrator PowerShell:
 
 ```bash
 .\mimikats.exe
@@ -21,35 +41,35 @@ Ensuite, on lance l’outil depuis une PowerShell administrateur locale :
 
 <figure><img src="../../.gitbook/assets/{5FA0A2F7-2F2D-4D33-88A3-3A77A6B505B3}.png" alt=""><figcaption></figcaption></figure>
 
-### Afficher les informations des sessions
+### Show session information
 
-Dans l’outil :
+In the tool:
 
 ```powershell
 sekurlsa::logonpasswords
 ```
 
-Cette commande affiche les informations liées aux sessions d’authentification présentes en mémoire.
+This command displays information related to authentication sessions present in memory.
 
-Selon le contexte, on peut y voir des informations comme :
+Depending on the context, we can see information like:
 
-* utilisateurs connectés ;
-* domaine ;
-* type d’authentification ;
+* connected users;
+* domain;
+* authentication type;
 * hashes ;
-* tickets ou éléments liés à Kerberos ;
-* sessions interactives ou réseau.
+* Kerberos-related tickets or items;
+* interactive or network sessions.
 
 <figure><img src="../../.gitbook/assets/image (3298).png" alt=""><figcaption></figcaption></figure>
 
-### Crack d’un hash NTLM
+### Crack an NTLM hash
 
-Si un hash NTLM est récupéré dans le lab, il peut être testé avec John :
+If an NTLM hash is retrieved from the lab, it can be tested with John:
 
 ```bash
 john --format=NT admin.hash
 ```
 
-Cela permet d’illustrer le risque des mots de passe faibles ou réutilisés.
+This helps illustrate the risk of weak or reused passwords.
 
 <figure><img src="../../.gitbook/assets/{5281B1A9-6539-479E-B32F-E7940E736221}.png" alt=""><figcaption></figcaption></figure>

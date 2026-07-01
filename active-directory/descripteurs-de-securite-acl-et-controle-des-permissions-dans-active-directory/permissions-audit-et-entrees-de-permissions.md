@@ -1,31 +1,51 @@
 ---
+description: >-
+  Active Directory security notes for Permissions, Auditing, and ACEs, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: shield-halved
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Permissions, audit et entrées de permissions
+# Permissions, Auditing, and ACEs
 
-Dans les paramètres de sécurité avancés d’un objet Active Directory, on retrouve généralement plusieurs parties importantes.
+In the advanced security settings of an Active Directory object, there are generally several important parts.
 
 #### Permissions
 
-L’onglet **Permissions** affiche les utilisateurs ou groupes qui possèdent des droits sur l’objet.
+The **Permissions** tab displays users or groups who have rights to the object.
 
 Exemples de permissions possibles :
 
-* lire l’objet ;
+* read the object;
 * modifier certains attributs ;
-* changer le propriétaire ;
+* change the owner;
 * modifier les permissions ;
-* ajouter des membres à un groupe ;
-* supprimer l’objet.
+* add members to a group;
+* delete the object.
 
 <figure><img src="../../.gitbook/assets/image (3244).png" alt=""><figcaption></figcaption></figure>
 
 #### Audit
 
-L’onglet **Audit** permet de définir quels accès doivent être journalisés.
+The **Audit** tab allows you to define which accesses must be logged.
 
-Il sert à garder une trace lorsqu’un utilisateur effectue certaines actions sur l’objet.
+It is used to keep track of when a user performs certain actions on the object.
 
 Exemples :
 
@@ -33,20 +53,20 @@ Exemples :
 * modification ;
 * changement de permissions ;
 * suppression ;
-* accès refusé.
+* Access denied.
 
 <figure><img src="../../.gitbook/assets/image (3245).png" alt=""><figcaption></figcaption></figure>
 
-#### Entrées de permissions
+#### Permission entries
 
-Les **entrées de permissions** correspondent aux lignes détaillées présentes dans une ACL.
+**Permissions entries** correspond to the detailed lines present in an ACL.
 
-Chaque entrée est appelée une **ACE**, ou **Access Control Entry**.
+Each entry is called an **ACE**, or **Access Control Entry**.
 
 Une ACE indique :
 
-* l’utilisateur ou le groupe concerné ;
-* le type d’accès ;
-* les droits accordés ;
-* l’objet concerné ;
-* si la permission est héritée ou non.
+* the user or group concerned;
+* the type of access;
+* the rights granted;
+* the object concerned;
+* whether the permission is inherited or not.

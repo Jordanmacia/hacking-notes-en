@@ -1,12 +1,32 @@
 ---
+description: >-
+  Active Directory security notes for Enumerate users vulnerable to AS-REP Roasting, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: ticket
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Énumérer les utilisateurs vulnérables à AS-REP Roasting
+# Enumerate users vulnerable to AS-REP Roasting
 
-### Avec PowerView
+### With PowerView
 
-Pour trouver les utilisateurs qui ne nécessitent pas de préauthentification Kerberos :
+To find users who do not require Kerberos preauthentication:
 
 {% code overflow="wrap" %}
 ```powershell
@@ -14,7 +34,7 @@ Get-DomainUser -PreauthNotRequired
 ```
 {% endcode %}
 
-Ces utilisateurs possèdent l’attribut `userAccountControl` configuré avec l’option :
+These users have the `userAccountControl` attribute configured with the option:
 
 ```
 DONT_REQ_PREAUTH
@@ -22,15 +42,15 @@ DONT_REQ_PREAUTH
 
 <figure><img src="../../.gitbook/assets/{178E5BDD-629C-4361-BCD7-3A770B201F39}.png" alt=""><figcaption></figcaption></figure>
 
-### Exemple dans le lab
+### Example in the lab
 
-Dans ton lab, un utilisateur vulnérable est :
+In your lab, a vulnerable user is:
 
 ```bash
 Bobette.Lauryn@whoami.local
 ```
 
-Pour rendre le crack plus rapide dans le lab, son mot de passe est modifié en :
+To make cracking faster in the lab, its password is changed to:
 
 ```bash
 Password$

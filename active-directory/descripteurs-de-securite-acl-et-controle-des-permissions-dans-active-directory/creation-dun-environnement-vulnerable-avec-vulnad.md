@@ -1,19 +1,39 @@
 ---
+description: >-
+  Active Directory security notes for Creating a vulnerable environment with VulnAD, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: shield-halved
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Création d’un environnement vulnérable avec VulnAD
+# Creating a vulnerable environment with VulnAD
 
-Dans ce lab, on utilise un script pour créer volontairement des utilisateurs, des groupes et des permissions vulnérables dans Active Directory.
+In this lab, we use a script to intentionally create vulnerable users, groups and permissions in Active Directory.
 
-L’objectif est de pouvoir s’entraîner à :
+The objective is to be able to practice:
 
-* identifier des ACL faibles ;
-* comprendre les chemins de privilèges ;
-* exploiter des permissions mal configurées ;
-* visualiser les relations dans BloodHound.
+* identify weak ACLs;
+* understand privilege paths;
+* exploit poorly configured permissions;
+* visualize relationships in BloodHound.
 
-On charge le script :
+Load the script:
 
 {% embed url="https://github.com/safebuffer/vulnerable-AD/blob/master/vulnad.ps1" %}
 
@@ -23,7 +43,7 @@ On charge le script :
 ```
 {% endcode %}
 
-Puis on exécute :
+Then we execute:
 
 ```powershell
 Invoke-VulnAD -UsersLimit 100 -DomainName "whoami.local"
@@ -31,12 +51,12 @@ Invoke-VulnAD -UsersLimit 100 -DomainName "whoami.local"
 
 <figure><img src="../../.gitbook/assets/image (3247).png" alt=""><figcaption></figcaption></figure>
 
-Cette commande crée plusieurs objets dans le domaine :
+This command creates several objects in the domain:
 
-* utilisateurs ;
-* groupes ;
+* users;
+* groups;
 * relations de permissions ;
-* ACL vulnérables ;
-* chemins de privilèges exploitables.
+* Vulnerable ACLs;
+* exploitable privilege paths.
 
 <figure><img src="../../.gitbook/assets/image (3248).png" alt=""><figcaption></figcaption></figure>

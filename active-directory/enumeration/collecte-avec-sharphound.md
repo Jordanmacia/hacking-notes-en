@@ -1,20 +1,42 @@
 ---
-icon: diagram-project
+description: >-
+  Active Directory security notes for Collection with SharpHound, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
+icon: magnifying-glass
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Collecte avec SharpHound
+# Collection with SharpHound
 
-### Objectif
+#Collection with SharpHound
 
-**SharpHound** est le collecteur utilisé par BloodHound.
+### Objective
 
-Il récupère les informations Active Directory nécessaires pour créer les graphes.
+**SharpHound** is the collector used by BloodHound.
+
+It retrieves the Active Directory information necessary to create the graphs.
 
 {% embed url="https://github.com/SpecterOps/BloodHound-Legacy/blob/master/Collectors/SharpHound.exe" %}
 
-### Exécution sur une machine Windows
+### Running on a Windows machine
 
-Sur `WS01`, placer `SharpHound.exe`, puis exécuter :
+On `WS01`, place `SharpHound.exe`, then execute:
 
 {% code overflow="wrap" %}
 ```powershell
@@ -22,28 +44,28 @@ Sur `WS01`, placer `SharpHound.exe`, puis exécuter :
 ```
 {% endcode %}
 
-L’option `-c All` collecte toutes les catégories disponibles.
+The `-c All` option collects all available categories.
 
-Exemples de données collectées :
+Examples of data collected:
 
-utilisateurs ;\
-groupes ;\
+users ;\
+groups ;\
 ordinateurs ;\
 sessions ;\
 ACL ;\
 administrateurs locaux ;\
 GPO ;\
-relations de domaine.
+domain relationships.
 
 <figure><img src="../../.gitbook/assets/image (3231).png" alt=""><figcaption></figcaption></figure>
 
-### Résultat de SharpHound
+### SharpHound result
 
-SharpHound génère généralement :
+SharpHound usually generates:
 
-* un fichier `.zip` contenant les données ;
-* parfois un fichier de log.
+* a `.zip` file containing the data;
+* sometimes a log file.
 
-On transfère ensuite le fichier `.zip` vers la machine Linux, puis on l’importe dans BloodHound par glisser-déposer.
+We then transfer the `.zip` file to the Linux machine, then import it into BloodHound by drag and drop.
 
 <figure><img src="../../.gitbook/assets/image (3232).png" alt=""><figcaption></figcaption></figure>

@@ -1,53 +1,73 @@
 ---
+description: >-
+  Active Directory security notes for Access token, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: key
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Jeton d'accès
+# Access token
 
-#### Définition
+#### Definition
 
-Un **access token** est un objet Windows qui décrit le contexte de sécurité d’un processus ou d’un thread.
+An **access token** is a Windows object that describes the security context of a process or thread.
 
-Lorsqu’un utilisateur se connecte, Windows vérifie ses identifiants.
+When a user logs in, Windows checks their credentials.
 
-Si l’authentification réussit, le système génère un token d’accès.
+If the authentication is successful, the system generates an access token.
 
-Chaque processus lancé au nom de cet utilisateur reçoit une copie de ce token.
+Each process launched on behalf of this user receives a copy of this token.
 
-#### Contenu d’un token
+#### Content of a token
 
 Un token peut contenir :
 
-* le SID de l’utilisateur ;
-* les SID des groupes ;
-* les privilèges ;
-* le niveau d’intégrité ;
+* the user’s SID;
+* group SIDs;
+* privileges;
+* the level of integrity;
 * le type de token ;
-* la logon session associée ;
-* les informations liées à l’élévation UAC.
+* the associated session logon;
+* UAC elevation related information.
 
-#### Utilité du token
+#### Usefulness of the token
 
-Windows utilise le token pour déterminer si un processus ou un thread peut accéder à un objet sécurisé.
+Windows uses the token to determine whether a process or thread can access a secure object.
 
-Exemples d’objets sécurisés :
+Examples of secure objects:
 
-* fichier ;
+* file ;
 * dossier ;
-* clé de registre ;
+* registry key;
 * service ;
 * processus ;
-* partage réseau ;
+* network sharing;
 * objet Active Directory.
 
-Lorsqu’un processus tente d’accéder à une ressource, Windows compare :
+When a process tries to access a resource, Windows compares:
 
 ```bash
-Token de l’utilisateur
+User token
         ↓
-Permissions de l’objet
+Object permissions
         ↓
-Accès autorisé ou refusé
+Access allowed or denied
 ```
 
 {% embed url="https://learn.microsoft.com/en-us/sysinternals/downloads/process-explorer" %}

@@ -1,20 +1,42 @@
 ---
+description: >-
+  Active Directory security notes for Difference Between ACL, DACL, SACL, and ACE, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: shield-halved
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Différence entre ACL, DACL, SACL et ACE
+# Difference Between ACL, DACL, SACL, and ACE
 
-| Élément | Signification                     | Rôle                             |
+#Difference between ACL, DACL, SACL and ACE
+
+| Element | Meaning | Role |
 | ------- | --------------------------------- | -------------------------------- |
-| ACL     | Access Control List               | Liste de contrôle d’accès        |
-| DACL    | Discretionary Access Control List | Définit qui a accès à l’objet    |
-| SACL    | System Access Control List        | Définit ce qui est audité        |
-| ACE     | Access Control Entry              | Entrée individuelle dans une ACL |
+| LCD | Access Control List | Access Control List |
+| DACL | Discretionary Access Control List | Defines who has access to the object |
+| SACL | System Access Control List | Defines what is audited |
+| ACE | Access Control Entry | Individual entry in an ACL |
 
-À retenir :
+To remember:
 
 * la **DACL** contrôle les permissions ;
 * la **SACL** contrôle l’audit ;
-* une **ACE** est une ligne précise dans une ACL.
+* An **ACE** is a specific line in an ACL.
 
 <figure><img src="../../.gitbook/assets/image (3246).png" alt=""><figcaption></figcaption></figure>

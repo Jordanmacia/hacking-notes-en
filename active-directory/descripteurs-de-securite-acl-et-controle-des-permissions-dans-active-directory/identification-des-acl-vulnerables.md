@@ -1,28 +1,48 @@
 ---
+description: >-
+  Active Directory security notes for Identifying Vulnerable ACLs, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: shield-halved
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Identification des ACL vulnérables
+# Identifying Vulnerable ACLs
 
-Pour commencer l’analyse, on peut filtrer les ACL d’un groupe sensible, par exemple le groupe des administrateurs du domaine.
+To begin the analysis, you can filter the ACLs of a sensitive group, for example the domain administrators group.
 
 <details>
 
-<summary><strong>Liste des ACE vulnérables</strong></summary>
+<summary><strong>List of vulnerable ACEs</strong></summary>
 
-**ForceChangePassword** : donne la capacité de modifier le mot de passe de l’utilisateur cible sans connaître son mot de passe actuel. Peut être abusé avec `Set-DomainUserPassword`.
+**ForceChangePassword**: Provides the ability to change the target user's password without knowing their current password. Can be abused with `Set-DomainUserPassword`.
 
-**AddMembers** : donne la capacité d’ajouter des utilisateurs, groupes ou ordinateurs arbitraires au groupe cible. Peut être abusé avec `Add-DomainGroupMember`.
+**AddMembers**: Provides the ability to add arbitrary users, groups or computers to the target group. Can be abused with `Add-DomainGroupMember`.
 
-**GenericAll** : donne un contrôle total sur l’objet. Cela inclut, par exemple, la possibilité d’ajouter d’autres utilisateurs à un groupe, de changer le mot de passe d’un utilisateur sans connaître son mot de passe actuel, ou d’enregistrer un SPN sur un objet utilisateur. Peut être abusé avec `Set-DomainUserPassword` ou `Add-DomainGroupMember`.
+**GenericAll**: gives full control over the object. This includes, for example, the ability to add other users to a group, change a user's password without knowing their current password, or save an SPN on a user object. Can be abused with `Set-DomainUserPassword` or `Add-DomainGroupMember`.
 
-**GenericWrite** : donne la capacité de modifier n’importe quel attribut non protégé de l’objet cible. Par exemple, modifier l’attribut `scriptPath` d’un utilisateur cible afin que cet utilisateur exécute les commandes ou exécutables spécifiés lors de sa prochaine connexion. Peut être abusé avec `Set-DomainObject`.
+**GenericWrite**: gives the ability to modify any unprotected attribute of the target object. For example, modify the `scriptPath` attribute of a target user so that that user runs the specified commands or executables the next time they log in. Can be abused with `Set-DomainObject`.
 
-**WriteOwner** : donne la capacité de modifier le propriétaire de l’objet cible. Une fois que le propriétaire de l’objet a été changé vers un utilisateur contrôlé par l’attaquant, celui-ci peut manipuler l’objet selon les permissions qu’il se donne ensuite. Peut être abusé avec `Set-DomainObjectOwner`.
+**WriteOwner**: gives the ability to modify the owner of the target object. Once the owner of the object has been changed to a user controlled by the attacker, the attacker can manipulate the object according to the permissions he then gives himself. Can be abused with `Set-DomainObjectOwner`.
 
-**WriteDACL** : donne la capacité d’écrire une nouvelle ACE dans la DACL de l’objet cible. Par exemple, un attaquant peut ajouter une nouvelle ACE dans la DACL de l’objet cible afin de s’accorder le contrôle total sur cet objet. Peut être abusé avec `Add-NewADObjectAccessControlEntry`.
+**WriteDACL**: gives the ability to write a new ACE in the DACL of the target object. For example, an attacker can add a new ACE in the DACL of the target object in order to grant themselves full control over this object. Can be abused with `Add-NewADObjectAccessControlEntry`.
 
-**AllExtendedRights** : donne la capacité d’effectuer toutes les actions associées aux droits étendus Active Directory sur l’objet cible. Par exemple, ajouter des utilisateurs à un groupe ou forcer le changement du mot de passe d’un utilisateur cible. Peut être abusé avec `Set-DomainUserPassword` ou `Add-DomainGroupMember`.
+**AllExtendedRights**: Provides the ability to perform all actions associated with Active Directory extended rights on the target object. For example, adding users to a group or forcing a target user's password to change. Can be abused with `Set-DomainUserPassword` or `Add-DomainGroupMember`.
 
 </details>
 
@@ -32,18 +52,18 @@ Get-DomainObjectAcl -Identity "Admins. del dominio"
 ```
 {% endcode %}
 
-Selon la langue du système, le groupe peut aussi apparaître sous le nom :
+Depending on the system language, the group may also appear under the name:
 
 ```bash
 Admins. del dominio
 ```
 
-ou :
+or:
 
 ```bash
 Domain Admins
 ```
 
-Cette commande retourne les permissions appliquées à l’objet, mais les identités apparaissent souvent sous forme de **SID**.
+This command returns the permissions applied to the object, but identities often appear as **SID**.
 
 <figure><img src="../../.gitbook/assets/image (3249).png" alt=""><figcaption></figcaption></figure>

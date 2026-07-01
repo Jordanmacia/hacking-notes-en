@@ -1,12 +1,32 @@
 ---
+description: >-
+  Active Directory security notes for Scan ACLs with Invoke-ACLScanner, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: shield-halved
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Scan des ACL avec Invoke-ACLScanner
+# Scan ACLs with Invoke-ACLScanner
 
-`Invoke-ACLScanner` permet d’identifier les ACL intéressantes ou non standards dans Active Directory.
+`Invoke-ACLScanner` allows you to identify interesting or non-standard ACLs in Active Directory.
 
-On lance le scan avec :
+We start the scan with:
 
 {% code overflow="wrap" %}
 ```powershell

@@ -1,22 +1,42 @@
 ---
-icon: diagram-project
+description: >-
+  Active Directory security notes for BloodHound Custom Queries, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
+icon: magnifying-glass
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Requêtes personnalisées BloodHound
+# BloodHound Custom Queries
 
-### Objectif
+### Objective
 
-Les **custom queries** permettent d’ajouter des requêtes personnalisées dans BloodHound.
+**custom queries** allow you to add custom queries in BloodHound.
 
 {% embed url="https://github.com/hausec/Bloodhound-Custom-Queries" %}
 
 {% embed url="https://github.com/CompassSecurity/BloodHoundQueries" %}
 
-Elles servent à trouver plus rapidement :
+They are used to find more quickly:
 
-* des chemins spécifiques ;
+* specific paths;
 * des mauvaises configurations ;
-* des utilisateurs privilégiés ;
-* des groupes sensibles ;
+* privileged users;
+* sensitive groups;
 * des relations dangereuses ;
-* des délégations mal configurées.
+* poorly configured delegations.

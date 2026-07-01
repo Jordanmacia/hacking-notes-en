@@ -1,18 +1,38 @@
 ---
+description: >-
+  Active Directory security notes for Local Privilege Example, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: key
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Exemple de privilège local
+# Local Privilege Example
 
-### Ajouter un utilisateur du domaine au groupe Administrateurs local
+### Add a domain user to the local Administrators group
 
-Dans le lab, on peut ajouter `user1` au groupe local des administrateurs :
+In the lab, you can add `user1` to the local administrators group:
 
 ```bash
 net localgroup administradores whoami\user1 /add
 ```
 
-Selon la langue du système, le groupe peut s’appeler :
+Depending on the system language, the group may be called:
 
 ```bash
 Administrateurs
@@ -20,16 +40,16 @@ Administradores
 Administrators
 ```
 
-Cette étape permet à `user1` d’obtenir des privilèges locaux sur la machine.
+This step allows `user1` to gain local privileges on the machine.
 
-### Objectif
+### Objective
 
-Avec des privilèges administrateur locaux, un utilisateur peut accéder à davantage d’informations sensibles sur le poste.
+With local administrator privileges, a user can access more sensitive information on the workstation.
 
-Cela inclut potentiellement :
+This potentially includes:
 
-* les processus protégés ;
-* les fichiers système ;
+* protected processes;
+* system files;
 * certaines zones du registre ;
-* les sessions en mémoire ;
+* sessions in memory;
 * les secrets locaux.

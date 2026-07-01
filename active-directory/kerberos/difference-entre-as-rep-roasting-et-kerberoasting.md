@@ -1,10 +1,30 @@
 ---
+description: >-
+  Active Directory security notes for Difference between AS-REP Roasting and Kerberoasting, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: ticket
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Différence entre AS-REP Roasting et Kerberoasting
+# Difference between AS-REP Roasting and Kerberoasting
 
-| Technique       | Cible                              | Condition                  | Authentification requise | Donnée récupérée   |
+| Technical | Target | Condition | Authentication required | Data retrieved |
 | --------------- | ---------------------------------- | -------------------------- | ------------------------ | ------------------ |
-| AS-REP Roasting | Utilisateurs sans préauth Kerberos | `DONT_REQ_PREAUTH` activé  | Non, dans certains cas   | AS-REP chiffré     |
-| Kerberoasting   | Comptes avec SPN                   | Compte de service avec SPN | Oui, généralement        | Ticket TGS chiffré |
+| AS-REP Roasting | Users without Kerberos preauth | `DONT_REQ_PREAUTH` enabled | No, in some cases | Encrypted AS-REP |
+| Kerberoasting | Accounts with SPN | Service account with SPN | Yes, generally | Encrypted TGS ticket |

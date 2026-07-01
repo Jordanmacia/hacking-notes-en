@@ -1,24 +1,44 @@
 ---
+description: >-
+  Active Directory security notes for What is an ACL?, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: shield-halved
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Qu’est-ce qu’une ACL ?
+# What is an ACL?
 
-Une **ACL**, ou **Access Control List**, est une liste qui définit les permissions appliquées à un objet.
+An **ACL**, or **Access Control List**, is a list that defines the permissions applied to an object.
 
-Dans l’interface graphique Windows, on peut la consulter dans :
+In the Windows graphical interface, it can be consulted in:
 
 ```bash
-Propriétés de l’objet → Sécurité → Avancé
+Object Properties -> Security -> Advanced
 ```
 
 Une ACL permet de voir :
 
-* quels utilisateurs ont des permissions sur l’objet ;
-* quels groupes ont des permissions sur l’objet ;
-* quels droits sont accordés ;
-* quels droits sont hérités ;
-* quels droits sont explicitement définis.
+* which users have permissions on the object;
+* which groups have permissions on the object;
+* what rights are granted;
+* what rights are inherited;
+* what rights are explicitly defined.
 
 {% embed url="https://learn.microsoft.com/en-us/windows/win32/secauthz/security-descriptors" %}
 

@@ -1,18 +1,38 @@
 ---
+description: >-
+  Active Directory security notes for Password Spraying with Kerberos, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: ticket
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Pulvérisation de mots de passe avec Kerberos
+# Password Spraying with Kerberos
 
-### Principe
+### Principle
 
-Le **password spraying** consiste à tester un même mot de passe sur plusieurs utilisateurs.
+**Password Spraying** consists of testing the same password on several users.
 
-Contrairement à une brute force classique, on évite de tester beaucoup de mots de passe sur un seul compte, ce qui réduit le risque de verrouillage de compte.
+Unlike a classic brute force, we avoid testing many passwords on a single account, which reduces the risk of account locking.
 
-### Password spray avec Kerbrute
+### Password spray with Kerbrute
 
-Exemple avec un mot de passe spécifique :
+Example with a specific password:
 
 {% code overflow="wrap" %}
 ```bash
@@ -20,13 +40,13 @@ kerbrute passwordspray -d whoami.local --dc dc01.whoami.local usernames.txt 'Pas
 ```
 {% endcode %}
 
-Cette commande teste le mot de passe `Password123` sur tous les utilisateurs listés dans `usernames.txt`.
+This command tests the password `Password123` on all users listed in `usernames.txt`.
 
 <figure><img src="../../.gitbook/assets/image (3282).png" alt=""><figcaption></figcaption></figure>
 
-### Brute force sur un utilisateur précis
+### Brute force on a specific user
 
-Si on veut tester plusieurs mots de passe sur un utilisateur spécifique :
+If we want to test several passwords on a specific user:
 
 {% code overflow="wrap" %}
 ```bash
@@ -38,15 +58,15 @@ Ici, `passwords.txt` contient une liste de mots de passe.
 
 <figure><img src="../../.gitbook/assets/image (3283).png" alt=""><figcaption></figcaption></figure>
 
-### Brute force avec couples utilisateur/mot de passe
+### Brute force with user/password pairs
 
-On peut aussi utiliser un fichier contenant des couples au format :
+We can also use a file containing couples in the format:
 
 ```
 username:password
 ```
 
-Exemple :
+Example:
 
 ```
 Administrator:password12345
@@ -54,7 +74,7 @@ Jordan:hello1453
 user1:Password123
 ```
 
-Commande :
+Order :
 
 {% code overflow="wrap" %}
 ```bash

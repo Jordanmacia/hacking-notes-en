@@ -1,24 +1,44 @@
 ---
+description: >-
+  Active Directory security notes for Primary and Impersonation Tokens, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: key
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Jeton principal et jeton d'usurpation
+# Primary and Impersonation Tokens
 
-#### Token principal
+#### Primary Token
 
-Chaque processus possède un **token principal**.
+Each process has a **primary token**.
 
-Ce token décrit le contexte de sécurité du compte utilisateur associé au processus.
+This token describes the security context of the user account associated with the process.
 
-Par défaut, Windows utilise ce token lorsqu’un processus interagit avec un objet sécurisé.
+By default, Windows uses this token when a process interacts with a secure object.
 
-#### Token d’impersonation
+#### Impersonation Token
 
-Un thread peut aussi utiliser un **token d’impersonation**.
+A thread can also use an **impersonation token**.
 
-L’impersonation permet à un thread d’agir temporairement avec le contexte de sécurité d’un autre utilisateur ou client.
+Impersonation allows a thread to temporarily act with the security context of another user or client.
 
-Un thread qui impersonne un client peut donc posséder :
+A thread that impersonates a client can therefore have:
 
-* un token principal ;
-* un token d’impersonation.
+* a primary token;
+* an impersonation token.

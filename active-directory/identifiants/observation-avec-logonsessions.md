@@ -1,21 +1,41 @@
 ---
+description: >-
+  Active Directory security notes for Observing sessions with LogonSessions, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: key
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Observation des sessions avec LogonSessions
+# Observing sessions with LogonSessions
 
-Depuis une PowerShell lancée sur la machine, on peut exécuter :
+From a PowerShell launched on the machine, you can execute:
 
 ```bash
 .\logonsession64.exe
 ```
 
-Dans le lab, on peut observer que certaines informations liées à des utilisateurs du domaine sont présentes en mémoire, par exemple sous forme de session :
+In the lab, we can observe that certain information linked to users in the domain is present in memory, for example in the form of a session:
 
 ```bash
 Cached Interactive
 ```
 
-Cela indique qu’un utilisateur s’est déjà authentifié sur la machine et que Windows conserve certaines informations nécessaires au fonctionnement de la session.
+This indicates that a user has already authenticated on the machine and that Windows retains some information necessary for the session to function.
 
 <figure><img src="../../.gitbook/assets/{1E889706-DAAC-468A-997A-15DAC5F80399}.png" alt=""><figcaption></figcaption></figure>

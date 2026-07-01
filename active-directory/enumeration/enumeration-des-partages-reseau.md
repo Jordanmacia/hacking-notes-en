@@ -1,10 +1,30 @@
 ---
+description: >-
+  Active Directory security notes for Network Share Enumeration, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: magnifying-glass
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Énumération des partages réseau
+# Network Share Enumeration
 
-### Trouver les partages du domaine
+### Find domain shares
 
 {% code overflow="wrap" %}
 ```powershell
@@ -12,14 +32,14 @@ Find-DomainShare
 ```
 {% endcode %}
 
-Cette commande recherche les ressources partagées accessibles sur le domaine.
+This command searches for shared resources accessible on the domain.
 
-Exemples de partages intéressants :
+Examples of interesting shares:
 
 * `SYSVOL`
 * `NETLOGON`
-* partages utilisateurs ;
+* user shares;
 * partages administratifs ;
-* dossiers contenant des scripts ou configurations.
+* folders containing scripts or configuration files.
 
 <figure><img src="../../.gitbook/assets/{B156C546-AB8D-4ACE-8925-43B6698CB6C5}.png" alt=""><figcaption></figcaption></figure>

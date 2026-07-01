@@ -1,74 +1,94 @@
 ---
+description: >-
+  Active Directory security notes for Remote SAM Enumeration, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: magnifying-glass
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Énumération distante de SAM
+# Remote SAM Enumeration
 
-### Principe
+### Principle
 
 SAM signifie **Security Account Manager**.
 
-Il contient des informations sur :
+It contains information about:
 
 * les comptes locaux ;
-* les groupes locaux ;
-* les appartenances aux groupes locaux.
+* local groups;
+* memberships in local groups.
 
-Sur les anciennes versions de Windows, avant Windows 10 et Windows Server 2016, il était souvent possible d’énumérer certaines informations SAM à distance sans privilèges élevés.
+On older versions of Windows, before Windows 10 and Windows Server 2016, it was often possible to enumerate certain SAM information remotely without elevated privileges.
 
-### Énumérer les groupes locaux d’une machine distante
+### Enumerate local groups of a remote machine
 
-Avec PowerView :
+With PowerView:
 
 ```powershell
 Get-NetLocalGroup -ComputerName WS02
 ```
 
-Cette commande tente de récupérer les groupes locaux présents sur `WS02`.
+This command attempts to retrieve the local groups present on `WS02`.
 
 ### Alternative sans PowerView
 
-Avec PowerShell remoting :
+With PowerShell Remoting:
 
 ```powershell
 Invoke-Command -ScriptBlock { Get-LocalGroupMember -Group Administradores } -ComputerName WS02
 ```
 
-Cette commande exécute `Get-LocalGroupMember` directement sur `WS02`.
+This command executes `Get-LocalGroupMember` directly on `WS02`.
 
-Elle nécessite généralement que :
+It generally requires that:
 
-* PowerShell Remoting soit activé ;
-* l’utilisateur ait les droits nécessaires ;
-* les règles réseau et pare-feu l’autorisent.
+* PowerShell Remoting is enabled;
+* the user has the necessary rights;
+* network and firewall rules allow it.
 
-### Voir les utilisateurs connectés à une machine distante
+### View users connected to a remote machine
 
-Avec PowerView :
+With PowerView:
 
 ```powershell
 Get-NetLoggedon
 ```
 
-Cette commande permet d’identifier les utilisateurs actuellement authentifiés sur une machine.
+This command identifies the users currently authenticated on a machine.
 
-Elle est utile pour savoir :
+It is useful to know:
 
-* où un utilisateur est connecté ;
-* si un administrateur est actif sur une machine ;
-* quelles machines peuvent être intéressantes pour une analyse plus poussée.
+* where a user is logged in;
+* if an administrator is active on a machine;
+* which machines may be of interest for further analysis.
 
-### Voir les sessions ouvertes vers sa machine
+### See the sessions opened to your machine
 
-Avec PowerView :
+With PowerView:
 
 ```powershell
 Get-NetSession
 ```
 
-Cette commande affiche les sessions SMB établies vers la machine.
+This command displays the SMB sessions established to the machine.
 
-Par exemple, si un utilisateur tente d’accéder à :
+For example, if a user tries to access:
 
 ```bash
 \\WS01\c$
@@ -76,4 +96,4 @@ Par exemple, si un utilisateur tente d’accéder à :
 
 <figure><img src="../../.gitbook/assets/image (3196).png" alt=""><figcaption></figcaption></figure>
 
-Alors la connexion peut apparaître dans les sessions visibles.
+Then the connection can appear in visible sessions.

@@ -1,26 +1,46 @@
 ---
+description: >-
+  Active Directory security notes for Interactive authentication, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: key
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Authentification interactive
+# Interactive authentication
 
-#### Définition
+#### Definition
 
-L’authentification est dite **interactive** lorsque l’utilisateur fournit directement ses informations de connexion.
+Authentication is said to be **interactive** when the user directly provides their connection information.
 
 Exemples :
 
-* connexion via l’écran de login Windows ;
-* ouverture d’une session locale ;
-* saisie directe d’un nom d’utilisateur et d’un mot de passe.
+* connection via the Windows login screen;
+* local session opening;
+* direct entry of a username and password.
 
-Dans ce cas, la **LSA** réalise l’authentification interactive.
+In this case, the **LSA** performs interactive authentication.
 
-Si l’authentification réussit :
+If authentication succeeds:
 
-1. une logon session est créée ;
-2. des informations d’identification sont stockées pour la session ;
-3. un token d’accès est généré ;
-4. les processus lancés par l’utilisateur héritent de ce contexte de sécurité.
+1. a logon session is created;
+2. credentials are stored for the session;
+3. an access token is generated;
+4. processes launched by the user inherit this security context.
 
 <figure><img src="../../.gitbook/assets/image (3287).png" alt="" width="384"><figcaption></figcaption></figure>

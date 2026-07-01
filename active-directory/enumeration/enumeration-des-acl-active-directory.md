@@ -1,34 +1,54 @@
 ---
+description: >-
+  Active Directory security notes for Active Directory ACL Enumeration, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: magnifying-glass
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Énumération des ACL Active Directory
+# Active Directory ACL Enumeration
 
-### Principe
+### Principle
 
-Les ACL, ou **Access Control Lists**, définissent les permissions appliquées à un objet Active Directory.
+ACLs, or **Access Control Lists**, define the permissions applied to an Active Directory object.
 
 Elles permettent de savoir qui peut :
 
 * lire un objet ;
 * modifier un objet ;
-* changer le mot de passe ;
-* ajouter un membre à un groupe ;
-* prendre le contrôle d’un objet ;
-* déléguer des permissions.
+* change password ;
+* add a member to a group;
+* take control of an object;
+* delegate permissions.
 
-### Lister les ACL
+### List ACLs
 
 ```powershell
 Get-ObjectAcl
 ```
 
-### ACL d’un objet précis
+### ACL of a specific object
 
 ```powershell
 Get-ObjectAcl -SamAccountName user1
 ```
 
-Cette commande permet d’analyser les permissions appliquées à l’utilisateur `user1`.
+This command allows you to analyze the permissions applied to the user `user1`.
 
 <figure><img src="../../.gitbook/assets/image (3210).png" alt=""><figcaption></figcaption></figure>

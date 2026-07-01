@@ -1,10 +1,30 @@
 ---
-icon: folder-tree
+description: >-
+  Active Directory security notes for LDAP Search, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
+icon: magnifying-glass
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Recherche LDAP
+# LDAP Search
 
-### Tester l’accès LDAP anonyme
+### Test anonymous LDAP access
 
 {% code overflow="wrap" %}
 ```bash
@@ -12,11 +32,11 @@ ldapsearch -x -H ldap://172.16.0.100 -b "DC=whoami,DC=local"
 ```
 {% endcode %}
 
-Cette commande tente d’interroger LDAP sans authentification.
+This command attempts to query LDAP without authentication.
 
-Dans beaucoup d’environnements modernes, l’accès anonyme est limité ou désactivé.
+In many modern environments, anonymous access is limited or disabled.
 
-### Connexion LDAP avec identifiants
+### LDAP connection with credentials
 
 {% code overflow="wrap" %}
 ```bash
@@ -24,19 +44,19 @@ ldapsearch -x -H ldap://172.16.0.100 -D 'WHOAMI\user1' -w 'password' -b "DC=whoa
 ```
 {% endcode %}
 
-Explication :
+Explanation:
 
-| Option | Rôle                                |
+| Option | Role                                |
 | ------ | ----------------------------------- |
-| `-x`   | Authentification simple             |
-| `-H`   | Adresse du serveur LDAP             |
-| `-D`   | Identité utilisée pour se connecter |
-| `-w`   | Mot de passe                        |
-| `-b`   | Base DN de recherche                |
+| `-x` | Simple authentication |
+| `-H` | LDAP server address |
+| `-D` | Identity used to log in |
+| `-w` | Password |
+| `-b` | Search DN database |
 
 <figure><img src="../../.gitbook/assets/image (3214).png" alt=""><figcaption></figcaption></figure>
 
-### Énumérer les utilisateurs dans `CN=Users`
+### List users in `CN=Users`
 
 {% code overflow="wrap" %}
 ```bash
@@ -44,11 +64,11 @@ ldapsearch -x -H ldap://172.16.0.100 -D 'WHOAMI\user1' -w 'password' -b "CN=User
 ```
 {% endcode %}
 
-Ici, on cherche dans le conteneur standard `Users`.
+Here, we are looking in the standard container `Users`.
 
-### Énumérer une OU
+### List an OU
 
-Si les utilisateurs sont dans une unité organisationnelle, on utilise `OU` au lieu de `CN` :
+If the users are in an organizational unit, we use `OU` instead of `CN`:
 
 {% code overflow="wrap" %}
 ```bash
@@ -56,15 +76,15 @@ ldapsearch -x -H ldap://172.16.0.100 -D 'WHOAMI\user1' -w 'password' -b "OU=User
 ```
 {% endcode %}
 
-Différence importante :
+Important difference:
 
-| Élément | Signification                             |
+| Element | Meaning |
 | ------- | ----------------------------------------- |
-| `CN`    | Common Name, conteneur ou objet classique |
+| `CN`    | Common Name, container, or standard object |
 | `OU`    | Organizational Unit                       |
 | `DC`    | Domain Component                          |
 
-### Rechercher un utilisateur précis
+### Search for a specific user
 
 {% code overflow="wrap" %}
 ```bash
@@ -72,11 +92,11 @@ ldapsearch -x -H ldap://172.16.0.100 -D 'WHOAMI\user1' -w 'password' -b "CN=user
 ```
 {% endcode %}
 
-Cette commande cible directement l’objet `user1`.
+This command directly targets the `user1` object.
 
 <figure><img src="../../.gitbook/assets/image (3215).png" alt=""><figcaption></figcaption></figure>
 
-### Énumérer les ordinateurs
+### List computers
 
 {% code overflow="wrap" %}
 ```bash
@@ -84,9 +104,9 @@ ldapsearch -x -H ldap://172.16.0.100 -D 'WHOAMI\user1' -w 'password' -b "CN=comp
 ```
 {% endcode %}
 
-Attention : dans Active Directory, le conteneur standard s’appelle généralement `CN=Computers`.
+Please note: in Active Directory, the standard container is generally called `CN=Computers`.
 
-### Énumérer le groupe Administrateurs intégré
+### List the built-in Administrators group
 
 {% code overflow="wrap" %}
 ```bash
@@ -94,20 +114,20 @@ ldapsearch -x -H ldap://172.16.0.100 -D 'WHOAMI\user1' -w 'password' -b "CN=Admi
 ```
 {% endcode %}
 
-Cette commande cible le groupe local intégré `Administradores` dans le conteneur `Builtin`.
+This command targets the built-in local group `Administradores` in the `Builtin` container.
 
 <figure><img src="../../.gitbook/assets/image (3216).png" alt=""><figcaption></figcaption></figure>
 
-### Trouver le DN d’un utilisateur
+### Find the DN of a user
 
 ```bash
 ldapsearch -x -H ldap://172.16.0.100 -D 'WHOAMI\user1' -w 'password' -b "CN=user1,CN=Users,DC=whoami,DC=local" | grep dn
 ```
 
-Exemple de résultat :
+Example result:
 
 ```bash
 CN=user1,CN=Users,DC=whoami,DC=local
 ```
 
-* Le **DN**, ou **Distinguished Name**, est le chemin LDAP complet de l’objet.
+* The **DN**, or **Distinguished Name**, is the full LDAP path of the object.

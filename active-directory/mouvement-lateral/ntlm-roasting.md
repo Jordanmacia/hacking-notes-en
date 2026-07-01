@@ -1,10 +1,30 @@
 ---
-icon: ticket
+description: >-
+  Active Directory security notes for NTLM Roasting, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
+icon: right-left
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
 # NTLM Roasting
 
-Depuis une machine Windows, nous provoquons d’abord une authentification NTLM.
+From a Windows machine, we first cause NTLM authentication.
 
 {% code overflow="wrap" %}
 ```bash
@@ -12,17 +32,17 @@ dir \\172.16.0.10\c$
 ```
 {% endcode %}
 
-Si nous capturons le trafic dans Wireshark, nous pouvons filtrer sur `NTLMSSP`.
+If we capture traffic in Wireshark, we can filter on `NTLMSSP`.
 
 <figure><img src="../../.gitbook/assets/image (22).png" alt=""><figcaption></figcaption></figure>
 
-Nous récupérons alors le challenge envoyé par le serveur.
+We then retrieve the challenge sent by the server.
 
 * 9dcfb27e14194959
 
 <figure><img src="../../.gitbook/assets/image (23).png" alt="" width="563"><figcaption></figcaption></figure>
 
-Dans la réponse, nous retrouvons aussi la partie chiffrée envoyée par le client.
+In the response, we also find the encrypted part sent by the client.
 
 {% code overflow="wrap" %}
 ```bash
@@ -32,19 +52,19 @@ d4742b082e949c7f93311599134ffb9b01010000000000003f0436849deedc01edafeed4fed853a4
 
 <figure><img src="../../.gitbook/assets/image (24).png" alt=""><figcaption></figcaption></figure>
 
-Nous relevons également le `NTProofStr`.
+We also note the `NTProofStr`.
 
 * d4742b082e949c7f93311599134ffb9b
 
 <figure><img src="../../.gitbook/assets/image (26).png" alt=""><figcaption></figcaption></figure>
 
-Enfin, il faut identifier le nom d’utilisateur qui effectue la requête.
+Finally, you must identify the user name making the request.
 
 * Administrator
 
 <figure><img src="../../.gitbook/assets/image (25).png" alt=""><figcaption></figcaption></figure>
 
-Toutes ces valeurs sont ensuite assemblées dans le format attendu par l’outil de cassage.
+All these values ​​are then assembled into the format expected by the breaking tool.
 
 {% code overflow="wrap" %}
 ```bash
@@ -58,7 +78,7 @@ Administrador::WHOAMI:9dcfb27e14194959:d4742b082e949c7f93311599134ffb9b:01010000
 ```
 {% endcode %}
 
-Depuis Linux, nous pouvons alors tenter de casser la réponse NTLMv2.
+From Linux, we can then attempt to break the NTLMv2 response.
 
 {% code overflow="wrap" %}
 ```bash

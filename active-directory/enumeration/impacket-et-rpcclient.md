@@ -1,12 +1,32 @@
 ---
+description: >-
+  Active Directory security notes for Impacket and rpcclient, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: magnifying-glass
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Impacket et rpcclient
+# Impacket and rpcclient
 
 ### Configuration DNS locale
 
-Sur la machine Linux, on ajoute les résolutions DNS dans `/etc/hosts` :
+On the Linux machine, we add the DNS resolutions in `/etc/hosts`:
 
 {% code overflow="wrap" %}
 ```bash
@@ -16,11 +36,11 @@ Sur la machine Linux, on ajoute les résolutions DNS dans `/etc/hosts` :
 ```
 {% endcode %}
 
-Cela permet d’utiliser les noms de machines au lieu des adresses IP.
+This allows machine names to be used instead of IP addresses.
 
-### Énumération avec rpcclient
+### Enumeration with rpcclient
 
-Connexion avec un utilisateur du domaine :
+Connection with a domain user:
 
 {% code overflow="wrap" %}
 ```bash
@@ -30,18 +50,18 @@ rpcclient -U "whoami\user1" WS01.whoami.local
 
 `rpcclient` permet d’interroger certains services RPC Windows.
 
-Il peut servir à énumérer :
+It can be used to list:
 
-* les utilisateurs ;
-* les groupes ;
+* users;
+* groups;
 * certaines informations SAM ;
-* certaines informations de domaine selon les droits disponibles.
+* certain domain information depending on the rights available.
 
 <figure><img src="../../.gitbook/assets/image (3197).png" alt=""><figcaption></figcaption></figure>
 
-### Énumération avec Impacket
+### Enumeration with Impacket
 
-#### samrdump
+#### sync dump
 
 {% code overflow="wrap" %}
 ```bash
@@ -49,7 +69,7 @@ samrdump.py 'whoami/user2'@WS02.whoami.local
 ```
 {% endcode %}
 
-`samrdump.py` permet d’énumérer les informations SAM accessibles à distance.
+`samrdump.py` allows you to list SAM information accessible remotely.
 
 <figure><img src="../../.gitbook/assets/image (3198).png" alt=""><figcaption></figcaption></figure>
 
@@ -61,11 +81,11 @@ secretsdump.py 'whoami/user2'@WS02.whoami.local
 ```
 {% endcode %}
 
-`secretsdump.py` est plus sensible : il est utilisé pour extraire des secrets ou hashes lorsque l’utilisateur possède les droits nécessaires.
+`secretsdump.py` is more sensitive: it is used to extract secrets or hashes when the user has the necessary rights.
 
-Dans un lab, on peut tester avec un utilisateur ayant des permissions élevées.
+In a lab, you can test with a user with elevated permissions.
 
-### Écouter les sessions avec NetView
+### Listen to sessions with NetView
 
 {% code overflow="wrap" %}
 ```bash
@@ -73,9 +93,9 @@ netview.py 'whoami/administrador' -target WS01.whoami.local
 ```
 {% endcode %}
 
-Cette commande permet d’observer certaines sessions ou connexions liées à une machine cible.
+This command allows you to observe certain sessions or connections linked to a target machine.
 
-Ensuite, on peut provoquer une connexion SMB vers la machine :
+Then, we can create an SMB connection to the machine:
 
 {% code overflow="wrap" %}
 ```bash
@@ -83,6 +103,6 @@ dir \\WS01\c$
 ```
 {% endcode %}
 
-Si une session est établie, elle peut être visible avec les outils d’énumération.
+If a session is established, it may be visible with the enumeration tools.
 
 <figure><img src="../../.gitbook/assets/image (3199).png" alt=""><figcaption></figcaption></figure>

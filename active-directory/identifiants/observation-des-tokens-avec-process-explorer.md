@@ -1,55 +1,75 @@
 ---
+description: >-
+  Active Directory security notes for Observing tokens with Process Explorer, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: key
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Observation des tokens avec Process Explorer
+# Observing tokens with Process Explorer
 
-#### Lancer Process Explorer
+#### Launch Process Explorer
 
-On lance Process Explorer dans une session PowerShell administrateur :
+We launch Process Explorer in an administrator PowerShell session:
 
 ```powershell
 .\procexp64.exe
 ```
 
-Ensuite, on ouvre aussi un `cmd` sans droits administrateur.
+Then, we also open a `cmd` without administrator rights.
 
-Cela permet de comparer :
+This allows us to compare:
 
-* un processus élevé ;
-* un processus non élevé ;
-* les tokens associés ;
-* les privilèges disponibles.
+* high process;
+* a non-high process;
+* the associated tokens;
+* the privileges available.
 
 <figure><img src="../../.gitbook/assets/image (3295).png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/image (3296).png" alt=""><figcaption></figcaption></figure>
 
-#### Vérifier le token d’un processus
+#### Check the token of a process
 
-Dans Process Explorer :
+In Process Explorer:
 
 ```bash
-Processus → Propriétés → Security
+Process -> Properties -> Security
 ```
 
-Dans cet onglet, on peut voir :
+In this tab, you can see:
 
-* l’utilisateur associé au processus ;
-* les groupes ;
-* les privilèges ;
-* le niveau d’intégrité ;
+* the user associated with the process;
+* groups;
+* privileges;
+* the level of integrity;
 * la logon session.
 
-#### Exemple dans le lab
+#### Example in the lab
 
-Exemples de logon sessions observées :
+Examples of observed logon sessions:
 
 ```bash
 Administrateur : Logon session 9d72b1
 user1          : Logon session 955ec3
 ```
 
-Cela montre que chaque session possède son propre contexte de sécurité.
+This shows that each session has its own security context.
 
 <figure><img src="../../.gitbook/assets/image (3297).png" alt=""><figcaption></figcaption></figure>

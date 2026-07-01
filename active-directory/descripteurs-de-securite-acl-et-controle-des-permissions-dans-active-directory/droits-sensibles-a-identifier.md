@@ -1,18 +1,38 @@
 ---
+description: >-
+  Active Directory security notes for Sensitive Rights to Identify, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: shield-halved
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Droits sensibles à identifier
+# Sensitive Rights to Identify
 
-Lors de l’analyse des ACL, certains droits sont particulièrement importants.
+When analyzing ACLs, certain rights are particularly important.
 
 | Droit               | Impact potentiel                               |
 | ------------------- | ---------------------------------------------- |
-| `GenericAll`        | Contrôle total sur l’objet                     |
-| `GenericWrite`      | Modification de plusieurs attributs de l’objet |
-| `WriteOwner`        | Possibilité de changer le propriétaire         |
-| `WriteDacl`         | Possibilité de modifier les permissions        |
-| `WriteMembers`      | Possibilité d’ajouter des membres à un groupe  |
-| `AllExtendedRights` | Accès à plusieurs droits étendus sensibles     |
+| `GenericAll`        | Full control over the object                   |
+| `GenericWrite`      | Modification of several object attributes      |
+| `WriteOwner` | Possibility to change the owner |
+| `WriteDACL` | Ability to modify permissions |
+| `WriteMembers` | Ability to add members to a group |
+| `AllExtendedRights` | Access to several sensitive extended rights |
 
-Ces droits peuvent créer des chemins de privilèges dans Active Directory.
+These rights can create privilege paths in Active Directory.

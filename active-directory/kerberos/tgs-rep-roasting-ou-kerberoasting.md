@@ -1,14 +1,34 @@
 ---
+description: >-
+  Active Directory security notes for TGS-REP Roasting / Kerberoasting, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: ticket
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# TGS-REP Roasting ou Kerberoasting
+# TGS-REP Roasting / Kerberoasting
 
-### Principe
+### Principle
 
-Le **Kerberoasting** consiste à demander des tickets de service Kerberos pour des comptes ayant un **SPN**, puis à tenter de casser hors ligne la partie chiffrée du ticket.
+**Kerberoasting** involves querying Kerberos service tickets for accounts with an **SPN**, then attempting to break the encrypted portion of the ticket offline.
 
-Un **SPN**, ou **Service Principal Name**, associe un service à un compte Active Directory.
+An **SPN**, or **Service Principal Name**, associates a service with an Active Directory account.
 
 Exemples de SPN :
 
@@ -21,15 +41,15 @@ MailSrv/MS01.corp.local
 ```
 {% endcode %}
 
-### Objectif
+### Objective
 
 L’objectif du Kerberoasting est de cibler des comptes de service.
 
-Si le mot de passe du compte de service est faible, le ticket récupéré peut être cracké hors ligne.
+If the service account password is weak, the recovered ticket may be cracked offline.
 
-### Vérifier les SPN d’un ordinateur
+### Check a computer’s SPNs
 
-Avec PowerView :
+With PowerView:
 
 {% code overflow="wrap" %}
 ```bash
@@ -37,7 +57,7 @@ Get-NetComputer -Identity WS01
 ```
 {% endcode %}
 
-On peut voir des SPN par défaut comme :
+We can see default SPNs like:
 
 {% code overflow="wrap" %}
 ```powershell

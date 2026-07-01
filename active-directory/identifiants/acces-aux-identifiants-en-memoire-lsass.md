@@ -1,12 +1,32 @@
 ---
+description: >-
+  Active Directory security notes for Access to in-memory credentials: LSASS, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
 icon: key
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
 
-# Accès aux identifiants en mémoire : LSASS
+# Access to in-memory credentials: LSASS
 
-### Qu’est-ce que LSASS ?
+### What is LSASS?
 
-**LSASS**, ou **Local Security Authority Subsystem Service**, est un processus critique de Windows.
+**LSASS**, or **Local Security Authority Subsystem Service**, is a critical Windows process.
 
 Son processus est :
 
@@ -14,24 +34,24 @@ Son processus est :
 lsass.exe
 ```
 
-LSASS gère notamment :
+LSASS manages in particular:
 
-* l’authentification locale ;
-* les sessions utilisateur ;
+* local authentication;
+* user sessions;
 * les tokens ;
 * certaines informations d’identification ;
-* les secrets nécessaires aux mécanismes d’authentification.
+* the secrets necessary for authentication mechanisms.
 
-### Pourquoi LSASS est sensible
+### Why LSASS is sensitive
 
-Si un attaquant obtient des privilèges administrateur sur une machine, il peut tenter d’accéder à la mémoire de LSASS.
+If an attacker gains administrator privileges on a machine, he can attempt to access LSASS memory.
 
-Dans un lab, cela permet de comprendre quels types d’informations peuvent être présents en mémoire.
+In a lab, this allows you to understand what types of information can be present in memory.
 
-Selon la configuration, on peut y retrouver :
+Depending on the configuration, we can find:
 
 * des hashes NTLM ;
 * des tickets Kerberos ;
 * des informations de sessions ;
-* des identifiants mis en cache ;
-* des traces de connexions précédentes.
+* cached credentials;
+* traces of previous connections.
