@@ -51,7 +51,7 @@ X-Forwarded-For: 127.0.0.2
 
 ### **Response Time Measurement**
 
-Send a request with an extremely long **contraseña** for user  wiener:
+Send a request with an extremely long **password** for user `wiener`:
 
 {% code overflow="wrap" %}
 ```bash

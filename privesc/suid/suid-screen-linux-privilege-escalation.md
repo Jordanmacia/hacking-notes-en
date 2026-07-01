@@ -29,7 +29,7 @@ find / -perm -4000 2>/dev/null
 
 <figure><img src="../../.gitbook/assets/image (930).png" alt=""><figcaption></figcaption></figure>
 
-#### Analyse des processus Screen
+#### Screen Process Analysis
 
 To review the processes related to Screen in progress, we use the following command:
 

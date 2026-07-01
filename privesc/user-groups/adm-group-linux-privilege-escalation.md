@@ -30,10 +30,10 @@ find /var/log -group adm 2>/dev/null
 
 <figure><img src="../../.gitbook/assets/Pasted image 20231127224142.png" alt=""><figcaption></figcaption></figure>
 
-We find that we have access to newspapers, for example, from**apache2**:
+We find that we have access to logs, for example from **apache2**:
 
 <figure><img src="../../.gitbook/assets/Pasted image 20231127224031.png" alt=""><figcaption></figcaption></figure>
 
-Souvent, ces documents peuvent contenir des **informations confidentielles** :
+These files often contain **sensitive information**:
 
 <figure><img src="../../.gitbook/assets/Pasted image 20231127224359.png" alt=""><figcaption></figcaption></figure>

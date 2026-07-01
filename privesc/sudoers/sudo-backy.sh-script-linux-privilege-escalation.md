@@ -32,8 +32,8 @@ sudo -l
 **The script checks:**
 
 * That the given JSON file exists,
-* Que chaque chemin dans `directories_to_archive` est sous `/var/` ou `/home/`,
-* Delete `../` sequences via `jq`.
+* That each path in `directories_to_archive` is under `/var/` or `/home/`,
+* Removes `../` sequences via `jq`.
 
 ```bash
 #!/bin/bash
@@ -78,7 +78,7 @@ done
 /usr/bin/backy "$json_file"
 ```
 
-**Contournement :**
+**Bypass:**
 
 A `pwned.json` file is configured:
 
