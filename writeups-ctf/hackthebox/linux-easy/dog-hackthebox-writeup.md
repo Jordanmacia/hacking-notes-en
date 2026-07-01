@@ -249,7 +249,7 @@ We identify the **eval** option, which allows executing arbitrary PHP code.
 
 <figure><img src="../../../.gitbook/assets/image (647).png" alt=""><figcaption></figcaption></figure>
 
-**Lecture de /etc/shadow**
+**Read `/etc/shadow`**
 
 {% code overflow="wrap" %}
 ```bash

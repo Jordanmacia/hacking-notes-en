@@ -47,12 +47,12 @@ The **Audit** tab allows you to define which accesses must be logged.
 
 It is used to keep track of when a user performs certain actions on the object.
 
-Exemples :
+Examples:
 
-* tentative de lecture ;
-* modification ;
-* changement de permissions ;
-* suppression ;
+* read attempt;
+* modification;
+* permission change;
+* deletion;
 * Access denied.
 
 <figure><img src="../../.gitbook/assets/image (3245).png" alt=""><figcaption></figcaption></figure>

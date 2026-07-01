@@ -84,7 +84,7 @@ Using Wappalyzer to determine that the server is using Apache and PHP programmin
 
 <figure><img src="../../../.gitbook/assets/image (1974).png" alt=""><figcaption></figcaption></figure>
 
-#### **Identification de la version de la machine avec WhatWeb :**
+#### **Identify the target version with WhatWeb**
 
 Using WhatWeb to scan the website and identify the version of the machine (Ubuntu) and Apache:
 
@@ -94,7 +94,7 @@ whatweb http://192.168.71.146
 
 <figure><img src="../../../.gitbook/assets/image (1975).png" alt=""><figcaption></figcaption></figure>
 
-## Recognition file "info.php":
+## Reconnaissance of `info.php`
 
 **Search for directories with Gobuster:**
 
@@ -116,11 +116,11 @@ One can observe that there is no deactivated function.
 
 ## Vulnerability File Upload:
 
-After locating the "info.php" file, explore the possibility of downloading files to the server.
+After locating the `info.php` file, explore the possibility of uploading files to the server.
 
 <figure><img src="../../../.gitbook/assets/image (1980).png" alt=""><figcaption></figcaption></figure>
 
-**Interception avec BurpSuite:**
+**Intercept with Burp Suite:**
 
 Use Burp Suite to intercept the request. Change the method from "GET" to "POST".<br>
 
@@ -128,7 +128,7 @@ Use Burp Suite to intercept the request. Change the method from "GET" to "POST".
 
 #### Request to import a text file to the server:
 
-Use the Burp Suite structure below to send a request to download a file named `test.txt`:
+Use the Burp Suite request below to upload a file named `test.txt`:
 
 ```markup
 Content-Type: multipart/form-data; boundary=--pwned
@@ -296,7 +296,7 @@ We try to migrate to another machine using the known\ hosts configuration in the
 
 ### **Abus du Groupe Docker (Privilege Escalation):**
 
-#### Appartenance au groupe [docker](../../../privesc/groupes-utilisateurs/#exemple-de-groupe-docker):
+#### [docker](../../../privesc/groupes-utilisateurs/#exemple-de-groupe-docker) Group Membership:
 
 We observe that we are part of the docker group.
 

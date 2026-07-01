@@ -82,7 +82,7 @@ Using Wappalyzer to determine that the server is using Apache and PHP programmin
 
 <figure><img src="../../../.gitbook/assets/image (1947).png" alt=""><figcaption></figcaption></figure>
 
-**Identification de la version de la machine avec WhatWeb :**\
+**Identify the target version with WhatWeb:**\
 Using WhatWeb to scan the website and identify the version of the machine (Ubuntu) and Apache:
 
 <div data-full-width="true"><figure><img src="../../../.gitbook/assets/image (1937).png" alt=""><figcaption></figcaption></figure></div>
@@ -294,7 +294,7 @@ john --show hash
 
 <figure><img src="../../../.gitbook/assets/image (1753).png" alt=""><figcaption></figcaption></figure>
 
-#### **Migration vers l'utilisateur "admin"**
+#### **Switch to the `admin` User**
 
 Use the decrypted password for the admin user and connect to the system as administrator
 

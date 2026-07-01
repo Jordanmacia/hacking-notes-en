@@ -211,7 +211,7 @@ The user can run `/usr/local/bin/bbot` in root.
 
 <figure><img src="../../../.gitbook/assets/image (517).png" alt=""><figcaption></figcaption></figure>
 
-Contenu de `/usr/local/bin/bbot` :
+Contents of `/usr/local/bin/bbot`:
 
 ```python
 #!/opt/pipx/venvs/bbot/bin/python

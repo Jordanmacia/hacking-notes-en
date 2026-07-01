@@ -26,4 +26,18 @@ layout:
 
 CTF machine writeups focused on practical penetration testing workflows: reconnaissance, enumeration, exploitation, privilege escalation, lateral movement, and post-exploitation notes.
 
+## Keywords
+
+CTF writeups, HackTheBox writeups, VulnHub writeups, Linux machines, Windows machines, enumeration, initial foothold, privilege escalation, Active Directory, web exploitation, service abuse, reverse shell, root flag, user flag.
+
+## Writeup Workflow
+
+1. Start with reconnaissance: Nmap, service banners, web fuzzing, subdomains, and exposed files.
+2. Build an exploitation path from the most reliable finding: credentials, CVE, upload, LFI, command injection, or service abuse.
+3. Stabilize the foothold and document useful files, users, credentials, hashes, and internal services.
+4. Escalate privileges through sudo, SUID, kernel, Windows services, tokens, Active Directory, or misconfigurations.
+5. Keep commands, payloads, screenshots, and proof steps reproducible for later review.
+
+## Platforms
+
 <table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-cube" style="color:$primary;">:cube:</i></h3></td><td><h4>HackTheBox Machines</h4></td><td>Retired HTB machine writeups organized by Linux and Windows difficulty.</td><td><a href="hackthebox/">hackthebox/</a></td></tr><tr><td><h3><i class="fa-square" style="color:$primary;">:square:</i></h3></td><td><h4>VulnHub Machines</h4></td><td>Local vulnerable VM writeups for Linux and Windows practice labs.</td><td><a href="vulnhub/">vulnhub/</a></td></tr></tbody></table>

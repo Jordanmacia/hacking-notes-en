@@ -281,7 +281,7 @@ We create a project with a description containing:
 
 <figure><img src="../../../.gitbook/assets/image (2948).png" alt=""><figcaption></figcaption></figure>
 
-Contenu d’un email :
+Email content:
 
 * jobert@localhost must check the Gitea repository
 

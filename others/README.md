@@ -28,6 +28,18 @@ layout:
 
 Practical pentesting resources for common field tasks: file transfer, reverse shells, pivoting, brute force attacks, shell upgrades, credential extraction, buffer overflow practice, and reporting.
 
+## Keywords
+
+Pentesting resources, reverse shell, file transfer, port forwarding, pivoting, proxychains, chisel, ligolo-ng, brute force, Hashcat, Hydra, shell stabilization, Linux shell upgrade, KeePass dump, Firefox credentials, buffer overflow, reporting, LaTeX report.
+
+## Field Workflow
+
+1. Stabilize shell access and prepare reliable file transfer in both directions.
+2. Establish pivoting, tunneling, and proxy routes to reach internal services.
+3. Validate credentials, crack hashes, and extract useful artifacts from browsers, memory dumps, archives, or key files.
+4. Upgrade limited shells, escape restricted environments, and keep command history clean for reporting.
+5. Use repeatable templates for buffer overflow practice, post-exploitation notes, and final reports.
+
 ## Practical Techniques
 
 <table data-view="cards" data-full-width="false"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-terminal" style="color:$primary;">:terminal:</i></h3></td><td><h4>Reverse Shell Generator</h4></td><td>Payload generation, listeners, and quick reverse shell workflows.</td><td><a href="https://www.revshells.com/">https://www.revshells.com/</a></td></tr><tr><td><h3><i class="fa-route" style="color:$primary;">:route:</i></h3></td><td><h4>Port Forwarding</h4></td><td>Port forwarding, tunneling, and access to internal services.</td><td><a href="port-forwarding-techniques.md">port-forwarding-techniques.md</a></td></tr><tr><td><h3><i class="fa-file-arrow-up" style="color:$primary;">:file-arrow-up:</i></h3></td><td><h4>File Transfer</h4></td><td>Transfer methods across Linux, Windows, and restricted environments.</td><td><a href="file-transfer.md">file-transfer.md</a></td></tr><tr><td><h3><i class="fa-network-wired" style="color:$primary;">:network-wired:</i></h3></td><td><h4>Manual Network Scanning</h4></td><td>Network checks without relying only on automated scanners.</td><td><a href="network-manual-scan.md">network-manual-scan.md</a></td></tr><tr><td><h3><i class="fa-linux" style="color:$primary;">:linux:</i></h3></td><td><h4>Interactive Linux Shell</h4></td><td>Upgrade non-interactive shells and stabilize sessions.</td><td><a href="linux-upgrading-non-interactive-shells.md">linux-upgrading-non-interactive-shells.md</a></td></tr></tbody></table>

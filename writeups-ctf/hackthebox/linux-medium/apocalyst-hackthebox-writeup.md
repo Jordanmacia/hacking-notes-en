@@ -261,7 +261,7 @@ stty rows 44 columns 184
 
 ## **Privilege Escalation**
 
-### **Gestion des droits (/etc/passwd)**
+### **Permission Management (`/etc/passwd`)**
 
 ```bash
 find / -writable 2>/dev/null | grep -vE "/dev|tmp|var|run|lib|proc|sys"
