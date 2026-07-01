@@ -2,9 +2,9 @@
 icon: terminal
 ---
 
-# Sudo (Perl) - Élévation de privilèges Linux
+# Sudo (Perl) - Linux Privilege Escalation
 
-Lors de l'analyse des droits **Sudoers**, on remarque que l'utilisateur a la permission d'exécuter `perl` en tant que **root**. Cela peut être vérifié avec la commande suivante :
+When analyzing rights **sudoers**, it is noted that the user has permission to execute `perl` as **root**. This can be checked with the following command:
 
 ```bash
 sudo -l 
@@ -14,7 +14,7 @@ sudo -l
 
 #### Exploitation
 
-Pour exploiter cette configuration et obtenir un shell avec des privilèges root, il suffit d'injecter la commande suivante :
+To use this configuration and get a shell with root privileges, just inject the following command:
 
 {% embed url="https://gtfobins.github.io/gtfobins/perl/#sudo" %}
 

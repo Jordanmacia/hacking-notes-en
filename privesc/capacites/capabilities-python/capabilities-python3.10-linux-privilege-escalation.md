@@ -2,15 +2,15 @@
 icon: user-lock
 ---
 
-# Capacités (Python3.10) - Élévation de privilèges Linux
+# Capabilities (Python3.10) - Linux Privilege Escalation
 
-Si nous filtrons par les capacités, Python 3.10 apparaît :
+If we filter through the capabilities, Python 3.10 appears:
 
 ```bash
 getcap -r / 2>/dev/null
 ```
 
-Nous utilisons le site web [gtfobins](https://gtfobins.github.io/#+capabilities) pour obtenir de l'aide.
+We use the [gtfobins](https://gtfobins.github.io/#+capabilities) website for help.
 
 <figure><img src="../../../.gitbook/assets/Pasted image 20231127221330.png" alt=""><figcaption></figcaption></figure>
 

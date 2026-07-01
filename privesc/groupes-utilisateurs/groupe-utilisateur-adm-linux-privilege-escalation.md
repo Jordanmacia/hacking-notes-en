@@ -2,11 +2,11 @@
 icon: users
 ---
 
-# Groupe utilisateur (adm) - Élévation de privilèges Linux
+# User Group (adm) - Linux Privilege Escalation
 
-> Le groupe "adm" a généralement des autorisations pour accéder aux journaux système dans le répertoire /var/log et à d'autres ressources liées à l'administration du système.
+> The adm group usually has permissions to access system logs in the /var/log directory and other resources related to system administration.
 
-Avec **find**, nous recherchons tous les journaux du serveur :
+With **find** we search for all server logs:
 
 ```bash
 find /var/log -group adm 2>/dev/null
@@ -14,7 +14,7 @@ find /var/log -group adm 2>/dev/null
 
 <figure><img src="../../.gitbook/assets/Pasted image 20231127224142.png" alt=""><figcaption></figcaption></figure>
 
-Nous constatons que nous avons accès aux journaux, par exemple, d'**apache2** :
+We find that we have access to newspapers, for example, from**apache2**:
 
 <figure><img src="../../.gitbook/assets/Pasted image 20231127224031.png" alt=""><figcaption></figcaption></figure>
 

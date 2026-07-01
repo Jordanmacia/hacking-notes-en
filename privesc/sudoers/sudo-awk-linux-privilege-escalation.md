@@ -2,9 +2,9 @@
 icon: terminal
 ---
 
-# Sudo (awk) - Élévation de privilèges Linux
+# Sudo (awk) - Linux Privilege Escalation
 
-Si nous faisons la commande **sudo -l**, la politique apparaît ainsi
+Run **sudo -l** to inspect the sudo policy:
 
 ```bash
 sudo -l
@@ -12,15 +12,15 @@ sudo -l
 
 <div data-full-width="true"><figure><img src="../../.gitbook/assets/Pasted image 20231119223515.png" alt=""><figcaption></figcaption></figure></div>
 
-Si nous exécutons avec **sudo awk** et qu'il l'accepte, cela signifie qu'il ne demandera pas de mot de passe et qu'il exécute la commande en tant que root :
+If we run with **sudo awk** and accept it, it means that it will not request a password and executes the command as root:
 
 <figure><img src="../../.gitbook/assets/Pasted image 20231119223759.png" alt=""><figcaption></figcaption></figure>
 
-Recherchons sur la page [gtfonbins](https://gtfobins.github.io/) en filtrant par **awk** :
+Search [GTFOBins](https://gtfobins.github.io/) and filter by **awk**:
 
 <figure><img src="../../.gitbook/assets/Pasted image 20231119224104.png" alt=""><figcaption></figcaption></figure>
 
-Enfin, si nous exécutons la commande suivante, nous obtiendrons un **sh en tant que root** :
+Finally, if we execute the following command, we will get a **sh as root**:
 
 <figure><img src="../../.gitbook/assets/Pasted image 20231119224238.png" alt=""><figcaption></figcaption></figure>
 

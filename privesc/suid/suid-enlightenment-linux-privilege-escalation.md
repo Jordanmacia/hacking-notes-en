@@ -2,29 +2,29 @@
 icon: id-card
 ---
 
-# SUID (Enlightenment) - Élévation de privilèges Linux
+# SUID (Enlightenment) - Linux Privilege Escalation
 
-Nous commençons par rechercher les fichiers SUID appartenant à notre utilisateur. Pour ce faire, exécutez la commande suivante :
+We begin by searching for SUID files belonging to our user. To do this, execute the following command:
 
 ```bash
 find / -perm -4000 2>/dev/null
 ```
 
-En analysant la sortie, nous remarquons la présence du binaire **enlightenment**.
+By analyzing the output, we notice the presence of the binary **enlightenment**.
 
 <figure><img src="../../.gitbook/assets/image (769).png" alt=""><figcaption></figcaption></figure>
 
-Nous explorons les vulnérabilités associées à ce binaire. Après quelques recherches, nous identifions un exploit applicable pour la version **0.25.4**.
+We're exploring the vulnerabilities associated with this binary. After some research, we identify an applicable exploit for version **0.25.4**.
 
 {% embed url="https://www.exploit-db.com/exploits/51180" %}
 
 <figure><img src="../../.gitbook/assets/image (770).png" alt=""><figcaption></figcaption></figure>
 
-Cependant, en vérifiant la version actuelle d'Enlightenment installée sur le système, nous trouvons qu'il s'agit de la version **0.23.1**, une version plus ancienne.
+However, by checking the current version of Enlightenment installed on the system, we find that this is the older version **0.23.1**.
 
 <figure><img src="../../.gitbook/assets/image (771).png" alt=""><figcaption></figcaption></figure>
 
-Nous testons l'exploit suivant pour exploiter la vulnérabilité :
+We test the following exploit to exploit vulnerability:
 
 ```bash
 #!/usr/bin/bash
@@ -43,6 +43,6 @@ rm -rf /tmp/net
 ./exploit.sh
 ```
 
-Après l'exécution de l'exploit, nous obtenons un shell avec les privilèges root.
+After performing the exploit, we get a shell with root privileges.
 
 <figure><img src="../../.gitbook/assets/image (772).png" alt=""><figcaption></figcaption></figure>

@@ -2,27 +2,27 @@
 icon: terminal
 ---
 
-# Sudo (journalctl) - Élévation de privilèges Linux
+# Sudo (journalctl) - Linux Privilege Escalation
 
 ## Exploitation de journalctl :
 
 {% hint style="info" %}
-Nous avons trouvé un script, `server-stats.sh`, dans le répertoire `/bin`. Ce script est configuré pour exécuter la commande `/usr/bin/journalctl` avec des privilèges sudo. Cela signifie que nous pouvons exploiter cette commande pour obtenir des privilèges root
+We found a script, `server-stats.sh`, in the `/bin` directory. This script is configured to execute the `/usr/bin/journalctl` command with sudo privileges. This means that we can use this command to get root privileges
 {% endhint %}
 
 <figure><img src="../../.gitbook/assets/image (1141).png" alt=""><figcaption></figcaption></figure>
 
-**Recherche de Vulnérabilité dans GTFOBins :**
+**Search for the GTFOBins technique:**
 
-* En consultant GTFOBins, nous découvrons que `journalctl` peut être utilisé pour élever des privilèges en lançant une commande shell.
+* By consulting GTFOBins, we discover that `journalctl` can be used to raise privileges by launching a shell command.
 
 {% embed url="https://gtfobins.github.io/gtfobins/journalctl/" %}
 
 <figure><img src="../../.gitbook/assets/{8538B02D-B4A2-4564-8B19-6F13D68A4D62}.png" alt=""><figcaption></figcaption></figure>
 
-**Conditions d’Exécution :**
+**Conditions for implementation:**
 
-Pour déclencher cette exploitation, il faut restreindre la taille de la fenêtre de terminal afin d'activer le mode de pagination `less` dans `journalctl`. Ce mode permet d'exécuter des commandes shell via `!`.
+To trigger this operation, the terminal window size must be limited to enable the `less` pagination mode in `journalctl`. This mode allows shell commands to be executed via `!`.
 
 ```bash
 /usr/bin/sudo /usr/bin/journalctl -n5 -unostromo.service
@@ -30,7 +30,7 @@ Pour déclencher cette exploitation, il faut restreindre la taille de la fenêtr
 
 <figure><img src="../../.gitbook/assets/image (1142).png" alt=""><figcaption></figcaption></figure>
 
-Une fois dans le mode `less`, entre la commande suivante pour obtenir un shell root :
+Once in `less` mode, between the following command to get a root shell:
 
 ```bash
 !/bin/sh

@@ -2,35 +2,35 @@
 icon: terminal
 ---
 
-# Sudo (binaire bee) - Élévation de privilèges Linux
+# Sudo (bee Binary) - Linux Privilege Escalation
 
-### **Escalade de privilèges avec le binaire Bee**
+### **Privilege Escalation with the Bee Binary**
 
-Nous vérifions les privilèges sudo :
+We check the sudo privileges:
 
 ```bash
 sudo -l
 ```
 
-Nous pouvons exécuter **/usr/local/bin/bee** en tant que root.
+We can run **/usr/local/bin/bee** as root.
 
 <figure><img src="../../.gitbook/assets/image (645).png" alt=""><figcaption></figcaption></figure>
 
 **Analyse de Bee**
 
 {% hint style="info" %}
-Bee est un outil d'administration pour **Backdrop CMS**, similaire à **Drush** pour Drupal. Il permet l'exécution de diverses commandes.
+Bee is an administration tool for **Backdrop CMS**, similar to **Drush** for Drupal. It allows the execution of various commands.
 {% endhint %}
 
 `Usage: bee [global-options] [options] [arguments]`
 
 <figure><img src="../../.gitbook/assets/image (646).png" alt=""><figcaption></figcaption></figure>
 
-Nous identifions l'option **eval**, qui permet d'exécuter du code PHP arbitraire.
+We identify the **eval** option, which allows execution of arbitrary PHP code.
 
 <figure><img src="../../.gitbook/assets/image (647).png" alt=""><figcaption></figcaption></figure>
 
-**Lecture de /etc/shadow**
+**Read /etc/shadow**
 
 {% code overflow="wrap" %}
 ```bash

@@ -2,17 +2,17 @@
 icon: link
 ---
 
-# Détournement de bibliothèques partagées (libwelcome.so) - Élévation de privilèges Linux
+# Shared Library Hijacking (libwelcome.so) - Linux Privilege Escalation
 
 <details>
 
-<summary>Machine vulnérable site internet <a href="https://attackdefense.com/challengedetails?cid=90"><strong>attackdefense</strong></a><strong>:</strong></summary>
+<summary>Vulnerable machinery website <a href="https://attackdefense.com/challengedetails?cid=90"><strong>attackdefense</strong></a><strong>:</strong></summary>
 
 
 
 </details>
 
-On cherche des fichiers avec des autorisations [SUID](../suid/):
+Search for files with permissions [SUID](../suid/):
 
 ```bash
 find / -perm -4000 2>/dev/null
@@ -20,21 +20,21 @@ find / -perm -4000 2>/dev/null
 
 <figure><img src="../../.gitbook/assets/Pasted image 20231206224757.png" alt=""><figcaption></figcaption></figure>
 
-Si nous avions la **capacité d'écriture**, nous aurions pu indiquer **le chemin vers lequel** libwelcome.so doit aller :
+If we had the **writing ability**, we could have indicated **the path to which libwelcome.so must go:
 
 <figure><img src="../../.gitbook/assets/Pasted image 20231206225136.png" alt=""><figcaption></figcaption></figure>
 
-En examinant les **fichiers de configuration**, nous pouvons voir que la bibliothèque pointe vers un chemin qui n'existe pas (/home/student/lib) :
+By examining the ** configuration files**, we can see that the library is pointing to a path that does not exist (/home/student/lib):
 
 <figure><img src="../../.gitbook/assets/Pasted image 20231206225437.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/Pasted image 20231206225516.png" alt=""><figcaption></figcaption></figure>
 
-Ce que nous ferons sera de **créer un dossier portant le nom de lib avec le fichier test.c** :
+What we will do will be to **create a folder bearing the name of lib with the test.c** file:
 
 <figure><img src="../../.gitbook/assets/Pasted image 20231206230137.png" alt=""><figcaption></figcaption></figure>
 
-Ce script test.c **nous donnera un terminal Bash** en tant qu'utilisateur root :
+This test.c script ** will give us a Bash** terminal as root user:
 
 ```c
 #include <stdio.h>
@@ -48,7 +48,7 @@ int welcome(){
 }
 ```
 
-Une fois le script créé, mettons ce qui suit pour créer enfin le fichier **libwelcome.so** :
+Once the script is created, let's finally create the **libwelcome.so** file:
 
 ```bash
 gcc -fPIC -shared test.c -o libwelcome.so
@@ -56,7 +56,7 @@ gcc -fPIC -shared test.c -o libwelcome.so
 
 <figure><img src="../../.gitbook/assets/Pasted image 20231206230751.png" alt=""><figcaption></figcaption></figure>
 
-Une fois créé, **déplaçons-le dans le répertoire dir** et il l'interprète parfaitement :
+Once created, ** let's put it in the dir directory** and he interprets it perfectly:
 
 ```bash
 ldd /usr/bin/welcome
@@ -65,6 +65,6 @@ mv libwelcome.so lib
 
 <figure><img src="../../.gitbook/assets/Pasted image 20231206231008.png" alt=""><figcaption></figcaption></figure>
 
-Exécutons à nouveau **/usr/bin/welcome** et maintenant il nous **renvoie un terminal Bash en tant que root** :
+Let's run again **/usr/bin/welcome** and now he **sends us a Bash terminal as root**:
 
 <figure><img src="../../.gitbook/assets/Pasted image 20231206231427.png" alt=""><figcaption></figcaption></figure>

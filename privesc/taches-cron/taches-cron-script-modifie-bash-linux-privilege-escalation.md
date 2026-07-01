@@ -2,19 +2,19 @@
 icon: clock
 ---
 
-# Tâches cron - script modifié (Bash) - Élévation de privilèges Linux
+# Cron Jobs - Modified Script (Bash) - Linux Privilege Escalation
 
-Dans ce cas, nous constatons qu'un script.sh **est en cours d'exécution** :
+In this case, we find that a script.sh ** is running**:
 
 <figure><img src="../../.gitbook/assets/Pasted image 20231121233702.png" alt="" width="563"><figcaption></figcaption></figure>
 
-Ce que nous allons faire, c'est **modifier** le script avec le contenu suivant :
+What we will do is **modify** the script with the following content:
 
 ```bash
 sleep 2
 chmod u+s /bin/bash
 ```
 
-Nous exécutons un Bash avec le **paramètre -p** de privilège :
+We run a Bash with the **p** privilege parameter:
 
 <figure><img src="../../.gitbook/assets/Pasted image 20231121234424.png" alt=""><figcaption></figcaption></figure>

@@ -2,11 +2,11 @@
 icon: terminal
 ---
 
-# Sudo (binaire de sauvegarde / lien symbolique) - Élévation de privilèges Linux
+# Sudo (backup binary / symbolic link) - Linux Privilege Escalation
 
-### Exploitation du binaire sudoers :
+### sudoers Binary Exploitation:
 
-En exécutant la commande `sudo -l` en tant qu’utilisateur `xander`, on découvre la possibilité d’exécuter le binaire `usage_management` avec trois options :
+By running the `sudo -l` command as a `xander` user, you can run the `usage_management` binary with three options:
 
 1. _`Project Backup`_
 2. _`Backup MySQL data`_
@@ -14,7 +14,7 @@ En exécutant la commande `sudo -l` en tant qu’utilisateur `xander`, on décou
 
 <figure><img src="../../.gitbook/assets/image (1121).png" alt=""><figcaption></figcaption></figure>
 
-En sélectionnant la première option ("Project Backup"), le programme crée un fichier `.zip` avec un backup en tant qu’utilisateur `root`.
+By selecting the first option ("Project Backup"), the program creates a `.zip` file with a backup as a `root` user.
 
 <figure><img src="../../.gitbook/assets/image (1122).png" alt=""><figcaption></figcaption></figure>
 
@@ -24,7 +24,7 @@ En sélectionnant la première option ("Project Backup"), le programme crée un 
 
 {% embed url="https://github.com/NationalSecurityAgency/ghidra" %}
 
-Installez et exécutez GHIDRA pour analyser le binaire :
+Install and run GHIDRA to scan binary:
 
 ```bash
 cd /opt
@@ -39,13 +39,13 @@ unzip ghidra_11.2.1_PUBLIC_20241105.zip
 
 <figure><img src="../../.gitbook/assets/image (1125).png" alt=""><figcaption></figcaption></figure>
 
-* Dans la fonction de `Project Backup`, on observe que cette fonctionnalité compresse le contenu de `/var/www/html` dans un fichier `project.zip` avec les droits root.
+* In the `Project Backup` function, this feature compresses the content of `/var/www/html` in a `project.zip` file with root privileges.
 
 <figure><img src="../../.gitbook/assets/image (1126).png" alt=""><figcaption></figcaption></figure>
 
 {% embed url="https://book.hacktricks.xyz/linux-hardening/privilege-escalation/wildcards-spare-tricks?source=post_page-----16397895490f--------------------------------" %}
 
-**Création d’un lien symbolique pour accéder à la clé SSH root** : Pour exploiter cette fonctionnalité, créez un lien symbolique vers la clé SSH root dans le répertoire `html`
+**Created a symbolic link to access the SSH root key**: To exploit this feature, create a symbolic link to the SSH root key in the `html` directory
 
 ```bash
 cd /var/www/html
@@ -55,13 +55,13 @@ ln -s /root/.ssh/id_rsa id_rsa
 
 <figure><img src="../../.gitbook/assets/image (1127).png" alt=""><figcaption></figcaption></figure>
 
-**Exécution du script en tant qu’utilisateur root** :
+**Performance of the script as root user**:
 
 * Lancez le script `usage_management` :
 
 <figure><img src="../../.gitbook/assets/image (1128).png" alt=""><figcaption></figcaption></figure>
 
-* Dans le fichier `project.zip`, récupérez la clé privée root (`id_rsa`).
+* In the `project.zip` file, get the private root key (`id_rsa`).
 
 <figure><img src="../../.gitbook/assets/image (1130).png" alt=""><figcaption></figcaption></figure>
 
@@ -75,9 +75,9 @@ H2sfTWZeFDLGmqMhrqDdAAAACnJvb3RAdXNhZ2UBAgM=
 -----END OPENSSH PRIVATE KEY-----
 ```
 
-**Connexion SSH avec la clé root** :
+**SSH connection with root key**:
 
-* Utilisez la clé pour vous connecter en tant que root :
+* Use the key to log in as root:
 
 ```bash
 ssh -i id_rsa root@10.10.11.18

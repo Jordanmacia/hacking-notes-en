@@ -2,15 +2,15 @@
 icon: spinner
 ---
 
-# Capacités (Vim) - Élévation de privilèges Linux
+# Capabilities (Vim) - Linux Privilege Escalation
 
-Si nous filtrons par les capacités, vim apparaît :
+If we filter through the capabilities, vim appears:
 
 ```bash
 getcap -r / 2>/dev/null
 ```
 
-Nous utilisons le site web [gtfobins](https://gtfobins.github.io/#+capabilities) pour obtenir de l'aide.
+We use the [gtfobins](https://gtfobins.github.io/#+capabilities) website for help.
 
 <figure><img src="../../.gitbook/assets/Pasted image 20231126000958.png" alt=""><figcaption></figcaption></figure>
 

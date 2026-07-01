@@ -2,42 +2,42 @@
 icon: route
 ---
 
-# Détournement du PATH (tar) - Élévation de privilèges Linux
+# PATH Hijacking (tar) - Linux Privilege Escalation
 
-**Recherche de Binaires avec Permissions SUID**
+**Binar Search with SUID Permissions**
 
 ```bash
 find / -perm -4000 2>/dev/null
 ```
 
-Résultat : Un fichier binaire intéressant a été trouvé :\
+Outcome: An interesting binary file was found:\
 \&#xNAN;**`/usr/bin/pandora_backup`**.
 
 <figure><img src="../../.gitbook/assets/image (974).png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/image (975).png" alt=""><figcaption></figcaption></figure>
 
-**Analyse du Binaire avec `ltrace`**
+**Binary analysis with `ltrace`**
 
-Pour comprendre le fonctionnement du binaire, nous avons utilisé **`ltrace`** (un outil de traçage des appels systèmes) pour observer les appels système effectués par ce binaire :
+To understand how binary works, we used **`ltrace`** (a system call tracking tool) to observe system calls made by this binary:
 
 ```bash
 ltrace /usr/bin/pandora_backup
 ```
 
-Cela nous a permis de constater que le binaire exécutait la commande **`tar`** sans utiliser de chemin absolu pour l'exécutable, ce qui crée une vulnérabilité potentielle. En d'autres termes, si nous modifions notre **`PATH`** pour inclure un répertoire contenant un exécutable malveillant appelé `tar`, celui-ci serait exécuté à la place de l'original.
+This allowed us to find that the binary executed the **`tar`** command without using an absolute path for the executable, which creates a potential vulnerability. In other words, if we modify our **`PATH`** to include a directory containing a malicious executable called `tar`, it would be executed instead of the original.
 
 <figure><img src="../../.gitbook/assets/image (977).png" alt=""><figcaption></figcaption></figure>
 
-**Exploitation via détournement du PATH**
+**Operation via diversion of PATH**
 
-**Création d’un fichier `tar` malveillant :** Nous avons créé un fichier nommé `tar` dans le répertoire `/tmp/` avec les permissions d'exécution **SUID**. Ce fichier contient une commande pour ouvrir un shell bash avec des privilèges élevés :
+**Created a malicious `tar` file:** We created a file named `tar` in the `/tmp/` directory with execution permissions **SUID**. This file contains a command to open a bash shell with elevated privileges:
 
 ```bash
 chmod 4777 /bin/bash
 ```
 
-**Modification de la variable `PATH` :** Pour forcer le système à utiliser notre version malveillante de `tar`, nous avons modifié la variable `PATH` de manière à prioriser le répertoire `/tmp/`
+**Change of variable `PATH`:** To force the system to use our malicious version of `tar`, we modified the variable `PATH` to prioritise the directory `/tmp/`
 
 ```bash
 export PATH=/tmp/:$PATH
@@ -45,8 +45,8 @@ export PATH=/tmp/:$PATH
 
 <figure><img src="../../.gitbook/assets/image (978).png" alt=""><figcaption></figcaption></figure>
 
-**Exécution du binaire vulnérable :** Après avoir modifié le `PATH`, nous avons exécuté le binaire **`pandora_backup`** :
+**Execution of Vulnerable binary:** After modifying the `PATH`, we executed the binary **`pandora_backup`**:
 
 <figure><img src="../../.gitbook/assets/image (979).png" alt=""><figcaption></figcaption></figure>
 
-Grâce à l'exécution de notre version modifiée de `tar`, un shell Bash avec des privilèges élevés a été ouvert, nous donnant ainsi l'accès `root`.
+Thanks to executing our modified version of `tar`, a Bash shell with elevated privileges has been opened, giving us `root` access.

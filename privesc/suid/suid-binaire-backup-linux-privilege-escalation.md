@@ -2,23 +2,23 @@
 icon: id-card
 ---
 
-# Binaire SUID (sauvegarde) - Élévation de privilèges Linux
+# SUID Binary (Backup) - Linux Privilege Escalation
 
-Pour rechercher les fichiers avec le bit SUID activé, on utilise la commande suivante :
+To search for files with the enabled SUID bit, the following command is used:
 
 ```bash
 find / -perm -4000 2>/dev/null
 ```
 
-Cela nous permet de trouver un binaire nommé `backup`.
+This allows us to find a binary called `backup`.
 
 <figure><img src="../../.gitbook/assets/image (2694).png" alt=""><figcaption></figcaption></figure>
 
-Le propriétaire du binaire est `root`, ce qui signifie qu'il s'exécute avec les privilèges de l'utilisateur root.
+The binary owner is `root`, which means it runs with root privileges.
 
 <figure><img src="../../.gitbook/assets/image (2695).png" alt=""><figcaption></figcaption></figure>
 
-Lorsque nous essayons d'exécuter ce binaire directement, rien ne se passe. Cependant, en testant différentes entrées, nous découvrons qu'il accepte une chaîne de trois caractères séparés par des espaces, ce qui révèle les fonctions disponibles :
+When we try to run this binary directly, nothing happens. However, by testing different entries, we discover that it accepts a string of three characters separated by spaces, which reveals the available functions:
 
 ```bash
 /usr/local/bin/backup a d g
@@ -26,11 +26,11 @@ Lorsque nous essayons d'exécuter ce binaire directement, rien ne se passe. Cepe
 
 <figure><img src="../../.gitbook/assets/image (2696).png" alt=""><figcaption></figcaption></figure>
 
-En examinant le fichier `app.js`, nous trouvons des informations sur l'utilisation du binaire, ainsi qu'une clé nécessaire pour son exécution. La clé est située en haut du fichier.
+When we look at the `app.js` file, we find information about how to use the binary, as well as a key necessary for its execution. The key is located at the top of the file.
 
 <figure><img src="../../.gitbook/assets/image (2697).png" alt=""><figcaption></figcaption></figure>
 
-Pour utiliser le binaire, nous devons fournir la clé, suivie du chemin du répertoire à sauvegarder.
+To use binary, we need to provide the key, followed by the directory path to save.
 
 `45fac180e9eee72f4fd2d9386ea7033e52b7c740afc3d98a8d0230167104d474`
 
@@ -40,11 +40,11 @@ Pour utiliser le binaire, nous devons fournir la clé, suivie du chemin du répe
 /usr/local/bin/backup -q 45fac180e9eee72f4fd2d9386ea7033e52b7c740afc3d98a8d0230167104d474 /root
 ```
 
-Cela génère une sortie en Base64.
+This generates a Base64 output.
 
 <figure><img src="../../.gitbook/assets/image (2699).png" alt=""><figcaption></figcaption></figure>
 
-La sortie en Base64 peut être décodée en un fichier `.zip` à l'aide de la commande suivante :
+The Base64 output can be decoded into a `.zip` file using the following command:
 
 {% code overflow="wrap" %}
 ```bash
@@ -54,21 +54,21 @@ echo "UEsDBDMDAQBjAG++IksAAAAA7QMAABgKAAAIAAsAcm9vdC50eHQBmQcAAgBBRQEIAEbBKBl0rF
 
 <figure><img src="../../.gitbook/assets/image (2700).png" alt=""><figcaption></figcaption></figure>
 
-Le fichier zip est protégé par un mot de passe. Nous utilisons le mot de passe trouvé précédemment
+The zip file is password protected. We use the password found previously
 
 * password: `magicword`
 
-Cependant, le fichier `root.txt` contenu dans l'archive est un leurre (rabbit hole).
+However, the `root.txt` file contained in the archive is a lure (rabbit hole).
 
 <figure><img src="../../.gitbook/assets/image (2701).png" alt=""><figcaption></figcaption></figure>
 
-### Analyse approfondie avec `ltrace`
+##In-depth analysis with `ltrace`
 
-En utilisant `ltrace`, nous observons que le binaire compare le chemin `/root` avec celui fourni en argument. Si les chemins correspondent, il affiche une caricature de troll.
+Using `ltrace`, we observe that the binary compares the path `/root` with that provided in argument. If the paths match, it displays a troll cartoon.
 
 <figure><img src="../../.gitbook/assets/image (2702).png" alt=""><figcaption></figcaption></figure>
 
-Pour contourner cette vérification, nous exécutons le binaire depuis la racine (`/`) en demandant un backup de `root`
+To bypass this check, we run the binary from the root (`/`) by requesting a backup of `root`
 
 ```bash
 /usr/local/bin/backup -q 45fac180e9eee72f4fd2d9386ea7033e52b7c740afc3d98a8d0230167104d474 root
@@ -76,7 +76,7 @@ Pour contourner cette vérification, nous exécutons le binaire depuis la racine
 
 <figure><img src="../../.gitbook/assets/image (2704).png" alt=""><figcaption></figcaption></figure>
 
-La nouvelle sortie est également en Base64. Nous la décodons pour obtenir le contenu final :
+The new release is also in Base64. We decode it to get the final content:
 
 {% code overflow="wrap" %}
 ```bash
@@ -86,6 +86,6 @@ echo "UEsDBAoAAAAAABGYKVoAAAAAAAAAAAAAAAAFABwAcm9vdC9VVAkAA9EcgGfqbIBndXgLAAEEAA
 
 ### Flag root.txt :)
 
-En extrayant le fichier final, nous accédons au contenu désiré.
+By extracting the final file, we access the desired content.
 
 <figure><img src="../../.gitbook/assets/image (2706).png" alt=""><figcaption></figcaption></figure>

@@ -2,9 +2,9 @@
 icon: terminal
 ---
 
-# Sudo (ALL:ALL) - Élévation de privilèges Linux
+# Sudo (ALL:ALL) - Linux Privilege Escalation
 
-Avec la commande suivante, nous vérifions les permissions `sudo` :
+With the following command, we check the `sudo` permissions:
 
 ```bash
 sudo -l 
@@ -12,7 +12,7 @@ sudo -l
 
 <figure><img src="../../.gitbook/assets/image (2755).png" alt=""><figcaption></figcaption></figure>
 
-Si nous voyons que `www-data` peut exécuter n'importe quelle commande en tant que n'importe quel utilisateur (`(ALL : ALL) ALL`), nous pouvons alors exécuter un shell root avec :
+If we see that `www-data` can execute any command as any user (`(ALL : ALL) ALL`), then we can run a root shell with:
 
 ```bash
 sudo /bin/bash -p

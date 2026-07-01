@@ -2,9 +2,9 @@
 icon: clock
 ---
 
-# Tâches cron - script modifié (Python) - Élévation de privilèges Linux
+# Cron Jobs - Modified Script (Python) - Linux Privilege Escalation
 
-Nous créons un script Bash pour analyser les processus en cours et détecter les tâches cron exécutées sur la machine cible :
+We create a Bash script to analyze current processes and detect cron jobs running on the target machine:
 
 ```bash
 #!/bin/bash
@@ -18,15 +18,15 @@ while true; do
 done
 ```
 
-En exécutant ce script, nous remarquons que l'utilisateur **root** est en train d'exécuter un script Python situé dans le répertoire `/opt/tmp.py`.
+When running this script, we notice that the **root** user is running a Python script located in the `/opt/tmp.py` directory.
 
 <figure><img src="../../.gitbook/assets/image (914).png" alt=""><figcaption></figcaption></figure>
 
-Nous avons la possibilité de modifier ce script Python.
+We have the possibility to modify this Python script.
 
 <figure><img src="../../.gitbook/assets/image (915).png" alt=""><figcaption></figcaption></figure>
 
-Nous le modifions pour ajouter la commande permettant de définir un **setuid** sur le binaire `/bin/bash`, ce qui nous permettra d'exécuter un shell Bash avec les privilèges de **root** :
+We modify it to add the command to set a **setuid** on the binary `/bin/bash`, which will allow us to run a Bash shell with **root** privileges:
 
 ```python
 #!/usr/bin/env python
@@ -38,9 +38,9 @@ except:
      sys.exit()
 ```
 
-Après avoir modifié le script, nous attendons environ une minute pour que la tâche cron s'exécute.
+After editing the script, we wait about a minute for the cron job to run.
 
-Une fois la tâche cron exécutée, nous pouvons obtenir un shell Bash avec les privilèges **root** en exécutant la commande suivante :
+Once the cron job is executed, we can get a Bash shell with **root** privileges by running the following command:
 
 ```bash
 /bin/bash -p

@@ -1,27 +1,9 @@
 ---
+description: >-
+  Linux SUID privilege escalation notes for vulnerable binaries, GTFOBins workflows, PwnKit, Nmap, PHP, screen, and custom SUID binaries.
 icon: id-card
-layout:
-  width: default
-  title:
-    visible: true
-  description:
-    visible: true
-  tableOfContents:
-    visible: true
-  outline:
-    visible: true
-  pagination:
-    visible: false
-  metadata:
-    visible: true
-  tags:
-    visible: true
-  actions:
-    visible: true
 ---
 
-# SUID
+# SUID Binaries
 
-### Toutes les notes
-
-<table><thead><tr><th data-type="content-ref"></th></tr></thead><tbody><tr><td><a href="suid-base64-linux-privilege-escalation.md">suid-base64-linux-privilege-escalation.md</a></td></tr><tr><td><a href="suid-binaire-backup-linux-privilege-escalation.md">suid-binaire-backup-linux-privilege-escalation.md</a></td></tr><tr><td><a href="suid-binaire-no-such-file-linux-privilege-escalation.md">suid-binaire-no-such-file-linux-privilege-escalation.md</a></td></tr><tr><td><a href="suid-core-dump-opt-count-linux-privilege-escalation.md">suid-core-dump-opt-count-linux-privilege-escalation.md</a></td></tr><tr><td><a href="suid-enlightenment-linux-privilege-escalation.md">suid-enlightenment-linux-privilege-escalation.md</a></td></tr><tr><td><a href="suid-nmap-linux-privilege-escalation.md">suid-nmap-linux-privilege-escalation.md</a></td></tr><tr><td><a href="suid-php-linux-privilege-escalation.md">suid-php-linux-privilege-escalation.md</a></td></tr><tr><td><a href="suid-pkexec-linux-privilege-escalation.md">suid-pkexec-linux-privilege-escalation.md</a></td></tr><tr><td><a href="suid-screen-linux-privilege-escalation.md">suid-screen-linux-privilege-escalation.md</a></td></tr></tbody></table>
+<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-id-card" style="color:$primary;">:id-card:</i></h3></td><td><h4>SUID Base64</h4></td><td></td><td><a href="suid-base64-linux-privilege-escalation.md">suid-base64-linux-privilege-escalation.md</a></td></tr><tr><td><h3><i class="fa-box-archive" style="color:$primary;">:box-archive:</i></h3></td><td><h4>SUID Backup Binary</h4></td><td></td><td><a href="suid-binaire-backup-linux-privilege-escalation.md">suid-binaire-backup-linux-privilege-escalation.md</a></td></tr><tr><td><h3><i class="fa-file-circle-xmark" style="color:$primary;">:file-circle-xmark:</i></h3></td><td><h4>SUID Missing File</h4></td><td></td><td><a href="suid-binaire-no-such-file-linux-privilege-escalation.md">suid-binaire-no-such-file-linux-privilege-escalation.md</a></td></tr><tr><td><h3><i class="fa-memory" style="color:$primary;">:memory:</i></h3></td><td><h4>SUID Core Dump /opt/count</h4></td><td></td><td><a href="suid-core-dump-opt-count-linux-privilege-escalation.md">suid-core-dump-opt-count-linux-privilege-escalation.md</a></td></tr><tr><td><h3><i class="fa-bolt" style="color:$primary;">:bolt:</i></h3></td><td><h4>SUID Enlightenment</h4></td><td></td><td><a href="suid-enlightenment-linux-privilege-escalation.md">suid-enlightenment-linux-privilege-escalation.md</a></td></tr><tr><td><h3><i class="fa-magnifying-glass" style="color:$primary;">:magnifying-glass:</i></h3></td><td><h4>SUID Nmap</h4></td><td></td><td><a href="suid-nmap-linux-privilege-escalation.md">suid-nmap-linux-privilege-escalation.md</a></td></tr><tr><td><h3><i class="fa-code" style="color:$primary;">:code:</i></h3></td><td><h4>SUID PHP</h4></td><td></td><td><a href="suid-php-linux-privilege-escalation.md">suid-php-linux-privilege-escalation.md</a></td></tr><tr><td><h3><i class="fa-bug" style="color:$primary;">:bug:</i></h3></td><td><h4>SUID pkexec / PwnKit</h4></td><td></td><td><a href="suid-pkexec-linux-privilege-escalation.md">suid-pkexec-linux-privilege-escalation.md</a></td></tr><tr><td><h3><i class="fa-terminal" style="color:$primary;">:terminal:</i></h3></td><td><h4>SUID screen</h4></td><td></td><td><a href="suid-screen-linux-privilege-escalation.md">suid-screen-linux-privilege-escalation.md</a></td></tr></tbody></table>

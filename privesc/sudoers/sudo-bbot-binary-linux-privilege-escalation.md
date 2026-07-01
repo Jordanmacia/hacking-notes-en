@@ -2,21 +2,21 @@
 icon: terminal
 ---
 
-# Sudo (binaire bbot) - Élévation de privilèges Linux
+# Sudo (bbot Binary) - Linux Privilege Escalation
 
 ### Sudo - bbot (binary)
 
-Vérification des droits sudo :
+Audit of fees sudo:
 
 ```bash
 sudo -l 
 ```
 
-L’utilisateur peut exécuter `/usr/local/bin/bbot` en root.
+The user can run `/usr/local/bin/bbot` in root.
 
 <figure><img src="../../.gitbook/assets/image (517).png" alt=""><figcaption></figcaption></figure>
 
-Contenu de `/usr/local/bin/bbot` :
+Content of `/usr/local/bin/bbot`:
 
 ```python
 #!/opt/pipx/venvs/bbot/bin/python
@@ -31,11 +31,11 @@ if __name__ == '__main__':
 
 <figure><img src="../../.gitbook/assets/image (519).png" alt=""><figcaption></figcaption></figure>
 
-### Exploitation :
+### Exploitation:
 
-Ce script transmet simplement les arguments à la fonction principale de `bbot`. Comme nous pouvons contrôler les arguments fournis, nous pouvons exploiter une fonctionnalité de `bbot` pour lire n’importe quel fichier — y compris ceux qui sont accessibles uniquement par l’utilisateur **root**.
+This script simply transmits arguments to the main function of `bbot`. Since we can control the arguments provided, we can use a feature of `bbot` to read any file — including those that are accessible only by user **root**.
 
-Après avoir consulté l’aide ou la documentation d’utilisation de `bbot`, nous avons identifié des options permettant de spécifier un fichier cible ainsi qu’un répertoire de sortie :
+After consulting the help or documentation for using `bbot`, we identified options for specifying a target file and an output directory:
 
 ```bash
 sudo /usr/local/bin/bbot -t /root/root.txt -o /tmp/root -d
@@ -43,10 +43,10 @@ sudo /usr/local/bin/bbot -t /root/root.txt -o /tmp/root -d
 
 **Explication :**
 
-* `-t /root/root.txt` : définit le fichier cible à traiter.
-* `-o /tmp/root` : spécifie le répertoire de sortie (là où les résultats seront stockés).
-* `-d` : active le mode débogage, au cas où des informations supplémentaires seraient nécessaires.
+* `-t /root/root.txt`: sets the target file to be processed.
+* `-o /tmp/root`: specifies the output directory (where the results will be stored).
+* `-d`: Enables debugging mode, in case additional information is needed.
 
-Comme le script s’exécute avec les privilèges **root** et qu’aucune validation des entrées n’est effectuée, cela nous permet de lire des fichiers arbitraires, y compris le fichier final contenant le **flag root**.
+As the script runs with the **root** privileges and no validation of the inputs is performed, this allows us to read arbitrary files, including the final file containing the **root flag**.
 
 <figure><img src="../../.gitbook/assets/image (521).png" alt=""><figcaption></figcaption></figure>

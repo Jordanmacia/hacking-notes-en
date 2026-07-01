@@ -2,14 +2,14 @@
 icon: magnifying-glass
 ---
 
-# Outil (Smart Enumeration) - Élévation de privilèges Linux
+# Smart Enumeration Tool - Linux Privilege Escalation
 
 {% embed url="https://github.com/diego-treitos/linux-smart-enumeration" %}
 
-> LSE est conçu pour être facile à utiliser et fournit une sortie claire et lisible pour faciliter l'identification des problèmes de sécurité. L'outil utilise des commandes Linux standard et s'exécute en ligne de commande, ce qui signifie qu'aucun logiciel supplémentaire n'est requis. De plus, il énumère une large gamme d'informations système, y compris les utilisateurs, les groupes, les services, les ports ouverts, les tâches planifiées, les autorisations de fichiers, les variables d'environnement et les configurations de pare-feu, entre autres.
+> LSE is designed to be easy to use and provides a clear and readable output to facilitate identification of security issues. The tool uses standard Linux commands and runs on the command line, meaning no additional software is required. In addition, it lists a wide range of system information, including users, groups, services, open ports, planned tasks, file authorizations, environment variables and firewall configurations, among others.
 
 <figure><img src="../../.gitbook/assets/Pasted image 20231125004352.png" alt=""><figcaption></figcaption></figure>
 
-Il détecte qu'il existe une possible vulnérabilité via le /etc/passwd :
+It detects that there is a possible vulnerability via /etc/passwd:
 
 <figure><img src="../../.gitbook/assets/Pasted image 20231125004420.png" alt=""><figcaption></figcaption></figure>

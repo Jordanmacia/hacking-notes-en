@@ -2,9 +2,9 @@
 icon: terminal
 ---
 
-# Sudo - backy.sh (script) - Élévation de privilèges Linux
+# Sudo - backy.sh (script) - Linux Privilege Escalation
 
-Nous apprenons que `martin` peut exécuter `/usr/bin/backy.sh` en tant que root.
+We learn that `martin` can run `/usr/bin/backy.sh` as root.
 
 ```bash
 sudo -l
@@ -12,11 +12,11 @@ sudo -l
 
 <figure><img src="../../.gitbook/assets/image (538).png" alt=""><figcaption></figcaption></figure>
 
-**Le script vérifie :**
+**The script checks:**
 
-* Que le fichier JSON donné existe,
+* That the given JSON file exists,
 * Que chaque chemin dans `directories_to_archive` est sous `/var/` ou `/home/`,
-* Supprime les séquences `../` via `jq`.
+* Delete `../` sequences via `jq`.
 
 ```bash
 #!/bin/bash
@@ -63,7 +63,7 @@ done
 
 **Contournement :**
 
-On configure un fichier `pwned.json` :
+A `pwned.json` file is configured:
 
 ```json
 {
@@ -74,7 +74,7 @@ On configure un fichier `pwned.json` :
 }
 ```
 
-Exécution :
+Implementation:
 
 ```bash
 sudo /usr/bin/backy.sh pwned.json
@@ -82,7 +82,7 @@ sudo /usr/bin/backy.sh pwned.json
 
 <figure><img src="../../.gitbook/assets/image (541).png" alt=""><figcaption></figcaption></figure>
 
-Décompression :
+Decompression:
 
 ```bash
 tar -xf code_home_.._.._._root_2025_April.tar.bz2
