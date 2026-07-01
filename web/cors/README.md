@@ -38,4 +38,4 @@ CORS misconfiguration, origin reflection, null origin trust, insecure protocols,
 
 ## Labs
 
-<table><thead><tr><th data-type="content-ref"></th></tr></thead><tbody><tr><td><a href="CORS-origine-null-consideree-comme-fiable.md">CORS Null Origin Trusted</a></td></tr><tr><td><a href="CORS-reflexion-basique-de-lorigine.md">CORS Basic Reflection of Origin</a></td></tr><tr><td><a href="CORS-avec-protocoles-non-securises-de-confiance.md">CORS with Insecure Trusted Protocols</a></td></tr></tbody></table>
+<table><thead><tr><th data-type="content-ref"></th></tr></thead><tbody><tr><td><a href="cors-origine-null-consideree-comme-fiable.md">CORS Null Origin Trusted</a></td></tr><tr><td><a href="cors-reflexion-basique-de-lorigine.md">CORS Basic Reflection of Origin</a></td></tr><tr><td><a href="cors-avec-protocoles-non-securises-de-confiance.md">CORS with Insecure Trusted Protocols</a></td></tr></tbody></table>

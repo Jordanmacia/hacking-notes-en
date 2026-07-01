@@ -29,7 +29,7 @@ layout:
 
 This lab contains an XSS vulnerability stored in the comment feature. Double quotes in the `href` attribute are HTML-encoded ("), which affects how to inject payload.
 
-A saved comment can control the `href` attribute of the author's name in the comments section; the attribute is returned as an anchor (`<a href="...">`) and the double quotes are encoded, but the anchor URI remains usable.
+A saved comment can control the `href` attribute of the author's name in the comments section; the attribute is returned as an anchor such as `&lt;a href="..."&gt;`, and the double quotes are encoded, but the anchor URI remains usable.
 
 <figure><img src="../../.gitbook/assets/{A69FED61-6A73-40EA-9542-A5251320CB15}.png" alt=""><figcaption></figcaption></figure>
 

@@ -101,7 +101,7 @@ python3 -m http.server 555
 **Intercepting the request with** [burpsuite ](../../../hacking-tools/burpsuite.md)**:**\
 We intercept the request with Burp Suite to analyze the communications.
 
-## **Possible** [**SSRF**](../../../web/ssrf/)**:**
+## **Possible** [**SSRF**](../../../web/ssrf)**:**
 
 #### We attempt to list internal services using an SSRF attack, by modifying the query parameter:
 
@@ -123,7 +123,7 @@ We filter responses based on their size to identify which ones are relevant but 
 
 <figure><img src="../../../.gitbook/assets/image (1396).png" alt=""><figcaption></figcaption></figure>
 
-## Vulnerability Wonder ([CSRF](../../../web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-cross-site-request-forgery-csrf/)): (XSS to RCE) <a href="#vulnerabilite-chamilo-gestionnaire-de-contenu" id="vulnerabilite-chamilo-gestionnaire-de-contenu"></a>
+## Vulnerability Wonder ([CSRF](../../../web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-cross-site-request-forgery-csrf)): (XSS to RCE) <a href="#vulnerabilite-chamilo-gestionnaire-de-contenu" id="vulnerabilite-chamilo-gestionnaire-de-contenu"></a>
 
 **Directory search:**\
 We use Gobuster to search directories on the site:
@@ -326,7 +326,7 @@ This file can only be opened by the user `root`.
 
 <figure><img src="../../../.gitbook/assets/image (1384).png" alt=""><figcaption></figcaption></figure>
 
-### Vulnerability [(LFI - RCE) Log Poisoning](../../../web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-local-file-inclusion-to-remote-code-execution-lfi-to-rce/):
+### Vulnerability [(LFI - RCE) Log Poisoning](../../../web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-local-file-inclusion-to-remote-code-execution-lfi-to-rce):
 
 If we try to list a file like `/etc/passwd`, for example:
 

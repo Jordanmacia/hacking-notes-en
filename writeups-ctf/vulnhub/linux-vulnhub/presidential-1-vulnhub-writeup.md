@@ -101,7 +101,7 @@ Explore the site to identify potential users. In this case, two users, Kelly Bow
 
 **Search for directories with Gobuster**
 
-Use Gobuster with a list of directories to find hidden access paths. Identify three directories, one of which, "cgi-bin", presents a potential risk of vulnerability to [shellshock](../../../web-vulnerabilities/shellshock-attack/) attack.
+Use Gobuster with a list of directories to find hidden access paths. Identify three directories, one of which, "cgi-bin", presents a potential risk of vulnerability to [shellshock](../../../web-vulnerabilities/shellshock-attack) attack.
 
 ```bash
 gobuster dir -u http://192.168.71.145/ -w /usr/share/SecLists/Discovery/Web-Content/directory-list-2.3-medium.txt -t 20 --add-slash
@@ -171,7 +171,7 @@ Repeat searching for subdomains using a different directory dictionary.
 
 **NCE vulnerability identification in phpMyAdmin**
 
-After discovering that the phpMyAdmin version is vulnerable (4.8.1), use the SearchExploit tool to find corresponding exploits, and identify a [RCE ](../../../web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-local-file-inclusion-to-remote-code-execution-lfi-to-rce/)(Remote Code Execution) vulnerability.
+After discovering that the phpMyAdmin version is vulnerable (4.8.1), use the SearchExploit tool to find corresponding exploits, and identify a [RCE ](../../../web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-local-file-inclusion-to-remote-code-execution-lfi-to-rce)(Remote Code Execution) vulnerability.
 
 <figure><img src="../../../.gitbook/assets/image (1957).png" alt=""><figcaption></figcaption></figure>
 

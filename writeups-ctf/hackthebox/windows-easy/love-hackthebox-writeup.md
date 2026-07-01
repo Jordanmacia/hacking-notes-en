@@ -116,7 +116,7 @@ Note: Outside, the message " You don't have permission to access this resource."
 
 <figure><img src="../../../.gitbook/assets/image (1226).png" alt="" width="563"><figcaption></figcaption></figure>
 
-### **2. Vulnerability SQL Injection (**[**SQLi**](../../../web/sql-injection/)**) :**
+### **2. Vulnerability SQL Injection (**[**SQLi**](../../../web/sql-injection)**) :**
 
 With `searchsploit` we look for specific Voting System vulnerabilities and find the following payload:
 

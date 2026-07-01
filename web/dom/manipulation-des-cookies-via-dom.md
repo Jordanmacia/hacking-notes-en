@@ -33,7 +33,7 @@ This lab shows a client-side manipulation (DOM) of cookies allowing to inject a 
 
 <figure><img src="../../.gitbook/assets/{472575CE-A517-4CD9-8FBF-39B54F2C26C8}.png" alt=""><figcaption></figcaption></figure>
 
-* On the page there is a "Last viewed product" section with a `<a href=".../product?productId=1">Last viewed product</a>` link.
+* On the page there is a "Last viewed product" section with an anchor such as `&lt;a href=".../product?productId=1"&gt;Last viewed product&lt;/a&gt;`.
 
 <figure><img src="../../.gitbook/assets/{AB74DE1F-9DE5-4422-8703-CF2DE098F4C0}.png" alt=""><figcaption></figcaption></figure>
 

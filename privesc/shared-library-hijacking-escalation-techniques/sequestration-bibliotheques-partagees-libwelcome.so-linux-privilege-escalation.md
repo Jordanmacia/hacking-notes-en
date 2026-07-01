@@ -12,7 +12,7 @@ icon: link
 
 </details>
 
-Search for files with permissions [SUID](../suid/):
+Search for files with permissions [SUID](../suid):
 
 ```bash
 find / -perm -4000 2>/dev/null

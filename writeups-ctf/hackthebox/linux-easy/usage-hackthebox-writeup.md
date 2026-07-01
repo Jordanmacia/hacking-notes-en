@@ -88,7 +88,7 @@ On port 80, we will create a user account with a fictitious email "`test@test.co
 
 <figure><img src="../../../.gitbook/assets/{B0B7A0B7-F05B-4487-A90F-D1E9B6E553CA}.png" alt=""><figcaption></figcaption></figure>
 
-## Vulnerability [SQLI](../../../web/sql-injection/):
+## Vulnerability [SQLI](../../../web/sql-injection):
 
 We discover a password reset panel vulnerable to SQL injection
 

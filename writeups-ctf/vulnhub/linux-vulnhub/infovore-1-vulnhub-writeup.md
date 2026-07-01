@@ -296,7 +296,7 @@ We try to migrate to another machine using the known\ hosts configuration in the
 
 ### **Abus du Groupe Docker (Privilege Escalation):**
 
-#### [docker](../../../privesc/groupes-utilisateurs/#exemple-de-groupe-docker) Group Membership:
+#### [docker](../../../privesc/groupes-utilisateurs#exemple-de-groupe-docker) Group Membership:
 
 We observe that we are part of the docker group.
 
