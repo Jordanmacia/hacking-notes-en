@@ -1,59 +1,78 @@
 ---
+description: >-
+  Quick Detection with a Target Scan notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: suitcase
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Quick Detection with a Target Scan
 
-# Détection rapide avec un scan ciblé
-
-### Discovering vulnerabilities quickly with targeted scanning
+### Discovering Vulnerabilities Quickly with Targeted Scanning
 
 {% embed url="https://portswigger.net/web-security/essential-skills/using-burp-scanner-during-manual-testing/lab-discovering-vulnerabilities-quickly-with-targeted-scanning" %}
 
-#### Contexte du lab
+#### Lab Context
 
-Ce laboratoire contient une vulnérabilité permettant de **lire des fichiers arbitraires sur le serveur**.\
-L’objectif est de **récupérer le contenu du fichier `/etc/passwd` en moins de 10 minutes**.
+This lab contains a vulnerability to **read arbitrary files on the server**. \
+The goal is to **recover the contents of the `/etc/passwd` file in less than 10 minutes**.
 
-En raison de cette contrainte de temps, il est recommandé d’utiliser **Burp Scanner** plutôt qu’un audit complet de l’application.
+Due to this time constraint, it is recommended to use **Burp Scanner** rather than a full application audit.
 
-#### Contrainte temporelle
+#### Contrainte Temporelle
 
-* Un **compteur de 10 minutes** est actif dès le lancement du lab.
-* Un scan global du site risque d’être trop lent.
-* Il est donc préférable de **cibler intelligemment des points d’entrée potentiellement vulnérables**.
+* A ** 10-minute meter** is active from the start of the lab.
+* An overall site scan may be too slow.
+* It is therefore preferable to **smartly target potentially vulnerable entry points**.
 
 <figure><img src="../../.gitbook/assets/image (3106).png" alt=""><figcaption></figcaption></figure>
 
-#### Méthodologie
+#### Methodology
 
-1. **Intercepter une requête HTTP pertinente** avec Burp Proxy.
+1. **Intercept a relevant HTTP request** with Burp Proxy.
 
 <figure><img src="../../.gitbook/assets/image (3107).png" alt=""><figcaption></figcaption></figure>
 
-Analyser rapidement la logique de la requête pour identifier un endpoint intéressant.
+Quickly analyze the logic of the query to identify an interesting endpoint.
 
-Lancer un scan ciblé via **Burp Scanner** sur cette requête précise.
+Run a targeted scan via **Burp Scanner** on this specific query.
 
 <figure><img src="../../.gitbook/assets/image (3108).png" alt=""><figcaption></figcaption></figure>
 
-#### Configuration du scan Burp
+#### Configuration Du Scan Burp
 
-* Type de scan sélectionné : **Crawl and Audit**
+* Type of scan selected: **Crawl and Audit**
 
 <figure><img src="../../.gitbook/assets/image (3111).png" alt=""><figcaption></figcaption></figure>
 
 * Mode : **Scan rapide**
 
-Objectif : identifier rapidement un vecteur d’attaque exploitable
+Objective: quickly identify a exploitable attack vector
 
 <figure><img src="../../.gitbook/assets/image (3110).png" alt=""><figcaption></figcaption></figure>
 
-#### Vulnérabilité identifiée
+#### Vulnerability Identified
 
-Le scan révèle une vulnérabilité de type **XML Injection (XInclude)**.
+The scan reveals a vulnerability of type **XML Injection (XInclude)**.
 
 <figure><img src="../../.gitbook/assets/image (3113).png" alt=""><figcaption></figcaption></figure>
 
-Payload initial détecté par Burp Scanner :
+Initial Payload detected by Burp Scanner:
 
 {% code overflow="wrap" %}
 ```xml
@@ -61,11 +80,11 @@ Payload initial détecté par Burp Scanner :
 ```
 {% endcode %}
 
-Cela confirme que le serveur traite des entités **XInclude** sans restriction.
+This confirms that the server processes **XInclude** entities without restriction.
 
-#### Exploitation : lecture de `/etc/passwd`
+#### Exploitation : Lecture De `/etc/passwd`
 
-Le payload est modifié afin d’inclure un fichier local du système :
+The payload is modified to include a local system file:
 
 {% code overflow="wrap" %}
 ```http

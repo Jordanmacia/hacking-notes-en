@@ -1,32 +1,51 @@
 ---
+description: >-
+  Weak Isolation on a Dual-Use Endpoint notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: lightbulb
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Weak Isolation on a Dual-Use Endpoint
 
-# Isolement faible sur un endpoint à double usage
-
-### Weak isolation on dual-use endpoint
+### Weak Isolation on Dual-use Endpoint
 
 {% embed url="https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-weak-isolation-on-dual-use-endpoint" %}
 
-**Description du laboratoire**
+**Description of lab**
 
-Ce laboratoire repose sur une hypothèse erronée concernant le niveau de privilèges de l’utilisateur, basée uniquement sur les paramètres envoyés par le client.\
-En exploitant une faille logique dans la fonctionnalité de gestion des comptes, il est possible de prendre le contrôle de comptes arbitraires, y compris le compte administrateur.
+This lab is based on an erroneous assumption regarding the level of user privileges, based only on the parameters sent by the client. \
+By exploiting a logical flaw in account management functionality, it is possible to take control of arbitrary accounts, including the administrator account.
 
-**Objectif :**\
-Accéder au compte administrateur et supprimer l’utilisateur **carlos**.
+** Target:**\
+Access the admin account and delete user **carlos**.
 
-**Identifiants fournis :**
+**Provided credentials:**
 
-* Utilisateur : `wiener`
-* Mot de passe : `peter`
+* User: `wiener`
+* Password: `peter`
 
 <figure><img src="../../.gitbook/assets/{E26372DD-5036-4018-B508-159C238169A4}.png" alt=""><figcaption></figcaption></figure>
 
-**Observation du mécanisme de changement de mot de passe**
+**Observation of password change mechanism**
 
-Une fois connecté avec le compte `wiener`, une fonctionnalité permet de modifier le mot de passe.\
-La requête envoyée au serveur est la suivante :
+Once connected to the `wiener` account, a feature allows you to change the password. \
+The request sent to the server is as follows:
 
 ```bash
 csrf=3wgY9AYHzbOWg73KitML2AQkY0fef2kK
@@ -36,19 +55,19 @@ csrf=3wgY9AYHzbOWg73KitML2AQkY0fef2kK
 &new-password-2=jordan
 ```
 
-Le serveur se base sur le paramètre `username` fourni par le client pour déterminer le compte à modifier.
+The server uses the `username` parameter provided by the client to determine the account to be changed.
 
 <figure><img src="../../.gitbook/assets/{0FB80FBF-2698-440E-A47F-98F3CF059ACE}.png" alt=""><figcaption></figcaption></figure>
 
-**Exploitation de la faille logique**
+**Operating logical fault**
 
-En modifiant la requête, il est possible de cibler un autre utilisateur.
+By changing the query, it is possible to target another user.
 
 <figure><img src="../../.gitbook/assets/{08AB3451-19B9-46E0-A53C-968957C2C9D4}.png" alt=""><figcaption></figcaption></figure>
 
-De plus, le paramètre `current-password` n’est pas correctement vérifié.
+In addition, the `current-password` parameter is not properly checked.
 
-Requête modifiée pour l’utilisateur **carlos** :
+Amended user request **carlos**:
 
 {% code overflow="wrap" %}
 ```bash
@@ -61,4 +80,4 @@ csrf=3wgY9AYHzbOWg73KitML2AQkY0fef2kK
 
 <figure><img src="../../.gitbook/assets/{4E75EAA8-6213-4018-A8B0-ECCB0BBA45BA}.png" alt=""><figcaption></figcaption></figure>
 
-Le serveur accepte la requête et modifie le mot de passe du compte **carlos**, sans exiger l’ancien mot de passe.
+The server accepts the request and changes the password of the account **carlos**, without requiring the old password.

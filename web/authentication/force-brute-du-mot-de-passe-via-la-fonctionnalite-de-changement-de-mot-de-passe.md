@@ -1,33 +1,52 @@
 ---
+description: >-
+  Password Brute Force via Password Change Functionality notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Password Brute Force via Password Change Functionality
 
-# Force brute du mot de passe via la fonctionnalité de changement de mot de passe
-
-### Password brute-force via password change
+### Password Brute-force via Password Change
 
 {% embed url="https://portswigger.net/web-security/authentication/other-mechanisms/lab-password-brute-force-via-password-change" %}
 
-Ce laboratoire présente une vulnérabilité dans la fonctionnalité de **changement de mot de passe**, permettant une attaque par **force brute**.\
-Le but est d’identifier le mot de passe de **Carlos**, puis d’accéder à sa page **“My account”**.
+This lab presents a vulnerability in the functionality of **password change**, allowing an attack by **brute force**. \
+The goal is to identify the password of **Carlos**, then to access its page **
 
-**Identifiants fournis :**
+**Provided credentials:**
 
-* Utilisateur : `wiener`
-* Mot de passe : `peter`
+* User: `wiener`
+* Password: `peter`
 
-**Utilisateur cible :**
+**Target user:**
 
 * `carlos`
 
 {% embed url="https://portswigger.net/web-security/authentication/auth-lab-passwords" %}
 
-Une section permet de changer le mot de passe après authentification.\
-Lorsqu’un **mot de passe actuel incorrect** est fourni, l’application retourne un message d’erreur spécifique.
+A section allows you to change the password after authentication. \
+When an incorrect **current password** is provided, the application returns a specific error message.
 
 <figure><img src="../../.gitbook/assets/{DC9BF2F7-E41F-4D00-ADF9-7111E3DBF354}.png" alt=""><figcaption></figcaption></figure>
 
-Exemple de requête envoyée par l’application :
+Example of a request sent by the application:
 
 {% code overflow="wrap" %}
 ```bash
@@ -35,17 +54,17 @@ username=wiener&current-password=test&new-password-1=test1234&new-password-2=tes
 ```
 {% endcode %}
 
-Si le champ `current-password` est invalide, l’erreur affichée indique que le mot de passe actuel est incorrect.
+If the `current-password` field is invalid, the displayed error indicates that the current password is incorrect.
 
 <figure><img src="../../.gitbook/assets/{498293B7-D204-419C-A18B-8BC457FB303A}.png" alt=""><figcaption></figcaption></figure>
 
-Lorsque l’on remplace `wiener` par `carlos` dans la requête, **le message d’erreur reste identique**, tant que le mot de passe testé n’est pas le bon.vamos a hacer un attaque de tipo intruder
+When replacing `wiener` with `carlos` in the query, **the error message remains the same**, as long as the password tested is not the right.configure a Burp Intruder attack
 
 <figure><img src="../../.gitbook/assets/{E3795651-6554-4698-B348-00BE94804022}.png" alt=""><figcaption></figcaption></figure>
 
-Cependant, pour **le mot de passe correct**, le message d’erreur change :\
-au lieu de _“current password is incorrect”_, l’application indique que **les informations d’identification ne correspondent pas**.
+However, for **the correct password**, the error message changes:\
+instead of the incorrect password, the application indicates that **identification information does not match**.
 
-Cette différence de réponse permet de **distinguer un mot de passe valide d’un invalide**.
+This difference in response allows us to **distinguish a valid password from an invalid**.
 
 <figure><img src="../../.gitbook/assets/{527509D2-E1A4-41E7-A224-3A9100A5010C}.png" alt=""><figcaption></figcaption></figure>

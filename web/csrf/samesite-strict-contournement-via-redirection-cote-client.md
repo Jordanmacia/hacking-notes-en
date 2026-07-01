@@ -1,21 +1,40 @@
 ---
+description: >-
+  SameSite Strict Bypass via Client-Side Redirect notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: repeat
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# SameSite Strict Bypass via Client-Side Redirect
 
-# SameSite Strict — contournement via redirection côté client
-
-### SameSite Strict bypass via client-side redirect
+### SameSite Strict Bypass via Client-side Redirect
 
 {% embed url="https://portswigger.net/web-security/csrf/bypassing-samesite-restrictions/lab-samesite-strict-bypass-via-client-side-redirect" %}
 
-Le formulaire _change email_ du labo est vulnérable au CSRF. L’objectif est de provoquer le changement de l’adresse e-mail de la victime en hébergeant l’exploit sur l’exploit server fourni.
+The  change email  form of the lab is vulnerable to the CSRF. The aim is to change the victim's e-email address by hosting the exploit on the supplied exploit server.
 
-**Accès de test**\
-Compte utilisé dans le labo : `wiener:peter`
+**Test access**\
+Account used in the lab: `wiener:peter`
 
-### Observations principales
+### Observations Principales
 
-1. La fonctionnalité de changement d’e-mail fonctionne via une requête GET de ce type :
+1. The e-mail change feature works via a GET request of this type:
 
 ```
 /my-account/change-email?email=test@test.com&submit=1
@@ -31,17 +50,17 @@ location="https://0a75004904ecc7828082cb3b00cc0068.web-security-academy.net/my-a
 </script>
 ```
 
-* la page demande de s’authentifier si l’utilisateur n’est pas connecté — la requête n’embarque pas la cookie de session lorsqu’elle provient d’un autre site.
+* the page asks to authenticate if the user is not logged in — the query does not take the session cookie when it comes from another site.
 
 <figure><img src="../../.gitbook/assets/{40D344CB-B245-47BB-978B-67395A966759}.png" alt="" width="563"><figcaption></figcaption></figure>
 
-L’en-tête `Set-Cookie` contient `SameSite=Strict`, ce qui empêche l’envoi de la cookie de session lors de navigations initiées depuis un autre contexte (cross-site), bloquant normalement les attaques par redirection classiques.
+The `Set-Cookie` header contains `SameSite=Strict`, which prevents the sending of the session cookie when browsing initiated from another context (cross-site), normally blocking classic redirection attacks.
 
 <figure><img src="../../.gitbook/assets/{40E7CE84-9F58-4CE0-ABBA-C36450709733}.png" alt=""><figcaption></figcaption></figure>
 
-### Zone exploitée (commentaires → confirmation → redirection)
+### Area Exploited (comments → Confirmation → Redirection)
 
-1. Il existe une zone de commentaires qui redirige ensuite vers :
+1. There is a comment area that then redirects to:
 
 <figure><img src="../../.gitbook/assets/{5A780B31-5971-4D76-905D-3D15A05DA61D}.png" alt="" width="563"><figcaption></figcaption></figure>
 
@@ -51,7 +70,7 @@ post/comment/confirmation?postId=8
 
 <figure><img src="../../.gitbook/assets/{F8EFB3C0-8422-4F58-A261-EA208AEDD2FE}.png" alt=""><figcaption></figcaption></figure>
 
-Un script sur la page de confirmation extrait le paramètre `postId` et redirige après 3 secondes vers le post correspondant :
+A script on the confirmation page extracts the `postId` parameter and redirects after 3 seconds to the corresponding post:
 
 ```javascript
 redirectOnConfirmation = (blogPath) => {
@@ -75,25 +94,25 @@ window.location = blogPath + '/' + postId;
 window.location = blogPath + '/' + ../my-account;
 ```
 
-En observant ce comportement, on note que le `postId` n’est pas contraint strictement : si on modifie sa valeur (par ex. `test`), la redirection se fait vers `.../test` sans validation apparente.
+Observing this behavior, we note that `postId` is not strictly obliged: if one changes its value (e.g. `test`), the redirection is to `.../test` without apparent validation.
 
-#### Contournement du SameSite Strict via chemin manipulé
+#### Surrounding the SameSite Strict via Manipulated Path
 
-Idée : remplacer la redirection vers `blogPath + '/' + postId` par un `postId` contenant des segments relatifs `..` pour atteindre un chemin du site cible (back-directory), par exemple :
+Idea: Replace redirection to `blogPath + '/' + postId` with `postId` containing relative `..` segments to reach a path from the target site (back-directory), for example:
 
 `/post/comment/confirmation?postId=../my-account`
 
-* la redirection mène alors vers un répertoire supérieur sans bloquer la cookie de session.
+* the redirect then leads to a higher directory without blocking the session cookie.
 
 <figure><img src="../../.gitbook/assets/{F1ABC765-E66E-4261-BE0B-43E5E79F14C6}.png" alt="" width="563"><figcaption></figcaption></figure>
 
-En construisant un `postId` plus spécifique, on vise directement la fonction de changement d’e-mail :
+By building a more specific `postId`, we directly target the change function of the email:
 
 ```
 /post/comment/confirmation?postId=../../my-account/change-email?email=hack@jordann.com%26submit=1
 ```
 
-Redirection simple vers la page de changement d’e-mail :
+Simple redirect to the e-mail change page:
 
 ```javascript
 <script>

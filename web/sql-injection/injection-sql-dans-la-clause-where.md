@@ -1,23 +1,42 @@
 ---
+description: >-
+  SQL Injection in Clause Where notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# SQL Injection in Clause Where
 
-# Injection SQL dans la clause WHERE
-
-### SQL injection vulnerability in WHERE clause allowing retrieval of hidden data
+### SQL Injection Vulnerability in WHERE Clause Allowing Retrieval of Hidden Data
 
 {% embed url="https://portswigger.net/web-security/sql-injection/lab-retrieve-hidden-data" %}
 
-* **Contexte / vulnérabilité :** filtre de catégorie vulnérable à l’injection SQL. La requête type exécutée côté serveur :\
-  `SELECT * FROM products WHERE category = 'Gifts' AND released = 1`
-* **Objectif de l’attaque (lab) :** forcer l’affichage d’un ou plusieurs produits non publiés (`released = 0`).
-* **Paramètre vulnérable :** `category` (filtre de produits).
-* **Preuve de concept (payload fourni) :**
+* **Background / Vulnerability:** Category filter vulnerable to SQL injection. The typical request executed on the server:\
+`SELECT * FROM products WHERE category = 'Gifts' AND released = 1`
+* **Objective of attack (lab):**force the display of one or more unpublished products (`released = 0`).
+* **Vulnerable parameter:** `category` (product filter).
+* **Concept proof (payload provided):**
 
 ```sql
 test' or category='Lifestyle' and released=0-- -
 ```
 
-* _Interprétation courte :_ le payload modifie la condition WHERE pour inclure des entrées où `category='Lifestyle' AND released=0`, contournant la contrainte `released = 1`.
-* **Résultat attendu :** la page retourne et affiche produits correspondant à `released = 0` (produits non publiés).
-* **Impact :** divulgation d’éléments masqués, potentielle exfiltration de données sensibles, contournement de logique métier (affichage d’items non destinés au public).
+*   Short interpretation:  the payload modifies the WHERE condition to include entries where `category='Lifestyle' AND released=0`, bypassing the `released = 1` constraint.
+* **Expected result:** the page returns and displays products corresponding to `released = 0` (unpublished products).
+* **Impact:** disclosure of masked elements, potential exfiltration of sensitive data, circumvention of business logic (not intended for the public).

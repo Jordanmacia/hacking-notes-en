@@ -1,26 +1,45 @@
 ---
+description: >-
+  Detection without Reflection of Modified Properties notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code-branch
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Detection without Reflection of Modified Properties
 
-# Détection sans reflet de propriétés modifiées
-
-### Detecting server-side prototype pollution without polluted property reflection
+### Detecting Server-side Prototype Pollution without Polluted Property Reflection
 
 {% embed url="https://portswigger.net/web-security/prototype-pollution/server-side/lab-detecting-server-side-prototype-pollution-without-polluted-property-reflection" %}
 
 **Contexte du lab**
 
-Ce lab tourne sur **Node.js** avec **Express**. Il est vulnérable à une **pollution de prototype côté serveur** car l’application **fusionne (merge) de manière non sûre** des données contrôlées par l’utilisateur dans un objet JavaScript côté serveur.
+This lab runs on **Node.js** with **Express**. It is vulnerable to a **server-side prototype pollution** because the **merge (merge) application is unsafe** from user-controlled data in a JavaScript server-side object.
 
-Objectif : **confirmer la vulnérabilité** en polluant `Object.prototype` de façon **visible mais non destructive**, uniquement via un changement de comportement du serveur (pas besoin d’exploiter plus loin).
+Objective: **confirm vulnerability** as `Object.prototype` pollutant **visible but not destructive**, only via a change in server behavior (no need to exploit further).
 
-Identifiants : `wiener:peter`.
+Identifiers: `wiener:peter`.
 
 <figure><img src="../../.gitbook/assets/{ABD0D453-AC28-4AFA-B3CB-4D0C7ED5DFFF}.png" alt=""><figcaption></figcaption></figure>
 
-**Données envoyées par l’application (adresse)**
+**Data sent by application (address)**
 
-En modifiant _Billing_ / _Delivery address_, on observe que le navigateur envoie un JSON similaire à :
+By modifying  Billing  /  Delivery address, the browser sends a similar JSON to:
 
 ```json
 {
@@ -33,9 +52,9 @@ En modifiant _Billing_ / _Delivery address_, on observe que le navigateur envoie
 }
 ```
 
-**Générer une erreur contrôlée pour observer la réponse**
+**Generate a controlled error to observe response**
 
-Si on force une erreur de parsing JSON (par exemple en supprimant un guillemet), on obtient une réponse **400** et le serveur renvoie un objet d’erreur où le `body` contient notre payload (reflet) :
+If you force a JSON parsing error (e.g. by deleting a quote), you get a response **400** and the server returns an error object where the `body` contains our payload (reflect):
 
 ```json
 {
@@ -48,7 +67,7 @@ Si on force une erreur de parsing JSON (par exemple en supprimant un guillemet),
 }
 ```
 
-Réponse typique :
+Typical response:
 
 ```json
 {
@@ -64,15 +83,15 @@ Réponse typique :
 
 <figure><img src="../../.gitbook/assets/{CF101AA8-E666-445D-B493-7B4614A6DB72}.png" alt=""><figcaption></figcaption></figure>
 
-**Idée : prouver la pollution sans “reflet” direct**
+**Idea: proof of pollution without direct reflection**
 
-Plutôt que d’attendre de voir une propriété polluée renvoyée dans le body, on peut viser un **changement de comportement mesurable**, par exemple le **code HTTP** renvoyé lors d’une erreur.
+Rather than waiting to see a polluted property returned to the body, one can aim for a **measurable behavior change**, e.g. the ** HTTP code** returned during an error.
 
-Ici, le serveur utilise (ou propage) des champs comme `status` / `statusCode`. Si on arrive à polluer `Object.prototype.status`, alors lors des erreurs futures, Express (ou le handler d’erreur) peut récupérer cette valeur via l’héritage de prototype → le serveur renverra un **status différent**.
+Here, the server uses (or propagates) fields like `status` / `statusCode`. If we manage to pollute `Object.prototype.status`, then in future errors, Express (or the handler of error) can recover this value via the prototype legacy → the server will return a different **status**.
 
 **Tentative de pollution via `__proto__`**
 
-On injecte une clé `__proto__` dans le JSON (dans une requête “valide” côté JSON, pas une requête cassée), par exemple :
+A `__proto__` key is injected into the JSON (in a valid JSON-side query, not a broken query), for example:
 
 ```json
 {
@@ -90,11 +109,11 @@ On injecte une clé `__proto__` dans le JSON (dans une requête “valide” cô
 
 <figure><img src="../../.gitbook/assets/{0E3ADAC1-446F-4697-8F06-447A7EF39BF0}.png" alt=""><figcaption></figcaption></figure>
 
-Effet attendu : après cette pollution, **toute erreur** (par exemple une erreur de parsing JSON volontaire) peut désormais répondre avec **405 au lieu de 400**, car `status` est hérité depuis `Object.prototype`.
+Expected effect: after this pollution, **any error** (e.g. a voluntary JSON parsing error) can now respond with **405 instead of 400**, because `status` is inherited from `Object.prototype`.
 
-**Résultat / validation**
+**Result / validation**
 
-* Avant pollution : erreurs → `400`
-* Après pollution : erreurs → `405` (ou autre code choisi)
+* Before pollution: errors → `400`
+* After pollution: errors → `405` (or other code chosen)
 
 <figure><img src="../../.gitbook/assets/{880D560F-8BA7-437B-AE97-36FDD182BA6C}.png" alt=""><figcaption></figcaption></figure>

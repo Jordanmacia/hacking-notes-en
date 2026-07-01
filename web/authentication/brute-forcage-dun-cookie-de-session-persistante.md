@@ -1,24 +1,43 @@
 ---
+description: >-
+  Brute Forcing a Persistent Session Cookie notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Brute Forcing a Persistent Session Cookie
 
-# Brute-forçage d’un cookie de session persistante
-
-### Brute-forcing a stay-logged-in cookie
+### Brute-forcing a Stay-logged-in Cookie
 
 {% embed url="https://portswigger.net/web-security/authentication/other-mechanisms/lab-brute-forcing-a-stay-logged-in-cookie" %}
 
-Ce laboratoire permet aux utilisateurs de rester connectés même après avoir fermé leur navigateur. Le cookie utilisé pour cette fonctionnalité est vulnérable au brute-force.\
-Pour résoudre le lab, il faut brute-forcer le cookie de Carlos afin d’accéder à sa page _My account_.
+This lab allows users to stay connected even after they have closed their browsers. The cookie used for this feature is vulnerable to brute force. \
+To solve the lab, you need to brute-force Carlos' cookie to access its  My account  page.
 
-**Identifiants fournis :** `wiener:peter`\
-**Nom de la victime :** `carlos`
+**Provided credentials:** `wiener:peter`\
+** Name of victim:** `carlos`
 
 {% embed url="https://portswigger.net/web-security/authentication/auth-lab-passwords" %}
 
-### **Analyse du mécanisme “Stay logged in”**
+### **Analysis of the Mechanism
 
-Lorsqu’on coche l’option de reconnexion automatique, la requête suivante est envoyée :
+When you check the automatic reconnection option, the following query is sent:
 
 ```bash
 username=wiener&password=peter&stay-logged-in=on
@@ -26,7 +45,7 @@ username=wiener&password=peter&stay-logged-in=on
 
 <figure><img src="../../.gitbook/assets/{8D6D842C-F790-48A4-AC29-DCAC18AD2362}.png" alt=""><figcaption></figcaption></figure>
 
-Le serveur renvoie alors un cookie nommé **stay-logged-in**, dont le contenu est encodé en Base64 :
+The server then returns a cookie named **stay-logged-in**, whose content is encoded in Base64:
 
 ```bash
 d2llbmVyOjUxZGMzMGRkYzQ3M2Q0M2E2MDExZTllYmJhNmNhNzcw
@@ -34,7 +53,7 @@ d2llbmVyOjUxZGMzMGRkYzQ3M2Q0M2E2MDExZTllYmJhNmNhNzcw
 
 <figure><img src="../../.gitbook/assets/{469300F7-6C16-42BF-BFBF-D1F5254966AE}.png" alt=""><figcaption></figcaption></figure>
 
-Après décodage, on obtient :
+After decoding, we obtain:
 
 ```bash
 wiener:51dc30ddc473d43a6011e9ebba6ca770
@@ -42,49 +61,49 @@ wiener:51dc30ddc473d43a6011e9ebba6ca770
 
 <figure><img src="../../.gitbook/assets/{A01AF79D-B838-4252-9A86-46AF6B0F52A7}.png" alt=""><figcaption></figcaption></figure>
 
-La structure du cookie est donc :
+The cookie structure is therefore:
 
 {% embed url="https://crackstation.net/" %}
 
-En vérifiant le hash via CrackStation, on découvre qu'il correspond à la valeur **peter** en MD5.
+By checking the hash via CrackStation, we discover that it corresponds to the value **peter** in MD5.
 
 <figure><img src="../../.gitbook/assets/{D57F01BA-3A29-45F7-941E-1FB71CEC1E8A}.png" alt=""><figcaption></figcaption></figure>
 
-### **Mise en place du brute-force**
+### **Mise En Place Du Brute-force**
 
-1. Envoyer la requête contenant le cookie au **Burp Intruder** et sélectionner la valeur du cookie comme zone d’injection.
+1. Send the cookie query to **Burp Intruder** and select the cookie value as the injection area.
 
 <figure><img src="../../.gitbook/assets/{76698D2C-E70F-4B1E-9243-AD759C812CBE}.png" alt=""><figcaption></figcaption></figure>
 
-Dans _Payload Processing_ :
+In  Payload Processing:
 
-* ajouter une transformation générant un hash **MD5** ;
+* add a transformation generating a hash **MD5**;
 
 <figure><img src="../../.gitbook/assets/{37EC0F27-0B9F-452D-A041-F54DCC9686B5}.png" alt=""><figcaption></figcaption></figure>
 
-* ajouter un préfixe : `carlos:`
+* add a prefix: `carlos:`
 
 <figure><img src="../../.gitbook/assets/{31EB1BB3-3F24-4857-8A42-9EB6DD7560B6}.png" alt=""><figcaption></figcaption></figure>
 
-* encoder le tout en **Base64**.
+* encode all in **Base64**.
 
 <figure><img src="../../.gitbook/assets/{66EDA515-67B1-4141-9D92-0F5468F7B5AB}.png" alt=""><figcaption></figcaption></figure>
 
-1. Charger la liste de mots de passe dans _Payload Settings_.
+1. Load the password list in  Payload Settings.
 
 <figure><img src="../../.gitbook/assets/{384D96E6-8DA0-471A-B2E9-6322A26999EB}.png" alt=""><figcaption></figcaption></figure>
 
-Lors de l’attaque, une réponse **200** indique le bon cookie pour Carlos.
+During the attack, an answer **200** indicates the right cookie for Carlos.
 
 <figure><img src="../../.gitbook/assets/{2EF935E2-69B3-4161-9DAA-A69B9D416457}.png" alt=""><figcaption></figcaption></figure>
 
-Le cookie obtenu est :
+The cookie obtained is:
 
 ```bash
 Y2FybG9zOjdkOGJjNWYxYThkMzc4N2QwNmVmMTFjOTdkNDY1NWRm
 ```
 
-Décodage
+Decoding
 
 {% code overflow="wrap" %}
 ```bash
@@ -94,6 +113,6 @@ echo -n "Y2FybG9zOjdkOGJjNWYxYThkMzc4N2QwNmVmMTFjOTdkNDY1NWRm" | base64 -d ;echo
 
 * carlos:7d8bc5f1a8d3787d06ef11c97d4655df
 
-En vérifiant ce hash sur CrackStation, on trouve que le mot de passe associé est **taylor**.
+By checking this hash on CrackStation, we find that the associated password is **taylor**.
 
 <figure><img src="../../.gitbook/assets/{C16A22DF-86A3-40CA-8F61-B58E8B3F5D69}.png" alt=""><figcaption></figcaption></figure>

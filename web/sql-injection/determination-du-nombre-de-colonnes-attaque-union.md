@@ -1,18 +1,37 @@
 ---
+description: >-
+  UNION Attack Column Count Detection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# UNION Attack Column Count Detection
 
-# Détermination du nombre de colonnes — Attaque UNION
-
-### SQL injection UNION attack, determining the number of columns returned by the query
+### SQL Injection UNION Attack, Determining the Number of Columns Returned by the Query
 
 {% embed url="https://portswigger.net/web-security/sql-injection/union-attacks/lab-determine-number-of-columns" %}
 
-* **Contexte :** filtre `category` vulnérable à l’injection SQL ; la réponse de l’application inclut les résultats SQL, donc un `UNION` permet d’injecter une ligne additionnelle visible.
-* **Objectif :** trouver le nombre exact de colonnes renvoyées par la requête originale pour construire ensuite des `UNION SELECT` compatibles.
-*   **Méthode (rapide) :**
+* **Background:** `category` filter vulnerable to SQL injection; The application response includes SQL results, so a `UNION` allows to inject an additional visible line.
+* **Objective:** find the exact number of columns returned by the original query to build compatible `UNION SELECT`.
+* **Quick method:**
 
-    1.  **Tester avec `ORDER BY`** — incrémenter l’indice jusqu’à provoquer une erreur (l’erreur indique que l’indice dépasse le nombre de colonnes) :
+1. **Test with `ORDER BY`** — increment the index until an error occurs (the error indicates that the index exceeds the number of columns):
 
         ```sql
         ' ORDER BY 1-- -
@@ -20,24 +39,24 @@ icon: database
         ' ORDER BY 3-- -
         ```
 
-        * Quand `ORDER BY N` provoque une erreur, le nombre de colonnes est `< N`.
-    2. Confirmer en injectant une ligne UNION contenant NULL — construire un UNION SELECT avec le même nombre de colonnes ; si l’application affiche la ligne injectée (valeurs NULL), le nombre est correct. Exemple (3 colonnes):
+* When `ORDER BY N` causes an error, the number of columns is `< N`.
+2. Confirm by injecting an UNION line containing NULL — build a SELECT UNION with the same number of columns; if the application shows the injected line (null values), the number is correct. Example (3 columns):
 
     ```sql
     ' UNION SELECT NULL, NULL, NULL-- -
     ```
-* Si la ligne apparaît, la requête originale retourne 3 colonnes. Sinon, ajuster le nombre de `NULL` et retester.
+* If the row appears, the original query returns 3 columns. Otherwise, adjust the number of `NULL` and retest.
 
 **Variantes utiles :**
 
-*   Utiliser des constantes pour repérer la colonne affichée (utile si seules certaines colonnes sont rendues) :
+* Use constants to locate the displayed column (useful if only some columns are returned):
 
     ```sql
     ' UNION SELECT 'A', 'B', 'C'-- -
     ```
 
-(Permet d’identifier visuellement quelles colonnes de la réponse correspondent aux colonnes injectées.)
+(Lets visually identify which columns of the response correspond to the injected columns.)
 
-* Si UNION échoue pour cause de types, remplacer certaines constantes par CAST(NULL AS VARCHAR2) / NULL selon SGBD, ou adapter types avec CAST/TO\_CHAR.
+* If UNION fails due to types, replace some constants with CAST(NULL AS VARCHAR2) / NULL according to DBMS, or adapt types with CAST/TO\ CHAR.
 
-Résultat attendu : une ligne supplémentaire contenant les NULL (ou les constantes) s’affiche → nombre de colonnes déterminé.
+Expected result: an additional row containing NULL (or constants) will display → number of columns determined.

@@ -1,32 +1,51 @@
 ---
+description: >-
+  Partial Construction Race Condition notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: stopwatch
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Partial Construction Race Condition
 
-# Race condition en construction partielle
-
-### Partial construction race conditions
+### Partial Construction Race Conditions
 
 {% embed url="https://portswigger.net/web-security/race-conditions/lab-race-conditions-partial-construction" %}
 
-#### Objectif du lab
+#### Objective of the Lab
 
-* Le site propose un mécanisme d’inscription avec **vérification d’email**.
-* Une **condition de course** permet de **bypasser la vérification** et de s’inscrire avec une adresse arbitraire.
-* But final : **créer un compte**, se connecter, puis **supprimer l’utilisateur `carlos`**.
+* The site offers a registration mechanism with **mail verification**.
+* A **race condition** allows you to **bypass the check** and register with an arbitrary address.
+* Final goal: **create an account**, log in, then **delete user `carlos`**.
 
-#### Contexte observé (inscription)
+#### Observed Context (registration)
 
-* Message côté UI : _“If you work for GinAndJuice, please use your @ginandjuice.shop email address”_.
+* IU-side message:
 
 <figure><img src="../../.gitbook/assets/{A18E1907-6B04-4C77-949C-F8B12AF0A421}.png" alt=""><figcaption></figcaption></figure>
 
-Tentative de création de compte avec l’email fourni par le lab → réponse **“invalid email address”**.
+Attempt to create an account with the email provided by the lab → reply**
 
 <figure><img src="../../.gitbook/assets/{E5DDCCA7-1BEF-42AE-8C8A-8DC3AF55C4BB}.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/{5D9701C9-ECBC-476D-9AD8-D38EC2CA4DAF}.png" alt=""><figcaption></figcaption></figure>
 
-Tentative avec un email conforme, ex. `jordan@ginandjuice.shop` → réponse :
+Attempted with a compliant email, e.g. `jordan@ginandjuice.shop` → answer:
 
 **“Please check your emails for your account registration link”**.
 
@@ -40,18 +59,18 @@ csrf=HggS13aIQlQSXW9Tdhh1NmOGrSYIalTN&username=wiener&email=wiener%40exploit-0ad
 
 <figure><img src="../../.gitbook/assets/{A2F88AE9-8978-4E93-85CB-A6DF3687B997}.png" alt=""><figcaption></figcaption></figure>
 
-#### Analyse du fonctionnement (resources/users.js)
+#### Operating Analysis (resources/users.js)
 
 <figure><img src="../../.gitbook/assets/{61020D38-C14D-475A-9587-0A93364AA401}.png" alt=""><figcaption></figcaption></figure>
 
-Dans `users.js`, on voit :
+In `users.js`, we see:
 
-* Le formulaire de register envoie `username`, `email`, `password`.
-* La confirmation d’email est réalisée via un **POST** vers :
-  * `POST /confirm?token=...`
-* Le token est extrait de l’URL et injecté dans l’action du form de confirmation.
+* The register form sends `username`, `email`, `password`.
+* The email confirmation is made via a **POST** to:
+* `POST /confirm?token=...`
+* Token is extracted from the URL and injected into the action of the confirmation form.
 
-Conclusion : la validation dépend d’un endpoint **/confirm** avec un **token** transmis en query string.
+Conclusion: validation depends on an endpoint **/confirm** with a **token** transmitted in query string.
 
 ```javascript
 const createRegistrationForm = () => {
@@ -113,7 +132,7 @@ const confirmEmail = () => {
 }
 ```
 
-#### Première piste et blocage
+#### First Track and Blocking
 
 * Tentative de forcer une confirmation vide :
 
@@ -123,11 +142,11 @@ POST /confirm?token=token
 
 <figure><img src="../../.gitbook/assets/{C969BCB1-E99A-4D2C-B948-62599AA6EFFB}.png" alt=""><figcaption></figcaption></figure>
 
-* Réponse : **Forbidden** → endpoint protégé contre token vide “classique”.
+* Answer: **Forbidden** → protected endpoint against empty token
 
 <figure><img src="../../.gitbook/assets/{17D6D042-46C7-435C-9442-D9FC5D60E1ED}.png" alt=""><figcaption></figcaption></figure>
 
-#### Contournement de la protection (interprétation alternative)
+#### Contouring Protection (alternative Interpretation)
 
 {% embed url="https://portswigger.net/web-security/race-conditions#partial-construction-race-conditions" %}
 
@@ -137,54 +156,54 @@ Nouvelle tentative :
 /confirm?token[]=
 ```
 
-* Réponse : **“Incorrect token: Array”**
-  * Interprétation : le backend ne bloque plus “comme Forbidden”, il **traite** la valeur (mais signale qu’elle est un tableau).
+* Answer: **
+* Interpretation: the backend no longer blocks as Forbidden, it ** processes the value** (but indicates that it is an array).
 
 <figure><img src="../../.gitbook/assets/{AF2023A8-A80E-46D2-A9FA-CBBFEBF17CED}.png" alt=""><figcaption></figcaption></figure>
 
-#### Observation des timings
+#### Observation Des Timings
 
-* La requête **register** est plus lente :
+* The **register** request is slower:
 * \~ **199 ms**
 
-La requête **confirm** est plus rapide :
+The **confirm** request is faster:
 
 * \~ **78 ms**
 
 <figure><img src="../../.gitbook/assets/{289847AD-FA12-4C23-A653-682E363F7785}.png" alt=""><figcaption></figcaption></figure>
 
-Idée : **bombarder** `/confirm?token[]=` pendant la fenêtre où le compte est en cours de création, pour déclencher une confirmation “au mauvais moment”.
+Idea: **bomb** `/confirm?token[]=` during the window where the account is being created, to trigger a confirmation at the wrong time
 
 ### Exploitation
 
-#### Méthode 1 — Intruder “classique” (concurrence)
+#### Method 1 — Intruder (competition)
 
-1. Envoyer la requête `POST /confirm?token[]=` dans Intruder.
+1. Send the `POST /confirm?token[]=` request to Intruder.
 
 <figure><img src="../../.gitbook/assets/{C4110C95-5EF1-4F6E-B08E-E6C940F4DA91}.png" alt=""><figcaption></figcaption></figure>
 
-* Configurer l’envoi en **requêtes concurrentes** (ex. 10).
+* Configure sending as **competitive requests** (e.g. 10).
 
 <figure><img src="../../.gitbook/assets/{9DC02AFB-6CFC-4C98-8F2B-70938D7E15AB}.png" alt=""><figcaption></figcaption></figure>
 
-* Pendant ce spam, depuis Repeater (ou navigateur), créer plusieurs comptes :
-  * `test1`, `test2`, `test3`, … `test7`
+* During this spam, from Repeater (or browser), create several accounts:
+* `test1`, `test2`, `test3`,... `test7`
 
-Vérifier les réponses d’Intruder :
+Check responses toIntruder:
 
-* Une des réponses finit par retourner **200**
+* One of the answers ends up returning **200**
 
 <figure><img src="../../.gitbook/assets/{6E3F2E7D-5D33-45FC-89DF-9B1CDF3BD983}.png" alt=""><figcaption></figcaption></figure>
 
-Essayer de se connecter avec les comptes test :
+Try to connect with test accounts:
 
-* Succès observé (ex. `test2`).
+* Observed success (e.g. `test2`).
 
 <figure><img src="../../.gitbook/assets/{7EEA86E1-3FDD-4EFE-A8F5-7DA2B800B52A}.png" alt=""><figcaption></figcaption></figure>
 
-#### Méthode 2 — Turbo Intruder (Race single packet attack)
+#### Method 2 — Turbo Intruder (Race Single Packet Attack)
 
-1. Sélectionner une requête et l’envoyer à **Turbo Intruder**.
+1. Select a query and send it to **Turbo Intruder**.
 
 <figure><img src="../../.gitbook/assets/{95A1879D-38AA-4B41-B114-10CD3B29CA3F}.png" alt=""><figcaption></figcaption></figure>
 
@@ -192,13 +211,13 @@ Essayer de se connecter avec les comptes test :
 
 <figure><img src="../../.gitbook/assets/{54164CBD-FEB5-4DF7-A0BC-A0DC3AD2C510}.png" alt=""><figcaption></figcaption></figure>
 
-Utiliser ce script :
+Use this script:
 
-Principe du script (tel qu’appliqué ici) :
+Script principle (as applied here):
 
-* Mettre en file **plusieurs registrations** (usernames `lol0..lol19`)
-* Mettre en file **beaucoup de confirmations** (`/confirm?token[]=`)
-* Ouvrir la “gate” pour déclencher la condition de course.
+* File **several registrations** (`lol0..lol19` users)
+* Query **many confirmations** (`/confirm?token[]=`)
+* Open the gate to trigger the race condition.
 
 ```python
 def queueRequests(target, wordlists):
@@ -233,9 +252,9 @@ def handleResponse(req, interesting):
 
 <figure><img src="../../.gitbook/assets/{74D37D79-9A46-4D52-8BE7-CCBBD605E6C4}.png" alt=""><figcaption></figcaption></figure>
 
-#### Résultat attendu
+#### Expected Result
 
-* Au moins un compte est créé **comme si l’email était confirmé** (sans posséder le token).
-* On peut alors se connecter avec ce compte, puis utiliser les fonctionnalités du compte pour atteindre l’objectif du lab (suppression de `carlos`).
+* At least one account is created **as if email was confirmed** (without owning the token).
+* You can then connect with this account, then use the account features to reach the lab objective (deletion of `carlos`).
 
 <figure><img src="../../.gitbook/assets/{DD4E6F03-47AB-4F9D-9D1B-18FAF8A83924}.png" alt=""><figcaption></figcaption></figure>

@@ -1,116 +1,144 @@
 ---
+description: >-
+  Single-Endpoint Race Condition notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: stopwatch
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Single-Endpoint Race Condition
 
-# Race condition sur un endpoint unique
-
-### Single-endpoint race conditions
+### Single-endpoint Race Conditions
 
 {% embed url="https://portswigger.net/web-security/race-conditions/lab-race-conditions-single-endpoint" %}
 
-### Contexte du lab
+### Lab Context
 
-La fonctionnalité de changement d’adresse e-mail contient une **condition de course** qui permet d’associer une adresse arbitraire à notre compte.
+The email address change feature contains a **race condition** that allows you to associate an arbitrary address with our account.
 
-Un utilisateur avec l’adresse **carlos@ginandjuice.shop** a une **invitation en attente** pour devenir administrateur, mais il **n’a pas encore créé de compte**.\
-Donc, si quelqu’un parvient à **revendiquer cette adresse**, il récupère automatiquement les **droits admin**.
+A user with the address **carlos@ginandjuice.shop** has a **pending invitation** to become an administrator, but **has not yet created an account**. \
+So if someone gets to **resell this address**, it automatically recovers the **admin rights**.
 
-### Objectif
+### Objective
 
-1. Trouver une condition de course permettant de revendiquer une adresse e-mail arbitraire.
-2. Changer l’e-mail du compte en **carlos@ginandjuice.shop**.
-3. Accéder au **panneau d’administration**.
-4. Supprimer l’utilisateur **carlos**.
+1. Find a race condition to claim an arbitrary email address.
+2. Change the account email to **carlos@ginandjuice.shop**.
+3. Access the **Admin panel**.
+4. Delete user **carlos**.
 
-Identifiants fournis : **wiener:peter**\
-Accès à un client mail pour les adresses **@exploit-…exploit-server.net**.
+Provided credentials: **wiener:peter**\
+Access to an email client for addresses **@exploit-...exploit-server.net**.
 
-### Observation du flux “normal” (changement d’e-mail)
+### Normal Email Change Flow
 
-On tente d’abord de changer l’e-mail vers une adresse contrôlée :
+The first attempt is to change the e-mail to a controlled address:
 
-* Nouvelle adresse :\
+* New address:\
   `wiener@exploit-0a10009b04efd21981a1bafc0102005d.exploit-server.net`
 
 <figure><img src="../../.gitbook/assets/{B9965F27-F99E-4E23-9E7D-9F2E94C7F043}.png" alt=""><figcaption></figcaption></figure>
 
-Réponse de l’application :
+Application response:
 
 > “Please click the link in your email to confirm the change of e-mail to …”
 
 <figure><img src="../../.gitbook/assets/{B366E8CE-D8D9-4D46-942E-63B9BB8FE44B}.png" alt=""><figcaption></figcaption></figure>
 
-Un e-mail arrive avec un lien de confirmation, par exemple :\
+An e-mail comes with a confirmation link, for example:\
 `/confirm-email?user=wiener&token=ob0dI7AMlwX2Y2uw`
 
-Une fois le lien cliqué :
+Once the link is clicked:
 
 > “Your email has been successfully updated”
 
 <figure><img src="../../.gitbook/assets/{5AB7B670-A429-47DB-A72F-80B5111784B6}.png" alt=""><figcaption></figcaption></figure>
 
-Derrière, la requête ressemble à :
+Behind, the request looks like:
 
 ```bash
 email=wiener%40exploit-0a10009b04efd21981a1bafc0102005d.exploit-server.net&csrf=UoUvroZsYvL6IJPN7GKumJSoEuLFdBYk
 ```
 
-### Test en rafale (sans course)
+### Baseline Test without Racing
 
-On envoie plusieurs requêtes “change email” avec des e-mails différents (test1, test2, … test20), chacune séparée, et les confirmations reçues correspondent bien aux adresses demandées.
+We send several email change requests, with different emails (test1, test2,... test20), each separate, and the confirmations received correspond well to the addresses requested.
 
 <figure><img src="../../.gitbook/assets/{B58C2B7C-B60C-4F1F-829B-5096C98DAC0A}.png" alt=""><figcaption></figcaption></figure>
 
 ```bash
-email=test1@exploit-0a10009b04efd21981a1bafc0102005d.exploit-server.net&csrf=UoUvroZsYvL6IJPN7GKumJSoEuLFdBYk
-email=test2@exploit-0a10009b04efd21981a1bafc0102005d.exploit-server.net&csrf=UoUvroZsYvL6IJPN7GKumJSoEuLFdBYk
-email=test3@exploit-0a10009b04efd21981a1bafc0102005d.exploit-server.net&csrf=UoUvroZsYvL6IJPN7GKumJSoEuLFdBYk
-email=test4@exploit-0a10009b04efd21981a1bafc0102005d.exploit-server.net&csrf=UoUvroZsYvL6IJPN7GKumJSoEuLFdBYk
-email=test5@exploit-0a10009b04efd21981a1bafc0102005d.exploit-server.net&csrf=UoUvroZsYvL6IJPN7GKumJSoEuLFdBYk
-email=test6@exploit-0a10009b04efd21981a1bafc0102005d.exploit-server.net&csrf=UoUvroZsYvL6IJPN7GKumJSoEuLFdBYk
-email=test7@exploit-0a10009b04efd21981a1bafc0102005d.exploit-server.net&csrf=UoUvroZsYvL6IJPN7GKumJSoEuLFdBYk
-email=test8@exploit-0a10009b04efd21981a1bafc0102005d.exploit-server.net&csrf=UoUvroZsYvL6IJPN7GKumJSoEuLFdBYk
+
+email=test1@exploit-0a10009b04efd21981a1bafc0102005d.exploit-server.net&csrf=UoUvroZsYvL6IJPN7GKumJSoEuLFdBYk
+
+email=test2@exploit-0a10009b04efd21981a1bafc0102005d.exploit-server.net&csrf=UoUvroZsYvL6IJPN7GKumJSoEuLFdBYk
+
+email=test3@exploit-0a10009b04efd21981a1bafc0102005d.exploit-server.net&csrf=UoUvroZsYvL6IJPN7GKumJSoEuLFdBYk
+
+email=test4@exploit-0a10009b04efd21981a1bafc0102005d.exploit-server.net&csrf=UoUvroZsYvL6IJPN7GKumJSoEuLFdBYk
+
+email=test5@exploit-0a10009b04efd21981a1bafc0102005d.exploit-server.net&csrf=UoUvroZsYvL6IJPN7GKumJSoEuLFdBYk
+
+email=test6@exploit-0a10009b04efd21981a1bafc0102005d.exploit-server.net&csrf=UoUvroZsYvL6IJPN7GKumJSoEuLFdBYk
+
+email=test7@exploit-0a10009b04efd21981a1bafc0102005d.exploit-server.net&csrf=UoUvroZsYvL6IJPN7GKumJSoEuLFdBYk
+
+email=test8@exploit-0a10009b04efd21981a1bafc0102005d.exploit-server.net&csrf=UoUvroZsYvL6IJPN7GKumJSoEuLFdBYk
 .....
-email=test20@exploit-0a10009b04efd21981a1bafc0102005d.exploit-server.net&csrf=UoUvroZsYvL6IJPN7GKumJSoEuLFdBYk
+
+email=test20@exploit-0a10009b04efd21981a1bafc0102005d.exploit-server.net&csrf=UoUvroZsYvL6IJPN7GKumJSoEuLFdBYk
 ```
 
 <figure><img src="../../.gitbook/assets/{9FCBD891-6314-4A27-BB9C-4E2E9E301C6F}.png" alt=""><figcaption></figcaption></figure>
 
-Mais quand on exécute ces mêmes requêtes **en parallèle**, un comportement inattendu apparaît : on reçoit parfois des confirmations qui ne correspondent pas au bon destinataire.
+But when you execute these same requests **in parallel**, an unexpected behavior appears: you sometimes receive confirmations that do not match the right recipient.
 
 <figure><img src="../../.gitbook/assets/{C1955487-7C79-46C5-AA7F-4E5AB76649ED}.png" alt="" width="563"><figcaption></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/image (87).png" alt=""><figcaption></figcaption></figure>
 
-### Analyse de la condition de course
+### Analysis of the Race Condition
 
-Le comportement observé suggère un traitement en **deux phases** :
+The observed behaviour suggests processing in two phases**:
 
-1. Une phase qui **prépare/rédige** l’e-mail de confirmation
-2. Une phase qui **détermine à quelle adresse** l’e-mail est envoyé
+1. A phase that **prepares/writes** confirmation e-mail
+2. A phase that **determines which address** e-mail is sent
 
-En envoyant un lot de requêtes en parallèle, on arrive à “croiser” ces deux phases : le contenu d’un e-mail peut être associé à une autre adresse de destination.
+By sending a batch of requests in parallel, we manage to cross these two phases: the content of an email can be associated with another destination address.
 
-Principe : envoyer en parallèle un mix de requêtes contenant :
+Principle: send in parallel a mix of requests containing:
 
-Une partie avec :
+Part with:
 
 ```bash
 email=carlos@ginandjuice.shop&csrf=UoUvroZsYvL6IJPN7GKumJSoEuLFdBYk
 ```
 
-L’autre partie avec une adresse contrôlée :
+Another part with a controlled address:
 
 ```bash
 email=test@exploit-0a10009b04efd21981a1bafc0102005d.exploit-server.net&csrf=UoUvroZsYvL6IJPN7GKumJSoEuLFdBYk
 ```
 
-Résultat : on reçoit un e-mail indiquant :
+Result: we receive an e-mail stating:
 
 > “To confirm your email change to **carlos@ginandjuice.shop**, click the link below”
 
 <figure><img src="../../.gitbook/assets/{F5E0B96B-0ACE-47EE-8C3F-E268A7538D29}.png" alt=""><figcaption></figcaption></figure>
 
-Donc on obtient le **lien de confirmation** pour l’adresse de Carlos et on peut finaliser le changement d’e-mail vers **carlos@ginandjuice.shop**.
+So we get the **confirmation link** for Carlos' address and we can finalize the change of email to **carlos@ginandjuice.shop**.
 
 <figure><img src="../../.gitbook/assets/{A07FCA9E-56F0-4753-BA33-FF61670FA998}.png" alt=""><figcaption></figcaption></figure>

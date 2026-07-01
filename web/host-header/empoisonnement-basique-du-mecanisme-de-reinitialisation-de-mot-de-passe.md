@@ -1,17 +1,19 @@
 ---
+description: >-
+  Basic Poisoning of the Password Reset Mechanism notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: globe
 layout:
   width: default
   title:
     visible: true
   description:
-    visible: true
+    visible: false
   tableOfContents:
     visible: true
   outline:
     visible: true
   pagination:
-    visible: true
+    visible: false
   metadata:
     visible: true
   tags:
@@ -19,45 +21,44 @@ layout:
   actions:
     visible: true
 ---
+# Basic Poisoning of the Password Reset Mechanism
 
-# Empoisonnement basique du mécanisme de réinitialisation de mot de passe
-
-### Basic password reset poisoning
+### Basic Password Reset Poisoning
 
 {% embed url="https://portswigger.net/web-security/host-header/exploiting/password-reset-poisoning/lab-host-header-basic-password-reset-poisoning" %}
 
-**Description du laboratoire**
+**Description of lab**
 
-Ce laboratoire présente une vulnérabilité d’empoisonnement du processus de réinitialisation de mot de passe.\
-L’utilisateur **carlos** clique sans précaution sur tous les liens reçus par email.
+This lab presents a vulnerability to poisoning of the password reset process. \
+User **carlos** clicks without caution on all links received by email.
 
-Objectif :
+Objective:
 
-* Exploiter cette faille afin de récupérer un lien de réinitialisation valide
-* Se connecter au compte de **carlos**
+* Use this fault to recover a valid reset link
+* Sign in to **carlos account**
 
-Identifiants fournis :
+Identifier provided:
 
-* Utilisateur : **wiener**
-* Mot de passe : **peter**
+* User: **wiener**
+* Password: **peter**
 
-Tous les emails envoyés à ce compte sont consultables via le client mail de l’**exploit server**.
+All emails sent to this account can be accessed via the email client of the server**.
 
 **Observation initiale**
 
-L’application propose une fonctionnalité **“Forgot password”** permettant de demander une réinitialisation de mot de passe à partir d’un nom d’utilisateur.
+The app offers a **
 
 <figure><img src="../../.gitbook/assets/{79F16CC4-9A45-43A9-9309-6725EE8FB3AA}.png" alt=""><figcaption></figcaption></figure>
 
-Lorsque l’on saisit l’utilisateur `wiener`, un email de réinitialisation est correctement envoyé.
+When entering the `wiener` user, a reset email is correctly sent.
 
 <figure><img src="../../.gitbook/assets/{318DA2A8-155E-4418-BF24-EC95DC4F03CA}.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/{FE0FC431-30DB-4841-87BE-A60CA7741F98}.png" alt=""><figcaption></figcaption></figure>
 
-**Analyse de la requête backend**
+**Backend request analysis**
 
-La requête HTTP envoyée lors de la demande de réinitialisation est la suivante :
+The HTTP request sent during the reset request is as follows:
 
 ```http
 POST /forgot-password HTTP/2
@@ -72,7 +73,7 @@ csrf=Tk00wDOWaQI4cw34e6fwZ4dXAlXQhXD7&username=wiener
 
 **Test de manipulation du Host**
 
-En remplaçant la valeur du header `Host` par un domaine arbitraire (par exemple `test.com`), le serveur traite toujours la requête comme valide et génère le lien de réinitialisation à partir de ce Host modifié.
+By replacing the `Host` header value with an arbitrary domain (e.g. `test.com`), the server always processes the request as valid and generates the reset link from this modified Host.
 
 ```http
 Host: test.com
@@ -82,16 +83,16 @@ vemos que la pagina me lo interpreta igual el contenido de la pagina del host no
 
 <figure><img src="../../.gitbook/assets/{18B042AA-CDE1-4AB4-809F-9DCAC6FF7DEF}.png" alt=""><figcaption></figcaption></figure>
 
-Cela confirme une **confiance excessive dans l’en-tête Host**.
+This confirms an excessive confidence in the Host** header.
 
-**Exploitation de la vulnérabilité**
+**Exploitation of vulnerability**
 
-L’attaque consiste à :
+The attack consists of:
 
-1. Modifier le header `Host` pour y placer le domaine de l’**exploit server**
-2. Demander une réinitialisation pour l’utilisateur **carlos**
+1. Change the `Host` header to place the domain**exploit server**
+2. Request reset for user **carlos**
 
-Requête exploitée :
+Application:
 
 ```http
 POST /forgot-password HTTP/2
@@ -102,12 +103,12 @@ Content-Length: 53
 csrf=Tk00wDOWaQI4cw34e6fwZ4dXAlXQhXD7&username=carlos
 ```
 
-**Résultat**
+**Result**
 
-* Le serveur génère un lien de réinitialisation basé sur le **Host contrôlé par l’attaquant**
-* L’utilisateur **carlos** clique sur ce lien piégé reçu par email
-* Le token de réinitialisation est alors visible dans les logs de l’exploit server
-* Il est possible de définir un nouveau mot de passe pour le compte **carlos**
-* Connexion réussie au compte ciblé
+* Server generates a reset link based on **Host controlled by attacker**
+* User **carlos** click on this trapped link received by email
+* The reset token is then visible in the logs of the exploit server
+* You can set a new password for the account **carlos**
+* Successful connection to the targeted account
 
 <figure><img src="../../.gitbook/assets/{03810734-51A0-4EDA-8290-234DD37A1E85}.png" alt=""><figcaption></figcaption></figure>

@@ -1,21 +1,40 @@
 ---
+description: >-
+  Blind XXE with Out-of-Band XML Parameter Entities notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: file-code
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Blind XXE with Out-of-Band XML Parameter Entities
 
-# XXE aveugle - entités de paramètres XML (OOB)
-
-### Blind XXE with out-of-band interaction via XML parameter entities
+### Blind XXE with Out-of-band Interaction via XML Parameter Entities
 
 {% embed url="https://portswigger.net/web-security/xxe/blind/lab-xxe-with-out-of-band-interaction-using-parameter-entities" %}
 
-La fonctionnalité _Check stock_ du laboratoire analyse des entrées XML. Elle **n’affiche pas** les valeurs inattendues et **bloque** les entités externes XML classiques côté serveur.
+The  Check stock  feature of the lab analyzes XML entries. It **does not show** unexpected values and **locks** standard XML external entities on the server side.
 
-**Objectif**\
-Exploiter la vulnérabilité XXE en aveugle en forçant le parseur XML à effectuer une requête externe (DNS / HTTP) vers un service OOB (ex. Burp Collaborator / Oastify) en utilisant une **entité de paramètre**.
+** Objective**\
+Exploit the XXE vulnerability blindly by forcing the XML parser to perform an external query (DNS / HTTP) to an OOB service (e.g. Burp Collaborator / Oastify) using a ** parameter entity**.
 
-1\) Entité externe classique (bloquée)
+1\) Classic external entity (locked)
 
-Payload envoyé — une entité système référencée depuis un URL externe, puis appelée depuis `<productId>` :
+Payload sent — a system entity referenced from an external URL, then called from `<productId>`:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -30,13 +49,13 @@ Payload envoyé — une entité système référencée depuis un URL externe, pu
   </stockCheck>
 ```
 
-**Résultat observé :** le serveur renvoie l’erreur _"Entities are not allowed for security reasons"_ — la déclaration d’entités externes classiques est bloquée.
+**Observed result:** the server returns the error  "Entities are not allowed for security reasons"  — the declaration of conventional external entities is blocked.
 
 <figure><img src="../../.gitbook/assets/{5613B489-FDD2-4751-9492-545DC89FAD97}.png" alt=""><figcaption></figcaption></figure>
 
-2\) Tentative avec entité de paramètre (approche OOB)
+2\) Attempt with parameter entity (OOB approach)
 
-Pour contourner le blocage, on teste l’usage d’une **entité de paramètre** — la déclaration utilise `%` et injecte ensuite son contenu dans la DTD :
+To bypass the blocking, we test the use of a ** parameter entity** — the declaration uses `%` and then injects its contents into the DTD:
 
 {% code overflow="wrap" %}
 ```xml

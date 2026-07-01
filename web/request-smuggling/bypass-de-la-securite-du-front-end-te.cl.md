@@ -1,25 +1,44 @@
 ---
-icon: right-left
+description: >-
+  Front-End Security Bypass via TE.CL notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+icon: arrow-right-arrow-left
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Front-End Security Bypass via TE.CL
 
-# Bypass de la sécurité du front-end (TE.CL)
-
-### Exploiting HTTP request smuggling to bypass front-end security controls, TE.CL vulnerability
+### Exploiting HTTP Request Smuggling to Bypass Front-end Security Controls, TE.CL Vulnerability
 
 {% embed url="https://portswigger.net/web-security/request-smuggling/exploiting/lab-bypass-front-end-controls-te-cl" %}
 
-Le système repose sur un serveur front-end et un serveur back-end.\
-Le back-end **ne gère pas le chunked encoding**, tandis que le front-end **bloque l’accès à /admin**.\
-L’objectif consiste à **dissimuler une requête vers /admin** afin de supprimer l’utilisateur _carlos_.
+The system is based on a front-end server and back-end server. \
+Back-end **does not handle chunked encoding**, while front-end **locks access to /admin**. \
+The goal is to **dissimulate a query to /admin** in order to delete the  carlos  user.
 
-Bien que l’application prenne en charge HTTP/2, l’exploitation repose sur des techniques propres à HTTP/1.
+Although the application supports HTTP/2, exploitation is based on HTTP/1-specific techniques.
 
 <figure><img src="../../.gitbook/assets/{20C6DC9D-BE61-4C0A-BDC5-89B58E1DDB45}.png" alt=""><figcaption></figcaption></figure>
 
-#### **Observation initiale**
+#### **Observation Initiale**
 
-Le front-end interprète correctement `Transfer-Encoding: chunked`.\
-On envoie d’abord une requête simple :
+The front-end correctly interprets `Transfer-Encoding: chunked`. \
+We first send a simple request:
 
 ```http
 POST / HTTP/1.1
@@ -33,11 +52,11 @@ Transfer-Encoding: chunked
 
 ```
 
-#### **Construction de la requête smuggled**
+#### **Construction of the Request Smuggled**
 
-On injecte une **nouvelle requête complète** dans le corps chunked.
+A **new complete request** is injected into the chunked body.
 
-#### **Modèle préparatoire**
+#### **Preparatory Model**
 
 ```http
 POST / HTTP/1.1
@@ -57,9 +76,9 @@ test=testing
 
 ```
 
-#### **Ajustement des tailles**
+#### **Ajustement Des Tailles**
 
-On fixe une `Content-Length` minimale côté front-end, puis un chunk contenant la requête smuggled :
+A minimum `Content-Length` on the front-end side is fixed, followed by a chunk containing the smuggled query:
 
 ```http
 POST / HTTP/1.1
@@ -79,13 +98,13 @@ test=testing
 
 ```
 
-Le serveur interprète bien la requête injectée.
+The server interprets the injected request well.
 
 <figure><img src="../../.gitbook/assets/{B9C15BE1-7D7A-4448-8E51-67ABD9ABB33C}.png" alt=""><figcaption></figcaption></figure>
 
-#### **Injection de la requête finale pour supprimer Carlos**
+#### **Injection of the Final Request to Delete Carlos**
 
-On remplace la requête cible par une suppression de l’utilisateur :
+The target query is replaced by a user deletion:
 
 ```http
 POST / HTTP/1.1
@@ -105,7 +124,7 @@ test=testing
 
 ```
 
-Cette requête smuggled est ensuite traitée directement par le back-end, contournant totalement le filtrage du front-end.
+This smuggled query is then processed directly by the back-end, completely bypassing the front-end filtering.
 
 ```http
 POST / HTTP/1.1

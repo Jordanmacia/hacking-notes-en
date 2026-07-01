@@ -1,26 +1,45 @@
 ---
+description: >-
+  Basic SSRF Against the Local Server notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: server
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Basic SSRF Against the Local Server
 
-# SSRF basique contre le serveur local
-
-### Basic SSRF against the local server
+### Basic SSRF Against the Local Server
 
 {% embed url="https://portswigger.net/web-security/ssrf/lab-basic-ssrf-against-localhost" %}
 
-Ce laboratoire propose une fonctionnalité de vérification de stock qui interroge un service interne.\
-L’objectif consiste à modifier l’URL utilisée par cette vérification afin d’accéder à l’interface d’administration disponible sur `http://localhost/admin`, puis à supprimer l’utilisateur **carlos**.
+This lab offers a stock verification feature that questions an internal service. \
+The objective is to modify the URL used by this check to access the administration interface available on `HTTP://localhost/admin` and then delete the user **carlos**.
 
-#### **Analyse et exploitation**
+#### **Analysis and Exploitation**
 
-Le paramètre **stockApi** envoie une requête vers une URL interne :
+The **stockApi** parameter sends a query to an internal URL:
 
 ```bash
 stockApi=http://stock.weliketoshop.net:8080/product/stock/check?productId=1&storeId=1
 ```
 
-En interceptant la requête, il est possible de remplacer cette URL par une cible locale.\
-Le serveur traite correctement la valeur suivante :
+By intercepting the request, it is possible to replace this URL with a local target. \
+The server correctly processes the following value:
 
 ```javascript
 stockApi=http://localhost/admin
@@ -28,11 +47,11 @@ stockApi=http://localhost/admin
 
 <figure><img src="../../.gitbook/assets/image (337).png" alt=""><figcaption></figcaption></figure>
 
-Cela permet d’afficher l’interface d’administration.
+This allows to display the administration interface.
 
-#### **Suppression de l’utilisateur**
+#### **Deletion of the User**
 
-Dans le code HTML de l’interface admin, on observe le paramètre utilisé pour supprimer un utilisateur :
+In the HTML code of the admin interface, we observe the parameter used to delete a user:
 
 ```
 /admin/delete?username=carlos

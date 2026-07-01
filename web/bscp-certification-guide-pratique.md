@@ -1,31 +1,50 @@
 ---
-icon: bug
+description: >-
+  BSCP Certification Practical Guide notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+icon: shield
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# BSCP guide
+# BSCP Certification Practical Guide
 
 ### BSCP Certification - Cheat Sheet
 
 {% hint style="danger" %}
-La **BSCP (Burp Suite Certified Practitioner)** est une certification de **PortSwigger** qui valide des compétences avancées en **tests d’intrusion d’applications web**.\
-Elle évalue la capacité à identifier et exploiter des vulnérabilités réelles en utilisant **Burp Suite** dans un environnement pratique.\
-Cette certification est reconnue dans le domaine de la **cybersécurité** comme preuve d’expertise technique en sécurité offensive.
+**BSCP (Burp Suite Certified Practitioner)** is a **PortSwigger** certification that validates advanced skills in **invasive web applications**. \
+It assesses the ability to identify and exploit real vulnerabilities using **Burp Suite** in a practical environment. \
+This certification is recognized in the field of **cybersecurity** as proof of technical expertise in offensive security.
 {% endhint %}
 
 <table data-full-width="false"><thead><tr><th data-type="content-ref"></th><th data-type="checkbox">Stage 1: Get Access to Any User</th><th data-type="checkbox">Stage 2: Privilege Escalation</th><th data-type="checkbox">Stage 3: File System Access Goal</th></tr></thead><tbody><tr><td><a href="injection-sql/">injection-sql</a></td><td>false</td><td>true</td><td>true</td></tr><tr><td><a href="xss/">xss</a></td><td>true</td><td>true</td><td>false</td></tr><tr><td><a href="csrf/">csrf</a></td><td>true</td><td>true</td><td>false</td></tr><tr><td><a href="clickjacking/">clickjacking</a></td><td>true</td><td>true</td><td>false</td></tr><tr><td><a href="dom/">dom</a></td><td>true</td><td>true</td><td>false</td></tr><tr><td><a href="cors/">cors</a></td><td>true</td><td>true</td><td>false</td></tr><tr><td><a href="xxe/">xxe</a></td><td>false</td><td>false</td><td>true</td></tr><tr><td><a href="ssrf/">ssrf</a></td><td>false</td><td>false</td><td>true</td></tr><tr><td><a href="query-smuggling/">query-smuggling</a></td><td>true</td><td>true</td><td>false</td></tr><tr><td><a href="command-injection/">command-injection</a></td><td>false</td><td>false</td><td>true</td></tr><tr><td><a href="ssti/">ssti</a></td><td>false</td><td>false</td><td>true</td></tr><tr><td><a href="directory-traversal/">directory-traversal</a></td><td>false</td><td>false</td><td>true</td></tr><tr><td><a href="access-control/">access-control</a></td><td>true</td><td>true</td><td>false</td></tr><tr><td><a href="authentication/">authentication</a></td><td>true</td><td>true</td><td>false</td></tr><tr><td><a href="websockets/">websockets</a></td><td>false</td><td>false</td><td>false</td></tr><tr><td><a href="cache-poisoning/">cache-poisoning</a></td><td>true</td><td>true</td><td>false</td></tr><tr><td><a href="deserialization/">deserialization</a></td><td>false</td><td>false</td><td>true</td></tr><tr><td><a href="information-disclosure/">information-disclosure</a></td><td>false</td><td>false</td><td>false</td></tr><tr><td><a href="business-logic/">business-logic</a></td><td>false</td><td>false</td><td>false</td></tr><tr><td><a href="host-header/">host-header</a></td><td>true</td><td>true</td><td>false</td></tr><tr><td><a href="oauth-authentication/">oauth-authentication</a></td><td>true</td><td>true</td><td>false</td></tr><tr><td><a href="uploading-files/">uploading-files</a></td><td>false</td><td>false</td><td>true</td></tr><tr><td><a href="jwt/">jwt</a></td><td>true</td><td>true</td><td>false</td></tr><tr><td><a href="essential-skills/">essential-skills</a></td><td>false</td><td>false</td><td>false</td></tr><tr><td><a href="pollution-de-prototype/">pollution-de-prototype</a></td><td>false</td><td>false</td><td>false</td></tr><tr><td><a href="graphql/">graphql</a></td><td>false</td><td>false</td><td>false</td></tr><tr><td><a href="race-conditions/">race-conditions</a></td><td>false</td><td>false</td><td>false</td></tr><tr><td><a href="injection-nosql/">injection-nosql</a></td><td>false</td><td>false</td><td>false</td></tr><tr><td><a href="tests-dapi/">tests-dapi</a></td><td>false</td><td>false</td><td>false</td></tr><tr><td><a href="attaques-llm-web/">attaques-llm-web</a></td><td>false</td><td>false</td><td>false</td></tr><tr><td><a href="cache-disillusionment/">cache-disillusionment</a></td><td>false</td><td>false</td><td>false</td></tr></tbody></table>
 
 #### Burp Suite — Scan (rappels)
 
-* **Scan du domaine complet**
-* Repérer / tester les **points d’injection** directement dans **Repeater**
+* **Complete domain scan**
+* Identify/test **injection points** directly in **Repeater**
 
 ***
 
-#### SSRF — repère rapide
+#### SSRF — Quick Reference
 
 * Cible locale : `localhost:6566`
 
-#### Ressources / listes utiles
+#### Ressources / Listes Utiles
 
 * **Cheatsheets XSS**
 
@@ -98,17 +117,17 @@ sqlmap -u "https://0a1400b40315d2b281a58fd100800004.web-security-academy.net/fil
 
 {% embed url="https://github.com/TheGetch/Burp-Suite-Certified-Practitioner-Prep/blob/main/Methodology.md" %}
 
-* **java désérialisation (java 8)**
+* **java deserialization (java 8) **
 
 ```bash
 CommonsCollections6 '/usr/bin/wget --post-file /home/carlos/secret https://...'
 ```
 
-#### Hypothèses de comportement (labs)
+#### Behavioural Assumptions (labs)
 
-* Chaque application n’a **au maximum qu’un seul utilisateur actif**, connecté soit en **user**, soit en **admin**.
-* Cet utilisateur **revient sur la page d’accueil toutes les 15 secondes**.
-* Il **clique sur tous les liens** présents dans les e-mails envoyés par l’application.
-* Le serveur d’exploitation et sa fonction **“send to victim”** peuvent servir à viser des failles **réfléchies (reflected)**.
+* Each application has ** maximum of one active user**, connected either by **user** or by **admin**.
+* This user ** returns to the home page every 15 seconds**.
+* It **clicks on all links** present in emails sent by the application.
+* The operating server and its function **
 
 <figure><img src="../.gitbook/assets/image (69).png" alt=""><figcaption></figcaption></figure>

@@ -1,21 +1,40 @@
 ---
+description: >-
+  Accidental Exposure of Private GraphQL Fields notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: diagram-project
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Accidental Exposure of Private GraphQL Fields
 
-# Exposition accidentelle de champs privés
-
-### Accidental exposure of private GraphQL fields
+### Accidental Exposure of Private GraphQL Fields
 
 {% embed url="https://portswigger.net/web-security/graphql/lab-graphql-accidental-field-exposure" %}
 
-#### Contexte du lab
+#### Lab Context
 
-Les fonctionnalités de gestion des utilisateurs reposent sur un endpoint **GraphQL**. Le lab contient une faiblesse de contrôle d’accès : il est possible de **forcer l’API à révéler des champs sensibles** (identifiants / mots de passe).\
-Objectif : **se connecter en administrateur** puis **supprimer l’utilisateur `carlos`**.
+User management features are based on a **GraphQL** endpoint. The lab contains a weak access control: it is possible to **force the API to reveal sensitive fields** (identifiers / passwords). \
+Purpose: **Login as admin** and then **Delete user `carlos`**.
 
-#### Requête GraphQL observée
+#### GraphQL Query Observed
 
-Une requête classique observée côté client :
+A typical client-side request:
 
 ```graphql
 {
@@ -31,8 +50,8 @@ Une requête classique observée côté client :
 
 #### Introspection GraphQL
 
-L’introspection est utilisable via une **IntrospectionQuery** (schéma complet : types, queries, mutations, etc.).\
-Requête envoyée :
+Introspection is usable via a **IntrospectionQuery** (complete diagram: types, queries, mutations, etc.). \
+Request sent:
 
 ```graphql
 query IntrospectionQuery {
@@ -120,13 +139,13 @@ fragment TypeRef on __Type {
 }
 ```
 
-Le serveur répond **200 OK**, ce qui confirme que l’introspection est activée.
+The server responds **200 OK**, which confirms that introspection is enabled.
 
 <figure><img src="../../.gitbook/assets/{FAC9420A-EE73-4777-8793-167FEA28064F}.png" alt=""><figcaption></figcaption></figure>
 
-#### Analyse des requêtes dans le Site map
+#### Analysis of Requests in the Site Map
 
-En envoyant les requêtes vers **Target → Site map**, plusieurs queries apparaissent (environ 5).
+By sending requests to **Target → Site map**, several queries appear (about 5).
 
 <figure><img src="../../.gitbook/assets/{0DFE5367-C789-4545-B1C4-217E80A633D8}.png" alt=""><figcaption></figcaption></figure>
 
@@ -134,9 +153,9 @@ Une query ressort : **`getUser`**.
 
 <figure><img src="../../.gitbook/assets/{616BB823-8239-4448-9C7C-533E21AAEBD9}.png" alt=""><figcaption></figcaption></figure>
 
-#### Exposition des champs privés via `getUser`
+#### Exposure of Private Fields via `getUser`
 
-Query identifiée :
+Query identified:
 
 ```graphql
 {
@@ -148,9 +167,9 @@ Query identifiée :
 
 <figure><img src="../../.gitbook/assets/{C4FFC26E-E52B-49A9-BCD6-AFB53C53D667}.png" alt=""><figcaption></figcaption></figure>
 
-Cette query expose le champ **`password`**.
+This query shows the field **`password`**.
 
-Version GraphQL équivalente :
+Equivalent GraphQL version:
 
 ```graphql
 query($id: Int!) {
@@ -162,7 +181,7 @@ query($id: Int!) {
 }
 ```
 
-En remplaçant **`id: 0`** par **`id: 1`**, l’API retourne le **username** et le **password** de `administrator` :
+By replacing **`id: 0`** with **`id: 1`**, the API returns the **username** and the **password** of `administrator`:
 
 ```json
 {

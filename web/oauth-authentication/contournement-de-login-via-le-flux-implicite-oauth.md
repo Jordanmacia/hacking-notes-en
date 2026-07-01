@@ -1,20 +1,39 @@
 ---
+description: >-
+  OAuth Login Bypass via Implicit Flow notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# OAuth Login Bypass via Implicit Flow
 
-# Contournement de login via le flux implicite OAuth
-
-### Authentication bypass via OAuth implicit flow
+### Authentication Bypass via OAuth Implicit Flow
 
 {% embed url="https://portswigger.net/web-security/oauth/lab-oauth-authentication-bypass-via-oauth-implicit-flow" %}
 
-#### Contexte du lab
+#### Lab Context
 
-Ce laboratoire utilise un fournisseur **OAuth** pour permettre la connexion via un compte “réseau social”.\
-À cause d’une **validation insuffisante côté application cliente**, il est possible de se connecter au compte d’un autre utilisateur **sans connaître son mot de passe**.
+This lab uses a **OAuth** supplier to enable connection via a social network account. \
+Due to an insufficient **validation on client application**, it is possible to connect to another user account **without knowing his password**.
 
-Objectif : se connecter en tant que **carlos** (email : `carlos@carlos-montoya.net`).\
-Compte “social media” disponible : `wiener:peter`.
+Objective: to connect as **carlos** (email: `carlos@carlos-montoya.net`). \
+Social media account available: `wiener:peter`.
 
 #### Observations
 
@@ -23,14 +42,14 @@ Compte “social media” disponible : `wiener:peter`.
 
 <figure><img src="../../.gitbook/assets/image (185).png" alt=""><figcaption></figcaption></figure>
 
-* Après authentification sur le domaine OAuth et acceptation des autorisations (profil + email), l’application envoie ensuite une requête vers un endpoint interne, typiquement :
-  * `POST /authenticate`
+* After authentication on the OAuth domain and acceptance of permissions (profile + email), the application then sends a request to an internal endpoint, typically:
+* `POST /authenticate`
 
 <figure><img src="../../.gitbook/assets/image (186).png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/image (187).png" alt=""><figcaption></figcaption></figure>
 
-* Cette requête contient un JSON du type :
+* This request contains a JSON of the type:
 
 {% code overflow="wrap" %}
 ```json
@@ -42,7 +61,7 @@ Compte “social media” disponible : `wiener:peter`.
 ```
 {% endcode %}
 
-Point clé : l’application **fait confiance** aux champs `email` et `username` transmis par le client, au lieu de **lier strictement** ces valeurs au `token`.
+Key point: the application **trusts** the `email` and `username` fields transmitted by the customer, instead of **strictly** link these values to `token`.
 
 ```json
 {
@@ -54,17 +73,17 @@ Point clé : l’application **fait confiance** aux champs `email` et `username`
 
 #### Exploitation
 
-1. Se connecter normalement via OAuth avec le compte **wiener**.
-2. Intercepter la requête envoyée à `POST /authenticate`.
-3. Modifier uniquement les champs d’identité, en conservant le même `token` :
+1. Normally connect via OAuth with the account **wiener**.
+2. Intercept the request sent to `POST /authenticate`.
+3. Change identity fields only, keeping the same `token`:
 
 <figure><img src="../../.gitbook/assets/image (188).png" alt=""><figcaption></figcaption></figure>
 
-4. Envoyer la requête modifiée.
+4. Send the modified request.
 
-#### Résultat
+#### Result
 
-* Le serveur répond **`302 Found`**, ce qui indique que la session est créée et que l’application considère l’utilisateur comme authentifié.
-* On obtient alors une session **connectée en tant que Carlos**.
+* The server responds **`302 Found`**, which indicates that the session is created and that the application considers the user authenticated.
+* Then we get a session ** connected as Carlos**.
 
 <figure><img src="../../.gitbook/assets/image (189).png" alt=""><figcaption></figcaption></figure>

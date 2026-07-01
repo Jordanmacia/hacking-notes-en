@@ -1,14 +1,33 @@
 ---
+description: >-
+  WebSocket Message Manipulation notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: plug
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# WebSocket Message Manipulation
 
-# Manipulation de messages WebSocket
+### Manipulating WebSocket Messages to Exploit Vulnerabilities
 
-### Manipulating WebSocket messages to exploit vulnerabilities
-
-Cette boutique en ligne dispose d’une fonctionnalité de **chat en temps réel** implémentée à l’aide de **WebSockets**.\
-Les messages envoyés par l’utilisateur sont affichés instantanément dans le navigateur d’un **agent du support**.\
-L’objectif du laboratoire est de **déclencher une popup `alert()`** dans le navigateur de l’agent en manipulant un message WebSocket.
+This online shop has a real-time **chat feature** implemented using **WebSockets**. \
+Messages sent by the user are displayed instantly in the browser of a **support agent**. \
+The lab's goal is to **start a `alert()`** popup in the agent browser by manipulating a WebSocket message.
 
 Un champ de chat est disponible sur l’application.
 
@@ -16,7 +35,7 @@ Un champ de chat est disponible sur l’application.
 
 <figure><img src="../../.gitbook/assets/{36CF1F66-78CE-403E-A5F0-FF2734D3448E}.png" alt=""><figcaption></figcaption></figure>
 
-En inspectant le trafic, on constate que les messages sont envoyés via WebSocket sous la forme suivante :
+By inspecting traffic, messages are sent via WebSocket as follows:
 
 ```json
 {
@@ -27,14 +46,14 @@ En inspectant le trafic, on constate que les messages sont envoyés via WebSocke
 
 **Test de filtrage**
 
-On tente d’envoyer le payload suivant via le chat :
+Try to send the following payload via the chat:
 
 ```javascript
 <script>alert(0)</script>
 ```
 
-Résultat observé :\
-Le contenu est **échappé côté serveur** et interprété comme du texte :
+Result observed:\
+The content is ** escaped on the server side** and interpreted as text:
 
 ```javascript
 &lt;script&gt;alert(0)&lt;/script&gt;
@@ -42,23 +61,23 @@ Le contenu est **échappé côté serveur** et interprété comme du texte :
 
 <figure><img src="../../.gitbook/assets/{25FE3FD3-7F35-4E9A-88AF-375EB6C95410}.png" alt=""><figcaption></figcaption></figure>
 
-Cela indique la présence d’un filtrage basique contre les balises `<script>`.
+This indicates the presence of basic filtering against `<script>` tags.
 
-**Contournement du filtrage**
+**Contouring filtering**
 
-On force alors l’envoi manuel d’un message WebSocket contenant le payload suivant :
+A WebSocket message containing the following payload is then sent manually:
 
 ```http
 <img src=0 onerror=alert(0)>
 ```
 
-Le message est **forwardé directement** via la requête WebSocket, sans passer par les contrôles habituels de l’interface.
+The message is **forwarded directly** via the WebSocket request, without going through the usual interface controls.
 
 <figure><img src="../../.gitbook/assets/{A183AEF0-146B-4DA5-A143-C3FA4387074B}.png" alt=""><figcaption></figcaption></figure>
 
-Lorsque l’agent du support reçoit le message, le navigateur interprète l’attribut `onerror`, ce qui déclenche :
+When the support agent receives the message, the browser interprets the `onerror` attribute, which triggers:
 
-* l’exécution de `alert(0)`
-* l’apparition d’une **fenêtre popup** dans le navigateur de l’agent
+* execution of `alert(0)`
+* The appearance of a **popup window** in the agent browser
 
 <figure><img src="../../.gitbook/assets/{772C48AA-30F3-46DE-AF8D-DBB33B9C5136}.png" alt=""><figcaption></figcaption></figure>

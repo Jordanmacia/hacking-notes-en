@@ -1,67 +1,86 @@
 ---
+description: >-
+  Low-Level Logic Failure notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: lightbulb
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Low-Level Logic Failure
 
-# Échec logique de bas niveau
-
-### Flawed enforcement of business rules
+### Flawed Enforcement of Business Rules
 
 {% embed url="https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-low-level" %}
 
-**Description du laboratoire**
+**Description of lab**
 
-Ce laboratoire contient un **défaut logique dans le processus d’achat**. En raison d’une mauvaise application des règles métier, il est possible de manipuler le calcul du panier afin d’acheter une _« Lightweight l33t leather jacket »_ à un prix non prévu.
+This lab contains a ** logical defect in the purchasing process**. Due to poor application of trade rules, it is possible to manipulate the calculation of the basket in order to buy a  "Lightweight l33t leather jacket"  at an unexpected price.
 
-Identifiants fournis :
+Identifier provided:
 
-* **Utilisateur :** wiener
-* **Mot de passe :** peter
+* **User:** wiener
+* **Password:** peter
 
-**Analyse du comportement**
+**Behavioral analysis**
 
-Lors de l’ajout d’un produit au panier, la requête suivante est utilisée :
+When adding a product to the basket, the following query is used:
 
 ```bash
 productId=1&redir=PRODUCT&quantity=99
 ```
 
-Ce paramètre peut être envoyé **un grand nombre de fois** sans qu’il y ait de contrôle strict sur la valeur cumulée.
+This parameter can be sent **a large number of times** without strict control of the cumulative value.
 
 <figure><img src="../../.gitbook/assets/image (3101).png" alt=""><figcaption></figcaption></figure>
 
-La requête est envoyée à **Intruder** avec un _null payload_ configuré en mode **Continue indefinitely**, et un maximum de **1 requête concurrente**.
+The query is sent to **Intruder** with a  null payload  configured in **Continue indefinitely** mode, and a maximum of **1 competing request**.
 
 <figure><img src="../../.gitbook/assets/image (3102).png" alt=""><figcaption></figcaption></figure>
 
-Après suffisamment d’itérations, le **prix total du panier devient négatif**.
+After enough iterations, the **total price of the basket becomes negative**.
 
 <figure><img src="../../.gitbook/assets/{9260219F-93F4-425E-972E-02CE1FAE4B8F}.png" alt=""><figcaption></figcaption></figure>
 
-**Cause du problème**
+**Cause of the problem**
 
-La vulnérabilité provient d’un **overflow d’entier signé**.\
-L’application utilise un **entier signé sur 32 bits**, dont les limites sont :
+Vulnerability comes from a signed **overflow**. \
+The application uses a **integer signed on 32 bits**, whose limits are:
 
 * Valeur minimale : `-2 147 483 648`
 * Valeur maximale : `2 147 483 647`
 
-Lorsque le total dépasse la valeur maximale autorisée, il **rebascule dans les valeurs négatives** à cause du dépassement arithmétique.
+When the total exceeds the maximum permitted value, it **recalculates in negative values** due to arithmetical exceedance.
 
-**Contrôles insuffisants**
+**Inadequate controls**
 
-Même si l’application empêche le paiement lorsque le total est inférieur à 0, **aucune vérification correcte n’est faite pendant les calculs intermédiaires**.
+Even if the application prevents payment when the total is less than 0, **no correct verification is made during intermediate calculations**.
 
-Cela permet d’ajuster le panier jusqu’à obtenir un montant final positif mais très faible.
+This allows you to adjust the basket until you get a positive but very low final amount.
 
 <figure><img src="../../.gitbook/assets/image (3104).png" alt=""><figcaption></figcaption></figure>
 
 **Ajustement du calcul final**
 
-Pour obtenir un montant **supérieur à 0 et inférieur à 100 dollars**, le calcul suivant est effectué :
+To obtain an amount ** above $0 and below $100**, the following calculation is made:
 
-* Prix de la veste : **1337 $**
-* Valeur nécessaire pour provoquer l’overflow : **14 018 329**
-*   Calcul :
+* Cost of jacket: **$1,337**
+* Value required to cause overflow: **14 018 329* *
+* Calculation:
 
     ```bash
     14 018 329 / 1337 ≈ 10 484 fois
@@ -75,8 +94,8 @@ Envoi par lots (quantity = 99) :
 
 **Composition finale du panier**
 
-Pour obtenir un total valide après l’overflow :
+To obtain a valid total after overflow:
 
-* **32 123** vestes à 1337 $
-* **21** _Baby minding shoes_ à 60,79 $
-* **Total final :** **54,63 $**
+* **32 123** jackets at $1337
+* **21**  Baby minding shoes  at $60.79
+* **Final total:** **$54.63**

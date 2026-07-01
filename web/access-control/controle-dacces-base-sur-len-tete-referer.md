@@ -1,17 +1,36 @@
 ---
+description: >-
+  Access Control Based on the Referer Header notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: user-lock
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Access Control Based on the Referer Header
 
-# Contrôle d’accès basé sur l’en-tête Referer
-
-### Referer-based access control
+### Referer-based Access Control
 
 {% embed url="https://portswigger.net/web-security/access-control/lab-referer-based-access-control" %}
 
-Ce laboratoire applique un contrôle d’accès aux fonctionnalités d’administration en se basant sur l’en-tête **Referer**.\
-On peut d’abord explorer le panneau d’administration en se connectant avec les identifiants **administrator:admin**.
+This lab applies a control of access to administration features based on the header **Refer**. \
+You can first explore the administration panel by connecting with **administrator:admin** identifiers.
 
-Pour résoudre le lab, il faut se connecter avec l’utilisateur **wiener:peter** et exploiter la mauvaise validation du Referer pour obtenir un rôle administrateur.
+To solve the lab, you need to log in with user **wiener:peter** and use the wrong validation of the Referer to get an admin role.
 
 #### **1. Contexte**
 
@@ -21,7 +40,7 @@ Pour résoudre le lab, il faut se connecter avec l’utilisateur **wiener:peter*
 cIA2AyZn2GhizvLK7VR8SUCMcdezZcFl
 ```
 
-* Lorsqu’on tente de modifier les rôles sans en-tête supplémentaire, l’application refuse l’accès :
+* When attempting to change roles without additional header, the application refuses access:
 
 ```http
 GET /admin-roles?username=wiener&action=upgrade HTTP/2
@@ -31,16 +50,16 @@ Cookie: session=cIA2AyZn2GhizvLK7VR8SUCMcdezZcFl
 
 <figure><img src="../../.gitbook/assets/{4FB731A4-75CC-41AA-9204-B4FCA7BD97AB}.png" alt=""><figcaption></figcaption></figure>
 
-La réponse indique que l’utilisateur n’a pas les droits nécessaires.
+The answer indicates that the user does not have the necessary rights.
 
-#### **2. Contournement du contrôle Referer**
+#### **2. Contouring the Referer Control**
 
-Si l’on ajoute un en-tête **Referer** pointant vers une page admin légitime, l’application accepte l’opération
+If one adds a header **Refer** pointing to a legitimate admin page, the application accepts the operation
 
 ```bash
 Referer: https://0a19008c034b40de834b14e0009a0062.web-security-academy.net/admin
 ```
 
-Avec cet en-tête ajouté, la promotion de _wiener_ devient possible et l’accès administrateur est obtenu.
+With this added header, promotion of  wiener  becomes possible and admin access is obtained.
 
 <figure><img src="../../.gitbook/assets/{D7334A97-937F-4269-BDA5-FFCF078F35E0}.png" alt=""><figcaption></figcaption></figure>

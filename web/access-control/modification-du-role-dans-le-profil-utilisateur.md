@@ -1,19 +1,38 @@
 ---
+description: >-
+  Change Role in User Profile notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: user-lock
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Change Role in User Profile
 
-# Modification du rôle dans le profil utilisateur
-
-### User role can be modified in user profile
+### User Role Can Be Modified in User Profile
 
 {% embed url="https://portswigger.net/web-security/access-control/lab-user-role-can-be-modified-in-user-profile" %}
 
-Ce labo contient un panneau d’administration situé à **/admin**, accessible uniquement aux utilisateurs connectés ayant un **roleid = 2**.\
-La mission consiste à modifier notre propre rôle, accéder à l’interface admin et supprimer l’utilisateur **carlos**.
+This lab contains an administration panel located at **/admin**, accessible only to connected users with a **roleid = 2**. \
+The mission is to modify our own role, access the admin interface and delete user **carlos**.
 
-1. Nous nous connectons avec les identifiants fournis :\
-   **wiener : peter**
-2. Dans la section de profil, la modification de l’adresse e-mail est envoyée via une requête JSON, par exemple :
+1. We connect with the identifiers provided:\
+**wiener: peter**
+2. In the profile section, the email address change is sent via a JSON request, for example:
 
 ```json
 {
@@ -21,11 +40,11 @@ La mission consiste à modifier notre propre rôle, accéder à l’interface ad
 }
 ```
 
-La réponse renvoie ces données directement en JSON, ce qui montre qu’aucun filtrage strict n’est appliqué.
+The answer returns this data directly to JSON, which shows that no strict filtering is applied.
 
 <figure><img src="../../.gitbook/assets/image (3097).png" alt=""><figcaption></figcaption></figure>
 
-En injectant un paramètre supplémentaire **roleid**, nous testons :
+By injecting an additional parameter **roleid**, we test:
 
 ```json
 {
@@ -34,7 +53,7 @@ En injectant un paramètre supplémentaire **roleid**, nous testons :
 }
 ```
 
-5. Le serveur accepte cette modification et renvoie un **302 Found**, confirmant que notre rôle a bien été changé en **2**.
-6. Une fois promus administrateur, nous avons accès à **/admin**, où il suffit d’utiliser la fonctionnalité pour **supprimer l’utilisateur&#x20;**_**carlos**_ et ainsi résoudre le labo.
+5. The server accepts this change and returns a **302 Found**, confirming that our role has been changed to **2**.
+6. Once promoted administrator, we have access to **/admin**, where just use the functionality to **delete user&#x20;** **carlos**  and thus solve the lab.
 
 <figure><img src="../../.gitbook/assets/image (248).png" alt="" width="563"><figcaption></figcaption></figure>

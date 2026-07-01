@@ -1,25 +1,44 @@
 ---
+description: >-
+  Path Traversal Bypass via Double URL Decoding notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: folder-tree
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Path Traversal Bypass via Double URL Decoding
 
-# Bypass par double décodage d’URL
-
-### File path traversal, traversal sequences stripped with superfluous URL-decode
+### File Path Traversal, Traversal Sequences Stripped with Superfluous URL-decode
 
 {% embed url="https://portswigger.net/web-security/file-path-traversal/lab-superfluous-url-decode" %}
 
-Ce labo présente une vulnérabilité de _path traversal_ lors de l’affichage des images produits.\
-L’application bloque les séquences de traversal dans le nom de fichier fourni par l’utilisateur, puis applique un décodage d’URL supplémentaire avant d’utiliser cette valeur.
+This lab presents a vulnerability of  path traversal  when displaying the images produced. \
+The application blocks the crossover sequences in the filename provided by the user, then applies an additional URL decoding before using this value.
 
-L’objectif est de lire le contenu du fichier `/etc/passwd`.
+The objective is to read the contents of the `/etc/passwd` file.
 
-On constate que la charge classique suivante ne fonctionne pas :
+The following standard load is found not to work:
 
 ```bash
 ../../../../../etc/paswd
 ```
 
-Pour contourner ce filtre, une technique consiste à **encoder l’URL deux fois** et à l’envoyer dans le paramètre `filename` de l’endpoint `/image` :
+To bypass this filter, a technique consists of **encode URL twice** and send it in the `filename` parameter of the `/image` endpoint:
 
 {% code overflow="wrap" %}
 ```bash

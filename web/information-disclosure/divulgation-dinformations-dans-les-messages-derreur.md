@@ -1,35 +1,54 @@
 ---
+description: >-
+  Information Disclosure in Error Messages notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: eye
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Information Disclosure in Error Messages
 
-# Divulgation d’informations dans les messages d’erreur
-
-### Information disclosure in error messages
+### Information Disclosure in Error Messages
 
 {% embed url="https://portswigger.net/web-security/information-disclosure/exploiting/lab-infoleak-in-error-messages" %}
 
-**Objectif du laboratoire**
+**Lab objective**
 
-Ce laboratoire repose sur des **messages d’erreur trop verbeux** qui révèlent des informations sensibles sur l’application.\
-L’objectif est d’**identifier et de soumettre la version d’un framework tiers vulnérable** utilisée par le serveur.
+This lab is based on too verbose ** error messages** which reveal sensitive information about the application. \
+The objective is to identify and submit the version of a vulnerable third party framework** used by the server.
 
 **Observation initiale**
 
-En manipulant le paramètre `productId` avec une valeur inexistante, par exemple :
+By manipulating the `productId` parameter with a non-existent value, for example:
 
 ```bash
 /product?productId=ufeenu
 ```
 
-l’application retourne une **page d’erreur détaillée** au lieu d’un message générique.
+The application returns a **detailed error page** instead of a generic message.
 
 <figure><img src="../../.gitbook/assets/image (195).png" alt=""><figcaption></figcaption></figure>
 
-**Information divulguée**
+**Disclosed information**
 
-Le message d’erreur expose explicitement des détails internes de l’application, notamment le framework utilisé et sa version exacte.
+The error message explicitly sets out internal details of the application, including the framework used and its exact version.
 
-Dans ce cas, l’erreur révèle que l’application fonctionne avec :
+In this case, the error reveals that the application works with:
 
 ```bash
 Apache Struts 2 2.3.31

@@ -1,23 +1,42 @@
 ---
+description: >-
+  Clickjacking with Anti Frame Script notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-pointer
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Clickjacking with Anti Frame Script
 
-# Clickjacking avec script anti-frame
-
-### Clickjacking with a frame buster script
+### Clickjacking with a Frame Buster Script
 
 {% embed url="https://portswigger.net/web-security/clickjacking/lab-frame-buster-script" %}
 
-Réaliser une attaque de clickjacking qui modifie l’adresse e-mail de l’utilisateur malgré la présence d’un « frame buster ». Le labo est résolu lorsque l’e-mail du compte a été changé.
+Perform a clickjacking attack that changes the user's email address despite the presence of a "frame buster". The lab is solved when the account email has been changed.
 
-#### Identifiants fournis
+#### Identifiers Provided
 
-* Utilisateur : `wiener`
-* Mot de passe : `peter`
+* User: `wiener`
+* Password: `peter`
 
-#### Constat initial
+#### Constat Initial
 
-En essayant d’afficher la page du compte dans un `<iframe>` classique, la page renvoie le contenu suivant (exemple d’URL testé) :
+By trying to display the account page in a classic `<iframe>`, the page returns the following content (example d
 
 {% code overflow="wrap" %}
 ```html
@@ -27,9 +46,9 @@ En essayant d’afficher la page du compte dans un `<iframe>` classique, la page
 
 <figure><img src="../../.gitbook/assets/image (368).png" alt=""><figcaption></figcaption></figure>
 
-#### Protection observée (frame buster)
+#### Observed Protection (frame Buster)
 
-La page contient un script qui empêche d’être encadrée et remplace le corps du document si la page est chargée dans un cadre :
+The page contains a script that prevents being framed and replaces the body of the document if the page is loaded in a frame:
 
 ```javascript
 if(top != self) {
@@ -39,7 +58,7 @@ if(top != self) {
 }
 ```
 
-Ce mécanisme détecte quand la page est dans un iframe et neutralise le contenu affiché.
+This mechanism detects when the page is in an iframe and neutralizes the displayed content.
 
 {% code overflow="wrap" %}
 ```html
@@ -49,7 +68,7 @@ Ce mécanisme détecte quand la page est dans un iframe et neutralise le contenu
 
 <figure><img src="../../.gitbook/assets/image (371).png" alt=""><figcaption></figcaption></figure>
 
-Exemple de style et de calque de leurre utilisé
+Example of style and layer of lure used
 
 ```javascript
 <style>

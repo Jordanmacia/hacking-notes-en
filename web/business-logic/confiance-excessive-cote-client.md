@@ -1,45 +1,64 @@
 ---
+description: >-
+  Excessive Trust in Client-Side Controls notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: lightbulb
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Excessive Trust in Client-Side Controls
 
-# Confiance excessive côté client
-
-### Excessive trust in client-side controls
+### Excessive Trust in Client-side Controls
 
 {% embed url="https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-excessive-trust-in-client-side-controls" %}
 
-**Description du laboratoire**
+**Description of lab**
 
-Cette application ne valide pas correctement les données envoyées par le client.\
-Il est possible d’exploiter une faille logique dans le processus d’achat afin de modifier le prix d’un produit.\
-L’objectif est d’acheter une **“Lightweight l33t leather jacket”** à un prix non prévu par l’application.
+This application does not properly validate the data sent by the client. \
+It is possible to exploit a logical flaw in the purchasing process in order to change the price of a product. \
+The objective is to buy a **
 
-Identifiants fournis :
+Identifier provided:
 
-* **Utilisateur** : wiener
-* **Mot de passe** : peter
+* **User**: wiener
+* **Password**: peter
 
-**Analyse du comportement**
+**Behavioral analysis**
 
-Un panier d’achat est disponible sur le site
+A shopping cart is available on the website
 
 <figure><img src="../../.gitbook/assets/image (211).png" alt=""><figcaption></figcaption></figure>
 
-Lors de l’ajout d’un produit au panier, une requête **POST** est envoyée avec plusieurs paramètres, dont le prix.
+When adding a product to the basket, a **POST** query is sent with several parameters, including price.
 
 <figure><img src="../../.gitbook/assets/image (212).png" alt=""><figcaption></figcaption></figure>
 
-Exemple de requête observée lors d’un ajout standard au panier :
+Example of a query observed during a standard addition to the basket:
 
 ```bash
 productId=1&redir=PRODUCT&quantity=1&price=133700
 ```
 
-Le paramètre **price** est entièrement contrôlé par le client et n’est pas correctement vérifié côté serveur.
+The **price** parameter is fully controlled by the client and is not properly checked on the server side.
 
 **Exploitation**
 
-En modifiant manuellement la valeur du paramètre **price** dans la requête, par exemple :
+By manually changing the value of the **price** parameter in the query, for example:
 
 ```bash
 productId=1&redir=PRODUCT&quantity=1&price=0
@@ -47,13 +66,13 @@ productId=1&redir=PRODUCT&quantity=1&price=0
 
 <figure><img src="../../.gitbook/assets/image (213).png" alt=""><figcaption></figcaption></figure>
 
-le serveur accepte la requête sans effectuer de validation stricte.
+the server accepts the request without performing strict validation.
 
 <figure><img src="../../.gitbook/assets/image (214).png" alt=""><figcaption></figcaption></figure>
 
-**Résultat**
+**Result**
 
-Le produit est ajouté au panier et l’achat peut être validé, malgré un prix manipulé côté client.\
-Cela démontre une confiance excessive accordée aux contrôles côté navigateur, permettant de contourner la logique métier prévue.
+The product is added to the basket and the purchase can be validated, despite a handled price on the customer side. \
+This demonstrates an excessive reliance on browser-side controls, allowing the expected business logic to be circumvented.
 
 <figure><img src="../../.gitbook/assets/image (215).png" alt=""><figcaption></figcaption></figure>

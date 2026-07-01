@@ -1,25 +1,44 @@
 ---
+description: >-
+  XSS with CSP and Bypass Technique notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# XSS with CSP and Bypass Technique
 
-# XSS avec CSP et technique de contournement
-
-### Reflected XSS protected by CSP, with CSP bypass
+### Reflected XSS Protected by CSP, with CSP Bypass
 
 {% embed url="https://portswigger.net/web-security/cross-site-scripting/content-security-policy/lab-csp-bypass" %}
 
-#### Description du laboratoire
+#### Lab Description
 
-Cross-site scripting réfléchi protégé par une Content Security Policy (CSP). Le but est d’exécuter `alert()` en contournant la CSP. La solution prévue fonctionne uniquement sur Chrome.
+Cross-site reflected scripting protected by a Content Security Policy (CSP). The goal is to execute `alert()` by bypassing the CSP. The intended solution only works on Chrome.
 
-#### Objectif
+#### Objective
 
-Trouver un vecteur XSS réfléchi qui contourne la CSP et appelle la fonction `alert()`.
+Find a thoughtful XSS vector that bypasses the CSP and calls the `alert()` function.
 
 Observations
 
-* En injectant une balise `<script>` dans le paramètre, la balise apparaît dans le HTML mais le JavaScript ne s’exécute pas :\
-  Exemple injecté : `'</h1><script>alert(0)</script>` — la balise est visible mais bloquée par la CSP.
+* By injecting a `<script>` tag into the parameter, the tag appears in HTML but JavaScript does not run:\
+Example injected: `'</h1><script>alert(0)</script>` — the tag is visible but blocked by the CSP.
 
 ```javascript
 ' </h1><script>alert(0)</script>
@@ -27,15 +46,15 @@ Observations
 
 <figure><img src="../../.gitbook/assets/image (3060).png" alt=""><figcaption></figcaption></figure>
 
-La CSP autorise uniquement les scripts provenant du même domaine (`'self'`).
+CSP allows only scripts from the same domain (`'self'`).
 
 <figure><img src="../../.gitbook/assets/image (3061).png" alt=""><figcaption></figcaption></figure>
 
-* Le rapport CSP indique qu’un _token_ est attendu (le paramètre `token` apparaît lié au comportement de la CSP).
+* The CSP report indicates that a  token  is expected (the `token` parameter appears related to the behaviour of the CSP).
 
 <figure><img src="../../.gitbook/assets/image (3062).png" alt=""><figcaption></figcaption></figure>
 
-* En ajoutant `&token=test` dans l’URL, ce paramètre est interprété par l’application.
+* By adding `&token=test` to the URL, this parameter is interpreted by the application.
 
 ```
 &token=test
@@ -43,17 +62,17 @@ La CSP autorise uniquement les scripts provenant du même domaine (`'self'`).
 
 <figure><img src="../../.gitbook/assets/image (3063).png" alt=""><figcaption></figcaption></figure>
 
-Il est possible d’injecter directement une directive CSP via le paramètre `token`, par exemple :
+It is possible to inject a CSP directive directly via the `token` parameter, for example:
 
 ```
 &token=;script-src-elem 'unsafe-inline'
 ```
 
-la directive est prise en compte
+the Directive is taken into account
 
 <figure><img src="../../.gitbook/assets/image (3064).png" alt=""><figcaption></figcaption></figure>
 
-Après avoir forcé l’ajout de `script-src-elem 'unsafe-inline'`, l’injection suivante permet l’exécution JavaScript :
+After forcing the addition of `script-src-elem 'unsafe-inline'`, the following injection allows JavaScript execution:
 
 ```javascript
 <script>alert(0)</script>&token=;script-src-elem 'unsafe-inline'

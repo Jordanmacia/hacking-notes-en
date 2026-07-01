@@ -1,21 +1,40 @@
 ---
+description: >-
+  Empoisonnement Du Cache via Un Parametre De Requete Non Indexe notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: face-woozy
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Empoisonnement Du Cache via Un Parametre De Requete Non Indexe
 
-# Empoisonnement du cache via un paramètre de requête non indexé
-
-### Web cache poisoning via an unkeyed query parameter
+### Web Cache Poisoning via an Unkeyed Query Parameter
 
 {% embed url="https://portswigger.net/web-security/web-cache-poisoning/exploiting-implementation-flaws/lab-web-cache-poisoning-unkeyed-param" %}
 
-Ce laboratoire est vulnérable à une attaque de web cache poisoning car un paramètre de requête n’est pas inclus dans la clé de cache.\
-Un utilisateur visite régulièrement la page d’accueil du site en utilisant Chrome.\
-L’objectif est d’empoisonner le cache afin que la page d’accueil serve une réponse exécutant `alert(1)` dans le navigateur de la victime.
+This lab is vulnerable to a web cache poisoning attack as a query parameter is not included in the cache key. \
+A user regularly visits the home page of the site using Chrome. \
+The goal is to poison the cache so that the home page serves a reply running `alert(1)` in the victim's browser.
 
-**Analyse initiale**
+**Initial analysis**
 
-* En interceptant la réponse de la page racine, on observe la présence d’un lien **canonical**.
-* Si l’on accède à l’URL avec un paramètre arbitraire, par exemple `/?hello`, la valeur est bien reflétée dans la réponse
+* By intercepting the root page response, a **canonical** link is observed.
+* If you access the URL with an arbitrary parameter, for example `/?hello`, the value is well reflected in the answer
 
 <figure><img src="../../.gitbook/assets/{F524D9FB-B23A-4150-81DA-8F20E7419FC7}.png" alt=""><figcaption></figcaption></figure>
 
@@ -25,29 +44,29 @@ En injectant un payload comme :
 /?test'/><script>alert(1)</script>
 ```
 
-* le code HTML est interprété dans la réponse, mais aucune alerte ne s’exécute côté victime.
+* HTML code is interpreted in response, but no alerts run on victim side.
 
 <figure><img src="../../.gitbook/assets/{734F33BC-EB04-480C-A19E-D18BE89A91C9}.png" alt=""><figcaption></figcaption></figure>
 
-**Problème identifié**
+**Identified problem**
 
-Le cache considère chaque variation du paramètre `?test` comme une nouvelle entrée.\
-Ainsi, à chaque changement de valeur, le cache est régénéré et l’empoisonnement ne persiste pas.
+The cache considers each variation of the `?test` parameter as a new input. \
+Thus, with each change in value, the cache is regenerated and poisoning does not persist.
 
-Cependant, certains paramètres sont **totalement ignorés** par la clé de cache :
+However, some parameters are **totally ignored** by the cache key:
 
-* Leur nom et leur valeur ne sont pas pris en compte.
-* La réponse mise en cache reste identique, même si leur valeur change.
+* Their name and value are not taken into account.
+* The cached response remains the same, even if their value changes.
 
-**Identification du paramètre non indexé**
+**Identification of the unindexed parameter**
 
 <figure><img src="../../.gitbook/assets/{01DA2100-8C27-4CB0-BFF0-3EFE3043FE34}.png" alt=""><figcaption></figcaption></figure>
 
-À l’aide de **Param Miner** (fonction _Guess query parameters_), on identifie le paramètre `utm_content`.
+Using **Param Miner** (function  Guess query parameters ), the `utm_content` parameter is identified.
 
 <figure><img src="../../.gitbook/assets/{05D74FEB-B745-45BE-B1A4-CC31B5C89F63}.png" alt=""><figcaption></figcaption></figure>
 
-* En testant différentes valeurs pour ce paramètre, on constate que le cache reste inchangé, confirmant qu’il n’est pas inclus dans la clé de cache.
+* By testing different values for this parameter, we find that the cache remains unchanged, confirming that it is not included in the cache key.
 
 <pre class="language-bash"><code class="lang-bash"><strong>/?utm_content=test
 </strong></code></pre>
@@ -56,12 +75,12 @@ Cependant, certains paramètres sont **totalement ignorés** par la clé de cach
 
 **Exploitation**
 
-On injecte alors le payload malveillant dans ce paramètre non indexé :
+The malicious payload is then injected into this unindexed parameter:
 
 ```bash
 /?utm_content='/><script>alert(1)</script>
 ```
 
-La réponse empoisonnée est stockée dans le cache et servie aux visiteurs suivants.
+The poisoned response is stored in the cache and served to the following visitors.
 
 <figure><img src="../../.gitbook/assets/{B11F48CD-41CB-4DF8-8C99-A21C820C843B}.png" alt=""><figcaption></figcaption></figure>

@@ -1,21 +1,40 @@
 ---
+description: >-
+  XSS Reflected in an Attribute with Encoded Angle Brackets notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# XSS Reflected in an Attribute with Encoded Angle Brackets
 
-# XSS réfléchi dans un attribut avec les chevrons encodés
-
-### Reflected XSS into attribute with angle brackets HTML-encoded
+### Reflected XSS Into Attribute with Angle Brackets HTML-encoded
 
 {% embed url="https://portswigger.net/web-security/cross-site-scripting/contexts/lab-attribute-angle-brackets-html-encoded" %}
 
-Ce laboratoire contient une vulnérabilité XSS réfléchi dans la fonctionnalité de recherche du blog : le contenu fourni par l’utilisateur est injecté dans la valeur d’un attribut `value` d’un `<input>`, et les chevrons `<` et `>` sont encodés en HTML (`&lt;`, `&gt;`). L’objectif est d’injecter un nouvel attribut qui déclenche `alert()`.
+This lab contains a XSS vulnerability reflected in the blog's search feature: the content provided by the user is injected into the value of a `value` attribute of a `<input>`, and the `<` and `>` angle brackets are encoded in HTML (`&lt;`, `&gt;`). The goal is to inject a new attribute that triggers `alert()`.
 
 <figure><img src="../../.gitbook/assets/{71527070-CD57-4432-8AD8-7E00987CB4F4}.png" alt=""><figcaption></figcaption></figure>
 
 #### Observations
 
-* Le texte saisi apparaît dans l’attribut `value` de l’input.
-* Tenter d’insérer `">test` est neutralisé par l’encodage des chevrons, donc on ne peut pas ouvrir une nouvelle balise de cette façon.
+* The text entered appears in the `value` attribute of the input.
+* Trying to insert `">test` is neutralized by encoding the angle brackets, so you cannot open a new tag this way.
 
 ```
 ">test
@@ -23,7 +42,7 @@ Ce laboratoire contient une vulnérabilité XSS réfléchi dans la fonctionnalit
 
 <figure><img src="../../.gitbook/assets/{82974CE5-7E55-4164-8A8F-751731A6044B}.png" alt=""><figcaption></figcaption></figure>
 
-En revanche, puisque la valeur est entourée par des guillemets, il est possible de fermer la valeur `value` et d’ajouter un nouvel attribut sur le même élément `<input>` en injectant une séquence contenant une guillemet de fermeture.
+However, since the value is surrounded by quotes, it is possible to close the `value` value and add a new attribute to the same `<input>` element by injecting a sequence containing a closing quote.
 
 ```javascript
 hola" test="hello
@@ -31,8 +50,8 @@ hola" test="hello
 
 <figure><img src="../../.gitbook/assets/{850D47D6-C680-4C82-BD99-5AD8970B57D3}.png" alt=""><figcaption></figcaption></figure>
 
-1. Fermer la valeur `value` avec une double-quote injectée.
-2. Ajouter un nouvel attribut d’événement (par ex. `onmouseover`) contenant l’appel à `alert()`.
+1. Close the `value` value with an injected double quota.
+2. Add a new event attribute (e.g. `onmouseover`) containing the call to `alert()`.
 
 ```javascript
 test" onmouseover="alert(0)
@@ -40,6 +59,6 @@ test" onmouseover="alert(0)
 
 <figure><img src="../../.gitbook/assets/{0E533FFC-4354-4775-8107-4E803A6783B4}.png" alt=""><figcaption></figcaption></figure>
 
-* Le payload ferme l’attribut `value` et ajoute `onmouseover="alert(0)"` à l’élément `<input>`.
+* Payload closes the `value` attribute and adds `onmouseover="alert(0)"` to the `<input>` element.
 
 <figure><img src="../../.gitbook/assets/{192F39F4-2CA5-4E94-A757-93B77022B775}.png" alt=""><figcaption></figcaption></figure>

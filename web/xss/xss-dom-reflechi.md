@@ -1,16 +1,35 @@
 ---
+description: >-
+  XSS DOM Reflected notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# XSS DOM réfléchi
+# XSS DOM Reflected
 
 ### Reflected DOM XSS
 
 {% embed url="https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-dom-xss-reflected" %}
 
-Ce laboratoire montre une vulnérabilité DOM réfléchie. Les données envoyées dans la requête sont renvoyées par le serveur, puis un script côté client les traite de manière dangereuse et les écrit dans un `eval`, ouvrant la porte à une exécution de code.
+This lab shows a thoughtful DOM vulnerability. The data sent in the query is returned by the server, then a client-side script treats them dangerously and writes them in a `eval`, opening the door to code execution.
 
-Le client effectue une requête AJAX vers `path + window.location.search`. Quand la réponse arrive, le code fait :
+The client makes an AJAX request to `path + window.location.search`. When the answer comes, the code is:
 
 ```javascript
 function search(path) {
@@ -85,7 +104,7 @@ function search(path) {
 }
 ```
 
-La fonction `displaySearchResults` parcourt `searchResultsObj` et crée dynamiquement des éléments (h1, h2, p, a, img, etc.), en affectant `innerText` pour les titres et résumés mais en important `searchResultsObj` via `eval`.
+The `displaySearchResults` function runs `searchResultsObj` and dynamically creates elements (h1, h2, p, a, img, etc.), by assigning `innerText` for titles and abstracts but important `searchResultsObj` via `eval`.
 
 ```javascript
 if (this.readyState == 4 && this.status == 200) {
@@ -98,16 +117,16 @@ if (this.readyState == 4 && this.status == 200) {
 
 {% embed url="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval" %}
 
-L'utilisation de `eval('var searchResultsObj = ' + this.responseText)` est critique : si la réponse contrôlée contient du texte spécialement formé, il est possible de casser la syntaxe attendue et d'injecter du code JavaScript qui sera exécuté lors de l'évaluation.
+The use of `eval('var searchResultsObj = ' + this.responseText)` is critical: if the controlled response contains specially formed text, it is possible to break the expected syntax and inject the JavaScript code that will be executed during the evaluation.
 
-* Faire renvoyer (ou intercepter) `responseText` contenant la valeur attaquante pour `searchTerm` ou un champ similaire.
-* Sortir de la chaîne/le littéral JSON attendu en fermant la structure et en ajoutant du code exécutable, puis neutraliser le reste avec un commentaire (`//`) pour éviter des erreurs de syntaxe ultérieures.
+* Send back (or intercept) `responseText` containing the attacking value for `searchTerm` or a similar field.
+* Remove from string/literal JSON expected by closing the structure and adding executable code, then neutralize the rest with a comment (`//`) to avoid subsequent syntax errors.
 
 <figure><img src="../../.gitbook/assets/{A0E1D62E-7F9D-495B-AA4C-095E851AEFAF}.png" alt=""><figcaption></figcaption></figure>
 
-#### Exemples de payloads testés
+#### Examples of Tested Payloads
 
-(ces chaînes sont destinées à être placées dans la partie de la réponse reflétée — elles montrent comment sortir de la structure et exécuter `alert(0)`)
+(These strings are intended to be placed in the part of the reflected response — they show how to get out of the structure and run `alert(0)`)
 
 ```javascript
 hello\"jordan
@@ -119,7 +138,7 @@ hello\"jordan}//
 
 <figure><img src="../../.gitbook/assets/{01349EBF-EACE-4C46-AEEB-6EB6BD9D73A3}.png" alt=""><figcaption></figcaption></figure>
 
-En injectant une des chaînes ci-dessus dans la portion réfléchie de la réponse, l'`eval` interprétera la construction modifiée et exécutera `alert(0)`, démontrant l'exécution de code côté client via DOM XSS réfléchi.
+By injecting one of the above strings into the reflected portion of the response, the `eval` will interpret the modified construction and run `alert(0)`, demonstrating client-side code execution via reflected DOM XSS.
 
 ```javascript
 hello\"*alert(0)}//

@@ -1,25 +1,44 @@
 ---
+description: >-
+  UNION Attack to Extract Multiple Values in One Column notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# UNION Attack to Extract Multiple Values in One Column
 
-# Attaque UNION — extraire plusieurs valeurs dans une seule colonne
-
-### SQL injection UNION attack, retrieving multiple values in a single column
+### SQL Injection UNION Attack, Retrieving Multiple Values in a Single Column
 
 {% embed url="https://portswigger.net/web-security/sql-injection/union-attacks/lab-retrieve-multiple-values-in-single-column" %}
 
-**Objectif :** récupérer `username` et `password` concaténés dans une seule colonne et s’authentifier ensuite en `administrator`.
+**Objective:** recover `username` and `password` concatenated in a single column and then authenticate in `administrator`.
 
-#### 1) Pré-requis rapides
+#### (1) Quick Prerequisites
 
-* Connaître le **nombre de colonnes** retournées par la requête (cf. `ORDER BY` / `UNION NULL` tests).
-* Identifier quelle(s) colonne(s) de sortie sont rendues dans la réponse (constantes visibles).
+* Know the **number of columns** returned by the query (see `ORDER BY` / `UNION NULL` tests).
+* Identify which output column(s) are returned in the response (visible constants).
 
-#### 2) Payloads exemples (selon SGBD)
+#### 2) Payloads Exemples (selon DBMS)
 
-> Adapter le nombre de colonnes (`NULL`/constantes) pour correspondre à la requête vulnérable.
+> Adjust the number of columns (`NULL`/constant) to match the vulnerable query.
 
-* **Oracle / PostgreSQL (concat par `||`) — requête typique 2 colonnes :**
+* **Oracle / PostgreSQL (concat by `||`) — typical request 2 columns:**
 
 ```sql
 ' UNION SELECT NULL, username||':'||password FROM users-- -
@@ -43,7 +62,7 @@ ou
 ' UNION SELECT NULL, username + ':' + password FROM users-- -
 ```
 
-* **Si la requête originale a 3 colonnes (ex.) :**
+* **If the original request has 3 columns (e.g.):**
 
 {% code overflow="wrap" %}
 ```sql
@@ -56,16 +75,16 @@ ou
   * MySQL: `CAST(username AS CHAR)`
   * Oracle: `TO_CHAR(username)`
 
-#### 3) Procédure concise
+#### 3) Concise Procedure
 
-1. Détermine `N` colonnes (`ORDER BY 1..N`).
-2. Confirme `UNION SELECT` avec `NULL`/constantes.
-3. Injecte le payload de concaténation adapté au SGBD et au nombre de colonnes.
-4. Repère dans la réponse les lignes `username:password`.
-5. Identifie l’entrée `administrator:…` et utilise ces identifiants pour te connecter sur la page d’authentification.
+1. Determines `N` columns (`ORDER BY 1..N`).
+2. Confirm `UNION SELECT` with `NULL`/constants.
+3. Injects the concatenation payload adapted to the GBS and the number of columns.
+4. Finds in the answer the `username:password` lines.
+5. Identifies `administrator:…` input and uses these identifiers to connect to the authentication page.
 
-#### 4) Remarques pratiques
+#### 4) Remarques Pratiques
 
-* Si les mots de passe sont hachés (ex. bcrypt), l’utilisation directe pour login échouera — il faudra alors utiliser un bypass d’auth si autorisé ou confirmer que les mots de passe sont en clair (fort incident de sécurité).
-* Si l’application n’affiche qu’une colonne, concaténation est la bonne approche ; si elle rend plusieurs colonnes, préférer `UNION SELECT username, password` pour clarté.
-* Si `UNION` est filtré, tenter variations d’espacement/commentaires ou fonctions (`CONCAT`, `CHR`/`CHAR`) pour contourner les filtres.
+* If passwords are minced (e.g. bcrypt), direct use for login will fail — you will then need to use a password if allowed or confirm that passwords are clear (high security incident).
+* If the application only displays one column, concatenation is the right approach; if it renders several columns, prefer `UNION SELECT username, password` for clarity.
+* If `UNION` is filtered, try variations in spacing/comments or functions (`CONCAT`, `CHR`/`CHAR`) to bypass filters.

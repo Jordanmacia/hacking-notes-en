@@ -1,19 +1,38 @@
 ---
+description: >-
+  CORS Basic Reflection of Origin notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: shuffle
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# CORS Basic Reflection of Origin
 
-# CORS — réflexion basique de l’origine
-
-### CORS vulnerability with basic origin reflection
+### CORS Vulnerability with Basic Origin Reflection
 
 {% embed url="https://portswigger.net/web-security/cors/lab-basic-origin-reflection-attack" %}
 
-Exploiter une configuration CORS trop permissive (le serveur fait confiance à n’importe quelle origine) pour récupérer la clé API de l’administrateur via une requête cross-origin avec `credentials` et envoyer la réponse vers notre serveur d’exploit. L’exercice est résolu quand la clé API administrateur est soumise à l’exploit server.
+Using an overly permissive CORS configuration (the server trusts any origin) to retrieve the API key from the administrator via a cross-origin query with `credentials` and send the response to our exploit server. Exercise is resolved when the API administrator key is submitted to the exploit server.
 
 <figure><img src="../../.gitbook/assets/{E93C2481-C3DD-4491-9718-04255A525A5E}.png" alt=""><figcaption></figcaption></figure>
 
-* Identifiants fournis pour se connecter : `wiener:peter`.
-* Le code côté page récupère la clé API depuis `/accountDetails` et l’affiche :
+* Identifiers provided to connect: `wiener:peter`.
+* The page side code recovers the API key from `/accountDetails` and displays:
 
 ```javascript
 <script>
@@ -25,17 +44,17 @@ Exploiter une configuration CORS trop permissive (le serveur fait confiance à n
 
 <figure><img src="../../.gitbook/assets/{5B981217-EB8B-46B6-866E-BF2EE614164B}.png" alt=""><figcaption></figcaption></figure>
 
-Les en-têtes indiquent `Access-Control-Allow-Credentials: true` (le serveur accepte les requêtes avec cookies/credentials).
+The headers indicate `Access-Control-Allow-Credentials: true` (the server accepts requests with cookies/credentials).
 
 <figure><img src="../../.gitbook/assets/{71DD19DE-AF24-4A33-9628-97AF33D459CA}.png" alt=""><figcaption></figcaption></figure>
 
-* En testant une requête avec l’en-tête `Origin: jord4n.pro`, la réponse est retournée (l’origine réfléchie est acceptée).
+* By testing a query with the `Origin: jord4n.pro` header, the answer is returned (the reflected origin is accepted).
 
 ```javascript
 Origin: jord4n.pro
 ```
 
-* Le serveur reflète/autorise l’origine envoyée, donc une page contrôlée par l’attaquant peut effectuer une `XMLHttpRequest` ou `fetch` vers `/accountDetails` en incluant les cookies de la victime (`withCredentials = true`) et récupérer la réponse JSON contenant la clé API.
+* The server reflects/allows the origin sent, so a page controlled by the attacker can perform a `XMLHttpRequest` or `fetch` to `/accountDetails` by including the victim's cookies (`withCredentials = true`) and recover the JSON answer containing the API key.
 
 <figure><img src="../../.gitbook/assets/{8E97639D-16A3-4758-BB50-FD30CC1BD87E}.png" alt=""><figcaption></figcaption></figure>
 
@@ -50,7 +69,7 @@ Origin: jord4n.pro
 
 <figure><img src="../../.gitbook/assets/{90E8F329-5B26-4B3B-BB2C-426417A091F1}.png" alt="" width="483"><figcaption></figcaption></figure>
 
-Une fois la réponse lue, on peut la transmettre au serveur d’exploit (par ex. en encodant en base64) pour la récolte.
+Once the answer is read, it can be transmitted to the server (e.g. by encoding base64) for harvest.
 
 ```javascript
 <script>
@@ -72,6 +91,6 @@ Une fois la réponse lue, on peut la transmettre au serveur d’exploit (par ex.
 ```
 {% endcode %}
 
-Le serveur d’exploit a reçu une requête GET contenant la réponse encodée, par exemple :
+The operating server received a GET query containing the encoded response, for example:
 
 <figure><img src="../../.gitbook/assets/{BCA617FC-24D1-4D74-A8E9-063DEC8A4C3C}.png" alt=""><figcaption></figcaption></figure>

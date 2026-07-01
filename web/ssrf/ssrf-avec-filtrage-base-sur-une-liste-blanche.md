@@ -1,24 +1,43 @@
 ---
+description: >-
+  SSRF with Whitelist-Based Filtering notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: server
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# SSRF with Whitelist-Based Filtering
 
-# SSRF avec filtrage basé sur une liste blanche
-
-### SSRF with whitelist-based input filter
+### SSRF with Whitelist-based Input Filter
 
 {% embed url="https://portswigger.net/web-security/ssrf/lab-ssrf-with-whitelist-filter" %}
 
-La fonctionnalité de vérification de stock envoie des requêtes vers un système interne.\
-L’objectif est de modifier l’URL utilisée dans le paramètre `stockApi` pour atteindre l’interface d’administration située sur [**http://localhost/admin**](http://localhost/admin), puis supprimer l’utilisateur **carlos**.\
-Le développeur a mis en place une défense anti-SSRF basée sur une **liste blanche d’hôtes autorisés**, qu’il faut contourner.
+The stock check feature sends requests to an internal system. \
+The objective is to modify the URL used in the `stockApi` parameter to reach the administration interface located on [**HTTP://localhost/admin**](HTTP://localhost/admin], then delete the user **carlos**. \
+The developer has put in place an anti-SSRF defense based on a **whitelist of authorized hosts**, which must be bypassed.
 
 ```javascript
 stockApi=http://stock.weliketoshop.net:8080/product/stock/check?productId=1%26storeId=1
 ```
 
-#### **Analyse du filtre**
+#### ** Filter Analysis**
 
-L’application n’autorise que les requêtes vers l’hôte suivant :
+The application only allows requests to the following host:
 
 ```bash
 stockApi=http://127.0.0.1/admin
@@ -30,30 +49,30 @@ Si l’on change l’URL vers `localhost` ou une adresse interne, on obtient l�
 
 External stock check host must be stock.weliketoshop.net
 
-#### **Contournement de la liste blanche**
+#### **Contouring the Whitelist**
 
-L'idée est d'exploiter la syntaxe `username:password@host` dans les URL.\
-Cette méthode permet de **forcer l’hôte validé par la whitelist à apparaître dans la partie "authority"**, tout en dirigeant réellement la requête vers _localhost_.
+The idea is to use the `username:password@host` syntax in URLs. \
+This method allows us to **force the host validated by the whitelist to appear in the "authority"** part, while actually directing the query to  localhost.
 
 ```bash
 http://username:password@website.com
 ```
 
-Payload utilisé :
+Payload used:
 
 ```bash
 stockApi=http://localhost:80%252f@stock.weliketoshop.net:8080
 ```
 
-Grâce à l’encodage double de `/` (`%252f`), le serveur interprète correctement la partie redirigée vers `localhost`.
+With `/` (`%252f`) double encoding, the server correctly interprets the part redirected to `localhost`.
 
-Ce qui permet d’accéder au panneau d’administration interne.
+This allows access to the internal administration panel.
 
 <figure><img src="../../.gitbook/assets/image (336).png" alt=""><figcaption></figcaption></figure>
 
-#### **Suppression de l’utilisateur carlos**
+#### **Deletion of the Carlos User**
 
-Une fois le contournement fonctionnel, on appelle directement l’URL de suppression :
+Once the bypass is functional, the removal URL is called directly:
 
 {% code overflow="wrap" %}
 ```bash

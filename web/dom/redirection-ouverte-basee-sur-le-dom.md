@@ -1,17 +1,36 @@
 ---
+description: >-
+  DOM-Based Open Redirect notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code-branch
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# DOM-Based Open Redirect
 
-# Redirection ouverte basée sur le DOM
-
-### DOM-based open redirection
+### DOM-based Open Redirection
 
 {% embed url="https://portswigger.net/web-security/dom-based/open-redirection/lab-dom-open-redirection" %}
 
-Ce laboratoire contient une vulnérabilité de redirection ouverte côté DOM. L'objectif est d'exploiter cette vulnérabilité pour rediriger la victime vers le serveur d'exploit.
+This lab contains an open redirection vulnerability on the DOM side. The goal is to exploit this vulnerability to redirect the victim to the exploit server.
 
-**Fragment vulnérable (bouton « back to blog »)**\
-Le code d'action associé au bouton dans la section commentaires est :
+**Vulnerable Fragment (back to blog button)**\
+The action code associated with the button in the comments section is:
 
 {% code overflow="wrap" %}
 ```javascript
@@ -21,10 +40,10 @@ onclick='returnUrl = /url=(https?:\/\/.+)/.exec(location); location.href = retur
 
 <figure><img src="../../.gitbook/assets/{1424D7A8-D049-42F4-B8B1-47FA143FBA38}.png" alt=""><figcaption></figcaption></figure>
 
-Ce script extrait un paramètre `url` depuis l'URL courante à l'aide d'une expression régulière et redirige vers sa valeur si elle existe ; sinon il renvoie à la racine (`/`).
+This script extracts a `URL` parameter from the current URL using a regular expression and redirects to its value if it exists; Otherwise it returns to the root (`/`).
 
-**Principe d'exploitation**\
-Il suffit d'ajouter `&url=<cible>` à l'URL du post. Lorsque l'utilisateur clique sur « back to blog », le script récupère ce paramètre et le navigateur est redirigé vers la cible fournie.
+**Operating principle**\
+Simply add `&URL=<cible>` to the post URL. When the user clicks on "back to blog", the script recovers this parameter and the browser is redirected to the provided target.
 
 **Exemples d'URL**
 
@@ -34,11 +53,11 @@ https://0a9700fa04b783118073038f00bc00eb.web-security-academy.net/post?postId=1&
 ```
 {% endcode %}
 
-* — après chargement, cliquer sur _back to blog_ redirige vers `https://jord4n.pro`.
+* — after loading, click  back to blog  redirects to `https://jord4n.pro`.
 
 <figure><img src="../../.gitbook/assets/{77876782-7E83-4C36-8766-5A11B5AC71AB}.png" alt=""><figcaption></figcaption></figure>
 
-Pour le laboratoire (rediriger vers le serveur d'exploit) :
+For the lab (direct to the exploit server):
 
 {% code overflow="wrap" %}
 ```

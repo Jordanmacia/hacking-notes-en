@@ -1,30 +1,49 @@
 ---
-icon: right-left
+description: >-
+  Queue Poisoning with H2.TE notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+icon: arrow-right-arrow-left
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Queue Poisoning with H2.TE
 
-# Empoisonnement queue poisoning avec H2.TE
-
-### Response queue poisoning via H2.TE request smuggling
+### Response Queue Poisoning via H2.TE Request Smuggling
 
 {% embed url="https://portswigger.net/web-security/request-smuggling/advanced/response-queue-poisoning/lab-request-smuggling-h2-response-queue-poisoning-via-te-request-smuggling" %}
 
-* Profiter d’une vulnérabilité de _request smuggling_ pour empoisonner la file de réponses.
-* Utiliser cet empoisonnement pour accéder au panneau d’administration `/admin`.
-* Récupérer la requête de l’administrateur (et donc sa cookie de session) au moment où il se connecte, puis supprimer l’utilisateur `carlos`.
+* Take advantage of  request smuggling  vulnerability to poison the response queue.
+* Use this poisoning to access the `/admin` administration panel.
+* Recover the admin query (and thus its session cookie) when it connects, then delete the `carlos` user.
 
-#### Contexte technique
+#### Contexte Technique
 
-* L’application accepte des requêtes **HTTP/2** côté front-end.
-* Le front-end **downgrade** ces requêtes HTTP/2 vers HTTP/1, même lorsque la longueur est ambiguë.
-* L’attaque repose sur une désynchronisation de type **H2.TE** :
-  * On envoie une requête HTTP/2 contenant à la fois :
-    * un en-tête `Transfer-Encoding: chunked`
-    * un en-tête `Content-Length`
-* La connexion vers le back-end est **réinitialisée toutes les 10 requêtes** :
-  * si la connexion est « cassée », il suffit d’envoyer quelques requêtes normales pour repartir sur une connexion propre.
-* En HTTP/2, on n’a pas besoin de définir `Content-Length` normalement, ce qui rend la présence simultanée de `Transfer-Encoding` et `Content-Length` ambiguë et exploitable.
+* The application accepts requests **HTTP/2** front-end side.
+* The front-end **downgrades** these HTTP/2 requests to HTTP/1, even when the length is ambiguous.
+* The attack is based on unsynchronization of type **H2.TE**:
+* Sends an HTTP/2 query containing both:
+* a `Transfer-Encoding: chunked` header
+* a `Content-Length` header
+* The connection to the back-end is **reset every 10 queries**:
+* if the connection is "broken", just send a few normal requests to go back to a clean connection.
+* In HTTP/2, you do not need to define `Content-Length` normally, which makes the simultaneous presence of `Transfer-Encoding` and `Content-Length` ambiguous and usable.
 
-#### Requête d’attaque
+#### Motion for Attack
 
 ```http
 POST / HTTP/2
@@ -41,11 +60,11 @@ Content-Length: 12
 testing=test
 ```
 
-* La partie HTTP/2 est vue par le front-end, qui la convertit en HTTP/1 pour le back-end.
-* À cause de l’ambiguïté `H2.TE`, le back-end interprète différemment la fin de la requête.
-* La ligne `GET / HTTP/1.1` et ce qui suit sont **furtivement injectés** comme début de la prochaine requête dans la file côté back-end.
+* The HTTP/2 part is seen by the front-end, which converts it to HTTP/1 for the back-end.
+* Because of the ambiguity `H2.TE`, the back-end interprets the end of the request differently.
+* The `GET / HTTP/1.1` line and the following are **furtively injected** as the start of the next query in the back-end line.
 
-Nous **récupérons la requête de l’admin empoisonnée**, ce qui nous permet d’obtenir : sa **cookie de session**.
+We **retrieve the request for poisoned admin**, which allows us to get: its **session cookie**.
 
 <figure><img src="../../.gitbook/assets/{606041C0-7B5F-4BC8-A64C-6FCDB7449828}.png" alt=""><figcaption></figcaption></figure>
 

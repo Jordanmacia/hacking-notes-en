@@ -1,16 +1,35 @@
 ---
+description: >-
+  XSS with Blocked Events and href Attributes notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# XSS with Blocked Events and href Attributes
 
-# XSS avec événements et attributs href bloqués
-
-### Reflected XSS with event handlers and href attributes blocked
+### Reflected XSS with Event Handlers and Href Attributes Blocked
 
 {% embed url="https://portswigger.net/web-security/cross-site-scripting/contexts/lab-event-handlers-and-href-attributes-blocked" %}
 
-Lab d’XSS réfléchi : certaines balises sont autorisées, mais tous les gestionnaires d’événements et les attributs `href` des ancres sont interdits. L’exploit doit injecter un élément cliquable libellé **"Click"** (ou équivalent) et déclencher `alert()` au clic.
+Lab d The operation must inject a clickable element with the words **"Click"** (or equivalent) and trigger `alert()` at the click.
 
-Insérer un élément visible portant le mot **Click** qui, lorsque l’utilisateur clique dessus, exécute `alert()` malgré l’interdiction des gestionnaires d’événements et des `href`.
+Insert a visible element bearing the word **Click** which, when the user clicks on it, executes `alert()` despite the ban on event managers and `href`.
 
 ```javascript
 <script>
@@ -20,7 +39,7 @@ Insérer un élément visible portant le mot **Click** qui, lorsque l’utilisat
 
 <figure><img src="../../.gitbook/assets/image (404).png" alt=""><figcaption></figcaption></figure>
 
-* La balise `<a>` est acceptée (par ex. `<a>test</a>`),
+* The `<a>` tag is accepted (e.g. `<a>test</a>`),
 
 ```javascript
 <a>test</a>
@@ -28,7 +47,7 @@ Insérer un élément visible portant le mot **Click** qui, lorsque l’utilisat
 
 <figure><img src="../../.gitbook/assets/image (405).png" alt="" width="510"><figcaption></figcaption></figure>
 
-L’attribut `href` est refusé — `href="javascript:..."` est bloqué.
+The `href` attribute is refused — `href="JavaScript:..."` is blocked.
 
 ```javascript
 <a href="javascript:alert(0);"Click me</a>
@@ -36,7 +55,7 @@ L’attribut `href` est refusé — `href="javascript:..."` est bloqué.
 
 <figure><img src="../../.gitbook/assets/image (406).png" alt=""><figcaption></figcaption></figure>
 
-* Les éléments SVG sont autorisés (`<svg>` est accepté).
+* SVG elements are allowed (`<svg>` is accepted).
 
 ```javascript
 <svg>
@@ -44,15 +63,15 @@ L’attribut `href` est refusé — `href="javascript:..."` est bloqué.
 
 <figure><img src="../../.gitbook/assets/image (407).png" alt="" width="563"><figcaption></figcaption></figure>
 
-* Les éléments d’animation SVG (comme `<animate>`) semblent présents et exploitables.
+* SVG animation elements (such as `<animate>`) seem present and exploitable.
 
 <figure><img src="../../.gitbook/assets/image (408).png" alt=""><figcaption></figcaption></figure>
 
 **Tentatives —**
 
-* Injecter `<script>` → rejeté.
-* Utiliser `<a href="javascript:...">` → attribut interdit.
-* Contourner le blocage en combinant SVG et éléments d’animation pour transférer une valeur de type `href` vers une ancre et ainsi tenter d’exécuter `javascript:alert(0)` au clic.
+* Inject `<script>` → rejected.
+* Use `<a href="JavaScript:...">` → forbidden attribute.
+* Contour blocking by combining SVG and animation elements to transfer a `href` value to an anchor and thus try to run `JavaScript:alert(0)` at the click.
 
 ```javascript
 <svg><a><animate attributeName=href values=javascript:alert(0) /><text x=30 y=30>Click me!</script></a>

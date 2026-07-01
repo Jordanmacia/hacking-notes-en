@@ -1,24 +1,43 @@
 ---
+description: >-
+  User Role Controlled by a Parameter notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: user-lock
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# User Role Controlled by a Parameter
 
-# Rôle utilisateur contrôlé par un paramètre
-
-### User role controlled by request parameter
+### User Role Controlled by Request Parameter
 
 {% embed url="https://portswigger.net/web-security/access-control/lab-user-role-controlled-by-request-parameter" %}
 
-Ce laboratoire dispose d’un panneau d’administration accessible via **/admin**, qui détermine si un utilisateur est administrateur en se basant sur un cookie **facilement falsifiable**.\
-L’objectif est d’accéder au panneau d’administration, puis de supprimer l’utilisateur **carlos**.\
-On peut se connecter avec les identifiants suivants : **wiener:peter**.
+This lab has an administration panel accessible via **/admin**, which determines whether a user is an administrator based on a cookie **easily falsifiable**. \
+The goal is to access the administration panel and then delete the user **carlos**. \
+You can connect with the following identifiers: **wiener:peter**.
 
 <figure><img src="../../.gitbook/assets/image (262).png" alt=""><figcaption></figcaption></figure>
 
-Après avoir modifié l’adresse e-mail, on remarque qu’un cookie indique simplement **true** ou **false** pour le rôle administrateur.
+After changing the email address, we notice that a cookie simply indicates **true** or **false** for the admin role.
 
 <figure><img src="../../.gitbook/assets/image (263).png" alt="" width="563"><figcaption></figcaption></figure>
 
-En changeant sa valeur à **true**, le panneau d’administration devient accessible.
+By changing its value to **true**, the administration panel becomes accessible.
 
 <figure><img src="../../.gitbook/assets/image (264).png" alt="" width="563"><figcaption></figcaption></figure>
 

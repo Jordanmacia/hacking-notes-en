@@ -1,27 +1,46 @@
 ---
+description: >-
+  Privilege Escalation via Server-Side Prototype Pollution notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code-branch
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Privilege Escalation via Server-Side Prototype Pollution
 
-# Escalade de privilèges par prototype pollution côté serveur
-
-### Privilege escalation via server-side prototype pollution
+### Privilege Escalation via Server-side Prototype Pollution
 
 {% embed url="https://portswigger.net/web-security/prototype-pollution/server-side/lab-privilege-escalation-via-server-side-prototype-pollution" %}
 
-#### Contexte du lab
+#### Lab Context
 
-L’application (Node.js + Express) **fusionne (“merge”) un objet JSON contrôlé par l’utilisateur** dans un objet JavaScript côté serveur, **sans filtrer** des clés dangereuses comme `__proto__`.\
-Résultat : on peut **polluer `Object.prototype`** et injecter des propriétés qui seront héritées par d’autres objets.
+The application (Node.js + Express) **Merges a user-controlled JSON object** in a server-side JavaScript object, **without filtering** dangerous keys such as `__proto__`. \
+Result: we can **polute `Object.prototype`** and inject properties that will be inherited by other objects.
 
-Dans ce lab, c’est facile à repérer car **les propriétés héritées via la chaîne de prototype réapparaissent dans la réponse HTTP**.
+In this lab, it is easy to spot because **the properties inherited via the prototype chain reappear in the HTTP response**.
 
 <figure><img src="../../.gitbook/assets/image (110).png" alt=""><figcaption></figcaption></figure>
 
-### 1) Point d’entrée (source) : requête JSON de mise à jour d’adresse
+### 1) Entry Point (source): JSON Request to Update Address
 
-**Analyse de la requête**
+**Analysis of the request**
 
-Lors de la mise à jour de l’adresse utilisateur, l’application envoie en arrière-plan la requête JSON suivante :
+When updating the user address, the application sends in the background the following JSON request:
 
 {% code overflow="wrap" %}
 ```json
@@ -36,7 +55,7 @@ Lors de la mise à jour de l’adresse utilisateur, l’application envoie en ar
 ```
 {% endcode %}
 
-La réponse du serveur contient les informations utilisateur, y compris le champ sensible :
+The server response contains user information, including the sensitive field:
 
 ```json
 {
@@ -52,35 +71,35 @@ La réponse du serveur contient les informations utilisateur, y compris le champ
 }
 ```
 
-**Identification de la vulnérabilité**
+**Vulnerability identification**
 
-En ajoutant une clé spéciale `__proto__` dans le corps JSON :
+Adding a special `__proto__` key to the JSON body:
 
 ```json
 "__proto__":  {
 "foo":"bar"}
 ```
 
-on observe que la réponse du serveur reflète la propriété `foo`.
+The server response reflects the `foo` property.
 
 ```json
 "foo":"bar"
 }
 ```
 
-Cela confirme que :
+This confirms that:
 
-* Le serveur **fusionne directement l’objet utilisateur**
-* La **pollution du prototype global (`Object.prototype`) est possible**
-* Les propriétés héritées sont visibles et exploitées
+* The server ** merges directly the user object**
+* **pollution of the global prototype (`Object.prototype`) is possible**
+* The inherited properties are visible and exploited
 
 <figure><img src="../../.gitbook/assets/image (112).png" alt=""><figcaption></figcaption></figure>
 
-**Exploitation : élévation de privilèges**
+**Operation: increased privileges**
 
-La propriété intéressante ici est `isAdmin`, utilisée par l’application pour déterminer les privilèges.
+The interesting property here is `isAdmin`, used by the application to determine privileges.
 
-On injecte donc cette propriété dans le prototype global :
+This property is then injected into the global prototype:
 
 ```json
 {
@@ -96,13 +115,13 @@ On injecte donc cette propriété dans le prototype global :
 }
 ```
 
-**Résultat**
+**Result**
 
-* La propriété `isAdmin` est désormais héritée depuis `Object.prototype`
-* Lors des contrôles d’autorisation, l’application considère l’utilisateur comme **administrateur**
+* The `isAdmin` property is now inherited from `Object.prototype`
+* During authorisation checks, the application considers the user as ** administrator**
 
 <figure><img src="../../.gitbook/assets/image (113).png" alt=""><figcaption></figcaption></figure>
 
-* Accès au panneau `/admin`
+* Access to `/admin` panel
 
 <figure><img src="../../.gitbook/assets/image (114).png" alt=""><figcaption></figcaption></figure>

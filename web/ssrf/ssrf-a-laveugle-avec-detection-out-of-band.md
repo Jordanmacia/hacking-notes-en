@@ -1,27 +1,46 @@
 ---
+description: >-
+  Blind SSRF with Out-of-Band Detection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: server
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Blind SSRF with Out-of-Band Detection
 
-# SSRF à l’aveugle avec détection out-of-band
-
-### Blind SSRF with out-of-band detection
+### Blind SSRF with Out-of-band Detection
 
 {% embed url="https://portswigger.net/web-security/ssrf/blind/lab-out-of-band-detection" %}
 
-Ce laboratoire utilise un module d’analyse qui effectue une requête HTTP vers l’URL présente dans l’en-tête **Referer** lorsqu’une page produit est chargée.\
-Pour résoudre le lab, il faut exploiter ce comportement afin de déclencher une requête vers le serveur public **Burp Collaborator**.
+This lab uses an analysis module that performs an HTTP request to the URL in the **Refer** header when a product page is loaded. \
+To solve the lab, you must use this behavior to trigger a request to the public server **Burp Collaborator**.
 
 <figure><img src="../../.gitbook/assets/image (344).png" alt=""><figcaption></figcaption></figure>
 
-On constate que la page récupère la valeur du header _Referer_.\
-L’objectif est donc de rediriger cette requête vers notre instance Collaborator.
+We find that the page recovers the value of the header  Referer. \
+The aim is therefore to redirect this request to our Collaborator body.
 
-Il suffit d’envoyer une requête contenant un _Referer_ malveillant, par exemple :
+Just send a query containing a malicious  Refererer, for example:
 
 ```
 Referer: https://ld2xyh6ornbpdovp5ww0sartzk5bt1hq.oastify.com
 ```
 
-Le serveur effectue alors une requête sortante, qui apparaît dans Burp Collaborator, confirmant l’exploitation SSRF à l’aveugle.
+The server then performs an outgoing query, which appears in Burp Collaborator, confirming blind SSRF operation.
 
 <figure><img src="../../.gitbook/assets/image (345).png" alt=""><figcaption></figcaption></figure>

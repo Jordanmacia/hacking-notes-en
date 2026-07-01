@@ -1,43 +1,62 @@
 ---
+description: >-
+  Basic Ruby Server-Side Template Injection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: brackets-curly
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Basic Ruby Server-Side Template Injection
 
-# Injection de template côté serveur basique (Ruby)
-
-### Basic server-side template injection
+### Basic Server-side Template Injection
 
 {% embed url="https://portswigger.net/web-security/server-side-template-injection/exploiting/lab-server-side-template-injection-basic" %}
 
-L’application utilise des templates ERB de manière non sécurisée, ce qui la rend vulnérable à une **Server-Side Template Injection (SSTI)**.\
-L’objectif est d’exécuter du code arbitraire pour **supprimer le fichier** `morale.txt` situé dans le home de Carlos :\
+The application uses ERB templates unsecured, making it vulnerable to a **Server-Side Template Injection (SSTI)**.\
+The objective is to execute arbitrary code for **delete file** `morale.txt` located in Carlos' home:\
 `/home/carlos/morale.txt`.
 
 {% embed url="https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Server%20Side%20Template%20Injection/Ruby.md" %}
 
-#### 1. Identification du paramètre vulnérable
+#### 1. Identification of the Vulnerable Parameter
 
-On repère un paramètre `message` dans l’application qui **reflète directement notre saisie** dans la page.\
-C’est ce champ qui sera utilisé pour injecter du code ERB.
+We find a `message` parameter in the application that **reflects our input** directly in the page. \
+This field will be used to inject ERB code.
 
 <figure><img src="../../.gitbook/assets/image (282).png" alt=""><figcaption></figcaption></figure>
 
-#### 2. Vérifier l’exécution de code (test avec 7\*7)
+#### 2. Check Code Execution (test with 7\*7)
 
-On injecte une expression Ruby simple pour confirmer la SSTI :
+A simple Ruby expression is injected to confirm the SSTI:
 
 ```ruby
 <%= 7*7 %>
 ```
 
-Si la vulnérabilité est présente, la sortie affichera :
+If vulnerability is present, the output will display:
 
 <figure><img src="../../.gitbook/assets/image (283).png" alt="" width="563"><figcaption></figcaption></figure>
 
-Cela prouve que l’expression Ruby est évaluée dans le template côté serveur.
+This proves that Ruby expression is evaluated in the server-side template.
 
-#### 3. Lire un fichier sensible : `/etc/passwd`
+#### 3. Read a Sensitive File: `/etc/passwd`
 
-Une fois l’exécution confirmée, on tente de lire un fichier système pour valider l’accès au système de fichiers :
+Once the execution is confirmed, try to read a system file to validate access to the file system:
 
 ```ruby
 <%= File.open('/etc/passwd').read %>
@@ -45,14 +64,14 @@ Une fois l’exécution confirmée, on tente de lire un fichier système pour va
 
 <figure><img src="../../.gitbook/assets/image (284).png" alt=""><figcaption></figcaption></figure>
 
-Le contenu de `/etc/passwd` est alors renvoyé dans la réponse, confirmant qu’on peut lire des fichiers sur le serveur.
+The content of `/etc/passwd` is then returned in the answer, confirming that you can read files on the server.
 
-#### 4. Suppression du fichier `morale.txt` de Carlos
+#### 4. Delete Carlos `morale.txt` File
 
-Pour finaliser le labo, on exécute une commande système afin de supprimer le fichier demandé :
+To finalize the lab, run a system command to delete the requested file:
 
 ```ruby
 <%= system('rm /home/carlos/morale.txt') %>
 ```
 
-Cette injection lance la commande `rm` côté serveur et supprime le fichier `morale.txt` dans le répertoire `/home/carlos/`.
+This injection starts the `rm` server-side command and removes the `morale.txt` file in the `/home/carlos/` directory.

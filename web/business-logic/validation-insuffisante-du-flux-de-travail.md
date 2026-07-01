@@ -1,28 +1,47 @@
 ---
+description: >-
+  Insufficient Workflow Validation notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: lightbulb
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Insufficient Workflow Validation
 
-# Validation insuffisante du flux de travail
-
-### Insufficient workflow validation
+### Insufficient Workflow Validation
 
 {% embed url="https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-insufficient-workflow-validation" %}
 
-**Description du laboratoire**
+**Description of lab**
 
-Ce laboratoire repose sur des hypothèses incorrectes concernant l’enchaînement logique des étapes du processus d’achat. L’application ne vérifie pas correctement que toutes les conditions nécessaires (notamment le paiement effectif) ont bien été respectées avant de valider une commande.
+This lab is based on incorrect assumptions about the logical sequence of the stages of the purchasing process. The application does not properly verify that all the necessary conditions (including actual payment) have been met before validating an order.
 
-**Objectif :**\
-Exploiter cette faille afin d’acheter le produit **“Lightweight l33t leather jacket”** sans disposer du crédit requis.
+** Target:**\
+Use this flaw to buy the product **
 
-**Identifiants fournis :**
+**Provided credentials:**
 
-* Utilisateur : `wiener`
-* Mot de passe : `peter`
+* User: `wiener`
+* Password: `peter`
 
-**Analyse du comportement de l’application**
+**Analysis of application behaviour**
 
-*   Lorsqu’un utilisateur tente de payer un article sans disposer d’un crédit suffisant, l’application renvoie l’erreur suivante :
+* When a user tries to pay an item without sufficient credit, the application returns the following error:
 
     ```bash
     ?err=INSUFFICIENT_FUNDS
@@ -31,28 +50,28 @@ Exploiter cette faille afin d’acheter le produit **“Lightweight l33t leather
 
 <figure><img src="../../.gitbook/assets/{EDD9DFB2-C9C5-4749-BA7A-450153B99568}.png" alt=""><figcaption></figcaption></figure>
 
-Cependant, la confirmation de commande repose uniquement sur l’accès à l’URL suivante :
+However, the order confirmation is based only on access to the following URL:
 
 ```bash
 /cart/order-confirmation?order-confirmed=true
 ```
 
-* Cette page ne vérifie pas si le paiement a réellement été effectué ou si le solde était suffisant.
+* This page does not check whether the payment was actually made or whether the balance was sufficient.
 
 <figure><img src="../../.gitbook/assets/{79F90F1B-431F-46CF-9A26-1353CD8B498D}.png" alt=""><figcaption></figcaption></figure>
 
-**Exploitation de la faille**
+**Operation of the fault**
 
-1. Ajouter au panier un article dont le prix est de **1337 €** (par exemple la veste ciblée).
+1. Add to cart an item with a price of **1337 €** (e.g. the targeted jacket).
 
 <figure><img src="../../.gitbook/assets/{AF4B9004-5F2B-4C13-BBC9-86CC57C00665}.png" alt=""><figcaption></figcaption></figure>
 
-Ne pas finaliser le paiement normalement (ce qui échoue à cause du manque de crédit).
+Do not complete the payment normally (which fails due to lack of credit).
 
-Accéder directement, via une requête **GET**, à l’URL suivante :
+Access directly, via a **GET** request, to the following URL:
 
 `/cart/order-confirmation?order-confirmed=true`
 
-* L’application valide alors la commande sans effectuer de contrôle supplémentaire.
+* The application then validates the command without performing additional control.
 
 <figure><img src="../../.gitbook/assets/{E599D805-FED4-425A-8145-90899B7F8C79}.png" alt=""><figcaption></figcaption></figure>

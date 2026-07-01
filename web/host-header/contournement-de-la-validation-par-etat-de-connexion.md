@@ -1,74 +1,93 @@
 ---
+description: >-
+  Bypass of Connection State Validation notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: globe
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Bypass of Connection State Validation
 
-# Contournement de la validation par état de connexion
-
-### Host validation bypass via connection state attack
+### Host Validation Bypass via Connection State Attack
 
 {% embed url="https://portswigger.net/web-security/host-header/exploiting/lab-host-header-host-validation-bypass-via-connection-state-attack" %}
 
-**Description de la vulnérabilité**
+**Description of vulnerability**
 
-Ce laboratoire présente une vulnérabilité de type **SSRF basée sur le routage via l’en-tête Host**, liée à une mauvaise gestion de l’état de la connexion côté serveur.
+This lab has a **SSRF-type vulnerability based on routing via Host** header, linked to poor status management of the server-side connection.
 
-Bien que le serveur frontal semble valider correctement l’en-tête `Host`, il fait une **hypothèse dangereuse** :
+Although the front server seems to properly validate the `Host` header, it makes a dangerous ** hypothesis**:
 
-> toutes les requêtes envoyées sur une même connexion TCP sont considérées comme fiables si la **première requête** est valide.
+> All requests sent on the same TCP connection are considered reliable if the **first request** is valid.
 
-Cela permet d’injecter une requête malveillante ultérieure sur la même connexion, en contournant la validation initiale.
+This allows to inject a later malicious request on the same connection, bypassing the initial validation.
 
-**Objectif du laboratoire**
+**Lab objective**
 
-* Accéder au panneau d’administration interne :\
-  `http://192.168.0.1/admin`
-* Supprimer l’utilisateur **carlos**
+* Access the internal administration panel:\
+`HTTP://192.168.0.1/admin`
+* Delete user **carlos**
 
 **Observation initiale**
 
-Une requête directe vers l’IP interne est bloquée :
+A direct request to internal IP is blocked:
 
 ```http
 GET / HTTP/1.1
 Host: 192.168.0.1
 ```
 
-Le serveur rejette cette requête, ce qui confirme qu’une validation du `Host` est bien en place **au niveau de la première requête**.
+The server rejects this request, which confirms that a `Host` validation is in place **at the first request**.
 
 <figure><img src="../../.gitbook/assets/{66EAD875-C290-48AB-86B2-6054CF9ECE86}.png" alt=""><figcaption></figcaption></figure>
 
-**Exploitation : attaque par état de connexion**
+**Operation: connection state attack**
 
-L’idée est d’envoyer **plusieurs requêtes sur la même connexion TCP** :
+The idea is to send ** several requests on the same TCP connection**:
 
-1. Une première requête légitime vers l’hôte public (acceptée).
-2. Une seconde requête malveillante vers l’IP interne, envoyée **sur la même connexion**.
+1. A legitimate first request to the public host (accepted).
+2. A second malicious request to internal IP, sent **on the same connection**.
 
 <figure><img src="../../.gitbook/assets/{7C1D0937-5E3E-4E83-8F29-42F59338EF12}.png" alt=""><figcaption></figcaption></figure>
 
-Dans Burp Suite, cela se fait en :
+In Burp Suite, this is done by:
 
-* Groupant les requêtes
-* Utilisant **Send group in single connection**
+* Grouping requests
+* Using **Send group in single connection**
 
 <figure><img src="../../.gitbook/assets/{E961F29C-9FAA-4C08-A8CE-75A3D270193E}.png" alt=""><figcaption></figcaption></figure>
 
-**Accès au panneau d’administration**
+**Access to the administration panel**
 
-Une fois la connexion établie avec une requête valide, la requête suivante vers l’admin interne est acceptée :
+Once the connection is established with a valid query, the following request to the internal admin is accepted:
 
 ```http
 GET /admin HTTP/1.1
 Host: 192.168.0.1
 ```
 
-Le panneau d’administration interne devient alors accessible.
+The internal administration panel then becomes accessible.
 
 <figure><img src="../../.gitbook/assets/{C76FC4FB-52F9-4BFD-B3F9-CE9040DB5411}.png" alt=""><figcaption></figcaption></figure>
 
-**Suppression de l’utilisateur**
+**Deletion of the user**
 
-La suppression de l’utilisateur nécessite une requête POST :
+Removing the user requires a POST query:
 
 ```http
 POST /admin/delete HTTP/1.1
@@ -77,6 +96,6 @@ Host: 192.168.0.1
 csrf=ppBVKn8wVrgZifEETHsn48Hykwiq8yFO&username=carlos
 ```
 
-Réponse du serveur :
+Server response:
 
 <figure><img src="../../.gitbook/assets/{2A1D959A-10BF-4B0A-A3FF-6907C0A91CD6}.png" alt="" width="446"><figcaption></figcaption></figure>

@@ -1,30 +1,49 @@
 ---
+description: >-
+  Web Shell Par Condition De Course notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: file-arrow-up
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Web Shell Par Condition De Course
 
-# Web shell par condition de course
-
-### Web shell upload via race condition
+### Web Shell Upload via Race Condition
 
 {% embed url="https://portswigger.net/web-security/file-upload/lab-file-upload-web-shell-upload-via-race-condition" %}
 
-**Objectif du laboratoire**
+**Lab objective**
 
-Ce laboratoire présente une fonctionnalité d’upload d’images avec une validation apparemment robuste.\
-Cependant, il est possible de contourner cette validation en exploitant une **condition de course** pendant le traitement du fichier.
+This lab features a d的upload image feature with apparently robust validation. \
+However, it is possible to bypass this validation by using a **run condition** during processing of the file.
 
-L’objectif est de téléverser un web shell PHP, puis de l’utiliser pour lire le fichier sensible :\
+The goal is to upload a web shell PHP, then use it to read the sensitive file:\
 `/home/carlos/secret`.
 
 **Contexte**
 
-* Authentification possible avec : `wiener:peter`
-* Seuls les fichiers **JPG** et **PNG** sont autorisés
-* La réponse du serveur prend environ **1 à 2 secondes**, ce qui suggère un traitement asynchrone exploitable
+* Authentication possible with: `wiener:peter`
+* Only **JPG** and **PNG** files are allowed
+* Server response takes about **1 to 2 seconds**, suggesting exploitable asynchronous processing
 
 **Tentative initiale**
 
-On tente d’uploader un fichier PHP classique :
+Try to upload a classic PHP file:
 
 ```php
 ?php
@@ -32,52 +51,52 @@ system($_GET['cmd']);
 ?>
 ```
 
-Résultat :
+Outcome:
 
-* Refus du serveur
-* Message indiquant que seuls les fichiers JPG et PNG sont acceptés
+* Server refusal
+* Message indicating that only JPG and PNG files are accepted
 
 {% hint style="danger" %}
 Sorry, only JPG & PNG files are allowed Sorry, there was an error uploading your file.
 {% endhint %}
 
-**Observation clé**
+**Key observation**
 
-Un **délai perceptible** existe entre :
+A **perceptible time period** exists between:
 
-1. Le moment où le fichier est écrit sur le disque
-2. Le moment où la validation est terminée et le fichier potentiellement supprimé
+1. When the file is written on the disk
+2. When validation is complete and file potentially deleted
 
-Ce laps de temps ouvre la porte à une condition de course.
+This time period opens the door to a race condition.
 
 <figure><img src="../../.gitbook/assets/{BCD59826-AE27-4A5D-9DA9-58B8B364B135}.png" alt=""><figcaption></figcaption></figure>
 
-**Exploitation de la condition de course**
+**Operation of the race condition**
 
-Lancer une attaque avec **Intruder** (ou un outil équivalent)
+Launch an attack with **Intruder** (or an equivalent tool)
 
-* Envoi répété et rapide de la requête d’upload
-* Payload nul ou répétitif, exécuté en boucle
+* Repetitive and fast delivery of the download request
+* Payload null or repetitive, loop run
 
 <figure><img src="../../.gitbook/assets/{4B4B4B94-EF40-47BB-8775-257EFA76076D}.png" alt=""><figcaption></figcaption></figure>
 
-Pendant que le serveur traite les uploads :
+While the server processes uploads:
 
-* Rafraîchir continuellement l’URL du fichier supposé
+* Continuously refresh the URL of the assumed file
 
 ```bash
 /files/avatars/cmd.php?cmd=whoami
 ```
 
-À un moment donné, le fichier est accessible **avant** que la validation ne l’invalide
+At some point, the file is accessible **before** validation invalidates
 
-* Le code PHP est alors interprété par le serveur
+* PHP code is then interpreted by the server
 
 <figure><img src="../../.gitbook/assets/{3062563A-C86B-48E3-8D98-A81862460BB1}.png" alt=""><figcaption></figcaption></figure>
 
 **Exploitation du web shell**
 
-Une fois l’exécution confirmée, on peut lire le fichier secret :
+Once executed, you can read the secret file:
 
 ```bash
 /files/avatars/cmd.php?cmd=cat /home/carlos/secret

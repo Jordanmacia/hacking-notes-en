@@ -1,24 +1,43 @@
 ---
+description: >-
+  Path Traversal with Absolute Path Bypass When Sequences Are Blocked notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: folder-tree
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Path Traversal with Absolute Path Bypass When Sequences Are Blocked
 
-# Path traversal avec contournement absolu lorsque les séquences sont bloquées
-
-### File path traversal, traversal sequences blocked with absolute path bypass
+### File Path Traversal, Traversal Sequences Blocked with Absolute Path Bypass
 
 {% embed url="https://portswigger.net/web-security/file-path-traversal/lab-absolute-path-bypass" %}
 
-L’application bloque les séquences de traversée (`../`), mais traite le nom de fichier fourni comme étant relatif à un répertoire de travail par défaut.
+The application blocks the crossover sequences (`../`), but treats the filename provided as relating to a default work directory.
 
-Pour résoudre le lab, il suffit de récupérer le contenu du fichier **/etc/passwd**.
+To resolve the lab, simply recover the contents of the **/etc/passwd** file.
 
-Comme les séquences de traversée sont filtrées, on peut contourner le mécanisme en indiquant directement un chemin absolu :
+As the crossing sequences are filtered, the mechanism can be bypassed by directly indicating an absolute path:
 
 ```bash
 /etc/passwd
 ```
 
-Exemple avec **curl** :
+Example with **curl**:
 
 {% code overflow="wrap" %}
 ```bash

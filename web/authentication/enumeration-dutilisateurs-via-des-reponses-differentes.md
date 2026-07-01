@@ -1,72 +1,91 @@
 ---
+description: >-
+  Username Enumeration via Different Responses notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Username Enumeration via Different Responses
 
-# Énumération d’utilisateurs via des réponses différentes
-
-### Username enumeration via different responses
+### Username Enumeration via Different Responses
 
 {% embed url="https://portswigger.net/web-security/authentication/password-based/lab-username-enumeration-via-different-responses" %}
 
-Le site est vulnérable à :
+The site is vulnerable to:
 
-* l’énumération de noms d’utilisateurs via des messages de réponse différents ;
-* le brute-force du mot de passe.
+* enumeration of user names via different response messages;
+* the gross-force password.
 
-Le but est :
+The aim is:
 
-1. Trouver un nom d’utilisateur valide à partir d’une wordlist.
-2. Brute-forcer le mot de passe associé, à partir d’une autre wordlist.
-3. Se connecter et accéder à la page de compte de l’utilisateur.
+1. Find a valid username from a wordlist.
+2. Brute-force the associated password, from another wordlist.
+3. Log in and access the user account page.
 
 <figure><img src="../../.gitbook/assets/{61DF05E8-D935-493C-A8BA-42F89F5BF167}.png" alt=""><figcaption></figcaption></figure>
 
-#### Mise en place
+#### Mise En Place
 
-* Le site propose un formulaire de **login** classique.
-* On dispose de listes de **noms d’utilisateurs** et de **mots de passe** fournies par le labo.
-* On intercepte la requête de connexion pour l’envoyer à **Burp Intruder**.
+* The site offers a classic **login** form.
+* There are lists of **usernames** and **passwords** provided by the lab.
+* The connection request is intercepted to send to **Burp Intruder**.
 
 {% embed url="https://portswigger.net/web-security/authentication/auth-lab-usernames" %}
 
 {% embed url="https://portswigger.net/web-security/authentication/auth-lab-passwords" %}
 
-#### 1. Énumération de l’utilisateur
+#### 1. User List
 
-1. Intercepter une tentative de connexion et l’envoyer à **Intruder**.
-2. Placer un payload sur le paramètre **username**.
+1. Intercept a connection attempt and send it to **Intruder**.
+2. Place a payload on the **username** parameter.
 
 <figure><img src="../../.gitbook/assets/{0A70DC87-588C-4D73-BCAF-F6C8640691A7}.png" alt=""><figcaption></figcaption></figure>
 
-* Charger la **wordlist de usernames** fournie par le labo.
+* Load the **wordlist of users** provided by the lab.
 
 <figure><img src="../../.gitbook/assets/{046A8173-59EB-484C-ABCC-B98AFAA50EC1}.png" alt=""><figcaption></figcaption></figure>
 
-1. Lancer l’attaque et observer les réponses (statut, longueur, etc.).
+1. Launch the attack and observe the answers (statute, length, etc.).
 
-On remarque que pour le nom d’utilisateur **`apollo`**, la réponse a une **longueur différente** des autres.
+Note that for the user name **`apollo`**, the answer has a different **length** from the others.
 
-→ Cela indique que **`apollo`** est un **username valide**.
+→ This indicates that **`apollo`** is a valid **username**.
 
 <figure><img src="../../.gitbook/assets/{299782D1-1A98-4977-89AD-8C95D9068556}.png" alt=""><figcaption></figcaption></figure>
 
-#### 2. Brute-force du mot de passe
+#### 2. Brute Password Strength
 
-1. Reprendre la requête de login avec **username fixé à `apollo`**.
-2. Envoyer à nouveau la requête dans **Intruder**.
-3. Placer le payload cette fois sur le paramètre **password**.
-4. Charger la **wordlist de mots de passe** fournie.
-5. Lancer l’attaque et analyser les réponses.
+1. Resume the login request with **username fixed to `apollo`**.
+2. Send the query again in **Intruder**.
+3. Place the payload this time on the **password** parameter.
+4. Load the **passwordlist** provided.
+5. Launch the attack and analyze the answers.
 
 <figure><img src="../../.gitbook/assets/{2AFE17EE-304B-469A-AD9D-EBBAD864C983}.png" alt=""><figcaption></figcaption></figure>
 
-On voit que le mot de passe **`mustang`** produit une **réponse différente** (par exemple, longueur ou contenu) indiquant une **connexion réussie**.
+The **`mustang`** password produces a different **response** (e.g. length or content) indicating a successful **connection**.
 
 <figure><img src="../../.gitbook/assets/{E01944EF-74C1-4ACD-B148-FF4EB5AD9631}.png" alt=""><figcaption></figcaption></figure>
 
-#### 3. Connexion finale
+#### 3. Connexion Finale
 
-Les identifiants valides sont :
+Valid identifiers are:
 
 * **Username :** `apollo`
 * **Passord :** `mustang`

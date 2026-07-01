@@ -1,27 +1,46 @@
 ---
-icon: right-left
+description: >-
+  TE.CL HTTP Request Smuggling Vulnerability notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+icon: arrow-right-arrow-left
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# TE.CL HTTP Request Smuggling Vulnerability
 
-# Vulnérabilité TE.CL – Smuggling HTTP Request
-
-### HTTP request smuggling, basic TE.CL vulnerability
+### HTTP Request Smuggling, Basic TE.CL Vulnerability
 
 {% embed url="https://portswigger.net/web-security/request-smuggling/lab-basic-te-cl" %}
 
-Dans ce scénario, l’application utilise un serveur frontal et un serveur interne. Le **serveur back-end ne prend pas en charge le chunked encoding**, tandis que le **serveur front-end accepte uniquement les méthodes GET et POST**. Cette différence de comportement permet d’exploiter une vulnérabilité de type **TE.CL**, où le serveur frontal interprète la requête selon l’en-tête _Transfer-Encoding_, tandis que le serveur interne se base sur _Content-Length_.
+In this scenario, the application uses a frontal server and an internal server. The **back-end server does not support chunked encoding**, while the **front-end server only accepts GET and POST** methods. This behavior difference allows us to exploit a vulnerability of type **TE.CL**, where the front server interprets the query according to the  Transfer-Encoding  header, while the internal server is based on  Content-Length.
 
-#### **Objectif du laboratoire**
+#### **Lab Objective**
 
-Injecter une requête dans le flux HTTP de manière à ce que la **requête suivante traitée par le serveur back-end semble utiliser la méthode `GPOST`**, ce qui valide le labo.
+Inject a query into the HTTP stream so that the next **request processed by the back-end server appears to use the `GPOST`** method, which validates the lab.
 
-#### **Notes importantes**
+#### **Notes Importantes**
 
-* Même si le labo supporte HTTP/2, la technique attendue repose exclusivement sur des mécanismes propres à **HTTP/1**. Le protocole doit donc être modifié manuellement dans Burp Repeater si nécessaire.
-* Les champs de longueur peuvent être difficiles à manipuler correctement. L’extension **HTTP Request Smuggler** disponible dans le BApp Store facilite cette tâche.
+* Although the lab supports HTTP/2, the technique expected is based exclusively on mechanisms specific to **HTTP/1**. The protocol should therefore be manually modified in Burp Repeater if necessary.
+* Length fields can be difficult to handle properly. The **HTTP Request Smuggler** extension available in the BApp Store facilitates this task.
 
-#### **Exemple de charge utile exploitant TE.CL**
+#### **Exemple De Charge Utile Exploitant TE.CL**
 
-Dans cette attaque, le serveur frontal interprète le message en mode _chunked_, tandis que le serveur back-end calcule la fin de la requête via _Content-Length_, permettant d’introduire une seconde requête :
+In this attack, the front server interprets the message in  chunked  mode, while the back-end server calculates the end of the query via  Content-Length, allowing to enter a second query:
 
 ```http
 POST / HTTP/1.1

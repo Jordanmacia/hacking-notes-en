@@ -1,14 +1,33 @@
 ---
+description: >-
+  DOM XSS with jQuery and hashchange notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# DOM XSS with jQuery and hashchange
 
-# XSS DOM avec jQuery et événement hashchange
-
-### DOM XSS in jQuery selector sink using a hashchange event
+### DOM XSS in JQuery Selector Sink Using a Hashchange Event
 
 {% embed url="https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-jquery-selector-hash-change-event" %}
 
-Ce laboratoire contient une vulnérabilité XSS côté client sur la page d'accueil. Le code utilise la fonction sélecteur `$()` de jQuery pour cibler automatiquement un article dont le titre est passé via `location.hash`. L'objectif du lab est d'obtenir un exploit qui, lorsqu'un visiteur l'ouvre, appelle `print()` dans son navigateur.
+This lab contains a client-side XSS vulnerability on the homepage. The code uses the `$()` selector function of jQuery to automatically target an article whose title has passed via `location.hash`. The purpose of the lab is to obtain an exploit that, when a visitor opens it, calls `print()` in his browser.
 
 {% code overflow="wrap" %}
 ```javascript
@@ -19,19 +38,19 @@ $(window).on('hashchange', function(){
 ```
 {% endcode %}
 
-* La fonction récupère le fragment d'URL (`window.location.hash`), en retire le `#` avec `slice(1)` et le décode avec `decodeURIComponent`.
-* Ce texte est ensuite concaténé directement dans un sélecteur jQuery `:contains(...)`. Comme il n'y a pas d'échappement, un contenu spécialement construit peut casser la syntaxe et injecter du HTML/JS via des vecteurs comme des attributs `onerror`.
-* Le code déclenche l'action uniquement quand le hash change (`hashchange`), donc un simple lien initial sans hash ne déclenchera rien tant que le fragment ne sera pas modifié côté client.
+* The function recovers the URL fragment (`window.location.hash`), removes the `#` with `slice(1)` and decodes it with `decodeURIComponent`.
+* This text is then concatenated directly in a jQuery `:contains(...)` selector. Since there is no exhaust, specially constructed content can break the syntax and inject HTML/JS via vectors such as `onerror` attributes.
+* The code only triggers the action when the hash changes (`hashchange`), so a simple initial link without hash will not trigger anything until the fragment is changed on the customer side.
 
 <figure><img src="../../.gitbook/assets/{75B58B79-B8E8-4E61-9F0F-2BA78CC97674}.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/{9FABD413-D13E-4D1F-AE12-C52F44582129}.png" alt=""><figcaption></figcaption></figure>
 
-* On profite du fait que la modification du `#` déclenche l'événement. L'exploit doit donc forcer le navigateur de la victime à charger une URL avec un fragment contenant le payload.
-* Une méthode courante consiste à utiliser un `<iframe>` référençant la page cible, puis, lors du `onload`, à modifier dynamiquement son `src` pour y ajouter le fragment malveillant (ce qui provoquera le `hashchange` et l'exécution du sélecteur vulnérable).
-* Le payload injecté doit provoquer l'exécution de `print()` dans le contexte de la victime.
+* We take advantage of the fact that the modification of `#` triggers the event. The exploit must therefore force the victim's browser to load a URL with a fragment containing the payload.
+* A common method is to use a `<iframe>` referring to the target page, then, during `onload`, dynamically modify its `src` to add the malicious fragment (which will cause `hashchange` and the execution of the vulnerable selector).
+* The injected payload must cause `print()` to be executed in the context of the victim.
 
-Injection basique pour provoquer une erreur d'image (test) :
+Basic injection to cause an image error (test):
 
 ```javascript
 #<img src="test" onerror=alert(0)>
@@ -41,7 +60,7 @@ Injection basique pour provoquer une erreur d'image (test) :
 
 <figure><img src="../../.gitbook/assets/{DF13872F-5551-449B-BD26-9FC153B38BE5}.png" alt=""><figcaption></figcaption></figure>
 
-* Exploit via iframe — première version (alerte) :
+* Exploit via iframe — first version (alert):
 
 {% code overflow="wrap" %}
 ```javascript
@@ -49,7 +68,7 @@ Injection basique pour provoquer une erreur d'image (test) :
 ```
 {% endcode %}
 
-* Exploit final visant `print()` (version adaptée) :
+* Final Exploit for `print()` (adapted version):
 
 {% code overflow="wrap" %}
 ```javascript

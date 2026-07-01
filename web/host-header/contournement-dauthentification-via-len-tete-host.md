@@ -1,40 +1,59 @@
 ---
+description: >-
+  Authentication Bypass via Host Header notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: globe
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Authentication Bypass via Host Header
 
-# Contournement d’authentification via l’en-tête Host
-
-### Host header authentication bypass
+### Host Header Authentication Bypass
 
 {% embed url="https://portswigger.net/web-security/host-header/exploiting/lab-host-header-authentication-bypass" %}
 
-**Description du laboratoire**
+**Description of lab**
 
-Ce laboratoire repose sur une mauvaise hypothèse côté serveur : le niveau de privilège de l’utilisateur est déterminé en fonction de la valeur de l’en-tête HTTP **Host**.\
-En manipulant cet en-tête, il est possible d’accéder à des fonctionnalités réservées à l’administrateur.
+This lab is based on a bad server-side hypothesis: the user privilege level is determined based on the HTTP header value **Host**. \
+By handling this header it is possible to access features reserved for the administrator.
 
-**Objectif :**\
-Accéder au panneau d’administration et supprimer l’utilisateur **carlos**.
+** Target:**\
+Go to the admin panel and delete user **carlos**.
 
-**Comportement initial observé**
+** Initial behaviour observed**
 
-Lorsque l’on tente d’accéder à la page d’administration avec une requête standard, l’accès est refusé.
+When one tries to access the admin page with a standard request, access is denied.
 
-Requête classique :
+Classical request:
 
 ```http
 GET /admin HTTP/2
 Host: 0aa100b30336117186f29ede001a0029.web-security-academy.net
 ```
 
-Réponse : accès non autorisé
+Response: unauthorized access
 
 <figure><img src="../../.gitbook/assets/{4B62D5F6-47B4-43E0-BF43-128A8E37AB47}.png" alt=""><figcaption></figcaption></figure>
 
-**Analyse de la vulnérabilité**
+**Vulnerability analysis**
 
-L’application semble accorder des privilèges élevés lorsque la requête provient d’un hôte considéré comme « interne » ou de confiance, par exemple **localhost**.\
-Aucune vérification supplémentaire n’est effectuée pour confirmer l’origine réelle de la requête.
+The application seems to grant high privileges when the request comes from a host considered to be "internal" or trustworthy, e.g. **localhost**. \
+No additional verification is performed to confirm the actual origin of the request.
 
 ```http
 Host: 0aa100b30336117186f29ede001a0029.web-security-academy.net
@@ -44,21 +63,21 @@ Host: 0aa100b30336117186f29ede001a0029.web-security-academy.net
 
 **Exploitation**
 
-Il suffit de modifier manuellement la valeur de l’en-tête **Host** dans la requête HTTP.
+Simply manually change the **Host** header value in the HTTP query.
 
-Requête modifiée :
+Amended request:
 
 ```http
 Host: localhost
 ```
 
-Résultat : accès autorisé au panneau d’administration
+Result: Authorized access to the administration panel
 
 <figure><img src="../../.gitbook/assets/{D9A1CBB4-5DE0-4245-B55A-E1D004716379}.png" alt=""><figcaption></figcaption></figure>
 
 **Action finale**
 
-Une fois l’accès administrateur obtenu, il est possible de supprimer l’utilisateur cible :
+Once administrator access is obtained, it is possible to delete the target user:
 
 ```bash
 /admin/delete?username=carlos

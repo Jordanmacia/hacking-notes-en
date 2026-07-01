@@ -1,16 +1,35 @@
 ---
+description: >-
+  Time-Based Blind SQL Injection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Time-Based Blind SQL Injection
 
-# Injection SQL aveugle par délais (time-based)
-
-### Blind SQL injection with time delays
+### Blind SQL Injection with Time Delays
 
 {% embed url="https://portswigger.net/web-security/sql-injection/blind/lab-time-delays" %}
 
-**Contexte :** la valeur du cookie `TrackingId` est insérée dans une requête SQL exécutée **synchronement**. La réponse HTTP n’indique pas directement le résultat de la requête, mais on peut provoquer des **délai conditionnels** (sleep) pour déduire des informations (time-based blind SQLi).
+**Background:** the value of the `TrackingId` cookie is inserted in an executed SQL request **synchronously**. The HTTP response does not directly indicate the result of the query, but we can cause **conditional time** (sleep) to deduce information (time-based blind SQLi).
 
-#### Payloads fournis (à placer après la partie légitime du cookie, p.ex. `TrackingId=<BASE>' <PAYLOAD> -- -`)
+#### Payloads Provided (to Be Placed After the Legitimate Part of the Cookie, E.g. `TrackingId=<BASE>' <PAYLOAD> -- -`)
 
 * **MySQL** :
 

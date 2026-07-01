@@ -1,18 +1,37 @@
 ---
+description: >-
+  Path Traversal with Start-of-Path Validation notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: folder-tree
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Path Traversal with Start-of-Path Validation
 
-# Validation du début du chemin – Traversée de répertoires
-
-### File path traversal, validation of start of path
+### File Path Traversal, Validation of Start of Path
 
 {% embed url="https://portswigger.net/web-security/file-path-traversal/lab-validate-start-of-path" %}
 
-L’application transmet le chemin complet du fichier via un paramètre de requête et vérifie uniquement que ce chemin **commence** par le dossier attendu. Cette validation est insuffisante : en ajoutant des séquences de traversée _après_ le préfixe autorisé, il est possible d’accéder à des fichiers arbitraires.
+The application transmits the entire file path via a query parameter and only checks that this path **starts** with the expected folder. This validation is insufficient: by adding  after  the allowed prefix, it is possible to access arbitrary files.
 
-#### **Analyse**
+#### **Analysis**
 
-Le paramètre _filename_ inclut directement un chemin absolu, par exemple :
+The  filename  parameter directly includes an absolute path, for example:
 
 ```bash
 /var/www/images
@@ -20,17 +39,17 @@ Le paramètre _filename_ inclut directement un chemin absolu, par exemple :
 
 <figure><img src="../../.gitbook/assets/image (254).png" alt=""><figcaption></figcaption></figure>
 
-Si l’on tente une traversée classique :
+If one tries a classic crossing:
 
 ```bash
 ../../../../../etc/passwd
 ```
 
-l’application la bloque.
+application blocks it.
 
-Mais si on fournit **le chemin attendu**, suivi de séquences `../` pour en sortir, la validation échoue à détecter l'évasion :
+But if we provide **the expected path**, followed by `../` sequences to get out, validation fails to detect escape:
 
-Comme le chemin commence bien par `/var/www/images/`, la vérification est satisfaite, mais la résolution finale pointe en réalité vers `/etc/passwd`.
+As the path starts well with `/var/www/images/`, the check is satisfied, but the final resolution actually points to `/etc/passwd`.
 
 ```bash
 /var/www/images/../../../../../etc/passwd

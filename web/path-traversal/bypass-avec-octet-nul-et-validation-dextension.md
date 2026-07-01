@@ -1,30 +1,49 @@
 ---
+description: >-
+  Path Traversal Bypass with Null Byte and Extension Validation notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: folder-tree
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Path Traversal Bypass with Null Byte and Extension Validation
 
-# Bypass avec octet nul et validation d’extension
-
-### File path traversal, validation of file extension with null byte bypass
+### File Path Traversal, Validation of File Extension with Null Byte Bypass
 
 {% embed url="https://portswigger.net/web-security/file-path-traversal/lab-validate-file-extension-null-byte-bypass" %}
 
-Ce laboratoire présente une vulnérabilité de _path traversal_ lors de l'affichage des images produits.\
-L’application vérifie que le nom de fichier fourni se termine bien par l’extension attendue.
+This lab presents a vulnerability of  path traversal  when displaying the product images. \
+The application checks that the filename provided ends well with the expected extension.
 
-L’objectif est de lire le contenu du fichier **/etc/passwd**.
+The objective is to read the contents of the **/etc/passwd** file.
 
-#### **Analyse**
+#### **Analysis**
 
-Si l’on fournit directement le chemin
+If the path is provided directly
 
 ```bash
 ../../../../etc/passwd
 ```
 
-l’application retourne une erreur, car elle exige que le fichier possède l’extension **.jpg**.
+The application returns an error because it requires the file to have the extension **.jpg**.
 
-Dans les anciennes versions de PHP (avant **5.3.4**), il était possible d’exploiter un **octet nul (%00)** pour contourner cette validation :\
-le moteur PHP arrêtait la lecture du nom de fichier au niveau du null byte, tandis que l’application continuait d’y voir une extension valide.
+In older versions of PHP (before **5.3.4**), it was possible to use a zero **byte (%00)** to bypass this validation: \
+the PHP engine stopped reading the file name at the null byte, while the application continued to see a valid extension.
 
 <figure><img src="../../.gitbook/assets/image (256).png" alt=""><figcaption></figcaption></figure>
 
@@ -36,7 +55,7 @@ On ajoute donc un null byte avant l’extension :
 %00.jpg
 ```
 
-Le navigateur interprète toujours « .jpg », mais PHP s’arrête à « /etc/passwd », ce qui permet de lire le fichier sensible.
+The browser still interprets ".jpg", but PHP stops at " /etc/passwd", which allows you to read the sensitive file.
 
 ```bash
 ../../../../etc/passwd%00.jpg

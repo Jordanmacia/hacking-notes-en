@@ -1,63 +1,82 @@
 ---
+description: >-
+  Username Enumeration via Account Lockout notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Username Enumeration via Account Lockout
 
-# Énumération de nom d’utilisateur par verrouillage de compte
-
-### Username enumeration via account lock
+### Username Enumeration via Account Lock
 
 {% embed url="https://portswigger.net/web-security/authentication/password-based/lab-username-enumeration-via-account-lock" %}
 
-L’application met en place un verrouillage de compte après plusieurs tentatives ratées, mais la logique est imparfaite. On peut s’en servir pour :
+The application sets up an account lock after several failed attempts, but the logic is imperfect. It can be used to:
 
-1. Découvrir un nom d’utilisateur valide.
-2. Forcer brutalement son mot de passe.
-3. Accéder à sa page de compte.
+1. Find a valid user name.
+2. Force your password brutally.
+3. Go to his account page.
 
-Les listes fournies sont :
+The lists provided are:
 
 {% embed url="https://portswigger.net/web-security/authentication/auth-lab-usernames" %}
 
 {% embed url="https://portswigger.net/web-security/authentication/auth-lab-passwords" %}
 
-* Le **verrouillage du compte** ne se produit **que si le nom d’utilisateur est valide**.
-* Pour les utilisateurs inexistants, même après plusieurs tentatives, le comportement reste différent (pas de vrai lock, même message/réponse).
-* On peut donc distinguer un utilisateur existant d’un utilisateur inexistant uniquement en observant les réponses.
+* The **locking of the account** occurs ** only if the username is valid**.
+* For non-existent users, even after several attempts, the behavior remains different (no real lock, same message/response).
+* One can therefore distinguish an existing user from a non-existing user only by observing the answers.
 
 <figure><img src="../../.gitbook/assets/{990C1E33-5174-47C2-A076-89DB667CAD9C}.png" alt=""><figcaption></figcaption></figure>
 
-#### 1. Détection d’un nom d’utilisateur valide
+#### 1. Detection of a Valid Username
 
-1. Envoyer les requêtes de login en **mode Intruder** avec la technique **Cluster Bomb** :
-   * Un ensemble de candidats pour le champ _username_.
-   * Un ensemble de mots de passe pour provoquer plusieurs échecs.
-2. Configurer une **règle de correspondance (regex)** pour filtrer les réponses qui contiennent le message :
-   * `Invalid username or password.`
+1. Send login requests in **Intruder Mode** with the **Cluster Bomb** technique:
+* A set of candidates for the  username  field.
+* A set of passwords to cause several failures.
+2. Configure a ** correspondence rule (regex)** to filter the answers that contain the message:
+* `Invalid username or password.`
 
 <figure><img src="../../.gitbook/assets/{51BE5C26-72E2-49CE-B656-0A5E055B0999}.png" alt=""><figcaption></figcaption></figure>
 
-* Analyser les résultats :
-  * Les comptes **invalides** gardent un comportement uniforme.
-  * Pour un compte **valide**, après un certain nombre d’essais ratés, la réponse change (verrouillage).
+* Analyse results:
+* **Invalid** accounts maintain consistent behaviour.
+* For a valid ** account**, after a number of failed tests, the response changes (locking).
 
 <figure><img src="../../.gitbook/assets/{5623C231-62EC-451F-A3C0-D01CED6E3857}.png" alt=""><figcaption></figcaption></figure>
 
-1. En observant les réponses, on remarque que le nom d’utilisateur **`akamai`** se distingue des autres et révèle ce comportement lié au verrouillage de compte.\
-   → **`akamai` est identifié comme nom d’utilisateur valide.**
+1. Looking at the answers, we notice that the user name **`akamai`** differs from the others and reveals this behavior related to account locking. \
+→ **`akamai` is identified as a valid user name. **
 
-#### 2. Brute-force du mot de passe du compte valide
+#### 2. Gross Strength of Valid Account Password
 
-1. Une fois `akamai` identifié comme utilisateur valide, on relance Intruder en **mode Sniper** :
-   * Le champ _username_ reste fixé à `akamai`.
-   * On fait varier uniquement le **mot de passe** avec la wordlist fournie (_Authentication lab passwords_).
+1. Once `akamai` has been identified as a valid user, Intruder is restarted in **mode Sniper**:
+* The  username  field remains attached to `akamai`.
+* Only the **password** is used with the wordlist provided ( Authentication lab passwords ).
 
 <figure><img src="../../.gitbook/assets/{61A289C6-CD3D-4AA5-9EDF-5811F764EF0E}.png" alt=""><figcaption></figcaption></figure>
 
-1. On examine à nouveau les réponses, en surveillant notamment :
-   * Le **code de statut HTTP**.
-   * La taille du corps de la réponse.
-   * L’absence ou la modification du message d’erreur.
-2. Lors du test du mot de passe **`chelsea`**, la réponse est différente (par exemple, **code HTTP différent** par rapport aux autres tentatives).\
-   → On en déduit que le couple **`akamai` / `chelsea`** est correct.
+1. The responses are reviewed again, including:
+* The ** HTTP status code**.
+* The body size of the answer.
+* Absence or modification of error message.
+2. When testing the **`chelsea`** password, the answer is different (e.g. ** HTTP code different** from other attempts). \
+→ It is deduced that the torque **`akamai` / `chelsea`** is correct.
 
 <figure><img src="../../.gitbook/assets/{49B33C8D-8AAB-4470-8A77-2C2A510ED0E5}.png" alt=""><figcaption></figcaption></figure>

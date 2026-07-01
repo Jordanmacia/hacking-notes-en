@@ -1,49 +1,68 @@
 ---
+description: >-
+  CSRF with Broken Referer Validation notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: repeat
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# CSRF with Broken Referer Validation
 
-# CSRF - Validation Referer vulnérable
-
-### CSRF with broken Referer validation
+### CSRF with Broken Referer Validation
 
 {% embed url="https://portswigger.net/web-security/csrf/bypassing-referer-based-defenses/lab-referer-validation-broken" %}
 
-La fonctionnalité de changement d’email du site tente de bloquer les requêtes cross-domain en vérifiant l’en-tête **Referer**, mais la logique de détection est contournable. L’objectif du labo : héberger sur le serveur d’exploit une page HTML qui réalise un CSRF pour modifier l’adresse e-mail du visiteur.
+The site's email change feature tries to block cross-domain queries by checking the **Refer** header, but the detection logic is bypassable. The objective of the lab: to host on the server an HTML page that creates a CSRF to change the visitor's e-email address.
 
-### Compte à utiliser
+### Account to Be Used
 
-* **Utilisateur** : `wiener`
-* **Mot de passe** : `peter`
+* **User**: `wiener`
+* **Password**: `peter`
 
-Si le `Referer` provient d’un domaine différent, la requête est refusée.
+If `Referer` comes from a different domain, the request is refused.
 
 <figure><img src="../../.gitbook/assets/image (3066).png" alt=""><figcaption></figcaption></figure>
 
-Si le header `Referer` est absent, la vérification échoue aussi (la requête est refusée).
+If the `Referer` header is missing, the check also fails (the request is refused).
 
 <figure><img src="../../.gitbook/assets/image (3067).png" alt=""><figcaption></figcaption></figure>
 
-* La validation cherche un **match** contenant une certaine chaîne dans le `Referer`. Elle accepte donc un `Referer` qui **contient** cette chaîne, même s’il y a du texte supplémentaire autour.
-* Exemple de chaîne acceptée détectée :\
-  `https://JORD4N.PRO0aa7004f039e530680480331005c00f0.web-security-academy.net`
+* The validation is looking for a **match** containing a certain string in `Referer`. It therefore accepts a `Referer` which **contains** this string, even if there is additional text around.
+* Example of accepted string detected:\
+`https://JORD4N.PRO0aa7004f039e530680480331005c00f0.web-security-academy.net`
 
 <figure><img src="../../.gitbook/assets/image (3068).png" alt=""><figcaption></figcaption></figure>
 
-#### Bypass observé
+#### Bypass Observed
 
-* Plutôt que d’envoyer la requête depuis `/exploit`, on peut faire en sorte que le `Referer` contienne la chaîne acceptée (par exemple en construisant une URL qui inclut cette chaîne).
+* Rather than sending the request from `/exploit`, the `Referer` can be made to contain the accepted string (e.g. by building a URL that includes this string).
 
 <kbd>/0aa7004f039e530680480331005c00f0.web-security-academy.net</kbd>
 
 <figure><img src="../../.gitbook/assets/image (3069).png" alt=""><figcaption></figcaption></figure>
 
-* Les navigateurs imposent des restrictions de sécurité qui empêchent d’envoyer arbitrairement certaines formes de `Referer`. Pour forcer l’envoi du `Referer` complet depuis la page d’exploit, ajouter la meta-directive suivante dans le `<head>` :
+* Browsers impose security restrictions that prevent arbitrarily sending certain forms of `Referer`. To force the full `Referer` from the exploit page, add the following meta-direction in `<head>`:
 
 ```html
 <meta name="referrer" content="unsafe-url">
 ```
 
-Cette directive indique au navigateur d’envoyer l’URL de la page d’origine complète comme `Referer` même en cas de navigation cross-origin (comportement « unsafe »).
+This directive tells the browser to send the URL of the full original page as `Referer` even when browsing cross-origin (unsafe behavior).
 
 ```html
 <head>

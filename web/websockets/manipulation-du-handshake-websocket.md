@@ -1,46 +1,65 @@
 ---
+description: >-
+  WebSocket Handshake Manipulation notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: plug
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# WebSocket Handshake Manipulation
 
-# Manipulation du handshake WebSocket
-
-### Manipulating the WebSocket handshake to exploit vulnerabilities
+### Manipulating the WebSocket Handshake to Exploit Vulnerabilities
 
 {% embed url="https://portswigger.net/web-security/websockets/lab-manipulating-handshake-to-exploit-vulnerabilities" %}
 
-Cette boutique en ligne dispose d’une fonctionnalité de chat en temps réel basée sur **WebSockets**.\
-Un filtre XSS est présent : il est agressif, mais comporte des failles exploitables.
+This online shop has real-time chat functionality based on **WebSockets**. \
+An XSS filter is present: it is aggressive but has exploitable faults.
 
-Un champ de chat permet d’envoyer des messages qui sont affichés en temps réel côté agent de support.
+A chat field allows you to send messages that are displayed in real time on the support agent side.
 
 <figure><img src="../../.gitbook/assets/{BD656235-BB53-498B-9FDC-C64F9A2A7784}.png" alt=""><figcaption></figcaption></figure>
 
-#### Test initial du filtre XSS
+#### Test Initial Du Filtre XSS
 
-Lorsque l’on envoie le payload suivant dans le chat :
+When sending the following payload into the chat:
 
 ```javascript
 <img src=0 onerror=alert(0)>
 ```
 
-Le serveur répond avec le message :
+The server responds with the message:
 
 * **Attack detected: Event handler**
-* La connexion WebSocket est immédiatement **fermée**.
+* WebSocket connection is immediately **closed**.
 
 <figure><img src="../../.gitbook/assets/{880823DF-F5A4-4802-9978-933D5A8B289D}.png" alt=""><figcaption></figcaption></figure>
 
-Après un simple rechargement de la page, le message suivant apparaît :
+After simply reloading the page, the following message appears:
 
 * **This address is blacklisted**
 
-L’adresse IP est donc temporairement bloquée.
+The IP address is therefore temporarily blocked.
 
 <figure><img src="../../.gitbook/assets/{2816FFE2-3D7D-4A5E-B5D4-067DBDF33F7A}.png" alt=""><figcaption></figcaption></figure>
 
-#### Contournement du blacklistage
+#### Contouring Blacklisting
 
-En ajoutant l’en-tête HTTP suivant lors de l’établissement du handshake WebSocket :
+Adding the following HTTP header when establishing the WebSocket handshake:
 
 ```http
 X-Forwarded-For: 0.0.0.0
@@ -48,14 +67,14 @@ X-Forwarded-For: 0.0.0.0
 
 <figure><img src="../../.gitbook/assets/{945882E2-E46A-4509-9A6D-D108717481CB}.png" alt=""><figcaption></figcaption></figure>
 
-Le serveur accepte de nouveau la connexion.\
-Pour éviter de devoir l’ajouter manuellement à chaque fois, cet en-tête est configuré de manière **permanente dans le proxy**.
+The server again accepts the connection. \
+To avoid having to add manually each time, this header is configured **permanently in the proxy**.
 
 <figure><img src="../../.gitbook/assets/{F1745B76-CF31-4A2D-A7F3-676136BE4FD5}.png" alt=""><figcaption></figcaption></figure>
 
-#### Contournement du filtre XSS
+#### XSS Filter Contouring
 
-Une fois la connexion rétablie, le payload est légèrement modifié afin de contourner le filtre :
+Once the connection is restored, the payload is slightly modified to bypass the filter:
 
 ```javascript
 <img src=0 OnErrOR=alert`0`>
@@ -63,6 +82,6 @@ Une fois la connexion rétablie, le payload est légèrement modifié afin de co
 
 <figure><img src="../../.gitbook/assets/{0C6DB5F8-6777-4263-AAFA-086A9424FF9B}.png" alt=""><figcaption></figcaption></figure>
 
-Ce changement de casse et de syntaxe permet de bypasser la détection.
+This change of breakage and syntax allows to bypass the detection.
 
 <figure><img src="../../.gitbook/assets/{46B6F48D-4B77-4AAC-A4B4-F12D6FD070A6}.png" alt=""><figcaption></figcaption></figure>

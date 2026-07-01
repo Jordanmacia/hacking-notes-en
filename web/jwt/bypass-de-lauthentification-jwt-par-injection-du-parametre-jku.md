@@ -1,32 +1,51 @@
 ---
+description: >-
+  JWT Authentication Bypass via JKU Parameter Injection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: id-card
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# JWT Authentication Bypass via JKU Parameter Injection
 
-# Bypass de l’authentification JWT par injection du paramètre jku
-
-### JWT authentication bypass via jku header injection
+### JWT Authentication Bypass via JKU Header Injection
 
 {% embed url="https://portswigger.net/web-security/jwt/lab-jwt-authentication-bypass-via-jku-header-injection" %}
 
-**Contexte du laboratoire**
+**Lab Background**
 
-Ce laboratoire utilise un mécanisme de gestion de session basé sur JWT.\
-Le serveur prend en charge le paramètre **jku** dans l’en-tête du JWT, qui indique l’URL depuis laquelle récupérer la clé publique (JWK) utilisée pour vérifier la signature.
+This lab uses a JWT-based session management mechanism. \
+The server supports the **jku** parameter in the header of the JWT, which indicates the URL from which to retrieve the public key (JWK) used to verify the signature.
 
-La vulnérabilité provient du fait que le serveur **ne vérifie pas si l’URL fournie dans `jku` appartient à un domaine de confiance**. Il est donc possible de forcer le serveur à récupérer une clé publique contrôlée par l’attaquant.
+Vulnerability is due to the fact that the **server does not check whether the URL provided in `jku` belongs to a trusted domain**. It is therefore possible to force the server to recover a public key controlled by the attacker.
 
-Objectif :
+Objective:
 
-* Forger un JWT permettant l’accès au panneau d’administration `/admin`
-* Supprimer l’utilisateur **carlos**
+* Forger a JWT allowing access to `/admin` administration panel
+* Delete user **carlos**
 
-Identifiants fournis :
+Identifier provided:
 
 * `wiener : peter`
 
 **JWT initial**
 
-Un JWT valide est récupéré après authentification avec l’utilisateur `wiener` :
+A valid JWT is recovered after authentication with `wiener` user:
 
 {% code overflow="wrap" %}
 ```bash
@@ -34,11 +53,11 @@ eyJraWQiOiJhMjZmNDUwYy1lOWRjLTRlZTUtODRjOC1lYWQxNWNmNDE2NjkiLCJhbGciOiJSUzI1NiJ9
 ```
 {% endcode %}
 
-**Modification de l’en-tête JWT**
+**Change of the JWT header**
 
-L’attaque consiste à ajouter le paramètre **jku** dans l’en-tête afin d’indiquer une URL publique hébergée sur l’Exploit Server, qui servira une clé JWK contrôlée.
+The attack is to add the **jku** parameter to the header to indicate a public URL hosted on the Exploit Server, which will serve as a controlled JWK key.
 
-En-tête modifié :
+Header modified:
 
 ```json
 {
@@ -48,13 +67,13 @@ En-tête modifié :
 }
 ```
 
-**Génération d’une paire de clés RSA**
+**Generation of a pair of RSA keys**
 
-Une nouvelle paire de clés RSA est générée côté attaquant.
+A new pair of RSA keys is generated on the attacking side.
 
 <figure><img src="../../.gitbook/assets/image (135).png" alt=""><figcaption></figcaption></figure>
 
-La clé publique est convertie au format JWK afin d’être servie par l’Exploit Server.
+The public key is converted to JWK format to be served by the Exploit Server.
 
 <figure><img src="../../.gitbook/assets/image (136).png" alt=""><figcaption></figcaption></figure>
 
@@ -69,9 +88,9 @@ Contenu du JWK public :
 }
 ```
 
-**Hébergement du JWK sur l’Exploit Server**
+**Accommodation of JWK on the Exploit Server**
 
-Le JWK est exposé sous la forme d’un ensemble de clés, comme attendu par le serveur cible :
+The JWK is displayed as a set of keys, as expected by the target server:
 
 ```json
 {
@@ -88,9 +107,9 @@ Le JWK est exposé sous la forme d’un ensemble de clés, comme attendu par le 
 
 <figure><img src="../../.gitbook/assets/image (137).png" alt=""><figcaption></figcaption></figure>
 
-**En-tête final du JWT**
+**JWT Final Header**
 
-Le champ **kid** est mis à jour pour correspondre à celui du JWK hébergé, et le **jku** pointe vers l’URL exacte du fichier exposé :
+The **kid** field is updated to match that of the hosted JWK, and the **jku** points to the exact URL of the exposed file:
 
 ```json
 {
@@ -102,13 +121,13 @@ Le champ **kid** est mis à jour pour correspondre à celui du JWK hébergé, et
 
 <figure><img src="../../.gitbook/assets/image (140).png" alt=""><figcaption></figcaption></figure>
 
-**Signature et élévation de privilèges**
+**Signature and elevation of privileges**
 
-Le JWT est signé avec la **clé privée** correspondant à la clé publique exposée.
+The JWT is signed with the **private key** corresponding to the public key displayed.
 
 <figure><img src="../../.gitbook/assets/image (139).png" alt="" width="563"><figcaption></figcaption></figure>
 
-La charge utile est modifiée pour usurper un utilisateur administrateur :
+The payload is modified to usurp an administrator user:
 
 ```json
 {

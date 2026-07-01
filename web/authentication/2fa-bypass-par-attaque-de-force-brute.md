@@ -1,93 +1,112 @@
 ---
+description: >-
+  2FA Bypass via Brute Force notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# 2FA Bypass via Brute Force
 
-# 2FA bypass par attaque de force brute
-
-### 2FA bypass using a brute-force attack
+### 2FA Bypass Using a Brute-force Attack
 
 {% embed url="https://portswigger.net/web-security/authentication/multi-factor/lab-2fa-bypass-using-a-brute-force-attack" %}
 
-Ce laboratoire présente une authentification à deux facteurs vulnérable à une attaque par force brute.\
-Les identifiants de l’utilisateur sont déjà connus, mais le code de vérification 2FA n’est pas accessible.\
-L’objectif est de forcer le code MFA afin d’accéder au compte de **Carlos**.
+This lab has two factors that are vulnerable to brute force attack. \
+User IDs are already known, but the 2FA verification code is not accessible. \
+The objective is to force the MFA code in order to access the account of **Carlos**.
 
-* **Victime** : `carlos`
-* **Mot de passe** : `montoya`
+* **Victime**: `carlos`
+* **Password**: `montoya`
 
 <figure><img src="../../.gitbook/assets/{4DED2AEE-EA63-4072-9E04-BAF3CFC206DC}.png" alt=""><figcaption></figcaption></figure>
 
 **Contexte de l’authentification 2FA**
 
-Après une connexion réussie avec le nom d’utilisateur et le mot de passe, l’application demande un code MFA.
+After a successful connection with the username and password, the application requires an MFA code.
 
-La requête envoyée côté serveur ressemble à ceci :
+The server-side query looks like this:
 
 ```bash
 csrf=pqkmb1Cny2T3wbbgKEdqZPweWFpyCv0A&mfa-code=1234
 ```
 
-**Problème rencontré**
+**Problem met**
 
-* Lorsqu’on teste plusieurs codes MFA, le serveur indique que le **token CSRF n’est plus valide**.
+* When testing several MFA codes, the server indicates that the **token CSRF is no longer valid**.
 
 <figure><img src="../../.gitbook/assets/{C01D1654-0FBB-418B-9281-E7AE950854A1}.png" alt="" width="464"><figcaption></figcaption></figure>
 
-* L’application redirige alors automatiquement vers la page de login.
+* The application then automatically redirects to the login page.
 
-À chaque nouvel accès à la page de connexion, un **nouveau token CSRF** est généré.
+With each new access to the login page, a **new token CSRF** is generated.
 
-Cela empêche une attaque de force brute directe sur le paramètre `mfa-code`.
+This prevents a direct brute force attack on the `mfa-code` parameter.
 
 <figure><img src="../../.gitbook/assets/{AA71B106-2316-4CD6-ADDA-6F8FA67512DD}.png" alt=""><figcaption></figcaption></figure>
 
-**Mise en place de la solution (Burp Suite)**
+**Setting up the solution (Burp Suite)**
 
-Pour contourner cette protection, une **macro** est utilisée afin de régénérer automatiquement un token CSRF valide à chaque tentative.
+To circumvent this protection, a **macro** is used to automatically regenerate a valid CSRF token at each attempt.
 
 <figure><img src="../../.gitbook/assets/{CC2731F5-E07D-487D-8B38-81D8336FEA6B}.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/{3EF5EB33-F316-4FF5-AFDA-E9FEFFC38E36}.png" alt="" width="461"><figcaption></figcaption></figure>
 
-**Étapes :**
+**Steps:**
 
-1. Créer une nouvelle **macro** dans Burp Suite.
+1. Create a new **macro** in Burp Suite.
 
 <figure><img src="../../.gitbook/assets/{595C3E70-CED1-4912-A6E8-C88D680E9903}.png" alt="" width="459"><figcaption></figcaption></figure>
 
-* Inclure les requêtes suivantes dans la macro :
-  * `GET /login`
-  * `POST /login`
-  * `GET /login2`
+* Include the following queries in the macro:
+* `GET /login`
+* `POST /login`
+* `GET /login2`
 
 <figure><img src="../../.gitbook/assets/{3863FEBE-6FF4-468F-B4D3-A7747BA24BD0}.png" alt=""><figcaption></figcaption></figure>
 
-1. Vérifier que la macro permet bien d’extraire un **nouveau token CSRF** à chaque exécution.
+1. Verify that the macro allows to extract a **new token CSRF** at each execution.
 
 <figure><img src="../../.gitbook/assets/{C488BB59-A9A6-4DFB-B938-5A3750FFBD80}.png" alt=""><figcaption></figcaption></figure>
 
-La macro est maintenant prête et fonctionnelle.
+The macro is now ready and functional.
 
 **Attaque par force brute du code MFA**
 
-1. Intercepter la requête `POST` contenant le paramètre `mfa-code`.
+1. Intercept the `POST` query containing the `mfa-code` parameter.
 
 <figure><img src="../../.gitbook/assets/{E49939DA-088C-4E64-96CC-34CD2A46A4F4}.png" alt=""><figcaption></figcaption></figure>
 
-* Envoyer cette requête à **Intruder**.
-* Définir le payload sur le champ `mfa-code`.
-* Configurer une plage de valeurs de **0000 à 9999**, avec un format à **4 chiffres obligatoires**.
+* Send this request to **Intruder**.
+* Set payload on the `mfa-code` field.
+* Set a range of values from **0000 to 9999**, with a format of **4 required digits**.
 
 <figure><img src="../../.gitbook/assets/{C0CE4BB8-36E4-47F9-BC97-82B1FFB7FB68}.png" alt="" width="394"><figcaption></figcaption></figure>
 
-Associer la macro pour que le **CSRF soit mis à jour automatiquement** à chaque requête.
+Associate the macro so that **CSRF is automatically updated** to each query.
 
 <figure><img src="../../.gitbook/assets/{C167ABD2-994F-4D27-B3BE-B95DFB48A301}.png" alt=""><figcaption></figcaption></figure>
 
-**Résultat**
+**Result**
 
-* Le token CSRF change correctement à chaque tentative.
-* Lorsqu’un code MFA valide est testé, la réponse du serveur diffère.
-* Le code correct est identifiable par une réponse **`302 Found`**, indiquant une redirection réussie vers le compte utilisateur.
+* The CSRF token changes correctly with each attempt.
+* When a valid MFA code is tested, the server response differs.
+* The correct code is identifiable by a **`302 Found`** response, indicating a successful redirect to the user account.
 
 <figure><img src="../../.gitbook/assets/{D4634311-3A29-461E-9A0E-79F7D5407B5F}.png" alt=""><figcaption></figcaption></figure>

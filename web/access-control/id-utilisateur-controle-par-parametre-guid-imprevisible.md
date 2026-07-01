@@ -1,33 +1,52 @@
 ---
+description: >-
+  User ID Controlled by Unpredictable GUID Parameter notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: user-lock
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# User ID Controlled by Unpredictable GUID Parameter
 
-# ID utilisateur contrôlé par paramètre (GUID imprévisible)
-
-#### ID de usuario controlado por parámetro
+#### User ID Controlled by Parameter
 
 {% embed url="https://portswigger.net/web-security/access-control/lab-user-id-controlled-by-request-parameter-with-unpredictable-user-ids" %}
 
-Ce laboratoire présente une **élévation horizontale de privilèges** sur la page du compte utilisateur.\
-La particularité es que **les utilisateurs sont identifiés par des GUID**, c’est-à-dire des identifiants longs et aléatoires, par exemple :
+This lab presents a ** horizontal elevation of privileges** on the user account page. \
+The particularity is that **users are identified by GUIDs**, i.e. long and random identifiers, for example:
 
 ```bash
 9e2f3fc0-7035-48ed-ad6d-f643690c7b9d
 ```
 
-Après s’être connecté avec le compte **wiener:peter**, on peut voir son propre GUID dans la section _My account_.
+After connecting to the account **wiener:peter**, you can see your own GUID in the  My account  section.
 
 <figure><img src="../../.gitbook/assets/image (268).png" alt=""><figcaption></figcaption></figure>
 
-#### **Récupération des GUID via les publications**
+#### **Recovery of GUIDs Through Publications**
 
-En parcourant le site, on retrouve dans les **publications visibles** les GUID d'autres utilisateurs :
+By browsing the site, we find in the **visible publications** the GUIDs of other users:
 
-* Le GUID de l’administrateur apparaît sur l’un de ses posts.
+* The administrator's GUID appears on one of his posts.
 
 <figure><img src="../../.gitbook/assets/image (269).png" alt=""><figcaption></figcaption></figure>
 
-De la même manière, on peut récupérer le GUID de **carlos**.
+Similarly, we can recover the GUID from **carlos**.
 
 <figure><img src="../../.gitbook/assets/image (270).png" alt=""><figcaption></figcaption></figure>
 
@@ -35,14 +54,14 @@ De la même manière, on peut récupérer le GUID de **carlos**.
 ?userId=5abc76d3-7763-4be9-83d1-c6181bcdf0b5
 ```
 
-#### **Exploitation : accès au compte de Carlos**
+#### **Operation: Access to Carlos Account**
 
-La page du compte est accessible via un paramètre contrôlable :
+The account page is accessible via a controllable parameter:
 
 ```bash
 my-account?id=5abc76d3-7763-4be9-83d1-c6181bcdf0b5
 ```
 
-En remplaçant simplement notre GUID par celui de **carlos**, on obtient son compte :
+By simply replacing our GUID with **carlos**, we get his account:
 
 <figure><img src="../../.gitbook/assets/image (271).png" alt=""><figcaption></figcaption></figure>

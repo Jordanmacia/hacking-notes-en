@@ -1,37 +1,56 @@
 ---
+description: >-
+  SSRF via OpenID Dynamic Client Registration notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# SSRF via OpenID Dynamic Client Registration
 
-# SSRF via l’enregistrement dynamique de client OpenID
-
-### SSRF via OpenID dynamic client registration
+### SSRF via OpenID Dynamic Client Registration
 
 {% embed url="https://portswigger.net/web-security/oauth/openid/lab-oauth-ssrf-via-openid-dynamic-client-registration" %}
 
-**Objectif du laboratoire**
+**Lab objective**
 
-Ce laboratoire exploite une fonctionnalité d’**enregistrement dynamique de clients OpenID**. Certaines données fournies par le client sont utilisées de manière non sécurisée par le service OAuth, ce qui ouvre la porte à une **SSRF**.
+This lab operates a dynamic openID** client recording feature. Some of the data provided by the client is used unsecured by the OAuth service, which opens the door to a **SSRF**.
 
-L’objectif est d’exploiter cette faille pour accéder à l’endpoint interne suivant et récupérer la **clé secrète d’accès cloud** du fournisseur OAuth :
+The goal is to exploit this flaw to access the following internal endpoint and recover the secret ** cloud access key** from OAuth provider:
 
 * [http://169.254.169.254/latest/meta-data/iam/security-credentials/admin/](http://169.254.169.254/latest/meta-data/iam/security-credentials/admin/)
 
-**Accès initial**
+**Initial access**
 
-On peut se connecter avec un compte utilisateur standard :
+You can connect with a standard user account:
 
-* **Identifiant** : wiener
-* **Mot de passe** : peter
+* **Identifier**: wiener
+* **Password**: peter
 
-**Découverte OpenID**
+**Discovery OpenID**
 
-En analysant le flux OAuth, on identifie l’endpoint de configuration OpenID standard :
+By analyzing the OAuth feed, we identify the standard OpenID configuration endpoint:
 
 ```bash
 /.well-known/openid-configuration
 ```
 
-Cette ressource expose l’ensemble des endpoints utilisés par le fournisseur OAuth, notamment :
+This resource presents all the endpoints used by the OAuth supplier, including:
 
 {% code overflow="wrap" %}
 ```json
@@ -44,7 +63,7 @@ Cette ressource expose l’ensemble des endpoints utilisés par le fournisseur O
 * `userinfo_endpoint`
 * **`registration_endpoint`**
 
-Le champ clé ici est :
+The key field here is:
 
 ```
 /reg
@@ -52,7 +71,7 @@ Le champ clé ici est :
 
 <figure><img src="../../.gitbook/assets/image (190).png" alt=""><figcaption></figcaption></figure>
 
-Il permet l’enregistrement dynamique de nouveaux clients.
+It allows dynamic registration of new customers.
 
 {% embed url="https://portswigger.net/web-security/oauth/openid" %}
 
@@ -75,13 +94,13 @@ Il permet l’enregistrement dynamique de nouveaux clients.
 
 **Enregistrement d’un client OAuth**
 
-On intercepte une requête vers `/reg` et on la transforme en requête **POST** avec le header :
+A query is intercepted to `/reg` and converted into a **POST** query with the header:
 
 ```http
 Content-Type: application/json
 ```
 
-Un enregistrement minimal fonctionne avec un JSON très simple :
+A minimum record works with a very simple JSON:
 
 ```json
 {
@@ -91,14 +110,14 @@ Un enregistrement minimal fonctionne avec un JSON très simple :
 }
 ```
 
-Le serveur répond en créant une nouvelle application OAuth et retourne notamment :
+The server responds by creating a new OAuth application and returns in particular:
 
 * `client_id`
 * `client_secret`
 * `registration_client_uri`
 * `registration_access_token`
 
-Cela confirme que l’enregistrement dynamique est actif et peu restrictif.
+This confirms that dynamic recording is active and not restrictive.
 
 {% code overflow="wrap" %}
 ```json
@@ -110,10 +129,10 @@ Cela confirme que l’enregistrement dynamique est actif et peu restrictif.
 
 **Injection SSRF via `logo_uri`**
 
-Le champ `logo_uri`, destiné à charger une image associée au client, est particulièrement intéressant.\
-Il est récupéré côté serveur sans validation stricte de l’URL.
+The `logo_uri` field, designed to load an image associated with the client, is particularly interesting. \
+It is recovered on the server side without strict URL validation.
 
-On enregistre alors un nouveau client avec un `logo_uri` pointant vers l’IP interne AWS :
+A new client is recorded with a `logo_uri` pointing to the AWS internal IP:
 
 ```json
 {
@@ -124,11 +143,11 @@ On enregistre alors un nouveau client avec un `logo_uri` pointant vers l’IP in
 }
 ```
 
-Le serveur accepte la requête et retourne un nouveau `client_id`.
+The server accepts the request and returns a new `client_id`.
 
-**Accès au logo du client**
+**Access to customer logo**
 
-Chaque client dispose d’un endpoint permettant de récupérer son logo :
+Each customer has an endpoint to recover his logo:
 
 ```
 GET /client/<client_id>/logo
@@ -142,15 +161,15 @@ GET /client/1767128152/logo
 
 <figure><img src="../../.gitbook/assets/image (193).png" alt=""><figcaption></figcaption></figure>
 
-En utilisant le `client_id` obtenu précédemment :
+Using the `client_id` previously obtained:
 
 ```http
 GET /client/4skHDyCgn9b1zvT-JBTin/logo
 ```
 
-**Exfiltration des métadonnées AWS**
+**Exfiltration of AWS metadata**
 
-La réponse ne contient pas une image, mais directement les **credentials IAM internes** :
+The answer does not contain an image, but directly the ** internal IAM credentials**:
 
 ```json
 {
@@ -164,4 +183,4 @@ La réponse ne contient pas une image, mais directement les **credentials IAM in
 }
 ```
 
-Le `SecretAccessKey` correspond à la valeur attendue pour valider le laboratoire.
+`SecretAccessKey` is the value expected to validate the lab.

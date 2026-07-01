@@ -1,23 +1,42 @@
 ---
+description: >-
+  JWT Authentication Bypass via kid Path Traversal notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: id-card
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# JWT Authentication Bypass via kid Path Traversal
 
-# Bypass d’authentification JWT via path traversal dans kid
-
-### JWT authentication bypass via kid header path traversal
+### JWT Authentication Bypass via Kid Header Path Traversal
 
 {% embed url="https://portswigger.net/web-security/jwt/lab-jwt-authentication-bypass-via-kid-header-path-traversal" %}
 
-#### Contexte du lab
+#### Lab Context
 
-L’application utilise des JWT pour gérer les sessions. Pour vérifier la signature, le serveur lit l’en-tête du JWT et récupère la clé de vérification depuis le **système de fichiers** en se basant sur la valeur du champ `kid` (_Key ID_).\
-Problème : la valeur de `kid` n’est pas correctement validée, ce qui permet un **path traversal** afin de pointer vers un fichier arbitraire du système.
+The application uses JWT to manage sessions. To check the signature, the server reads the header of the JWT and recovers the check key from the **file system** based on the value of the `kid` field ( Key ID ). \
+Problem: The `kid` value is not properly validated, allowing a **path cross** to point to an arbitrary system file.
 
-Objectif : forger un JWT donnant accès à `/admin`, puis supprimer l’utilisateur **carlos**.
+Purpose: forge a JWT giving access to `/admin`, then delete user **carlos**.
 
-#### Point de départ
+#### Starting Point
 
-Après connexion avec `wiener:peter`, on récupère un JWT valide :
+After connecting to `wiener:peter`, you get a valid JWT:
 
 * Header : `alg = HS256`, `kid = <uuid>`
 * Payload : `sub = wiener`
@@ -28,18 +47,18 @@ eyJraWQiOiIxZmM4YzUzYS1mMzMwLTRhNGMtODFkOC01ZjNlOGRmMzNkNWMiLCJhbGciOiJIUzI1NiJ9
 
 <figure><img src="../../.gitbook/assets/image (142).png" alt=""><figcaption></figcaption></figure>
 
-#### Idée de l’attaque
+#### Idea of Attack
 
-Comme `kid` sert de chemin pour charger la clé, on peut tenter de le faire sortir du répertoire attendu avec `../` afin de viser un fichier spécial : **`/dev/null`**.
+As `kid` serves as a path to load the key, we can try to get it out of the directory expected with `../` to target a special file: **`/dev/null`**.
 
-* `/dev/null` se comporte comme un fichier “vide”.
-* Si le serveur charge la “clé” depuis ce fichier, il se retrouve (dans ce scénario) à vérifier la signature avec une clé équivalente à **nul / vide**.
+* `/dev/null` behaves as a file "empty".
+* If the server loads the key from this file, it finds (in this scenario) to check the signature with a key equivalent to **nul / empty**.
 
 <figure><img src="../../.gitbook/assets/image (143).png" alt=""><figcaption></figcaption></figure>
 
-#### Construction d’une clé symétrique “nulle”
+#### Construction of a Symmetrical Key
 
-Tu génères un octet nul et tu l’encode en Base64 :
+You generate a zero byte and you encode it in Base64:
 
 * Commande :
 
@@ -49,7 +68,7 @@ echo -ne '\0' | base64
 AA==
 ```
 
-Puis tu construis un JWK de type symétrique (`kty: oct`) dont la clé (`k`) est `AA==` :
+Then you build a symmetrical JWK (`kty: oct`) whose key (`k`) is `AA==`:
 
 ```json
 {
@@ -59,13 +78,13 @@ Puis tu construis un JWK de type symétrique (`kty: oct`) dont la clé (`k`) est
 }
 ```
 
-_(Le `kid` du JWK ici sert juste d’identifiant côté outil ; l’important, c’est la valeur `k`.)_
+(The JWK `kid` here serves just tool-side identifier; This is the `k` value.)
 
 <figure><img src="../../.gitbook/assets/image (144).png" alt=""><figcaption></figcaption></figure>
 
-#### Exploitation : `kid` en traversal vers `/dev/null`
+#### Exploitation : `kid` En Traversal Vers `/dev/null`
 
-Tu modifies ensuite l’en-tête du JWT pour faire pointer `kid` vers `/dev/null` via traversal :
+You then change the header of the JWT to point `kid` to `/dev/null` via cross:
 
 ```json
 {
@@ -74,17 +93,17 @@ Tu modifies ensuite l’en-tête du JWT pour faire pointer `kid` vers `/dev/null
 }
 ```
 
-Puis tu changes le `sub` dans le payload pour te faire passer pour un compte admin (dans ton cas `administrator`) et tu signes le JWT en HS256 avec la clé “nulle” (`AA==`).
+Then you change the `sub` in the payload to become an admin account (in your case `administrator`) and you sign the JWT in HS256 with the "nulle" key (`AA==`).
 
 <figure><img src="../../.gitbook/assets/image (145).png" alt=""><figcaption></figcaption></figure>
 
-#### Résultat
+#### Result
 
-JWT final forgé (celui que tu fournis) :
+Final forged JWT (the one you provide):
 
-* `kid` traverse jusqu’à `/dev/null`
-* `alg` reste `HS256`
-* `sub` devient `administrator`
+* `kid` crosses until `/dev/null`
+* `alg` remains `HS256`
+* `sub` becomes `administrator`
 
 ```bash
 eyJraWQiOiIuLi8uLi8uLi8uLi8uLi8uLi8uLi8uLi9kZXYvbnVsbCIsImFsZyI6IkhTMjU2In0.eyJpc3MiOiJwb3J0c3dpZ2dlciIsImV4cCI6MTc2NzU0OTY1OSwic3ViIjoiYWRtaW5pc3RyYXRvciJ9.mSLXreEdgmhgAPOPLS9-j7A1VUiRjK-DA1YvGzqsxOo
@@ -92,6 +111,6 @@ eyJraWQiOiIuLi8uLi8uLi8uLi8uLi8uLi8uLi8uLi9kZXYvbnVsbCIsImFsZyI6IkhTMjU2In0.eyJp
 
 <figure><img src="../../.gitbook/assets/image (146).png" alt=""><figcaption></figcaption></figure>
 
-Le serveur **accepte** le token : ça confirme que la résolution de `kid` est exploitable et que la vérification de signature se fait avec une clé dérivée du fichier ciblé (ici “vide”).
+The server ** accepts** the token: it confirms that the `kid` resolution is usable and that the signature check is done with a key derived from the target file (here
 
 <figure><img src="../../.gitbook/assets/image (147).png" alt=""><figcaption></figcaption></figure>

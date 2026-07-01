@@ -1,20 +1,39 @@
 ---
+description: >-
+  Injection of Blind Commands with Time Delay notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: terminal
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Injection of Blind Commands with Time Delay
 
-# Injection de commandes à l’aveugle avec délai temporel
-
-### Blind OS command injection with output redirection
+### Blind OS Command Injection with Output Redirection
 
 {% embed url="https://portswigger.net/web-security/os-command-injection/lab-blind-time-delays" %}
 
-Ce laboratoire présente une vulnérabilité d’injection de commandes système dans la fonctionnalité de feedback.\
-L’application exécute une commande shell construite à partir des données fournies par l’utilisateur. La sortie de cette commande **n’apparaît pas dans la réponse HTTP**, ce qui en fait une injection à l’aveugle.\
-L’objectif est d’exploiter cette faille pour provoquer un **retard de 10 secondes**.
+This lab presents a vulnerability to injection of system commands into feedback functionality. \
+The application executes a shell command built from the data provided by the user. The output of this command ** does not appear in the HTTP response**, which makes it a blind injection. \
+The objective is to exploit this flaw to cause a 10-second delay**.
 
-#### **Analyse du formulaire**
+#### **Analysis of the Form**
 
-La page _Submit feedback_ envoie les données suivantes :
+The  Submit feedback  page sends the following data:
 
 <figure><img src="../../.gitbook/assets/image (311).png" alt=""><figcaption></figcaption></figure>
 
@@ -24,19 +43,19 @@ csrf=3dBtfZovWVNJXDv2aXCkmfAOSH9tQt7h&name=hello&email=hello%40gmail.com&subject
 ```
 {% endcode %}
 
-Comme plusieurs champs sont transmis, l’injection consiste à **ajouter un point-virgule avant et après la commande**, afin qu’elle soit interprétée séparément par le shell.
+Since several fields are transmitted, the injection consists of ** adding a semicolon before and after the command**, so that it is interpreted separately by the shell.
 
-Exemple de charge utile pour générer un délai :
+Example payload to generate a delay:
 
 ```bash
 ;sleep 10;
 ```
 
-#### **Champ injectable**
+#### **Champ Injectable**
 
-Le champ **email** réagit à l’injection : la réponse prend effectivement **10 secondes**, preuve que la commande est exécutée.
+The **email** field reacts to the injection: the answer actually takes **10 seconds**, proof that the command is executed.
 
-Exemple de requête modifiée :
+Example of modified request:
 
 {% code overflow="wrap" %}
 ```bash

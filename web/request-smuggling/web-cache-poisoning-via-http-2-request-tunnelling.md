@@ -1,26 +1,45 @@
 ---
-icon: right-left
+description: >-
+  Web Cache Poisoning via HTTP/2 Request Tunnelling notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+icon: arrow-right-arrow-left
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Web Cache Poisoning via HTTP/2 Request Tunnelling
 
-# Web cache poisoning via HTTP/2 request tunnelling
-
-### Web cache poisoning via HTTP/2 request tunnelling
+### Web Cache Poisoning via HTTP/2 Request Tunnelling
 
 {% embed url="https://portswigger.net/web-security/request-smuggling/advanced/request-tunnelling/lab-request-smuggling-h2-web-cache-poisoning-via-request-tunnelling" %}
 
-Ce laboratoire est vulnérable au _request smuggling_ car le serveur frontal rétrograde les requêtes HTTP/2 vers HTTP/1.1 et ne nettoie pas correctement certains en-têtes entrants.\
-L’objectif est d’empoisonner le cache pour que, lorsque la victime visite la page d’accueil, son navigateur exécute `alert(1)`.\
-Un utilisateur victime accède automatiquement à la page toutes les 15 secondes.
+This lab is vulnerable to the  request smuggling  because the frontal server downgrades HTTP/2 requests to HTTP/1.1 and does not properly clean some incoming headers. \
+The goal is to poison the cache so that when the victim visits the home page, his browser runs `alert(1)`. \
+A victim user automatically accesses the page every 15 seconds.
 
-Le serveur frontal ne réutilise pas les connexions vers le back-end. Les attaques classiques de smuggling ne fonctionnent donc pas, mais le _request tunnelling_ reste exploitable.
+The front server does not reuse connections to the back-end. Classic smuggling attacks therefore do not work, but the request tunnelling remains usable.
 
-On constate qu’un mécanisme de cache est présent sur la page d’accueil.
+There is a cache mechanism on the home page.
 
 <figure><img src="../../.gitbook/assets/{6CFEE4F6-9E46-4B85-B10F-BE97221B11EC}.png" alt=""><figcaption></figcaption></figure>
 
-#### Forcer un downgrade vers HTTP/1.1
+#### Forcer Un Downgrade Vers HTTP/1.1
 
-Dans les en-têtes, on peut imposer une interprétation HTTP/1.1 grâce à une construction du type :
+In headers, an HTTP/1.1 interpretation can be imposed by building the following type:
 
 {% code title="Value" %}
 ```http
@@ -29,25 +48,25 @@ Test:
 ```
 {% endcode %}
 
-Même si cela génère une erreur indiquant que l’en-tête `Test` n’existe pas, il montre bien que la requête est réinterprétée par le frontal.
+Although this generates an error indicating that the `Test` header does not exist, it shows that the request is reinterpreted by the frontal.
 
 <figure><img src="../../.gitbook/assets/{4DAE70B7-6F15-4CB3-B120-113B32630354}.png" alt=""><figcaption></figcaption></figure>
 
-#### Injection dans une ressource statique
+#### Injection Into a Static Resource
 
-En ciblant le fichier JavaScript du labo, on observe que l’ajout d’un paramètre semblable à du script est reflété dans la réponse
+By targeting the JavaScript file of the lab, we observe that adding a script-like parameter is reflected in the answer
 
 ```http
 /resources/labheader/js?<script>alert(0)</script>
 ```
 
-La ressource est donc sensible à un empoisonnement du cache.
+The resource is therefore sensitive to the poisoning of the cache.
 
 <figure><img src="../../.gitbook/assets/{42EB247B-CE15-4462-B7C9-7F0DBF7BA44E}.png" alt=""><figcaption></figcaption></figure>
 
-#### Construction de la requête tunellisée
+#### Construction of the Tunelized Request
 
-On envoie ensuite une requête supplémentaire en encapsulant une nouvelle requête HTTP/1.1 dans le corps :
+Then send an additional request by encapsulating a new HTTP/1.1 query in the body:
 
 ```http
 / HTTP/1.1
@@ -57,9 +76,9 @@ GET /resources/labheader/js?<script>alert(0)</script>AAAAAAAAAAAAAAAAAAAAAAAAAAA
 Host: 0a5f0056044523a1803062c000bb00e3.web-security-academy.net
 ```
 
-Cette charge est réinterprétée par le serveur suite au tunnelling.\
-Le contenu injecté est réécrit dans la réponse de la ressource JavaScript, permettant ainsi d’empoisonner le cache.
+This load is reinterpreted by the server following the tunnelling. \
+The injected content is rewritten in the JavaScript resource's response, allowing you to poison the cache.
 
-Lorsque la victime revisite la page d’accueil, son navigateur charge cette version empoisonnée et exécute le `alert(1)`.
+When the victim revisits the home page, his browser loads this poisoned version and executes `alert(1)`.
 
 <figure><img src="../../.gitbook/assets/{382B6C2E-E45B-4926-997E-2C0E85ADBAA8}.png" alt=""><figcaption></figcaption></figure>

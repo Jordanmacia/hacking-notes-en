@@ -1,31 +1,50 @@
 ---
+description: >-
+  Cheating Cache via Cache Server-side Normalization notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: shield-halved
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Cheating Cache via Cache Server-side Normalization
 
-# Tromper le cache via la normalisation côté serveur de cache
-
-### Exploiting cache server normalization for web cache deception
+### Exploiting Cache Server Normalization for Web Cache Deception
 
 {% embed url="https://portswigger.net/web-security/web-cache-deception/lab-wcd-exploiting-cache-server-normalization" %}
 
-#### Objectif du lab
+#### Objective of the Lab
 
-Récupérer la **clé API** de l’utilisateur **carlos** en abusant d’un comportement de **normalisation d’URL** (différence d’interprétation entre l’application et le serveur de cache).\
-Connexion disponible : **wiener:peter**.
+Recover the ** API key** from user **carlos** by abusing a **URL normalization behavior** (difference of interpretation between application and cache server). \
+Connection available: **wiener:peter**.
 
 {% embed url="https://portswigger.net/web-security/web-cache-deception/wcd-lab-delimiter-list" %}
 
-#### Observation initiale
+#### Observation Initiale
 
-On teste des suffixes “statiques” pour déclencher une mise en cache :
+We test static suffixes to trigger a cache:
 
-* Requête de test :
+* Test request:
 
 ```bash
 GET /my-account~test.js
 ```
 
-On constate des réponses différentes selon certains caractères, et le serveur “accepte” notamment :
+There are different responses according to certain characters, and the server accepts:
 
 * `#`
 * `?`
@@ -34,37 +53,37 @@ On constate des réponses différentes selon certains caractères, et le serveur
 
 <figure><img src="../../.gitbook/assets/{7EA33773-EA97-4E65-8E3C-9B67B911E404}.png" alt=""><figcaption></figcaption></figure>
 
-#### Endpoint intéressant aussi mis en cache
+#### Interesting Endpoint Also Cached
 
-Le répertoire des ressources semble également cacheable :
+The resource directory also seems to be hidden:
 
 ```http
 GET /resources/ HTTP/2
 ```
 
-C’est utile car on va essayer de faire pointer le cache vers `/resources` tout en gardant une route interprétée côté appli comme `/my-account`.
+This is useful because we will try to point the cache to `/resources` while keeping a route interpreted on the app as `/my-account`.
 
 <figure><img src="../../.gitbook/assets/{7F170BB2-692C-4C03-AFDB-A93F867CD2FC}.png" alt=""><figcaption></figcaption></figure>
 
-#### Technique : fragment + traversal (avec normalisation)
+#### Technique: Fragment + Cross (with Normalization)
 
-On construit une URL où l’application continue de traiter **/my-account**, mais où le cache normalise/interprète la suite pour aboutir à **/resources**.
+A URL is built where the application continues to process **/my-account**, but where the cache normalizes/interprets the sequence to result in **/resources**.
 
 Tests :
 
 ```bash
-GET /my-account#/../resources 
+GET /my-account#/../resources
 # Version encodée (celle qui “passe” le mieux ici)
 GET /my-account%23%2f%2e%2e%2fresources
 ```
 
-Le point clé : **le serveur de cache apprécie la version URL-encodée**, ce qui permet de déclencher le comportement attendu.
+The key point: **The cache server appreciates the URL-encoded version**, which triggers the expected behavior.
 
 <figure><img src="../../.gitbook/assets/{32BEC397-C36D-4B08-80BA-C8669DA6BD40}.png" alt=""><figcaption></figcaption></figure>
 
-#### Exploitation : forcer la victime à mettre en cache la page
+#### Exploitation: Forcing the Victim to Cache the Page
 
-Depuis l’exploit server, on redirige la victime vers l’URL piégée :
+Since the exploit server, the victim is redirected to the trapped URL:
 
 {% code overflow="wrap" %}
 ```javascript
@@ -74,8 +93,8 @@ Depuis l’exploit server, on redirige la victime vers l’URL piégée :
 ```
 {% endcode %}
 
-#### Résultat
+#### Result
 
-Une fois la victime passée par cette URL, on récupère ensuite la ressource servie depuis le cache et on obtient la **clé API de carlos**, ce qui valide le lab.
+Once the victim has passed through this URL, the resource served from the cache is recovered and the ** carlos API key** is obtained, which validates the lab.
 
 <figure><img src="../../.gitbook/assets/{894F3806-E4A6-4A0C-8C5E-266C61681C7D}.png" alt=""><figcaption></figcaption></figure>

@@ -1,20 +1,39 @@
 ---
+description: >-
+  Filtering Data When Redirecting with Id Control by Parameter notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: user-lock
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Filtering Data When Redirecting with Id Control by Parameter
 
-# Filtrage de données lors d’une redirection avec ID contrôlé par paramètre
-
-### User ID controlled by request parameter with data leakage in redirect
+### User ID Controlled by Request Parameter with Data Leakage in Redirect
 
 {% embed url="https://portswigger.net/web-security/access-control/lab-user-id-controlled-by-request-parameter-with-data-leakage-in-redirect" %}
 
-Ce lab présente une vulnérabilité de contrôle d’accès dans laquelle des informations sensibles sont divulguées dans le corps d’une réponse de redirection.\
-L’objectif est d’obtenir la clé API de l’utilisateur _carlos_ et de la soumettre en solution.\
-Identifiants fournis : **wiener:peter**
+This lab presents an access control vulnerability in which sensitive information is disclosed in the body of a redirect response. \
+The goal is to get the API key from the  carlos  user and submit it in solution. \
+Provided credentials: **wiener:peter**
 
-#### **Analyse et exploitation**
+#### **Analysis and Exploitation**
 
-Lorsque nous tentons d’accéder au compte de _carlos_ via :
+When we try to access  carlos  account via:
 
 ```bash
 /my-account?id=carlos
@@ -22,13 +41,13 @@ Lorsque nous tentons d’accéder au compte de _carlos_ via :
 
 <figure><img src="../../.gitbook/assets/image (275).png" alt="" width="563"><figcaption></figcaption></figure>
 
-l’application nous redirige automatiquement vers la page de connexion.
+The application automatically redirects us to the login page.
 
-Pour exploiter cela, il faut **intercepter la réponse de redirection**, ce qui implique de modifier la configuration du proxy afin de capturer les réponses **même sans en-tête Content-Type**.
+To exploit this, **intercept the redirect response**, which involves modifying the proxy configuration to capture the ** responses even without Content-Type** headers.
 
 <figure><img src="../../.gitbook/assets/image (273).png" alt=""><figcaption></figcaption></figure>
 
-En interceptant la réponse de :
+By intercepting the answer from:
 
 ```bash
 /my-account?id=carlos
@@ -36,6 +55,6 @@ En interceptant la réponse de :
 
 <figure><img src="../../.gitbook/assets/image (274).png" alt=""><figcaption></figcaption></figure>
 
-Une autre approche aurait consisté à configurer une règle dans le proxy pour **remplacer le code 302 Found par un 200 OK**, ce qui permettrait d’afficher directement le contenu divulgué.
+Another approach would have been to configure a rule in the proxy to **replace code 302 Found with a 200 OK**, which would allow the disclosed content to be displayed directly.
 
 <figure><img src="../../.gitbook/assets/image (276).png" alt="" width="563"><figcaption></figcaption></figure>

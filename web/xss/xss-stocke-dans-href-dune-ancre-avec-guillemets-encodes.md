@@ -1,22 +1,41 @@
 ---
+description: >-
+  Stored XSS in an Anchor href with Encoded Quotes notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Stored XSS in an Anchor href with Encoded Quotes
 
-# XSS stocké dans href d'une ancre avec guillemets encodés
-
-### Stored XSS into anchor href attribute with double quotes HTML-encoded
+### Stored XSS Into Anchor Href Attribute with Double Quotes HTML-encoded
 
 {% embed url="https://portswigger.net/web-security/cross-site-scripting/contexts/lab-href-attribute-double-quotes-html-encoded" %}
 
-Ce laboratoire contient une vulnérabilité XSS stockée dans la fonctionnalité de commentaires. Les guillemets doubles dans l'attribut `href` sont HTML-encodés ("), ce qui affecte la manière d'injecter la charge utile.
+This lab contains an XSS vulnerability stored in the comment feature. Double quotes in the `href` attribute are HTML-encoded ("), which affects how to inject payload.
 
-Un commentaire enregistré peut contrôler l'attribut `href` du nom de l'auteur dans la section des commentaires ; l'attribut est rendu en tant qu'ancre (`<a href="...">`) et les guillemets doubles sont encodés, mais l'URI de l'ancre reste exploitable.
+A saved comment can control the `href` attribute of the author's name in the comments section; the attribute is returned as an anchor (`<a href="...">`) and the double quotes are encoded, but the anchor URI remains usable.
 
 <figure><img src="../../.gitbook/assets/{A69FED61-6A73-40EA-9542-A5251320CB15}.png" alt=""><figcaption></figcaption></figure>
 
-Soumettre un commentaire de façon à ce que, lorsque le nom de l'auteur est cliqué, un `alert()` s'exécute dans le navigateur du visiteur.
+Submit a comment so that when the author's name is clicked, a `alert()` will run in the visitor's browser.
 
-Utiliser un URI JavaScript dans le `href` du commentaire, par exemple
+Use a JavaScript URI in the comment `href`, for example
 
 ```javascript
 javascript:alert(document.cookie)

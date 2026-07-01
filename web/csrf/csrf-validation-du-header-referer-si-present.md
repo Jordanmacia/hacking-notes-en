@@ -1,22 +1,41 @@
 ---
+description: >-
+  CSRF with Referer Validation Only When Present notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: repeat
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# CSRF with Referer Validation Only When Present
 
-# CSRF — Validation du header Referer (si présent)
-
-### CSRF where Referer validation depends on header being present
+### CSRF Where Referer Validation Depends on Header Being Present
 
 {% embed url="https://portswigger.net/web-security/csrf/bypassing-referer-based-defenses/lab-referer-validation-depends-on-header-being-present" %}
 
-La fonctionnalité de changement d'email de ce laboratoire est vulnérable à une attaque CSRF. Le serveur tente de bloquer les requêtes cross-domain en vérifiant l’en-tête **Referer**, mais il existe une gestion de repli (fallback) insecure qui accepte la requête si l’en-tête Referer est absent.
+The email change functionality of this lab is vulnerable to a CSRF attack. The server tries to block cross-domain queries by checking the header **Referer**, but there is an unsafe fallback management that accepts the query if the Referer header is missing.
 
-* Compte recommandée : `wiener:peter` (utiliser ce compte pour reproduire le scénario depuis la victime).
+* Recommended Account: `wiener:peter` (use this account to reproduce the scenario from the victim).
 
-Le serveur vérifie le champ **Referer** pour savoir d’où provient la requête et rejette les requêtes dont le Referer n’est pas celui du site.
+The server checks the **Referer** field to find out where the request came from and rejects queries whose Referer is not the site's.
 
 <figure><img src="../../.gitbook/assets/image (376).png" alt="" width="543"><figcaption></figcaption></figure>
 
-* En envoyant un formulaire POST depuis le serveur d’exploit, la réponse renvoie : **"Invalid referer header"** — la vérification fonctionne lorsque le header est présent et incorrect.
+* By sending a POST form from the operating server, the answer returns: **"Invalid referer header"** — the check works when the header is present and incorrect.
 
 ```html
 <form class="login-form" name="change-email-form" action="https://0a2300750347b0c680ee030e005f0042.web-security-academy.net/my-account/change-email" method="POST">
@@ -35,15 +54,15 @@ document.forms[0].submit();
 
 <figure><img src="../../.gitbook/assets/image (378).png" alt=""><figcaption></figcaption></figure>
 
-Toutefois, si la requête arrive **sans** en-tête Referer, le serveur accepte la requête (comportement de repli dangereux).
+However, if the request arrives **without** referer header, the server accepts the request (dangerous folding behavior).
 
 <figure><img src="../../.gitbook/assets/image (379).png" alt=""><figcaption></figcaption></figure>
 
-#### Méthode d’exploitation (principe)
+#### Operating Method (principle)
 
-1. Héberger une page sur le serveur d’exploit qui soumet un formulaire POST vers `/my-account/change-email` avec l’email attaquant.
-2. Forcer la page exploit à **supprimer** l’en-tête Referer du navigateur afin que la validation échoue en tant que blocage (puisque le serveur accepte l’absence de Referer).
-3. Une manière simple pour demander au navigateur de ne pas envoyer de Referer est d’ajouter une balise `<meta name="referrer" content="no-referrer">` dans la page d’exploit avant de soumettre le formulaire.
+1. Host a page on the exploit server that submits a POST form to `/my-account/change-email` with the attacking email.
+2. Force the exploit page to **remove** browser Referer header so that validation fails as a blocking (since the server accepts the absence of Referer).
+3. A simple way to ask the browser not to send Referer is to add a `<meta name="referrer" content="no-referrer">` tag to the exploit page before submitting the form.
 
 ```html
 <head>

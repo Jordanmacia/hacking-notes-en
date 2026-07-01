@@ -1,26 +1,45 @@
 ---
-icon: right-left
+description: >-
+  HTTP Request Smuggling by Hiding the TE Header notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+icon: arrow-right-arrow-left
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# HTTP Request Smuggling by Hiding the TE Header
 
-# Smuggling en masquant l’en-tête TE
-
-### HTTP request smuggling, obfuscating the TE header
+### HTTP Request Smuggling, Obfuscating the TE Header
 
 {% embed url="https://portswigger.net/web-security/request-smuggling/lab-obfuscating-te-header" %}
 
-Ce laboratoire met en scène un serveur frontal et un serveur interne. Les deux ne traitent pas les en-têtes HTTP dupliqués de la même manière. Le serveur frontal rejette toute requête dont la méthode n’est pas **GET** ou **POST**.
+This lab features a frontal server and an internal server. Both do not treat duplicated HTTP headers in the same way. The front server rejects any request whose method is not **GET** or **POST**.
 
-L’objectif est de **faire parvenir une requête smuggled au serveur back-end** de façon à ce que **la requête suivante** interprétée par ce dernier utilise la méthode **GPOST**.
+The objective is to **give a smuggled request to the back-end server** so that **the following request** interpreted by the server uses the **GPOST** method.
 
-**Note :**\
-Même si le lab prend en charge HTTP/2, la solution repose sur des techniques qui ne fonctionnent qu’en **HTTP/1**, qu’il faut sélectionner manuellement dans Burp Repeater.
+**Note:**\
+Even if the lab supports HTTP/2, the solution is based on techniques that only work in **HTTP/1**, which must be manually selected in Burp Repeater.
 
-**Astuce :**\
-Les champs de longueur sont délicats à ajuster manuellement. L’extension _HTTP Request Smuggler_ du BApp Store simplifie ce travail.
+**Tip:**\
+The length fields are delicate to adjust manually. The extension  HTTP Request Smuggler  of the BApp Store simplifies this work.
 
-#### **Analyse du comportement : le front-end privilégie Content-Length**
+#### **Behavior Analysis: the Front-end Favours Content-Length**
 
-Exemple de requête où le front-end choisit **CL** :
+Example of a request where the front-end chooses **CL**:
 
 ```http
 POST / HTTP/1.1
@@ -38,11 +57,11 @@ X
 
 <figure><img src="../../.gitbook/assets/{8D1535A6-981B-451F-BF30-441276DB9D7F}.png" alt=""><figcaption></figcaption></figure>
 
-Ici, la terminaison du chunk (`X` au lieu de `0`) empêche l’interprétation correcte.
+Here, the termination of the chunk (`X` instead of `0`) prevents correct interpretation.
 
-#### **Tentative d’injection smuggled**
+#### **Tentative D’injection Smuggled**
 
-Une requête envoyée telle quelle n’est pas interprétée comme prévu :
+A request sent as it is not interpreted as intended:
 
 ```http
 POST / HTTP/1.1
@@ -64,14 +83,14 @@ test=test
 
 ```
 
-Le comportement du front-end empêche ici l’interprétation souhaitée.
+The behaviour of the front-end prevents the desired interpretation here.
 
-#### **Bypass : masquer le Transfer-Encoding principal**
+#### **Bypass: Hide the Main Transfer-Encoding**
 
-Pour contourner le mécanisme, on place une valeur **invalide** dans le premier en-tête `Transfer-Encoding`, afin que :
+To bypass the mechanism, place a **invalid** value in the first `Transfer-Encoding` header, so that:
 
-* le **front-end** ignore celui-ci grâce à sa valeur incorrecte,
-* mais le **back-end** retienne l’en-tête `Transfer-Encoding: chunked` valide.
+* the **front-end** ignores it due to its incorrect value,
+* but the **back-end** retains the `Transfer-Encoding: chunked` header valid.
 
 Exemple fonctionnel :
 

@@ -1,25 +1,44 @@
 ---
+description: >-
+  SameSite Lax Bypass via Method Override notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: repeat
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# SameSite Lax Bypass via Method Override
 
-# Contournement SameSite=Lax via override de méthode
-
-### SameSite Lax bypass via method override
+### SameSite Lax Bypass via Method Override
 
 {% embed url="https://portswigger.net/web-security/csrf/bypassing-samesite-restrictions/lab-samesite-lax-bypass-via-method-override" %}
 
-La fonctionnalité de changement d’adresse e-mail du laboratoire est vulnérable à une attaque CSRF. Le site utilise SameSite=Lax, mais il est possible de contourner cette protection en forçant la requête en méthode POST via un paramètre d’override (`&_method=POST`) dans l’URL.
+The lab's e-email address change feature is vulnerable to a CSRF attack. The site uses SameSite=Lax, but it is possible to bypass this protection by forcing the POST method query via a d-override parameter (`&_method=POST`) in the URL.
 
-**Objectif**\
-Héberger une charge (exploit) sur l’exploit server qui effectue une requête de changement d’e-mail au nom de la victime pour résoudre le lab.
+** Objective**\
+Hosting a charge (exploited) on the exploit server that performs a request for change of email to the victim's name to resolve the lab.
 
-**Identifiants (compte test)**\
-`wiener : peter`
+**Identifiers (test account)**\
+`wiener: peter`
 
 <figure><img src="../../.gitbook/assets/{2A75D4A2-7EC1-4A62-9294-5A892446CA45}.png" alt=""><figcaption></figcaption></figure>
 
-* Une requête GET vers l’endpoint de changement d’e-mail renvoie que la méthode n’est pas autorisée.
-* L’ajout du paramètre `&_method=POST` dans l’URL fait accepter la requête (le site accepte l’override pour traiter la requête comme un POST), ce qui permet d’exécuter l’action malgré SameSite=Lax.
+* A GET request to the email changeendpoint returns that the method is not allowed.
+* Adding the `&_method=POST` parameter in the URL causes the request to be accepted (the site accepts the override to treat the request as a POST), which allows to execute the action despite SameSite=Lax.
 
 ```
 &_method=POST
@@ -27,9 +46,9 @@ Héberger une charge (exploit) sur l’exploit server qui effectue une requête 
 
 <figure><img src="../../.gitbook/assets/{9E85C77F-0B42-4F43-BE0C-FC97D0E7FE73}.png" alt=""><figcaption></figcaption></figure>
 
-#### **Exploit serveur d’exploit**
+#### **Exploit Serveur D’exploit**
 
-Le script suivant redirige la victime vers l’URL de changement d’e-mail en incluant le paramètre d’override pour forcer un POST :
+The following script redirects the victim to the change URL of the e-mail by including the override parameter to force a POST:
 
 ```javascript
 <script>

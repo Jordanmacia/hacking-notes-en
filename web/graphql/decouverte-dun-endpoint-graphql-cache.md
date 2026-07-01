@@ -1,33 +1,52 @@
 ---
+description: >-
+  GraphQL Cached Endpoint Discovery notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: diagram-project
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# GraphQL Cached Endpoint Discovery
 
-# Découverte d’un endpoint GraphQL caché
-
-### Finding a hidden GraphQL endpoint
+### Finding a Hidden GraphQL Endpoint
 
 {% embed url="https://portswigger.net/web-security/graphql/lab-graphql-find-the-endpoint" %}
 
-**Contexte du laboratoire**
+**Lab Background**
 
-Les fonctionnalités de gestion des utilisateurs de ce laboratoire reposent sur un endpoint GraphQL **caché**.\
-Il n’est pas possible de le découvrir simplement en naviguant sur le site, et des **mécanismes de défense contre l’introspection GraphQL** sont en place.
+The user management features of this lab are based on a GraphQL **hidden** endpoint. \
+It is not possible to discover this simply by navigating the site, and **PlotQL** defence mechanisms are in place.
 
-**Objectif :**
+**Objective:**
 
-* Identifier l’endpoint GraphQL caché
-* Supprimer l’utilisateur **carlos**
+* Identify hidden GraphQL endpoint
+* Delete user **carlos**
 
 <figure><img src="../../.gitbook/assets/{7B7755F0-1391-4EA8-AFFE-5575F196C609}.png" alt=""><figcaption></figcaption></figure>
 
 **Reconnaissance initiale**
 
-En naviguant normalement sur l’application, aucun indice visible ne révèle l’utilisation de GraphQL.\
-Il est donc nécessaire de tester manuellement les chemins GraphQL les plus courants.
+By navigating the application normally, no visible clues reveal the use of GraphQL. \
+It is therefore necessary to manually test the most common GraphQL paths.
 
 **Tests des routes GraphQL classiques**
 
-Les routes suivantes sont testées
+The following routes are tested
 
 ```bash
 /graphql
@@ -57,31 +76,31 @@ Les routes suivantes sont testées
 /api/v3/graphiql
 ```
 
-La route **`/api`** répond avec le message suivant :
+The route **`/api`** responds with the following message:
 
 ```bash
 "Query not present"
 ```
 
-Cela indique clairement la présence d’un endpoint GraphQL actif.
+This clearly indicates the presence of an active GraphQL endpoint.
 
 <figure><img src="../../.gitbook/assets/{CDFC045F-E196-429C-97E0-31B3EF5A9190}.png" alt=""><figcaption></figcaption></figure>
 
-**Vérification du filtrage de l’introspection**
+**Verification of introspection filtering**
 
-Une requête d’introspection simple est envoyée via l’URL :
+A simple introspection request is sent via URL:
 
 ```bash
 api?query={__schema{types{name}}}
 ```
 
-Réponse du serveur :
+Server response:
 
 `GraphQL introspection is not allowed, but the query contained __schema or __type`
 
 <figure><img src="../../.gitbook/assets/{B2D6713E-D711-426A-89D7-833C9A581C30}.png" alt=""><figcaption></figcaption></figure>
 
-Le même blocage se produit lors de l’envoi d’une requête d’introspection complète via Burp ou GraphiQL.
+The same blocking occurs when sending a complete introspection request via Burp or GraphiQL.
 
 {% code overflow="wrap" %}
 ```bash
@@ -173,32 +192,32 @@ fragment TypeRef on __Type {
 
 <figure><img src="../../.gitbook/assets/{49FFC8B7-B8D7-4FCA-AF44-0E83D2555692}.png" alt=""><figcaption></figcaption></figure>
 
-**Contournement du blocage de l’introspection**
+**Contouring the blocking of introspection**
 
-Pour contourner le filtrage basé sur les mots-clés `__schema` et `__type`, un **saut de ligne** est ajouté avant l’accolade ouvrante :
+To bypass the keywords-based filtering `__schema` and `__type`, a **line drop** is added before the opening brace:
 
 ```graphql
 __schema
      {
 ```
 
-Cette légère modification permet à la requête d’être acceptée et traitée par le serveur.
+This slight modification allows the request to be accepted and processed by the server.
 
 <figure><img src="../../.gitbook/assets/{3C57BF1F-0427-4631-842C-A5A979D02905}.png" alt=""><figcaption></figcaption></figure>
 
-**Analyse du schéma GraphQL**
+**Analysis of the GraphQL diagram**
 
-Une fois l’introspection acceptée, les requêtes découvertes sont envoyées vers le **sitemap** afin d’être analysées plus facilement.
+Once introspection is accepted, discovered requests are sent to **sitemap** to be analyzed more easily.
 
 <figure><img src="../../.gitbook/assets/{78F1AC95-71FB-4567-A71A-A6C009C9C7DF}.png" alt=""><figcaption></figcaption></figure>
 
-Deux requêtes importantes sont identifiées.
+Two important requests are identified.
 
 <figure><img src="../../.gitbook/assets/{E565331A-0232-46D7-9169-A079C11F3C8F}.png" alt=""><figcaption></figcaption></figure>
 
-**Récupération d’un utilisateur par ID**
+**Recovery of a user by ID**
 
-Requête permettant d’obtenir le nom d’utilisateur à partir de son identifiant :
+Request to obtain the user name from its identifier:
 
 ```graphql
 query($id: Int!) {
@@ -217,13 +236,13 @@ En fournissant l’ID suivant :
 }
 ```
 
-On identifie que l’utilisateur avec l’ID **3** correspond à **carlos**.
+It is identified that the user with the ID **3** corresponds to **carlos**.
 
 <figure><img src="../../.gitbook/assets/{ECA5D49B-79B2-4930-A0DE-2D3A89D84B8B}.png" alt=""><figcaption></figcaption></figure>
 
-**Suppression de l’utilisateur carlos**
+**Deletion of the carlos user**
 
-Une mutation permet de supprimer un utilisateur de l’organisation :
+A transfer removes a user from the organization:
 
 ```graphql
 mutation($input: DeleteOrganizationUserInput) {
@@ -236,7 +255,7 @@ mutation($input: DeleteOrganizationUserInput) {
 }
 ```
 
-Payload utilisé :
+Payload used:
 
 ```graphql
 {
@@ -246,6 +265,6 @@ Payload utilisé :
 }
 ```
 
-L’utilisateur **carlos** est alors supprimé avec succès.
+The user **carlos** is then successfully deleted.
 
 <figure><img src="../../.gitbook/assets/{166EBBF3-2428-4BF1-B444-A723BC4D058E}.png" alt=""><figcaption></figcaption></figure>

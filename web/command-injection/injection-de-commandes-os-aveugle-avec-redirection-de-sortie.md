@@ -1,35 +1,54 @@
 ---
+description: >-
+  Injection of Blind Bone Controls with Output Redirection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: terminal
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Injection of Blind Bone Controls with Output Redirection
 
-# Injection de commandes OS aveugle avec redirection de sortie
-
-### Blind OS command injection with output redirection
+### Blind OS Command Injection with Output Redirection
 
 {% embed url="https://portswigger.net/web-security/os-command-injection/lab-blind-output-redirection" %}
 
-#### Description du lab
+#### Description Du Lab
 
-* L’application présente une vulnérabilité d’injection de commandes système **aveugle** dans la fonctionnalité de feedback.
-* Les données saisies par l’utilisateur sont injectées dans une commande shell côté serveur.
-* La sortie de cette commande **n’est pas renvoyée** directement dans la réponse HTTP.
-* Il existe cependant un dossier accessible en écriture :\
-  `/var/www/images/`
-* L’application sert les images du catalogue produits depuis ce répertoire.
-* On peut donc **rediriger la sortie** de la commande vers un fichier dans ce dossier, puis lire ce fichier via l’URL de chargement d’images.
+* The application presents a vulnerability to injection of system commands **blind** in feedback functionality.
+* User input data is injected into a server-side shell command.
+* The output of this command ** is not returned** directly in the HTTP response.
+* There is, however, an accessible record in writing:\
+`/var/www/images/`
+* The application serves the catalogue images produced from this directory.
+* So we can **direct the output** of the command to a file in this folder and then read this file via the image loading URL.
 
-**Objectif du lab :** exécuter la commande `whoami` et récupérer sa sortie.
+**Lab objective:** Run the `whoami` command and recover its output.
 
 ```bash
 ;sleep 10;
 ```
 
-#### Détection de l’injection (délai temporel)
+#### Injection Detection (time Delay)
 
-On utilise le formulaire de feedback (submit feedback).\
-Le champ **email** est vulnérable : lorsqu’on injecte un délai, la réponse met environ 10 secondes.
+The feedback form is used. \
+The **email** field is vulnerable: when you inject a delay, the response takes about 10 seconds.
 
-Payload injecté dans le champ `email` :
+Payload injected into the `email` field:
 
 {% code overflow="wrap" %}
 ```bash
@@ -37,19 +56,19 @@ csrf=3dBtfZovWVNJXDv2aXCkmfAOSH9tQt7h&name=hello&email=hello%40gmail.com;sleep 1
 ```
 {% endcode %}
 
-Le délai de 10 secondes confirme l’injection de commande.
+The 10-second delay confirms the control injection.
 
-#### Exploitation avec redirection de sortie
+#### Operation with Output Redirection
 
-But : rediriger la sortie de `whoami` vers un fichier dans `/var/www/images/`.
+Purpose: redirect the output of `whoami` to a file in `/var/www/images/`.
 
-Payload injecté dans le champ `email` :
+Payload injected into the `email` field:
 
 ```
 ;whoami > /var/www/images/test.txt;
 ```
 
-Exemple de corps de requête :
+Example of a request body:
 
 {% code overflow="wrap" %}
 ```bash
@@ -57,14 +76,14 @@ csrf=3dBtfZovWVNJXDv2aXCkmfAOSH9tQt7h&name=hello&email=hello%40gmail.com;whoami 
 ```
 {% endcode %}
 
-Cette commande crée (ou écrase) le fichier `test.txt` dans le répertoire accessible depuis le web.
+This command creates (or overwrites) the `test.txt` file in the directory accessible from the web.
 
 ```bash
 /image?filename=test.txt
 ```
 
-#### Récupération du résultat
+#### Recovery of Result
 
-Pour lire la sortie de `whoami` enregistrée dans le fichier, on appelle l’URL qui sert les fichiers du dossier d’images :
+To read the output of `whoami` saved in the file, we call the URL that serves the files in the image folder:
 
 <figure><img src="../../.gitbook/assets/image (312).png" alt=""><figcaption></figcaption></figure>

@@ -1,16 +1,35 @@
 ---
+description: >-
+  XXE via Malicious Image Upload notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: file-code
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# XXE via Malicious Image Upload
 
-# XXE via téléversement d'image malveillante
-
-### Exploiting XXE via image file upload
+### Exploiting XXE via Image File Upload
 
 {% embed url="https://portswigger.net/web-security/xxe/lab-xxe-via-file-upload" %}
 
-Exploiter une vulnérabilité XXE en envoyant une image (SVG) malveillante qui, lors du traitement par la bibliothèque Apache Batik, révèle le contenu d’un fichier local. L’exercice demande d’uploader un avatar SVG affichant le contenu de `/etc/hostname` puis de soumettre ce nom d’hôte comme solution.
+Exploiting a XXE vulnerability by sending a malicious image (SVG) which, during processing by the Apache Batik library, reveals the content of a local file. The exercise requires to upload an SVG avatar displaying `/etc/hostname` content and then submit the host name as a solution.
 
-Le site propose un formulaire d’ajout d’avatar pour les commentaires. En interceptant la requête d’upload, on constate que le fichier envoyé est ensuite analysé côté serveur par Apache Batik (traitement XML).
+The site offers a form to add d的avatar for comments. By intercepting the d
 
 <figure><img src="../../.gitbook/assets/{5916D6B8-BF3F-4B83-81A1-7939B73F35DF}.png" alt=""><figcaption></figcaption></figure>
 
@@ -18,7 +37,7 @@ Le site propose un formulaire d’ajout d’avatar pour les commentaires. En int
 
 {% embed url="https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/XXE%20Injection" %}
 
-Créer un fichier SVG contenant une déclaration `<!DOCTYPE>` qui définit une entité externe pointant vers `file:///etc/hostname`, puis insérer cette entité dans le texte SVG de façon à ce que, une fois rendu/traité, le contenu du fichier soit injecté dans l’image affichée.
+Create a SVG file containing a `<!DOCTYPE>` statement that defines an external entity pointing to `file:///etc/hostname` and then insert that entity into the SVG text so that, once rendered/processed, the contents of the file are injected into the displayed image.
 
 ```svg
 <?xml version="1.0" standalone="yes"?>
@@ -30,6 +49,6 @@ Créer un fichier SVG contenant une déclaration `<!DOCTYPE>` qui définit une e
 
 <figure><img src="../../.gitbook/assets/{5AC5DB1F-C391-431C-9982-BD190FA54C67}.png" alt=""><figcaption></figcaption></figure>
 
-Après upload, l’affichage de l’avatar dans la section des commentaires montre que le serveur a interprété le SVG et rendu la valeur de l’entité — le contenu de `/etc/hostname` apparaît dans l’image, ce qui permet de récupérer le nom d’hôte et de soumettre la solution.
+After upload, the display of the avatar in the comments section shows that the server interpreted the SVG and returned the entity value — the content of `/etc/hostname` appears in the image, allowing to retrieve the host name and submit the solution.
 
 <figure><img src="../../.gitbook/assets/{AC47938B-9598-40B7-851B-A27A65E30360}.png" alt=""><figcaption></figcaption></figure>

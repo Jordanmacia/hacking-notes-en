@@ -1,30 +1,49 @@
 ---
+description: >-
+  Cheating Cache via Original Server-side Normalization notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: shield-halved
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Cheating Cache via Original Server-side Normalization
 
-# Tromper le cache via la normalisation côté serveur d’origine
-
-### Exploiting origin server normalization for web cache deception
+### Exploiting Origin Server Normalization for Web Cache Deception
 
 {% embed url="https://portswigger.net/web-security/web-cache-deception/lab-wcd-exploiting-origin-server-normalization" %}
 
-#### Objectif du lab
+#### Objective of the Lab
 
-Récupérer la **clé API** de l’utilisateur **carlos** en abusant d’un comportement de **cache** déclenché par une normalisation d’URL effectuée par le **serveur d’origine**.
+Recover the ** API key** from user **carlos** by abusing a **cache** behavior triggered by a normalization of URL by the **original server**.
 
-#### Accès
+#### Access
 
-* Connexion possible avec : **wiener:peter**
-* Une liste de délimiteurs est fournie par le lab (delimiter list), mais ici l’attaque repose surtout sur `../` et l’encodage.
+* Connection possible with: **wiener:peter**
+* A list of delimiters is provided by the lab (delimiter list), but here the attack is mainly based on `../` and encoding.
 
 ### 1) Observation
 
-* Dans le répertoire **`/resources`**, on constate qu’il y a une **mise en cache active**.
-* L’idée est donc de faire passer une page sensible (**`/my-account`**) pour une ressource “cachable”, en utilisant une **traversée de chemin** qui sera **normalisée** par le serveur d’origine.
+* In the **`/resources`** directory, there is an active **caching**.
+* The idea is, therefore, to pass a sensitive page (**`/my-account`**) for a "cachable" resource, using a **traverse path** that will be **normalized** by the original server.
 
 <figure><img src="../../.gitbook/assets/image (81).png" alt=""><figcaption></figcaption></figure>
 
-Exemple testé :
+Example tested:
 
 ```bash
 /resources/../my-account
@@ -34,11 +53,11 @@ Exemple testé :
 
 ### 2) Exploitation
 
-#### Idée
+#### Idea
 
-1. Forcer la victime à charger une URL qui commence par **`/resources/`** (pour déclencher le cache).
-2. Revenir vers **`/my-account`** via `../` (ou sa variante encodée).
-3. Stocker la réponse dans le cache sous une clé “cachable”, puis récupérer ensuite la page cachée.
+1. Force the victim to load a URL that starts with **`/resources/`** (to trigger the cache).
+2. Return to **`/my-account`** via `../` (or its encoded variant).
+3. Store the answer in the cache under a key, then retrieve the hidden page.
 
 {% code overflow="wrap" %}
 ```javascript
@@ -48,15 +67,15 @@ document.location = "https://0ad700ba030812cd804d126b00d800a7.web-security-acade
 ```
 {% endcode %}
 
-D’après tes tests : **ça ne marche pas** dans cet état
+Based on your tests: **it doesn't work** in this state
 
 <figure><img src="../../.gitbook/assets/{F01E230B-E798-4C4B-9FBB-B040ADAF802D}.png" alt=""><figcaption></figcaption></figure>
 
-### 3) Contournement : encoder le retour arrière
+### 3) Contouring: Encode the Backend
 
-Tu indiques qu’il faut **URL-encoder** le séparateur pour que la normalisation côté origine fonctionne correctement.
+You indicate that you need **URL-encode** the separator to make the original normalization work properly.
 
-URL utilisée :
+URL used:
 
 ```bash
 /resources/..%2fmy-account?jordan
@@ -70,6 +89,6 @@ document.location = "https://0ad700ba030812cd804d126b00d800a7.web-security-acade
 </script>
 ```
 
-Résultat : le serveur **interprète** l’URL comme prévu (normalisation), ce qui permet de poursuivre l’attaque de cache
+Result: server **interprets** URL as expected (normalization), allowing to continue cache attack
 
 <figure><img src="../../.gitbook/assets/{27976277-F399-4799-B5A7-CD12ADDA2FB9}.png" alt=""><figcaption></figcaption></figure>

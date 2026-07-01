@@ -1,40 +1,59 @@
 ---
+description: >-
+  Inconsistent Security Controls notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: lightbulb
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Inconsistent Security Controls
 
-# Contrôles de sécurité incohérents
-
-### Inconsistent security controls
+### Inconsistent Security Controls
 
 {% embed url="https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-inconsistent-security-controls" %}
 
-**Objectif du laboratoire**
+**Lab objective**
 
-Ce laboratoire présente une faille de logique liée à des contrôles de sécurité incohérents.\
-Des utilisateurs arbitraires peuvent accéder à des fonctionnalités administratives normalement réservées aux employés de l’entreprise.\
-L’objectif est d’accéder au panneau d’administration et de supprimer l’utilisateur **carlos**.
+This lab has a logical flaw associated with inconsistent safety checks. \
+Arbitrary users can access administrative features normally reserved for company employees. \
+The goal is to access the administration panel and delete the user **carlos**.
 
 **Observation initiale**
 
-Lorsque l’on tente d’accéder directement à l’interface d’administration, le message suivant s’affiche :
+When attempting to access the administration interface directly, the following message will appear:
 
 > _Admin interface only available if logged in as a DontWannaCry user_
 
-L’accès à `/admin` est donc restreint aux utilisateurs appartenant au domaine **DontWannaCry**.
+Access to `/admin` is therefore restricted to users belonging to the **DontWannaCry** domain.
 
 <figure><img src="../../.gitbook/assets/image (221).png" alt=""><figcaption></figcaption></figure>
 
 **Tentative d’inscription**
 
-On procède à l’inscription d’un nouvel utilisateur en utilisant :
+A new user is registered using:
 
-* **Nom d’utilisateur** : `DontWannaCry` (déjà existant)
-* **Adresse email** : une adresse contrôlée par l’attaquant\
-  `attacker@exploit-0a2500bc04ce231c81841ade012e0049.exploit-server.net`
+* **User name**: `DontWannaCry` (already existing)
+* **Email address**: an address controlled by the attacker\
+`attacker@exploit-0a2500bc04ce231c81841ade012e0049.exploit-server.net`
 
 <figure><img src="../../.gitbook/assets/image (224).png" alt=""><figcaption></figcaption></figure>
 
-Après la soumission du formulaire, l’application indique :
+After submitting the form, the application indicates:
 
 > _Please check your emails for your account registration link_
 
@@ -42,36 +61,36 @@ Après la soumission du formulaire, l’application indique :
 
 **Validation du compte**
 
-Un email de confirmation est reçu avec un lien contenant un token.
+A confirmation email is received with a link containing a token.
 
 {% embed url="https://0ac400f2044923b281a81b2300060028.web-security-academy.net/register?temp-registration-token=cnyBSoUY8zSqGW5HAwJ1SDZ7s7JvLRYP" %}
 
 <figure><img src="../../.gitbook/assets/image (226).png" alt=""><figcaption></figcaption></figure>
 
-Les identifiants utilisés sont alors :
+The identifiers used are:
 
-* **Utilisateur** : `DontWannaCry`
-* **Mot de passe** : `jordan`
+* **User**: `DontWannaCry`
+* **Password**: `jordan`
 
-La connexion fonctionne correctement.
+The connection works properly.
 
 <figure><img src="../../.gitbook/assets/image (227).png" alt=""><figcaption></figcaption></figure>
 
 **Modification de l’adresse email**
 
-Une fois connecté, on modifie l’adresse email du compte sans aucune validation supplémentaire, en utilisant :
+Once logged in, you change the account email address without any additional validation, using:
 
 ```bash
 jordan@dontwannacry.com
 ```
 
-Aucun contrôle n’est effectué sur la légitimité de ce changement.
+There is no control over the legitimacy of this change.
 
 <figure><img src="../../.gitbook/assets/image (228).png" alt=""><figcaption></figcaption></figure>
 
-**Accès à l’interface d’administration**
+**Access to the administration interface**
 
-Après la modification de l’email, l’utilisateur est désormais considéré comme appartenant au domaine **DontWannaCry**.\
-L’accès à l’interface `/admin` est alors autorisé.
+After changing the email, the user is now considered to belong to the domain **DontWannaCry**. \
+Access to the `/admin` interface is then allowed.
 
 <figure><img src="../../.gitbook/assets/image (229).png" alt=""><figcaption></figcaption></figure>

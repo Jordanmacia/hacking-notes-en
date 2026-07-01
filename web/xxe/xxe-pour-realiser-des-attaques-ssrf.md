@@ -1,18 +1,37 @@
 ---
+description: >-
+  XXE to Achieve SSRF Attacks notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: file-code
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# XXE to Achieve SSRF Attacks
 
-# XXE pour réaliser des attaques SSRF
-
-### Exploiting XXE to perform SSRF attacks
+### Exploiting XXE to Perform SSRF Attacks
 
 {% embed url="https://portswigger.net/web-security/xxe/lab-exploiting-xxe-to-perform-ssrf" %}
 
-Exploiter une vulnérabilité XXE dans la fonctionnalité **« Check stock »** qui accepte de l'XML, afin de provoquer une requête SSRF vers le point de métadonnées EC2 ([http://169.254.169.254/](http://169.254.169.254/)) et récupérer la clé secrète IAM du serveur.
+Exploit a XXE vulnerability in the **"Check Stock"** feature that accepts XML, to cause a SSRF query to the EC2 metadata point ([HTTP://169.254.169.254/](HTTP://169.254.169.254/)] and recover the secret IAM key from the server.
 
-Le serveur du labo simule un endpoint de métadonnées EC2 accessible à l'adresse par défaut `http://169.254.169.254/`. En injectant une entité externe dans le XML envoyé au parser vulnérable, on peut forcer le serveur à lire l'URL interne et renvoyer son contenu dans la réponse.
+The lab server simulates an EC2 metadata endpoint accessible to the default `HTTP://169.254.169.254/` address. By injecting an external entity into the XML sent to the vulnerable parser, the server can be forced to read the internal URL and return its content in the response.
 
-#### XML de départ
+#### Start XML
 
 {% code overflow="wrap" %}
 ```xml
@@ -28,9 +47,9 @@ Le serveur du labo simule un endpoint de métadonnées EC2 accessible à l'adres
 ```
 {% endcode %}
 
-#### Payload XXE utilisé pour effectuer la SSRF
+#### Payload XXE Used to Perform SSRF
 
-Déclaration d'une entité externe pointant vers l'endpoint de métadonnées IAM, puis inclusion de cette entité dans le champ reflété (`productId`) :
+Reporting from an external entity pointing to the IAM metadata endpoint and then including that entity in the reflected field (`productId`):
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>

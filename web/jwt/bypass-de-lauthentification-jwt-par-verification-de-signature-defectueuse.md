@@ -1,44 +1,63 @@
 ---
+description: >-
+  JWT Authentication Bypass via Flawed Signature Verification notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: id-card
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# JWT Authentication Bypass via Flawed Signature Verification
 
-# Bypass de l’authentification JWT par vérification de signature défectueuse
-
-### JWT authentication bypass via flawed signature verification
+### JWT Authentication Bypass via Flawed Signature Verification
 
 {% embed url="https://portswigger.net/web-security/jwt/lab-jwt-authentication-bypass-via-flawed-signature-verification" %}
 
-**Contexte du laboratoire**
+**Lab Background**
 
-Ce laboratoire utilise des **JSON Web Tokens (JWT)** pour gérer les sessions utilisateur.\
-La configuration du serveur est incorrecte : il **accepte des JWT non signés**, ce qui permet de falsifier un jeton valide sans posséder la clé privée.
+This lab uses **JSON Web Tokens (JWT)** to manage user sessions. \
+The server configuration is incorrect: it ** accepts unsigned JWT**, allowing falsifying a valid token without owning the private key.
 
-**Objectif :**
+**Objective:**
 
-* Modifier le JWT de session pour accéder au panneau d’administration `/admin`
-* Supprimer l’utilisateur **carlos**
+* Edit session JWT to access `/admin` administration panel
+* Delete user **carlos**
 
-**Identifiants fournis :**
+**Provided credentials:**
 
-* Utilisateur : `wiener`
-* Mot de passe : `peter`
+* User: `wiener`
+* Password: `peter`
 
-**Analyse du JWT initial**
+** Initial JWT analysis**
 
-Après connexion, un cookie de session JWT est fourni :
+After login, a JWT session cookie is provided:
 
 ```bash
 eyJraWQiOiJhZTJhMTg3MS05MDJkLTQ2YTctYWFiOC1mOTU1OGJiMGU2NGUiLCJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJwb3J0c3dpZ2dlciIsImV4cCI6MTc2NzUzMTU3Niwic3ViIjoid2llbmVyIn0.CDQZmT-cC5Oa1A4yVjgEu1HVYC_J7aZ_Utfjkbdy8D0frSJVeZygaS82Frj4ZI6q8a0XGgvDE1NEJ1TQdnrJ2WSFRWoew7Nen9FJe1X_Rz2nHVKCA5kk30Kx2xB9BQ6ij-wbQLLcZkPV4CqklQ51CwPwrxCfPzpGXxCGOhjOvfYTeZzmKrskOzTG1Ikk3rv4JGWY1GKATeRXuZgbIUxG4QsHS7bDOzcUCuhUiUj4uu4gWE2FvZFLpnbNC1VvtUyq37Qqrqo78IomtnA3pe6e285IzkIr8IK-iiLVvkV4q2pTDI4-FIaMsaqMvyLvBWqsHMR-OXL4MJZMQho0E1Cdtw
 ```
 
-* **Header** : algorithme `RS256`
-* **Payload** : utilisateur `wiener`
-* **Signature** : présente et valide à l’origine
+* **Header**: `RS256` algorithm
+* **Payload**: `wiener` user
+* **Signature**: original and valid
 
 **Modification du payload**
 
-L’objectif est de se faire passer pour un administrateur.\
-On modifie donc le champ `sub` dans le payload :
+The goal is to pretend to be an administrator. \
+The `sub` field is modified in the payload:
 
 ```json
 {
@@ -50,10 +69,10 @@ On modifie donc le champ `sub` dans le payload :
 
 <figure><img src="../../.gitbook/assets/image (162).png" alt=""><figcaption></figcaption></figure>
 
-**Exploitation de la mauvaise vérification**
+**Exploitation of incorrect verification**
 
-Le serveur accepte les JWT avec l’algorithme `none`.\
-On modifie alors le **header** :
+The server accepts JWT with `none` algorithm. \
+The **header** is then modified:
 
 ```json
 {
@@ -64,10 +83,10 @@ On modifie alors le **header** :
 
 <figure><img src="../../.gitbook/assets/image (164).png" alt=""><figcaption></figcaption></figure>
 
-Ensuite :
+Next:
 
-* On **supprime complètement la signature**
-* Le JWT final se termine par un point (`.`)
+* The signature is completely deleted**
+* Final JWT ends with one point (`.`)
 
 {% code overflow="wrap" %}
 ```bash
@@ -75,10 +94,10 @@ eyJraWQiOiJhZTJhMTg3MS05MDJkLTQ2YTctYWFiOC1mOTU1OGJiMGU2NGUiLCJhbGciOiJub25lIn0%
 ```
 {% endcode %}
 
-**Résultat**
+**Result**
 
-* Le serveur **accepte le JWT non signé**
-* L’accès au panneau `/admin` est autorisé
-* L’utilisateur **carlos** peut être supprimé
+* Server ** accepts unsigned JWT**
+* Access to `/admin` panel is allowed
+* User **carlos** may be deleted
 
 <figure><img src="../../.gitbook/assets/image (165).png" alt=""><figcaption></figcaption></figure>

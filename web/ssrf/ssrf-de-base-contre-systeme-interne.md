@@ -1,19 +1,38 @@
 ---
+description: >-
+  Basic SSRF Against an Internal System notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: server
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Basic SSRF Against an Internal System
 
-# SSRF de base contre système interne
-
-## Basic SSRF against another back-end system
+## Basic SSRF Against Another Back-end System
 
 {% embed url="https://portswigger.net/web-security/ssrf/lab-basic-ssrf-against-backend-system" %}
 
-Ce laboratoire propose une fonctionnalité de vérification de stock qui interroge un service interne.\
-L’objectif est d’utiliser ce mécanisme pour analyser la plage interne **192.168.0.X** à la recherche d’une interface d’administration sur le port **8080**, puis de supprimer l’utilisateur _carlos_.
+This lab offers a stock verification feature that questions an internal service. \
+The goal is to use this mechanism to analyze the internal range **192.168.0.X** looking for an administration interface on the port **8080**, then delete the user  carlos.
 
-#### **Analyse et exploitation**
+#### **Analysis and Exploitation**
 
-* On envoie le paramètre **stockApi** à **Intruder** afin d’automatiser le test d’adresses internes :
+* The **stockApi** parameter is sent to **Intruder** to automate the internal address test:
 
 ```javascript
 stockApi=http://192.168.0.§1§:8080/admin
@@ -21,23 +40,23 @@ stockApi=http://192.168.0.§1§:8080/admin
 
 <figure><img src="../../.gitbook/assets/image (340).png" alt=""><figcaption></figcaption></figure>
 
-On effectue une attaque par force brute sur les **254 adresses possibles** de la plage interne, toutes avec la route _/admin_.
+A rough force attack is carried out on the **254 possible addresses** of the internal range, all with the road  /admin.
 
-On télécharge un dictionnaire de valeurs pour alimenter l’attaque :
+A value dictionary is downloaded to power the attack:
 
 ```bash
 wget https://gist.githubusercontent.com/danielthall/09b8f173b5c0b84065d8e211def83c0b/raw/20d713765b3fa620c09aebd36e41ce69debef865/0-1000.txt
 ```
 
-* Après lancement de l’attaque, l’adresse **192.168.0.14** renvoie un **code HTTP 200**, indiquant que l’interface admin est accessible.
+* After launching the attack, the **192.168.0.14** address returns a ** HTTP code 200**, indicating that the admin interface is accessible.
 
 <figure><img src="../../.gitbook/assets/image (341).png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/image (342).png" alt="" width="563"><figcaption></figcaption></figure>
 
-#### **Suppression de l’utilisateur**
+#### **Deletion of the User**
 
-* Accès au panneau d’administration :
+* Access to the administration panel:
 
 ```javascript
 stockApi=http://192.168.0.14:8080/admin

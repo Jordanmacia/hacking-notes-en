@@ -1,33 +1,52 @@
 ---
+description: >-
+  DOM-Based Cookie Manipulation notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code-branch
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# DOM-Based Cookie Manipulation
 
-# Manipulation des cookies via DOM
-
-### DOM-based cookie manipulation
+### DOM-based Cookie Manipulation
 
 {% embed url="https://portswigger.net/web-security/dom-based/cookie-manipulation/lab-dom-cookie-manipulation" %}
 
-Ce laboratoire montre une manipulation côté client (DOM) des cookies permettant d’injecter une valeur dans la cookie `lastViewedProduct`. En modifiant cette valeur on peut provoquer une exécution de contenu (XSS) sur une autre page et appeler la fonction `print()`. L’exploitation se fait en dirigeant la victime via l’exploit server vers les pages nécessaires.
+This lab shows a client-side manipulation (DOM) of cookies allowing to inject a value into the `lastViewedProduct` cookie. Changing this value can cause a content execution (XSS) on another page and call the `print()` function. Exploitation is done by directing the victim via the exploit server to the necessary pages.
 
-* Il existe une cookie de session nommée `lastViewedProduct` qui contient le lien du dernier produit consulté.
+* There is a session cookie named `lastViewedProduct` which contains the link of the last product viewed.
 
 <figure><img src="../../.gitbook/assets/{472575CE-A517-4CD9-8FBF-39B54F2C26C8}.png" alt=""><figcaption></figcaption></figure>
 
-* Sur la page il y a une section « Last viewed product » affichant un lien `<a href=".../product?productId=1">Last viewed product</a>`.
+* On the page there is a "Last viewed product" section with a `<a href=".../product?productId=1">Last viewed product</a>` link.
 
 <figure><img src="../../.gitbook/assets/{AB74DE1F-9DE5-4422-8703-CF2DE098F4C0}.png" alt=""><figcaption></figcaption></figure>
 
-* En altérant la valeur stockée comme « dernière page vue », le lien affiché peut être interprété comme HTML/JS.
-  * En remplaçant la valeur de la cookie par une URL externe (`https://jord4n.pro`) le lien redirige vers ce site.
+* By altering the value stored as "last page view", the displayed link can be interpreted as HTML/JS.
+* By replacing the cookie value with an external URL (`https://jord4n.pro`) the link redirects to this site.
 
 <figure><img src="../../.gitbook/assets/{4B4BBFEA-AF87-4629-B241-2623CF31F710}.png" alt=""><figcaption></figcaption></figure>
 
-L’insertion de `javascript:print()` dans la valeur est interprétée par le navigateur dans ce contexte.
+The insertion of `JavaScript:print()` in the value is interpreted by the browser in this context.
 
 <figure><img src="../../.gitbook/assets/{BEE27B3D-6CE4-443D-A42D-9C8045F1087B}.png" alt=""><figcaption></figcaption></figure>
 
-* En injectant une charge utile contenant du HTML, par exemple `productId=1&'><h1>TEST</h1>`, le contenu est rendu.
+* By injecting a payload containing HTML, for example `productId=1&'><h1>TEST</h1>`, the content is rendered.
 
 {% code overflow="wrap" %}
 ```html
@@ -37,7 +56,7 @@ L’insertion de `javascript:print()` dans la valeur est interprétée par le na
 
 <figure><img src="../../.gitbook/assets/{300C232B-B69B-413A-9A59-184840499D71}.png" alt=""><figcaption></figcaption></figure>
 
-Une charge utile scriptive comme `productId=1&'><script>print()</script>` est également interprétée et déclenche `print()`.
+A scripting payload like `productId=1&'><script>print()</script>` is also interpreted and triggered `print()`.
 
 ```
 productId=1&'><script>print()</script>
@@ -45,9 +64,9 @@ productId=1&'><script>print()</script>
 
 <figure><img src="../../.gitbook/assets/{9AFEBFB1-F361-4A70-80D1-1A4716ABB890}.png" alt=""><figcaption></figcaption></figure>
 
-1. Faire stocker à la victime dans sa cookie `lastViewedProduct` une valeur contenant l’injection (la page produit est utilisée pour enregistrer cette valeur).
-2. Ensuite diriger la victime vers la page d’accueil (ou la page qui affiche « Last viewed product ») pour que la valeur mal formée soit rendue et exécute le script (`print()`).
-3. Utiliser l’exploit server pour orchestrer la redirection vers la page produit (qui écrit la cookie) puis vers la page où la cookie est affichée.
+1. Store the victim in its `lastViewedProduct` cookie a value containing the injection (the product page is used to save this value).
+2. Then direct the victim to the home page (or the page that displays "Last viewed product") so that the poorly formed value is returned and executes the script (`print()`).
+3. Use the exploit server to orchestrate redirection to the product page (which writes the cookie) and then to the page where the cookie is displayed.
 
 {% code overflow="wrap" %}
 ```javascript

@@ -1,32 +1,51 @@
 ---
+description: >-
+  DOM XSS in an href Attribute with jQuery and location.search notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# DOM XSS in an href Attribute with jQuery and location.search
 
-# XSS DOM dans l’attribut href avec jQuery et location.search
-
-### DOM XSS in jQuery anchor href attribute sink using location.search source
+### DOM XSS in JQuery Anchor Href Attribute Sink Using location.search Source
 
 {% embed url="https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-jquery-href-attribute-sink" %}
 
-Vulnérabilité DOM XSS sur la page d’envoi de feedback. Le site utilise la fonction `$` de jQuery pour sélectionner un élément `<a>` (le lien « back ») et remplace son attribut `href` par une valeur extraite de `location.search`. Cette valeur est contrôlable via l’URL.
+Vulnerability DOM XSS on the feedback page. The site uses the `$` function of jQuery to select a `<a>` element (the back link) and replaces its `href` attribute with a value extracted from `location.search`. This value can be controlled via URL.
 
-**But du labo :**\
-Faire en sorte que le lien « back » déclenche `alert(document.cookie)` lorsqu’on clique dessus (exécuter une alerte contenant les cookies de la page).
+**Study of the lab:**\
+Make the "back" link trigger `alert(document.cookie)` when you click on it (run an alert containing the cookies on the page).
 
 <figure><img src="../../.gitbook/assets/{DEA680DF-93BC-4DBC-8C56-DE289A554F15}.png" alt=""><figcaption></figcaption></figure>
 
 **Observations :**
 
-* Le bouton « back » renvoie à la racine du site ; il est connecté à un paramètre `returnPath` présent dans l’URL.
-* En modifiant `returnPath`, on peut définir la destination du lien `href`.
+* The "back" button refers to the root of the site; it is connected to a `returnPath` parameter in the URL.
+* By modifying `returnPath`, you can define the destination of the `href` link.
 
-Utiliser un schéma JavaScript dans le `href` :
+Use a JavaScript scheme in `href`:
 
 ```javascript
 javascript:alert(0)
 ```
 
-Pour récupérer la cookie de session et l’afficher :
+To retrieve the session cookie and display:
 
 ```javascript
 javascript:alert(document.cookie)

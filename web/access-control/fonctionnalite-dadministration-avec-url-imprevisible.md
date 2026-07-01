@@ -1,20 +1,39 @@
 ---
+description: >-
+  Admin Functionality with Unpredictable URL notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: user-lock
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Admin Functionality with Unpredictable URL
 
-# Fonctionnalité d’administration avec URL imprévisible
-
-### Unprotected admin functionality with unpredictable URL
+### Unprotected Admin Functionality with Unpredictable URL
 
 {% embed url="https://portswigger.net/web-security/access-control/lab-unprotected-admin-functionality-with-unpredictable-url" %}
 
-Ce laboratoire contient un panneau d’administration non protégé. Celui-ci se trouve à une URL difficile à deviner, mais l’emplacement est révélé quelque part dans l’application.
+This lab contains an unprotected administration panel. This is at a URL that is difficult to guess, but the location is revealed somewhere in the application.
 
-Pour résoudre le lab, il faut accéder au panneau d’administration puis supprimer l’utilisateur **carlos**.
+To solve the lab, you must access the admin panel and then delete the user **carlos**.
 
 <figure><img src="../../.gitbook/assets/image (260).png" alt=""><figcaption></figcaption></figure>
 
-En inspectant le code source de la page, on découvre la route utilisée par l’interface d’administration :
+By inspecting the source code of the page, we discover the route used by the administration interface:
 
 ```bash
 /admin-u4m901

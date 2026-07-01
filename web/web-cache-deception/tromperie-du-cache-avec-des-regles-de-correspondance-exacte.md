@@ -1,59 +1,78 @@
 ---
+description: >-
+  Deceitful Cache with Exact Match Rules notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: shield-halved
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Deceitful Cache with Exact Match Rules
 
-# Tromperie du cache avec des règles de correspondance exacte
-
-### Exploiting exact-match cache rules for web cache deception
+### Exploiting Exact-match Cache Rules for Web Cache Deception
 
 {% embed url="https://portswigger.net/web-security/web-cache-deception/lab-wcd-exploiting-exact-match-cache-rules" %}
 
-#### Objectif du lab
+#### Objective of the Lab
 
-* Modifier l’adresse e-mail de l’utilisateur **administrator**.
-* Connexion disponible : **wiener:peter**.
-* Une liste de délimiteurs est fournie : _Web cache deception lab delimiter list_.
+* Change user email address **administrator**.
+* Connection available: **wiener:peter**.
+* A list of delimiters is provided:  Web cache deception lab delimiter list.
 
 <figure><img src="../../.gitbook/assets/image (72).png" alt=""><figcaption></figcaption></figure>
 
-#### Contexte observé
+#### Context Observed
 
-* Sur **My account**, il existe un champ pour changer l’e-mail.
-* La requête envoyée ressemble à :
+* On **My account**, there is a field to change the email.
+* The request sent looks like:
 
 ```bash
 email=test%40test.com&csrf=Bfo2p16Es7RG8W0XBZxAJSuyJKOHbK0a
 ```
 
-#### Tests sur les délimiteurs
+#### Delimiter Tests
 
 {% embed url="https://portswigger.net/web-security/web-cache-deception/wcd-lab-delimiter-list" %}
 
 <figure><img src="../../.gitbook/assets/image (73).png" alt=""><figcaption></figcaption></figure>
 
-* En testant les caractères de la liste, le site accepte notamment :
-  * le **point-virgule** `;`
-  * le **point d’interrogation** `?`
+* By testing the characters of the list, the site accepts in particular:
+* the **virgulate point** `;`
+* the **question mark** `?`
 
-Les attaques “classiques” ne fonctionnent pas dans ce lab.
+Classic attacks do not work in this lab.
 
 <figure><img src="../../.gitbook/assets/image (74).png" alt=""><figcaption></figcaption></figure>
 
-#### Découverte d’une ressource cachée
+#### Discovery of a Hidden Resource
 
 * Depuis **Target → Site map**, utilisation de **Discover content**.
 
 <figure><img src="../../.gitbook/assets/image (75).png" alt=""><figcaption></figcaption></figure>
 
-* Un fichier **robots.txt** apparaît et il est **mis en cache**.
+* A **robots file. txt** appears and it is ** cached**.
 
 <figure><img src="../../.gitbook/assets/image (76).png" alt=""><figcaption></figcaption></figure>
 
-#### Déception de cache via normalisation (chemin exact + détour)
+#### Cache Reception via Normalization (exact Path + Detour)
 
-But : forcer le cache à stocker une réponse sensible en la faisant “ressembler” à une ressource cachable.
+Purpose: Force the cache to store a sensitive response by making it look like a hidden resource.
 
-Requêtes utilisées :
+Applications used:
 
 ```bash
 GET /my-account;/../robots.txt
@@ -63,7 +82,7 @@ GET /my-account;%2f%2e%2e%2frobots.txt
 
 <figure><img src="../../.gitbook/assets/image (77).png" alt=""><figcaption></figcaption></figure>
 
-#### Exploit envoyé à la victime
+#### Exploit Sent to the Victim
 
 {% code overflow="wrap" %}
 ```javascript
@@ -73,13 +92,13 @@ GET /my-account;%2f%2e%2e%2frobots.txt
 ```
 {% endcode %}
 
-Résultat :
+Outcome:
 
-* La page retournée correspond au compte **administrator**.
+* The page returned corresponds to the **administrator account**.
 
 <figure><img src="../../.gitbook/assets/image (78).png" alt=""><figcaption></figcaption></figure>
 
-Dans la réponse, on récupère le **CSRF token** du formulaire e-mail, par exemple :
+In the answer, we retrieve the **CSRF token** from the e-mail form, for example:
 
 ```html
 <input required type="email" name="email" value="">
@@ -87,9 +106,9 @@ Dans la réponse, on récupère le **CSRF token** du formulaire e-mail, par exem
 <button class='button' type='submit'> Update email </button>
 ```
 
-#### Étape finale prévue
+#### Planned Final Stage
 
-* Utiliser ce token pour générer un **PoC CSRF** afin d’envoyer une requête **POST** sur la page de changement d’e-mail de **My account**, et ainsi modifier l’e-mail de **administrator**.
+* Use this token to generate a **PoC CSRF** to send a **POST** request to the **My account** e-mail change page, and thus change the **administrator** e-mail.
 
 <figure><img src="../../.gitbook/assets/image (79).png" alt=""><figcaption></figcaption></figure>
 

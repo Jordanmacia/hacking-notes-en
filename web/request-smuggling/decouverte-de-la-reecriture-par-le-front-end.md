@@ -1,28 +1,47 @@
 ---
-icon: right-left
+description: >-
+  Discovery of Rewriting by the Front End notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+icon: arrow-right-arrow-left
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Discovery of Rewriting by the Front End
 
-# Découverte de la réécriture par le front-end
-
-### Exploiting HTTP request smuggling to reveal front-end request rewriting
+### Exploiting HTTP Request Smuggling to Reveal Front-end Request Rewriting
 
 {% embed url="https://portswigger.net/web-security/request-smuggling/exploiting/lab-reveal-front-end-request-rewriting" %}
 
-Le site repose sur un serveur front-end et un serveur back-end. Le front-end **n’accepte pas le chunked encoding**.\
-L’accès au panneau d’administration _/admin_ est réservé aux utilisateurs provenant de **127.0.0.1**.\
-Avant de transmettre les requêtes au back-end, le front-end **ajoute un en-tête personnalisé contenant l’adresse IP du client**. Ce comportement ressemble au classique _X-Forwarded-For_, mais le nom de l’en-tête est différent.
+The site is based on a front-end server and a back-end server. The front-end** does not accept chunked encoding**. \
+Access to the admin board  /admin  is reserved for users from **127.0.0.1**. \
+Before forwarding requests to the back-end, the front-end ** adds a custom header containing the customer's IP address**. This behavior looks like the classic  X-Forwarded-For, but the header name is different.
 
-L’objectif est double :
+The objective is twofold:
 
-1. **Détourner une requête** pour révéler le nom de cet en-tête ajouté par le front-end.
-2. **Envoyer une requête smuggled** contenant cet en-tête, en le forçant à la valeur _127.0.0.1_, afin d’accéder au panneau d’administration et supprimer l’utilisateur _carlos_.
+1. **Dirce a request** to reveal the name of this header added by the front-end.
+2. **Send a smuggled** query containing this header, forcing it to the value  127.0.0.1, to access the admin panel and delete the  carlos  user.
 
 <figure><img src="../../.gitbook/assets/{91212479-6A08-491A-B08C-F60414F719F0}.png" alt=""><figcaption></figcaption></figure>
 
-#### **Analyse du comportement**
+#### **Behavioral Analysis**
 
-* Le champ envoyé dans le paramètre _search_ est renvoyé dans la réponse, montrant qu’on peut l’utiliser pour observer les effets de nos injections.
-* En envoyant :
+* The field sent in the  search  parameter is returned in the answer, showing that we can use it to observe the effects of our injections.
+* Sending:
 
 ```http
 Content-Length: 5
@@ -33,9 +52,9 @@ Transfer-Encoding: chunked
 
 ```
 
-la requête est traitée sans erreur (200 OK), ce qui confirme que **le front-end interprète Content-Length**, alors que **le back-end ignore Transfer-Encoding**.
+the request is processed without error (200 OK), which confirms that **the front-end interprets Content-Length**, while **the back-end ignores Transfer-Encoding**.
 
-* Lorsqu’on smuggle une requête POST additionnelle :
+* When smuggling an additional POST request:
 
 ```http
 Content-Length: 55
@@ -49,10 +68,10 @@ Content-Length: 13
 search=test
 ```
 
-les octets excédentaires (ici “PO”) sont reflétés, ce qui démontre que le back-end a bien reçu la requête smuggled.
+the excess bytes (here,
 
-* En augmentant le Content-Length à 125, la réponse expose l’en-tête ajouté par le front-end.\
-  Cet en-tête est :
+* By increasing the Content-Length to 125, the answer exposes the header added by the front-end. \
+This header is:
 
 ```http
 Content-Length: 125
@@ -64,9 +83,9 @@ Content-Length: 125
 
 <figure><img src="../../.gitbook/assets/{C1551558-F2C6-4118-83E5-CE6AAF1E6933}.png" alt=""><figcaption></figcaption></figure>
 
-#### **Accès au panneau d’administration**
+#### **Access to the Administration Panel**
 
-En forgeant une requête smuggled qui inclut cet en-tête forcé à **127.0.0.1**, on obtient l’accès à _/admin_ :
+By forging a smuggled query that includes this header forced to **127.0.0.1**, you get access to  /admin:
 
 ```http
 POST / HTTP/1.1
@@ -86,9 +105,9 @@ search=test
 
 <figure><img src="../../.gitbook/assets/{DBE4809D-7FB7-4EA5-A709-436F0FBE375C}.png" alt=""><figcaption></figcaption></figure>
 
-#### **Suppression de l’utilisateur carlos**
+#### **Deletion of the Carlos User**
 
-Une seconde requête smuggled permet d’appeler directement l’endpoint de suppression :
+A second smuggled query allows you to call directly the deleteendpoint:
 
 ```http
 POST / HTTP/1.1
@@ -106,4 +125,4 @@ Content-Length: 13
 search=test
 ```
 
-L’utilisateur _carlos_ est alors supprimé via le back-end, en se faisant passer pour une requête interne autorisée.
+The  carlos  user is then deleted via the back-end, making it look like an authorized internal request.

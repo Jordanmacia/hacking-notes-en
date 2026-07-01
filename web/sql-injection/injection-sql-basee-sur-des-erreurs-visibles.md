@@ -1,14 +1,33 @@
 ---
+description: >-
+  Error-Based SQL Injection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Error-Based SQL Injection
 
-# Injection SQL basée sur des erreurs visibles
-
-### Visible error-based SQL injection
+### Visible Error-based SQL Injection
 
 {% embed url="https://portswigger.net/web-security/sql-injection/blind/lab-sql-injection-visible-error-based" %}
 
-**Contexte court :** l’application concatène la valeur du cookie `TrackingId` dans une requête SQL. En provoquant une **erreur de conversion / fonction** sur le contenu d’une colonne (username/password), certains SGDB retournent un message d’erreur contenant la valeur — ce message devient canal d’exfiltration. Objectif : récupérer le mot de passe de `administrator` puis se connecter.
+**Short context:** the application concatenates the value of the `TrackingId` cookie in an SQL query. By causing a ** conversion error / function** on the contents of a column (username/password), some DBMSs return an error message containing the value — this message becomes an exfiltration string. Objective: To retrieve the `administrator` password and then log in.
 
 <figure><img src="../../.gitbook/assets/{93D2F128-FB70-40AD-ACD0-D62D7572E3A4}.png" alt=""><figcaption></figcaption></figure>
 

@@ -1,26 +1,45 @@
 ---
-icon: right-left
+description: >-
+  Basic CL.TE Vulnerability notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+icon: arrow-right-arrow-left
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Basic CL.TE Vulnerability
 
-# Vulnérabilité basique CL.TE
-
-### HTTP request smuggling, basic CL.TE vulnerability
+### HTTP Request Smuggling, Basic CL.TE Vulnerability
 
 {% embed url="https://portswigger.net/web-security/request-smuggling/lab-basic-cl-te" %}
 
-Dans ce laboratoire, l’infrastructure se compose d’un serveur frontal et d’un serveur dorsal. Le serveur frontal **ne prend pas en charge le chunked encoding** et **rejette toute requête qui n’utilise pas les méthodes GET ou POST**.
+In this lab, the infrastructure consists of a frontal server and a back server. The front server **does not support chunked encoding** and **rejects any query that does not use GET or POST** methods.
 
-L’objectif est de **smuggler une requête vers le serveur back-end** afin que **la requête suivante interprétée par celui-ci semble utiliser la méthode `GPOST`**.
+The objective is to **smuggle a query to the back-end** server so that **the following query interpreted by the server appears to use the `GPOST`** method.
 
-> Remarque :\
-> Même si le laboratoire accepte HTTP/2, la technique nécessaire repose exclusivement sur HTTP/1. Il faut donc changer manuellement le protocole dans Burp Repeater via la section _Request attributes_ de l’Inspector.
+> Note:\
+" Even if the lab accepts HTTP/2, the necessary technique is based exclusively on HTTP/1. The protocol must be changed manually in Burp Repeater via the  Request attributes  section of the Inspector.
 
-> Astuce :\
-> Manipuler manuellement les longueurs dans une attaque de request smuggling peut être complexe. L’extension Burp _HTTP Request Smuggler_, disponible dans le BApp Store, peut faciliter cette tâche.
+> Tip:\
+> Manually handling lengths in a request smuggling attack can be complex. The Burp extension  HTTP Request Smuggler, available in the BApp Store, can facilitate this task.
 
-#### **Exemple valide observé**
+#### ** Valid Example Observed**
 
-La requête suivante est acceptée :
+The following request was accepted:
 
 ```http
 POST / HTTP/1.1
@@ -35,9 +54,9 @@ abc
 
 ```
 
-#### **Erreur en modifiant la taille finale**
+#### **Error by Changing the Final Size**
 
-Si l’on remplace le `0` terminal par un caractère invalide (ex. : `X`), le serveur signale une erreur :
+If the `0` terminal is replaced by an invalid character (e.g. `X`), the server reports an error:
 
 ```
 3
@@ -47,9 +66,9 @@ X
 
 <figure><img src="../../.gitbook/assets/{4E06864B-7E0B-4875-823B-C2520D0196A2}.png" alt=""><figcaption></figcaption></figure>
 
-#### **Ajout du caractère final pour injecter `G`**
+#### **Add Final Character to Inject `G`**
 
-En plaçant un `G` après le chunk final, on peut préparer la requête smuggled destinée au back-end :
+By placing a `G` after the final chunk, you can prepare the smuggled request for the backend:
 
 ```http
 POST / HTTP/1.1

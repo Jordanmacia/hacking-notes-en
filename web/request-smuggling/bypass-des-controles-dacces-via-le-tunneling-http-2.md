@@ -1,23 +1,42 @@
 ---
-icon: right-left
+description: >-
+  Access Control Bypass via HTTP/2 Tunneling notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+icon: arrow-right-arrow-left
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Access Control Bypass via HTTP/2 Tunneling
 
-# Bypass des contrôles d’accès via le tunneling HTTP/2
-
-### Bypassing access controls via HTTP/2 request tunnelling
+### Bypassing Access Controls via HTTP/2 Request Tunnelling
 
 {% embed url="https://portswigger.net/web-security/request-smuggling/advanced/request-tunnelling/lab-request-smuggling-h2-bypass-access-controls-via-request-tunnelling" %}
 
-#### **Description du laboratoire**
+#### **Description of Lab**
 
-Ce laboratoire est vulnérable au _request smuggling_ car le serveur frontal rétrograde les requêtes HTTP/2 en HTTP/1 tout en assainissant mal les noms d’en-têtes entrants.\
-Pour résoudre le labo, il faut accéder au panneau d’administration situé à **/admin** en tant qu’administrateur, puis supprimer l’utilisateur **carlos**.
+This lab is vulnerable to the  request smuggling  because the frontal server downgrades HTTP/2 requests to HTTP/1 while miscleaning incoming header names. \
+To solve the lab, you must access the admin panel located at **/admin** as administrator, then delete user **carlos**.
 
-Le serveur frontal ne réutilise pas la connexion avec le serveur interne : il n’est donc pas vulnérable aux attaques classiques de _request smuggling_. En revanche, il reste exposé au **tunneling HTTP/2**.
+The front server does not reuse the connection with the internal server, so it is not vulnerable to the classic  request smuggling  attacks. On the other hand, he remains exposed to the **Tunning HTTP/2**.
 
-#### **Étude du comportement du serveur**
+#### **Study of Server Behavior**
 
-On commence par insérer un en-tête personnalisé, par exemple :
+First, insert a custom header, for example:
 
 {% code title="Name:" %}
 ```http
@@ -32,11 +51,11 @@ Value:
 
 <figure><img src="../../.gitbook/assets/{02EEF99B-E4B8-44D9-B392-1930926643C7}.png" alt=""><figcaption></figcaption></figure>
 
-Le serveur renvoie alors une erreur, indiquant que l’en-tête est injectable.
+The server then returns an error, indicating that the header is injectable.
 
 <figure><img src="../../.gitbook/assets/{6CD118FF-6685-4DD2-9BDC-245E756576B0}.png" alt=""><figcaption></figcaption></figure>
 
-Ensuite, si l’on place dans le moteur de recherche quelque chose comme :
+Then if we put in the search engine something like:
 
 {% code title="Name" %}
 ```http
@@ -51,8 +70,8 @@ search=testing
 
 <figure><img src="../../.gitbook/assets/{611419D9-7309-45E6-ACA2-0A358C186459}.png" alt="" width="316"><figcaption></figcaption></figure>
 
-le serveur frontal se retrouve confus à cause de cet en-tête supplémentaire.\
-En augmentant le **Content-Length** à environ **150**, on observe que le serveur renvoie des en-têtes internes :
+the front server is confused because of this additional header. \
+By increasing the **Content-Length** to about **150**, the server returns internal headers:
 
 ```http
 cookie: session=hGFEdnaCHTLJR2gv68Qj600nBECAmCeL
@@ -63,9 +82,9 @@ X-FRONTEND-KEY: 7732064356452682
 
 <figure><img src="../../.gitbook/assets/{0C23708B-B47F-457F-8A9A-4CE68702C014}.png" alt=""><figcaption></figcaption></figure>
 
-#### **Construction de la requête tunnelisée**
+#### **Construction of Tunneled Request**
 
-On injecte maintenant une nouvelle séquence d’en-têtes :
+A new sequence of headers is now being injected:
 
 ```http
 Test: testing
@@ -79,17 +98,17 @@ X-FRONTEND-KEY: 7732064356452682
 
 ```
 
-Pour permettre au tunneling de fonctionner correctement, on place la bonne méthode (HEAD ou GET selon le cas) ainsi que la route souhaitée.
+To enable the tunneling to function properly, the correct method (HEAD or GET as appropriate) and the desired route are placed.
 
 <figure><img src="../../.gitbook/assets/{1D9C6CC5-B1B4-43D7-9F2A-F9FF11F9088F}.png" alt=""><figcaption></figcaption></figure>
 
-On accède alors au panneau d’administration, où apparaissent les utilisateurs **wiener** et **carlos**.
+The administration panel is then accessed, where users **wiener** and **carlos** appear.
 
 <figure><img src="../../.gitbook/assets/{AD63DC03-93A1-4F32-8FF1-106F1CB19326}.png" alt=""><figcaption></figcaption></figure>
 
-#### **Suppression de l’utilisateur**
+#### **Deletion of the User**
 
-La suppression se fait en envoyant une requête tunnelisée similaire :
+The deletion is done by sending a similar tunneled request:
 
 ```http
 Test: testing

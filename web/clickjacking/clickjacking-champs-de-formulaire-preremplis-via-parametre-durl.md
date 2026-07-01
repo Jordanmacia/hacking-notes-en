@@ -1,26 +1,45 @@
 ---
+description: >-
+  Clickjacking with Prefilled Form Fields via URL Parameter notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-pointer
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Clickjacking with Prefilled Form Fields via URL Parameter
 
-# Clickjacking — champs de formulaire préremplis via paramètre d’URL
-
-### Clickjacking with form input data prefilled from a URL parameter
+### Clickjacking with Form Input Data Prefilled from a URL Parameter
 
 {% embed url="https://portswigger.net/web-security/clickjacking/lab-prefilled-form-input" %}
 
-Changer l’adresse e-mail d’un utilisateur en profitant d’un formulaire sur la page de compte qui accepte un paramètre `email` dans l’URL. L’attaque consiste à afficher la page ciblée dans un `iframe` (rendu quasiment invisible) et à inciter la victime à cliquer sur un élément factice “Click me” qui superpose le bouton **Mettre à jour l’e-mail** du site vulnérable. Le lab est résolu lorsque l’email du compte a été modifié.
+Change a user's email address by taking advantage of a form on the account page that accepts a `email` parameter in the URL. The attack consists of displaying the targeted page in a `iframe` (nearly invisible) and encouraging the victim to click on a fake element 的Click me The lab is resolved when the account email has been changed.
 
-#### Identifiants fournis
+#### Identifiers Provided
 
-* Utilisateur : `wiener`
-* Mot de passe : `peter`
-* La page de gestion du compte utilise un token CSRF, mais ce token est traité côté même page — il n’empêche pas une mise à jour si le formulaire est soumis depuis l’intérieur du `iframe` chargé depuis le domaine cible.
+* User: `wiener`
+* Password: `peter`
+* The account management page uses a CSRF token, but this token is processed on the same page — it does not prevent an update if the form is submitted from inside the `iframe` loaded from the target domain.
 
 <figure><img src="../../.gitbook/assets/image (363).png" alt="" width="563"><figcaption></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/image (364).png" alt=""><figcaption></figcaption></figure>
 
-* Il est possible de préremplir le champ e-mail en passant `?email=<valeur>` dans l’URL de la page `/my-account`. Exemple : `?email=jordan@test.com`.
+* It is possible to pre-fill the email field by passing `?email=<valeur>` in the URL of the `/my-account` page. Example: `?email=jordan@test.com`.
 
 <figure><img src="../../.gitbook/assets/image (365).png" alt=""><figcaption></figcaption></figure>
 
@@ -36,10 +55,10 @@ height: 600px;
 
 <figure><img src="../../.gitbook/assets/image (366).png" alt=""><figcaption></figcaption></figure>
 
-1. Charger la page de compte vulnérable dans un `iframe` en ajoutant le paramètre `email` avec l’adresse que l’on souhaite imposer.
-2. Rendre l’`iframe` quasi-invisible (faible opacité ou positionnement) de manière à superposer un élément déclencheur visible sur la page d’attaque.
-3. Placer un faux bouton / label « Click » que la victime cliquera, et qui correspond spatialement au bouton réel « Mettre à jour l’e-mail » dans l’`iframe`.
-4. Lorsque la victime clique, le clic est en réalité transmis au bouton du formulaire dans l’`iframe` et soumet le formulaire avec l’e-mail prérempli.
+1. Load the Vulnerable Account Page in a `iframe` by adding the `email` parameter with the address you want to impose.
+2. Make the `iframe` almost invisible (low opacity or positioning) so as to overlay a trigger element visible on the attack page.
+3. Place a false "Click" button / label that the victim will click, and that spatially matches the real "Update Email" button in `iframe`.
+4. When the victim clicks, the click is actually passed to the form button in `iframe` and submits the form with the pre-filled e-mail.
 
 ```html
 <style>

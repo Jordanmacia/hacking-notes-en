@@ -1,51 +1,70 @@
 ---
+description: >-
+  Bypass via Flawed State Machine notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: lightbulb
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Bypass via Flawed State Machine
 
-# Contournement par machine à états défaillante
-
-### Authentication bypass via flawed state machine
+### Authentication Bypass via Flawed State Machine
 
 {% embed url="https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-authentication-bypass-via-flawed-state-machine" %}
 
-Ce laboratoire repose sur des hypothèses incorrectes concernant l’enchaînement des étapes du processus d’authentification. En exploitant cette machine à états mal conçue, il est possible de contourner l’authentification, d’accéder à l’interface d’administration et de supprimer l’utilisateur **carlos**.
+This lab is based on incorrect assumptions about the sequence of steps in the authentication process. By using this poorly designed state machine it is possible to bypass authentication, access the administration interface and delete the user **carlos**.
 
-Identifiants fournis :
+Identifier provided:
 
-* **Utilisateur :** wiener
-* **Mot de passe :** peter
+* **User:** wiener
+* **Password:** peter
 
 **Observation principale**
 
-Le flux de connexion est découpé en plusieurs étapes successives, dont une étape intermédiaire de sélection de rôle.
+The connection flow is cut into several successive steps, including an intermediate role selection step.
 
-L’application suppose que toutes les étapes sont exécutées dans l’ordre et que chaque requête a bien été validée avant de passer à la suivante.
+The application assumes that all steps are executed in the order and that each request has been properly validated before proceeding to the next one.
 
-**Étapes de l’exploitation**
+**Operation stages**
 
-1. Connexion avec les identifiants valides `wiener:peter`.
-2. Après le login, l’application propose une étape de **sélection de rôle**.
+1. Connection with valid `wiener:peter` identifiers.
+2. After login, the application proposes a step of **role selection**.
 
 <figure><img src="../../.gitbook/assets/{63EBA66C-DEAF-415F-9D3E-EC96C18DCCD6}.png" alt=""><figcaption></figcaption></figure>
 
-* Cliquer sur _forward_ pour avancer dans le processus.
-* Au moment de la requête GET vers le **role selector**, intercepter la requête.
+* Click  forward  to move forward.
+* At the time of GET request to the **role selector**, intercept the request.
 
 <figure><img src="../../.gitbook/assets/{62FB8FD5-0978-4914-9A9F-C3F596FC720E}.png" alt=""><figcaption></figcaption></figure>
 
-**Ne pas laisser la requête partir** : la bloquer ou la supprimer (_drop_).
+**Do not let the request go**: block or delete it ( drop ).
 
-* C’est à cette étape que la validation du rôle est effectuée.
+* It is at this stage that validation of the role is carried out.
 
 <figure><img src="../../.gitbook/assets/{8DC352D5-6BD1-4A86-921D-ABCC671D43AE}.png" alt=""><figcaption></figcaption></figure>
 
-Continuer le flux sans cette validation.
+Continue the flow without this validation.
 
-**Résultat**
+**Result**
 
-L’application considère à tort que toutes les étapes ont été correctement validées.\
-L’utilisateur accède directement au **panneau d’administration**, sans avoir sélectionné ni validé de rôle légitime.
+The application wrongly considers that all steps have been properly validated. \
+The user accesses the ** admin panel** directly, without having selected or validated a legitimate role.
 
-À partir de là, il est possible de supprimer l’utilisateur **carlos** et de valider le laboratoire.
+From there it is possible to remove the user **carlos** and validate the lab.
 
 <figure><img src="../../.gitbook/assets/{4348027A-A520-4C3D-BBC6-0F1FA5ECC8F1}.png" alt=""><figcaption></figcaption></figure>

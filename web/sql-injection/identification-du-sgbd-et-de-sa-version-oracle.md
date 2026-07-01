@@ -1,10 +1,29 @@
 ---
+description: >-
+  Oracle DBMS Version Detection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Oracle DBMS Version Detection
 
-# Identification du SGBD et de sa version (Oracle)
-
-### SQL injection attack, querying the database type and version on Oracle
+### SQL Injection Attack, Querying the Database Type and Version on Oracle
 
 {% embed url="https://portswigger.net/web-security/sql-injection/examining-the-database/lab-querying-database-version-oracle" %}
 

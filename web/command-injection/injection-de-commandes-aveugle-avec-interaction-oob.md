@@ -1,38 +1,57 @@
 ---
+description: >-
+  Injection of Blind Commands with Interaction OOB notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: terminal
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Injection of Blind Commands with Interaction OOB
 
-# Injection de commandes aveugle avec interaction OOB
-
-### Blind OS command injection with out-of-band interaction
+### Blind OS Command Injection with Out-of-band Interaction
 
 {% embed url="https://portswigger.net/web-security/os-command-injection/lab-blind-out-of-band" %}
 
-Ce laboratoire présente une vulnérabilité d’injection de commandes système aveugle dans la fonctionnalité de feedback.\
-L’application exécute une commande shell construite à partir des données fournies par l’utilisateur. Cette exécution est **asynchrone** et n’a **aucune influence sur la réponse renvoyée par l’application**.\
-Il n’est pas possible de rediriger la sortie de la commande vers un emplacement accessible. En revanche, il est possible de provoquer **des interactions hors bande (OOB)** vers un domaine externe.
+This lab presents a vulnerability to injection of blind system commands into feedback functionality. \
+The application executes a shell command built from the data provided by the user. This execution is **asynchronous** and does not influence the response returned by the application**. \
+It is not possible to redirect the output of the command to an accessible location. On the other hand, it is possible to cause **off-band interactions (OOB)** to an external domain.
 
-L’objectif du lab est d’exploiter cette injection pour forcer l’application à effectuer une **requête DNS** vers un domaine Burp Collaborator.
+The purpose of the lab is to use this injection to force the application to perform a ** DNS** request to a Burp Collaborator domain.
 
 #### **Approche**
 
-On utilise `nslookup` pour générer une requête sortante.\
-L’injection se fait dans l’un des champs du formulaire, en entourant la commande avec des `;` pour rompre la syntaxe d’origine.
+`nslookup` is used to generate an outgoing query. \
+The injection is done in one of the fields of the form, surrounding the order with `;` to break the original syntax.
 
-Exemple de commande testée :
+Example of tested command:
 
 ```
 nslookup
 ```
 
-Payload injecté :
+Payload injected:
 
 <pre><code><strong>;nslookup IP;
 </strong></code></pre>
 
-Si l’injection fonctionne, on reçoit la requête sur Burp Collaborator.
+If the injection works, we get the request on Burp Collaborator.
 
-#### **Exemple de requête complète**
+#### **Example of Complete Request**
 
 {% code overflow="wrap" %}
 ```bash
@@ -40,6 +59,6 @@ csrf=2GdzmbhNzU7HHOj8pOZUwUfJ1s0EIbjP&name=test&email=test%40test.com.com;nslook
 ```
 {% endcode %}
 
-Ce payload déclenche une requête DNS vers le domaine contrôlé, confirmant l’injection aveugle OOB.
+This payload triggers a DNS request to the controlled domain, confirming OOB blind injection.
 
 <figure><img src="../../.gitbook/assets/image (313).png" alt=""><figcaption></figcaption></figure>

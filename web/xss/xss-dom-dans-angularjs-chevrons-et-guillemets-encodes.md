@@ -1,23 +1,42 @@
 ---
+description: >-
+  DOM XSS in AngularJS with Encoded Angle Brackets and Quotes notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# DOM XSS in AngularJS with Encoded Angle Brackets and Quotes
 
-# XSS DOM dans AngularJS — chevrons et guillemets encodés
-
-### DOM XSS in AngularJS expression with angle brackets and double quotes HTML-encoded
+### DOM XSS in AngularJS Expression with Angle Brackets and Double Quotes HTML-encoded
 
 {% embed url="https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-document-write-sink-inside-select-element" %}
 
-Cette activité montre une vulnérabilité DOM XSS dans une expression AngularJS utilisée par la fonctionnalité de recherche. AngularJS analyse les nœuds HTML contenant la directive `ng-app` et permet d’évaluer des expressions à l’intérieur des doubles accolades `{{ }}` — ce qui peut être abusé pour exécuter du JavaScript même lorsque les chevrons `<` et `>` et les guillemets sont encodés côté HTML. L’objectif du lab : injecter une expression AngularJS qui exécute `alert()`.
+This activity shows an XSS DOM vulnerability in an AngularJS expression used by the search feature. AngularJS analyzes HTML nodes containing the `ng-app` directive and allows you to evaluate expressions inside double brackets `{{ }}` — which can be abused to run JavaScript even when the `<` and `>` angle brackets and quotes are encoded on the HTML side. Lab objective: Inject an AngularJS expression that runs `alert()`.
 
 <figure><img src="../../.gitbook/assets/{036786BD-5996-461F-9BA2-76A16B88C5B8}.png" alt=""><figcaption></figcaption></figure>
 
-* L’analyse du site avec Wappalyzer indique la présence d’AngularJS.
-* La ressource “Payloads All The Things” contient des payloads utiles pour ce cas (exemples fournis ci-dessous).
+* Site analysis with Wappalyzer indicates the presence of AngularJS.
+* The All The ThingsPayloads resource contains useful payloads for this case (examples provided below).
 
 {% embed url="https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/XSS%20Injection/5%20-%20XSS%20in%20Angular.md" %}
 
-Payloads testés
+Payloads tested
 
 ```javascript
 {{constructor.constructor('alert(1)')()}}

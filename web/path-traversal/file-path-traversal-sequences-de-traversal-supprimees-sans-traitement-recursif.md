@@ -1,26 +1,45 @@
 ---
+description: >-
+  Path Traversal Sequences Stripped without Recursive Processing notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: folder-tree
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Path Traversal Sequences Stripped without Recursive Processing
 
-# File path traversal — Séquences de traversal supprimées sans traitement récursif
-
-### File path traversal, traversal sequences stripped non-recursively
+### File Path Traversal, Traversal Sequences Stripped Non-recursively
 
 {% embed url="https://portswigger.net/web-security/file-path-traversal/lab-sequences-stripped-non-recursively" %}
 
 Un payload fonctionnel utilise donc des chaînes telles que :
 
-Comme le code enlève directement les occurrences `../`, il est possible de contourner ce mécanisme en **doublant les points et les barres**. Lorsque la séquence filtrée est retirée, il en reste toujours une partie exploitable.
+Since the code removes `../` occurrences directly, it is possible to bypass this mechanism by **doubling the points and bars**. When the filtered sequence is removed, there is always a workable part of it.
 
-L’objectif est de récupérer le contenu du fichier **/etc/passwd**.
+The objective is to recover the contents of the **/etc/passwd** file.
 
-L’application supprime les séquences de traversal (`../`) fournies par l’utilisateur, mais ne le fait **pas de manière récursive**.
+The application removes the cross sequences (`../`) provided by the user, but does so **not recursively**.
 
 ```bash
 ....//....//....//....//etc/passwd
 ```
 
-Exemple avec **curl** :
+Example with **curl**:
 
 {% code overflow="wrap" %}
 ```bash

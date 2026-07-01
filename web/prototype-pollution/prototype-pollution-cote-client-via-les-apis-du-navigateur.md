@@ -1,48 +1,67 @@
 ---
+description: >-
+  Client-Side Prototype Pollution via Browser APIs notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code-branch
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Client-Side Prototype Pollution via Browser APIs
 
-# Prototype pollution côté client via les APIs du navigateur
-
-### Prototype pollution en el lado cliente usando APIs del navegador
+### Prototype Pollution En El Lado Cliente Usando APIs Del Navegador
 
 {% embed url="https://portswigger.net/web-security/prototype-pollution/client-side/browser-apis/lab-prototype-pollution-client-side-prototype-pollution-via-browser-apis" %}
 
-#### Contexte du lab
+#### Lab Context
 
-Ce laboratoire est vulnérable à une **DOM XSS** déclenchée via une **pollution de prototype côté client**.\
-Les développeurs ont repéré un gadget potentiel et ont tenté de le corriger, mais il est possible de **contourner le patch**.
+This lab is vulnerable to a **DOM XSS** triggered via a **client-side prototype pollution**. \
+The developers have identified a potential gadget and tried to fix it, but it is possible to **circle the patch**.
 
-Objectif :
+Objective:
 
-* Trouver une **source** permettant d’ajouter des propriétés arbitraires à `Object.prototype`
-* Identifier une **propriété gadget** menant à l’exécution de JavaScript
-* Combiner les deux pour déclencher `alert()`
+* Find a **source** to add arbitrary properties to `Object.prototype`
+* Identify a **gadget property** leading to JavaScript execution
+* Combine both to trigger `alert()`
 
-### 1) Source : pollution de `Object.prototype` via l’URL
+### 1) Source : Pollution De `Object.prototype` via L’URL
 
-#### Injection depuis la query string
+#### Injection from the Query String
 
-On teste la pollution via l’URL :
+Pollution is tested via URL:
 
 ```javascript
 /?__proto__[foo]=bar
 ```
 
-#### Vérification dans la console
+#### Control in Console
 
-Dans la console du navigateur :
+In the browser console:
 
 ```javascript
-console.log({}.foo) 
+console.log({}.foo)
 ```
 
-Résultat : `bar`\
-Cela confirme qu’on arrive à injecter une propriété dans le prototype global.
+Result: `bar`\
+This confirms that one manages to inject a property into the global prototype.
 
 <figure><img src="../../.gitbook/assets/image (123).png" alt=""><figcaption></figcaption></figure>
 
-### 2) Comprendre l’impact : modifier le comportement des objets
+### 2) Understanding Impact: Changing the Behavior of Objects
 
 Exemple de modification du prototype via un objet :
 
@@ -55,19 +74,19 @@ jordan.__proto__.country = "Andorra"
 
 <figure><img src="../../.gitbook/assets/image (124).png" alt=""><figcaption></figcaption></figure>
 
-Puis :
+Then:
 
 ```bash
 console.log({}.country)
 ```
 
-Tous les objets héritent maintenant de `country`, ce qui montre bien l’effet global de la pollution.
+All objects now inherit `country`, which shows the overall effect of pollution.
 
 <figure><img src="../../.gitbook/assets/image (125).png" alt=""><figcaption></figcaption></figure>
 
-### 3) Gadget : chargement dynamique d’un script via une propriété héritée
+### 3) Gadget: Dynamic Loading of a Script via Inherited Property
 
-Le fichier intéressant est :
+The interesting file is:
 
 `/resources/js/searchLoggerConfigurable.js`
 
@@ -96,24 +115,24 @@ async function searchLogger() {
 window.addEventListener("load", searchLogger);
 ```
 
-#### Comportement clé du script (résumé)
+#### Key Script Behaviour (summary)
 
-* Il construit un objet `config` contenant :
-  * `params` (issus de l’URL)
-  * `transport_url` initialisé à `false`
-* Il verrouille `config.transport_url` avec `Object.defineProperty(... configurable:false, writable:false)`
-* Puis :
-  * si `config.transport_url` est truthy → il crée un `<script>` et fait `script.src = config.transport_url`
+* It builds an object `config` containing:
+* `params` (from URL)
+* `transport_url` initialized to `false`
+* It locks `config.transport_url` with `Object.defineProperty(... configurable:false, writable:false)`
+* Then:
+* if `config.transport_url` is truthy → it creates a `<script>` and makes `script.src = config.transport_url`
 
-#### Pourquoi ça marche malgré le patch
+#### Why Does It Work Despite the Patch?
 
-Comme `transport_url` **n’est pas vraiment défini avec une valeur utilisable**, le code peut aller **chercher une valeur héritée depuis le prototype** (pollué).
+Like `transport_url` ** is not really defined with a usable value**, the code can go **find a value inherited from the prototype** (poluted).
 
-Donc si on injecte la bonne propriété dans `Object.prototype`, elle est utilisée comme source du script.
+So if we inject the right property into `Object.prototype`, it is used as the source of the script.
 
-### 4) Exploitation : forcer `script.src` via le prototype
+### 4) Exploitation: Force `script.src` via Prototype
 
-#### Étape 1 : prouver le gadget
+#### Step 1: Prove the Gadget
 
 En injectant :
 
@@ -121,7 +140,7 @@ En injectant :
 /?__proto__[value]=bar
 ```
 
-On observe que le navigateur crée :
+The browser creates:
 
 ```javascript
 <script src="bar"></script>
@@ -129,9 +148,9 @@ On observe que le navigateur crée :
 
 <figure><img src="../../.gitbook/assets/image (126).png" alt=""><figcaption></figcaption></figure>
 
-Le `src` est contrôlable.
+`src` is controllable.
 
-#### Étape 2 : exécuter du JS via une URL `data:`
+#### Step 2: Run JS via a `data:` URL
 
 Payload final :
 
@@ -139,12 +158,12 @@ Payload final :
 /?__proto__[value]=data:,alert(1)
 ```
 
-Résultat observé :
+Observed result:
 
 ```javascript
 <script src="data:,alert(1)"><div></div></script>
 ```
 
-Le navigateur interprète `data:,alert(1)` et exécute `alert(1)` : **DOM XSS réussie**.
+The browser interprets `data:,alert(1)` and executes `alert(1)`: **DOM XSS successfully**.
 
 <figure><img src="../../.gitbook/assets/image (127).png" alt=""><figcaption></figcaption></figure>

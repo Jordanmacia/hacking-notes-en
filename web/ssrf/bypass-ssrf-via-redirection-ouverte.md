@@ -1,21 +1,40 @@
 ---
+description: >-
+  Bypass SSRF via Redirection Ouverte notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: server
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Bypass SSRF via Redirection Ouverte
 
-# Bypass SSRF via redirection ouverte
-
-### SSRF with filter bypass via open redirection vulnerability
+### SSRF with Filter Bypass via Open Redirection Vulnerability
 
 {% embed url="https://portswigger.net/web-security/ssrf/lab-ssrf-filter-bypass-via-open-redirection" %}
 
-Ce laboratoire utilise une fonctionnalité de vérification de stock qui récupère des données depuis un système interne.\
-L’objectif consiste à modifier l’URL utilisée par le stock checker pour atteindre l’interface d’administration située sur : [**http://192.168.0.12:8080/admin**](http://192.168.0.12:8080/admin) Puis supprimer l’utilisateur _carlos_.
+This lab uses a stock verification feature that recovers data from an internal system. \
+The objective is to modify the URL used by the stock checker to reach the administration interface located on: [**HTTP://192.168.0.12:8080/admin**](HTTP://192.168.0.12:8080/admin] Then delete  carlos  user.
 
-Le filtre côté serveur n’autorise que les URL internes à l’application, ce qui oblige à exploiter une vulnérabilité de redirection ouverte.
+Server-side filters only allow URLs internal to the application, which requires exploiting an open redirect vulnerability.
 
-#### Analyse
+#### Analysis
 
-Le paramètre contrôlé est :
+The controlled parameter is:
 
 ```javascript
 stockApi=/product/stock/check?productId=1%26storeId=1
@@ -27,11 +46,11 @@ Si l’on tente directement :
 stockApi=http://192.168.0.12:8080/admin
 ```
 
-le serveur renvoie _Invalid external stock check URL 'Invalid URL'_ : les requêtes externes sont bloquées.
+the server returns  Invalid external stock check URL 'Invalid URL': external requests are blocked.
 
 <figure><img src="../../.gitbook/assets/image (329).png" alt=""><figcaption></figcaption></figure>
 
-Cependant, l’application comporte une fonctionnalité **nextProduct**, vulnerable à une redirection ouverte via le paramètre `path` :
+However, the application has a **nextProduct** feature, which is vulnerable to open redirection via the `path` parameter:
 
 {% code overflow="wrap" %}
 ```
@@ -41,11 +60,11 @@ https://0adc006f044883d082847e1d00a500b3.web-security-academy.net/product/nextPr
 
 <figure><img src="../../.gitbook/assets/image (330).png" alt=""><figcaption></figcaption></figure>
 
-Cette fonctionnalité permet de forcer le serveur à suivre une URL arbitraire vers laquelle il redirige.
+This feature forces the server to follow an arbitrary URL to which it redirects.
 
 #### Exploitation
 
-On utilise donc le redirecteur interne comme relais vers le système interne :
+The internal redirector is therefore used as a relay to the internal system:
 
 ```javascript
 stockApi=/product/nextProduct?currentProductId=1%26path=http://192.168.0.12:8080/admin
@@ -53,7 +72,7 @@ stockApi=/product/nextProduct?currentProductId=1%26path=http://192.168.0.12:8080
 
 <figure><img src="../../.gitbook/assets/image (331).png" alt=""><figcaption></figcaption></figure>
 
-Une fois l’accès à l’interface admin obtenu via cette redirection, on supprime l’utilisateur _carlos_ :
+Once access to the admin interface is obtained via this redirection, the user  carlos  is deleted:
 
 {% code overflow="wrap" %}
 ```

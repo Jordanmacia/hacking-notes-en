@@ -1,17 +1,36 @@
 ---
+description: >-
+  XSS Reflected in HTML with Blocked Tags notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# XSS Reflected in HTML with Blocked Tags
 
-# XSS réfléchi dans le HTML avec balises bloquées
-
-### Reflected XSS into HTML context with most tags and attributes blocked
+### Reflected XSS Into HTML Context with Most Tags and Attributes Blocked
 
 {% embed url="https://portswigger.net/web-security/cross-site-scripting/contexts/lab-html-context-with-most-tags-and-attributes-blocked" %}
 
-Ce lab contient une vulnérabilité XSS réfléchie dans la fonctionnalité de recherche, mais un pare-feu applicatif (WAF) bloque les vecteurs XSS les plus courants.\
-Pour résoudre le lab, il faut contourner le WAF et déclencher la fonction `print()`.
+This lab contains a reflected XSS vulnerability in the search feature, but an Application Firewall (WAF) blocks the most common XSS vectors. \
+To solve the lab, you must bypass the WAF and trigger the `print()` function.
 
-* En essayant des payloads classiques comme `<h1>test</h1>`, `<img` ou `<script` la réponse est : « Tag is not allowed ».
+* Trying classic payloads like `<h1>test</h1>`, `<img` or `<script` the answer is: "Tag is not allowed".
 
 ```html
 <h1>test</h1>
@@ -22,15 +41,15 @@ Pour résoudre le lab, il faut contourner le WAF et déclencher la fonction `pri
 
 <figure><img src="../../.gitbook/assets/{FDEFD10E-15D9-4AA6-A8D8-994D16FE6FB8}.png" alt=""><figcaption></figcaption></figure>
 
-* J’ai intercepté la page avec Burp Suite et lancé un envoi via Intruder.
+* I intercepted the page with Burp Suite and launched a mailing via Intruder.
 
 <figure><img src="../../.gitbook/assets/{B68E8A9C-1169-47D0-A82D-D0A7D50DF3C8}.png" alt=""><figcaption></figcaption></figure>
 
-J’ai copié dans la cheat-sheet de portswigger les types d’attributs événementiels (event handlers) et testé plusieurs d’entre eux.
+I copied the types of event attributes (event handlers) and tested several of them into the cheatsheet of portswigger.
 
 <figure><img src="../../.gitbook/assets/{EDCFB912-406E-4722-9A0E-22D04169E2B8}.png" alt=""><figcaption></figcaption></figure>
 
-* J’obtiens une réponse HTTP 200 pour le paramètre `search` (pas d’erreur renvoyée dans le body).
+* J
 
 <figure><img src="../../.gitbook/assets/{683E13E5-91F9-43CB-A820-ED7531B53CCA}.png" alt=""><figcaption></figcaption></figure>
 
@@ -48,19 +67,19 @@ J’ai copié dans la cheat-sheet de portswigger les types d’attributs événe
 
 <figure><img src="../../.gitbook/assets/{3C54AE6F-BB39-40F9-9EBA-2A330CD5CE85}.png" alt=""><figcaption></figcaption></figure>
 
-* J’ai filtré/essayé plusieurs attributs d’événements et je me suis focalisé sur `onresize`.
+* I have filtered/tried several attributes of events and I have focused on `onresize`.
 
 ```javascript
 <body onresize=alert(0)>
 ```
 
-Payload testé et exploitation :
+Payload tested and operated:
 
 * Injection directe : `<body onresize=alert(0)>` — en redimensionnant (zoom molette) l’alerte apparaît.
 
 <figure><img src="../../.gitbook/assets/{1D3850E3-B9F1-4B5B-8B33-8E81B9D72F93}.png" alt=""><figcaption></figcaption></figure>
 
-Objectif final : appeler `print()` au lieu de `alert()` :
+Final goal: Call `print()` instead of `alert()`:
 
 ```javascript
 <body onresize=print()>
@@ -68,15 +87,15 @@ Objectif final : appeler `print()` au lieu de `alert()` :
 
 <figure><img src="../../.gitbook/assets/{AEF30A82-BE9C-4936-8F00-A31186A9E76D}.png" alt=""><figcaption></figcaption></figure>
 
-URL exploit envoyée à la victime :
+URL exploit sent to victim:
 
 ```javascript
 https://0a8500230379f8e980d8032300850075.web-security-academy.net/?search=
 ```
 
-Livraison via iframe et déclenchement automatique :
+Delivery via iframe and automatic trigger:
 
-* Pour forcer l’événement `onresize` au chargement dans l’iframe, on modifie la largeur de l’iframe depuis son attribut `onload` :
+* To force the `onresize` event to load in the frame, the width of the frame is changed from its `onload` attribute:
 
 {% code overflow="wrap" %}
 ```javascript
@@ -86,7 +105,7 @@ Livraison via iframe et déclenchement automatique :
 
 <figure><img src="../../.gitbook/assets/{FF3EE0E1-7039-49F7-BA80-331D36E8E7AD}.png" alt=""><figcaption></figcaption></figure>
 
-et version avec ajustement width au chargement :
+and version with width adjustment at loading:
 
 {% code overflow="wrap" %}
 ```javascript
@@ -96,4 +115,4 @@ et version avec ajustement width au chargement :
 
 <figure><img src="../../.gitbook/assets/{928F5094-88FF-4997-BF4E-64828C5932D1}.png" alt=""><figcaption></figcaption></figure>
 
-Résumé : contournement du WAF en injectant un attribut d’événement autorisé (`onresize`) qui appelle `print()`, puis livraison via iframe avec `onload` qui change la taille pour déclencher `onresize`.
+Summary: WAF bypass by injecting an authorized event attribute (`onresize`) that calls `print()`, then delivery via iframe with `onload` that changes the size to trigger `onresize`.

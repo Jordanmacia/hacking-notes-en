@@ -1,39 +1,58 @@
 ---
+description: >-
+  Bypass of Access Control Based on HTTP Method notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: user-lock
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Bypass of Access Control Based on HTTP Method
 
-# Contournement du contrôle d’accès basé sur la méthode HTTP
-
-### Method-based access control can be circumvented
+### Method-based Access Control Can Be Circumvented
 
 {% embed url="https://portswigger.net/web-security/access-control/lab-method-based-access-control-can-be-circumvented" %}
 
-Dans ce laboratoire, les contrôles d’accès reposent en partie sur la méthode HTTP utilisée. Après s’être connecté avec les identifiants _administrator:admin_, on peut observer librement le panneau d’administration.
+In this lab, access controls are partly based on the HTTP method used. After connecting with _administrator:admin_ identifiers, the administration panel can be freely observed.
 
-L’objectif est de se connecter avec les identifiants _wiener:peter_ et d’exploiter la mauvaise implémentation du contrôle pour s’attribuer le rôle d’administrateur.
+The goal is to connect with _wiener:peter_ identifiers and exploit the wrong implementation of the control to assign the role of administrator.
 
 <figure><img src="../../.gitbook/assets/{8AB498A1-1904-4707-905C-D860EE732248}.png" alt=""><figcaption></figcaption></figure>
 
-Après connexion en tant qu’administrateur, on découvre l’interface permettant d’augmenter ou de diminuer les privilèges d’un utilisateur.\
-En interceptant la requête envoyée lors d’une modification :
+After connecting as an administrator, we discover the interface to increase or decrease the privileges of a user. \
+By intercepting the request sent during a modification:
 
 ```http
 POST /admin-roles
 username=carlos&action=upgrade
 ```
 
-on constate que cette action nécessite les droits admin lorsqu’elle est envoyée en **POST**.
+This action requires administrative fees when sent in **POST**.
 
-Cependant, lorsque l’on tente de reproduire cette requête avec la session de _wiener_, l’application renvoie un message d’accès refusé.
+However, when attempting to reproduce this request with the  wiener  session, the application returns a refused access message.
 
 <figure><img src="../../.gitbook/assets/{95C407C9-E23B-4E6C-932B-7CC6C121A993}.png" alt=""><figcaption></figcaption></figure>
 
-En revanche, si l’on remplace la méthode POST par **GET**, le contrôle échoue :
+However, if the POST method is replaced by **GET**, the control fails:
 
 ```http
 GET /admin-roles?username=wiener&action=upgrade
 ```
 
-Cette requête passe avec succès et retourne un **200 OK**, ce qui permet d’élever les privilèges de _wiener_ au rang d’administrateur.
+This request passes and returns a **200 OK**, which allows to raise the privileges of  wiener  to the rank of administrator.
 
 <figure><img src="../../.gitbook/assets/{3FA4D10C-6735-4843-B5E8-83635038B93A}.png" alt=""><figcaption></figcaption></figure>

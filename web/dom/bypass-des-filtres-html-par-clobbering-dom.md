@@ -1,23 +1,42 @@
 ---
+description: >-
+  HTML Filter Bypass via DOM Clobbering notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code-branch
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# HTML Filter Bypass via DOM Clobbering
 
-# Bypass des filtres HTML par clobbering DOM
-
-### Clobbering DOM attributes to bypass HTML filters
+### Clobbering DOM Attributes to Bypass HTML Filters
 
 {% embed url="https://portswigger.net/web-security/dom-based/dom-clobbering/lab-dom-clobbering-attributes-to-bypass-html-filters" %}
 
-Exploiter une faiblesse dans la librairie **HTMLJanitor** (utilisée par la fonction `loadCommentsWithHtmlJanitor`) pour contourner le filtrage HTML via **DOM clobbering** et forcer l’exécution de `print()` dans le navigateur de la victime. L’exécution automatique peut nécessiter l’utilisation de l’exploit server.
+Use a weakness in the **HTMLJanitor** library (used by `loadCommentsWithHtmlJanitor`) to bypass HTML filtering via **DOM clobbering** and force `print()` execution in the victim's browser. Automatic execution may require the use of the exploit server.
 
-La page utilise **HTMLJanitor** pour nettoyer du HTML utilisateur. Le nettoyeur :
+The page uses **HTMLJanitor** to clean user HTML. The cleaner:
 
 <figure><img src="../../.gitbook/assets/{F6977439-BEDA-46DD-B19B-DD05D74EF402}.png" alt=""><figcaption></figcaption></figure>
 
-* crée un document sandbox (`document.implementation.createHTMLDocument('')`) et y injecte le HTML à nettoyer ;
-* parcourt l’arbre via un `TreeWalker` et applique des règles de filtrage sur les nœuds et attributs ;
-* supprime les commentaires et désassemble certains éléments non autorisés, en réinsérant les enfants quand le tag est rejeté ;
-* valide les attributs selon une configuration `config.tags` et supprime les attributs non autorisés.
+* creates a sandbox document (`document.implementation.createHTMLDocument('')`) and injects the HTML to be cleaned;
+* travels the tree via a `TreeWalker` and applies filtering rules on nodes and attributes;
+* deletes comments and disassembles some unauthorized items, re-inserting children when the tag is rejected;
+* validates attributes according to `config.tags` configuration and removes unauthorized attributes.
 
 ```javascript
 (function (root, factory) {
@@ -201,7 +220,7 @@ La page utilise **HTMLJanitor** pour nettoyer du HTML utilisateur. Le nettoyeur 
 }));
 ```
 
-* Principe : injecter un fragment HTML qui crée ou écrase un identifiant d’élément attendu par le script page (par ex. un `<form id="x" tabindex=0 onfocus=...>`). En manipulant la navigation (hash `#x`) ou en forçant le focus, on déclenche l’attribut d’événement.
+* Principle: Inject an HTML fragment that creates or overwrites an item ID expected by the page script (e.g. a `<form id="x" tabindex=0 onfocus=...>`). By manipulating navigation (hash `#x`) or forcing focus, the event attribute is triggered.
 
 ```html
 <html>
@@ -213,7 +232,7 @@ La page utilise **HTMLJanitor** pour nettoyer du HTML utilisateur. Le nettoyeur 
 
 <figure><img src="../../.gitbook/assets/{0524BADA-3E4B-4489-B68A-DF04DDF0E080}.png" alt=""><figcaption></figcaption></figure>
 
-* Variante finale pour l’objectif (`print()`):
+* Final variant for the target (`print()`):
 
 ```html
 <html>
@@ -225,7 +244,7 @@ La page utilise **HTMLJanitor** pour nettoyer du HTML utilisateur. Le nettoyeur 
 
 <figure><img src="../../.gitbook/assets/{43907E37-FDFF-46F4-A3B7-5F69F495F819}.png" alt=""><figcaption></figcaption></figure>
 
-* Déclenchement automatique via un iframe hébergé sur l’exploit server : l’iframe charge la page vulnérable puis modifie sa `src` pour ajouter `#x`, provoquant le focus et l’exécution du handler `onfocus`. Exemple d’idée d’utilisation de l’exploit server :
+* Automatic triggering via an iframe hosted on the exploit server: iframe loads the vulnerable page and then modifies its `src` to add `#x`, causing focus and execution of the `onfocus` handler. Example of the idea of using the exploit server:
 
 {% code overflow="wrap" %}
 ```javascript

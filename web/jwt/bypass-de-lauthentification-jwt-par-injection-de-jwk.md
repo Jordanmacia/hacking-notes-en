@@ -1,26 +1,45 @@
 ---
+description: >-
+  JWT Authentication Bypass via JWK Injection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: id-card
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# JWT Authentication Bypass via JWK Injection
 
-# Bypass de l’authentification JWT par injection de JWK
-
-### JWT authentication bypass via jwk header injection
+### JWT Authentication Bypass via JWK Header Injection
 
 {% embed url="https://portswigger.net/web-security/jwt/lab-jwt-authentication-bypass-via-jwk-header-injection" %}
 
-**Description du laboratoire**
+**Description of lab**
 
-Ce laboratoire utilise un mécanisme d’authentification basé sur des JWT pour gérer les sessions.\
-Le serveur accepte le paramètre **`jwk`** dans l’en-tête du JWT, ce qui permet d’embarquer directement la clé publique utilisée pour la vérification de la signature.
+This lab uses a JWT-based authentication mechanism to manage sessions. \
+The server accepts the **`jwk`** parameter in the JWT header, which allows you to directly embed the public key used to check the signature.
 
-Cependant, l’implémentation est vulnérable : le serveur **ne vérifie pas si la clé JWK fournie provient d’une source fiable**. Il est donc possible de forger un token signé avec sa propre paire de clés.
+However, implementation is vulnerable: the server **does not check if the JWK key provided comes from a reliable source**. It is therefore possible to forge a token signed with its own pair of keys.
 
-Objectif du laboratoire :
+Lab objective:
 
-* Obtenir un accès au panneau d’administration `/admin`
-* Supprimer l’utilisateur **carlos**
+* Get access to `/admin` administration panel
+* Delete user **carlos**
 
-Identifiants fournis :
+Identifier provided:
 
 * `wiener:peter`
 
@@ -30,14 +49,14 @@ eyJraWQiOiJjZGJkMzY0YS1hNWNmLTRmOTAtOTk0My1iNzVmYTZkMGMxMWMiLCJhbGciOiJSUzI1NiJ9
 ```
 {% endcode %}
 
-**Analyse du JWT initial**
+** Initial JWT analysis**
 
-Le JWT fourni utilise l’algorithme **RS256**, ce qui indique une signature asymétrique (clé privée pour signer, clé publique pour vérifier).
+The JWT provided uses the **RS256** algorithm, indicating an asymmetric signature (private key to sign, public key to verify).
 
-En-tête (extrait) :
+Header (extract):
 
 * `alg`: RS256
-* `kid`: identifiant de clé
+* `kid`: Key ID
 
 Payload :
 
@@ -49,17 +68,17 @@ Payload :
 
 <figure><img src="../../.gitbook/assets/image (130).png" alt=""><figcaption></figcaption></figure>
 
-**Génération d’une nouvelle paire de clés RSA**
+**Generation of a new pair of RSA keys**
 
-À l’aide de **JWT Editor**, une nouvelle clé RSA est générée.\
-Cette clé contient notamment :
+Using **JWT Editor**, a new RSA key is generated. \
+This key includes:
 
 * `n` (modulus)
 * `e` (exponent)
 * `d`, `p`, `q`, etc.
 * un nouveau `kid`
 
-Cette paire de clés est entièrement contrôlée par l’attaquant.
+This pair of keys is fully controlled by the attacker.
 
 ```json
 {
@@ -69,7 +88,7 @@ Cette paire de clés est entièrement contrôlée par l’attaquant.
     "d": "Cqif4xcqhrkU_K_8RIiR4WL9VwzJ4K9hz8JQJx0XyBQrKxM197tEcOPMUeBOff3xnwgilj4bVllaknYZqBfRnc6rw-5JBbjqBpKfuQbev1DXBmx-tMTM49XNXCOj5kU_0ntORgTCRrGrHz9BqWGo1A4D43hk4QH2lW04QU8-fNZCbnhQ20J_LNpPcf1TYclMioVViA7_hoVCq7pEBu4upU-wlF3d5vIPNcKT7_PezJ7XoXklTibCHd8_5GpxlAEVrVmtXn_e4rUVlqgz7YFD2IwIipYS2Niu09BrYcly0p5YYaLFc47uNyqCxyh909i03DUNHQDMSnPN8uLw0Us5IQ",
     "e": "AQAB",
     "kid": "91a29816-fb22-4e6a-a857-e58aab82febc",
-    "qi": "JsV1YLq9JkjFGsIwuewdLXp54xYdnAU1B_Y3Pm-cWAGB7KSg2J913iZvy5X3Wf_barFz7Fl6GU5VM9NqV8-4FLjEJbO2dMYMfzeqzXE21VkVVLV_egRzMj1ULjRNcz7h89NwJ3UkAbS52fCvXlZz5LnGcn84XjLV-QZm4EtNLoo",
+    "qi": "JsV1YLq9JkjFGsIwuewdLXp54xYdnUser-Agent1B_Y3Pm-cWAGB7KSg2J913iZvy5X3Wf_barFz7Fl6GU5VM9NqV8-4FLjEJbO2dMYMfzeqzXE21VkVVLV_egRzMj1ULjRNcz7h89NwJ3UkAbS52fCvXlZz5LnGcn84XjLV-QZm4EtNLoo",
     "dp": "q6LX5Z34EIYJpACLo9mF-2z1xDBLAJoWb51_B7XxVvjSLmfMSE7-AIvRJZdyFv1vVVPbi8QVgOJjTg1UNdbpLMAWQ2NMqlBtxZk6XsNXWJY-VKylv0UIUeOE6rZT5TkTDuoYTETQIvIsdYrBPRfSTPcy9x_l-75mRsIyduvIsNk",
     "dq": "ZrvJqHySNBOY8fNuv5bs_B9zyHYybp0kREakjcNsyUa2ajnbPP0qvcDMmW7vldkUpB08QQ0n8k1z-SI9UeiubWE6eI16NZYZJjdJtfYtzbXqINOMuNm3eeuZCs_-IgYttV2p6xrYB1tK76c-OxtkTLY6pKdY2-pfpHf9F5yC9UE",
     "n": "xoTZurTfaq6fa_IHNDTr72cgNt1918ADbf5bTMEUQYwDXUdkYHzbXK_JaVZnJjV7VTsQ41TICA2ZXkhJ7mRXfqp3P-97TINyT_dvxyZzp5Mvp39PKAhqHsneIRD49GN10oCSxED9bplQVNuP7xJnUzMyJN65AQZ2pv2OzF0JViV37m80rvmM2gZRAq_OsZx8UJczaBYo2WAB5q4OQursOnUEv17_Hdv3PyBwkekHYYbjZNqu_g7ltmog53SIRtpXNP4hOTQ78SlrEEDVAw7LQ0TVQ1zA3XgoND-1VFldznY2cgjM56lLpy1oQErqBIllMERCyRMBe-ebMaR893QsNQ"
@@ -80,7 +99,7 @@ Cette paire de clés est entièrement contrôlée par l’attaquant.
 
 **Modification du payload**
 
-Le champ `sub` est modifié afin d’usurper l’identité de l’administrateur :
+The `sub` field is modified to usurp the administrator's identity:
 
 ```json
 {
@@ -90,26 +109,26 @@ Le champ `sub` est modifié afin d’usurper l’identité de l’administrateur
 }
 ```
 
-**Injection du JWK dans l’en-tête**
+**Injection of JWK into the header**
 
-Dans l’en-tête du JWT, un champ **`jwk`** est ajouté.
+In the header of the JWT, a field **`jwk`** is added.
 
-Il contient la clé publique RSA correspondant à la clé privée utilisée pour signer le token.
+It contains the RSA public key corresponding to the private key used to sign the token.
 
-Ainsi, le JWT :
+Thus, the JWT:
 
-* déclare sa propre clé de vérification,
-* est signé avec la clé privée associée,
-* et reste cohérent du point de vue cryptographique.
+* declares its own verification key,
+* is signed with the associated private key,
+* and remains cryptographically consistent.
 
-Le serveur accepte cette clé sans vérifier son origine.
+The server accepts this key without checking its origin.
 
 <figure><img src="../../.gitbook/assets/image (132).png" alt=""><figcaption></figcaption></figure>
 
 **Signature du token**
 
-Le JWT est signé avec la clé privée générée précédemment.\
-La signature est donc valide **selon la clé JWK embarquée** dans l’en-tête.
+The JWT is signed with the previously generated private key. \
+The signature is therefore valid **according to the JWK key embedded** in the header.
 
 <figure><img src="../../.gitbook/assets/image (133).png" alt=""><figcaption></figcaption></figure>
 
@@ -119,11 +138,11 @@ eyJraWQiOiI5MWEyOTgxNi1mYjIyLTRlNmEtYTg1Ny1lNThhYWI4MmZlYmMiLCJ0eXAiOiJKV1QiLCJh
 ```
 {% endcode %}
 
-**Résultat**
+**Result**
 
-Le serveur accepte le JWT forgé.\
-L’accès au panneau `/admin` est accordé avec les privilèges administrateur.
+Server accepts forged JWT. \
+Access to the `/admin` panel is granted with the admin privileges.
 
-L’utilisateur **carlos** peut alors être supprimé, ce qui valide le laboratoire
+User **carlos** can then be deleted, which validates the lab
 
 <figure><img src="../../.gitbook/assets/image (134).png" alt=""><figcaption></figcaption></figure>

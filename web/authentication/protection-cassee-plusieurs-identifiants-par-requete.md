@@ -1,19 +1,38 @@
 ---
+description: >-
+  Broken Brute-Force Protection with Multiple Credentials per Request notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Broken Brute-Force Protection with Multiple Credentials per Request
 
-# Protection cassée : plusieurs identifiants par requête
-
-### Broken brute-force protection, multiple credentials per request
+### Broken Brute-force Protection, Multiple Credentials Per Request
 
 {% embed url="https://portswigger.net/web-security/authentication/password-based/lab-broken-brute-force-protection-multiple-credentials-per-request" %}
 
-Ce laboratoire présente une faille logique dans le mécanisme de protection contre les attaques par force brute.\
-L’objectif est de **retrouver le mot de passe de l’utilisateur Carlos** et d’accéder à sa page **My account**.
+This lab presents a logical flaw in the protection mechanism against brute force attacks. \
+The objective is to **find the password of the user carlos** and access its page **My account**.
 
-* **Utilisateur cible** : `carlos`
-* **Liste de mots de passe candidats** : fournie par le laboratoire
-* **Point d’entrée** : formulaire de connexion
+* **Target user**: `carlos`
+* **List of candidate passwords**: provided by the lab
+* **Entry point**: login form
 
 {% embed url="https://portswigger.net/web-security/authentication/auth-lab-passwords" %}
 
@@ -21,7 +40,7 @@ L’objectif est de **retrouver le mot de passe de l’utilisateur Carlos** et d
 
 **Observation du fonctionnement**
 
-Lors de l’analyse du formulaire de connexion, on constate que la requête envoyée au serveur est au format **JSON**, avec les champs suivants :
+When analyzing the login form, the request sent to the server is in **JSON** format, with the following fields:
 
 ```json
 {
@@ -30,11 +49,11 @@ Lors de l’analyse du formulaire de connexion, on constate que la requête envo
 }
 ```
 
-La protection anti-bruteforce semble reposer sur le nombre de **requêtes HTTP** envoyées, et non sur le nombre de **tentatives de mots de passe réellement testées**.
+The anti-bruteforce protection appears to be based on the number of ** HTTP requests** sent, not the number of ** actually tested passwords**.
 
-**Exploitation de la faille logique**
+**Operating logical fault**
 
-Au lieu d’envoyer une requête par mot de passe, il est possible de transmettre **plusieurs mots de passe dans une seule requête**, en utilisant un tableau JSON pour le champ `password`.
+Instead of sending a password query, it is possible to transmit **several passwords in a single query**, using a JSON array for the `password` field.
 
 {% code overflow="wrap" %}
 ```json
@@ -45,6 +64,6 @@ Au lieu d’envoyer une requête par mot de passe, il est possible de transmettr
 ```
 {% endcode %}
 
-Le serveur **accepte la requête** et teste l’ensemble des mots de passe contenus dans le tableau, **sans déclencher de mécanisme de blocage**.
+The server ** accepts the request** and tests all the passwords contained in the array, **without triggering a blocking mechanism**.
 
 <figure><img src="../../.gitbook/assets/{98F12D38-6A42-458B-93B0-ED4D46A781AA}.png" alt=""><figcaption></figcaption></figure>

@@ -1,20 +1,39 @@
 ---
+description: >-
+  SSRF with Blacklist-Based Filtering notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: server
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# SSRF with Blacklist-Based Filtering
 
-# SSRF avec filtre basé sur une blacklist
-
-### SSRF with blacklist-based input filter
+### SSRF with Blacklist-based Input Filter
 
 {% embed url="https://portswigger.net/web-security/ssrf/lab-ssrf-with-blacklist-filter" %}
 
-Le laboratoire propose une fonction de vérification de stock qui permet de récupérer des données depuis un système interne.\
-L’objectif est d’accéder à l’interface d’administration située sur `http://localhost/admin` et de supprimer l’utilisateur **carlos**.\
-Deux mécanismes de défense faibles basés sur blacklist doivent être contournés.
+The lab offers a stock verification function that allows recovery of data from an internal system. \
+The objective is to access the administration interface on `HTTP://localhost/admin` and delete the user **carlos**. \
+Two blacklist-based weak defence mechanisms must be bypassed.
 
-#### Analyse et contournement
+#### Analysis and Circumvention
 
-Lorsque l’on remplace le paramètre `stockApi` pour pointer directement vers l’admin locale, la requête est refusée :
+When replacing the `stockApi` parameter to point directly to the local admin, the query is refused:
 
 ```
 stockApi=https://localhost/admin
@@ -22,20 +41,20 @@ stockApi=https://localhost/admin
 
 <figure><img src="../../.gitbook/assets/image (327).png" alt=""><figcaption></figcaption></figure>
 
-Pour contourner la blacklist sur `localhost`, plusieurs variantes d’adresses internes sont testées :
+To bypass the blacklist on `localhost`, several variants of internal addresses are tested:
 
 * `https://127.0.0.1`
 * `https://127.13.55.222`
 * `https://127.0.1`
 
-Ces tentatives échouent également.
+These attempts also fail.
 
-On essaye alors des représentations **hexadécimales** ou **décimales** de l’adresse :
+We then try **hexadecimal** or **decimal** representations of the address:
 
 * `https://0x7F.0x0.0x1`
 * `https://2130706433`
 
-La détection bloque toujours le chemin `/admin`, ce qui indique que la défense cible principalement cette chaîne spécifique.
+Detection always blocks the `/admin` path, which indicates that the defense primarily targets this specific string.
 
 <figure><img src="../../.gitbook/assets/image (328).png" alt=""><figcaption></figcaption></figure>
 

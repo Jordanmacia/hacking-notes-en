@@ -1,9 +1,41 @@
 ---
+description: >-
+  File upload bypass, web shell upload, race conditions, validation bypass, and server-side execution.
 icon: file-arrow-up
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# File Upload
 
-# Téléversement de fichiers
+File Upload notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 
-### Toutes les notes
+## Keywords
 
-<table><thead><tr><th data-type="content-ref"></th></tr></thead><tbody><tr><td><a href="web-shell-par-condition-de-course.md">web-shell-par-condition-de-course.md</a></td></tr></tbody></table>
+File upload bypass, web shell upload, race conditions, validation bypass, and server-side execution.
+
+## Testing Workflow
+
+1. Identify the vulnerable feature and the relevant request, parameter, header, cookie, or browser-side sink.
+2. Reproduce the behavior in Burp Suite with a minimal payload before escalating the attack.
+3. Validate impact with a clear proof of concept, such as account access, data disclosure, code execution, SSRF, or state change.
+4. Keep payloads, URLs, tokens, and lab credentials unchanged while documenting the exploitation path.
+
+## Labs
+
+<table><thead><tr><th data-type="content-ref"></th></tr></thead><tbody><tr><td><a href="web-shell-par-condition-de-course.md">Web Shell Par Condition De Course</a></td></tr></tbody></table>

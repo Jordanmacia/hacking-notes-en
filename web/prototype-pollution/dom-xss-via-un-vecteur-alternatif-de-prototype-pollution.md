@@ -1,53 +1,72 @@
 ---
+description: >-
+  DOM XSS via an Alternative Prototype Pollution Vector notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code-branch
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# DOM XSS via an Alternative Prototype Pollution Vector
 
-# DOM XSS via un vecteur alternatif de prototype pollution
-
-### DOM XSS via an alternative prototype pollution vector
+### DOM XSS via an Alternative Prototype Pollution Vector
 
 {% embed url="https://portswigger.net/web-security/prototype-pollution/client-side/lab-prototype-pollution-dom-xss-via-an-alternative-prototype-pollution-vector" %}
 
-#### Contexte du lab
+#### Lab Context
 
-L’application exécute du JavaScript côté navigateur et construit certains objets à partir des paramètres d’URL. Le but est de **polluer `Object.prototype`** (donc d’injecter une propriété qui sera héritée par d’autres objets), puis de trouver un **“gadget”** dans le code qui réutilise cette propriété d’une façon dangereuse (ici via `eval`), afin d’exécuter `alert()`.
+The application executes JavaScript on the browser side and builds certain objects from the URL settings. The goal is to **polute `Object.prototype`** (so inject a property that will be inherited by other objects), and then find a **
 
-#### Analyse de la source de pollution
+#### Source of Pollution Analysis
 
 **Test initial (non fonctionnel)**
 
-Le premier test consiste à injecter une propriété via l’URL :
+The first test is to inject a property via URL:
 
 <pre class="language-javascript"><code class="lang-javascript"><strong>/?__proto__[foo]=bar
 </strong></code></pre>
 
-Après vérification dans la console :
+After checking the console:
 
 ```javascript
-console.log({}.foo) 
+console.log({}.foo)
 ```
 
-Le résultat est `undefined`, et aucune propriété n’apparaît dans `Object.prototype`.
+The result is `undefined`, and no property appears in `Object.prototype`.
 
 <figure><img src="../../.gitbook/assets/image (116).png" alt="" width="563"><figcaption></figcaption></figure>
 
-Conclusion : le parseur de paramètres utilisé par l’application **ne traite pas la notation avec crochets** pour `__proto__`.
+Conclusion: The parameter parser used by the application ** does not handle the notation with hooks** for `__proto__`.
 
 ```javascript
-Object.prototype 
+Object.prototype
 ```
 
 <figure><img src="../../.gitbook/assets/image (117).png" alt=""><figcaption></figcaption></figure>
 
 **Vecteur alternatif fonctionnel**
 
-En utilisant une notation avec un point :
+Using a notation with a point:
 
 ```javascript
 ?__proto__.foo=bar
 ```
 
-Cette fois-ci :
+This time:
 
 ```javascript
 console.log({}.foo)
@@ -57,11 +76,11 @@ Retourne bien `bar`.
 
 <figure><img src="../../.gitbook/assets/image (118).png" alt="" width="563"><figcaption></figcaption></figure>
 
-La pollution de `Object.prototype` fonctionne avec ce format, ce qui indique que le parseur accepte la notation `__proto__.clé`.
+`Object.prototype` pollution works with this format, indicating that the parser accepts `__proto__.clé` notation.
 
-#### Identification du gadget
+#### Identification Du Gadget
 
-Le fichier `searchLoggerAlternative.js` contient le code suivant :
+The `searchLoggerAlternative.js` file contains the following code:
 
 ```javascript
 async function logQuery(url, params) {
@@ -91,31 +110,31 @@ async function searchLogger() {
 window.addEventListener("load", searchLogger);
 ```
 
-Points clés :
+Key Points:
 
-* `manager.sequence` peut être hérité depuis `Object.prototype`.
-* Sa valeur est intégrée **directement dans une chaîne passée à `eval()`**.
-* Aucune validation n’est effectuée sur le type ou le contenu.
+* `manager.sequence` can be inherited from `Object.prototype`.
+* Its value is integrated **directly into a chain passed to `eval()`**.
+* No validation is performed on the type or content.
 
 `eval()` constitue donc un **gadget exploitable**.
 
 #### Exploitation
 
-On pollue la propriété `sequence` sur le prototype global :
+The `sequence` property is polluted on the global prototype:
 
 ```javascript
 ?__proto__.sequence=alert(1) -
 ```
 
-Déroulement :
+Conduct:
 
-* `manager.sequence` récupère la valeur polluée depuis `Object.prototype`.
-* L’opération `a + 1` transforme la chaîne en `alert(1) -1`.
-* Cette valeur est injectée dans la chaîne exécutée par `eval()`.
+* `manager.sequence` recovers the polluted value from `Object.prototype`.
+* The `a + 1` operation turns the chain into `alert(1) -1`.
+* This value is injected into the string executed by `eval()`.
 
-Résultat :
+Outcome:
 
-* `alert(1)` est exécuté au chargement de la page.
-* Le **DOM XSS est déclenché avec succès**.
+* `alert(1)` is executed when loading the page.
+* The **DOM XSS is successfully triggered**.
 
 <figure><img src="../../.gitbook/assets/image (119).png" alt=""><figcaption></figcaption></figure>

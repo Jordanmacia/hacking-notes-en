@@ -1,19 +1,38 @@
 ---
+description: >-
+  SSTI Information Disclosure via Python User Objects notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: brackets-curly
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# SSTI Information Disclosure via Python User Objects
 
-# SSTI avec filtrage d'informations via des objets utilisateur (python)
-
-### Server-side template injection with information disclosure via user-supplied objects
+### Server-side Template Injection with Information Disclosure via User-supplied Objects
 
 {% embed url="https://portswigger.net/web-security/server-side-template-injection/exploiting/lab-server-side-template-injection-with-information-disclosure-via-user-supplied-objects" %}
 
-Objectif du lab : exploiter une SSTI provoquée par la manière dont un objet est passé au template, afin de récupérer des données sensibles, en particulier la clé secrète du framework.\
-On dispose d’un compte : `content-manager : C0nt3ntM4n4g3r`.
+The purpose of the lab is to use an SSTI caused by the way an object has passed to the template to retrieve sensitive data, especially the secret key of the framework. \
+We have an account: `content-manager: C0nt3ntM4n4g3r`.
 
-#### Analyse et identification de la SSTI
+#### Analysis and Identification of ITST
 
-On commence par provoquer une erreur dans le moteur de template avec l’expression suivante :
+The first step is to cause an error in the template engine with the following expression:
 
 ```
 {{}}
@@ -21,25 +40,25 @@ On commence par provoquer une erreur dans le moteur de template avec l’express
 
 <figure><img src="../../.gitbook/assets/image (297).png" alt=""><figcaption></figcaption></figure>
 
-* Cela permet de confirmer qu’on peut injecter du code de template côté serveur.
+* This confirms that we can inject server-side template code.
 
 {% embed url="https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Server%20Side%20Template%20Injection/Python.md#django---basic-injection" %}
 
-On essaie ensuite d’afficher davantage d’informations de débogage en injectant :\
+Then try to display more debugging information by injecting:\
 `{% debug %}`
 
 ```python
 {% debug %}
 ```
 
-* Cependant, aucune information intéressante ou sensible n’apparaît dans la sortie.
+* However, no interesting or sensitive information appears in the output.
 
 <figure><img src="../../.gitbook/assets/image (298).png" alt=""><figcaption></figcaption></figure>
 
-#### Récupération de la clé secrète
+#### Recovery of Secret Key
 
-* Comme l’objet passé au template donne accès à la configuration, on tente de lire directement la clé secrète du framework via les paramètres :\
-  `{{settings.SECRET_KEY}}`
+* Since the object passed to the template gives access to the configuration, one tries to read directly the secret key of the framework via the parameters: \
+`{{settings.SECRET_KEY}}`
 
 ```python
 {{settings.SECRET_KEY}}
@@ -47,6 +66,6 @@ On essaie ensuite d’afficher davantage d’informations de débogage en inject
 
 <figure><img src="../../.gitbook/assets/image (299).png" alt=""><figcaption></figcaption></figure>
 
-* Cette expression révèle la **secret key** utilisée par le framework.
+* This expression reveals the **secret key** used by the framework.
 
-On soumet alors cette valeur au laboratoire pour le valider.
+This value is then submitted to the lab for validation.

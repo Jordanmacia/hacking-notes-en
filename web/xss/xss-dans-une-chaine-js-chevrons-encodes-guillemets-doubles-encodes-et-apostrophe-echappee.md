@@ -1,25 +1,44 @@
 ---
+description: >-
+  XSS in a JavaScript String with Encoded Angle Brackets, Encoded Double Quotes, and Escaped Apostrophe notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# XSS in a JavaScript String with Encoded Angle Brackets, Encoded Double Quotes, and Escaped Apostrophe
 
-# XSS dans une chaîne JS — chevrons encodés, guillemets doubles encodés et apostrophe échappée
-
-### Reflected XSS into a JavaScript string with angle brackets and double quotes HTML-encoded and single quotes escaped
+### Reflected XSS Into a JavaScript String with Angle Brackets and Double Quotes HTML-encoded and Single Quotes Escaped
 
 {% embed url="https://portswigger.net/web-security/cross-site-scripting/contexts/lab-javascript-string-angle-brackets-double-quotes-encoded-single-quotes-escaped" %}
 
-Ce laboratoire contient une vulnérabilité XSS réfléchi : la valeur de recherche est insérée dans une chaîne JavaScript. Les chevrons `<`/`>` et les guillemets doubles sont HTML-encodés, et les apostrophes simples sont échappées. L’objectif : sortir de la chaîne JavaScript et appeler `alert()`.
+This lab contains a reflected XSS vulnerability: the search value is inserted into a JavaScript string. `<`/`>` and double quotes are HTML-encoded, and single quotes are escaped. Target: Get out of the JavaScript string and call `alert()`.
 
-Extrait du script observé
+Extract from the observed script
 
 ```javascript
 var searchTerms = '&lt;/h1&gt;\'';
     document.write('<img src="/resources/images/tracker.gif?searchTerms='+encodeURIComponent(searchTerms)+'">');
 ```
 
-Contraintes observées
+Observed constraints
 
-* L’apostrophe simple est échappée (`\'`).
+* Simple apostrophe is escaped (`\'`).
 
 ```javascript
 test'

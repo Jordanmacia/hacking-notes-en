@@ -1,40 +1,59 @@
 ---
+description: >-
+  Source Code Disclosure via Backup Files notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: eye
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Source Code Disclosure via Backup Files
 
-# Divulgation du code source via des fichiers de sauvegarde
-
-### Source code disclosure via backup files
+### Source Code Disclosure via Backup Files
 
 {% embed url="https://portswigger.net/web-security/information-disclosure/exploiting/lab-infoleak-via-backup-files" %}
 
-**Description du laboratoire**
+**Description of lab**
 
-Ce laboratoire expose le code source de l’application à travers des **fichiers de sauvegarde** stockés dans un répertoire caché.\
-L’objectif est d’identifier et de soumettre le **mot de passe de la base de données**, qui est codé en dur dans le code source divulgué.
+This lab exposes the source code of the application through **backup files** stored in a hidden directory. \
+The objective is to identify and submit the **password of the database**, which is hardcoded in the disclosed source code.
 
-**Étapes de l’exploitation**
+**Operation stages**
 
-**Découverte de contenu**\
-À l’aide de **Burp Suite** (fonction _Discover Content_), on analyse les chemins accessibles de l’application.
+**Discovery of content**\
+Using **Burp Suite** (function  Discover Content ), we analyze the accessible paths of the application.
 
 <figure><img src="../../.gitbook/assets/image (199).png" alt=""><figcaption></figcaption></figure>
 
-**Identification d’un répertoire sensible**\
-L’analyse révèle l’existence d’un répertoire caché nommé **backup**.
+**Identification of a sensitive directory**\
+Analysis reveals the existence of a hidden directory named **backup**.
 
 <figure><img src="../../.gitbook/assets/image (201).png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/image (200).png" alt=""><figcaption></figcaption></figure>
 
-**Accès aux fichiers de sauvegarde**\
-Dans ce répertoire, un fichier de sauvegarde avec une extension `.bk` est accessible.\
-Il contient du **code Java** exposé.
+**Access to backup files**\
+In this directory, a backup file with an extension `.bk` is accessible. \
+It contains ** Java code** explained.
 
 <figure><img src="../../.gitbook/assets/image (202).png" alt=""><figcaption></figcaption></figure>
 
-**Analyse du code divulgué**\
-Le fichier révèle des informations de connexion à une base de données **PostgreSQL**, avec des identifiants codés en dur.
+**Disclosed code analysis**\
+The file reveals login information to a **PostgreSQL** database, with hardcoded identifiers.
 
 <figure><img src="../../.gitbook/assets/image (203).png" alt=""><figcaption></figcaption></figure>
 

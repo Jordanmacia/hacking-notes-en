@@ -1,29 +1,48 @@
 ---
+description: >-
+  Insecure Direct Object References notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: user-lock
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Insecure Direct Object References
 
-# Références directes non sécurisées aux objets
-
-### Insecure direct object references
+### Insecure Direct Object References
 
 {% embed url="https://portswigger.net/web-security/access-control/lab-insecure-direct-object-references" %}
 
-**Objectif du lab :** Les journaux de chat des utilisateurs sont stockés directement sur le système de fichiers du serveur et récupérés via des URL statiques. L’objectif est de trouver le mot de passe de l’utilisateur **carlos** puis de se connecter à son compte.
+**Lab target:** User chat logs are stored directly on the server file system and recovered via static URLs. The goal is to find the user's password **carlos** and then log in to his account.
 
 <figure><img src="../../.gitbook/assets/image (279).png" alt="" width="563"><figcaption></figcaption></figure>
 
-On observe une fonctionnalité de messagerie avec une option permettant de télécharger la transcription du chat via une requête **GET**.
+An email feature is observed with an option to download the chat transcription via a **GET** request.
 
 <figure><img src="../../.gitbook/assets/image (280).png" alt=""><figcaption></figcaption></figure>
 
-L’URL prend la forme suivante :
+The URL is as follows:
 
 ```
 /download-transcript/1.txt
 ```
 
-En modifiant simplement l’identifiant du fichier dans l’URL, il est possible d’accéder aux transcriptions d’autres utilisateurs sans aucune protection. Par exemple :
+By simply changing the file identifier in the URL, it is possible to access transcripts from other users without any protection. For example:
 
 <figure><img src="../../.gitbook/assets/image (281).png" alt=""><figcaption></figcaption></figure>
 
-Ce fichier expose le contenu d’une conversation contenant **le mot de passe de carlos**.
+This file displays the content of a conversation containing **the carlos password**.

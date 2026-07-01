@@ -1,20 +1,39 @@
 ---
+description: >-
+  XSS Reflected in HTML without Encoding notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# XSS Reflected in HTML without Encoding
 
-# XSS réfléchi dans du HTML sans encodage
-
-### Reflected XSS into HTML context with nothing encoded
+### Reflected XSS Into HTML Context with Nothing Encoded
 
 {% embed url="https://portswigger.net/web-security/cross-site-scripting/reflected/lab-html-context-nothing-encoded" %}
 
-Le laboratoire présente une vulnérabilité XSS réfléchie basique dans la fonction de recherche. La chaîne renvoyée par l’application s’insère dans le contexte HTML sans aucune transformation.
+The lab has a basic XSS reflected vulnerability in the search function. The string returned by the application inserts into the HTML context without any transformation.
 
 <figure><img src="../../.gitbook/assets/{8806A36C-D64A-499F-BA3D-B13ADA10D4EA}.png" alt=""><figcaption></figcaption></figure>
 
-#### Exemple de payload
+#### Exemple De Payload
 
-Exploiter la vulnérabilité par une attaque XSS réfléchie qui exécute la fonction `alert`.
+Exploit vulnerability by a reflected XSS attack that executes the `alert` function.
 
 ```javascript
 <script>alert("xss")</script>

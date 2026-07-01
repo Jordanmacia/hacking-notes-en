@@ -1,27 +1,46 @@
 ---
+description: >-
+  Injection of Arbitrary Objects in Php notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: box-open
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Injection of Arbitrary Objects in Php
 
-# Injection d’objets arbitraires en PHP
-
-### Arbitrary object injection in PHP
+### Arbitrary Object Injection in PHP
 
 {% embed url="https://portswigger.net/web-security/deserialization/exploiting/lab-deserialization-arbitrary-object-injection-in-php" %}
 
-**Description du laboratoire**
+**Description of lab**
 
-Ce laboratoire utilise un mécanisme de session basé sur la **sérialisation PHP** et est vulnérable à une **injection d’objets arbitraires**.\
-L’objectif est de **fabriquer et injecter un objet sérialisé malveillant** afin de supprimer le fichier `morale.txt` situé dans le répertoire personnel de Carlos.
+This lab uses a session mechanism based on PHP** serialization and is vulnerable to a ** injection of arbitrary objects**. \
+The goal is to **make and inject a malicious serialized object** in order to delete the `morale.txt` file located in Carlos' personal directory.
 
-Identifiants fournis :
+Identifier provided:
 
-* **Utilisateur** : `wiener`
-* **Mot de passe** : `peter`
+* **User**: `wiener`
+* **Password**: `peter`
 
-**Connexion et observation de la session**
+**Connecting and observing the session**
 
-Après connexion avec les identifiants fournis, une **cookie de session** est définie.\
-Son contenu est un objet PHP sérialisé de type `User`, par exemple :
+After connecting to the provided identifiers, a **session cookie** is set. \
+Its content is a serialized PHP object of type `User`, for example:
 
 {% code overflow="wrap" %}
 ```json
@@ -29,23 +48,23 @@ O:4:"User":2:{s:8:"username";s:6:"wiener";s:12:"access_token";s:32:"v2rpyke9b13y
 ```
 {% endcode %}
 
-Cela confirme que l’application **désérialise directement des objets PHP contrôlables par l’utilisateur**.
+This confirms that the ** application deseriates PHP objects that can be controlled by the user**.
 
-**Accès au code source**
+**Access to source code**
 
-Dans le code HTML de l’application, un commentaire attire l’attention :
+In the HTML code of the application, a comment draws attention:
 
 ```html
  <!-- TODO: Refactor once /libs/CustomTemplate.php is updated -->
 ```
 
-L’accès direct au fichier `/libs/CustomTemplate.php` ne retourne rien.
+Direct access to `/libs/CustomTemplate.php` file does not return anything.
 
 <figure><img src="../../.gitbook/assets/{4CD672BA-97B5-4C3F-9864-C2A4E0197170}.png" alt=""><figcaption></figcaption></figure>
 
-Cependant, en utilisant une **sauvegarde d’éditeur** (suffixe `~`) :
+However, using a **saveguard editor** (suffix `~`):
 
-on obtient le **code source PHP**.
+we get the ** PHP source code**.
 
 ```php
 <?php
@@ -89,14 +108,14 @@ class CustomTemplate {
 ?>
 ```
 
-**Analyse de la classe vulnérable**
+**Vulnerable class analysis**
 
-La classe `CustomTemplate` contient notamment :
+The `CustomTemplate` class includes:
 
-* Deux attributs privés :
-  * `$template_file_path`
-  * `$lock_file_path`
-* Une méthode magique `__destruct()` qui exécute :
+* Two private attributes:
+* `$template_file_path`
+* `$lock_file_path`
+* A magical `__destruct()` method that executes:
 
 ```php
 if (file_exists($this->lock_file_path)) {
@@ -104,17 +123,17 @@ if (file_exists($this->lock_file_path)) {
 }
 ```
 
-Cela signifie que **lors de la destruction de l’objet**, n’importe quel fichier dont le chemin est stocké dans `lock_file_path` peut être supprimé
+This means that **when destroying the object**, any file whose path is stored in `lock_file_path` can be deleted
 
-**Exploitation via désérialisation**
+**Operation via deserialization**
 
-Comme l’application désérialise des objets PHP issus de la session, il est possible de :
+Since the application deserializes PHP objects from the session, it is possible to:
 
-1. Créer manuellement un objet `CustomTemplate`
-2. Contrôler directement la valeur de `lock_file_path`
-3. Forcer la suppression du fichier ciblé lors de l’appel automatique à `__destruct()`
+1. Manually create a `CustomTemplate` object
+2. Directly control `lock_file_path`
+3. Force deletion of the target file when calling automatically to `__destruct()`
 
-Objet sérialisé malveillant :
+Malicious serialized object:
 
 {% code overflow="wrap" %}
 ```json
@@ -124,7 +143,7 @@ O:14:"CustomTemplate":1:{s:14:"lock_file_path";s:23:"/home/carlos/morale.txt";}
 
 **Encodage Base64**
 
-Pour l’injecter dans la cookie de session, l’objet est encodé en Base64 :
+To inject into the session cookie, the object is encoded in Base64:
 
 {% code overflow="wrap" %}
 ```bash

@@ -1,9 +1,41 @@
 ---
+description: >-
+  Server-side request forgery, blind SSRF, blacklist bypass, whitelist bypass, internal service access, and Shellshock-based exfiltration.
 icon: server
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
 # SSRF
 
-### Toutes les notes
+SSRF notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 
-<table><thead><tr><th data-type="content-ref"></th></tr></thead><tbody><tr><td><a href="bypass-ssrf-via-redirection-ouverte.md">bypass-ssrf-via-redirection-ouverte.md</a></td></tr><tr><td><a href="ssrf-a-laveugle-avec-detection-out-of-band.md">ssrf-a-laveugle-avec-detection-out-of-band.md</a></td></tr><tr><td><a href="ssrf-avec-filtrage-base-sur-une-liste-blanche.md">ssrf-avec-filtrage-base-sur-une-liste-blanche.md</a></td></tr><tr><td><a href="ssrf-avec-filtre-base-sur-une-blacklist.md">ssrf-avec-filtre-base-sur-une-blacklist.md</a></td></tr><tr><td><a href="ssrf-aveugle-exploite-via-shellshock.md">ssrf-aveugle-exploite-via-shellshock.md</a></td></tr><tr><td><a href="ssrf-basique-contre-le-serveur-local.md">ssrf-basique-contre-le-serveur-local.md</a></td></tr><tr><td><a href="ssrf-de-base-contre-systeme-interne.md">ssrf-de-base-contre-systeme-interne.md</a></td></tr></tbody></table>
+## Keywords
+
+Server-side request forgery, blind SSRF, blacklist bypass, whitelist bypass, internal service access, and Shellshock-based exfiltration.
+
+## Testing Workflow
+
+1. Identify the vulnerable feature and the relevant request, parameter, header, cookie, or browser-side sink.
+2. Reproduce the behavior in Burp Suite with a minimal payload before escalating the attack.
+3. Validate impact with a clear proof of concept, such as account access, data disclosure, code execution, SSRF, or state change.
+4. Keep payloads, URLs, tokens, and lab credentials unchanged while documenting the exploitation path.
+
+## Labs
+
+<table><thead><tr><th data-type="content-ref"></th></tr></thead><tbody><tr><td><a href="bypass-ssrf-via-redirection-ouverte.md">Bypass SSRF via Redirection Ouverte</a></td></tr><tr><td><a href="ssrf-a-laveugle-avec-detection-out-of-band.md">Blind SSRF with Out-of-Band Detection</a></td></tr><tr><td><a href="ssrf-basique-contre-le-serveur-local.md">Basic SSRF Against the Local Server</a></td></tr><tr><td><a href="ssrf-aveugle-exploite-via-shellshock.md">Blind SSRF Exploited via Shellshock</a></td></tr><tr><td><a href="ssrf-de-base-contre-systeme-interne.md">Basic SSRF Against an Internal System</a></td></tr><tr><td><a href="ssrf-avec-filtre-base-sur-une-blacklist.md">SSRF with Blacklist-Based Filtering</a></td></tr><tr><td><a href="ssrf-avec-filtrage-base-sur-une-liste-blanche.md">SSRF with Whitelist-Based Filtering</a></td></tr></tbody></table>

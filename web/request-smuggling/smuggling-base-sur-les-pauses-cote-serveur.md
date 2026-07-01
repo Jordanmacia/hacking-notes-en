@@ -1,29 +1,48 @@
 ---
-icon: right-left
+description: >-
+  Server-Side Pause-Based Request Smuggling notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+icon: arrow-right-arrow-left
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Server-Side Pause-Based Request Smuggling
 
-# Smuggling basé sur les pauses côté serveur
-
-### Server-side pause-based request smuggling
+### Server-side Pause-based Request Smuggling
 
 {% embed url="https://portswigger.net/web-security/request-smuggling/browser/pause-based-desync/lab-server-side-pause-based-request-smuggling" %}
 
-Le laboratoire est vulnérable à une attaque de _pause-based server-side request smuggling_. Le serveur frontal transmet les requêtes au serveur interne de manière continue, et ce dernier ne ferme pas la connexion après un délai d’inactivité sur certains endpoints.
+The lab is vulnerable to a  pause-based server-side request smuggling  attack. The front server transmits requests to the internal server continuously, and the internal server does not close the connection after a delay of inactivity on some endpoints.
 
-Pour résoudre le lab :
+To solve the lab:
 
-* Identifier un vecteur de désynchronisation **CL.0** basé sur une pause,
-* Smuggler une requête vers le serveur interne afin d’accéder au panneau d’administration **/admin**,
-* Puis supprimer l’utilisateur **carlos**.
+* Identify a desynchronization vector **CL.0** based on a pause,
+* Smuggler a query to the internal server to access the admin panel **/admin**,
+* Then delete user **carlos**.
 
 **Note**\
-Certaines vulnérabilités de ce type ne peuvent pas être exploitées avec les outils natifs de Burp. Il est nécessaire d’utiliser l’extension **Turbo Intruder**.
+Some such vulnerabilities cannot be exploited with Burp native tools. It is necessary to use the **Turbo Intruder** extension.
 
 <figure><img src="../../.gitbook/assets/image (316).png" alt=""><figcaption></figcaption></figure>
 
-#### **Point vulnérable : `/resources`**
+#### **Vulnerable Point: `/resources`**
 
-En envoyant une requête vers `/resources` et en insérant une longue pause (61 secondes), on peut provoquer la désynchronisation entre le front-end et le back-end :
+By sending a query to `/resources` and inserting a long pause (61 seconds), one can cause desynchronization between the front-end and the back-end:
 
 ```http
 POST /resources HTTP/1.1
@@ -35,17 +54,17 @@ GET /error HTTP/1.1
 Host: 0a74000e041dbbc380a6498700dd0096.web-security-academy.net
 ```
 
-Pour exploiter ce comportement, on utilise **Turbo Intruder**.
+To exploit this behavior, we use **Turbo Intruder**.
 
 <figure><img src="../../.gitbook/assets/image (317).png" alt=""><figcaption></figcaption></figure>
 
-#### **Script de base**
+#### **Script De Base**
 
-Le script par défaut est modifié pour introduire une pause de **61 000 ms** après l’envoi du marqueur (`pauseMarker`), afin que la seconde requête soit injectée après le délai :
+The default script is modified to insert a pause of **61 000 ms** after sending the marker (`pauseMarker`), so that the second query is injected after the delay:
 
 <figure><img src="../../.gitbook/assets/image (318).png" alt=""><figcaption></figcaption></figure>
 
-L’analyse montre que deux requêtes arrivent côté back-end après environ **62 secondes**, ce qui confirme la vulnérabilité.
+The analysis shows that two queries arrive back-end after about **62 seconds**, which confirms the vulnerability.
 
 ```python
 def queueRequests(target, wordlists):
@@ -85,9 +104,9 @@ def handleResponse(req, interesting):
 
 <figure><img src="../../.gitbook/assets/image (321).png" alt=""><figcaption></figcaption></figure>
 
-#### **Injection vers `/admin/`**
+#### **Injection Vers `/admin/`**
 
-En adaptant la requête smuggled vers le panneau administrateur :
+By adapting the smuggled query to the admin panel:
 
 ```http
 def queueRequests(target, wordlists):
@@ -122,13 +141,13 @@ def handleResponse(req, interesting):
     table.add(req)
 ```
 
-Le serveur interne répond avec **Found**, prouvant que l’accès administrateur a bien été forcé.
+The internal server responds with **Found**, proving that administrator access has been forced.
 
 <figure><img src="../../.gitbook/assets/image (324).png" alt=""><figcaption></figcaption></figure>
 
-#### **Suppression de l’utilisateur carlos**
+#### **Deletion of the Carlos User**
 
-Pour contourner la protection CSRF, on modifie le host de la requête smuggled vers **localhost**, tout en incluant le body POST avec le token capturé :
+To bypass the CSRF protection, the host of the smuggled query is modified to **localhost**, including the POST body with the token captured:
 
 ```http
 def queueRequests(target, wordlists):
@@ -166,6 +185,6 @@ def handleResponse(req, interesting):
     table.add(req)
 ```
 
-L’injection déclenche la requête POST smuggled côté serveur interne, ce qui supprime l’utilisateur **carlos**.
+Injection triggers POST smuggled on the internal server, which removes user **carlos**.
 
 <figure><img src="../../.gitbook/assets/image (325).png" alt=""><figcaption></figcaption></figure>

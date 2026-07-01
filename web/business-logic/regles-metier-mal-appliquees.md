@@ -1,53 +1,72 @@
 ---
+description: >-
+  Poorly Applied Business Rules notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: lightbulb
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Poorly Applied Business Rules
 
-# Règles métier mal appliquées
-
-### Flawed enforcement of business rules
+### Flawed Enforcement of Business Rules
 
 {% embed url="https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-flawed-enforcement-of-business-rules" %}
 
-Ce laboratoire contient une faille logique dans le processus d’achat.\
-L’objectif est d’exploiter cette faiblesse afin d’acheter une **“Lightweight l33t leather jacket”** à un prix non prévu.
+This lab contains a logical flaw in the purchasing process. \
+The objective is to exploit this weakness in order to buy a **
 
-Identifiants fournis :
+Identifier provided:
 
-* **Utilisateur** : `wiener`
-* **Mot de passe** : `peters`
+* **User**: `wiener`
+* **Password**: `peters`
 
-**Analyse du système de coupons**
+**Coupon system analysis**
 
-Après connexion, le site fournit automatiquement un coupon de bienvenue :
+After login, the site automatically provides a welcome coupon:
 
 <figure><img src="../../.gitbook/assets/image (230).png" alt=""><figcaption></figcaption></figure>
 
-**NEWCUST5** → réduction de 5 €
+**NEWCUST5** → reduction of 5 €
 
 <figure><img src="../../.gitbook/assets/image (231).png" alt=""><figcaption></figcaption></figure>
 
-Ensuite, en s’inscrivant à la newsletter, un second coupon est attribué :
+Then, by subscribing to the newsletter, a second coupon is given:
 
 <figure><img src="../../.gitbook/assets/image (232).png" alt=""><figcaption></figcaption></figure>
 
-* **SIGNUP30** → réduction de 30 €
+* **SIGNUP30** → reduction of 30 €
 
 <figure><img src="../../.gitbook/assets/image (233).png" alt=""><figcaption></figcaption></figure>
 
-Chaque coupon est valide individuellement et fonctionne correctement lorsqu’il est utilisé seul.
+Each coupon is valid individually and works correctly when used alone.
 
 <figure><img src="../../.gitbook/assets/image (234).png" alt="" width="563"><figcaption></figcaption></figure>
 
-**Problème de logique métier**
+**Problem of business logic**
 
-Le système applique une vérification insuffisante sur l’utilisation des coupons :
+The system applies insufficient verification on the use of coupons:
 
-* La validation ne contrôle **que le dernier coupon appliqué**
-* Il n’existe **aucune vérification globale** empêchant la réutilisation ou l’enchaînement des mêmes coupons
+* Validation controls only ** the last coupon applied**
+* There is no overall verification** that prevents re-use or chaining of the same coupons
 
-**Exploitation de la faille**
+**Operation of the fault**
 
-En alternant les deux coupons, il est possible de contourner la logique prévue :
+By alternating the two coupons, it is possible to bypass the expected logic:
 
 ```bash
 NEWCUST5
@@ -58,11 +77,11 @@ NEWCUST5
 SIGNUP30
 ```
 
-Chaque nouveau coupon est accepté car la vérification ne compare que le coupon précédent.
+Each new coupon is accepted because the audit compares only the previous coupon.
 
-**Résultat**
+**Result**
 
-En répétant cette séquence, le prix total de la veste est progressivement réduit jusqu’à atteindre :
+By repeating this sequence, the total price of the jacket is gradually reduced to:
 
 * **Total : 0 €**
 

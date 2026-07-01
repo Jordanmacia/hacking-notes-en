@@ -1,38 +1,57 @@
 ---
+description: >-
+  Username Enumeration via Response Timing notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Username Enumeration via Response Timing
 
-# Énumération d’utilisateurs par temps de réponse
-
-### Username enumeration via response timing
+### Username Enumeration via Response Timing
 
 {% embed url="https://portswigger.net/web-security/authentication/password-based/lab-username-enumeration-via-response-timing" %}
 
-Ce laboratoire est vulnérable à l’énumération de noms d’utilisateur en se basant sur le temps de réponse. Pour le résoudre, il faut identifier un nom d’utilisateur valide, effectuer une attaque par force brute sur son mot de passe, puis accéder à sa page de compte.
+This lab is vulnerable to user name enumeration based on response time. To resolve it, you need to identify a valid user name, perform a raw force attack on your password, and then access your account page.
 
 ```bash
-Your credentials: wiener:peter 
+Your credentials: wiener:peter
 ```
 
 {% embed url="https://portswigger.net/web-security/authentication/auth-lab-usernames" %}
 
 {% embed url="https://portswigger.net/web-security/authentication/auth-lab-passwords" %}
 
-### **Analyse initiale**
+### **Initial Analysis**
 
-Lorsque l’on teste un grand nombre de mots de passe, l’application affiche un message d’erreur indiquant qu’un nombre excessif de tentatives a été détecté.
+When testing a large number of passwords, the application displays an error message indicating that an excessive number of attempts has been detected.
 
 <figure><img src="../../.gitbook/assets/{94C85D5E-85D5-4FD4-A779-8BCC8351A49E}.png" alt="" width="477"><figcaption></figcaption></figure>
 
-Pour contourner cette protection, on ajoute l’en-tête suivant :
+To circumvent this protection, the following header is added:
 
 ```bash
 X-Forwarded-For: 127.0.0.2
 ```
 
-### **Mesure du temps de réponse**
+### **Response Time Measurement**
 
-On envoie une requête avec une **contraseña extrêmement longue** pour l’utilisateur _wiener_ :
+Send a request with an extremely long **contraseña** for user  wiener:
 
 {% code overflow="wrap" %}
 ```bash
@@ -40,48 +59,48 @@ username=wiener&password=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 ```
 {% endcode %}
 
-On observe alors que la réponse met environ **3 secondes** à arriver.
+It is then observed that the answer takes about **3 seconds** to arrive.
 
-En revanche, si l’on envoie la même requête avec un **nom d’utilisateur invalide**, la réponse est **quasi instantanée** :
+On the other hand, if the same request is sent with an invalid user name**, the answer is **quasi instant**:
 
 ```bash
 username=dwdwd&password=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 ```
 
-Cette différence permet donc de distinguer un **username valide** d’un invalide.
+This difference therefore makes it possible to distinguish a valid **username** from a invalid.
 
-#### **Énumération avec Intruder**
+#### **List with Intruder**
 
-Dans Intruder, on utilise la technique **Pitchfork**.
+In Intruder, we use the **Pitchfork** technique.
 
-* Première position : liste de **noms d’utilisateur** à tester
+* First position: list of **usernames** to be tested
 
 <figure><img src="../../.gitbook/assets/{6B917060-177C-43FB-BC6C-A9A265F7CEFA}.png" alt=""><figcaption></figcaption></figure>
 
-Deuxième position : liste de **différentes adresses IP** envoyées dans `X-Forwarded-For`
+Second position: list of **different IP addresses** sent to `X-Forwarded-For`
 
 <figure><img src="../../.gitbook/assets/{4501EB8A-7BA4-4D12-A530-6A2BCF8616AF}.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/{0E72DC9F-1194-4CC3-BE7B-27566B70ACC9}.png" alt=""><figcaption></figcaption></figure>
 
-On analyse le champ **response completed** :
+The field **response completed** is analyzed:
 
-les réponses associées à un utilisateur valide présentent un temps significativement plus élevé (Apache indique une valeur beaucoup plus grande).
+Responses associated with a valid user have significantly higher time (Apache indicates a much larger value).
 
 <figure><img src="../../.gitbook/assets/{863369CA-5117-4A5C-8AE6-F62933497E92}.png" alt=""><figcaption></figcaption></figure>
 
-Cela permet d’identifier l’utilisateur correct.
+This allows to identify the correct user.
 
-#### **Brute force du mot de passe**
+#### ** Brute Password Strength**
 
-Après avoir trouvé le nom d’utilisateur valide, on lance l’attaque sur son mot de passe.
+After finding the valid user name, you start the attack on your password.
 
 <figure><img src="../../.gitbook/assets/{C272F45E-E8D1-463F-9DD9-995AB7B1B41C}.png" alt=""><figcaption></figcaption></figure>
 
-On remarque que la tentative avec le mot de passe **chelsea** produit une réponse différente : un **302 Found**, signe que l’authentification est réussie.
+We note that the attempt with the password **chelsea** produces a different answer: a **302 Found**, sign that authentication is successful.
 
 <figure><img src="../../.gitbook/assets/{122670AB-B019-411C-BF83-2B4DA65EB3EF}.png" alt=""><figcaption></figcaption></figure>
 
-L’accès au compte est alors confirmé.
+Access to the account is then confirmed.
 
 <figure><img src="../../.gitbook/assets/{815C9DA3-77D7-4CCE-8B13-27F346874840}.png" alt=""><figcaption></figcaption></figure>

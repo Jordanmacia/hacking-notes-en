@@ -1,33 +1,52 @@
 ---
+description: >-
+  Filtering the Password via an Id Control by Parameter notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: user-lock
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Filtering the Password via an Id Control by Parameter
 
-# Filtration du mot de passe via un ID contrôlé par paramètre
-
-### User ID controlled by request parameter with password disclosure
+### User ID Controlled by Request Parameter with Password Disclosure
 
 {% embed url="https://portswigger.net/web-security/access-control/lab-user-id-controlled-by-request-parameter-with-password-disclosure" %}
 
-Ce laboratoire comporte une page de profil utilisateur dans laquelle le mot de passe actuel apparaît dans un champ prérempli, mais masqué par un input de type _password_.\
-L'ID de l'utilisateur est contrôlé via un paramètre dans l’URL, ce qui permet d’accéder arbitrairement au profil d’autres comptes.
+This lab has a user profile page in which the current password appears in a pre-filled field, but masked by a  password  input. \
+The user ID is controlled via a parameter in the URL, allowing arbitrary access to the profile of other accounts.
 
-L'objectif est de récupérer le mot de passe de l’administrateur, puis de l’utiliser pour supprimer l’utilisateur _carlos_.
+The goal is to retrieve the administrator password, then use it to delete the  carlos  user.
 
-#### **Procédure réalisée**
+#### **Procedure Completed**
 
-* En modifiant le paramètre de l’URL, on peut afficher le profil d’un autre utilisateur :
+* Changing the URL parameter can show another user's profile:
 
 ```bash
 /my-account?id=administrator
 ```
 
-* La page charge bien les données du compte administrateur, mais le mot de passe apparaît sous forme masquée (_type="password"_).
-* En modifiant le type du champ dans le code HTML côté client pour :
+* The page loads the admin account data well, but the password appears in masked form ( type="password" ).
+* Changing the field type in the HTML code on the client side to:
 
 <figure><img src="../../.gitbook/assets/image (277).png" alt="" width="563"><figcaption></figcaption></figure>
 
-Ainsi, il est possible de récupérer le mot de passe de l’administrateur et de se connecter avec celui-ci afin de supprimer l’utilisateur _carlos_ depuis l’interface d’administration.
+Thus, it is possible to retrieve the administrator's password and connect with it to remove the  carlos  user from the admin interface.
 
-* le mot de passe devient visible en clair.
+* the password becomes visible in plain language.
 
 <figure><img src="../../.gitbook/assets/image (278).png" alt="" width="563"><figcaption></figcaption></figure>

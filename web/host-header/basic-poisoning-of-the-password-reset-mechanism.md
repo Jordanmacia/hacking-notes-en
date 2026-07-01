@@ -1,17 +1,19 @@
 ---
+description: >-
+  Basic Poisoning of the Password Reset Mechanism notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: globe
 layout:
   width: default
   title:
     visible: true
   description:
-    visible: true
+    visible: false
   tableOfContents:
     visible: true
   outline:
     visible: true
   pagination:
-    visible: true
+    visible: false
   metadata:
     visible: true
   tags:
@@ -19,6 +21,4 @@ layout:
   actions:
     visible: true
 ---
-
-# Basic poisoning of the password reset mechanism
-
+# Basic Poisoning of the Password Reset Mechanism

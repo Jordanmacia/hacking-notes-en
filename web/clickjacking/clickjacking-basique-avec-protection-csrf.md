@@ -1,25 +1,44 @@
 ---
+description: >-
+  Basic Clickjacking with CSRF Protection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-pointer
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Basic Clickjacking with CSRF Protection
 
-# Clickjacking basique avec protection CSRF
-
-### Basic clickjacking with CSRF token protection
+### Basic Clickjacking with CSRF Token Protection
 
 {% embed url="https://portswigger.net/web-security/clickjacking/lab-basic-csrf-protected" %}
 
-Ce laboratoire contient une fonctionnalité de connexion ainsi qu’un bouton _Delete account_ protégé par un **jeton CSRF**.\
-L’objectif est d’inciter l’utilisateur à cliquer sur un élément affichant le mot « Click » sur un site leurre, de manière à supprimer son compte.
+This lab contains a connection feature as well as a  Delete account  button protected by a **CRF token**. \
+The aim is to encourage the user to click on an item displaying the word "Click" on a lure site, so as to delete his account.
 
-**Identifiants fournis :**
+**Provided credentials:**
 
 * wiener : peter
 
-Sur la page du compte, on trouve la fonction **Delete account**.
+On the account page, we find the function **Delete account**.
 
 <figure><img src="../../.gitbook/assets/image (359).png" alt=""><figcaption></figcaption></figure>
 
-L’idée est d’utiliser une **balise `<iframe>`** pour intégrer cette page dans notre propre site et tromper l’utilisateur en lui faisant cliquer au bon endroit.
+The idea is to use a **`<iframe>`** tag to embed this page into our own site and deceive the user by clicking it in the right place.
 
 ```html
 <style>
@@ -31,7 +50,7 @@ height: 600px;
 <iframe src ="https://0aff004103a38073e5623c7500bd0041.web-security-academy.net/my-account"</iframe>
 ```
 
-Cette étape permet d’afficher la page cible dans notre propre site.
+This step allows us to display the target page in our own site.
 
 <figure><img src="../../.gitbook/assets/image (360).png" alt=""><figcaption></figcaption></figure>
 
@@ -56,7 +75,7 @@ left: 70px;
 
 <figure><img src="../../.gitbook/assets/image (361).png" alt=""><figcaption></figcaption></figure>
 
-Pour que la victime ne voie pas l’interface réelle, on réduit la **transparence** de l’iframe :
+For the victim not to see the actual interface, the **transparency** of the frame is reduced:
 
 ```html
 <style>
@@ -76,7 +95,7 @@ left: 70px;
 <iframe src ="https://0aff004103a38073e5623c7500bd0041.web-security-academy.net/my-account"</iframe>
 ```
 
-Si le fond de la page ne s’affiche pas, c’est probablement dû à l’absence du paramètre `frameborder="0"` ou à une politique de sécurité du site.\
-On peut ajuster l’apparence ainsi :
+If the bottom of the page does not appear, it is probably due to the absence of the `frameborder="0"` parameter or to a site security policy. \
+The appearance can be adjusted as follows:
 
 <figure><img src="../../.gitbook/assets/image (362).png" alt=""><figcaption></figcaption></figure>

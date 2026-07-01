@@ -1,43 +1,62 @@
 ---
+description: >-
+  Information Disclosure on a Debug Page notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: eye
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Information Disclosure on a Debug Page
 
-# Divulgation d’informations sur une page de débogage
-
-### Information disclosure on debug page
+### Information Disclosure on Debug Page
 
 {% embed url="https://portswigger.net/web-security/information-disclosure/exploiting/lab-infoleak-on-debug-page" %}
 
-**Description du laboratoire**
+**Description of lab**
 
-Ce laboratoire contient une page de débogage qui divulgue des informations sensibles sur l’application.\
-L’objectif est d’identifier et de soumettre la variable d’environnement **SECRET\_KEY**.
+This lab contains a debugging page that discloses sensitive information about the application. \
+The objective is to identify and submit the environment variable **SECRET\ KEY**.
 
 **Observation initiale**
 
-En interceptant les requêtes HTTP, on constate l’envoi d’une requête **GET** contenant un paramètre lié à une _socket key_.\
-Cela indique la présence de mécanismes de débogage ou de diagnostic exposés.
+By intercepting HTTP requests, we see the sending of a **GET** query containing a  socket key -related parameter. \
+This indicates the presence of exposed debugging or diagnostic mechanisms.
 
-**Analyse avec Burp Suite**
+**Analysis with Burp Suite**
 
-* En explorant le **Site Map** de Burp Suite, une page sensible est identifiée.
-* Une page **phpinfo** est accessible, ce qui constitue une fuite d’informations critique.
+* By exploring the **Map Site** of Burp Suite, a sensitive page is identified.
+* A **phpinfo** page is accessible, which is a critical information leak.
 
 <figure><img src="../../.gitbook/assets/image (197).png" alt=""><figcaption></figcaption></figure>
 
-**Ressource vulnérable**
+**Vulnerable resource**
 
-Chemin identifié :
+Path identified:
 
 ```bash
 /cgi-bin/phpinfo.php
 ```
 
-Cette page affiche la configuration complète de PHP, y compris les variables d’environnement.
+This page displays the full configuration of PHP, including environment variables.
 
-**Donnée sensible divulguée**
+**Disclosed sensitive data**
 
-Sur la page `phpinfo.php`, la variable suivante est exposée :
+On the `phpinfo.php` page, the following variable is displayed:
 
 * **SECRET\_KEY** :
 

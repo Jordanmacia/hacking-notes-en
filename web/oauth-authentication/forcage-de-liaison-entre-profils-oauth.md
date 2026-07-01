@@ -1,46 +1,65 @@
 ---
+description: >-
+  Forced OAuth Profile Linking notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Forced OAuth Profile Linking
 
-# Forçage de liaison entre profils OAuth
-
-### jForced OAuth profile linking
+### JForced OAuth Profile Linking
 
 {% embed url="https://portswigger.net/web-security/oauth/lab-oauth-forced-oauth-profile-linking" %}
 
-**Description du laboratoire**
+**Description of lab**
 
-Ce laboratoire propose une fonctionnalité permettant de lier un profil de réseau social à un compte utilisateur afin de se connecter via OAuth au lieu d’utiliser l’authentification classique.\
-En raison d’une implémentation non sécurisée du flux OAuth côté client, un attaquant peut détourner ce mécanisme pour associer son propre profil social au compte d’un autre utilisateur.
+This lab offers a functionality to link a social network profile to a user account to connect via OAuth instead of using traditional authentication. \
+Due to an unsecured implementation of the client-side OAuth stream, an attacker can divert this mechanism to associate its own social profile with another user's account.
 
-Objectif :\
-Réaliser une attaque CSRF pour lier votre profil de réseau social au compte administrateur du site, puis accéder au panneau d’administration et supprimer l’utilisateur **carlos**.
+Objective:\
+Conduct a CSRF attack to link your social network profile to the site administrator account, then access the admin panel and delete user **carlos**.
 
 Contraintes :
 
-* L’administrateur ouvre systématiquement tout contenu envoyé depuis le serveur d’exploitation.
-* L’administrateur dispose toujours d’une session active sur le site du blog.
+* The administrator systematically opens any content sent from the operating server.
+* The administrator always has an active session on the blog site.
 
 **Comptes disponibles**
 
-* Compte du site : `wiener / peter`
-* Profil réseau social : `peter.wiener / hotdog`
+* Site account: `wiener / peter`
+* Social network profile: `peter.wiener / hotdog`
 
 <figure><img src="../../.gitbook/assets/{9B021944-FC9E-4C73-9DB7-08132E7AB7A7}.png" alt=""><figcaption></figcaption></figure>
 
-**Analyse du mécanisme OAuth**
+**Analysis of the OAuth mechanism**
 
-* Le site permet une connexion classique via identifiant et mot de passe.
+* The site allows a classic connection via login and password.
 
 <figure><img src="../../.gitbook/assets/{BDD5638A-9B29-4D3C-9D5D-18C54D3C0CCD}.png" alt=""><figcaption></figcaption></figure>
 
-Une connexion via OAuth (réseau social) est également disponible.
+A connection via OAuth (social network) is also available.
 
 <figure><img src="../../.gitbook/assets/{89AC4528-028A-406A-BC4C-451101EF9EE2}.png" alt=""><figcaption></figcaption></figure>
 
-* Un utilisateur déjà existant peut lier un profil de réseau social à son compte.
+* An existing user can link a social network profile to his or her account.
 
-Lors de la liaison, une requête OAuth est envoyée vers le point d’authentification :
+During the link, an OAuth query is sent to the authentication point:
 
 {% code overflow="wrap" %}
 ```http
@@ -48,29 +67,29 @@ GET /auth?client_id=s4z8vs36ubaet908r8qfn&redirect_uri=https://0ac30047040d74998
 ```
 {% endcode %}
 
-Après authentification, l’utilisateur est redirigé vers une URL contenant un code OAuth :
+After authentication, the user is redirected to a URL containing an OAuth code:
 
 ```http
 GET /oauth-linking?code=pYNeIWIFHaUh_fmTub7fAYLzcyNAEvDoKMh9iljTU1Q HTTP/2
 ```
 
-Ce code :
+This code:
 
-* Est à usage unique
-* Permet de lier le profil OAuth au compte actuellement authentifié
+* Is for single use
+* To link the OAuth profile to the currently authenticated account
 
 <figure><img src="../../.gitbook/assets/{A9D8B5BA-F9CD-40E4-BD38-AFF0BBAC7822}.png" alt=""><figcaption></figcaption></figure>
 
-**Exploitation de la vulnérabilité**
+**Exploitation of vulnerability**
 
-1. Démarrer la procédure de liaison entre votre compte et votre profil de réseau social.
-2. Intercepter et copier l’URL `/oauth-linking?code=...`.
+1. Start the link procedure between your account and your social network profile.
+2. Intercept and copy the `/OAuth-linking?code=...` URL.
 
 <figure><img src="../../.gitbook/assets/{ECCD32A8-D5CE-4500-839C-4FB22D160CDE}.png" alt=""><figcaption></figcaption></figure>
 
-Abandonner la requête afin que le code ne soit pas consommé.
+Drop the request so that the code is not consumed.
 
-Depuis le serveur d’exploitation, envoyer cette URL à l’administrateur via une attaque CSRF, par exemple à l’aide d’une iframe
+From the operating server, send this URL to the administrator via a CSRF attack, for example using an iframe
 
 {% code overflow="wrap" %}
 ```javascript
@@ -78,14 +97,14 @@ Depuis le serveur d’exploitation, envoyer cette URL à l’administrateur via 
 ```
 {% endcode %}
 
-L’administrateur charge la page :
+The administrator loads the page:
 
 <figure><img src="../../.gitbook/assets/{330F7921-1FBF-42B5-B2E6-1092A03CEAF4}.png" alt=""><figcaption></figcaption></figure>
 
-Le code OAuth est consommé
+OAuth code is consumed
 
 <figure><img src="../../.gitbook/assets/{90C1F5AB-FC90-4ABF-A46B-A30DD3BA4409}.png" alt=""><figcaption></figcaption></figure>
 
-Le profil OAuth de l’attaquant est lié au compte administrateur
+The attacker's OAuth profile is linked to the administrator account
 
 <figure><img src="../../.gitbook/assets/{1FF37DFD-0799-4E65-B448-ABD61F14B3AF}.png" alt=""><figcaption></figcaption></figure>

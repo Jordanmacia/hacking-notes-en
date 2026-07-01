@@ -1,18 +1,37 @@
 ---
+description: >-
+  Stored XSS in HTML Context without Encoding notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Stored XSS in HTML Context without Encoding
 
-# XSS stocké (contexte HTML sans encodage)
-
-### Stored XSS into HTML context with nothing encoded
+### Stored XSS Into HTML Context with Nothing Encoded
 
 {% embed url="https://portswigger.net/web-security/cross-site-scripting/stored/lab-html-context-nothing-encoded" %}
 
-Il s'agit d'une vulnérabilité de type cross-site scripting stocké dans la fonctionnalité des commentaires d'un blog. Les données saisies dans le formulaire de commentaire sont insérées dans le HTML sans être encodées.
+This is a cross-site scripting vulnerability stored in a blog comment feature. The data entered in the comment form is inserted into the HTML without being encoded.
 
-#### Objectif du laboratoire
+#### Lab Objective
 
-Soumettre un commentaire qui exécute `alert()` lorsque la page du billet est affichée (résoudre le lab en provoquant l'alerte côté visiteur).
+Submit a comment that executes `alert()` when the post page is displayed (resolve the lab by causing the visitor alert).
 
 ```javascript
 <script>alert("comments")</script>
@@ -23,6 +42,6 @@ Soumettre un commentaire qui exécute `alert()` lorsque la page du billet est af
 
 <figure><img src="../../.gitbook/assets/{245558FD-619C-425F-B299-038D4AEB2783}.png" alt=""><figcaption></figcaption></figure>
 
-Le formulaire de commentaire est vulnérable (les champs envoyés sont insérés dans le HTML sans encodage).
+The comment form is vulnerable (the fields sent are inserted into the HTML without encoding).
 
 <figure><img src="../../.gitbook/assets/{2F6F01C9-E40E-4B47-890B-C873C563CA47}.png" alt=""><figcaption></figcaption></figure>

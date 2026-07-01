@@ -1,53 +1,72 @@
 ---
+description: >-
+  Empoisonnement Du Cache via Une Query String Non Indexee notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: face-woozy
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Empoisonnement Du Cache via Une Query String Non Indexee
 
-# Empoisonnement du cache via une query string non indexée
-
-### Web cache poisoning via an unkeyed query string
+### Web Cache Poisoning via an Unkeyed Query String
 
 {% embed url="https://portswigger.net/web-security/web-cache-poisoning/exploiting-implementation-flaws/lab-web-cache-poisoning-unkeyed-query" %}
 
-Ce laboratoire présente une vulnérabilité d’empoisonnement du cache web due au fait que la **query string n’est pas prise en compte dans la clé de cache**. Un utilisateur légitime visite régulièrement la page d’accueil du site à l’aide de **Google Chrome**.
+This lab presents a vulnerability to poisoning of the web cache due to the fact that the **query string is not included in the cache key**. A legitimate user regularly visits the home page of the site using **Google Chrome**.
 
-L’objectif est d’empoisonner la page d’accueil afin qu’elle renvoie une réponse contenant un **JavaScript exécutant `alert(1)`** dans le navigateur de la victime.
-
-***
-
-**Étape 1 : Interception de la page d’accueil**
-
-On intercepte la requête vers la racine du site (`/`).\
-Dans la réponse, on observe la présence d’un **lien canonical**, ce qui indique que certains éléments de l’URL peuvent être reflétés dans le HTML.
+The objective is to poison the home page so that it returns a response containing a **JavaScript running `alert(1)`** in the victim's browser.
 
 ***
 
-**Étape 2 : Test de la query string**
+**Step 1: Home Page Interception**
 
-On ajoute une query string arbitraire à l’URL :
+The request to the site root (`/`) is intercepted. \
+In the response, we observe the presence of a canonical **link**, which indicates that some elements of the URL can be reflected in HTML.
+
+***
+
+**Step 2: Query string test**
+
+An arbitrary query string is added to the URL:
 
 ```bash
 /?test
 ```
 
-La valeur est bien **reprise dans la réponse**, ce qui confirme que la query string influence le contenu retourné.
+The value is well **taken in the response**, which confirms that the query string influences the returned content.
 
 <figure><img src="../../.gitbook/assets/{F4380530-5577-4C17-81E1-72A4F44209FD}.png" alt=""><figcaption></figcaption></figure>
 
-**Étape 3 : Injection HTML**
+**Step 3: HTML Injection**
 
-On modifie ensuite la query string afin d’injecter du HTML :
+The query string is then modified to inject HTML:
 
 ```bash
 /?test'/><h1>JORDAN</h1>
 ```
 
-La balise `<h1>` est interprétée correctement par le navigateur, ce qui démontre une **injection HTML exploitable**.
+The `<h1>` tag is correctly interpreted by the browser, demonstrating a usable ** HTML injection**.
 
 <figure><img src="../../.gitbook/assets/{B9746F67-1733-44BE-9C4D-DE7C12128D48}.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/{A8006643-5C60-46F6-959E-A7C7195FB8BD}.png" alt=""><figcaption></figcaption></figure>
 
-**Étape 4 : Injection JavaScript (empoisonnement du cache)**
+**Step 4: JavaScript Injection (Cache poisoning)**
 
 On remplace l’injection HTML par un script JavaScript :
 
@@ -55,13 +74,13 @@ On remplace l’injection HTML par un script JavaScript :
 /?test'/><script>alert(1)</script>
 ```
 
-La réponse contient désormais le script, qui est **exécuté par le navigateur**.
+The answer now contains the script, which is ** run by the browser**.
 
 <figure><img src="../../.gitbook/assets/{789452C2-9E94-4AC9-B846-69E03388E23A}.png" alt=""><figcaption></figcaption></figure>
 
-**Résultat**
+**Result**
 
-Comme la query string n’est **pas incluse dans la clé de cache**, la réponse empoisonnée est stockée et servie aux autres utilisateurs visitant la page d’accueil.\
-La victime déclenche alors automatiquement l’exécution de `alert(1)` lors de sa visite, ce qui valide l’exploitation du laboratoire.
+Since the query string is **not included in the cache key**, the poisoned response is stored and served to other users visiting the home page. \
+The victim then automatically triggers the execution of `alert(1)` during his visit, which validates the operation of the lab.
 
 <figure><img src="../../.gitbook/assets/{42C67203-FBC2-45CF-8CC8-6502A3A33DD4}.png" alt=""><figcaption></figcaption></figure>

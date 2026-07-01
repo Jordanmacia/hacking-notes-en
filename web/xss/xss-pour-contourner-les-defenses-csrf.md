@@ -1,35 +1,54 @@
 ---
+description: >-
+  XSS to Bypass CSRF Defenses notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# XSS to Bypass CSRF Defenses
 
-# XSS pour contourner les défenses CSRF
-
-### Exploiting XSS to bypass CSRF defenses
+### Exploiting XSS to Bypass CSRF Defenses
 
 {% embed url="https://portswigger.net/web-security/cross-site-scripting/exploiting/lab-perform-csrf" %}
 
-Ce laboratoire contient une vulnérabilité XSS stockée dans la fonctionnalité de commentaires du blog. L’objectif est d’exploiter cette vulnérabilité pour dérober le token CSRF d’un utilisateur qui consulte les commentaires, puis s’en servir pour modifier l’adresse e-mail de ce compte. Vous pouvez vous connecter avec les identifiants suivants : `wiener:peter`.
+This lab contains an XSS vulnerability stored in the blog comment feature. The aim is to exploit this vulnerability to steal the CSRF token from a user who consults the comments and then uses it to change the email address of that account. You can connect with the following identifiers: `wiener:peter`.
 
-* Il existe un champ sur la page permettant de mettre à jour l’e-mail.
+* There is a field on the page to update the email.
 
 <figure><img src="../../.gitbook/assets/image (409).png" alt=""><figcaption></figcaption></figure>
 
-* Il existe un champ sur la page permettant de mettre à jour l’e-mail.
-* En interceptant la requête de mise à jour on observe les paramètres (exemple) :
-  * `email=test%40jord4n.pro`
-  * `csrf=bChKCyNxiyBR5opUEioECjC9Trutjqyg`
+* There is a field on the page to update the email.
+* By intercepting the update request the parameters are observed (example):
+* `email=test%40jord4n.pro`
+* `CSRF=bChKCyNxiyBR5opUEioECjC9Trutjqyg`
 
 <figure><img src="../../.gitbook/assets/image (410).png" alt=""><figcaption></figcaption></figure>
 
-Stratégie:
+Strategy:
 
 <figure><img src="../../.gitbook/assets/image (411).png" alt=""><figcaption></figcaption></figure>
 
-1. Publier un commentaire contenant un script qui, lorsque la page est vue par la victime, récupère le HTML de la page de compte (`/my-account`) en utilisant une requête synchrone ou asynchrone.
-2. Exfiltrer ce HTML vers un serveur d’écoute contrôlé (en l’encodant en base64 si souhaité).
-3. Récupérer côté attaquant le token CSRF et, à partir d’un second script exécuté dans le contexte de la victime, effectuer une requête POST vers `/my-account/change-email` en fournissant à la fois la nouvelle adresse et le token CSRF récupéré — la requête utilisera le cookie de session de la victime puisque le script s’exécute dans son navigateur.
+1. Publish a comment containing a script that, when the page is viewed by the victim, recovers HTML from the account page (`/my-account`) using a synchronous or asynchronous query.
+2. Exfil this HTML to a controlled listening server (by encoding in base64 if desired).
+3. Recover on the attacking side of the CSRF token and, from a second script executed in the victim context, perform a POST query to `/my-account/change-email` by providing both the new address and the recovered CSRF token — the query will use the victim's session cookie as the script runs in its browser.
 
-Exfiltration du code source de la page de compte vers un serveur d’écoute (encodé en Base64) :
+Exfiling the source code of the account page to a listening server (encoded in Base64):
 
 ```javascript
 <script>
@@ -45,13 +64,13 @@ Exfiltration du code source de la page de compte vers un serveur d’écoute (en
 
 <figure><img src="../../.gitbook/assets/image (412).png" alt=""><figcaption></figcaption></figure>
 
-Résultat observé:
+Observed result:
 
-* Sur notre infrastructure d’écoute deux requêtes contenant le HTML encodé en base64.
+* On our infrastructure listens to two queries containing HTML encoded in base64.
 
 <figure><img src="../../.gitbook/assets/image (413).png" alt=""><figcaption></figcaption></figure>
 
-* Après décodage, le HTML contient bien les informations du compte : nom d’utilisateur `administrator`, l’e-mail actuel, et le token CSRF dans un champ `input` (ex. `name="csrfa" value="cmqvVFqntB52GNDWvd7VeQjoiAtHfa8M"` dans l’exemple fourni).
+* After decoding, the HTML contains the account information: user name `administrator`, current email, and token CSRF in a `input` field (e.g. `name="csrfa" value="cmqvVFqntB52GNDWvd7VeQjoiAtHfa8M"` in the example provided).
 
 <figure><img src="../../.gitbook/assets/image (414).png" alt=""><figcaption></figcaption></figure>
 
@@ -68,7 +87,7 @@ Résultat observé:
 </div>
 ```
 
-Récupération du token CSRF depuis le HTML et soumission d’un changement d’e-mail (POST) :
+Recovery of the CSRF token from HTML and submission of a change of email (POST):
 
 ```javascript
 <script>

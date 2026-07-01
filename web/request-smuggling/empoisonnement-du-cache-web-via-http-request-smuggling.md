@@ -1,23 +1,42 @@
 ---
-icon: right-left
+description: >-
+  Web Cache Poisoning via HTTP Request Smuggling notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+icon: arrow-right-arrow-left
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Web Cache Poisoning via HTTP Request Smuggling
 
-# Empoisonnement du cache web via HTTP Request Smuggling
-
-### Exploiting HTTP request smuggling to perform web cache poisoning
+### Exploiting HTTP Request Smuggling to Perform Web Cache Poisoning
 
 {% embed url="https://portswigger.net/web-security/request-smuggling/exploiting/lab-perform-web-cache-poisoning" %}
 
-Le front-end et le back-end traitent différemment les requêtes HTTP.\
-Le front-end **ne prend pas en charge le chunked encoding** et certaines réponses sont **mises en cache**.
+The front-end and back-end treat HTTP requests differently. \
+The front-end **does not support chunked encoding** and some responses are **cached**.
 
-L’objectif est de réaliser une attaque de **request smuggling** permettant d’**empoisonner le cache** : lors d’une requête suivante vers un fichier JavaScript, la victime doit être redirigée vers l’exploit server, qui renverra un script affichant `document.cookie`.
+The objective is to carry out an attack of **request smuggling** allowing to poison the cache**: in a subsequent query to a JavaScript file, the victim should be redirected to the exploit server, which will return a script displaying `document.cookie`.
 
-Le labo simule automatiquement un utilisateur victime : toutes les quelques requêtes POST que nous envoyons, la victime fait sa propre requête.
+The lab automatically simulates a victim user: all the few POST requests we send, the victim makes his own request.
 
-#### Payload sur l’exploit server
+#### Payload Sur L’exploit Server
 
-Nous préparons la réponse JavaScript malveillante :
+We prepare the malicious JavaScript response:
 
 ```javascript
 HTTP/1.1 200 OK
@@ -29,9 +48,9 @@ alert(document.cookie);
 
 <figure><img src="../../.gitbook/assets/{688B2736-C0F5-48E8-BB9B-1A9FA1348AF4}.png" alt=""><figcaption></figcaption></figure>
 
-#### Informations sur le fichier _tracking.js_
+#### Information About tracking.js File
 
-On observe que la ressource est **cachée pendant 30 secondes**
+The resource is observed to be hidden for 30 seconds**
 
 ```javascript
 Cache-Control: max-age=30
@@ -44,12 +63,12 @@ document.write('<img src="/resources/images/tracker.gif?page=post">');
 
 <figure><img src="../../.gitbook/assets/{E0D1C846-9B3F-41B4-86C5-64492B192A04}.png" alt=""><figcaption></figcaption></figure>
 
-#### Analyse du comportement du bouton “next post”
+#### Analysis of the Behaviour of the Post-next Button
 
-* Le paramètre `postId` reste identique.
-* En cliquant, l’application effectue une redirection vers le post suivant.
+* The `postId` parameter remains the same.
+* By clicking, the application makes a redirect to the next post.
 
-Exemple de requête qui déclenche cette redirection :
+Example of a request that triggers this redirection:
 
 <figure><img src="../../.gitbook/assets/image (326).png" alt=""><figcaption></figcaption></figure>
 
@@ -68,9 +87,9 @@ Test: A
 
 <figure><img src="../../.gitbook/assets/{D0417941-AAAC-4DB7-ADEE-8672C4CC1334}.png" alt=""><figcaption></figcaption></figure>
 
-#### Test : injection d’un header Host arbitraire
+#### Test : Injection D’un Header Host Arbitraire
 
-En remplaçant le host de la requête interne :
+By replacing the host of the internal request:
 
 ```http
 POST / HTTP/1.1
@@ -92,9 +111,9 @@ test=test
 
 <figure><img src="../../.gitbook/assets/{36D31FF1-CF50-4E40-8F5D-E481E16E0F0E}.png" alt=""><figcaption></figcaption></figure>
 
-#### Payload final pour rediriger vers notre exploit server
+#### Final Payload to Redirect to Our Exploit Server
 
-On injecte une requête GET interne contenant notre **Host** contrôlé :
+An internal GET request containing our controlled **Host** is injected:
 
 ```http
 POST / HTTP/1.1
@@ -112,7 +131,7 @@ Content-Length: 20
 test=test
 ```
 
-Dès que la victime chargera la ressource JavaScript mise en cache, le cache renverra **pendant 30 secondes** notre réponse modifiée, déclenchant :
+As soon as the victim loads the cached JavaScript resource, the cache will return **for 30 seconds** our modified response, triggering:
 
 ```javascript
 alert(document.cookie)

@@ -1,21 +1,40 @@
 ---
+description: >-
+  XSS Reflected in the Canonical Tag notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# XSS Reflected in the Canonical Tag
 
-# XSS réfléchi dans la balise canonical
-
-### Reflected XSS in canonical link tag
+### Reflected XSS in Canonical Link Tag
 
 {% embed url="https://portswigger.net/web-security/cross-site-scripting/contexts/lab-canonical-link-tag" %}
 
-Balise `canonical` qui reflète dans son `href` la valeur fournie dans l’URL (les chevrons `<` et `>` sont échappés).\
-Objectif : injecter un **attribut** exécutable qui appelle `alert()` sur la page d’accueil.
+`canonical` tag that reflects in its `href` the value provided in the URL (the `<` and `>` angle brackets are escaped). \
+Purpose: Inject an executable **attribute** that calls `alert()` on the home page.
 
-* On voit dans le code source qu’il y a une balise `canonical` qui prend le `href` depuis ce que l’on met dans l’URL.
+* The source code shows that there is a `canonical` tag that takes `href` from what is put in the URL.
 
 <figure><img src="../../.gitbook/assets/{F3AD865D-19B8-48E4-BA9F-E115C70846BC}.png" alt=""><figcaption></figcaption></figure>
 
-* On peut sortir avec une apostrophe : `' hacking` => `%27hacking`.
+* You can go out with an apostrophe: `' hacking` => `%27hacking`.
 
 ```javascript
 ' hacking
@@ -24,7 +43,7 @@ Objectif : injecter un **attribut** exécutable qui appelle `alert()` sur la pag
 
 <figure><img src="../../.gitbook/assets/{5B4BCBFF-08E0-4660-8E28-08B7703D64CE}.png" alt=""><figcaption></figcaption></figure>
 
-* On peut utiliser `accesskey` pour que l’appui sur une touche déclenche l’action : `'accesskey='x' onclick='alert(0)`.
+* `accesskey` can be used for pressing a key to trigger the action: `'accesskey='x' onclick='alert(0)`.
 
 ```javascript
 'accesskey='x'onclick='alert(0)
@@ -33,7 +52,7 @@ Objectif : injecter un **attribut** exécutable qui appelle `alert()` sur la pag
 
 <figure><img src="../../.gitbook/assets/{0741082D-3D48-4AB6-AF59-8801A352DEFC}.png" alt=""><figcaption></figcaption></figure>
 
-Action indiquée :
+Action indicated:
 
 ```javascript
 ALT + X

@@ -1,32 +1,51 @@
 ---
+description: >-
+  Stored XSS in onclick with Full Encoding notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Stored XSS in onclick with Full Encoding
 
-# XSS stocké dans onclick avec encodage complet
-
-### Stored XSS into onclick event with angle brackets and double quotes HTML-encoded and single quotes and backslash escaped
+### Stored XSS Into Onclick Event with Angle Brackets and Double Quotes HTML-encoded and Single Quotes and Backslash Escaped
 
 {% embed url="https://portswigger.net/web-security/cross-site-scripting/contexts/lab-onclick-event-angle-brackets-double-quotes-html-encoded-single-quotes-backslash-escaped" %}
 
-Cette lab contient une vulnérabilité XSS stockée dans la fonctionnalité de commentaires : la valeur d’un champ (nom/auteur/website) est réutilisée dans un attribut `onclick` et encodée — les chevrons `<` et `>` et les guillemets doubles sont HTML-encodés, tandis que les guillemets simples et les backslashes sont échappés.
+This lab contains an XSS vulnerability stored in the comment feature: the value of a field (name/author/website) is reused in a `onclick` attribute and encoded — `<` and `>` angle brackets and double quotes are HTML-encoded, while single quotes and backslashes are escaped.
 
-Objectif : soumettre un commentaire de façon à exécuter `alert()` lorsque l’on clique sur le nom de l’auteur.
+Purpose: to submit a comment to execute `alert()` when clicking on the author's name.
 
 <figure><img src="../../.gitbook/assets/{D37DD392-25AB-4F6C-B0D7-F76EAD107635}.png" alt=""><figcaption></figcaption></figure>
 
-Dans la zone `website` la page injecte quelque chose comme :
+In the `website` area the page injects something like:
 
 ```javascript
 onclick="var tracker={track(){}};tracker.track('http://test.com');"
 ```
 
-Les apostrophes simples sont représentées par l’entité `&apos;`. Exemple :
+Simple quotes are represented by the `&apos;` entity. Example:
 
 ```javascript
 &apos;
 ```
 
-* Lorsque l’on envoie `http://hack.com&apos;test` la page interprète `&apos;` comme apostrophe (donc la quote est présente côté DOM).
+* When `HTTP://hack.com&apos;test` is sent the `&apos;` page as an apostrophe (so the quote is present on the DOM side).
 
 ```javascript
 <p>It&apos; a wonderfull day </p>
@@ -34,16 +53,16 @@ Les apostrophes simples sont représentées par l’entité `&apos;`. Exemple :
 
 <figure><img src="../../.gitbook/assets/{5FCB113E-5D38-49FA-B930-31EE05DAE567}.png" alt=""><figcaption></figcaption></figure>
 
-* Profiter du fait que `&apos;` devient une apostrophe pour briser la chaîne JavaScript et injecter un calcul/concaténation qui appelle `alert()`.
+* Take advantage of the fact that `&apos;` becomes an apostrophe to break the JavaScript string and inject a calculation/concatenation that calls `alert()`.
 
 <pre class="language-javascript"><code class="lang-javascript"><strong>http://hack.com&#x26;apos;test
 </strong></code></pre>
 
-* Lorsque l’on envoie `http://hack.com&apos;test` la page interprète `&apos;` comme apostrophe (donc la quote est présente côté DOM).
+* When `HTTP://hack.com&apos;test` is sent the `&apos;` page as an apostrophe (so the quote is present on the DOM side).
 
 <figure><img src="../../.gitbook/assets/{BC39CF56-05D4-442A-883A-9969D1E0BEFD}.png" alt=""><figcaption></figcaption></figure>
 
-* Profiter du fait que `&apos;` devient une apostrophe pour briser la chaîne JavaScript et injecter un calcul/concaténation qui appelle `alert()`.
+* Take advantage of the fact that `&apos;` becomes an apostrophe to break the JavaScript string and inject a calculation/concatenation that calls `alert()`.
 
 ```javascript
 http://hack.com&apos; + alert(0) + &apos;

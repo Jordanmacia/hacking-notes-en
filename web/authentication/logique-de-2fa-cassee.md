@@ -1,33 +1,52 @@
 ---
+description: >-
+  Broken 2FA Logic notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Broken 2FA Logic
 
-# Logique de 2FA cassée
-
-### 2FA broken logic
+### 2FA Broken Logic
 
 {% embed url="https://portswigger.net/web-security/authentication/multi-factor/lab-2fa-broken-logic" %}
 
-L’application met en place une authentification à deux facteurs :\
-après le login/mot de passe, un **code 2FA** est envoyé par **email**.\
-On a :
+The application introduces two-factor authentication: \
+After login/password, a **code 2FA** is sent by **email**. \
+We have:
 
-* Nos identifiants : `wiener:peter`
-* Le nom d’utilisateur de la victime : `carlos`
+* Our identifiers: `wiener:peter`
+* The victim's username: `carlos`
 
 <figure><img src="../../.gitbook/assets/{EADD372C-6B83-488A-A6BF-33E63F7E8275}.png" alt=""><figcaption></figcaption></figure>
 
-Accès au **serveur mail** pour recevoir les codes 2FA
+Access to **mail server** to receive 2FA codes
 
 <figure><img src="../../.gitbook/assets/image (247).png" alt=""><figcaption></figcaption></figure>
 
-#### Fonctionnement observé
+#### Observed Operation
 
-1. Après la première étape de connexion, l’application envoie un code 2FA par email.
-2. La seconde étape (`/login2`) vérifie ce code.
-3. L’utilisateur pour lequel on valide le 2FA est déterminé via le **cookie `verify`**.
+1. After the first login step, the application sends a 2FA code by email.
+2. The second step (`/login2`) checks this code.
+3. The user for which the 2FA is valid is determined via the **`verify`** cookie.
 
-Exemple de requête vers la seconde étape :
+Example of a request to the second step:
 
 ```http
 GET /login2 HTTP/2
@@ -35,11 +54,11 @@ Host: 0a7500ab0376700f81a18e2c00f200a8.web-security-academy.net
 Cookie: session=cNFHPofUz1wxXQpsZZN7yIiKQklG1Ygd; verify=carlos
 ```
 
-Ici, on force le cookie `verify` à `carlos` pour que la vérification 2FA se fasse sur le compte de la victime.
+Here, we force the `verify` cookie to `carlos` so that the 2FA check is done on the victim's account.
 
-#### Exploitation par force brute du code 2FA
+#### Exploitation Par Force Brute Du Code 2FA
 
-1. On envoie la requête de validation 2FA au **Intruder** (ou équivalent) en ciblant la requête contenant :
+1. The 2FA validation request is sent to **Intruder** (or equivalent) by targeting the request containing:
 
 ```bash
 mfa-code=XXXXX
@@ -47,25 +66,25 @@ mfa-code=XXXXX
 
 <figure><img src="../../.gitbook/assets/{9AC3C534-94B3-419B-9333-3E1B1CDBE72D}.png" alt=""><figcaption></figcaption></figure>
 
-* On configure la **payload** pour tester toutes les combinaisons possibles de code, de `0000` à `9999` (soit 10 000 valeurs).
+* The **payload** is configured to test all possible combinations of code, from `0000` to `9999` (i.e. 10,000 values).
 
-On utilise le cookie :
+We use the cookie:
 
 ```bash
 verify=carlos
 ```
 
-* pour que tous les essais de code soient effectués sur le compte de **carlos**.
+* for all code tests to be performed on the account of **carlos**.
 
 <figure><img src="../../.gitbook/assets/{74BA9A5C-1D63-4A53-933F-98E8280A06FF}.png" alt=""><figcaption></figcaption></figure>
 
-* Dans les réglages, on ajoute une **condition de filtrage** sur la réponse afin d’ignorer celles qui contiennent le message :
-  * `Incorrect security code`
+* In the settings, a ** filter condition** is added to the response to ignore those that contain the message:
+* `Incorrect security code`
 
 <figure><img src="../../.gitbook/assets/{8FB4058E-CA1B-4381-919C-D636554A5B71}.png" alt=""><figcaption></figcaption></figure>
 
-1. On lance l’attaque de force brute.
-2. Parmi les réponses, on repère celle qui ne contient plus le message d’erreur et qui retourne un **code HTTP 302** (redirection).\
-   → Cette réponse correspond au **code 2FA correct** pour le compte de **carlos**.
+1. We're launching the brutal force attack.
+2. Among the responses, we find the one that no longer contains the error message and returns a ** HTTP code 302** (direction). \
+→ This answer corresponds to **code 2FA correct** on behalf of **carlos**.
 
 <figure><img src="../../.gitbook/assets/{E0F88A65-57C7-47C7-B14C-78FEB9C9801C}.png" alt=""><figcaption></figcaption></figure>

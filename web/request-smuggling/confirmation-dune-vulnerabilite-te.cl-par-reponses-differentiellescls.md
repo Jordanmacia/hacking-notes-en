@@ -1,23 +1,42 @@
 ---
-icon: right-left
+description: >-
+  TE.CL Vulnerability Confirmation via Differential Responses notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+icon: arrow-right-arrow-left
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# TE.CL Vulnerability Confirmation via Differential Responses
 
-# Confirmation d’une vulnérabilité TE.CL par réponses différentiellescls
-
-### HTTP request smuggling, confirming a TE.CL vulnerability via differential responses
+### HTTP Request Smuggling, Confirming a TE.CL Vulnerability via Differential Responses
 
 {% embed url="https://portswigger.net/web-security/request-smuggling/finding/lab-confirming-te-cl-via-differential-responses" %}
 
-Dans ce laboratoire d’HTTP request smuggling, le serveur **front-end** accepte le découpage en _chunked encoding_, tandis que le **back-end** ne le prend pas en charge.\
-L’objectif est d’injecter une requête masquée vers le serveur interne, puis d’envoyer une requête adressée à **/** afin de provoquer une réponse **404 Not Found**, confirmant ainsi la désynchronisation.
+The **front-end** server accepts  chunked encoding, while the **back-end** does not support it. \
+The goal is to inject a masked query to the internal server, then send a request to **/** to cause a response **404 Not Found**, thus confirming the desynchronization.
 
-Bien que l’application permette l’usage d’HTTP/2, la technique exploitable repose exclusivement sur des comportements propres à **HTTP/1**, ce qui impose de changer manuellement de protocole dans Burp Repeater.
+Although the application allows the use of HTTP/2, the exploitable technique relies exclusively on **HTTP/1**-specific behaviors, which requires manual protocol change in Burp Repeater.
 
-#### **Principe de la désynchronisation TE.CL**
+#### **Principle of TE.CL**
 
-Pour tester la présence d’une vulnérabilité **TE.CL**, on manipule les champs liés à la longueur.\
-En définissant volontairement un **Content-Length supérieur** à la taille réelle du corps, on force un décalage interprété différemment par les deux serveurs.\
-Par exemple, un corps chunked réellement long de 13 octets peut être déclaré comme :
+To test the presence of a vulnerability **TE.CL**, the fields linked to the length are manipulated. \
+By voluntarily defining a **Content-Length greater** than the actual body size, one forces a shift interpreted differently by both servers. \
+For example, a really 13 byte chunked body can be declared as:
 
 ```http
 Content-Length: 15
@@ -29,13 +48,13 @@ abc
 
 ```
 
-Cela suffit à provoquer une désynchronisation.
+This is enough to cause desynchronization.
 
 <figure><img src="../../.gitbook/assets/{CC10A685-F19A-40E0-B0B9-3B2F42230E3D}.png" alt=""><figcaption></figcaption></figure>
 
-#### **Encodage hexadécimal du chunk**
+#### **Chunk Hexadecimal Encoding**
 
-On commence par calculer en hexadécimal la taille du fragment suivant :
+The following fragment size shall be calculated in hexadecimal:
 
 ```http
 POST /error HTTP/1.1
@@ -44,7 +63,7 @@ Test: A
 
 <figure><img src="../../.gitbook/assets/{410AE9D2-EFE8-47B3-ADAB-538862D59AF7}.png" alt=""><figcaption></figcaption></figure>
 
-Une première tentative consiste à n’envoyer que la taille du chunk (4 octets) :
+A first attempt is to send only the size of the chunk (4 bytes):
 
 ```http
 POST / HTTP/1.1
@@ -60,10 +79,10 @@ Test: A
 
 ```
 
-Cette version n’est cependant pas traitée comme deux requêtes distinctes par les serveurs, ce qui empêche l’exploitation correcte.
+However, this version is not treated as two separate queries by servers, which prevents proper operation.
 
-Pour obtenir un comportement fiable, il faut que le back-end interprète la requête injectée comme une requête HTTP valide.\
-On « gonfle » alors le champ **Content-Length**, tout en envoyant un chunk plus volumineux :
+To achieve reliable behavior, the backend must interpret the injected request as a valid HTTP request. \
+The field **Content-Length** is "inflated" while sending a larger chunk:
 
 ```http
 POST / HTTP/1.1
@@ -81,6 +100,6 @@ testing=test
 
 ```
 
-En envoyant cette requête **à deux reprises**, la désynchronisation se produit et l’attaque fonctionne comme prévu.
+By sending this request **on two occasions**, desynchronization occurs and the attack works as expected.
 
 <figure><img src="../../.gitbook/assets/{3D43055B-50F5-4DD2-8C08-AD1E632BF3D5}.png" alt=""><figcaption></figcaption></figure>

@@ -1,19 +1,38 @@
 ---
+description: >-
+  XXE Aveugle Exfiltration via DTD Externe notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: file-code
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# XXE Aveugle Exfiltration via DTD Externe
 
-# XXE aveugle - exfiltration via DTD externe
-
-### Exploiting blind XXE to exfiltrate data using a malicious external DTD
+### Exploiting Blind XXE to Exfiltrate Data Using a Malicious External DTD
 
 {% embed url="https://portswigger.net/web-security/xxe/blind/lab-xxe-with-out-of-band-exfiltration" %}
 
-Lab : fonctionnalité **"Check stock"** qui analyse du XML mais **n’affiche pas** le contenu injecté (blind XXE / OOB).\
-Comportement observé : le parseur accepte une déclaration DOCTYPE reliant une DTD externe et effectue des requêtes vers celle-ci.
+Lab: feature **"Check stock"** which analyzes XML but **does not show** injected content (blue XXE / OOB). \
+Observed behaviour: The parser accepts a DOCTYPE statement linking an external DTD and makes requests to it.
 
-Exfiltrer silencieusement des données locales du serveur (par ex. `/etc/hostname`) en forçant le parseur XML à charger une DTD externe malveillante qui, elle-même, lit le fichier et déclenche une requête HTTP(S) vers notre serveur de contrôle (collaborator / exploit server) contenant le contenu lu.
+Silently extract local server data (e.g. `/etc/hostname`) by forcing the XML parser to load a malicious external DTD that itself reads the file and triggers an HTTP(S) request to our control server (collaborator / exploit server) containing read content.
 
-#### Exemple de payload envoyé au serveur (appel initial qui inclut la DTD externe)
+#### Example Payload Sent to the Server (initial Call That Includes External DTD)
 
 {% code overflow="wrap" %}
 ```xml
@@ -30,13 +49,13 @@ Exfiltrer silencieusement des données locales du serveur (par ex. `/etc/hostnam
 ```
 {% endcode %}
 
-> Remarque : ici la DTD externe est hébergée sur notre serveur (exploit server). Le parseur doit la récupérer pour que l’attaque fonctionne.
+> Note: here the external DTD is hosted on our server (exploit server). The parser must retrieve it for the attack to work.
 
 <figure><img src="../../.gitbook/assets/{B7FE9B17-14B6-4F79-978E-4CBE814B2432}.png" alt=""><figcaption></figcaption></figure>
 
-#### Contenu malveillant placé sur notre serveur (DTD externe)
+#### Malware Content Placed on Our Server (external DTD)
 
-La DTD fournie par le serveur d’exploit contient des entités qui lisent un fichier local et construisent une entité évaluée qui déclenchera une requête vers le collaborator avec le contenu exfiltré :
+The DTD provided by the exploit server contains entities that read a local file and build an evaluated entity that will trigger a request to the collaborator with the exfilted content:
 
 {% code overflow="wrap" %}
 ```xml
@@ -49,11 +68,11 @@ La DTD fournie par le serveur d’exploit contient des entités qui lisent un fi
 
 Explication succincte :
 
-* `%file` : lit le fichier local `file:///etc/hostname`.
-* `%eval` : construit dynamiquement une nouvelle entité `exfil` dont la valeur est une URL ciblant notre serveur d’exfiltration et incluant le contenu de `%file` en paramètre `content`.
-* `%eval;` et `%exfil;` provoquent l’expansion et la requête HTTP sortante contenant les données.
+* `%file`: reads the `file:///etc/hostname` local file.
+* `%eval`: dynamically constructs a new `exfil` entity whose value is a URL targeting our dexfiltration server and including `%file` content as `content` parameter.
+* `%eval;` and `%exfil;` cause expansion and outgoing HTTP query containing data.
 
-#### Exemple complet (appel final depuis l’attaquant vers l’application vulnérable)
+#### Complete Example (final Call from Attacker to Vulnerable Application)
 
 {% code overflow="wrap" %}
 ```xml
@@ -72,7 +91,7 @@ Explication succincte :
 ```
 {% endcode %}
 
-* La DTD à `https://.../exploit` contient les définitions DTD malveillantes ci-dessus.
-* Quand le parseur récupère et évalue cette DTD, il finit par effectuer une requête HTTP vers notre serveur d’exfiltration avec le contenu de `/etc/hostname`.
+* The DTD to `https://.../exploit` contains the malicious DTD definitions above.
+* When the parser recovers and evaluates this DTD, it ends up performing an HTTP query to our de-exfiltration server with `/etc/hostname` content.
 
 <figure><img src="../../.gitbook/assets/{291A914D-68D3-4308-9B31-13EDEA3D4821}.png" alt=""><figcaption></figcaption></figure>

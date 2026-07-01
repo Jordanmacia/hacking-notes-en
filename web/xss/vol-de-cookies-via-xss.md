@@ -1,16 +1,35 @@
 ---
+description: >-
+  Cookie Theft via XSS notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Cookie Theft via XSS
 
-# Vol de cookies via XSS
-
-### Exploiting cross-site scripting to steal cookies
+### Exploiting Cross-site Scripting to Steal Cookies
 
 {% embed url="https://portswigger.net/web-security/cross-site-scripting/exploiting/lab-stealing-cookies" %}
 
-Le laboratoire présente une vulnérabilité XSS stockée dans la fonction des commentaires du blog. Un utilisateur victime consulte les commentaires après leur publication. L’objectif pédagogique est de comprendre comment une injection côté client peut conduire à l’exfiltration d’informations de session et comment s’en protéger.
+The lab has a XSS vulnerability stored in the blog comment function. A victim user consults the comments after publication. The educational objective is to understand how a client-side injection can lead to the exfiltion of session information and how to protect it.
 
-Le champ de commentaire n’applique pas d’encodage ni d’échappement suffisants pour les entrées utilisateur, permettant l’injection de contenu interprété par le navigateur lorsqu’un autre utilisateur affiche la page.
+The comment field does not apply sufficient encoding or escape for user input, allowing the browser to inject content when another user displays the page.
 
 ```javascript
 <script>alert(0)</script>
@@ -18,7 +37,7 @@ Le champ de commentaire n’applique pas d’encodage ni d’échappement suffis
 
 <figure><img src="../../.gitbook/assets/image (420).png" alt="" width="527"><figcaption></figcaption></figure>
 
-Nous utilisons `fetch` pour effectuer des requêtes :
+We use `fetch` to make queries:
 
 ```javascript
 <script>
@@ -26,11 +45,11 @@ Nous utilisons `fetch` pour effectuer des requêtes :
 </script>
 ```
 
-La requête arrive bien sur l’infrastructure d’écoute.
+The request arrives on the listening infrastructure.
 
 <figure><img src="../../.gitbook/assets/image (421).png" alt=""><figcaption></figcaption></figure>
 
-Nous envoyons le cookie de session :
+We send the session cookie:
 
 ```javascript
 <script>
@@ -45,11 +64,11 @@ secret=QplRMu1d8Cvif8Ai7En7j3ADRb0DZxa0;
 session=sw0gW8IuyBITTD0ChgDydWcmuFx5J79D
 ```
 
-Nous remplaçons ensuite le cookie de session.
+We then replace the session cookie.
 
 <figure><img src="../../.gitbook/assets/image (423).png" alt=""><figcaption></figcaption></figure>
 
-On peut aussi encoder le contenu en base64 avant envoi :
+You can also encode the content in base64 before sending:
 
 ```javascript
 <script>

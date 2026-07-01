@@ -1,29 +1,48 @@
 ---
+description: >-
+  Authentication Bypass via Information Disclosure notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: eye
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Authentication Bypass via Information Disclosure
 
-# Contournement de l’authentification par divulgation d’informations
-
-### Authentication bypass via information disclosure
+### Authentication Bypass via Information Disclosure
 
 {% embed url="https://portswigger.net/web-security/information-disclosure/exploiting/lab-infoleak-authentication-bypass" %}
 
-L’interface d’administration de l’application comporte un mécanisme de contournement de l’authentification. Celui-ci repose sur un en-tête HTTP personnalisé utilisé par le front-end, mais inconnu a priori.\
-Pour résoudre le laboratoire, il faut identifier le nom de cet en-tête, l’utiliser pour contourner l’authentification, accéder à l’interface d’administration et supprimer l’utilisateur **carlos**.
+The application administration interface includes an authentication bypass mechanism. This is based on a custom HTTP header used by the front-end, but unknown a priori. \
+To solve the lab, you need to identify the name of this header, use it to bypass authentication, access the administration interface and delete user **carlos**.
 
-**Accès initial à l’interface d’administration**
+**Initial access to the administration interface**
 
-Une tentative d’accès direct à la page d’administration via la route `/admin` retourne le message suivant :
+An attempt to access the admin page directly via the `/admin` route returns the following message:
 
 > _Admin interface only available to local users_
 
-Cela indique que l’accès est restreint aux requêtes provenant de l’hôte local.
+This indicates that access is restricted to queries from the local host.
 
 <figure><img src="../../.gitbook/assets/image (204).png" alt=""><figcaption></figcaption></figure>
 
-**Divulgation d’informations via la méthode TRACE**
+**Disclosure of information via TRACE method**
 
-En envoyant une requête HTTP avec la méthode `TRACE` vers `/admin`, le serveur renvoie davantage d’en-têtes que nécessaire.
+By sending an HTTP query with the `TRACE` method to `/admin`, the server returns more headers than needed.
 
 ```bash
 TRACE /admin
@@ -31,17 +50,17 @@ TRACE /admin
 
 <figure><img src="../../.gitbook/assets/image (205).png" alt=""><figcaption></figcaption></figure>
 
-Parmi ces informations, un en-tête personnalisé est révélé :
+Among this information, a custom header is revealed:
 
 ```bash
 X-Custom-Ip-Authorization
 ```
 
-Cet en-tête est utilisé par le front-end pour déterminer si la requête provient d’un utilisateur local.
+This header is used by the front-end to determine if the query comes from a local user.
 
-**Contournement de l’authentification**
+**Contouring authentication**
 
-En ajoutant l’en-tête suivant à une requête vers `/admin` :
+Adding the following header to a query to `/admin`:
 
 ```bash
 X-Custom-Ip-Authorization: 127.0.0.1
@@ -49,12 +68,12 @@ X-Custom-Ip-Authorization: 127.0.0.1
 
 <figure><img src="../../.gitbook/assets/image (206).png" alt=""><figcaption></figcaption></figure>
 
-le serveur considère la requête comme locale.\
-L’interface d’administration devient alors accessible sans authentification supplémentaire.
+the server considers the request local. \
+The administration interface then becomes accessible without additional authentication.
 
 **Exploitation finale**
 
-Une fois connecté au panneau d’administration, il est possible de supprimer l’utilisateur ciblé en accédant à l’URL suivante :
+Once connected to the administration panel, it is possible to remove the target user by accessing the following URL:
 
 ```bash
 /admin/delete?username=carlos

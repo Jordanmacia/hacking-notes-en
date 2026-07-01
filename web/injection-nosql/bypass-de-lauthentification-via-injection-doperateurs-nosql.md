@@ -1,22 +1,41 @@
 ---
+description: >-
+  Bypass Authentication via Injection NoSQL Controllers notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Bypass Authentication via Injection NoSQL Controllers
 
-# Bypass de l’authentification via injection d’opérateurs NoSQL
-
-### Exploiting NoSQL operator injection to bypass authentication
+### Exploiting NoSQL Operator Injection to Bypass Authentication
 
 {% embed url="https://portswigger.net/web-security/nosql-injection/lab-nosql-injection-bypass-authentication" %}
 
-**Contexte du laboratoire**
+**Lab Background**
 
-La fonctionnalité de connexion de ce laboratoire repose sur une base de données **MongoDB (NoSQL)**.\
-Elle est vulnérable aux **injections NoSQL via des opérateurs MongoDB**.
+The connection functionality of this lab is based on a database **MongoDB (NoSQL)**. \
+It is vulnerable to ** NoSQL injections via MongoDB** operators.
 
-**Objectif :**\
-Se connecter à l’application en tant que **utilisateur `administrator`** sans connaître son mot de passe.
+** Target:**\
+Connect to the application as **user `administrator`** without knowing its password.
 
-Des identifiants valides sont fournis pour un utilisateur standard :
+Valid identifiers are provided for a standard user:
 
 * **wiener : peter**
 
@@ -24,8 +43,8 @@ Des identifiants valides sont fournis pour un utilisateur standard :
 
 **Fonctionnement du formulaire de connexion**
 
-Un panneau de login est présent.\
-La requête envoyée au serveur via **POST** est au format JSON :
+A login panel is present. \
+The request sent to the server via **POST** is in JSON format:
 
 ```json
 {
@@ -34,9 +53,9 @@ La requête envoyée au serveur via **POST** est au format JSON :
 }
 ```
 
-**Tentative d’injection avec opérateur `$ne`**
+**Injection attempt with `$ne` operator**
 
-Une première idée consiste à forcer l’authentification de l’administrateur en indiquant que son mot de passe est “différent de x” :
+A first idea is to force the administrator to authenticate by indicating that his password is different from x
 
 ```json
 {
@@ -45,15 +64,15 @@ Une première idée consiste à forcer l’authentification de l’administrateu
 }
 ```
 
-Cette tentative **ne fonctionne pas** dans ce cas précis.
+This attempt **does not work** in this particular case.
 
 <figure><img src="../../.gitbook/assets/{D656CF81-4BD4-4C69-9223-492E3F47DB1F}.png" alt=""><figcaption></figcaption></figure>
 
-**Contournement avec l’opérateur `$regex`**
+**Contouring with operator `$regex`**
 
-L’injection est possible en utilisant l’opérateur **`$regex`**, qui permet de faire correspondre des motifs sur les champs.
+Injection is possible using the **`$regex`** operator, which allows matching patterns on the fields.
 
-**Exemple fonctionnel avec l’utilisateur&#x20;**_**wiener**_
+**Example functional with user &#x20;** **wiener**
 
 ```json
 {
@@ -64,11 +83,11 @@ L’injection est possible en utilisant l’opérateur **`$regex`**, qui permet 
 }
 ```
 
-Cette requête correspond à tout utilisateur dont le nom commence par `wie`.
+This query corresponds to any user whose name starts with `wie`.
 
-**Accès en tant qu’administrateur sans mot de passe**
+**Access as a passwordless administrator**
 
-Sans connaître le mot de passe de l’administrateur, on peut utiliser la combinaison suivante :
+Without knowing the administrator's password, the following combination can be used:
 
 ```json
 {
@@ -81,19 +100,19 @@ Sans connaître le mot de passe de l’administrateur, on peut utiliser la combi
 }
 ```
 
-**Interprétation logique :**
+** Logical interpretation:**
 
-> « Donne-moi un utilisateur dont le nom commence par **a**\
-> et dont le mot de passe **n’est pas égal à x** »
+> « Give me a user whose name starts with **a**\
+> and whose password **n is not equal to x** »
 
-**Résultat**
+**Result**
 
-Le serveur accepte la requête et répond avec un **302 Found**, indiquant une authentification réussie.
+The server accepts the request and responds with a **302 Found**, indicating successful authentication.
 
-Un nouveau cookie de session est renvoyé :
+A new session cookie is returned:
 
 `Set-Cookie: session=1jnvdOe3aaWIAyrj3WzRRJA1X40Ma1QU`
 
 <figure><img src="../../.gitbook/assets/{1FE316B6-4F4A-458F-A7D8-8CBA0F820A2E}.png" alt=""><figcaption></figcaption></figure>
 
-L’accès à l’application est désormais effectué en tant qu’**administrator**
+Access to the application is now carried out as an administrator**

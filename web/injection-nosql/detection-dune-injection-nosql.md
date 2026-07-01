@@ -1,24 +1,43 @@
 ---
+description: >-
+  Detection of NoSQL Injection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
+# Detection of NoSQL Injection
 
-# Détection d’une injection NoSQL
-
-### Detecting NoSQL injection
+### Detecting NoSQL Injection
 
 {% embed url="https://portswigger.net/web-security/nosql-injection/lab-nosql-injection-detection" %}
 
-**Objectif du laboratoire**
+**Lab objective**
 
-Ce laboratoire contient une application e-commerce dont le filtre de catégories repose sur une base de données **MongoDB (NoSQL)**.\
-Une vulnérabilité d’injection NoSQL permet d’afficher des **produits non publiés**.
+This lab contains an e-commerce application whose category filter is based on a database **MongoDB (NoSQL)**. \
+A NoSQL injection vulnerability allows you to display **unpublished products**.
 
-L’objectif est d’exploiter cette vulnérabilité afin de forcer l’application à retourner tous les produits, y compris ceux qui ne devraient pas être visibles.
+The aim is to exploit this vulnerability in order to force the application to return all products, including those that should not be visible.
 
 **Contexte de l’application**
 
-* Page e-commerce avec un filtre par catégorie.
-* Exemple de requête normale
+* e-commerce page with one filter by category.
+* Example of normal request
 
 ```bash
 filter?category=Accessories
@@ -26,9 +45,9 @@ filter?category=Accessories
 
 <figure><img src="../../.gitbook/assets/{B28E1DCE-F5D2-44B8-8329-FE95EBD43134}.png" alt=""><figcaption></figcaption></figure>
 
-**Identification de la vulnérabilité**
+**Vulnerability identification**
 
-Lorsque l’on ajoute une **apostrophe** à la fin du paramètre `category`, le serveur retourne une erreur interne :
+When adding a **apostrophe** at the end of the `category` parameter, the server returns an internal error:
 
 ```bash
 Internal Server Error
@@ -38,17 +57,17 @@ SyntaxError: unterminated string literal....
 
 <figure><img src="../../.gitbook/assets/{18F37E07-0E38-462B-B0A8-401D5EE6FAC5}.png" alt=""><figcaption></figcaption></figure>
 
-Cette erreur révèle plusieurs éléments importants :
+This error reveals several important elements:
 
-* Le backend utilise **MongoDB**.
-* Les entrées utilisateur sont interprétées dans un contexte **JavaScript** côté base de données.
-* L’application est vulnérable à une **injection NoSQL**.
+* Backend uses **MongoDB**.
+* User entries are interpreted in a **JavaScript** context on the database side.
+* The application is vulnerable to ** NoSQL** injection.
 
 **Exploitation de l’injection NoSQL**
 
-L’objectif est de manipuler la condition utilisée dans la requête MongoDB afin qu’elle soit toujours vraie.
+The objective is to manipulate the condition used in the MongoDB request so that it is always true.
 
-Exemples de payloads testés :
+Examples of tested payloads:
 
 ```sql
 ' || 1==1 || '
@@ -56,17 +75,17 @@ Exemples de payloads testés :
 ' && 0 && '
 ```
 
-Ces expressions forcent la condition à être vraie, ce qui provoque l’affichage de **tous les produits**, y compris ceux non publiés
+These expressions force the condition to be true, which causes the display of ** all products** including those not published
 
 <figure><img src="../../.gitbook/assets/{AECB5589-C050-4374-9143-82AA73B05DBC}.png" alt=""><figcaption></figcaption></figure>
 
-#### Payloads non fonctionnels (à titre de comparaison)
+#### Non-functional Payloads (for Comparison)
 
 ```sql
 ' && 0 && '
 ' || 1==2 || '
 ```
 
-Ces conditions sont évaluées comme fausses et ne retournent aucun produit
+These conditions are assessed as false and do not return any products
 
 <figure><img src="../../.gitbook/assets/{90BE3977-6929-43AB-82A1-425DB8A7C8DD}.png" alt=""><figcaption></figcaption></figure>
