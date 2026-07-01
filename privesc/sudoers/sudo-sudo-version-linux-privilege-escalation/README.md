@@ -6,4 +6,21 @@ icon: terminal
 
 # Sudo Version Vulnerabilities
 
-<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-bug" style="color:$primary;">:bug:</i></h3></td><td><h4>sudo 1.8.27 CVE-2019-14287</h4></td><td></td><td><a href="sudo-version-1.8.27-cve-2019-14287.md">sudo-version-1.8.27-cve-2019-14287.md</a></td></tr><tr><td><h3><i class="fa-bug" style="color:$primary;">:bug:</i></h3></td><td><h4>sudo 1.9.17 CVE-2025-32463</h4></td><td></td><td><a href="sudo-version-1.9.17-cve-2025-32463.md">sudo-version-1.9.17-cve-2025-32463.md</a></td></tr></tbody></table>
+
+Sudoers privilege escalation starts with the commands a user can run through `sudo`. Misconfigured binaries, unsafe script arguments, symlink handling, and vulnerable sudo versions can turn limited sudo rights into a root shell.
+
+## Methodology
+
+* Run `sudo -l` and document every allowed command, target user, and NOPASSWD rule.
+* Check GTFOBins for shell escapes, file writes, and argument-controlled execution.
+* Review scripts for writable paths, symlink handling, wildcard expansion, and missing file references.
+* Check `sudo --version` when the path depends on a known sudo CVE.
+
+## Quick Checks
+
+```bash
+sudo -l
+sudo --version
+```
+
+<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-bug" style="color:$primary;">:bug:</i></h3></td><td><h4>sudo 1.8.27 CVE-2019-14287</h4></td><td>Practical sudo 1.8.27 cve-2019-14287 checks and exploitation examples for Linux privilege escalation.</td><td><a href="sudo-version-1.8.27-cve-2019-14287.md">sudo-version-1.8.27-cve-2019-14287.md</a></td></tr><tr><td><h3><i class="fa-bug" style="color:$primary;">:bug:</i></h3></td><td><h4>sudo 1.9.17 CVE-2025-32463</h4></td><td>Practical sudo 1.9.17 cve-2025-32463 checks and exploitation examples for Linux privilege escalation.</td><td><a href="sudo-version-1.9.17-cve-2025-32463.md">sudo-version-1.9.17-cve-2025-32463.md</a></td></tr></tbody></table>

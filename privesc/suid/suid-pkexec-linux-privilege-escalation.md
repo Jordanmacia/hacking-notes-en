@@ -1,8 +1,24 @@
 ---
+description: >-
+  SUID (Pkexec) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: id-card
 ---
 
 # SUID (Pkexec) - Linux Privilege Escalation
+
+## What It Is
+
+SUID binaries execute with the privileges of their owner, often root. A vulnerable, outdated, or overly flexible SUID binary can read protected files, spawn a privileged shell, or execute attacker-controlled code. This specific page focuses on **SUID (Pkexec)** and keeps the exploitation flow practical: identify the condition, validate it safely, then run the smallest payload needed to prove impact.
+
+## Enumeration
+
+Start by confirming the local context and the exact misconfiguration before running the exploit path.
+
+```bash
+find / -perm -4000 -type f 2>/dev/null
+```
+
+## Examples
 
 {% hint style="info" %}
 The **CVE-2021-4034** vulnerability (PwnKit) in **pkexec** of **polkit** allows local Linux privilege escalation. By using an incorrect validation of arguments, an attacker can execute code with root privileges. This critical flaw, easily exploitable, affects many distributions and requires an urgent update of polkit.
@@ -10,7 +26,7 @@ The **CVE-2021-4034** vulnerability (PwnKit) in **pkexec** of **polkit** allows 
 
 {% embed url="https://github.com/ly4k/PwnKit" %}
 
-### Steps to exploit the ZXQMASK1ZQ SUID binary
+### Steps to exploit the SUID binary
 
 **Identify files with the SUID bit enabled**
 

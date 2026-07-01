@@ -6,6 +6,21 @@ icon: shield-halved
 
 # Linux Permissions
 
+Permission-based privilege escalation abuses writable files, weak ownership, exposed secrets, or sensitive paths that should only be controlled by root. Small permission mistakes can become direct root access when they affect authentication files or privileged execution paths.
+
+## Methodology
+
+* Find writable files and directories outside expected user-controlled locations.
+* Check ownership and group permissions on sensitive files such as `/etc/passwd`, backups, scripts, and service configs.
+* Use automated enumeration to catch hidden permission mistakes, then validate manually.
+
+## Quick Checks
+
+```bash
+find / -writable 2>/dev/null
+ls -la /etc/passwd /etc/shadow 2>/dev/null
+```
+
 {% hint style="info" %}
 Permission misconfigurations expose sensitive files, writable paths, or administrator-only actions to low-privileged users. Always validate writable files, ownership, group access, and execution context.
 {% endhint %}
@@ -14,4 +29,4 @@ Permission misconfigurations expose sensitive files, writable paths, or administ
 find / -writable 2>/dev/null
 ```
 
-<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-search" style="color:$primary;">:search:</i></h3></td><td><h4>Smart Enumeration</h4></td><td></td><td><a href="outil-smart-enumeration-linux-privilege-escalation.md">outil-smart-enumeration-linux-privilege-escalation.md</a></td></tr><tr><td><h3><i class="fa-file" style="color:$primary;">:file:</i></h3></td><td><h4>/etc/passwd Write Abuse</h4></td><td></td><td><a href="gestion-des-droits-etc-passwd-linux-privilege-escalation.md">gestion-des-droits-etc-passwd-linux-privilege-escalation.md</a></td></tr></tbody></table>
+<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-search" style="color:$primary;">:search:</i></h3></td><td><h4>Smart Enumeration</h4></td><td>Run structured Linux enumeration to find permission weaknesses.</td><td><a href="outil-smart-enumeration-linux-privilege-escalation.md">outil-smart-enumeration-linux-privilege-escalation.md</a></td></tr><tr><td><h3><i class="fa-file" style="color:$primary;">:file:</i></h3></td><td><h4>/etc/passwd Write Abuse</h4></td><td>Add or modify users when `/etc/passwd` is writable.</td><td><a href="gestion-des-droits-etc-passwd-linux-privilege-escalation.md">gestion-des-droits-etc-passwd-linux-privilege-escalation.md</a></td></tr></tbody></table>

@@ -1,8 +1,25 @@
 ---
+description: >-
+  Linux privilege escalation technique notes with practical enumeration, exploitation examples, and validation.
 icon: linux
 ---
 
 # Dirty Pipe
+
+## What It Is
+
+This page documents a Linux privilege escalation technique with practical validation steps and exploitation examples. This specific page focuses on **Dirty Pipe** and keeps the exploitation flow practical: identify the condition, validate it safely, then run the smallest payload needed to prove impact.
+
+## Enumeration
+
+Start by confirming the local context and the exact misconfiguration before running the exploit path.
+
+```bash
+id
+uname -a
+```
+
+## Examples
 
 {% hint style="info" %}
 **Dirty Pipe** (CVE-2022-0847) is a Linux kernel bug that allows a local unprivileged user to modify system files at runtime, including protected files such as **/etc/passwd**. This vulnerability exploits a flaw in kernel pipe handling, allowing a process to modify a file while being used by another process, including read-only files or files written by privileged users.

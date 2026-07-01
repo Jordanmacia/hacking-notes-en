@@ -1,9 +1,25 @@
 ---
+description: >-
+  Permission Management (/etc/passwd) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: shield-halved
 ---
 
 # Permission Management (/etc/passwd) - Linux Privilege Escalation
 
+## What It Is
+
+Permission-based privilege escalation abuses writable files, weak ownership, exposed secrets, or sensitive paths that should only be controlled by root. Small permission mistakes can become direct root access when they affect authentication files or privileged execution paths. This specific page focuses on **Permission Management (/etc/passwd)** and keeps the exploitation flow practical: identify the condition, validate it safely, then run the smallest payload needed to prove impact.
+
+## Enumeration
+
+Start by confirming the local context and the exact misconfiguration before running the exploit path.
+
+```bash
+find / -writable 2>/dev/null
+ls -la /etc/passwd /etc/shadow 2>/dev/null
+```
+
+## Examples
 If we filter the files with the ** writeability** of the system, then the  /etc/passwd 
 
 ```bash

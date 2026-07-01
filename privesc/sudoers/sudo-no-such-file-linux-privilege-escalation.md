@@ -1,8 +1,25 @@
 ---
+description: >-
+  Sudo (file not found) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: terminal
 ---
 
 # Sudo (file not found) - Linux Privilege Escalation
+
+## What It Is
+
+Sudoers privilege escalation starts with the commands a user can run through `sudo`. Misconfigured binaries, unsafe script arguments, symlink handling, and vulnerable sudo versions can turn limited sudo rights into a root shell. This specific page focuses on **Sudo (file not found)** and keeps the exploitation flow practical: identify the condition, validate it safely, then run the smallest payload needed to prove impact.
+
+## Enumeration
+
+Start by confirming the local context and the exact misconfiguration before running the exploit path.
+
+```bash
+sudo -l
+sudo --version
+```
+
+## Examples
 
 We discover a vulnerability related to script execution with sudo privileges.
 

@@ -1,9 +1,25 @@
 ---
+description: >-
+  Shared Library Hijacking (libwelcome.so) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: link
 ---
 
 # Shared Library Hijacking (libwelcome.so) - Linux Privilege Escalation
 
+## What It Is
+
+Shared library hijacking abuses the dynamic loader when a privileged binary loads a missing, writable, or attacker-controlled shared object. A malicious `.so` can execute code with the privileges of the loading process. This specific page focuses on **Shared Library Hijacking (libwelcome.so)** and keeps the exploitation flow practical: identify the condition, validate it safely, then run the smallest payload needed to prove impact.
+
+## Enumeration
+
+Start by confirming the local context and the exact misconfiguration before running the exploit path.
+
+```bash
+ldd <binary>
+strace -f <binary> 2>&1 | grep -i open
+```
+
+## Examples
 <details>
 
 <summary>Vulnerable machinery website <a href="https://attackdefense.com/challengedetails?cid=90"><strong>attackdefense</strong></a><strong>:</strong></summary>

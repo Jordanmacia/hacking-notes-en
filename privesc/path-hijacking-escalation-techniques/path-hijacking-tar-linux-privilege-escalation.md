@@ -1,9 +1,26 @@
 ---
+description: >-
+  PATH Hijacking (tar) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: route
 ---
 
 # PATH Hijacking (tar) - Linux Privilege Escalation
 
+## What It Is
+
+PATH hijacking abuses privileged programs or scripts that call commands without absolute paths. If the attacker controls a directory earlier in `PATH`, the privileged process can execute the attacker's binary. This specific page focuses on **PATH Hijacking (tar)** and keeps the exploitation flow practical: identify the condition, validate it safely, then run the smallest payload needed to prove impact.
+
+## Enumeration
+
+Start by confirming the local context and the exact misconfiguration before running the exploit path.
+
+```bash
+echo $PATH
+strings <binary> | head
+ltrace <binary> 2>/dev/null
+```
+
+## Examples
 **Binar Search with SUID Permissions**
 
 ```bash

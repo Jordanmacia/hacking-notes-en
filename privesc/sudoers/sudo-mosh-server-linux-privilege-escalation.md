@@ -1,9 +1,25 @@
 ---
+description: >-
+  Sudo (Mosh-Server) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: terminal
 ---
 
 # Sudo (Mosh-Server) - Linux Privilege Escalation
 
+## What It Is
+
+Sudoers privilege escalation starts with the commands a user can run through `sudo`. Misconfigured binaries, unsafe script arguments, symlink handling, and vulnerable sudo versions can turn limited sudo rights into a root shell. This specific page focuses on **Sudo (Mosh-Server)** and keeps the exploitation flow practical: identify the condition, validate it safely, then run the smallest payload needed to prove impact.
+
+## Enumeration
+
+Start by confirming the local context and the exact misconfiguration before running the exploit path.
+
+```bash
+sudo -l
+sudo --version
+```
+
+## Examples
 By checking permissions with the `sudo -l` command, we discover that the user **svcMosh** can run the binary **mosh-server** with admin privileges without providing a password
 
 ```bash

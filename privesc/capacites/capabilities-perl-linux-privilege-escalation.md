@@ -1,9 +1,24 @@
 ---
+description: >-
+  Capabilities (Perl) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: spinner
 ---
 
 # Capabilities (Perl) - Linux Privilege Escalation
 
+## What It Is
+
+Linux capabilities split root privileges into granular rights that can be assigned to binaries. Dangerous capabilities such as `cap_setuid+ep`, `cap_dac_read_search+ep`, or file write capabilities can bypass normal user restrictions. This specific page focuses on **Capabilities (Perl)** and keeps the exploitation flow practical: identify the condition, validate it safely, then run the smallest payload needed to prove impact.
+
+## Enumeration
+
+Start by confirming the local context and the exact misconfiguration before running the exploit path.
+
+```bash
+getcap -r / 2>/dev/null
+```
+
+## Examples
 ### Exploiting **capabilities** on Perl
 
 {% embed url="https://gtfobins.github.io/gtfobins/perl/#capabilities" %}

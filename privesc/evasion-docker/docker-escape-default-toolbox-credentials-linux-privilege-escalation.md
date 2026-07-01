@@ -1,8 +1,27 @@
 ---
+description: >-
+  Docker Escape (Docker Toolbox Default Credentials) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: docker
 ---
 
 # Docker Escape (Docker Toolbox Default Credentials) - Linux Privilege Escalation
+
+## What It Is
+
+Docker escape paths abuse container misconfiguration, mounted host resources, default credentials, reused passwords, or excessive container privileges. The objective is to move from the container context to host-level access. This specific page focuses on **Docker Escape (Docker Toolbox Default Credentials)** and keeps the exploitation flow practical: identify the condition, validate it safely, then run the smallest payload needed to prove impact.
+
+## Enumeration
+
+Start by confirming the local context and the exact misconfiguration before running the exploit path.
+
+```bash
+id
+cat /proc/1/cgroup
+mount
+ls -la /var/run/docker.sock 2>/dev/null
+```
+
+## Examples
 
 {% hint style="info" %}
 During reconnaissance, we identified that our Windows machine was not directly accessible. However, we were able to connect to a Windows machine contained in a Docker container, with the IP address `172.17.0.2` and the `172.17.0.1` gateway. We will now try to pivot through this container and escalate privileges our privileges.

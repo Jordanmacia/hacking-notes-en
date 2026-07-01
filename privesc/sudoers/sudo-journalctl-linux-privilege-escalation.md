@@ -1,10 +1,27 @@
 ---
+description: >-
+  Sudo (journalctl) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: terminal
 ---
 
 # Sudo (journalctl) - Linux Privilege Escalation
 
-## Exploitation de journalctl :
+## What It Is
+
+Sudoers privilege escalation starts with the commands a user can run through `sudo`. Misconfigured binaries, unsafe script arguments, symlink handling, and vulnerable sudo versions can turn limited sudo rights into a root shell. This specific page focuses on **Sudo (journalctl)** and keeps the exploitation flow practical: identify the condition, validate it safely, then run the smallest payload needed to prove impact.
+
+## Enumeration
+
+Start by confirming the local context and the exact misconfiguration before running the exploit path.
+
+```bash
+sudo -l
+sudo --version
+```
+
+## Examples
+
+## journalctl Exploitation
 
 {% hint style="info" %}
 We found a script, `server-stats.sh`, in the `/bin` directory. This script is configured to execute the `/usr/bin/journalctl` command with sudo privileges. This means that we can use this command to get root privileges

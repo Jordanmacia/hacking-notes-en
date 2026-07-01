@@ -1,9 +1,27 @@
 ---
+description: >-
+  Docker Escape (Password Reuse) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: docker
 ---
 
 # Docker Escape (Password Reuse) - Linux Privilege Escalation
 
+## What It Is
+
+Docker escape paths abuse container misconfiguration, mounted host resources, default credentials, reused passwords, or excessive container privileges. The objective is to move from the container context to host-level access. This specific page focuses on **Docker Escape (Password Reuse)** and keeps the exploitation flow practical: identify the condition, validate it safely, then run the smallest payload needed to prove impact.
+
+## Enumeration
+
+Start by confirming the local context and the exact misconfiguration before running the exploit path.
+
+```bash
+id
+cat /proc/1/cgroup
+mount
+ls -la /var/run/docker.sock 2>/dev/null
+```
+
+## Examples
 Docker escape:
 
 We observe that the IP address is not that of the machine (IP machine: 10.10.11.130; IP container Docker: 172.19.0.2).
