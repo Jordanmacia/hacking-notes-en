@@ -83,7 +83,7 @@ However, after doing a bit of fuzzing, we discover a directory "`admin`" associa
 
 We then search the Internet for default credentials and find the following information:
 
-* **Utilisateur :** pi
+* **User:** pi
 * **Password:** raspberry
 
 <figure><img src="../../../.gitbook/assets/image (989).png" alt=""><figcaption></figcaption></figure>

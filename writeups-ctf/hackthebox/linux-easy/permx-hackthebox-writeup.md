@@ -103,7 +103,7 @@ gobuster dir -u http://permx.htb -w /usr/share/SecLists/Discovery/Web-Content/di
 
 <figure><img src="../../../.gitbook/assets/image (1456).png" alt=""><figcaption></figcaption></figure>
 
-### Enumeration of [sous-domaine](permx-hackthebox-writeup.md#enumeration-de-sous-domaine)
+### [Subdomain](permx-hackthebox-writeup.md#enumeration-de-sous-domaine) Enumeration
 
 To enumerate the subdomains of a website using the Wfuzz tool via the console, you can use the following command:
 

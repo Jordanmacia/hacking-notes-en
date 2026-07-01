@@ -147,7 +147,7 @@ The file is password protected.
 
 ### **ZIP password crack**
 
-**Extraction du hash avec `zip2john`** :
+**Extract the hash with `zip2john`**:
 
 So we'll use zip2john to extract the hash
 
@@ -183,7 +183,7 @@ netstat -an | grep LISTEN
 
 <figure><img src="../../../.gitbook/assets/image (2830).png" alt=""><figcaption></figcaption></figure>
 
-#### **Tunnel SSH pour rediriger les ports VNC**
+#### **SSH tunnel to forward VNC ports**
 
 ```bash
 ssh -L 5801:127.0.0.1:5801 -L 5901:127.0.0.1:5901 charix@10.10.10.84

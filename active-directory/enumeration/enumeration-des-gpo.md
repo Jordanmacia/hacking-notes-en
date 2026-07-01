@@ -32,7 +32,7 @@ Get-NetGPO
 ```
 {% endcode %}
 
-Afficher seulement les noms :
+Display only the names:
 
 {% code overflow="wrap" %}
 ```bash
@@ -42,7 +42,7 @@ Get-NetGPO | select displayname
 
 GPOs, or **Group Policy Objects**, allow you to apply security or configuration policies.
 
-Elles peuvent contenir des informations importantes comme :
+They can contain important information such as:
 
 * login scripts;
 * configurations locales ;

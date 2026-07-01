@@ -52,6 +52,6 @@ Depending on the configuration, we can find:
 
 * des hashes NTLM ;
 * des tickets Kerberos ;
-* des informations de sessions ;
+* session information;
 * cached credentials;
 * traces of previous connections.

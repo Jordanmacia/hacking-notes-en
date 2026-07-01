@@ -34,7 +34,7 @@ Get-ADComputer -Filter *
 ```
 {% endcode %}
 
-Filtrer les informations :
+Filter the information:
 
 {% code overflow="wrap" %}
 ```powershell

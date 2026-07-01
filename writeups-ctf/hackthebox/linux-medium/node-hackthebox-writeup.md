@@ -134,7 +134,7 @@ No interesting information was found. However, by exploring network queries in F
 
 ### Exploration of the API:
 
-L'API contient une route `/users` qui retourne des informations sensibles, notamment des hachages de mots de passe pour plusieurs utilisateurs :
+The API contains a `/users` route that returns sensitive information, including password hashes for several users:
 
 <figure><img src="../../../.gitbook/assets/image (821).png" alt=""><figcaption></figcaption></figure>
 
@@ -145,7 +145,7 @@ L'API contient une route `/users` qui retourne des informations sensibles, notam
 
 <figure><img src="../../../.gitbook/assets/image (822).png" alt=""><figcaption></figcaption></figure>
 
-### Crackage des mots de passe :
+### Password cracking:
 
 We use `crackstation` to crack users' passwords.
 
@@ -185,7 +185,7 @@ cat myplace.backup | base64 -d > myplace.zip
 
 ### Brute Force on ZIP file:
 
-**Extraction du hash avec `zip2john`** :
+**Extract the hash with `zip2john`**:
 
 So we'll use zip2john to extract the hash
 
@@ -287,7 +287,7 @@ If you see a query in the web server logs, this confirms that the commands are e
 
 <figure><img src="../../../.gitbook/assets/image (844).png" alt=""><figcaption></figcaption></figure>
 
-on lance un revrselll
+Launch a reverse shell.
 
 on se met en ecoute port 443
 
@@ -295,7 +295,7 @@ on se met en ecoute port 443
 nc -nlvp 443
 ```
 
-#### Lancer un Reverse Shell
+#### Launch a Reverse Shell
 
 **Configure earphone on port 443** On the attacking machine:
 

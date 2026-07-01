@@ -102,7 +102,7 @@ Port 443 reveals a `staging.love.htb` subdomain that we add to our `/etc/hosts` 
 
 <figure><img src="../../../.gitbook/assets/image (1223).png" alt="" width="563"><figcaption></figcaption></figure>
 
-Ce site permet d’effectuer des scans de sites via une URL.
+This site can scan websites through a URL.
 
 <figure><img src="../../../.gitbook/assets/image (1224).png" alt=""><figcaption></figcaption></figure>
 
@@ -150,7 +150,7 @@ The panel does not apply any security checks, allowing us to inject commands (e.
 
 <figure><img src="../../../.gitbook/assets/image (1219).png" alt=""><figcaption></figcaption></figure>
 
-on va voir si il peut lancer un ping
+we will check whether it can launch a ping
 
 <pre class="language-bash"><code class="lang-bash">ping 10.10.14.10
 <strong>tcpdump -i tun0 icmp
@@ -202,7 +202,7 @@ rlwrap nc -nlvp 4444
 
 ## Privilege Escalation:
 
-### **Recognition with WIN-peacex64.exe** <a href="#reconnaissance-avec-win-peacex64.exe" id="reconnaissance-avec-win-peacex64.exe"></a>
+### **Enumeration with winPEASx64.exe** <a href="#enumeration-with-winpeasx64.exe" id="enumeration-with-winpeasx64.exe"></a>
 
 To perform an elevation of privileges on a Windows server, we will first use the `winPEAS` recognition tool.
 

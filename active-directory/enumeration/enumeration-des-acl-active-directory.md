@@ -30,8 +30,8 @@ ACLs, or **Access Control Lists**, define the permissions applied to an Active D
 
 Elles permettent de savoir qui peut :
 
-* lire un objet ;
-* modifier un objet ;
+* read an object;
+* modify an object;
 * change password ;
 * add a member to a group;
 * take control of an object;

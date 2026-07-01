@@ -32,7 +32,7 @@ In the Windows graphical interface, it can be consulted in:
 Object Properties -> Security -> Advanced
 ```
 
-Une ACL permet de voir :
+An ACL allows you to see:
 
 * which users have permissions on the object;
 * which groups have permissions on the object;

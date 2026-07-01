@@ -32,7 +32,7 @@ From Windows:
 reg save hklm\system system.save
 ```
 
-Puis :
+Then:
 
 ```bash
 reg save hklm\security security.save

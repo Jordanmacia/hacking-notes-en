@@ -81,7 +81,7 @@ layout:
 
 #### 2. Configuration des machines
 
-* Modifier le nom des ordinateurs :
+* Change the computer names:
   * WS01
   * WS02
 
@@ -222,7 +222,7 @@ Creating a share
 <figure><img src="../.gitbook/assets/image (3186).png" alt=""><figcaption></figcaption></figure>
 
 * Create a new SMB share, for example:
-  * Dossier local : `C:\Shares\it`
+  * Local folder: `C:\Shares\it`
   * Network path: `\\DC01\it`
 
 <figure><img src="../.gitbook/assets/image (3187).png" alt=""><figcaption></figcaption></figure>
@@ -233,7 +233,7 @@ To automatically connect the share:
 
 <figure><img src="../.gitbook/assets/image (3188).png" alt=""><figcaption></figcaption></figure>
 
-* Utiliser un script :
+* Use a script:
 
 {% code overflow="wrap" %}
 ```bash

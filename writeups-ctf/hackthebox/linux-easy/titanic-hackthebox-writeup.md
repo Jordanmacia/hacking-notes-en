@@ -126,7 +126,7 @@ We retrieve the system users, including **developer**.
 
 <figure><img src="../../../.gitbook/assets/image (575).png" alt=""><figcaption></figcaption></figure>
 
-### Fuzzing des sous-domaines
+### Subdomain Fuzzing
 
 We search for subdomains with **Gobuster**:
 
@@ -171,7 +171,7 @@ sqlite3 gitea.db
 
 <figure><img src="../../../.gitbook/assets/image (585).png" alt=""><figcaption></figcaption></figure>
 
-Puis on extrait les hashs des mots de passe :
+Then extract the password hashes:
 
 ```sql
 SELECT lower_name, passwd, salt FROM user;

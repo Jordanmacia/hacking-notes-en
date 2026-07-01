@@ -86,7 +86,7 @@ We add the following entry to _/etc/hosts_:
 
 <figure><img src="../../../.gitbook/assets/{736E53A1-C4FE-4F12-B449-75353059F74A}.png" alt=""><figcaption></figcaption></figure>
 
-#### **Identification d'un utilisateur valide**
+#### **Identify a valid user**
 
 We find a valid user: **falaraki**.
 
@@ -102,7 +102,7 @@ searchsploit -m linux/remote/45939.py
 
 <figure><img src="../../../.gitbook/assets/image (737).png" alt=""><figcaption></figcaption></figure>
 
-Validation de l'existence de l'utilisateur :
+Validate that the user exists:
 
 ```bash
 python2 ssh_enumeration.py 10.10.10.46 falaraki 2>/dev/null

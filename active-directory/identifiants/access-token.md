@@ -53,12 +53,12 @@ Windows uses the token to determine whether a process or thread can access a sec
 Examples of secure objects:
 
 * file ;
-* dossier ;
+* folder;
 * registry key;
 * service ;
 * processus ;
 * network sharing;
-* objet Active Directory.
+* Active Directory object.
 
 When a process tries to access a resource, Windows compares:
 

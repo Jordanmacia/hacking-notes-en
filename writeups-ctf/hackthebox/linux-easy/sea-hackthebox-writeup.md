@@ -255,7 +255,7 @@ export SHELL=bash
 stty rows 44 columns 184
 ```
 
-#### This will allow you to work much more efficiently and, above all, more comfortably. <a href="#cela-permettra-de-travailler-de-maniere-beaucoup-plus-efficace-et-surtout-plus-confortable" id="cela-permettra-de-travailler-de-maniere-beaucoup-plus-efficace-et-surtout-plus-confortable"></a>
+#### Stabilize the shell for more comfortable work. <a href="#stabilize-the-shell" id="stabilize-the-shell"></a>
 
 ## Privilege Escalation:
 

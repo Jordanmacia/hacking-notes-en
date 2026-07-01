@@ -106,7 +106,7 @@ Authorization: Bearer <token>
 
 <figure><img src="../../../.gitbook/assets/{BB2FC273-46B8-4371-83FD-0ED35536EBE8}.png" alt=""><figcaption></figcaption></figure>
 
-### Extraction de fichiers sensibles
+### Sensitive File Extraction
 
 #### Access to SQLite database
 
@@ -126,11 +126,11 @@ $2a$12$dUZ/O7KJT3.zE4TOK8p4RuxH3t.Bz45DSr7A94VLvY9SWx1GCSZnG
 
 <figure><img src="../../../.gitbook/assets/image (558).png" alt=""><figcaption></figcaption></figure>
 
-### Crack des hashs
+### Hash cracking
 
 #### Using Hashcat
 
-On utilise **Hashcat** pour tenter de cracker les hashs via `rockyou.txt` :
+Use **Hashcat** to try cracking the hashes with `rockyou.txt`:
 
 ```bash
 hashcat -m 3200 hash /usr/share/wordlists/rockyou.txt
@@ -145,7 +145,7 @@ hashcat -m 3200 hash /usr/share/wordlists/rockyou.txt
 
 <figure><img src="../../../.gitbook/assets/image (554).png" alt=""><figcaption></figcaption></figure>
 
-#### Ajout dans `/etc/hosts`
+#### Add the entry to `/etc/hosts`
 
 A new sub-domain appears in the application. We add it to our host files
 
@@ -282,7 +282,7 @@ We recorded a service with a malicious check using a bash command to open a shel
 nc -lvnp 4444
 ```
 
-#### Enregistrement d’un service avec une check malveillante
+#### Register a service with a malicious check
 
 Consul allows dynamic recording of services via an HTTP request. We use this to create a "check" that executes a bash command.
 

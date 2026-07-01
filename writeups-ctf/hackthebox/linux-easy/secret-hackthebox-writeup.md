@@ -93,7 +93,7 @@ gobuster dir -u http://secret.htb -w /usr/share/SecLists/Discovery/Web-Content/d
 
 <figure><img src="../../../.gitbook/assets/image (1235).png" alt=""><figcaption></figcaption></figure>
 
-## Enregistrement d'un utilisateur API
+## Register an API User
 
 In the "docs" section we find instructions for registering a user. Example for user “jordan”:
 
@@ -303,7 +303,7 @@ export SHELL=bash
 stty rows 44 columns 184
 ```
 
-#### This will allow you to work much more efficiently and, above all, more comfortably. <a href="#cela-permettra-de-travailler-de-maniere-beaucoup-plus-efficace-et-surtout-plus-confortable" id="cela-permettra-de-travailler-de-maniere-beaucoup-plus-efficace-et-surtout-plus-confortable"></a>
+#### Stabilize the shell for more comfortable work. <a href="#stabilize-the-shell" id="stabilize-the-shell"></a>
 
 ## Privilege Escalation (SUID)
 
@@ -343,7 +343,7 @@ _(SSH root key)_
     ```
 
 _(Put to background)_
-3.  **Obtenir le PID :**
+3.  **Get the PID:**
 
     ```bash
     ps

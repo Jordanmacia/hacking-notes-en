@@ -54,7 +54,7 @@ kerbrute bruteuser -d whoami.local --dc dc01.whoami.local passwords.txt Administ
 ```
 {% endcode %}
 
-Ici, `passwords.txt` contient une liste de mots de passe.
+Here, `passwords.txt` contains a password list.
 
 <figure><img src="../../.gitbook/assets/image (3283).png" alt=""><figcaption></figcaption></figure>
 

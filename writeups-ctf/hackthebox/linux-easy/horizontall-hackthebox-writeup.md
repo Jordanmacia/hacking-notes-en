@@ -79,7 +79,7 @@ To resolve domain names into IP addresses via DNS, insert the domain name associ
 
 <figure><img src="../../../.gitbook/assets/{422E3081-F0F5-4808-9DAF-50872406B7BA}.png" alt=""><figcaption></figcaption></figure>
 
-### Fuzzing Sous-Domaines (gobuster)
+### Subdomain Fuzzing (gobuster)
 
 We then launch a subdomain search with **Gobuster**:
 

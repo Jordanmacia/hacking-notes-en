@@ -135,7 +135,7 @@ The `whoami /groups` command indicates that the user belongs to the `Mandatory L
 
 <figure><img src="../../../.gitbook/assets/image (2451).png" alt=""><figcaption></figcaption></figure>
 
-**Manipulation de Services pour l'Privilege Escalation**\
+**Service manipulation for privilege escalation**\
 The user can potentially modify a service and restart it to execute a command with higher privileges.
 
 <figure><img src="../../../.gitbook/assets/image (1102).png" alt=""><figcaption></figcaption></figure>
@@ -148,7 +148,7 @@ An attempt to create a shell reverse service is made with `sc.exe`, but without 
 
 <figure><img src="../../../.gitbook/assets/image (1105).png" alt=""><figcaption></figcaption></figure>
 
-**Modification du Service VMTools**\
+**VMTools service modification**\
 To operate an existing service, `nc.exe` is transferred to the target machine, then the `VMTools` service is modified to run a shell reverse:
 
 * **Transfert de Netcat**

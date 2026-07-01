@@ -76,7 +76,7 @@ nmap -sCV -p22,80 10.10.10.87 -oN targeted
 
 <figure><img src="../../../.gitbook/assets/image (2840).png" alt=""><figcaption></figcaption></figure>
 
-#### Interception avec BurpSuite
+#### Interception with Burp Suite
 
 We analyze queries and identify a vulnerability **LFI** (Local File Inclusion).
 
@@ -90,7 +90,7 @@ We try to access `/etc/passwd`:
 ../../../../etc/passwd
 ```
 
-Cela ne fonctionne pas.
+This does not work.
 
 <figure><img src="../../../.gitbook/assets/image (2842).png" alt=""><figcaption></figcaption></figure>
 

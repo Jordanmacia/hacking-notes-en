@@ -133,7 +133,7 @@ The response took 5 seconds, thus confirming the vulnerability.
 
 ## **SQL Injection - Time Based**
 
-#### Automatisation de l'exploitation avec un script Python
+#### Automate exploitation with a Python script
 
 We developed a Python script to automate data extraction via SQL injection. The script extracted the database name, table names, columns, and finally sensitive data such as usernames and passwords.
 
@@ -634,7 +634,7 @@ if __name__ == '__main__':
 * `janderson:1e68b6eb86b45f6d92f8f292428f77ac`
 * `dthompson:633b683cc128fe244b00f176c8a950f5`
 
-## Crackage des mots de passe
+## Password Cracking
 
 {% embed url="https://crackstation.net/" %}
 
@@ -644,7 +644,7 @@ We used **CrackStation** to crack hash passwords. The following credentials were
 
 **Identifiers:**
 
-* Utilisateur : `admin`
+* User: `admin`
 * Password: `greencacti2001`
 
 <figure><img src="../../../.gitbook/assets/{99A84365-CAC2-4F99-B4C2-9ABCD5058FC7}.png" alt=""><figcaption></figcaption></figure>
@@ -911,7 +911,7 @@ The generated password (`noncedpwd`) is:
 #### Password Injection and Operation
 
 1. Copy and paste the calculated password.
-2. Utiliser **Ctrl + U** pour l’encoder en **URL**.
+2. Use **Ctrl + U** to URL-encode it.
 
 <figure><img src="../../../.gitbook/assets/{76B808E8-6390-4783-BB98-7BDC96D14014}.png" alt=""><figcaption></figcaption></figure>
 
@@ -963,9 +963,9 @@ After execution of the **security copy**, three ZIP archives are generated.
 
 <figure><img src="../../../.gitbook/assets/{02FC31AE-3131-47E1-9403-9CCBB58EA1FF}.png" alt=""><figcaption></figcaption></figure>
 
-**Restauration et exfiltration**
+**Restore and exfiltrate**
 
-* Extraction des fichiers du backup.
+* Extract files from the backup.
 
 <figure><img src="../../../.gitbook/assets/{CD5A6CE4-10C7-4C87-AA56-90B2B3119F1F}.png" alt=""><figcaption></figcaption></figure>
 

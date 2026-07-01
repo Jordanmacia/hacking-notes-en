@@ -46,7 +46,7 @@ Get-NetLocalGroup -ComputerName WS02
 
 This command attempts to retrieve the local groups present on `WS02`.
 
-### Alternative sans PowerView
+### Alternative without PowerView
 
 With PowerShell Remoting:
 

@@ -197,7 +197,7 @@ john --wordlist=/usr/share/wordlists/rockyou.txt hash
 ### Nostromo HomeDirs Configuration
 
 {% hint style="info" %}
-**Background:** Nostromo is configured to allow users to host web content in a specified home directory, often as `public_www` in their home directory (`/home/[utilisateur]/public_www`). This configuration allows users to access their own pages via a URL like `http://traverxec.htb/~[utilisateur]`.
+**Background:** Nostromo is configured to allow users to host web content in a specified home directory, often as `public_www` in their home directory (`/home/[user]/public_www`). This configuration allows users to access their own pages via a URL like `http://traverxec.htb/~[user]`.
 {% endhint %}
 
 <figure><img src="../../../.gitbook/assets/image (2415).png" alt=""><figcaption></figcaption></figure>

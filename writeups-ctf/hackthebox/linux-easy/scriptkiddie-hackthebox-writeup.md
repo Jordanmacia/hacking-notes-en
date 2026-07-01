@@ -205,7 +205,7 @@ stty rows 44 columns 184
 
 ## **Privilege Escalation**
 
-### Pivoting utilisateur pwn
+### Pivot to user pwn
 
 We find a script `scanlosers` in the directory of user `pwn`:
 

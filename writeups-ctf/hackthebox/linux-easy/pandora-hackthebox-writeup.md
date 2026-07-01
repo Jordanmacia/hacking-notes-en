@@ -103,7 +103,7 @@ We also perform a scan on UDP ports with **Nmap**:
 nmap -sU --top-ports 100 --open -vvv -n 10.10.11.136 -oG allPortsUDP
 ```
 
-on decouvre le port 161 SNMP, 17185, 49201
+we discover SNMP port 161, 17185, and 49201
 
 <figure><img src="../../../.gitbook/assets/image (2538).png" alt=""><figcaption></figcaption></figure>
 
@@ -135,7 +135,7 @@ snmpbulkwalk -c public -v2c 10.10.11.136 > snmpcontent.txt
 ```
 
 * By analyzing the content of `snmpcontent.txt`, we discovered sensitive information, including valid credentials:
-  * **Utilisateur** : `daniel`
+  * **User**: `daniel`
   * **Password**: `HotelBabylon23`
 
 <figure><img src="../../../.gitbook/assets/image (2540).png" alt=""><figcaption></figcaption></figure>
@@ -180,7 +180,7 @@ Version detected: **v7.0NG.742\_FIX\_PERL2020**.
 
 {% embed url="https://github.com/shyam0904a/Pandora_v7.0NG.742_exploit_unauthenticated" %}
 
-Vulnerability connue sur `chart_generator.php` via la variable `session_id`:
+Known vulnerability in `chart_generator.php` through the `session_id` variable:
 
 <figure><img src="../../../.gitbook/assets/image (2545).png" alt=""><figcaption></figcaption></figure>
 
@@ -205,7 +205,7 @@ Using the cookie to access the dashboard as administrator.
 
 ### **Remote Code Execution (RCE) - \[CVE-2019-20224]**
 
-Navigation vers **File Manager**.
+Navigate to **File Manager**.
 
 <figure><img src="../../../.gitbook/assets/image (2551).png" alt=""><figcaption></figcaption></figure>
 

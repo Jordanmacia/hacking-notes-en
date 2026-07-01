@@ -33,9 +33,9 @@ The **Permissions** tab displays users or groups who have rights to the object.
 Exemples de permissions possibles :
 
 * read the object;
-* modifier certains attributs ;
+* modify certain attributes;
 * change the owner;
-* modifier les permissions ;
+* modify permissions;
 * add members to a group;
 * delete the object.
 

@@ -69,7 +69,7 @@ We note that the page uses **WebDAV** under **Microsoft-IIS 6.0**.
 
 ## Exploitation WebDAV - Microsoft-IIS 6.0
 
-**Test d'upload avec Davtest**
+**Upload test with Davtest**
 
 We check if we can inject malicious files:
 
@@ -85,7 +85,7 @@ Since we confirmed that the server is running **IIS 6.0**, we are exploiting a v
 
 <figure><img src="../../../.gitbook/assets/{69DA912E-B759-4168-9442-404FD35261C8}.png" alt=""><figcaption></figcaption></figure>
 
-Voici un script Python permettant d'exploiter cette faille et d'obtenir un shell :
+Here is a Python script to exploit this flaw and obtain a shell:
 
 {% embed url="https://github.com/g0rx/iis6-exploit-2017-CVE-2017-7269" %}
 

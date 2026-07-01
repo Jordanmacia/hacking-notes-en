@@ -70,7 +70,7 @@ nmap -sCV -p22,5000 10.10.11.139 -oN targeted
 <figure><img src="../../../.gitbook/assets/image (2884).png" alt=""><figcaption></figcaption></figure>
 
 * An administration panel is discovered.
-* L'utilisateur "admin" est valide.
+* The `admin` user is valid.
 
 <figure><img src="../../../.gitbook/assets/image (2885).png" alt=""><figcaption></figcaption></figure>
 
@@ -86,9 +86,9 @@ Test des injections classiques :
 username=admin&password[$ne]=toto
 ```
 
-Cela ne fonctionne pas.
+This does not work.
 
-Conversion en JSON et modification du `Content-Type` en `application/json` :
+Convert to JSON and change the `Content-Type` to `application/json`:
 
 ```sql
 {

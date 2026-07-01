@@ -26,7 +26,7 @@ layout:
 
 ### Objective
 
-**JXplorer** est une interface graphique permettant d’explorer LDAP.
+**JXplorer** is a graphical interface for browsing LDAP.
 
 It is useful for viewing the Active Directory tree in a more intuitive way.
 
@@ -38,7 +38,7 @@ jxplorer
 
 <figure><img src="../../.gitbook/assets/image (3221).png" alt=""><figcaption></figcaption></figure>
 
-Ensuite :
+Then:
 
 1. click **Connect**;
 2. enter the LDAP server address;

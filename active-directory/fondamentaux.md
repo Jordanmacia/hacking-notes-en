@@ -139,7 +139,7 @@ Interfaces such as **LDAP**, **REPL**, **PAMI**, and **SAM** provide means of co
 
 #### DSA (Directory System Agent)
 
-Le **DSA** permet :
+The **DSA** allows:
 
 * To access the directory
 * To maintain the pattern

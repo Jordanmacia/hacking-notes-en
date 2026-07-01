@@ -173,7 +173,7 @@ We discover a `database.db` file. Inspection via SQLite reveals two users (`deve
 sqlite3 database.db
 ```
 
-<table><thead><tr><th width="374">Users</th><th>hashs</th></tr></thead><tbody><tr><td>development</td><td>759b74ce43947f5f4c91aeddc3e5bad3</td></tr><tr><td>martin</td><td>3de6f30c4a09c27fc71932bfc68474be</td></tr></tbody></table>
+<table><thead><tr><th width="374">Users</th><th>hashes</th></tr></thead><tbody><tr><td>development</td><td>759b74ce43947f5f4c91aeddc3e5bad3</td></tr><tr><td>martin</td><td>3de6f30c4a09c27fc71932bfc68474be</td></tr></tbody></table>
 
 <figure><img src="../../../.gitbook/assets/image (534).png" alt=""><figcaption></figcaption></figure>
 
@@ -181,7 +181,7 @@ Crack the passwords with [CrackStation](https://crackstation.net/), then connect
 
 {% embed url="https://crackstation.net/" %}
 
-<table><thead><tr><th width="374">Users</th><th>hashs</th></tr></thead><tbody><tr><td>development</td><td>development</td></tr><tr><td>martin</td><td>nafeelswordsmaster</td></tr></tbody></table>
+<table><thead><tr><th width="374">Users</th><th>hashes</th></tr></thead><tbody><tr><td>development</td><td>development</td></tr><tr><td>martin</td><td>nafeelswordsmaster</td></tr></tbody></table>
 
 <figure><img src="../../../.gitbook/assets/image (536).png" alt=""><figcaption></figcaption></figure>
 

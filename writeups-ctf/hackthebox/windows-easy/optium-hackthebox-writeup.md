@@ -110,7 +110,7 @@ The script must be modified to include the following parameters:
 
 * `LHOST` : votre IP locale (VPN).
 * `LPORT`: local listening port (ex. 4444).
-* `RHOST` : IP de la cible.
+* `RHOST`: target IP.
 * `RPORT`: port of vulnerable service (e.g. 80).
 
 ```python
@@ -167,7 +167,7 @@ rlwrap nc -nlvp 4444
 
 ## **Privilege Escalation**
 
-### **Recognition winPEAS** <a href="#reconnaissance-avec-win-peacex64.exe" id="reconnaissance-avec-win-peacex64.exe"></a>
+### **winPEAS Enumeration** <a href="#winpeas-enumeration" id="winpeas-enumeration"></a>
 
 We launched the winPEAS tool to perform recognition on the target machine via winrm. The aim is to discover sensitive information and identify potential vulnerabilities.
 
@@ -200,7 +200,7 @@ We looked for specific Windows Server 2012 R2 exploits for local escalation of p
 
 {% embed url="https://github.com/SecWiki/windows-kernel-exploits" %}
 
-* **MS16-032** pour Windows 2012 R2 (local privilege escalation).
+* **MS16-032** for Windows 2012 R2 (local privilege escalation).
 
 {% embed url="https://github.com/SecWiki/windows-kernel-exploits/tree/master/MS16-032" %}
 

@@ -36,7 +36,7 @@ After generating the vulnerable objects, you can restart a SharpHound collection
 
 SharpHound generates a `.zip` file.
 
-Ensuite, on lance BloodHound :
+Then launch BloodHound:
 
 {% code overflow="wrap" %}
 ```powershell

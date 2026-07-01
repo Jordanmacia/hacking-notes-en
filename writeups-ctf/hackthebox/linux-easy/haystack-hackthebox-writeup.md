@@ -135,7 +135,7 @@ echo -n "dXNlcjogc2VjdXJpdHkg" | base64 -d; echo
 
 <figure><img src="../../../.gitbook/assets/image (2347).png" alt=""><figcaption></figcaption></figure>
 
-**Utilisateur :** `security`\
+**User:** `security`\
 **Password:** `spanish.is.key`
 
 ### SSH connection

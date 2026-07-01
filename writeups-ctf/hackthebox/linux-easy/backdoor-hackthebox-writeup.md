@@ -81,7 +81,7 @@ To resolve domain names into IP addresses via DNS, insert the domain name associ
 
 ### Port 80 - WordPress
 
-**Identification de WordPress :**
+**WordPress identification:**
 
 With the **WhatWeb** tool, the service on port 80 is identified as WordPress.
 
@@ -133,7 +133,7 @@ This query allows you to download arbitrary files. By recovering the `wp-config.
 
 <figure><img src="../../../.gitbook/assets/image (943).png" alt=""><figcaption></figcaption></figure>
 
-On obtient les informations suivantes :
+We get the following information:
 
 * `wordpressuser`
 * `MQYBJSaD#DxG6qbm`

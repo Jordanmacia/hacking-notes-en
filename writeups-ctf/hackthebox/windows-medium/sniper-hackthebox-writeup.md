@@ -218,7 +218,7 @@ So we got a shell reverse to our machine.
 **Search for sensitive files:**\
 We searched for sensitive information in PHP files and found the `db.php` file containing database credentials:
 
-* Utilisateur : `dbuser`
+* User: `dbuser`
 * Password: `36mEAhz/B8xQ~2VM`
 
 <figure><img src="../../../.gitbook/assets/image (2486).png" alt=""><figcaption></figcaption></figure>

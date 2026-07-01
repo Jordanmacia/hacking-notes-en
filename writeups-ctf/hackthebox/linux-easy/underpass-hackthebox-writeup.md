@@ -139,7 +139,7 @@ gobuster dir -u http://underpass.htb/daloradius/app/ -w /usr/share/SecLists/Disc
 **Access with DaloRADIUS default credentials:**\
 By testing the default credentials for RADIUS:
 
-* **Nom d'utilisateur :** `administrator`
+* **Username:** `administrator`
 * **Password:** `radius`\
   These credentials work on the operator panel.
 
@@ -149,7 +149,7 @@ By testing the default credentials for RADIUS:
 
 In the **Management** section we find a **username** and a **password hash**:
 
-* **Utilisateur :** `svcMosh`
+* **User:** `svcMosh`
 * **Hash :** `412DD4759978ACFCC81DEAB01B382403`
 
 <figure><img src="../../../.gitbook/assets/image (853).png" alt=""><figcaption></figcaption></figure>

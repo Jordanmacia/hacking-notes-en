@@ -149,7 +149,7 @@ We are looking for sensitive information in the Docker file `.tar` which contain
 
 <figure><img src="../../../.gitbook/assets/{960D138D-0A1E-4FDC-A952-392D816CC386}.png" alt=""><figcaption></figcaption></figure>
 
-**Extraction des fichiers :**
+**File extraction:**
 
 We extract the files from `layer.tar` as follows:
 
@@ -174,7 +174,7 @@ Select * from user
 
 We find a user `admin` with a hashed password:
 
-* `id`: Identifiant unique de l'utilisateur.
+* `id`: Unique user identifier.
 * `username`: Username (`admin` in this case).
 * `email`: Associated email address (`admin@bolt.htb`).
 * `password`: Hashed password (`$1$sm1RceCh$rSd3PygnS/6jlFDfF2J5q.`).
@@ -294,7 +294,7 @@ export SHELL=bash
 stty rows 44 columns 184
 ```
 
-#### This will allow you to work much more efficiently and, above all, more comfortably. <a href="#cela-permettra-de-travailler-de-maniere-beaucoup-plus-efficace-et-surtout-plus-confortable" id="cela-permettra-de-travailler-de-maniere-beaucoup-plus-efficace-et-surtout-plus-confortable"></a>
+#### Stabilize the shell for more comfortable work. <a href="#stabilize-the-shell" id="stabilize-the-shell"></a>
 
 ## Privilege Escalation :
 
@@ -344,7 +344,7 @@ rT2;jW7<eY8!dX8}pQ8%
 
 <figure><img src="../../../.gitbook/assets/{3857F5A8-3EE6-4379-ABBF-71D844134919}.png" alt=""><figcaption></figcaption></figure>
 
-* **`users`** : Contient des utilisateurs.
+* **`users`**: Contains users.
 
 <table data-header-hidden data-full-width="true"><thead><tr><th width="125"></th><th width="112"></th><th width="124"></th><th width="101"></th><th width="109"></th><th width="110"></th><th></th></tr></thead><tbody><tr><td><code>id</code></td><td><code>role_id</code></td><td><code>username</code></td><td><code>active</code></td><td><code>deleted</code></td><td><code>created</code></td><td><code>modified</code></td></tr><tr><td><code>4e184ee6-e436-47fb-91c9-dccb57f250bc</code></td><td><code>1cfcd300-0664-407e-85e6-c11664a7d86c</code></td><td><code>eddie@bolt.htb</code></td><td>1</td><td>0</td><td>2021-02-25 21:42:50</td><td>2021-02-25 21:55:06</td></tr><tr><td><code>9d8a0452-53dc-4640-b3a7-9a3d86b0ff90</code></td><td><code>975b9a56-b1b1-453c-9362-c238a85dad76</code></td><td><code>clark@bolt.htb</code></td><td>1</td><td>0</td><td>2021-02-25 21:40:29</td><td>2021-02-25 21:42:32</td></tr></tbody></table>
 

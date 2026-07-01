@@ -48,7 +48,7 @@ rpcclient -U "whoami\user1" WS01.whoami.local
 ```
 {% endcode %}
 
-`rpcclient` permet d’interroger certains services RPC Windows.
+`rpcclient` can query specific Windows RPC services.
 
 It can be used to list:
 

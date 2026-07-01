@@ -59,7 +59,7 @@ This command returns important information such as:
 * the forest;
 * the primary domain controller;
 * l’infrastructure master ;
-* les informations de configuration AD.
+* AD configuration information.
 
 ### Use the module on a machine without RSAT
 
@@ -109,7 +109,7 @@ Get-DomainPolicy
 ```
 {% endcode %}
 
-Afficher la section `SystemAccess` :
+Display the `SystemAccess` section:
 
 {% code overflow="wrap" %}
 ```powershell

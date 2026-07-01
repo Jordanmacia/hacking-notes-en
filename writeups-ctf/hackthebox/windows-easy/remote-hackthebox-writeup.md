@@ -124,7 +124,7 @@ put test.txt
 The Network File System (NFS) is an OSI application level protocol. It is used to create file systems distributed in a local network, allowing different connected systems to access remote files as if they were local.
 {% endhint %}
 
-Pour lister les fichiers avec `mount` :
+To list the files with `mount`:
 
 ```bash
 showmount -e 10.10.10.180
@@ -168,7 +168,7 @@ We find "admin" passwords and a "smith" user.
 
 <figure><img src="../../../.gitbook/assets/image (1281).png" alt=""><figcaption></figcaption></figure>
 
-### Crackage mots de passe:
+### Password cracking:
 
 Admin (hash): `b8be16afba8c314ad33d812f22a04991b90e2aaa`
 
@@ -178,7 +178,7 @@ Admin (hash): `b8be16afba8c314ad33d812f22a04991b90e2aaa`
 
 Admin: `baconandcheese`
 
-#### Avec crackmapexec comme le service smb est exposer on va esseyer de s'authentifier et valider
+#### Since SMB is exposed, use CrackMapExec to authenticate and validate access
 
 ```bash
 crackmapexec smb 10.10.10.180 -u 'smith' -p 'baconandcheese'
@@ -292,13 +292,13 @@ cd HKLM:SOFTWARE\WOW6432Node\TeamViewer\\Version7
 
 <figure><img src="../../../.gitbook/assets/image (1257).png" alt=""><figcaption></figcaption></figure>
 
-On va mettre dans `ciphertext` les octets suivants :
+Put the following bytes into `ciphertext`:
 
 `255,155,28,115,214,107,206,49,172,65,62,174,19,27,70,79,88,47,108,226,209,225,243,218,126,141,55,107,38,57,78,91`
 
 ### Script Python Automatisation:
 
-Voici le script qui automatise tout cela :
+Here is the script that automates the whole process:
 
 ```python
 from itertools import product

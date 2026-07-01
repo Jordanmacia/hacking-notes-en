@@ -105,7 +105,7 @@ When searching for PHP files we find a `admin.php` file which appears to corresp
 
 We are trying to connect with the following credentials:
 
-* **Utilisateur** : admin
+* **User**: admin
 * **Password**: nibbles
 
 <figure><img src="../../../.gitbook/assets/image (2570).png" alt=""><figcaption></figcaption></figure>

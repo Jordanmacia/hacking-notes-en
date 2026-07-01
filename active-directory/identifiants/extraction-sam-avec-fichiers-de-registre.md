@@ -32,7 +32,7 @@ From Windows:
 reg save hklm\sam sam.save
 ```
 
-Puis :
+Then:
 
 ```bash
 reg save hklm\system system.save

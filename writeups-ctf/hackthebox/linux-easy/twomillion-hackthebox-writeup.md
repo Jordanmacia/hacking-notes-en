@@ -149,7 +149,7 @@ We use this code to create an account on the site.
 
 #### Observation de l’API
 
-En visitant `/api`, on observe les routes disponibles
+By visiting `/api`, we can observe the available routes.
 
 <figure><img src="../../../.gitbook/assets/image (3027).png" alt=""><figcaption></figcaption></figure>
 

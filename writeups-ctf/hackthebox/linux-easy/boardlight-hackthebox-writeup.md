@@ -151,7 +151,7 @@ Listening:
 nc -nvlp 443
 ```
 
-Code PHP pour reverse shell:
+PHP code for a reverse shell:
 
 ```php
 <?phP

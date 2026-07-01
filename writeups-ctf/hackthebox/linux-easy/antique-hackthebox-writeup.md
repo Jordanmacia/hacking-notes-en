@@ -185,7 +185,7 @@ export SHELL=bash
 stty rows 44 columns 184
 ```
 
-### Flag user.txt :) <a href="#cela-permettra-de-travailler-de-maniere-beaucoup-plus-efficace-et-surtout-plus-confortable" id="cela-permettra-de-travailler-de-maniere-beaucoup-plus-efficace-et-surtout-plus-confortable"></a>
+### user.txt flag :) <a href="#user-flag" id="user-flag"></a>
 
 <figure><img src="../../../.gitbook/assets/{C9056F09-01CC-4112-AD5B-C8545FBBDE24}.png" alt="" width="561"><figcaption></figcaption></figure>
 

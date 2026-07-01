@@ -190,7 +190,7 @@ We use these credentials to connect via SSH and get the flag `user.txt`.
 
 ## Privilege Escalation :
 
-### **Escape de Rbash vers Bash :**
+### **Escape from RBash to Bash**
 
 The `mindy` user currently uses a `rbash` shell that limits the execution of many commands.
 

@@ -91,7 +91,7 @@ To resolve domain names to IP addresses via DNS, the domain name associated with
 
 ### Port 445 - SMB
 
-**Validation de l'utilisateur avec CrackMapExec**
+**Validate the user with CrackMapExec**
 
 We confirm that the `rose` user exists on the domain controller (DC):
 
@@ -133,13 +133,13 @@ get accounts.xlsx
 
 <figure><img src="../../../.gitbook/assets/image (2726).png" alt=""><figcaption></figcaption></figure>
 
-**Identification du format des fichiers**
+**File format identification**
 
 With the `file` command, we determine that these files are actually ZIP archives.
 
 <figure><img src="../../../.gitbook/assets/image (2727).png" alt=""><figcaption></figcaption></figure>
 
-**Extraction des fichiers ZIP**
+**ZIP file extraction**
 
 We decompress the recovered files:
 
@@ -322,7 +322,7 @@ The **Ryan** user has the `WriteOwner` authorization in the **CA\ SVC** account,
 
 <figure><img src="../../../.gitbook/assets/image (2788).png" alt=""><figcaption></figcaption></figure>
 
-### Prise de contrôle de CA\_SVC avec BloodyAD
+### Take control of CA\_SVC with BloodyAD
 
 #### Change of account owner
 
@@ -334,7 +334,7 @@ bloodyAD --host '10.10.11.51' -d 'sequel.htb' -u 'ryan' -p 'WqSZAF6CysDQbGb3' se
 
 The command uses BloodyAD to modify the owner of **CA\ SVC** and define it on **Ryan**. As owner, **Ryan** can now change the authorities associated with the account.
 
-### Modification des permissions avec Dacledit
+### Modify permissions with Dacledit
 
 #### Give full permission to Ryan
 
@@ -348,7 +348,7 @@ This command modifies the **DACL** (Discretionary Access Control List) of the **
 
 <figure><img src="../../../.gitbook/assets/image (2795).png" alt=""><figcaption></figcaption></figure>
 
-### Extraction des informations d'identification fantômes (Shadow Credentials)
+### Shadow Credentials Extraction
 
 #### Generate and recover NT hash print
 
@@ -360,7 +360,7 @@ certipy shadow auto -u 'ryan@sequel.htb' -p "WqSZAF6CysDQbGb3" -account 'ca_svc'
 
 <figure><img src="../../../.gitbook/assets/image (2793).png" alt=""><figcaption></figcaption></figure>
 
-NT hash pour **CA\_SVC** : `3b181b914e7a9d5508ea1e20bc2b7fce`
+NT hash for **CA\_SVC**: `3b181b914e7a9d5508ea1e20bc2b7fce`
 
 The **Certipy** command generates an identification key for **CA\ SVC**, enabling certificate-based authentication. A `.ccache` file is also generated, which facilitates Kerberos-based attacks.
 
@@ -380,7 +380,7 @@ This command modifies the **DunderMifflinAuthentication** certificate template t
 
 ### Issuing a certificate for the administrator
 
-#### Demande d’un certificat pour impersonation
+#### Request a certificate for impersonation
 
 {% code overflow="wrap" %}
 ```bash

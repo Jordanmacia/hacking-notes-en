@@ -125,7 +125,7 @@ ipconfig
 
 <figure><img src="../../../.gitbook/assets/image (2516).png" alt=""><figcaption></figcaption></figure>
 
-### **Upload du binaire `nc.exe` pour un reverse shell**
+### **Upload the `nc.exe` binary for a reverse shell**
 
 We download **`nc.exe`** from SecLists:
 

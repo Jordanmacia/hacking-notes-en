@@ -127,7 +127,7 @@ We discover an interesting zip file called "UserInfo-exe-zip". To proceed, we us
 
 We will launch a Windows executable on a machine equipped with Windows.
 
-pour cela il faudra:
+To do this, we need to:
 
 1. Transfer ZIP archive
 
@@ -184,7 +184,7 @@ crackmapexec smb 10.10.11.174 -u 'ldap' -p 'nvEfEK16^1aM4$e7AclUf8x$tRWxPWO1%lmz
 rpcclient -U 'ldap%nvEfEK16^1aM4$e7AclUf8x$tRWxPWO1%lmz' 10.10.11.174
 ```
 
-#### Utilisateurs du domaine:
+#### Domain users
 
 ```
 enumdomusers
@@ -192,7 +192,7 @@ enumdomusers
 
 <figure><img src="../../../.gitbook/assets/image (1541).png" alt=""><figcaption></figcaption></figure>
 
-#### Groupes du domaine:
+#### Domain groups
 
 ```bash
 enumdomgroups

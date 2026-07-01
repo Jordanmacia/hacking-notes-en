@@ -158,7 +158,7 @@ find / -perm -4000 2>/dev/null
 
 <figure><img src="../../../.gitbook/assets/image (886).png" alt=""><figcaption></figcaption></figure>
 
-#### Identification de Nmap
+#### Nmap identification
 
 Among the files listed we find **Nmap**.
 
@@ -166,7 +166,7 @@ Among the files listed we find **Nmap**.
 
 Nmap can be used interactively to run commands as root. Here are the steps:
 
-Lancer Nmap en mode interactif :
+Launch Nmap in interactive mode:
 
 ```bash
 nmap --interactive
@@ -178,11 +178,11 @@ Run commands as root, for example:
 !whoami
 ```
 
-Cela affiche "root".
+This prints "root".
 
 <figure><img src="../../../.gitbook/assets/image (887).png" alt="" width="563"><figcaption></figcaption></figure>
 
-Obtenir un shell root :
+Get a root shell:
 
 ```bash
 !sh

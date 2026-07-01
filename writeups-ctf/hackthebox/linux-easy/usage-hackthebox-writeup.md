@@ -425,7 +425,7 @@ if __name__ == '__main__':
 
 <figure><img src="../../../.gitbook/assets/{D9220E36-AABF-4AC0-9878-A581F4B69EED}.png" alt=""><figcaption></figcaption></figure>
 
-### Affichage des `username` et `password` :
+### Displaying `username` and `password`:
 
 To display user IDs and passwords in the `admin_users` table, the SQL query will be modified to concatenate the `username` and `password` fields
 
@@ -645,7 +645,7 @@ ln -s /root/.ssh/id_rsa id_rsa
 
 **Running the script as root**:
 
-* Lancez le script `usage_management` :
+* Run the `usage_management` script:
 
 <figure><img src="../../../.gitbook/assets/image (1128).png" alt=""><figcaption></figcaption></figure>
 

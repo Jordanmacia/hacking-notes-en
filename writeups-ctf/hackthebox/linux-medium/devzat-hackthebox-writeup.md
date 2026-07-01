@@ -137,7 +137,7 @@ No interesting results were found.
 
 <figure><img src="../../../.gitbook/assets/{D4C83F5D-381A-4C8B-BD80-7957D492E754}.png" alt=""><figcaption></figcaption></figure>
 
-### **Fuzzing des sous-domaines :**
+### **Subdomain fuzzing**
 
 We search subdomains with `gobuster`:
 
@@ -252,7 +252,7 @@ export SHELL=bash
 stty rows 44 columns 184
 ```
 
-## Privilege Escalation: <a href="#cela-permettra-de-travailler-de-maniere-beaucoup-plus-efficace-et-surtout-plus-confortable" id="cela-permettra-de-travailler-de-maniere-beaucoup-plus-efficace-et-surtout-plus-confortable"></a>
+## Privilege Escalation <a href="#privilege-escalation" id="privilege-escalation"></a>
 
 We note the need for increased privileges. We need to rotate to get access to the `catherine` user account.
 
@@ -350,7 +350,7 @@ The password of the catherine user is **`woBeeYareedahc7Oogeephies7Aiseci`**, wh
 
 ### Flag user.txt :)
 
-on reusis acceder et pivoter en tant que catherine
+We successfully gain access and pivot as `catherine`.
 
 <figure><img src="../../../.gitbook/assets/image (1059).png" alt="" width="563"><figcaption></figcaption></figure>
 

@@ -77,11 +77,11 @@ nmap -sCV -p22,53,88,135,139,389,443,445,464,593,636,1801,2103,2105,2107,2179,32
 
 <figure><img src="../../../.gitbook/assets/image (1722).png" alt=""><figcaption></figcaption></figure>
 
-**Identification de l'Interface du Port 443**
+**Port 443 interface identification**
 
 <figure><img src="../../../.gitbook/assets/image (1718).png" alt=""><figcaption></figcaption></figure>
 
-**Identification de l'Interface du Port 8080**
+**Port 8080 interface identification**
 
 <figure><img src="../../../.gitbook/assets/image (1723).png" alt=""><figcaption></figcaption></figure>
 
@@ -109,7 +109,7 @@ The server automatically rejects upload requests for files with certain extensio
 
 <figure><img src="../../../.gitbook/assets/image (1729).png" alt=""><figcaption></figcaption></figure>
 
-**Interception avec BurpSuite:**
+**Interception with Burp Suite:**
 
 Using Burp Suite to intercept and analyze traffic to understand operating errors
 
@@ -189,7 +189,7 @@ wget https://raw.githubusercontent.com/g1vi/CVE-2023-2640-CVE-2023-32629/main/ex
 
 <figure><img src="../../../.gitbook/assets/image (1707).png" alt=""><figcaption></figcaption></figure>
 
-**Crackage des mots de passe :**
+**Password cracking:**
 
 Use the John the Ripper tool with a password list known to crack passwords:
 
@@ -199,9 +199,9 @@ john -w:/usr/share/wordlists/rockyou.txt hash.txt
 
 <figure><img src="../../../.gitbook/assets/image (1708).png" alt=""><figcaption></figcaption></figure>
 
-## Vulnerability : Injection de fichiers .eps
+## Vulnerability: .eps File Injection
 
-#### Tester les informations d'identification sur le site accessible via le port 443.
+#### Test the credentials on the website accessible through port 443.
 
 <figure><img src="../../../.gitbook/assets/image (1709).png" alt=""><figcaption></figcaption></figure>
 
@@ -292,7 +292,7 @@ Verify that the web server correctly inserts the PHP file.
 
 <figure><img src="../../../.gitbook/assets/image (1671).png" alt=""><figcaption></figcaption></figure>
 
-#### Copie du payload [revershell ](https://www.revshells.com/)dans le terminal pownyshell :
+#### Copy the [reverse shell](https://www.revshells.com/) payload into the pownyshell terminal:
 
 <figure><img src="../../../.gitbook/assets/image (1672).png" alt=""><figcaption></figcaption></figure>
 

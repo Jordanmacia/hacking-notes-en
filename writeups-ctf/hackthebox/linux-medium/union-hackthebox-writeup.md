@@ -83,13 +83,13 @@ with gobusteron will do a file enumeration with php extensions
 gobuster dir -u http://10.10.11.128 -w /usr/share/SecLists/Discovery/Web-Content/directory-list-2.3-medium.txt -t 200 -x php,txt
 ```
 
-il y a deux fichiers qui ne sont pas accesible depuis l'exterrieurs (config.php et firewall.php)
+There are two files that are not externally accessible: `config.php` and `firewall.php`.
 
 <figure><img src="../../../.gitbook/assets/image (2749).png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../../../.gitbook/assets/image (2750).png" alt=""><figcaption></figcaption></figure>
 
-Index.php si on ajoute un nom dans le formulaire il s'afiche a la reponse
+In `index.php`, if we add a name in the form, it appears in the response.
 
 <figure><img src="../../../.gitbook/assets/image (2742).png" alt=""><figcaption></figcaption></figure>
 
@@ -210,7 +210,7 @@ We submit the flag: `UHC{F1rst_5tep_2_Qualify}`.
 
 <figure><img src="../../../.gitbook/assets/image (2766).png" alt=""><figcaption></figcaption></figure>
 
-Le port 22 est maintenant ouvert.<br>
+Port 22 is now open.<br>
 
 <figure><img src="../../../.gitbook/assets/image (2767).png" alt=""><figcaption></figcaption></figure>
 

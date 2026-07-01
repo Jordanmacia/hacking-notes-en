@@ -81,7 +81,7 @@ nmap -sCV -p53,88,135,139,389,445,464,593,636,3268,3269,5986,9389,49667,49673,49
 
 ## **List and exploitation:**
 
-### Identification du nom de la machine et du domaine :
+### Identify the machine name and domain
 
 Using CrackMapExec to identify the name of the machine and its domain.
 

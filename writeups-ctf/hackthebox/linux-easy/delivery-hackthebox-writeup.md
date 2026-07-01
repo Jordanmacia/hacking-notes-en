@@ -166,7 +166,7 @@ After validation, we connect with our credentials and access the Mattermost **ma
 
 In the **"Switch Channels"** section we find a message containing a username and password:
 
-* **Nom d'utilisateur** : maildeliverer
+* **Username**: `maildeliverer`
 * **Password**: Youve\_G0t\_Mail!
 
 <figure><img src="../../../.gitbook/assets/image (755).png" alt=""><figcaption></figcaption></figure>

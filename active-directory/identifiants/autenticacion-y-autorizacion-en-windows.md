@@ -44,7 +44,7 @@ The authentication packet then transmits information to the **LSA**, or **Local 
 
 The LSA uses this information to create an **access token** associated with the new user.
 
-Ce token contient notamment :
+This token notably contains:
 
 * the identity of the user;
 * the groups to which he belongs;

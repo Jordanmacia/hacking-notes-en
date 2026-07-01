@@ -109,7 +109,7 @@ We find a folder `/wp` indicating WordPress.
 
 <figure><img src="../../../.gitbook/assets/{03982E5B-29D5-4C96-8074-1A146502D79A}.png" alt=""><figcaption></figcaption></figure>
 
-Ajout du sous-domaine `wordpress.chaos.htb` dans `/etc/hosts`.
+Add the `wordpress.chaos.htb` subdomain to `/etc/hosts`.
 
 <figure><img src="../../../.gitbook/assets/{3631936B-8AA1-4C66-A3DF-18719A78485F}.png" alt=""><figcaption></figcaption></figure>
 

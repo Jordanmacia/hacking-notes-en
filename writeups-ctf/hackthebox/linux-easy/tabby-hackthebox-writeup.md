@@ -240,7 +240,7 @@ export SHELL=bash
 stty rows 44 columns 184
 ```
 
-#### This will allow you to work much more efficiently and, above all, more comfortably. <a href="#cela-permettra-de-travailler-de-maniere-beaucoup-plus-efficace-et-surtout-plus-confortable" id="cela-permettra-de-travailler-de-maniere-beaucoup-plus-efficace-et-surtout-plus-confortable"></a>
+#### Stabilize the shell for more comfortable work. <a href="#stabilize-the-shell" id="stabilize-the-shell"></a>
 
 ## Privilege Escalation:
 
@@ -296,7 +296,7 @@ Unzipping creates a `var` folder containing few useful files. However, the `admi
 
 ### LXD Exploitation:
 
-**Identification de l'appartenance de l'utilisateur `ash` au groupe `lxd`** :
+**Identify that user `ash` belongs to the `lxd` group**:
 
 By checking the groups to which the user `ash` belongs, we notice that he is part of the `lxd` group, which allows LXC to be exploited to obtain root privileges.
 
@@ -310,7 +310,7 @@ Use `searchsploit` to obtain the exploit script for the LXC vulnerability (CVE-2
 
 This script allows you to exploit the LXC vulnerability to execute commands with elevated privileges.
 
-**Contenu du script d'exploitation (46978.sh)** :
+**Exploit script content (46978.sh)**:
 
 <pre class="language-bash"><code class="lang-bash">#!/usr/bin/env bash
 

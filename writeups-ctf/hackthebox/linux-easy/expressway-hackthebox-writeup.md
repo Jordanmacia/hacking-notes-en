@@ -87,7 +87,7 @@ nmap -sUCV -p 68,69,500,4500 10.129.238.52 -oN targetedUDP
 
 Port 500 UDP indicates a key exchange service (IKE). We are attempting to capture the Pre-Shared Key (PSK) using aggressive mode.
 
-#### Identification de l'ID
+#### ID identification
 
 We use `ike-scan` to check if aggressive mode is enabled:.
 
@@ -97,7 +97,7 @@ sudo ike-scan -A 10.129.238.52
 
 * Result: Handshake successful. ID detected: `ike@expressway.htb`.
 
-#### Capture et cassage du Hash PSK
+#### Capture and crack the PSK hash
 
 <figure><img src="../../../.gitbook/assets/image (56).png" alt=""><figcaption></figcaption></figure>
 

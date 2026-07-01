@@ -132,7 +132,7 @@ Buck3tH4TF0RM3!
 
 ### Vulnerability Capabilites Python3.8
 
-#### Filtrage des **Capabilities**:
+#### Filtering **capabilities**:
 
 If we filter by capabilities, Python 3.8 appears:
 

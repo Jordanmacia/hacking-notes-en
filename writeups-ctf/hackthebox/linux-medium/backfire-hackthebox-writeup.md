@@ -186,7 +186,7 @@ ssh ilya@backfire.htb
 
 <figure><img src="../../../.gitbook/assets/image (762).png" alt=""><figcaption></figcaption></figure>
 
-### **Pivoting utilisateur Sergej :**
+### **Pivot to user Sergej**
 
 In the directory of user `ilya`, we find a file `hardhat.txt` containing the following message:
 

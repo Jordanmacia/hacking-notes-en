@@ -83,7 +83,7 @@ Ports 80 and 8080 host the same website.
 
 <figure><img src="../../../.gitbook/assets/image (2905).png" alt=""><figcaption></figcaption></figure>
 
-### Fuzzing **avec Gobuster**
+### Fuzzing with **Gobuster**
 
 We launch `Gobuster` to search for interesting directories
 
@@ -230,7 +230,7 @@ python struts-pwn.py -u "http://10.10.10.64/Monitoring/example/Register.action" 
 
 We obtain the following information:
 
-* **Nom d'utilisateur** : `richard`
+* **Username**: `richard`
 * **Password**: `9tc*rhKuG5TyXvUJOrE^5CK7k`
 
 {% code overflow="wrap" %}

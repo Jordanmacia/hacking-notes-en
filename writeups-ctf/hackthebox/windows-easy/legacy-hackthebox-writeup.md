@@ -89,7 +89,7 @@ This scan confirms that the machine is vulnerable to MS17-010.
 
 <figure><img src="../../../.gitbook/assets/{95C9F748-3BDD-4108-A0C9-342FEA968B50}.png" alt=""><figcaption></figcaption></figure>
 
-### **Exploitation avec Metasploit**
+### **Exploitation with Metasploit**
 
 We're looking for the feat in Metasploit:
 

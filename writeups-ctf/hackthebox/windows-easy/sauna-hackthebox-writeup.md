@@ -142,9 +142,9 @@ Analysis of details on the structure of the domain and users.
 ldapsearch -x -H ldap://10.10.10.175 -b 'DC=EGOTISTICAL-BANK,DC=LOCAL
 ```
 
-**Filtrage des Utilisateurs LDAP**
+**LDAP user filtering**
 
-Filtrage pour obtenir seulement les utilisateurs LDAP.
+Filter to obtain only LDAP users.
 
 ```bash
 ldapsearch -x -H ldap://10.10.10.175 -b 'DC=EGOTISTICAL-BANK,DC=LOCAL' | grep "dn: CN=" | sed 's/dn: CN=//;s/,DC=EGOTISTICAL-BANK,DC=LOCAL//'
@@ -232,7 +232,7 @@ Using WinRM to connect remotely.
 crackmapexec smb 10.10.10.175 -u 'fsmith' -p 'Thestrokes23'
 ```
 
-#### Effectivement, cela fonctionne, mais sans le pwned, il n'est pas possible de se connecter via WinRM.
+#### It works, but without the pwned mark it is not possible to connect through WinRM.
 
 <figure><img src="../../../.gitbook/assets/image (1603).png" alt=""><figcaption></figcaption></figure>
 
@@ -335,7 +335,7 @@ bloodhound &> /dev/null & disown
 
 </details>
 
-### Collecte d'informations avec SharpHound.ps1 :
+### Collect information with SharpHound.ps1
 
 {% embed url="https://github.com/puckiestyle/powershell/blob/master/SharpHound.ps1" %}
 
@@ -362,7 +362,7 @@ download PS C:\windows\temp\privesc\file.zip file.zip
 
 ### Analysis and operation:
 
-#### Filtrage pour le chemin le plus court vers l'administration
+#### Filter for the shortest path to administration
 
 <figure><img src="../../../.gitbook/assets/image (1579).png" alt=""><figcaption></figcaption></figure>
 

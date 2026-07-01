@@ -156,7 +156,7 @@ friends
 
 ## Port 80 - HTTP
 
-On observe que le port 80 contient un CMS Drupal de version 7.
+Port 80 hosts a Drupal 7 CMS.
 
 ```bash
 whatweb 10.10.10.102

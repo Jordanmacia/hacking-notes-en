@@ -192,7 +192,7 @@ stty rows 44 columns 184
 
 ### **Privilege Escalation**
 
-### Pivoting utilisateur m4lwhere
+### Pivot to user m4lwhere
 
 We find a file containing credentials:
 

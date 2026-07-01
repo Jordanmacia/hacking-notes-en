@@ -24,7 +24,7 @@ layout:
 
 # Kerberoasting with Impacket
 
-### Utiliser GetUserSPNs
+### Use GetUserSPNs
 
 With valid credentials:
 

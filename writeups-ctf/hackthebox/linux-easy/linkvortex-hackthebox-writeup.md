@@ -197,7 +197,7 @@ We use LFI to list files and find the credentials of a user named Bob:
 
 **Bob's credentials:**
 
-* **Utilisateur** : `bob@linkvortex.htb`
+* **User**: `bob@linkvortex.htb`
 * **Password**: `fibber-talented-worth`
 
 We connect to the target machine via SSH using Bob's credentials:
