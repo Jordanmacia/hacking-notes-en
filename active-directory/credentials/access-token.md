@@ -38,7 +38,7 @@ Each process launched on behalf of this user receives a copy of this token.
 
 Un token peut contenir :
 
-* the user’s SID;
+* the user's SID;
 * group SIDs;
 * privileges;
 * the level of integrity;

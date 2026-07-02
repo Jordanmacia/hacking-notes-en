@@ -407,7 +407,7 @@ certipy req -u ca_svc -hashes '3b181b914e7a9d5508ea1e20bc2b7fce' -ca sequel-DC01
 
 This command requires a certificate on behalf of the Administrator (`Administrator@sequel.htb`), allowing usurping the identity of this account.
 
-### Authentification en tant qu’Administrateur
+### Authentication as Administrator
 
 #### Use of the certificate to authenticate
 

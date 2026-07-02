@@ -44,7 +44,7 @@ Show machine name:
 $env:ComputerName
 ```
 
-Ces commandes permettent de savoir rapidement :
+These commands quickly identify:
 
 * which user we work with;
 * what machine we are on;

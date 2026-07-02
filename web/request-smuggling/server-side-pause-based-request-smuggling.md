@@ -104,7 +104,7 @@ def handleResponse(req, interesting):
 
 <figure><img src="../../.gitbook/assets/image (321).png" alt=""><figcaption></figcaption></figure>
 
-#### **Injection Vers `/admin/`**
+#### **Injection Toward `/admin/`**
 
 By adapting the smuggled query to the admin panel:
 

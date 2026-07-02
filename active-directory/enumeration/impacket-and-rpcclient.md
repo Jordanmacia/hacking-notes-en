@@ -54,7 +54,7 @@ It can be used to list:
 
 * users;
 * groups;
-* certaines informations SAM ;
+* some SAM information;
 * certain domain information depending on the rights available.
 
 <figure><img src="../../.gitbook/assets/image (3197).png" alt=""><figcaption></figcaption></figure>

@@ -316,7 +316,7 @@ Verify that the web server correctly inserts the PHP file.
 rlwrap nc -nlvp 4444
 ```
 
-### Obtention de la flag root.txt :
+### root.txt Flag Obtained:
 
 <figure><img src="../../../.gitbook/assets/image (1674).png" alt=""><figcaption></figcaption></figure>
 

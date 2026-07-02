@@ -50,7 +50,7 @@ Attacker
 ```
 {% endcode %}
 
-### Why it’s dangerous
+### Why it's dangerous
 
 This attack is dangerous because:
 

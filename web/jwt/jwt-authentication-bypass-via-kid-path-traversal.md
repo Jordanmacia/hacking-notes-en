@@ -60,7 +60,7 @@ As `kid` serves as a path to load the key, we can try to get it out of the direc
 
 You generate a zero byte and you encode it in Base64:
 
-* Commande :
+* Command:
 
 ```bash
 echo -ne '/0' | base64
@@ -82,7 +82,7 @@ Then you build a symmetrical JWK (`kty: oct`) whose key (`k`) is `AA==`:
 
 <figure><img src="../../.gitbook/assets/image (144).png" alt=""><figcaption></figcaption></figure>
 
-#### Exploitation : `kid` En Traversal Vers `/dev/null`
+#### Exploitation: `kid` Traversal to `/dev/null`
 
 You then change the header of the JWT to point `kid` to `/dev/null` via cross:
 

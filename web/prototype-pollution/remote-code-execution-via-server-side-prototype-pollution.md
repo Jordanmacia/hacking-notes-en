@@ -62,7 +62,7 @@ It can include pollution via `constructor.prototype` (proof that fusion is dange
 
 #### Functionality
 
-En tant qu’admin, on voit un bouton **Run maintenance jobs**.
+As an admin, a **Run maintenance jobs** button is visible.
 
 When you click, the application performs tasks (e.g. cleanup) and displays:
 

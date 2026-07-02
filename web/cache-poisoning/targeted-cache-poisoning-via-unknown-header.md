@@ -82,7 +82,7 @@ The page then loads the `tracking.js` from the exploit server, which triggers th
 
 <figure><img src="../../.gitbook/assets/{E82E8BD5-9468-4135-B5EA-408993403F6C}.png" alt=""><figcaption></figcaption></figure>
 
-On poste un commentaire qui force un chargement vers l’exploit server :
+Post a comment that forces a request to the exploit server:
 
 ```http
 <img src="https://exploit-0ae9007b03acd9a1802ccfa901070019.exploit-server.net/">

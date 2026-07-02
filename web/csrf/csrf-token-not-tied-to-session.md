@@ -29,11 +29,11 @@ layout:
 
 #### Lab Objective
 
-Change the victim's email address via a CSRF attack. The application uses CSRF chips, but these are **not linked to the user session**.
+Change the victim's email address via a CSRF attack. The application uses CSRF tokens, but they are **not linked to the user session**.
 
-#### Constatations
+#### Observations
 
-Chaque jeton CSRF n’est **valable qu’une seule fois**.
+Each CSRF token is **valid only once**.
 
 <figure><img src="../../.gitbook/assets/{65FB9241-4579-4E37-8EA5-AA2EF11B897A}.png" alt=""><figcaption></figcaption></figure>
 
@@ -45,9 +45,9 @@ Chaque jeton CSRF n’est **valable qu’une seule fois**.
 
 #### Operational Strategy
 
-1. **Retrieve a new CSRF token** without using it (intercept a new query to get a still valid token).
-2. **Host an trapped form** on the exploit server that sends a POST request for change of email by reusing **this token**.
-3. When the victim visits the trapped page, the form automatically sends and ** modifies his e-mail**.
+1. **Retrieve a new CSRF token** without using it (intercept a new request to get a still-valid token).
+2. **Host a malicious form** on the exploit server that sends a POST request to change the email address by reusing **this token**.
+3. When the victim visits the trapped page, the form automatically sends and **modifies their email address**.
 
 ```html
 <form class="login-form" name="change-email-form" action="https://0abb002803dad06d8096038d003a0088.web-security-academy.net/my-account/change-email" method="POST">

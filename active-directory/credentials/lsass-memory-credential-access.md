@@ -39,7 +39,7 @@ LSASS manages in particular:
 * local authentication;
 * user sessions;
 * tokens;
-* certaines informations d’identification ;
+* some credentials;
 * the secrets necessary for authentication mechanisms.
 
 ### Why LSASS is sensitive

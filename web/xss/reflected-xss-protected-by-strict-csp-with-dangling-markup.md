@@ -61,7 +61,7 @@ test"><script>alert(0)</script>
 The browser console indicates a security policy block:
 
 {% hint style="danger" %}
-Content-Security-Policy: The page’s settings blocked an inline script (script-src-elem) from being executed because it violates the following directive: “script-src 'self'”
+Content-Security-Policy: The page's settings blocked an inline script (script-src-elem) from being executed because it violates the following directive: “script-src 'self'”
 {% endhint %}
 
 <figure><img src="../../.gitbook/assets/image (392).png" alt=""><figcaption></figcaption></figure>

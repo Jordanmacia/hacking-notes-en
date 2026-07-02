@@ -80,7 +80,7 @@ docker run --rm -it docker.io/portswigger/sig2n /
 
 <figure><img src="../../.gitbook/assets/image (156).png" alt=""><figcaption></figcaption></figure>
 
-L’outil renvoie notamment :
+The tool returns the following key values:
 
 * **Base64 encoded x509 key** (public key)
 * **Tampered JWT** (JWT HS256 test)
@@ -97,7 +97,7 @@ Found n with multiplier 1:
 ```
 {% endcode %}
 
-#### Test : Validation D’un JWT HS256 “tampered”
+#### Test: Validating a Tampered HS256 JWT
 
 We test the JWT HS256 provided by `sig2n`:
 

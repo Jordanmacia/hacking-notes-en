@@ -35,7 +35,7 @@ Insert a visible element bearing the word **Click** which, when the user clicks 
 <script>
 ```
 
-* L’insertion de `<script>` renvoie : _Tag is not allowed_.
+* Inserting `<script>` returns: _Tag is not allowed_.
 
 <figure><img src="../../.gitbook/assets/image (404).png" alt=""><figcaption></figcaption></figure>
 

@@ -115,7 +115,7 @@ put test.txt
 
 ## **Exploitation - Reverse Shell via FTP**
 
-### **Upload d’une Webshell ASPX**
+### **ASPX Web Shell Upload**
 
 We use a pre-existing webshell, **`cmd.aspx`**, from SecLists:
 

@@ -219,7 +219,7 @@ Using an exploit script for PrintNightmare, available on GitHub.
 
 <figure><img src="../../../.gitbook/assets/image (1184).png" alt=""><figcaption></figcaption></figure>
 
-voila les commandes a executter
+Here are the commands to execute:
 
 1. **Transfer of script** to avoid blocking by Windows Defender:
 

@@ -45,7 +45,7 @@ bcdedit.exe /set {current} nx AlwaysOff
 
 </details>
 
-## Phase initiale de Fuzzing et prise de contrôle du registre EIP:
+## Initial Fuzzing Phase and EIP Register Control:
 
 {% hint style="success" %}
 During the initial phase of exploitation of a buffer overflow, the first steps consist of determining the limits of the program. This is accomplished by testing the introduction of extracharacters into various program input fields, such as text strings or files, until tampering or application failure is detected. Since the limit of the input field is identified, the next step consists of discovering the offset (offset), representing the exact name of the characters necessary to cause an alteration in the program and also overwriting the value of the EIP (Extended Instruction Pointer) registration. This registrar, pointing to the memory address of the next instruction to be executed, is crucial. In a successful exploitation of buffer passing, its value is replaced by an address controlled by the attacker, allowing the execution of malicious code. So, the goal when determining the offset is to specify the exact amount of characters to introduce to overwrite the EIP register value, thereby pointing to the memory address controlled by the attacker. With this information, you can design a personal exploit for the target program, also controlling the EIP registration and allowing the execution of malicious code.

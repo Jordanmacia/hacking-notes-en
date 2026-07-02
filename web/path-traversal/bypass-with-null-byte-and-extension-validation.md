@@ -49,7 +49,7 @@ the PHP engine stopped reading the file name at the null byte, while the applica
 
 #### **Payload**
 
-On ajoute donc un null byte avant l’extension :
+Add a null byte before the extension:
 
 ```bash
 %00.jpg

@@ -27,11 +27,11 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/SQL-injection/blind/lab-conditional-responses" %}
 
-**Context / vulnerability:** the value of a tracking cookie (`TrackingId`) is injected into a server-side SQL query. The query does not directly return any result or errors, but the page displays **"Welcome back!"** if the query returns at least one line. This allows a **SQLi blind by conditions** (boolean-based): we question true/false assertions and we observe the presence/absence of the message to extract data.
+**Context / vulnerability:** the value of a tracking cookie (`TrackingId`) is injected into a server-side SQL query. The query does not directly return any result or errors, but the page displays **"Welcome back!"** if the query returns at least one line. This allows a **condition-based blind SQL injection** (boolean-based): we test true/false assertions and we observe the presence/absence of the message to extract data.
 
-**But the lab:** extract the password from the `administrator` user and log in as administrator.
+**Lab goal:** extract the password from the `administrator` user and log in as administrator.
 
-#### Technique (phases Et Payloads Essentiels)
+#### Technique (Key Phases and Payloads)
 
 1. **Basic stability tests / columns**
 
@@ -61,7 +61,7 @@ layout:
     ' AND (SELECT 'a' FROM users WHERE username='administrator') = 'a'-- -
     ```
 
-* if `Welcome back!` appears, the sub-request returned a line.
+* if `Welcome back!` appears, the subquery returned a row.
 4. **Extract character by character (substrings)**
 * **User name (e.g.) **
 
@@ -74,16 +74,16 @@ layout:
        ' AND (SELECT SUBSTRING(password,1,1) FROM users WHERE username='administrator') = 'a'-- -
        ```
 
-iterate positions/values to reconstruct the chain.
-5. **Know the length (example: test length = 20) **
+iterate positions/values to reconstruct the string.
+5. **Find the length (example: test length = 20) **
 
     ```sql
     ' AND (SELECT SUBSTRING(username,1,1) FROM users WHERE username='administrator' AND LENGTH(password)=20) = 'a'-- -
     ```
 
-    s’adapte selon DBMS (`LENGTH` / `LEN` / `LENGTH()` → adapter).
+    adapt this depending on the DBMS (`LENGTH` / `LEN` / `LENGTH()`).
 
-### Script D’automatisation (Python)
+### Automation Script (Python)
 
 " The provided script automates a character-by-character brute force by modifying the `TrackingId` cookie.
 

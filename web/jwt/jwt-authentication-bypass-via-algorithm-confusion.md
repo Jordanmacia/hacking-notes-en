@@ -153,7 +153,7 @@ The public key encoded in Base64 is used as a HMAC secret:
 
 <figure><img src="../../.gitbook/assets/image (153).png" alt=""><figcaption></figcaption></figure>
 
-**Confusion d’algorithme**
+**Algorithm Confusion**
 
 The header of the JWT is modified to force the use of **HS256**:
 

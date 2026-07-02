@@ -116,7 +116,7 @@ Result: The user group `james` appears in the response.
 
 <figure><img src="../../../.gitbook/assets/image (969).png" alt=""><figcaption></figcaption></figure>
 
-2. **Obtention d'un reverse shell**/
+2. **Reverse Shell Obtained**/
    Configure a listener on your machine:
 
 ```bash

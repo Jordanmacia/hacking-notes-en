@@ -62,7 +62,7 @@ Payload :
 
 * `sub`: wiener
 * `iss`: portswigger
-* `exp`: timestamp d’expiration
+* `exp`: expiration timestamp
 
 <figure><img src="../../.gitbook/assets/image (129).png" alt=""><figcaption></figcaption></figure>
 

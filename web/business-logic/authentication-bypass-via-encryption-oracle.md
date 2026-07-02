@@ -123,7 +123,7 @@ Set-Cookie: notification=VQbs3ex4CbvKjTm0LM5wuZa79pnAzKI9MEsa1O0MbX%2fJpfl9baj6y
 ```
 {% endcode %}
 
-### Identification De L’algorithme De Chiffrement
+### Encryption Algorithm Identification
 
 By arbitrarily truncating the encrypted value, the server returns the following error
 

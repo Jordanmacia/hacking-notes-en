@@ -34,7 +34,7 @@ WMAP is a Metasploit plugin designed to perform penetration testing on web appli
 
 **Connection to Metasploit:** Unlike other tools, WMAP does not require a specific connection to Metasploit, it integrates directly into the Metasploit framework to work.
 
-#### Lancer un scan WMAP
+#### Run a WMAP Scan
 
 1. **Load the WMAP module:** To begin, it is necessary to load the WMAP module in Metasploit with the following command:
 

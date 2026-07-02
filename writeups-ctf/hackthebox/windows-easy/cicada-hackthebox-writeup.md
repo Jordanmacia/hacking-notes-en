@@ -144,7 +144,7 @@ The file contains a password
 crackmapexec smb 10.10.11.35 -u 'Guest' -p "" --rid-brute
 ```
 
-> The `--rid-brute` parameter is used to perform a /*/* gross force attack/*/* on **RID (Related Identifiers)** users in a Windows domain. A RID is part of a user's unique identifier in a Windows system and is generally used to identify user accounts and groups
+> The `--rid-brute` parameter is used to perform a /*/* brute force attack/*/* on **RID (Related Identifiers)** users in a Windows domain. A RID is part of a user's unique identifier in a Windows system and is generally used to identify user accounts and groups
 
 <figure><img src="../../../.gitbook/assets/{2A5D72BB-3931-490A-A31B-C3A9D1B42C52}.png" alt=""><figcaption></figcaption></figure>
 

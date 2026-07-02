@@ -101,7 +101,7 @@ This confirms the presence of a **rate limiting server side**.
 
 <figure><img src="../../.gitbook/assets/{9F6736E0-CEF6-4CF1-8CCF-D3D50F81654F}.png" alt=""><figcaption></figcaption></figure>
 
-* Duplication de l’onglet **10 fois**.
+* Duplicate the tab **10 times**.
 
 <figure><img src="../../.gitbook/assets/{16D39E6B-E670-4B7B-8101-28CF71888128}.png" alt=""><figcaption></figcaption></figure>
 
@@ -121,7 +121,7 @@ Observation: By sending in parallel, **the blocking does not occur** in this cas
 
 #### Brute Parallel Force on Carlos with Turbo Intruder
 
-* Installation / utilisation de l’extension **Turbo Intruder**.
+* Install and use the **Turbo Intruder** extension.
 
 <figure><img src="../../.gitbook/assets/{0A79D851-DC21-4F39-A224-B1164CA6FFF8}.png" alt=""><figcaption></figcaption></figure>
 

@@ -28,7 +28,7 @@ layout:
 {% embed URL="https://portswigger.net/web-security/os-command-injection/lab-blind-out-of-band" %}
 
 This lab presents a vulnerability to injection of blind system commands into feedback functionality. /
-The application executes a shell command built from the data provided by the user. This execution is **asynchronous** and does not influence the response returned by the application**. /
+The application executes a shell command built from user-supplied data. This execution is **asynchronous** and does not influence the response returned by the application.
 It is not possible to redirect the output of the command to an accessible location. On the other hand, it is possible to cause **off-band interactions (OOB)** to an external domain.
 
 The goal of the lab is to use this injection to force the application to perform a ** DNS** request to a Burp Collaborator domain.

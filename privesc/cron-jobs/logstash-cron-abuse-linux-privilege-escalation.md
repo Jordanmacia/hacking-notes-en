@@ -44,7 +44,7 @@ By accessing Logstash, we discover three configuration files:
 In summary, Logstash performs a cron job that checks every 10 seconds if a file named `logstash_*` exists in the `/opt/kibana/` directory. If a corresponding file is found and contains a command with a specific input, in the form:
 {% endhint %}
 
-`"message" => "Ejecutar/scomando/s:/s+%{GREEDYDATA:comando}"`
+`"message" => "Run/scommand/s:/s+%{GREEDYDATA:command}"`
 
 <figure><img src="../../.gitbook/assets/image (1192).png" alt=""><figcaption></figcaption></figure>
 

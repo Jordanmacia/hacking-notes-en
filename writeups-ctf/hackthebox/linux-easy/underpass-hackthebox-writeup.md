@@ -167,7 +167,7 @@ In the **Management** section we find a **username** and a **password hash**:
 
 <figure><img src="../../../.gitbook/assets/image (853).png" alt=""><figcaption></figcaption></figure>
 
-### **Crackage you against the fit:**<br>
+### **Hash Cracking:**<br>
 
 We use **CrackStation** to decrypt the hash:
 

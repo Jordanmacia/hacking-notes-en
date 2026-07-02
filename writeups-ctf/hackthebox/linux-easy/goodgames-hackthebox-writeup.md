@@ -341,7 +341,7 @@ We return to the SSH and we see:
 
 <figure><img src="../../../.gitbook/assets/image (1302).png" alt=""><figcaption></figcaption></figure>
 
-### **Obtention du flag root :)**
+### **Root Flag Obtained :)**
 
 `./bash -p`
 

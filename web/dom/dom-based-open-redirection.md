@@ -43,7 +43,7 @@ onclick='returnUrl = /url=(https?:////.+)/.exec(location); location.href = retur
 This script extracts a `URL` parameter from the current URL using a regular expression and redirects to its value if it exists; Otherwise it returns to the root (`/`).
 
 **Operating principle**/
-Simply add `&URL=<cible>` to the post URL. When the user clicks on "back to blog", the script recovers this parameter and the browser is redirected to the provided target.
+Simply add `&URL=<target>` to the post URL. When the user clicks on "back to blog", the script recovers this parameter and the browser is redirected to the supplied target.
 
 **URL examples**
 

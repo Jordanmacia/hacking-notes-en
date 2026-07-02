@@ -28,7 +28,7 @@ layout:
 
 ACLs, or **Access Control Lists**, define the permissions applied to an Active Directory object.
 
-Elles permettent de savoir qui peut :
+They identify who can:
 
 * read an object;
 * modify an object;

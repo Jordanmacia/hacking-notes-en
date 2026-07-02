@@ -231,7 +231,7 @@ keepass2john CEH.kdbx
 
 <figure><img src="../../../.gitbook/assets/image (896).png" alt=""><figcaption></figcaption></figure>
 
-### **Crackage du hash**
+### **Hash Cracking**
 
 We use **John the Ripper** to perform a brute force attack on the extract hash, with the **rockyou password list. txt**:
 

@@ -30,7 +30,7 @@ layout:
 The lab's email address change feature is vulnerable to a CSRF attack. The site uses SameSite=Lax, but it is possible to bypass this protection by forcing the POST method query via a d-override parameter (`&_method=POST`) in the URL.
 
 ** Objective**/
-Hosting a charge (exploited) on the exploit server that performs a request for change of email to the victim's name to resolve the lab.
+Hosting a charge (exploited) on the exploit server that performs a request to change the email address to the victim's name to resolve the lab.
 
 **Credentials (test account)**/
 `wiener: peter`

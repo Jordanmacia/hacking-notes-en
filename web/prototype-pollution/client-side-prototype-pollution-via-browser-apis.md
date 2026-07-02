@@ -38,7 +38,7 @@ Objective:
 * Identify a **gadget property** leading to JavaScript execution
 * Combine both to trigger `alert()`
 
-### 1) Source : Pollution De `Object.prototype` via L’URL
+### 1) Source: `Object.prototype` Pollution via the URL
 
 #### Injection from the Query String
 

@@ -173,7 +173,7 @@ By inspecting the `/etc/passwd` file, we discover the user "junior". We succeed 
 
 <figure><img src="../../../.gitbook/assets/image (1419).png" alt=""><figcaption></figcaption></figure>
 
-### Obtention flag user.txt:
+### user.txt Flag Obtained:
 
 <figure><img src="../../../.gitbook/assets/image (2255).png" alt="" width="563"><figcaption></figcaption></figure>
 

@@ -47,7 +47,7 @@ Exfil the history of the victim's cat through an attack of ** WebSocket hijackin
 
 ***
 
-#### Principe De L’attaque
+#### Attack Principle
 
 L的**Exploit Server** is used to host an HTML/JavaScript payload that:
 

@@ -146,7 +146,7 @@ Checking the sudo version with `sudo -V`, we see that the version is 1.9.17, whi
 
 <figure><img src="../../../.gitbook/assets/image (58).png" alt=""><figcaption></figcaption></figure>
 
-1. Clonage de l'exploit :
+1. Clone the exploit:
 
 ```bash
 git clone https://github.com/MohamedKarrab/CVE-2025-32463.git

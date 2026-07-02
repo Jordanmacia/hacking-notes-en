@@ -19,7 +19,7 @@ find / -perm -4000 -type f 2>/dev/null
 ```
 
 ## Examples
-### Exemple Base64
+### Base64 Example
 
 Search [GTFOBins](https://gtfobins.github.io/) and filter by **Base64**:
 

@@ -416,7 +416,7 @@ As a Metasploit user, we will encounter them under the common names `reverse_tcp
 
 To select our first payload, we need to know what we want to do on the target machine. For example, if we're going for access persistence, we'll probably want to select a Meterpreter payload.
 
-En parcourant la liste ci-dessus, nous trouvons la section contenant `Meterpreter Payloads for Windows(x64)`.
+By browsing the list above, we find the section containing `Meterpreter Payloads for Windows(x64)`.
 
 <pre class="language-bash"><code class="lang-bash">   515  windows/x64/meterpreter/bind_ipv6_tcp                                manual  No     Windows Meterpreter (Reflective Injection x64), Windows x64 IPv6 Bind TCP Stager
 <strong>   516  windows/x64/meterpreter/bind_ipv6_tcp_uuid                           manual  No     Windows Meterpreter (Reflective Injection x64), Windows x64 IPv6 Bind TCP Stager with UUID Support
@@ -829,7 +829,7 @@ Usage:
     Format can be one of: xml, pwdump
 ```
 
-#### Hôtes:
+#### Hosts:
 
 Hosts can also be added manually as separate entries in this table. After adding our custom hosts, we can also organize the table format and structure, add comments, edit existing information, and more.
 

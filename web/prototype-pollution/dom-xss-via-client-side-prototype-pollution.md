@@ -89,7 +89,7 @@ Key point: the code reads **`config.transport_url`** and uses it as **source of 
 
 * `config.transport_url`
 
-#### Pourquoi C’est Dangereux
+#### Why This Is Dangerous
 
 If `transport_url` exists (even via the prototype), the script does:
 

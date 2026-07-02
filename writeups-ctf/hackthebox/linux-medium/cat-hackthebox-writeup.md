@@ -275,7 +275,7 @@ Sur `http://localhost:3000` ➜ **Gitea** accessible.
 
 <figure><img src="../../../.gitbook/assets/{1879616B-7399-4046-AD97-B5758EB0CB84}.png" alt=""><figcaption></figcaption></figure>
 
-Connection with Axel’s credentials.
+Log in with Axel's credentials.
 
 <figure><img src="../../../.gitbook/assets/image (2942).png" alt=""><figcaption></figcaption></figure>
 

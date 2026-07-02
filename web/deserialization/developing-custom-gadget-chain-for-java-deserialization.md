@@ -58,7 +58,7 @@ echo 'rO0ABXNyAC9sYWIuYWN0aW9ucy5jb21tb24uc2VyaWFsaXphYmxlLkFjY2Vzc1Rva2VuVXNlch
 
 **Access to source code**
 
-Un commentaire HTML fournit un lien vers une sauvegarde de code Java :
+An HTML comment provides a link to a Java source-code backup:
 
 ```html
 <!-- <a href=/backup/AccessTokenUser.java>Example user</a> -->

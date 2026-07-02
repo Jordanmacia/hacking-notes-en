@@ -58,7 +58,7 @@ This command returns important information such as:
 * the functional mode of the domain;
 * the forest;
 * the primary domain controller;
-* l’infrastructure master ;
+* the infrastructure master;
 * AD configuration information.
 
 ### Use the module on a machine without RSAT

@@ -240,7 +240,7 @@ By exploring the script, identify a directory containing phpMyAdmin sessions:
 
 <figure><img src="../../../.gitbook/assets/image (1965).png" alt=""><figcaption></figcaption></figure>
 
-## Vulnerability phpmyadmin (injection de commandes)
+## phpMyAdmin Vulnerability (Command Injection)
 
 **Using phpMyAdmin session cookie for a command injection**
 
@@ -291,7 +291,7 @@ See the access restriction to /home/admin, which requires authenticated access. 
 
 <figure><img src="../../../.gitbook/assets/image (1953).png" alt=""><figcaption></figcaption></figure>
 
-## Gross force c**racking password:**
+## Password Brute Force Cracking:
 
 Create a "hash" file containing the hashe password and use John the Ripper to try to break it using a password list (rockyou.txt in this example):
 
@@ -358,6 +358,6 @@ Use the captured private key to establish a SSH connection to the root user on t
 ssh -i id_rsa root@localhost -p 2082
 ```
 
-**Obtention de la flag : )**
+**Flag Obtained :)**
 
 <figure><img src="../../../.gitbook/assets/image (1752).png" alt=""><figcaption></figcaption></figure>

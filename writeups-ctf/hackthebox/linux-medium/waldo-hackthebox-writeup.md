@@ -231,7 +231,7 @@ tac /etc/shadow
 
 ### Flag root.txt :)
 
-**Lecture du flag root.txt**
+**root.txt Flag Read**
 
 ```bash
 tac /root/root.txt | tac

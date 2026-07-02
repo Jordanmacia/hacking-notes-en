@@ -87,7 +87,7 @@ Test: A
 
 <figure><img src="../../.gitbook/assets/{D0417941-AAAC-4DB7-ADEE-8672C4CC1334}.png" alt=""><figcaption></figcaption></figure>
 
-#### Test : Injection D’un Header Host Arbitraire
+#### Test: Injecting an Arbitrary Host Header
 
 By replacing the host of the internal request:
 

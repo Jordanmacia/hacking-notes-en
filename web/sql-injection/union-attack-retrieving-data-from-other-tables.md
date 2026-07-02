@@ -29,7 +29,7 @@ layout:
 
 **Background:** `category` filter vulnerable to injection; The answer makes SQL results, so a `UNION SELECT` allows to inject and display rows from other tables.
 
-**But the lab:** recover all `username` / `password` from the `users` table and then connect as `administrator`.
+**Lab goal:** recover all `username` / `password` from the `users` table and then connect as `administrator`.
 
 #### Steps (order, Exact Payloads)
 

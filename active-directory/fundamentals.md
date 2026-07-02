@@ -48,7 +48,7 @@ AD DS corresponds to a set of services that control different operations in an I
 * **Name resolution**: allows communication between network elements via names
 * **Centralized management**: allows the application of group policies (Group Policy)
 
-### Structure d’Active Directory
+### Active Directory Structure
 
 The main elements of the logical structure of Active Directory are:
 

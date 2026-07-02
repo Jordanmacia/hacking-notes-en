@@ -47,7 +47,7 @@ The goal of Kerberoasting is to target service accounts.
 
 If the service account password is weak, the recovered ticket may be cracked offline.
 
-### Check a computer’s SPNs
+### Check a computer's SPNs
 
 With PowerView:
 

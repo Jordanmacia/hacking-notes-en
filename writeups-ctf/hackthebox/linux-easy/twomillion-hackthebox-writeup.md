@@ -159,7 +159,7 @@ We use this code to create an account on the site.
 
 <figure><img src="../../../.gitbook/assets/image (3026).png" alt=""><figcaption></figcaption></figure>
 
-#### Observation de l’API
+#### API Observation
 
 By visiting `/api`, we can observe the available routes.
 

@@ -69,7 +69,7 @@ O:4:"User":2:{s:8:"username";s:6:"wiener";s:12:"access_token";s:32:"vkv28qw11a7a
 ```
 {% endcode %}
 
-**Identification de l’environnement**
+**Environment Identification**
 
 From `phpinfo()`:
 

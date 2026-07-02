@@ -274,7 +274,7 @@ evil-winrm -i 10.10.11.152 -u 'Administrator' -p '32x3WwoM$8}nr+jw0Z(wz)[@' -S
 
 <figure><img src="../../../.gitbook/assets/image (1613).png" alt=""><figcaption></figcaption></figure>
 
-### **Obtention de la flag finale :)**
+### **Final Flag Obtained :)**
 
 <figure><img src="../../../.gitbook/assets/image (1614).png" alt=""><figcaption></figcaption></figure>
 

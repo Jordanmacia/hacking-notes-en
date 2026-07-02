@@ -40,7 +40,7 @@ After a few tests, we find that the URL:
 ```
 
 is treated differently by the backend:/
-even if  Content-Length  is set to zero, the server recovers **all content provided**, creating a perfect window for CL.0 based smuggling.
+even if  Content-Length  is set to zero, the server receives **all provided content**, creating a perfect window for CL.0 based smuggling.
 
 #### **Injection of a Hidden Request**
 

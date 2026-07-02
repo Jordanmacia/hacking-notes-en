@@ -162,7 +162,7 @@ Players found: `ippsec,celesian,big0us,luska,tinyboy`
 
 <figure><img src="../../../.gitbook/assets/image (2748).png" alt=""><figcaption></figcaption></figure>
 
-Extraction du flag :
+Flag extraction:
 
 ```sql
 jordan' union select group_concat(column_name) from information_schema.columns where table_schema='november' and table_name='flag' -- -

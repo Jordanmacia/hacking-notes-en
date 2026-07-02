@@ -76,7 +76,7 @@ The connection works properly.
 
 <figure><img src="../../.gitbook/assets/image (227).png" alt=""><figcaption></figcaption></figure>
 
-**Modification de l’adresse email**
+**Email Address Modification**
 
 Once logged in, you change the account email address without any additional validation, using:
 

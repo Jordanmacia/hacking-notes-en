@@ -37,7 +37,7 @@ There is a cache mechanism on the home page.
 
 <figure><img src="../../.gitbook/assets/{6CFEE4F6-9E46-4B85-B10F-BE97221B11EC}.png" alt=""><figcaption></figcaption></figure>
 
-#### Forcer Un Downgrade Vers HTTP/1.1
+#### Force a Downgrade to HTTP/1.1
 
 In headers, an HTTP/1.1 interpretation can be imposed by building the following type:
 

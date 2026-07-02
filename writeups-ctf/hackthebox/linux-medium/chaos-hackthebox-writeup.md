@@ -300,7 +300,7 @@ We connect as Ayush, but we are limited to a `rbash` shell.
 
 <figure><img src="../../../.gitbook/assets/{E7269D07-4C20-424B-9EF7-9E712E9408C2}.png" alt=""><figcaption></figcaption></figure>
 
-Liste des commandes disponibles :
+List of available commands:
 
 ```bash
 compgen -c

@@ -64,7 +64,7 @@ window.parent.postMessage('<h1>hello</h1>');
 
 <figure><img src="../../.gitbook/assets/image (3072).png" alt="" width="490"><figcaption></figcaption></figure>
 
-* test d’alerte (XSS)
+* alert test (XSS)
 
 ```jsx
 window.parent.postMessage("<img src='0' onerror=alert(0)>");

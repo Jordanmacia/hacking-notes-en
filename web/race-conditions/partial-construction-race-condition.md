@@ -207,7 +207,7 @@ Try to connect with test accounts:
 
 <figure><img src="../../.gitbook/assets/{95A1879D-38AA-4B41-B114-10CD3B29CA3F}.png" alt=""><figcaption></figcaption></figure>
 
-* Choisir l’attaque **race / single packet**.
+* Choose the **race / single-packet** attack.
 
 <figure><img src="../../.gitbook/assets/{54164CBD-FEB5-4DF7-A0BC-A0DC3AD2C510}.png" alt=""><figcaption></figcaption></figure>
 

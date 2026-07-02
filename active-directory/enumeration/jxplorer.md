@@ -44,6 +44,6 @@ Then:
 2. enter the LDAP server address;
 3. enter the credentials;
 4. enter the connection DN;
-5. explorer l’arborescence LDAP.
+5. browse the LDAP tree.
 
 <figure><img src="../../.gitbook/assets/image (3222).png" alt=""><figcaption></figcaption></figure>
