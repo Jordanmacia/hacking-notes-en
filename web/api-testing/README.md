@@ -2,6 +2,13 @@
 description: >-
   API testing, server-side parameter pollution, REST endpoint discovery, mass assignment, OpenAPI documentation abuse, and hidden API exploitation.
 icon: plug
+tags:
+  - api-testing
+  - server-side-parameter-pollution
+  - rest-endpoint-discovery
+  - mass-assignment
+  - openapi-documentation-abuse
+  - and-hidden-api-exploitation
 layout:
   width: default
   title:
@@ -17,17 +24,13 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
 # API Testing
 
 API Testing notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
-
-## Keywords
-
-API testing, server-side parameter pollution, REST endpoint discovery, mass assignment, OpenAPI documentation abuse, and hidden API exploitation.
 
 ## Testing Workflow
 

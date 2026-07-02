@@ -2,6 +2,12 @@
 description: >-
   WebSocket testing, message manipulation, handshake abuse, cross-site WebSocket hijacking, and real-time application attacks.
 icon: plug
+tags:
+  - websocket-testing
+  - message-manipulation
+  - handshake-abuse
+  - cross-site-websocket-hijacking
+  - and-real-time-application-attacks
 layout:
   width: default
   title:
@@ -17,17 +23,13 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
 # WebSockets
 
 WebSockets notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
-
-## Keywords
-
-WebSocket testing, message manipulation, handshake abuse, cross-site WebSocket hijacking, and real-time application attacks.
 
 ## Testing Workflow
 

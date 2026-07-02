@@ -2,6 +2,12 @@
 description: >-
   NoSQL injection, MongoDB operator injection, authentication bypass, hidden field extraction, and data exfiltration.
 icon: database
+tags:
+  - nosql-injection
+  - mongodb-operator-injection
+  - authentication-bypass
+  - hidden-field-extraction
+  - and-data-exfiltration
 layout:
   width: default
   title:
@@ -17,17 +23,13 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
 # NoSQL Injection
 
 NoSQL Injection notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
-
-## Keywords
-
-NoSQL injection, MongoDB operator injection, authentication bypass, hidden field extraction, and data exfiltration.
 
 ## Testing Workflow
 

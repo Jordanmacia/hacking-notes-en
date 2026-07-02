@@ -2,6 +2,14 @@
 description: >-
   GraphQL testing, introspection, private fields, CSRF, brute force bypass, cached endpoints, and IDOR.
 icon: diagram-project
+tags:
+  - graphql-testing
+  - introspection
+  - private-fields
+  - csrf
+  - brute-force-bypass
+  - cached-endpoints
+  - and-idor
 layout:
   width: default
   title:
@@ -17,17 +25,13 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
 # GraphQL
 
 GraphQL notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
-
-## Keywords
-
-GraphQL testing, introspection, private fields, CSRF, brute force bypass, cached endpoints, and IDOR.
 
 ## Testing Workflow
 

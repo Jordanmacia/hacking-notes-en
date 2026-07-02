@@ -2,6 +2,30 @@
 description: >-
   Linux privilege escalation notes covering sudo abuse, SUID binaries, cron jobs, Linux capabilities, PATH hijacking, kernel exploits, Docker escape, shared libraries, file permissions, and local group abuse.
 icon: linux
+tags:
+  - linux-privilege-escalation
+  - sudo-abuse
+  - sudoers-misconfiguration
+  - suid-binaries
+  - linux-capabilities
+  - cron-jobs
+  - writable-files
+  - path-hijacking
+  - shared-library-hijacking
+  - python-library-hijacking
+  - docker-escape
+  - lxd-group-abuse
+  - kernel-exploits
+  - dirty-pipe
+  - dirty-cow
+  - overlayfs
+  - gtfobins
+  - pspy64
+  - linpeas
+  - linux-exploit-suggester
+layout:
+  tags:
+    visible: false
 ---
 
 # Linux Privilege Escalation
@@ -9,10 +33,6 @@ icon: linux
 Linux privilege escalation is the post-exploitation phase focused on moving from a low-privileged shell to root. The goal is to enumerate the local system, identify misconfigurations, abuse trusted execution paths, and turn weak permissions into a reliable root shell.
 
 This section covers practical Linux privilege escalation techniques used during penetration tests, CTF machines, lab environments, and local post-exploitation reviews.
-
-## Keywords
-
-Linux privilege escalation, sudo abuse, sudoers misconfiguration, SUID binaries, Linux capabilities, cron jobs, writable files, PATH hijacking, shared library hijacking, Python library hijacking, Docker escape, LXD group abuse, kernel exploits, Dirty Pipe, Dirty COW, OverlayFS, GTFOBins, pspy64, LinPEAS, Linux Exploit Suggester.
 
 ## Privilege Escalation Workflow
 

@@ -2,6 +2,15 @@
 description: >-
   Cross-site scripting, reflected XSS, stored XSS, DOM XSS, CSP bypass, AngularJS sandbox escape, cookie theft, and credential capture.
 icon: code
+tags:
+  - cross-site-scripting
+  - reflected-xss
+  - stored-xss
+  - dom-xss
+  - csp-bypass
+  - angularjs-sandbox-escape
+  - cookie-theft
+  - and-credential-capture
 layout:
   width: default
   title:
@@ -17,17 +26,13 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
 # XSS
 
 XSS notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
-
-## Keywords
-
-Cross-site scripting, reflected XSS, stored XSS, DOM XSS, CSP bypass, AngularJS sandbox escape, cookie theft, and credential capture.
 
 ## Testing Workflow
 

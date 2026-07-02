@@ -2,6 +2,13 @@
 description: >-
   Server-side request forgery, blind SSRF, blacklist bypass, whitelist bypass, internal service access, and Shellshock-based exfiltration.
 icon: server
+tags:
+  - server-side-request-forgery
+  - blind-ssrf
+  - blacklist-bypass
+  - whitelist-bypass
+  - internal-service-access
+  - and-shellshock-based-exfiltration
 layout:
   width: default
   title:
@@ -17,17 +24,13 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
 # SSRF
 
 SSRF notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
-
-## Keywords
-
-Server-side request forgery, blind SSRF, blacklist bypass, whitelist bypass, internal service access, and Shellshock-based exfiltration.
 
 ## Testing Workflow
 

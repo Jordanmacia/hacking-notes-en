@@ -2,6 +2,17 @@
 description: >-
   VulnHub machine writeups for local vulnerable virtual machines, covering web enumeration, service exploitation, credentials, privilege escalation, and root access.
 icon: square
+tags:
+  - vulnhub-writeups
+  - vulnerable-virtual-machines
+  - local-lab
+  - linux-vm-exploitation
+  - windows-vm-exploitation
+  - enumeration
+  - web-exploitation
+  - service-exploitation
+  - privilege-escalation
+  - root-shell
 layout:
   width: default
   title:
@@ -17,7 +28,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -25,10 +36,6 @@ layout:
 # VulnHub Machines
 
 VulnHub writeups for standalone vulnerable virtual machines and local lab practice.
-
-## Keywords
-
-VulnHub writeups, vulnerable virtual machines, local lab, Linux VM exploitation, Windows VM exploitation, enumeration, web exploitation, service exploitation, privilege escalation, root shell.
 
 ## VulnHub Methodology
 

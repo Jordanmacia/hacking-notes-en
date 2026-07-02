@@ -2,6 +2,14 @@
 description: >-
   SQL injection, UNION attacks, blind SQLi, error-based SQLi, time-based SQLi, OOB exfiltration, and DBMS enumeration.
 icon: database
+tags:
+  - sql-injection
+  - union-attacks
+  - blind-sqli
+  - error-based-sqli
+  - time-based-sqli
+  - oob-exfiltration
+  - and-dbms-enumeration
 layout:
   width: default
   title:
@@ -17,17 +25,13 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
 # SQL Injection
 
 SQL Injection notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
-
-## Keywords
-
-SQL injection, UNION attacks, blind SQLi, error-based SQLi, time-based SQLi, OOB exfiltration, and DBMS enumeration.
 
 ## Testing Workflow
 

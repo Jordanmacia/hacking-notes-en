@@ -2,6 +2,13 @@
 description: >-
   Server-side template injection, sandbox escape, template engine detection, documented exploits, custom payloads, and RCE.
 icon: brackets-curly
+tags:
+  - server-side-template-injection
+  - sandbox-escape
+  - template-engine-detection
+  - documented-exploits
+  - custom-payloads
+  - and-rce
 layout:
   width: default
   title:
@@ -17,17 +24,13 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
 # SSTI
 
 SSTI notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
-
-## Keywords
-
-Server-side template injection, sandbox escape, template engine detection, documented exploits, custom payloads, and RCE.
 
 ## Testing Workflow
 

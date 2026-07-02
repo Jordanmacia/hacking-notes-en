@@ -4,6 +4,25 @@ description: >-
   subdomain enumeration, web fuzzing, Nmap scanning, and technology
   fingerprinting.
 icon: magnifying-glass
+tags:
+  - reconnaissance
+  - osint
+  - attack-surface-mapping
+  - nmap
+  - port-scanning
+  - service-enumeration
+  - web-fuzzing
+  - directory-brute-force
+  - subdomain-enumeration
+  - dns-records
+  - google-dorking
+  - web-profiling
+  - technology-fingerprinting
+  - metadata-analysis
+  - credential-leaks
+layout:
+  tags:
+    visible: false
 ---
 
 # Reconnaissance
@@ -11,10 +30,6 @@ icon: magnifying-glass
 Reconnaissance is the first phase of a penetration test. The goal is to map the target attack surface, identify exposed services, discover subdomains, fingerprint web technologies, and collect public information through OSINT.
 
 This section covers practical reconnaissance techniques used during penetration tests, CTF assessments, and external attack surface reviews.
-
-## Keywords
-
-Reconnaissance, OSINT, attack surface mapping, Nmap, port scanning, service enumeration, web fuzzing, directory brute force, subdomain enumeration, DNS records, Google Dorking, web profiling, technology fingerprinting, metadata analysis, credential leaks.
 
 ## Reconnaissance Workflow
 

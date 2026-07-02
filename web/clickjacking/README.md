@@ -2,6 +2,13 @@
 description: >-
   Clickjacking, UI redressing, iframe abuse, CSRF-assisted attacks, prefilled forms, and anti-frame bypass.
 icon: arrow-pointer
+tags:
+  - clickjacking
+  - ui-redressing
+  - iframe-abuse
+  - csrf-assisted-attacks
+  - prefilled-forms
+  - and-anti-frame-bypass
 layout:
   width: default
   title:
@@ -17,17 +24,13 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
 # Clickjacking
 
 Clickjacking notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
-
-## Keywords
-
-Clickjacking, UI redressing, iframe abuse, CSRF-assisted attacks, prefilled forms, and anti-frame bypass.
 
 ## Testing Workflow
 

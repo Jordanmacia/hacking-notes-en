@@ -2,6 +2,21 @@
 description: >-
   HackTheBox machine writeups organized by Linux and Windows difficulty, covering enumeration, initial foothold, privilege escalation, Active Directory, web exploitation, and service abuse.
 icon: cube
+tags:
+  - hackthebox-writeups
+  - htb-machines
+  - linux-easy
+  - linux-medium
+  - windows-easy
+  - windows-medium
+  - web-exploitation
+  - active-directory
+  - smb
+  - winrm
+  - kerberos
+  - privilege-escalation
+  - user-flag
+  - root-flag
 layout:
   width: default
   title:
@@ -17,7 +32,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -25,10 +40,6 @@ layout:
 # HackTheBox Machines
 
 HackTheBox machine writeups organized by operating system and difficulty.
-
-## Keywords
-
-HackTheBox writeups, HTB machines, Linux Easy, Linux Medium, Windows Easy, Windows Medium, web exploitation, Active Directory, SMB, WinRM, Kerberos, privilege escalation, user flag, root flag.
 
 ## HTB Methodology
 

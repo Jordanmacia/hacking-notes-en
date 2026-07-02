@@ -2,6 +2,12 @@
 description: >-
   Prompt injection, insecure LLM tool use, excessive agency, output handling flaws, and LLM API exploitation.
 icon: brain
+tags:
+  - prompt-injection
+  - insecure-llm-tool-use
+  - excessive-agency
+  - output-handling-flaws
+  - and-llm-api-exploitation
 layout:
   width: default
   title:
@@ -17,17 +23,13 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
 # LLM Web Attacks
 
 LLM Web Attacks notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
-
-## Keywords
-
-Prompt injection, insecure LLM tool use, excessive agency, output handling flaws, and LLM API exploitation.
 
 ## Testing Workflow
 

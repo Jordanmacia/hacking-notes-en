@@ -4,6 +4,20 @@ description: >-
   Jenkins, admin panels, file upload RCE, LFI-to-RCE, authentication bypass,
   plugin vulnerabilities, and exposed web applications.
 icon: puzzle-piece
+tags:
+  - cms-exploitation
+  - wordpress-exploitation
+  - drupal-exploitation
+  - tomcat-manager
+  - phpmyadmin-lfi-to-rce
+  - jenkins-script-console
+  - admin-panel-rce
+  - plugin-vulnerabilities
+  - file-upload-bypass
+  - authentication-bypass
+  - web-shell
+  - reverse-shell
+  - cve-exploitation
 layout:
   width: default
   title:
@@ -19,7 +33,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -27,10 +41,6 @@ layout:
 # CMS Exploitation
 
 CMS and admin panel exploitation notes focused on enumeration, authentication bypass, plugin abuse, file upload RCE, LFI-to-RCE, command execution, and reverse shell delivery.
-
-## Keywords
-
-CMS exploitation, WordPress exploitation, Drupal exploitation, Tomcat manager, phpMyAdmin LFI-to-RCE, Jenkins script console, admin panel RCE, plugin vulnerabilities, file upload bypass, authentication bypass, web shell, reverse shell, CVE exploitation.
 
 ## CMS Exploitation Workflow
 

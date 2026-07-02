@@ -2,6 +2,13 @@
 description: >-
   OS command injection, blind command injection, time delays, output redirection, OOB detection, and command exfiltration.
 icon: terminal
+tags:
+  - os-command-injection
+  - blind-command-injection
+  - time-delays
+  - output-redirection
+  - oob-detection
+  - and-command-exfiltration
 layout:
   width: default
   title:
@@ -17,17 +24,13 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
 # Command Injection
 
 Command Injection notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
-
-## Keywords
-
-OS command injection, blind command injection, time delays, output redirection, OOB detection, and command exfiltration.
 
 ## Testing Workflow
 

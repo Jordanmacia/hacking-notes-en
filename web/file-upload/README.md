@@ -2,6 +2,12 @@
 description: >-
   File upload bypass, web shell upload, race conditions, validation bypass, and server-side execution.
 icon: file-arrow-up
+tags:
+  - file-upload-bypass
+  - web-shell-upload
+  - race-conditions
+  - validation-bypass
+  - and-server-side-execution
 layout:
   width: default
   title:
@@ -17,17 +23,13 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
 # File Upload
 
 File Upload notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
-
-## Keywords
-
-File upload bypass, web shell upload, race conditions, validation bypass, and server-side execution.
 
 ## Testing Workflow
 

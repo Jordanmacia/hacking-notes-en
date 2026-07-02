@@ -2,6 +2,12 @@
 description: >-
   Business logic flaws, workflow bypass, client-side trust abuse, inconsistent controls, and application logic exploitation.
 icon: lightbulb
+tags:
+  - business-logic-flaws
+  - workflow-bypass
+  - client-side-trust-abuse
+  - inconsistent-controls
+  - and-application-logic-exploitation
 layout:
   width: default
   title:
@@ -17,17 +23,13 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
 # Business Logic
 
 Business Logic notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
-
-## Keywords
-
-Business logic flaws, workflow bypass, client-side trust abuse, inconsistent controls, and application logic exploitation.
 
 ## Testing Workflow
 

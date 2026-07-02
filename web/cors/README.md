@@ -2,6 +2,12 @@
 description: >-
   CORS misconfiguration, origin reflection, null origin trust, insecure protocols, and cross-origin credential theft.
 icon: shuffle
+tags:
+  - cors-misconfiguration
+  - origin-reflection
+  - null-origin-trust
+  - insecure-protocols
+  - and-cross-origin-credential-theft
 layout:
   width: default
   title:
@@ -17,17 +23,13 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
 # CORS
 
 CORS notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
-
-## Keywords
-
-CORS misconfiguration, origin reflection, null origin trust, insecure protocols, and cross-origin credential theft.
 
 ## Testing Workflow
 

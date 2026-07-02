@@ -2,6 +2,12 @@
 description: >-
   Burp Suite workflow, targeted scanning, non-standard data analysis, browser testing, and PortSwigger lab methodology.
 icon: suitcase
+tags:
+  - burp-suite-workflow
+  - targeted-scanning
+  - non-standard-data-analysis
+  - browser-testing
+  - and-portswigger-lab-methodology
 layout:
   width: default
   title:
@@ -17,17 +23,13 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
 # Essential Skills
 
 Essential Skills notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
-
-## Keywords
-
-Burp Suite workflow, targeted scanning, non-standard data analysis, browser testing, and PortSwigger lab methodology.
 
 ## Testing Workflow
 

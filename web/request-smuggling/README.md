@@ -2,6 +2,14 @@
 description: >-
   HTTP request smuggling, CL.TE, TE.CL, HTTP/2 desync, front-end bypass, tunneling, and cache poisoning.
 icon: arrow-right-arrow-left
+tags:
+  - http-request-smuggling
+  - cl-te
+  - te-cl
+  - http-2-desync
+  - front-end-bypass
+  - tunneling
+  - and-cache-poisoning
 layout:
   width: default
   title:
@@ -17,17 +25,13 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
 # HTTP Request Smuggling
 
 HTTP Request Smuggling notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
-
-## Keywords
-
-HTTP request smuggling, CL.TE, TE.CL, HTTP/2 desync, front-end bypass, tunneling, and cache poisoning.
 
 ## Testing Workflow
 

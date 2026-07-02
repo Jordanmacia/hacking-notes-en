@@ -2,6 +2,13 @@
 description: >-
   Broken access control, IDOR, privilege escalation, role manipulation, authorization bypass, and admin panel exposure.
 icon: user-lock
+tags:
+  - broken-access-control
+  - idor
+  - privilege-escalation
+  - role-manipulation
+  - authorization-bypass
+  - and-admin-panel-exposure
 layout:
   width: default
   title:
@@ -17,17 +24,13 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
 # Access Control
 
 Access Control notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
-
-## Keywords
-
-Broken access control, IDOR, privilege escalation, role manipulation, authorization bypass, and admin panel exposure.
 
 ## Testing Workflow
 

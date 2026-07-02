@@ -2,6 +2,15 @@
 description: >-
   Insecure deserialization, serialized object tampering, gadget chains, PHAR, Java, PHP, Ruby, and object injection.
 icon: box-open
+tags:
+  - insecure-deserialization
+  - serialized-object-tampering
+  - gadget-chains
+  - phar
+  - java
+  - php
+  - ruby
+  - and-object-injection
 layout:
   width: default
   title:
@@ -17,17 +26,13 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
 # Deserialization
 
 Deserialization notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
-
-## Keywords
-
-Insecure deserialization, serialized object tampering, gadget chains, PHAR, Java, PHP, Ruby, and object injection.
 
 ## Testing Workflow
 

@@ -4,18 +4,36 @@ description: >-
   Port and service enumeration notes for penetration testing, including FTP,
   SSH, SMB, Kerberos, LDAP, SNMP, WinRM, RDP, databases, C2 panels, and exposed
   management services.
+tags:
+  - port-enumeration
+  - service-enumeration
+  - nmap
+  - ftp-anonymous-login
+  - ssh-authentication
+  - smb-shares
+  - kerberos
+  - ldap
+  - snmp
+  - mssql-xp-cmdshell
+  - nfs-exports
+  - rdp
+  - winrm
+  - vnc
+  - mongodb
+  - elasticsearch
+  - influxdb
+  - consul
+  - c2-exposure
+  - service-exploitation
 layout:
   description:
+    visible: false  tags:
     visible: false
 ---
 
 # Ports and Services
 
 Practical service enumeration and exploitation notes for penetration testing and CTF workflows. Use this section to move from open ports to verified attack paths: anonymous access, weak credentials, exposed files, default configurations, known CVEs, remote command execution, and lateral movement.
-
-## Keywords
-
-Port enumeration, service enumeration, Nmap, FTP anonymous login, SSH authentication, SMB shares, Kerberos, LDAP, SNMP, MSSQL xp_cmdshell, NFS exports, RDP, WinRM, VNC, MongoDB, Elasticsearch, InfluxDB, Consul, C2 exposure, service exploitation.
 
 ## Service Enumeration Workflow
 

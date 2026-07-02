@@ -2,6 +2,24 @@
 description: >-
   Active Directory pentesting methodology for domain enumeration, Kerberos attacks, ACL abuse, credential extraction, token abuse, and lateral movement.
 icon: microsoft
+tags:
+  - active-directory-pentesting
+  - ad-enumeration
+  - kerberos-attacks
+  - as-rep-roasting
+  - kerberoasting
+  - bloodhound
+  - sharphound
+  - acl-abuse
+  - dcsync
+  - password-spraying
+  - credential-dumping
+  - lsass
+  - sam
+  - access-tokens
+  - pass-the-hash
+  - pass-the-ticket
+  - lateral-movement
 layout:
   width: default
   title:
@@ -17,7 +35,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -25,10 +43,6 @@ layout:
 # Active Directory
 
 Practical Active Directory notes for offensive security labs and internal penetration testing: discovery, domain mapping, Kerberos, credentials, ACLs, BloodHound paths, and lateral movement.
-
-## Keywords
-
-Active Directory pentesting, AD enumeration, Kerberos attacks, AS-REP Roasting, Kerberoasting, BloodHound, SharpHound, ACL abuse, DCSync, password spraying, credential dumping, LSASS, SAM, access tokens, Pass-the-Hash, Pass-the-Ticket, lateral movement.
 
 ## Active Directory Workflow
 

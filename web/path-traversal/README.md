@@ -2,6 +2,13 @@
 description: >-
   Path traversal, file read, traversal sequence bypass, URL decoding bypass, null byte tricks, and path validation weaknesses.
 icon: folder-tree
+tags:
+  - path-traversal
+  - file-read
+  - traversal-sequence-bypass
+  - url-decoding-bypass
+  - null-byte-tricks
+  - and-path-validation-weaknesses
 layout:
   width: default
   title:
@@ -17,17 +24,13 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
 # Path Traversal
 
 Path Traversal notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
-
-## Keywords
-
-Path traversal, file read, traversal sequence bypass, URL decoding bypass, null byte tricks, and path validation weaknesses.
 
 ## Testing Workflow
 

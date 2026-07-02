@@ -2,6 +2,13 @@
 description: >-
   Race conditions, single-packet attacks, rate-limit bypass, partial construction races, time-sensitive flaws, and Burp Repeater workflows.
 icon: stopwatch
+tags:
+  - race-conditions
+  - single-packet-attacks
+  - rate-limit-bypass
+  - partial-construction-races
+  - time-sensitive-flaws
+  - and-burp-repeater-workflows
 layout:
   width: default
   title:
@@ -17,17 +24,13 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
 # Race Conditions
 
 Race Conditions notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
-
-## Keywords
-
-Race conditions, single-packet attacks, rate-limit bypass, partial construction races, time-sensitive flaws, and Burp Repeater workflows.
 
 ## Testing Workflow
 

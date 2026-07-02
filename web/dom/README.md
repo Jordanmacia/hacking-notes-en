@@ -2,6 +2,14 @@
 description: >-
   DOM XSS, DOM clobbering, Web Messages, open redirects, cookie manipulation, sinks, and sources.
 icon: code-branch
+tags:
+  - dom-xss
+  - dom-clobbering
+  - web-messages
+  - open-redirects
+  - cookie-manipulation
+  - sinks
+  - and-sources
 layout:
   width: default
   title:
@@ -17,17 +25,13 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
 # DOM Vulnerabilities
 
 DOM Vulnerabilities notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
-
-## Keywords
-
-DOM XSS, DOM clobbering, Web Messages, open redirects, cookie manipulation, sinks, and sources.
 
 ## Testing Workflow
 

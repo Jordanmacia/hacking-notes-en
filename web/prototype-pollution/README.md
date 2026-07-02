@@ -2,6 +2,13 @@
 description: >-
   Prototype pollution, client-side DOM XSS, server-side prototype pollution, filter bypass, privilege escalation, and RCE.
 icon: code-branch
+tags:
+  - prototype-pollution
+  - client-side-dom-xss
+  - server-side-prototype-pollution
+  - filter-bypass
+  - privilege-escalation
+  - and-rce
 layout:
   width: default
   title:
@@ -17,17 +24,13 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
 # Prototype Pollution
 
 Prototype Pollution notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
-
-## Keywords
-
-Prototype pollution, client-side DOM XSS, server-side prototype pollution, filter bypass, privilege escalation, and RCE.
 
 ## Testing Workflow
 

@@ -2,6 +2,14 @@
 description: >-
   Authentication bypass, user enumeration, password reset flaws, 2FA bypass, brute force, session cookies, and account takeover.
 icon: key
+tags:
+  - authentication-bypass
+  - user-enumeration
+  - password-reset-flaws
+  - 2fa-bypass
+  - brute-force
+  - session-cookies
+  - and-account-takeover
 layout:
   width: default
   title:
@@ -17,17 +25,13 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
 # Authentication
 
 Authentication notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
-
-## Keywords
-
-Authentication bypass, user enumeration, password reset flaws, 2FA bypass, brute force, session cookies, and account takeover.
 
 ## Testing Workflow
 

@@ -2,6 +2,12 @@
 description: >-
   Host header attacks, password reset poisoning, routing-based SSRF, cache poisoning, and ambiguous request handling.
 icon: globe
+tags:
+  - host-header-attacks
+  - password-reset-poisoning
+  - routing-based-ssrf
+  - cache-poisoning
+  - and-ambiguous-request-handling
 layout:
   width: default
   title:
@@ -17,17 +23,13 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
 # Host Header Attacks
 
 Host Header Attacks notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
-
-## Keywords
-
-Host header attacks, password reset poisoning, routing-based SSRF, cache poisoning, and ambiguous request handling.
 
 ## Testing Workflow
 

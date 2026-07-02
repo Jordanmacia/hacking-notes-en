@@ -2,6 +2,14 @@
 description: >-
   XML external entity injection, file read, SSRF via XXE, blind XXE, OOB exfiltration, local DTD reuse, and XInclude.
 icon: file-code
+tags:
+  - xml-external-entity-injection
+  - file-read
+  - ssrf-via-xxe
+  - blind-xxe
+  - oob-exfiltration
+  - local-dtd-reuse
+  - and-xinclude
 layout:
   width: default
   title:
@@ -17,17 +25,13 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
 # XXE
 
 XXE notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
-
-## Keywords
-
-XML external entity injection, file read, SSRF via XXE, blind XXE, OOB exfiltration, local DTD reuse, and XInclude.
 
 ## Testing Workflow
 

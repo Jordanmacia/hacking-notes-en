@@ -2,6 +2,14 @@
 description: >-
   JWT authentication bypass, algorithm confusion, weak keys, JWK injection, JKU injection, kid path traversal, and signature validation flaws.
 icon: id-card
+tags:
+  - jwt-authentication-bypass
+  - algorithm-confusion
+  - weak-keys
+  - jwk-injection
+  - jku-injection
+  - kid-path-traversal
+  - and-signature-validation-flaws
 layout:
   width: default
   title:
@@ -17,17 +25,13 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
 # JWT Attacks
 
 JWT Attacks notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
-
-## Keywords
-
-JWT authentication bypass, algorithm confusion, weak keys, JWK injection, JKU injection, kid path traversal, and signature validation flaws.
 
 ## Testing Workflow
 

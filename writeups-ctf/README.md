@@ -2,6 +2,21 @@
 description: >-
   CTF writeups for HackTheBox and VulnHub machines, organized by platform, operating system, difficulty, enumeration path, exploitation technique, and privilege escalation workflow.
 icon: user-secret
+tags:
+  - ctf-writeups
+  - hackthebox-writeups
+  - vulnhub-writeups
+  - linux-machines
+  - windows-machines
+  - enumeration
+  - initial-foothold
+  - privilege-escalation
+  - active-directory
+  - web-exploitation
+  - service-abuse
+  - reverse-shell
+  - root-flag
+  - user-flag
 layout:
   width: default
   title:
@@ -17,7 +32,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -25,10 +40,6 @@ layout:
 # Write-ups (CTF)
 
 CTF machine writeups focused on practical penetration testing workflows: reconnaissance, enumeration, exploitation, privilege escalation, lateral movement, and post-exploitation notes.
-
-## Keywords
-
-CTF writeups, HackTheBox writeups, VulnHub writeups, Linux machines, Windows machines, enumeration, initial foothold, privilege escalation, Active Directory, web exploitation, service abuse, reverse shell, root flag, user flag.
 
 ## Writeup Workflow
 

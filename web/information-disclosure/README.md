@@ -2,6 +2,13 @@
 description: >-
   Information disclosure, verbose errors, debug pages, backup files, exposed source code, and version control leaks.
 icon: eye
+tags:
+  - information-disclosure
+  - verbose-errors
+  - debug-pages
+  - backup-files
+  - exposed-source-code
+  - and-version-control-leaks
 layout:
   width: default
   title:
@@ -17,17 +24,13 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
 # Information Disclosure
 
 Information Disclosure notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
-
-## Keywords
-
-Information disclosure, verbose errors, debug pages, backup files, exposed source code, and version control leaks.
 
 ## Testing Workflow
 

@@ -2,6 +2,12 @@
 description: >-
   Web cache deception, path mapping quirks, cacheable private responses, delimiter abuse, and origin normalization issues.
 icon: shield-halved
+tags:
+  - web-cache-deception
+  - path-mapping-quirks
+  - cacheable-private-responses
+  - delimiter-abuse
+  - and-origin-normalization-issues
 layout:
   width: default
   title:
@@ -17,17 +23,13 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
 # Web Cache Deception
 
 Web Cache Deception notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
-
-## Keywords
-
-Web cache deception, path mapping quirks, cacheable private responses, delimiter abuse, and origin normalization issues.
 
 ## Testing Workflow
 

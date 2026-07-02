@@ -2,6 +2,28 @@
 description: >-
   PortSwigger Web Security Academy notes for Burp Suite labs, web application vulnerabilities, exploitation workflows, payload validation, and BSCP preparation.
 icon: shield
+tags:
+  - portswigger-web-security-academy
+  - burp-suite
+  - bscp
+  - web-application-penetration-testing
+  - sql-injection
+  - xss
+  - csrf
+  - ssrf
+  - xxe
+  - http-request-smuggling
+  - access-control
+  - authentication-bypass
+  - deserialization
+  - web-cache-poisoning
+  - oauth
+  - jwt
+  - graphql
+  - api-testing
+  - race-conditions
+  - file-upload
+  - dom-vulnerabilities
 layout:
   width: default
   title:
@@ -17,7 +39,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -26,10 +48,6 @@ layout:
 {% embed URL="https://portswigger.net/web-security/all-labs" %}
 
 PortSwigger Web Security Academy notes for practical web application security testing, Burp Suite workflows, vulnerability exploitation, payload validation, and BSCP preparation.
-
-## Keywords
-
-PortSwigger Web Security Academy, Burp Suite, BSCP, web application penetration testing, SQL injection, XSS, CSRF, SSRF, XXE, HTTP request smuggling, access control, authentication bypass, deserialization, web cache poisoning, OAuth, JWT, GraphQL, API testing, race conditions, file upload, DOM vulnerabilities.
 
 ## Testing Workflow
 

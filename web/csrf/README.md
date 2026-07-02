@@ -2,6 +2,12 @@
 description: >-
   Cross-site request forgery, SameSite bypass, token validation flaws, Referer validation bypass, and exploit server payloads.
 icon: repeat
+tags:
+  - cross-site-request-forgery
+  - samesite-bypass
+  - token-validation-flaws
+  - referer-validation-bypass
+  - and-exploit-server-payloads
 layout:
   width: default
   title:
@@ -17,17 +23,13 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
 # CSRF
 
 CSRF notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
-
-## Keywords
-
-Cross-site request forgery, SameSite bypass, token validation flaws, Referer validation bypass, and exploit server payloads.
 
 ## Testing Workflow
 

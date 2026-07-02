@@ -2,6 +2,13 @@
 description: >-
   Web cache poisoning, cache key injection, unkeyed headers, unkeyed cookies, parameter cloaking, and cache-based XSS.
 icon: face-woozy
+tags:
+  - web-cache-poisoning
+  - cache-key-injection
+  - unkeyed-headers
+  - unkeyed-cookies
+  - parameter-cloaking
+  - and-cache-based-xss
 layout:
   width: default
   title:
@@ -17,17 +24,13 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
 # Web Cache Poisoning
 
 Web Cache Poisoning notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
-
-## Keywords
-
-Web cache poisoning, cache key injection, unkeyed headers, unkeyed cookies, parameter cloaking, and cache-based XSS.
 
 ## Testing Workflow
 

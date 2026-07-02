@@ -2,6 +2,13 @@
 description: >-
   OAuth misconfiguration, implicit flow bypass, redirect_uri abuse, token theft, account hijacking, and OpenID SSRF.
 icon: key
+tags:
+  - oauth-misconfiguration
+  - implicit-flow-bypass
+  - redirect-uri-abuse
+  - token-theft
+  - account-hijacking
+  - and-openid-ssrf
 layout:
   width: default
   title:
@@ -17,17 +24,13 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
 # OAuth Authentication
 
 OAuth Authentication notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
-
-## Keywords
-
-OAuth misconfiguration, implicit flow bypass, redirect_uri abuse, token theft, account hijacking, and OpenID SSRF.
 
 ## Testing Workflow
 

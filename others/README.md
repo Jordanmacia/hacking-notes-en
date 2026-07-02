@@ -4,6 +4,25 @@ description: >-
   force attacks, shell stabilization, buffer overflow exploitation, credential
   extraction, reporting, and post-exploitation workflows.
 icon: bookmark
+tags:
+  - pentesting-resources
+  - reverse-shell
+  - file-transfer
+  - port-forwarding
+  - pivoting
+  - proxychains
+  - chisel
+  - ligolo-ng
+  - brute-force
+  - hashcat
+  - hydra
+  - shell-stabilization
+  - linux-shell-upgrade
+  - keepass-dump
+  - firefox-credentials
+  - buffer-overflow
+  - reporting
+  - latex-report
 layout:
   width: default
   title:
@@ -19,7 +38,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -27,10 +46,6 @@ layout:
 # Resources
 
 Practical pentesting resources for common field tasks: file transfer, reverse shells, pivoting, brute force attacks, shell upgrades, credential extraction, buffer overflow practice, and reporting.
-
-## Keywords
-
-Pentesting resources, reverse shell, file transfer, port forwarding, pivoting, proxychains, chisel, ligolo-ng, brute force, Hashcat, Hydra, shell stabilization, Linux shell upgrade, KeePass dump, Firefox credentials, buffer overflow, reporting, LaTeX report.
 
 ## Field Workflow
 
