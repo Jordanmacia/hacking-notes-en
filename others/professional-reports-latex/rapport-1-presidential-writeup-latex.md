@@ -1,8 +1,7 @@
 ﻿---
 description: >-
-  Offensive security notes for Report 1 - Presidential LaTeX write-up,
-  with practical commands, exploitation workflow, validation steps, and
-  pentesting context.
+  Presidential VulnHub LaTeX report notes for producing professional penetration testing
+  writeups, structuring findings, and documenting exploitation evidence.
 icon: file-lines
 layout:
   width: default

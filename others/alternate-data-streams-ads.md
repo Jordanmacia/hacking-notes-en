@@ -1,7 +1,7 @@
 ﻿---
 description: >-
-  Offensive security notes for Alternate Data Streams (ADS), with practical
-  commands, exploitation workflow, validation steps, and pentesting context.
+  Windows Alternate Data Streams (ADS) notes for hiding data in NTFS files, discovering
+  streams, extracting content, and validating forensic evidence during pentests.
 icon: folder-tree
 layout:
   width: default

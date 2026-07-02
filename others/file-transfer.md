@@ -1,7 +1,7 @@
 ﻿---
 description: >-
-  Offensive security notes for File Transfer, with practical commands,
-  exploitation workflow, validation steps, and pentesting context.
+  Pentest file transfer cheat sheet for moving payloads and evidence with HTTP, SMB,
+  Netcat, PowerShell, SCP, certutil, wget, and curl.
 icon: folder-tree
 layout:
   width: default

@@ -1,7 +1,7 @@
 ---
 description: >-
-  Offensive security notes for Brute Force - Hashed Password, with practical
-  commands, exploitation workflow, validation steps, and pentesting context.
+  Hashed password cracking notes for identifying hash formats, preparing wordlists and
+  rules, running hashcat or John, and verifying recovered secrets.
 icon: key
 layout:
   width: default

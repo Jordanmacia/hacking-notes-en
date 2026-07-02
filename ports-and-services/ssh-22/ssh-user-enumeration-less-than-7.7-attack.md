@@ -1,6 +1,8 @@
 ---
 icon: terminal
-description: SSH user enumeration checks against OpenSSH versions older than 7.7.
+description: >-
+  SSH user enumeration notes for OpenSSH versions older than 7.7, response-based username
+  discovery, Metasploit checks, and validation steps.
 layout:
   description:
     visible: false

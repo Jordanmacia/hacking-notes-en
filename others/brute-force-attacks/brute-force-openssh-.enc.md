@@ -1,7 +1,7 @@
 ﻿---
 description: >-
-  Offensive security notes for Brute Force - OpenSSH ENC Key, with practical
-  commands, exploitation workflow, validation steps, and pentesting context.
+  OpenSSH encrypted key brute force notes for extracting private key hashes, cracking
+  passphrases, and validating SSH key authentication.
 icon: terminal
 layout:
   width: default

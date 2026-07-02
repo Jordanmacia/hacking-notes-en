@@ -1,8 +1,7 @@
 ---
 description: >-
-  Offensive security notes for Switching from Python to normal Bash - Linux,
-  with practical commands, exploitation workflow, validation steps, and
-  pentesting context.
+  Linux shell upgrade notes for escaping Python-limited shells, spawning interactive Bash,
+  stabilizing TTY sessions, and improving post-exploitation usability.
 icon: python
 layout:
   width: default

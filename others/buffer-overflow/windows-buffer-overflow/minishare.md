@@ -1,7 +1,7 @@
 ﻿---
 description: >-
-  Offensive security notes for MiniShare, with practical commands, exploitation
-  workflow, validation steps, and pentesting context.
+  MiniShare Windows buffer overflow notes for fuzzing, EIP control, bad character
+  analysis, shellcode generation, and exploit development practice.
 icon: folder-tree
 layout:
   width: default

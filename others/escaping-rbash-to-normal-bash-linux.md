@@ -1,8 +1,7 @@
 ---
 description: >-
-  Offensive security notes for Switching from RBash to normal Bash - Linux, with
-  practical commands, exploitation workflow, validation steps, and pentesting
-  context.
+  Restricted Bash escape notes for bypassing rbash limits, recovering command execution,
+  fixing PATH issues, and upgrading to a normal Linux shell.
 icon: terminal
 layout:
   width: default

@@ -1,6 +1,8 @@
 ---
 icon: network-wired
-description: SMB share enumeration and null-session access with smbclient.
+description: >-
+  smbclient enumeration notes for listing SMB shares, testing null sessions, downloading
+  files, and validating Windows or Samba access during pentests.
 layout:
   description:
     visible: false

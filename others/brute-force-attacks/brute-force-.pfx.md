@@ -1,7 +1,7 @@
 ---
 description: >-
-  Offensive security notes for Brute Force - PFX Certificate, with practical
-  commands, exploitation workflow, validation steps, and pentesting context.
+  PFX certificate brute force notes for extracting hashes, cracking protected certificate
+  bundles, and using recovered keys for authenticated access.
 icon: folder-tree
 layout:
   width: default

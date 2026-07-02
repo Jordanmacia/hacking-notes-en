@@ -1,7 +1,7 @@
 ---
 description: >-
-  Offensive security notes for Manual Network Scanning, with practical commands,
-  exploitation workflow, validation steps, and pentesting context.
+  Manual network scanning notes for host discovery, port checks, banner grabbing, service
+  validation, and quick enumeration without heavy scanners.
 icon: magnifying-glass
 layout:
   width: default

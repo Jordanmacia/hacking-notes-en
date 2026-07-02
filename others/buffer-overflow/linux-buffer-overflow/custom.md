@@ -1,7 +1,7 @@
 ﻿---
 description: >-
-  Offensive security notes for Custom, with practical commands, exploitation
-  workflow, validation steps, and pentesting context.
+  Custom Linux buffer overflow notes for building exploits, controlling execution flow,
+  crafting payloads, and documenting memory corruption methodology.
 icon: folder-tree
 layout:
   width: default

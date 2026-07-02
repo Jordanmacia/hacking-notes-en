@@ -1,6 +1,8 @@
 ---
 icon: folder-open
-description: FTP brute force testing with Hydra and Nmap version enumeration.
+description: >-
+  FTP brute force testing notes for Hydra, Nmap service enumeration, credential
+  validation, anonymous access checks, and authorized password auditing.
 layout:
   description:
     visible: false

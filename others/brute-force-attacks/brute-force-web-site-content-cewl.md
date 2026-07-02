@@ -1,8 +1,7 @@
 ---
 description: >-
-  Offensive security notes for Brute Force - Website Wordlist with CeWL, with
-  practical commands, exploitation workflow, validation steps, and pentesting
-  context.
+  CeWL website wordlist notes for crawling target content, generating custom password
+  candidates, and improving brute force attacks in pentests.
 icon: key
 layout:
   width: default

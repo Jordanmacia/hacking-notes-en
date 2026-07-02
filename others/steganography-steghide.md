@@ -1,7 +1,7 @@
 ---
 description: >-
-  Offensive security notes for Steganography - Steghide, with practical
-  commands, exploitation workflow, validation steps, and pentesting context.
+  Steghide steganography notes for extracting hidden files from images or audio, testing
+  passphrases, and validating embedded data during CTFs.
 icon: image
 layout:
   width: default

@@ -1,7 +1,7 @@
 ---
 description: >-
-  Offensive security notes for Brute Force - SSH Key, with practical commands,
-  exploitation workflow, validation steps, and pentesting context.
+  SSH private key cracking notes for converting keys to hash formats, recovering
+  passphrases with John, and validating access with recovered keys.
 icon: terminal
 layout:
   width: default

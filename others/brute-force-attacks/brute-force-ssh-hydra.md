@@ -1,7 +1,7 @@
 ---
 description: >-
-  Offensive security notes for Brute Force - SSH with Hydra, with practical
-  commands, exploitation workflow, validation steps, and pentesting context.
+  SSH brute force notes with Hydra for username and password testing, rate-control
+  considerations, service validation, and credential verification.
 icon: terminal
 layout:
   width: default

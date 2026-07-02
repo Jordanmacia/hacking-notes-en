@@ -1,7 +1,7 @@
 ---
 description: >-
-  Offensive security notes for Brute Force - FTP with Hydra, with practical
-  commands, exploitation workflow, validation steps, and pentesting context.
+  FTP brute force notes with Hydra for testing credentials, tuning wordlists, handling
+  service responses, and validating authenticated FTP access.
 icon: folder-open
 layout:
   width: default

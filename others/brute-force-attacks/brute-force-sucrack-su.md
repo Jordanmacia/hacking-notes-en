@@ -1,7 +1,7 @@
 ---
 description: >-
-  Offensive security notes for Brute Force - sucrack, with practical commands,
-  exploitation workflow, validation steps, and pentesting context.
+  sucrack brute force notes for testing Linux su passwords locally, preparing user and
+  wordlist inputs, and validating privilege escalation paths.
 icon: folder-tree
 layout:
   width: default

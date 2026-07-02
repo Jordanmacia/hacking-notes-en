@@ -1,7 +1,7 @@
 ﻿---
 description: >-
-  Offensive security notes for View history in PowerShell, with practical
-  commands, exploitation workflow, validation steps, and pentesting context.
+  PowerShell history review notes for finding PSReadLine command history, auditing
+  executed commands, and extracting useful Windows post-exploitation clues.
 icon: server
 layout:
   width: default

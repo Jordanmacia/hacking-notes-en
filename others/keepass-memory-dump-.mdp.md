@@ -1,7 +1,7 @@
 ---
 description: >-
-  Offensive security notes for KeePass memory dump (.mdp), with practical
-  commands, exploitation workflow, validation steps, and pentesting context.
+  KeePass memory dump notes for extracting password candidates from process memory,
+  handling .mdp artifacts, and validating recovered credentials safely.
 icon: key
 layout:
   width: default

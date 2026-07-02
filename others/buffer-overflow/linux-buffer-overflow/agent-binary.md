@@ -1,7 +1,7 @@
 ﻿---
 description: >-
-  Offensive security notes for Agent Binary, with practical commands,
-  exploitation workflow, validation steps, and pentesting context.
+  Linux Agent binary buffer overflow notes for crash analysis, offset discovery, payload
+  building, and exploit validation in CTF-style labs.
 icon: file-code
 layout:
   width: default

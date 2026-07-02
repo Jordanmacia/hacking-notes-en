@@ -1,7 +1,7 @@
 ---
 description: >-
-  Offensive security notes for Convert a PuTTY key to OpenSSH, with practical
-  commands, exploitation workflow, validation steps, and pentesting context.
+  PuTTY to OpenSSH key conversion guide covering PPK export, private key format changes,
+  SSH authentication, and troubleshooting key-based access.
 icon: terminal
 layout:
   width: default

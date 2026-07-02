@@ -1,7 +1,7 @@
 ---
 description: >-
-  Offensive security notes for Brute Force - GPG Message, with practical
-  commands, exploitation workflow, validation steps, and pentesting context.
+  GPG message brute force notes for handling encrypted files, testing passphrases,
+  recovering plaintext, and documenting cryptographic attack steps.
 icon: folder-tree
 layout:
   width: default

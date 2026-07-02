@@ -1,7 +1,7 @@
 ---
 description: >-
-  Offensive security notes for Boot Linux Without a Password, with practical
-  commands, exploitation workflow, validation steps, and pentesting context.
+  Linux boot password reset notes for editing GRUB entries, dropping into root shells,
+  remounting filesystems, and recovering access during authorized labs.
 icon: key
 layout:
   width: default

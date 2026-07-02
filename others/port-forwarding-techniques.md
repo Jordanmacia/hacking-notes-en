@@ -1,8 +1,7 @@
 ﻿---
 description: >-
-  Offensive security notes for Port Forwarding Techniques, with
-  practical commands, exploitation workflow, validation steps, and pentesting
-  context.
+  Port forwarding techniques for pivoting through compromised hosts using SSH, chisel,
+  socat, ligolo-ng, Meterpreter, and Windows tooling.
 icon: folder-tree
 layout:
   width: default

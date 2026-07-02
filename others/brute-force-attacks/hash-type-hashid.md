@@ -1,8 +1,7 @@
 ---
 description: >-
-  Offensive security notes for Hash Type Identification with hashid, with
-  practical commands, exploitation workflow, validation steps, and pentesting
-  context.
+  hashid notes for identifying password hash types, comparing likely algorithms, and
+  selecting the right cracking mode for John or hashcat.
 icon: key
 layout:
   width: default

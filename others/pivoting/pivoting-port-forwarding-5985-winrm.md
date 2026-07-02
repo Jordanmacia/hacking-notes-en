@@ -1,8 +1,7 @@
 ﻿---
 description: >-
-  Offensive security notes for Port Forwarding Pivot (5985 WinRM), with
-  practical commands, exploitation workflow, validation steps, and pentesting
-  context.
+  WinRM 5985 pivoting notes for forwarding remote management traffic, reaching internal
+  Windows services, and validating lateral movement paths.
 icon: check-to-slot
 layout:
   width: default

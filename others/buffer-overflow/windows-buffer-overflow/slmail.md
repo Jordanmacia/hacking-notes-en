@@ -1,7 +1,7 @@
 ﻿---
 description: >-
-  Offensive security notes for SLMail, with practical commands, exploitation
-  workflow, validation steps, and pentesting context.
+  SLMail Windows buffer overflow notes for POP3 fuzzing, offset discovery, JMP ESP
+  selection, shellcode delivery, and exploit validation.
 icon: envelope
 layout:
   width: default

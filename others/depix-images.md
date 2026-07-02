@@ -1,7 +1,7 @@
 ﻿---
 description: >-
-  Offensive security notes for Depix Images, with practical commands,
-  exploitation workflow, validation steps, and pentesting context.
+  Depix image recovery notes for reversing pixelated text, preparing source images,
+  running Depix, and validating recovered secrets during OSINT work.
 icon: image
 layout:
   width: default

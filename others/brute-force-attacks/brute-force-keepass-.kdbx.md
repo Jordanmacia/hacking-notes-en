@@ -1,7 +1,7 @@
 ---
 description: >-
-  Offensive security notes for Brute Force - KeePass KDBX, with practical
-  commands, exploitation workflow, validation steps, and pentesting context.
+  KeePass KDBX brute force notes for extracting database hashes, cracking master
+  passwords, and reviewing recovered vault entries during audits.
 icon: key
 layout:
   width: default

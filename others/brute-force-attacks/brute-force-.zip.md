@@ -1,7 +1,7 @@
 ﻿---
 description: >-
-  Offensive security notes for Brute Force - ZIP Archive, with practical
-  commands, exploitation workflow, validation steps, and pentesting context.
+  ZIP archive brute force notes for identifying encrypted files, extracting crackable
+  hashes, running John or hashcat, and validating recovered passwords.
 icon: folder-tree
 layout:
   width: default

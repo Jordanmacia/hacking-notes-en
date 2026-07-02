@@ -1,7 +1,7 @@
 ﻿---
 description: >-
-  Offensive security notes for Brute Force - Salted Hashes, with practical
-  commands, exploitation workflow, validation steps, and pentesting context.
+  Salted hash cracking notes for identifying salt formats, preparing hashcat or John
+  inputs, choosing modes, and validating recovered passwords.
 icon: key
 layout:
   width: default

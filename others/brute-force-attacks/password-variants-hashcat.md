@@ -1,7 +1,7 @@
 ---
 description: >-
-  Offensive security notes for Password Variants with Hashcat, with practical
-  commands, exploitation workflow, validation steps, and pentesting context.
+  Hashcat password variant notes for masks, rules, mutations, and candidate generation to
+  improve cracking coverage in authorized audits.
 icon: key
 layout:
   width: default

@@ -1,8 +1,7 @@
 ﻿---
 description: >-
-  Offensive security notes for Extracting Firefox profile credentials, with
-  practical commands, exploitation workflow, validation steps, and pentesting
-  context.
+  Firefox credential extraction notes for locating browser profiles, recovering saved
+  logins, handling key databases, and auditing exposed user secrets.
 icon: key
 layout:
   width: default

@@ -1,0 +1,37 @@
+name: Update GitBook visits
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/gitbook-visits.yml'
+      - '.github/scripts/update-gitbook-visits.mjs'
+  schedule:
+    - cron: '0 */3 * * *'
+
+permissions:
+  contents: write
+
+jobs:
+  update-home-stats:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Update home analytics block
+        env:
+          GITBOOK_TOKEN: ${{ secrets.GITBOOK_TOKEN }}
+          GITBOOK_ORG_ID: Lg1G4cDxiXSno2qwVbCx
+          GITBOOK_SITE_ID: site_CaVzD
+          GITBOOK_HOME_PATH: README.md
+        run: node .github/scripts/update-gitbook-visits.mjs
+
+      - name: Commit changes
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: Update GitBook visit stats
+          file_pattern: README.md

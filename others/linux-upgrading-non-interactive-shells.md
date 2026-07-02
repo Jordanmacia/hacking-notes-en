@@ -1,8 +1,7 @@
 ---
 description: >-
-  Offensive security notes for Elevating Linux Non-Interactive Shells, with
-  practical commands, exploitation workflow, validation steps, and pentesting
-  context.
+  Linux TTY stabilization guide for upgrading non-interactive shells with Python, script,
+  stty, rlwrap, socat, and terminal environment fixes.
 icon: folder-tree
 layout:
   width: default

@@ -1,7 +1,7 @@
 ﻿---
 description: >-
-  Offensive security notes for Windows Pivoting (PowerShell), with practical
-  commands, exploitation workflow, validation steps, and pentesting context.
+  Windows PowerShell pivoting notes for port forwarding, proxying traffic, tunneling
+  through compromised hosts, and testing internal network reachability.
 icon: check-to-slot
 layout:
   width: default
