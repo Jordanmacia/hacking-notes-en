@@ -27,7 +27,8 @@ tags:
   - service-exploitation
 layout:
   description:
-    visible: false  tags:
+    visible: false
+  tags:
     visible: false
 ---
 
