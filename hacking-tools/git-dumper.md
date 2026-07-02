@@ -1,22 +1,46 @@
 ---
+description: >-
+  Git-Dumper notes for recovering exposed .git directories and reviewing leaked repository history during web assessments.
 icon: code-branch
+tags:
+  - git-dumper
+  - exposed-git
+  - information-disclosure
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: false
+  actions:
+    visible: true
 ---
 
 # Git-Dumper
 
 {% hint style="info" %}
-GitDumper est un outil utilisé pour extraire des informations sensibles à partir de dépôts Git publics. Il permet de récupérer des fichiers historiques (comme des mots de passe, des clés API ou d'autres données confidentielles) qui ont été accidentellement poussés sur un dépôt Git, même après avoir été supprimés.
+GitDumper is a tool used to extract sensitive information from public Git repositories. It allows you to recover historical files (like passwords, API keys, or other confidential data) that were accidentally pushed to a Git repository, even after being deleted.
 {% endhint %}
 
-Nous découvrons le répertoire `.git`, ce qui pourrait indiquer un dépôt Git exposé.
+We discover the `.git` directory, which could indicate an exposed Git repository.
 
 <figure><img src="../.gitbook/assets/image (2602).png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/image (2603).png" alt=""><figcaption></figcaption></figure>
 
-### **Extraction de Fichiers avec Git-Dumper**
+### **File Extraction with Git-Dumper**
 
-Nous utilisons l'outil `git-dumper` pour extraire les fichiers du répertoire `.git` et les analyser :
+We use the `git-dumper` tool to extract files from the `.git` directory and analyze them:
 
 ```git
 git-dumper http://dev.linkvortex.htb/.git .git

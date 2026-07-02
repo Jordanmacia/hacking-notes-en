@@ -1,18 +1,42 @@
 ---
+description: >-
+  Searchsploit usage notes for querying Exploit-DB locally, finding public exploits, and reviewing proof-of-concept code.
 icon: magnifying-glass
+tags:
+  - searchsploit
+  - exploit-db
+  - public-exploits
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: false
+  actions:
+    visible: true
 ---
 
 # Searchsploit
 
 {% hint style="info" %}
-**Searchsploit** est un outil qui permet de rechercher rapidement des exploits connus et des fichiers liés à des vulnérabilités à partir de la base de données **Exploit-DB**. Il est utilisé en ligne de commande et fonctionne hors ligne, ce qui en fait un outil pratique pour les pentesters souhaitant identifier des exploits exploitables sur des systèmes vulnérables.
+**Searchsploit** is a tool to quickly search for known exploits and vulnerability-related files from the **Exploit-DB** database. It is used on the command line and works offline, making it a handy tool for pentesters wanting to identify exploits on vulnerable systems.
 {% endhint %}
 
 {% embed url="https://www.exploit-db.com/searchsploit" %}
 
 #### **Basic Search**
 
-Vous pouvez ajouter autant de termes de recherche que vous souhaitez. Dans l'image ci-dessous, nous recherchons des exploits contenant les termes « oracle » et « windows ».
+You can add as many search terms as you want. In the image below, we're looking for exploits containing the terms "oracle" and "windows".
 
 ```bash
 searchsploit windows oracle 
@@ -22,7 +46,7 @@ searchsploit windows oracle
 
 #### **Copying Exploit to Clipboard and Directory:**
 
-Si vous souhaitez copier l'exploit dans le presse-papiers, utilisez « -p ». Par exemple : « searchsploit -p XYZ », où XYZ est l'ID de l'exploit. Si vous souhaitez copier l'exploit dans votre répertoire de travail actuel, utilisez « -m ». Par exemple : « searchsploit -m XYZ », où XYZ est l'ID de l'exploit
+If you want to copy the exploit to the clipboard, use "-p". For example: "searchsploit -p XYZ", where XYZ is the exploit ID. If you want to copy the exploit to your current working directory, use "-m". For example: "searchsploit -m XYZ", where XYZ is the exploit ID
 
 ```
 searchsploit -m 44553
@@ -32,7 +56,7 @@ searchsploit -m 44553
 
 #### **Examine an Exploit**
 
-Si vous souhaitez examiner ou étudier un exploit, utilisez « --examine ». Par exemple : « searchsploit XYZ --examine », où XYZ est l'ID de l'exploit.
+If you want to examine or study an exploit, use "--examine". For example: "searchsploit XYZ --examine", where XYZ is the exploit ID.
 
 ```bash
 searchsploit 44553 -examine

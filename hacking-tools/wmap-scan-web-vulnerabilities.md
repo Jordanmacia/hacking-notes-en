@@ -1,42 +1,66 @@
 ---
+description: >-
+  WMAP notes for running web vulnerability scans through Metasploit and reviewing discovered application issues.
 icon: globe
+tags:
+  - wmap
+  - metasploit
+  - web-vulnerability-scanning
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: false
+  actions:
+    visible: true
 ---
 
-# Scan WMAP (vulnérabilités web)
+# WMAP Web Vulnerability Scanning
 
 {% hint style="info" %}
-WMAP est un plugin de Metasploit conçu pour effectuer des tests de pénétration sur des applications web, en particulier pour découvrir des vulnérabilités spécifiques aux sites web. Il permet de réaliser des scans de sécurité automatisés sur des cibles web.
+WMAP is a Metasploit plugin designed to perform penetration testing on web applications, particularly to uncover website-specific vulnerabilities. It allows you to perform automated security scans on web targets.
 {% endhint %}
 
-**Connexion à Metasploit :** Contrairement à d'autres outils, WMAP ne nécessite pas une connexion spécifique à Metasploit, il s'intègre directement dans le framework Metasploit pour fonctionner.
+**Connection to Metasploit:** Unlike other tools, WMAP does not require a specific connection to Metasploit, it integrates directly into the Metasploit framework to work.
 
 #### Lancer un scan WMAP
 
-1. **Charger le module WMAP :** Pour commencer, il est nécessaire de charger le module WMAP dans Metasploit avec la commande suivante :
+1. **Load the WMAP module:** To begin, it is necessary to load the WMAP module in Metasploit with the following command:
 
 ```
 load wmap
 ```
 
-2. **Créer un site cible :** Vous devez spécifier l'adresse IP ou le domaine du site à tester en utilisant la commande suivante :
+2. **Create a target site:** You must specify the IP address or domain of the site to test using the following command:
 
 ```
 wmap_sites -a 10.10.10.10 
 ```
 
-3. **Pointer vers la cible :** Pour définir l'URL du site cible, utilisez la commande suivante, qui configure l'URL pour le scan :
+3. **Point to target:** To set the target site URL, use the following command, which configures the URL for scanning:
 
 ```bash
 wmap_target -t http://10.10.10.10/
 ```
 
-4. **Lancer le scan de tous les modules :** Pour exécuter un scan complet avec tous les modules de WMAP activés, utilisez la commande :
+4. **Start scanning all modules:** To run a full scan with all WMAP modules enabled, use the command:
 
 ```bash
 wmap_run -t
 ```
 
-* Cette commande démarre le scan en utilisant tous les modules disponibles pour analyser les vulnérabilités de l'application web cible.
+* This command starts the scan using all available modules to scan the target web application for vulnerabilities.
 
 ```bash
 wmap_run -e

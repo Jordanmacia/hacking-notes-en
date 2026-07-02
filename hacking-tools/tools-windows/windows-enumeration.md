@@ -1,12 +1,36 @@
-﻿---
+---
+description: >-
+  Windows local enumeration commands for users, privileges, groups, services, processes, network state, and system context.
 icon: windows
+tags:
+  - windows-enumeration
+  - whoami
+  - privilege-checks
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: false
+  actions:
+    visible: true
 ---
 
-# Énumération Windows
+# Windows Enumeration
 
 ### Metasploit Windows Enumeration
 
-Pour trouver des exploits d'escalade de privilèges basés sur des vulnérabilités du noyau, nous pouvons utiliser **multi/recon/local/_exploit/_suggester** dans Metasploit, un module qui analyse la version du noyau pour identifier des exploits potentiels.
+To find privilege escalation exploits based on kernel vulnerabilities, we can use **multi/recon/local/_exploit/_suggester** in Metasploit, a module that analyzes kernel version to identify potential exploits.
 
 ```bash
 use multi/recon/local_exploit_suggester 
@@ -18,17 +42,17 @@ use multi/recon/local_exploit_suggester
 
 {% embed url="https://github.com/gr33nm0nk2802/Windows-Exploit-Suggester" %}
 
-Commencer par lister les informations système avec la commande `systeminfo` :
+Start by listing the system information with the `systeminfo` command:
 
 ```bash
 systeminfo
 ```
 
-* Copier tout le résultat dans un fichier appelé **win.txt**.
+* Copy all the results to a file called **win.txt**.
 
 <figure><img src="../../.gitbook/assets/image (606).png" alt=""><figcaption></figcaption></figure>
 
-Utiliser le script **windows-exploit-suggester** pour trouver des exploits correspondant à la version du système :
+Use the **windows-exploit-suggester** script to find exploits matching the system version:
 
 ```bash
 ./windows-exploit-suggester.py --update 
@@ -40,15 +64,15 @@ Utiliser le script **windows-exploit-suggester** pour trouver des exploits corre
 
 <figure><img src="../../.gitbook/assets/image (607).png" alt=""><figcaption></figcaption></figure>
 
-* Cela générera une liste d'exploits potentiels pour la machine cible.
+* This will generate a list of potential exploits for the target machine.
 
 ### PowerShell Script Enumeration
 
-> JAWS est un script PowerShell conçu pour aider les testeurs d'intrusion (et les participants aux CTF) à identifier rapidement les vecteurs d'escalade de privilèges potentiels sur les systèmes Windows. Il est écrit en PowerShell 2.0 et devrait donc fonctionner sur toutes les versions de Windows depuis Windows 7.
+> JAWS is a PowerShell script designed to help penetration testers (and CTF participants) quickly identify potential privilege escalation vectors on Windows systems. It is written in PowerShell 2.0 and should therefore work on all versions of Windows since Windows 7.
 
 {% embed url="https://github.com/411Hall/JAWS" %}
 
-Commande :
+Order:
 
 {% code overflow="wrap" %}
 ```

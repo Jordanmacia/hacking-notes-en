@@ -1,60 +1,84 @@
-﻿---
+---
+description: >-
+  Metasploit auxiliary module workflow for enumerating FTP, SMB, HTTP, MySQL, SSH, SMTP, and other exposed services.
 icon: rocket
+tags:
+  - metasploit
+  - service-enumeration
+  - auxiliary-modules
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: false
+  actions:
+    visible: true
 ---
 
-# Énumération des services avec Metasploit
+# Service Enumeration with Metasploit
 
-#### Méthodologies d'évaluation : Énumération
+#### Assessment Methodology: Enumeration
 
-1. **Scan de version FTP**
-   * Recherche : `search type:auxiliary name:ftp`
-   * Utiliser : `auxiliary/scanner/ftp/ftp_version`
-2. **Brute force des credentials FTP**
-   * Utiliser : `auxiliary/scanner/ftp/ftp_login`
-3. **Vérification de l'existence de l'utilisateur "anonymous"**
-   * Utiliser : `auxiliary/scanner/ftp/anonymous`
-4. **Énumération SMB**
-   * Recherche : `search type:auxiliary name:smb`
+1. **FTP Version Scan**
+   * Search: `search type:auxiliary name:FTP`
+   * Use: `auxiliary/scanner/ftp/ftp_version`
+2. **FTP Credential Brute Force**
+   * Use: `auxiliary/scanner/ftp/ftp_login`
+3. **Checking the existence of the user "anonymous"**
+   * Use: `auxiliary/scanner/ftp/anonymous`
+4. **SMB Enumeration**
+   * Search: `search type:auxiliary name:SMB`
    * **Version SMB**
-     * Utiliser : `auxiliary/scanner/smb/smb_version`
-   * **Énumération des utilisateurs SMB**
-     * Utiliser : `auxiliary/scanner/smb/smb_enumusers`
-   * **Énumération des partages SMB**
-     * Utiliser : `auxiliary/scanner/smb/smb_enumshares`
-   * **Brute force des credentials SMB**
-     * Utiliser : `auxiliary/scanner/smb/smb_login`
-5. **Énumération HTTP**
-   * Recherche : `search type:auxiliary name:http`
+     * Use: `auxiliary/scanner/smb/smb_version`
+   * **SMB User Enumeration**
+     * Use: `auxiliary/scanner/smb/smb_enumusers`
+   * **SMB Share Enumeration**
+     * Use: `auxiliary/scanner/smb/smb_enumshares`
+   * **SMB Credential Brute Force**
+     * Use: `auxiliary/scanner/smb/smb_login`
+5. **HTTP Enumeration**
+   * Search: `search type:auxiliary name:HTTP`
    * **Version HTTP**
-     * Utiliser : `auxiliary/scanner/http/http_version`
-   * **Analyse des en-têtes HTTP**
-     * Utiliser : `auxiliary/scanner/http/http_header`
-   * **Brute force des répertoires HTTP**
-     * Utiliser : `auxiliary/scanner/http/dir_scanner`
-   * **Brute force des fichiers HTTP**
-     * Utiliser : `auxiliary/scanner/http/files_dir`
-   * **Brute force des credentials HTTP**
-     * Utiliser : `auxiliary/scanner/http/http_login`
+     * Use: `auxiliary/scanner/http/http_version`
+   * **Analysis of HTTP headers**
+     * Use: `auxiliary/scanner/http/http_header`
+   * **Brute force of HTTP directories**
+     * Use: `auxiliary/scanner/http/dir_scanner`
+   * **HTTP File Brute Force**
+     * Use: `auxiliary/scanner/http/files_dir`
+   * **HTTP Credential Brute Force**
+     * Use: `auxiliary/scanner/http/http_login`
 6. **MySQL**
-   * **Scan de version MySQL**
-     * Utiliser : `auxiliary/scanner/mysql/mysql_version`
-   * **Brute force des credentials MySQL**
-     * Utiliser : `auxiliary/scanner/mysql/mysql_login`
-   * **Énumération MySQL**
-     * Utiliser : `auxiliary/scanner/mysql/mysql_enum`
-   * **Requêtes SQL sur les tables MySQL**
-     * Utiliser : `auxiliary/scanner/mysql/mysql_sql`
-   * **Dump du schéma MySQL**
-     * Utiliser : `auxiliary/scanner/mysql/mysql_schemadump`
+   * **MySQL Version Scan**
+     * Use: `auxiliary/scanner/mysql/mysql_version`
+   * **MySQL Credential Brute Force**
+     * Use: `auxiliary/scanner/mysql/mysql_login`
+   * **MySQL Enumeration**
+     * Use: `auxiliary/scanner/mysql/mysql_enum`
+   * **SQL queries on MySQL tables**
+     * Use: `auxiliary/scanner/mysql/mysql_sql`
+   * **Dump the MySQL schema**
+     * Use: `auxiliary/scanner/mysql/mysql_schemadump`
 7. **SSH**
-   * **Scan de version SSH**
-     * Utiliser : `auxiliary/scanner/ssh/ssh_version`
-   * **Brute force des credentials SSH**
-     * Utiliser : `auxiliary/scanner/ssh/ssh_login`
-   * **Énumération des utilisateurs SSH**
-     * Utiliser : `auxiliary/scanner/ssh/ssh_enumusers`
+   * **SSH Version Scan**
+     * Use: `auxiliary/scanner/ssh/ssh_version`
+   * **SSH Credential Brute Force**
+     * Use: `auxiliary/scanner/ssh/ssh_login`
+   * **SSH User Enumeration**
+     * Use: `auxiliary/scanner/ssh/ssh_enumusers`
 8. **SMTP**
-   * **Scan de version SMTP**
-     * Utiliser : `auxiliary/scanner/smtp/smtp_version`
-   * **Énumération des utilisateurs SMTP**
-     * Utiliser : `auxiliary/scanner/smtp/smtp_enum`
+   * **SMTP Version Scan**
+     * Use: `auxiliary/scanner/smtp/smtp_version`
+   * **SMTP User Enumeration**
+     * Use: `auxiliary/scanner/smtp/smtp_enum`

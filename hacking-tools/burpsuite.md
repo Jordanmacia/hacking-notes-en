@@ -1,11 +1,18 @@
 ---
+description: >-
+  Burp Suite workflow notes for Repeater, Intruder, Proxy, and Comparer during web application security testing.
 icon: bug
+tags:
+  - burp-suite
+  - web-pentesting
+  - proxy
+  - intruder
 layout:
   width: default
   title:
     visible: true
   description:
-    visible: true
+    visible: false
   tableOfContents:
     visible: true
   outline:
@@ -15,38 +22,38 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
 
-# Burpsuite
+# Burp Suite
 
 {% hint style="info" %}
-**Burpsuite** est un outil largement utilisé en cybersécurité pour l'évaluation des vulnérabilités dans les applications web. Il propose un ensemble de fonctionnalités permettant aux professionnels de la sécurité d'identifier, d'exploiter et de mitiguer les éventuelles faiblesses des sites web et des applications grâce à des tests de pénétration et à des analyses de sécurité.
+**Burp Suite** is a widely used cybersecurity tool for assessing vulnerabilities in web applications. It offers a set of features that enable security professionals to identify, exploit and mitigate potential weaknesses in websites and applications through penetration testing and security analysis.
 {% endhint %}
 
 ## Repeater:
 
-> Le Répétiteur est un outil qui permet aux utilisateurs de renvoyer et de répéter des requêtes HTTP et HTTPS. Cela est utile pour tester différentes entrées et vérifier la réponse du serveur. Il est également utile pour l'identification des vulnérabilités, car il permet aux utilisateurs de tester différentes valeurs et de détecter des réponses inattendues.
+> Repeater is a tool that allows users to resend and repeat HTTP and HTTPS requests. This is useful for testing different inputs and checking the server response. It is also useful for identifying vulnerabilities, as it allows users to test different values ​​and detect unexpected responses.
 
 <figure><img src="../.gitbook/assets/Pasted image 20230822111026.png" alt=""><figcaption></figcaption></figure>
 
 ## Intruder :
 
-> Intrus : C'est un outil utilisé pour automatiser les attaques par force brute. Les utilisateurs peuvent définir différents payloads pour différentes parties de la requête, telles que l'URL, le corps de la requête et les en-têtes. Ensuite, Intruder automatise l'exécution des requêtes en utilisant différents payloads et les utilisateurs peuvent examiner les réponses pour identifier les vulnérabilités.
+> Intruder: It is a tool used to automate brute force attacks. Users can set different payloads for different parts of the request, such as the URL, request body, and headers. Then, Intruder automates the execution of requests using different payloads and users can examine the responses to identify vulnerabilities.
 
 <div data-full-width="true"><figure><img src="../.gitbook/assets/Pasted image 20230822114046.png" alt=""><figcaption></figcaption></figure></div>
 
 ## Proxy :
 
-> Proxy : C'est l'outil principal de Burpsuite et agit comme un intermédiaire entre le navigateur web et le serveur web. Cela permet aux utilisateurs d'intercepter et de modifier les requêtes et réponses HTTP et HTTPS envoyées entre le navigateur et le serveur. Le Proxy est également utile pour l'identification des vulnérabilités, car il permet aux utilisateurs d'examiner le trafic et d'analyser les requêtes et réponses.
+> Proxy: This is the main tool of Burp Suite and acts as an intermediary between the web browser and the web server. This allows users to intercept and modify HTTP and HTTPS requests and responses sent between the browser and the server. The Proxy is also useful for identifying vulnerabilities because it allows users to examine traffic and analyze requests and responses.
 
 <figure><img src="../.gitbook/assets/Pasted image 20230822112847.png" alt=""><figcaption></figcaption></figure>
 
 ## Comparer :
 
-> Comparer : C'est un outil utilisé pour comparer deux requêtes HTTP ou HTTPS. Cela est utile pour détecter les différences entre les requêtes et réponses et analyser la sécurité de l'application.
+> Compare: It is a tool used to compare two HTTP or HTTPS requests. This is useful for detecting differences between requests and responses and analyzing application security.
 
 <div data-full-width="true"><figure><img src="../.gitbook/assets/Pasted image 20230822121312.png" alt=""><figcaption></figcaption></figure></div>
 
