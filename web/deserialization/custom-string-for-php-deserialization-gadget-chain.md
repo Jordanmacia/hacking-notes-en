@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Custom String for Php Deserialization Gadget Chain notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: box-open
@@ -47,7 +47,7 @@ The following comment is provided:
 
 <figure><img src="../../.gitbook/assets/{CD49F9AE-153B-46E9-B9E6-0746158B077A}.png" alt=""><figcaption></figcaption></figure>
 
-File readable with \~
+File readable with /~
 
 ```
 /cgi-bin/libs/CustomTemplate.php~
@@ -154,7 +154,7 @@ Run:
 
 On fabrique un objet :
 
-* `CustomTemplate->default_desc_type` = **"rm /home/carlos/morale.txt"**\
+* `CustomTemplate->default_desc_type` = **"rm /home/carlos/morale.txt"**/
 (this will be the property name of `DefaultMap`, so the argument passed to `system`)
 * `CustomTemplate->desc` = **DefaultMap object**
 * `DefaultMap->callback` = **"system"**

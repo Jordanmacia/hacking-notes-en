@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Offensive security notes for Custom, with practical commands, exploitation
   workflow, validation steps, and pentesting context.
@@ -140,7 +140,7 @@ r $(python3 -c 'print("A"*112 + "B"*4)')
 
 2. Once we know the maximum number of strings, we **check the ASLR** which will determine if there is **randomness in the memory addresses** or not:
 
-\- With the following command we filter the strings we are interested in specifically to run the binary 10 times to see if it changes each time and to see if the **C library** is random or not:
+/- With the following command we filter the strings we are interested in specifically to run the binary 10 times to see if it changes each time and to see if the **C library** is random or not:
 
 It is indeed "random"
 
@@ -150,7 +150,7 @@ It is indeed "random"
 
 <div data-full-width="true"><figure><img src="../../../.gitbook/assets/Pasted image 20231210230609.png" alt=""><figcaption></figcaption></figure></div>
 
-4. The objective now is to first find **EIP** strings (**system + exit + bin\_sh**), which will always be fixed and necessary to execute a **Bash as root** as in the following example but in Python:
+4. The objective now is to first find **EIP** strings (**system + exit + bin/_sh**), which will always be fixed and necessary to execute a **Bash as root** as in the following example but in Python:
 
     <br>
 
@@ -160,13 +160,13 @@ It is indeed "random"
 
 <figure><img src="../../../.gitbook/assets/Pasted image 20231210232517.png" alt=""><figcaption></figcaption></figure>
 
-* We inject the **EIP** of (system/exit/bin\_sh):<br>
+* We inject the **EIP** of (system/exit/bin/_sh):<br>
 
     <figure><img src="../../../.gitbook/assets/Pasted image 20231210232655.png" alt=""><figcaption></figcaption></figure>
 
-5. Once we see that there is **random**, we will need to use **brute force** until the **base\_libc\_addr** is equal to the desired value:
+5. Once we see that there is **random**, we will need to use **brute force** until the **base/_libc/_addr** is equal to the desired value:
 
-\- With the following we will see the **libraries that are running** (in this case **libc.so**):
+/- With the following we will see the **libraries that are running** (in this case **libc.so**):
 
 <figure><img src="../../../.gitbook/assets/Pasted image 20231210225034.png" alt=""><figcaption></figcaption></figure>
 
@@ -178,7 +178,7 @@ It is indeed "random"
 
 <figure><img src="../../../.gitbook/assets/Pasted image 20231210234828.png" alt=""><figcaption></figcaption></figure>
 
-The following Python3 script will **automate all the brute force** until **base\_libc\_addr** is the same:
+The following Python3 script will **automate all the brute force** until **base/_libc/_addr** is the same:
 
 ```python
 #!/usr/bin/python3
@@ -208,7 +208,7 @@ while True:
     result = subprocess.run(["sudo", "/usr/bin/custom", payload])
 
     if result.returncode == 0:
-        print("\n\n [+] Exiting...\n")
+        print("/n/n [+] Exiting.../n")
         sys.exit(0)
 ```
 

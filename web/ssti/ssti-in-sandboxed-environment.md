@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   SSTI in a Sandbox Environment notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: brackets-curly
@@ -27,10 +27,10 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/server-side-template-injection/exploiting/lab-server-side-template-injection-in-a-sandboxed-environment" %}
 
-This lab uses the **Freemarker** template engine with a poorly configured sandbox, allowing a server-side template injection. \
+This lab uses the **Freemarker** template engine with a poorly configured sandbox, allowing a server-side template injection. /
 Purpose: to bypass the sandbox to read the `my_password.txt` file in Carlos' personal folder, then submit its contents.
 
-Provided credentials:\
+Provided credentials:/
 `content-manager: C0nt3ntM4n4g3r`
 
 #### 1. Check Code Execution in Template
@@ -57,7 +57,7 @@ This expression returns the contents of the `my_password.txt` file as decimal va
 
 <figure><img src="../../.gitbook/assets/image (301).png" alt=""><figcaption></figcaption></figure>
 
-3\. Conversion of decimal values to text
+3/. Conversion of decimal values to text
 
 The output obtained is a series of decimal numbers:
 

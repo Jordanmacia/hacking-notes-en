@@ -1,4 +1,4 @@
----
+﻿---
 icon: shield-halved
 ---
 
@@ -32,7 +32,7 @@ Code: php
 <SNIP>
 ```
 
-As we can see, the script takes in the `username` and `password` from the POST request and passes it to the query directly. This will let an attacker inject anything they wish and exploit the application. Injection can be avoided by sanitizing any user input, rendering injected queries useless. Libraries provide multiple functions to achieve this, one such example is the [mysqli\_real\_escape\_string()](https://www.php.net/manual/en/mysqli.real-escape-string.php) function. This function escapes characters such as `'` and `"`, so they don't hold any special meaning.
+As we can see, the script takes in the `username` and `password` from the POST request and passes it to the query directly. This will let an attacker inject anything they wish and exploit the application. Injection can be avoided by sanitizing any user input, rendering injected queries useless. Libraries provide multiple functions to achieve this, one such example is the [mysqli/_real/_escape/_string()](https://www.php.net/manual/en/mysqli.real-escape-string.php) function. This function escapes characters such as `'` and `"`, so they don't hold any special meaning.
 
 Code: php
 
@@ -50,7 +50,7 @@ The snippet above shows how the function can be used.
 
 ![Admin panel with SQL injection query and 'Login failed!' message.](https://academy.hackthebox.com/storage/modules/33/mysqli_escape.png)
 
-As expected, the injection no longer works due to escaping the single quotes. A similar example is the [pg\_escape\_string()](https://www.php.net/manual/en/function.pg-escape-string.php) which used to escape PostgreSQL queries.
+As expected, the injection no longer works due to escaping the single quotes. A similar example is the [pg/_escape/_string()](https://www.php.net/manual/en/function.pg-escape-string.php) which used to escape PostgreSQL queries.
 
 ### Input Validation
 
@@ -80,7 +80,7 @@ Code: php
 
 ```php
 <SNIP>
-$pattern = "/^[A-Za-z\s]+$/";
+$pattern = "/^[A-Za-z/s]+$/";
 $code = $_GET["port_code"];
 
 if(!preg_match($pattern, $code)) {
@@ -91,7 +91,7 @@ $q = "Select * from ports where port_code ilike '%" . $code . "%'";
 <SNIP>
 ```
 
-The code is modified to use the [preg\_match()](https://www.php.net/manual/en/function.preg-match.php) function, which checks if the input matches the given pattern or not. The pattern used is `[A-Za-z\s]+`, which will only match strings containing letters and spaces. Any other character will result in the termination of the script.
+The code is modified to use the [preg/_match()](https://www.php.net/manual/en/function.preg-match.php) function, which checks if the input matches the given pattern or not. The pattern used is `[A-Za-z/s]+`, which will only match strings containing letters and spaces. Any other character will result in the termination of the script.
 
 <figure><img src="https://academy.hackthebox.com/storage/modules/33/postgres_copy_write.png" alt=""><figcaption></figcaption></figure>
 
@@ -185,7 +185,7 @@ Code: php
 <SNIP>
 ```
 
-The query is modified to contain two placeholders, marked with `?` where the username and password will be placed. We then bind the username and password to the query using the [mysqli\_stmt\_bind\_param()](https://www.php.net/manual/en/mysqli-stmt.bind-param.php) function. This will safely escape any quotes and place the values in the query.
+The query is modified to contain two placeholders, marked with `?` where the username and password will be placed. We then bind the username and password to the query using the [mysqli/_stmt/_bind/_param()](https://www.php.net/manual/en/mysqli-stmt.bind-param.php) function. This will safely escape any quotes and place the values in the query.
 
 ### Conclusion
 

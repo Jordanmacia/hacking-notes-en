@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Cheating the Cache with Delimiters in the Path notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: shield-halved
@@ -29,9 +29,9 @@ layout:
 
 #### Context
 
-**Lab:**  Operation path limits for web cache deception \
-**Objective:** recover the ** API key** from user **carlos**. \
-**Access provided:** possible connection with `wiener:peter`. \
+**Lab:**  Operation path limits for web cache deception /
+**Objective:** recover the ** API key** from user **carlos**. /
+**Access provided:** possible connection with `wiener:peter`. /
 **Help:** a list of possible delimiters is provided by the lab.
 
 {% embed URL="https://portswigger.net/web-security/web-cache-deception/wcd-lab-delimiter-list" %}

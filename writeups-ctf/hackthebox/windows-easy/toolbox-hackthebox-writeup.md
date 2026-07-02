@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Toolbox HackTheBox Easy Windows machine writeup covering PostgreSQL Injection
   (RCE), Pivoting, and abusing boot2docker [Docker-Toolbox], with practical
@@ -33,7 +33,7 @@ layout:
 
 * PostgreSQL Injection (RCE)
 * Pivoting
-* Abusing boot2docker \[Docker-Toolbox]
+* Abusing boot2docker /[Docker-Toolbox]
 {% endhint %}
 
 ## Reconnaissance:

@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   OAuth Token Theft via Open Redirect notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
@@ -29,7 +29,7 @@ layout:
 
 **Lab objective**
 
-This lab uses an incorrect validation of the `redirect_uri` parameter by the OAuth service. \
+This lab uses an incorrect validation of the `redirect_uri` parameter by the OAuth service. /
 The objective is to use an open redirect present on the client application to **exfil the OAuth access token from the admin user** and then use it to recover its API key.
 
 >  It is not possible to get the API key for the admin simply by connecting to its account via the client application.

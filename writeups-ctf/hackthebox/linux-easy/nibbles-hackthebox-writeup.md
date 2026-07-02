@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Nibbles HackTheBox Easy Linux machine writeup covering abusing Nibbleblog -
   remote code execution via File Upload and abusing Sudoers Privilege [privilege
@@ -32,7 +32,7 @@ layout:
 **Skills:**
 
 * Abusing Nibbleblog - Remote Code Execution via File Upload
-* Abusing Sudoers Privilege \[Privilege Escalation]
+* Abusing Sudoers Privilege /[Privilege Escalation]
 {% endhint %}
 
 ## Recognition

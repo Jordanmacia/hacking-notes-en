@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   XSS Reflected in HTML with Blocked Tags notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
@@ -27,7 +27,7 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/cross-site-scripting/contexts/lab-HTML-context-with-most-tags-and-attributes-blocked" %}
 
-This lab contains a reflected XSS vulnerability in the search feature, but an Application Firewall (WAF) blocks the most common XSS vectors. \
+This lab contains a reflected XSS vulnerability in the search feature, but an Application Firewall (WAF) blocks the most common XSS vectors. /
 To solve the lab, you must bypass the WAF and trigger the `print()` function.
 
 * Trying classic payloads like `<h1>test</h1>`, `<img` or `<script` the answer is: "Tag is not allowed".

@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   DOM XSS via Client-Side Prototype Pollution notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code-branch
@@ -29,7 +29,7 @@ layout:
 
 #### Lab Context
 
-The application is vulnerable to a **XSS DOM** triggered by a **prototype pollution** (client-side). \
+The application is vulnerable to a **XSS DOM** triggered by a **prototype pollution** (client-side). /
 Purpose: **polute `Object.prototype`** with a useful property, find a **gadget** in the JS that operates it, then run `alert()`.
 
 ### 1) Observation of the Pollution of the Prototype

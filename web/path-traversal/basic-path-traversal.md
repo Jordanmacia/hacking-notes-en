@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Basic Path Traversal notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: folder-tree
@@ -27,7 +27,7 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/file-path-traversal/lab-simple" %}
 
-This lab presents a vulnerability of  path traversal  when displaying product images. \
+This lab presents a vulnerability of  path traversal  when displaying product images. /
 To resolve this, simply access the contents of the **/etc/passwd** file.
 
 The images are loaded using a **filename** parameter:

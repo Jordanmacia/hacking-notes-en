@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   HTTP/2 Request Smuggling via CRLF Injection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
@@ -52,7 +52,7 @@ Content-Length: 18
 test=testing
 ```
 
-The inspection shows that the validation of the headers related to **Transfer-Encoding** is insufficient. \
+The inspection shows that the validation of the headers related to **Transfer-Encoding** is insufficient. /
 So we try to bypass the filtering: removal of the original `chunked` and addition of a new arbitrary header in HTTP/2.
 
 ```http

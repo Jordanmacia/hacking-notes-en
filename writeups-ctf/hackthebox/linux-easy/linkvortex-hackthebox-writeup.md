@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   LinkVortex HackTheBox Easy Linux machine writeup covering Subdomain
   enumeration, Extracting Information from .git Directory (Git-Dumper),
@@ -210,7 +210,7 @@ We use the password `fibber-talented-worth` to log in and access the file `user.
 
 ## Flag root.txt :)
 
-### SUDO - Clean\_synLink.sh
+### SUDO - Clean/_synLink.sh
 
 We are looking for a vulnerability that allows for privilege escalation. We discover a file with SUID permissions.
 

@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Cache Poisoning via an Unindexed Query String notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: face-woozy
@@ -35,7 +35,7 @@ The objective is to poison the home page so that it returns a response containin
 
 **Step 1: Home Page Interception**
 
-The request to the site root (`/`) is intercepted. \
+The request to the site root (`/`) is intercepted. /
 In the response, we observe the presence of a canonical **link**, which indicates that some elements of the URL can be reflected in HTML.
 
 ***
@@ -80,7 +80,7 @@ The answer now contains the script, which is ** run by the browser**.
 
 **Result**
 
-Since the query string is **not included in the cache key**, the poisoned response is stored and served to other users visiting the home page. \
+Since the query string is **not included in the cache key**, the poisoned response is stored and served to other users visiting the home page. /
 The victim then automatically triggers the execution of `alert(1)` during his visit, which validates the operation of the lab.
 
 <figure><img src="../../.gitbook/assets/{42C67203-FBC2-45CF-8CC8-6502A3A33DD4}.png" alt=""><figcaption></figcaption></figure>

@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Server-Side Pause-Based Request Smuggling notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
@@ -35,7 +35,7 @@ To solve the lab:
 * Smuggler a query to the internal server to access the admin panel **/admin**,
 * Then delete user **carlos**.
 
-**Note**\
+**Note**/
 Some such vulnerabilities cannot be exploited with Burp native tools. It is necessary to use the **Turbo Intruder** extension.
 
 <figure><img src="../../.gitbook/assets/image (316).png" alt=""><figcaption></figcaption></figure>
@@ -92,7 +92,7 @@ Host: 0a83008103e1b13c81d05266005700e7.web-security-academy.net
 
 """
 
-    engine.queue(attacker_request, [len(smuggled_request), smuggled_request], pauseMarker=['\r\n\r\nGET'], pauseTime=61000)
+    engine.queue(attacker_request, [len(smuggled_request), smuggled_request], pauseMarker=['/r/n/r/nGET'], pauseTime=61000)
     engine.queue(normal_request)
 
 
@@ -133,7 +133,7 @@ Host: 0a83008103e1b13c81d05266005700e7.web-security-academy.net
 
 """
 
-    engine.queue(attacker_request, [len(smuggled_request), smuggled_request], pauseMarker=['\r\n\r\nGET'], pauseTime=61000)
+    engine.queue(attacker_request, [len(smuggled_request), smuggled_request], pauseMarker=['/r/n/r/nGET'], pauseTime=61000)
     engine.queue(normal_request)
 
 
@@ -177,7 +177,7 @@ Host: 0a83008103e1b13c81d05266005700e7.web-security-academy.net
 
 """
 
-    engine.queue(attacker_request, [len(smuggled_request), smuggled_request], pauseMarker=['\r\n\r\nPOST'], pauseTime=61000)
+    engine.queue(attacker_request, [len(smuggled_request), smuggled_request], pauseMarker=['/r/n/r/nPOST'], pauseTime=61000)
     engine.queue(normal_request)
 
 

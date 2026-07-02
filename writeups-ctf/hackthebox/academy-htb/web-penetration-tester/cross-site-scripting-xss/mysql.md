@@ -1,4 +1,4 @@
----
+﻿---
 icon: database
 ---
 
@@ -21,7 +21,7 @@ SQL syntax can differ from one RDBMS to another. However, they are all required 
 
 ### Command Line
 
-The `mysql` utility is used to authenticate to and interact with a MySQL/MariaDB database. The `-u` flag is used to supply the username and the `-p` flag for the password. The `-p` flag should be passed empty, so we are prompted to enter the password and do not pass it directly on the command line since it could be stored in cleartext in the bash\_history file.
+The `mysql` utility is used to authenticate to and interact with a MySQL/MariaDB database. The `-u` flag is used to supply the username and the `-p` flag for the password. The `-p` flag should be passed empty, so we are prompted to enter the password and do not pass it directly on the command line since it could be stored in cleartext in the bash/_history file.
 
 ```shell-session
 jordanmacia@htb[/htb]$ mysql -u root -p
@@ -57,7 +57,7 @@ Enter password:
 mysql> 
 ```
 
-Note: The default MySQL/MariaDB port is (3306), but it can be configured to another port. It is specified using an uppercase \`P\`, unlike the lowercase \`p\` used for passwords.
+Note: The default MySQL/MariaDB port is (3306), but it can be configured to another port. It is specified using an uppercase /`P/`, unlike the lowercase /`p/` used for passwords.
 
 Note: To follow along with the examples, try to use the 'mysql' tool on your PwnBox to log in to the DBMS found in the question at the end of the section, using its IP and port. Use 'root' for the username and 'password' for the password.
 
@@ -264,7 +264,7 @@ Code: sql
 SELECT * FROM table_name;
 ```
 
-The asterisk symbol (\*) acts as a wildcard and selects all the columns. The `FROM` keyword is used to denote the table to select from. It is possible to view data present in specific columns as well:
+The asterisk symbol (/*) acts as a wildcard and selects all the columns. The `FROM` keyword is used to denote the table to select from. It is possible to view data present in specific columns as well:
 
 Code: sql
 

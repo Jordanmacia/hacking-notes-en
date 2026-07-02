@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Forced OAuth Profile Linking notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
@@ -29,10 +29,10 @@ layout:
 
 **Description of lab**
 
-This lab offers a functionality to link a social network profile to a user account to connect via OAuth instead of using traditional authentication. \
+This lab offers a functionality to link a social network profile to a user account to connect via OAuth instead of using traditional authentication. /
 Due to an unsecured implementation of the client-side OAuth stream, an attacker can divert this mechanism to associate its own social profile with another user's account.
 
-Objective:\
+Objective:/
 Conduct a CSRF attack to link your social network profile to the site administrator account, then access the admin panel and delete user **carlos**.
 
 Contraintes :

@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   User Role Controlled by a Parameter notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: user-lock
@@ -27,8 +27,8 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/access-control/lab-user-role-controlled-by-request-parameter" %}
 
-This lab has an administration panel accessible via **/admin**, which determines whether a user is an administrator based on a cookie **easily falsifiable**. \
-The goal is to access the administration panel and then delete the user **carlos**. \
+This lab has an administration panel accessible via **/admin**, which determines whether a user is an administrator based on a cookie **easily falsifiable**. /
+The goal is to access the administration panel and then delete the user **carlos**. /
 You can connect with the following credentials: **wiener:peter**.
 
 <figure><img src="../../.gitbook/assets/image (262).png" alt=""><figcaption></figcaption></figure>

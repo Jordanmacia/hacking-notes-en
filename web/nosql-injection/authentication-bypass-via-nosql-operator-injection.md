@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Bypass Authentication via Injection NoSQL Controllers notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
@@ -29,10 +29,10 @@ layout:
 
 **Lab Background**
 
-The connection functionality of this lab is based on a database **MongoDB (NoSQL)**. \
+The connection functionality of this lab is based on a database **MongoDB (NoSQL)**. /
 It is vulnerable to ** NoSQL injections via MongoDB** operators.
 
-** Target:**\
+** Target:**/
 Connect to the application as **user `administrator`** without knowing its password.
 
 Valid credentials are provided for a standard user:
@@ -43,7 +43,7 @@ Valid credentials are provided for a standard user:
 
 **Login Form Behavior**
 
-A login panel is present. \
+A login panel is present. /
 The request sent to the server via **POST** is in JSON format:
 
 ```json
@@ -102,7 +102,7 @@ Without knowing the administrator's password, the following combination can be u
 
 ** Logical interpretation:**
 
-> « Give me a user whose name starts with **a**\
+> « Give me a user whose name starts with **a**/
 > and whose password **n is not equal to x** »
 
 **Result**

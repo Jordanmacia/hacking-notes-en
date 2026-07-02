@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Scriptkiddie HackTheBox Easy Linux machine writeup covering Msfvenom
   exploitation [CVE-2020-7384] [RCE], abusing Logs + Cron Job [Command Injection
@@ -31,9 +31,9 @@ layout:
 {% hint style="warning" %}
 Skills:
 
-* Msfvenom Exploitation \[CVE-2020-7384] \[RCE]
-* Abusing Logs + Cron Job \[Command Injection / User Pivoting]
-* Abusing Sudoers Privilege \[Msfconsole Privilege Escalation]
+* Msfvenom Exploitation /[CVE-2020-7384] /[RCE]
+* Abusing Logs + Cron Job /[Command Injection / User Pivoting]
+* Abusing Sudoers Privilege /[Msfconsole Privilege Escalation]
 {% endhint %}
 
 ## Recognition

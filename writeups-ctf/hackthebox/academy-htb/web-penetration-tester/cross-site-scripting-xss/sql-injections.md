@@ -1,4 +1,4 @@
----
+﻿---
 icon: database
 ---
 
@@ -150,7 +150,7 @@ Consider the following administrator login page.
 
 We can log in with the administrator credentials `admin / p@ssw0rd`.
 
-![Admin panel displaying an SQL query execution: SELECT \* FROM logins WHERE username='admin' AND password='p@ssw0rd'; followed by a message: Login successful as user: admin](https://academy.hackthebox.com/storage/modules/33/admin_creds.png)
+![Admin panel displaying an SQL query execution: SELECT /* FROM logins WHERE username='admin' AND password='p@ssw0rd'; followed by a message: Login successful as user: admin](https://academy.hackthebox.com/storage/modules/33/admin_creds.png)
 
 The page also displays the SQL query being executed to understand better how we will subvert the query logic. Our goal is to log in as the admin user without using the existing password. As we can see, the current SQL query being executed is:
 
@@ -162,7 +162,7 @@ SELECT * FROM logins WHERE username='admin' AND password = 'p@ssw0rd';
 
 The page takes in the credentials, then uses the `AND` operator to select records matching the given username and password. If the `MySQL` database returns matched records, the credentials are valid, so the `PHP` code would evaluate the login attempt condition as `true`. If the condition evaluates to `true`, the admin record is returned, and our login is validated. Let us see what happens when we enter incorrect credentials.
 
-![Admin panel showing an SQL query execution: SELECT \* FROM logins WHERE username='admin' AND password='admin'; with a message: Login failed! Below is a login form with fields for Username and Password, and a Login button](https://academy.hackthebox.com/storage/modules/33/admin_incorrect.png)
+![Admin panel showing an SQL query execution: SELECT /* FROM logins WHERE username='admin' AND password='admin'; with a message: Login failed! Below is a login form with fields for Username and Password, and a Login button](https://academy.hackthebox.com/storage/modules/33/admin_incorrect.png)
 
 As expected, the login failed due to the wrong password leading to a `false` result from the `AND` operation.
 
@@ -182,7 +182,7 @@ Note: In some cases, we may have to use the URL encoded version of the payload. 
 
 So, let us start by injecting a single quote:
 
-![Admin panel showing an SQL query execution: SELECT \* FROM logins WHERE username='' AND password='something'; with an error message: You have an error in your SQL syntax; check the manual for the right syntax near 'something' at line 1"](https://academy.hackthebox.com/storage/modules/33/quote_error.png)
+![Admin panel showing an SQL query execution: SELECT /* FROM logins WHERE username='' AND password='something'; with an error message: You have an error in your SQL syntax; check the manual for the right syntax near 'something' at line 1"](https://academy.hackthebox.com/storage/modules/33/quote_error.png)
 
 We see that a SQL error was thrown instead of the `Login Failed` message. The page threw an error because the resulting query was:
 
@@ -220,13 +220,13 @@ SELECT * FROM logins WHERE username='admin' or '1'='1' AND password = 'something
 
 This means the following:
 
-* If username is `admin`\
+* If username is `admin`/
   `OR`
-* If `1=1` return `true` 'which always returns `true`'\
+* If `1=1` return `true` 'which always returns `true`'/
   `AND`
 * If password is `something`
 
-![SQL query logic diagram: SELECT \* FROM logins WHERE username='admin' OR '1'='1' AND password='something'. Logic flow shows OR condition as True, making the entire statement True despite the False password condition](https://academy.hackthebox.com/storage/modules/33/or_inject_diagram.png)
+![SQL query logic diagram: SELECT /* FROM logins WHERE username='admin' OR '1'='1' AND password='something'. Logic flow shows OR condition as True, making the entire statement True despite the False password condition](https://academy.hackthebox.com/storage/modules/33/or_inject_diagram.png)
 
 Let us break it down:
 
@@ -253,19 +253,19 @@ Let us try this as the username and see the response.
 
 We were able to log in successfully as admin. However, what if we did not know a valid username? Let us try the same request with a different username this time.
 
-![Admin panel showing an SQL query execution: SELECT \* FROM logins WHERE username='notAdmin' OR '1'='1' AND password='something'; with a message: Login failed!](https://academy.hackthebox.com/storage/modules/33/notadmin_fail.png)
+![Admin panel showing an SQL query execution: SELECT /* FROM logins WHERE username='notAdmin' OR '1'='1' AND password='something'; with a message: Login failed!](https://academy.hackthebox.com/storage/modules/33/notadmin_fail.png)
 
 The login failed because `notAdmin` does not exist in the table and resulted in a false query overall.
 
-![SQL query logic diagram: SELECT \* FROM logins WHERE username='notAdmin' OR '1'='1' AND password='something'. Logic flow shows OR condition as False, making the entire statement False](https://academy.hackthebox.com/storage/modules/33/notadmin_diagram_1.png)
+![SQL query logic diagram: SELECT /* FROM logins WHERE username='notAdmin' OR '1'='1' AND password='something'. Logic flow shows OR condition as False, making the entire statement False](https://academy.hackthebox.com/storage/modules/33/notadmin_diagram_1.png)
 
 To successfully log in once again, we will need an overall `true` query. This can be achieved by injecting an `OR` condition into the password field, so it will always return `true`. Let us try `something' or '1'='1` as the password.
 
-![Admin panel showing an SQL query execution: SELECT \* FROM logins WHERE username='notAdmin' OR '1'='1' AND password='something' OR '1'='1'; with a message: Login successful as user: admin](https://academy.hackthebox.com/storage/modules/33/password_or_injection.png)
+![Admin panel showing an SQL query execution: SELECT /* FROM logins WHERE username='notAdmin' OR '1'='1' AND password='something' OR '1'='1'; with a message: Login successful as user: admin](https://academy.hackthebox.com/storage/modules/33/password_or_injection.png)
 
 The additional `OR` condition resulted in a `true` query overall, as the `WHERE` clause returns everything in the table, and the user present in the first row is logged in. In this case, as both conditions will return `true`, we do not have to provide a test username and password and can directly start with the `'` injection and log in with just `' or '1' = '1`.
 
-![Admin panel showing an SQL query execution: SELECT \* FROM logins WHERE username='' OR '1'='1' AND password='something' OR '1'='1'; with a message: Login successful as user: admin](https://academy.hackthebox.com/storage/modules/33/basic_auth_bypass.png)
+![Admin panel showing an SQL query execution: SELECT /* FROM logins WHERE username='' OR '1'='1' AND password='something' OR '1'='1'; with a message: Login successful as user: admin](https://academy.hackthebox.com/storage/modules/33/basic_auth_bypass.png)
 
 This works since the query evaluate to `true` irrespective of the username or password.
 
@@ -336,7 +336,7 @@ As we can see from the syntax highlighting, the username is now `admin`, and the
 
 Let us try using these on the login page, and log in with the username `admin'--` and anything as the password:
 
-![Admin panel showing an SQL query execution: SELECT \* FROM logins WHERE username='admin'-- ' AND password='a'; with a message: Login successful as user: admin](https://academy.hackthebox.com/storage/modules/33/admin_dash.png)
+![Admin panel showing an SQL query execution: SELECT /* FROM logins WHERE username='admin'-- ' AND password='a'; with a message: Login successful as user: admin](https://academy.hackthebox.com/storage/modules/33/admin_dash.png)
 
 As we see, we were able to bypass the authentication, as the new modified query checks for the username, with no other conditions.
 
@@ -344,25 +344,25 @@ As we see, we were able to bypass the authentication, as the new modified query 
 
 SQL supports the usage of parenthesis if the application needs to check for particular conditions before others. Expressions within the parenthesis take precedence over other operators and are evaluated first. Let us look at a scenario like this:
 
-![Admin panel showing an SQL query execution: SELECT \* FROM logins WHERE (username='admin' AND id > 1) AND password='437b930db84b8079c2dd804a71936b5f'; with a message: Login failed!](https://academy.hackthebox.com/storage/modules/33/paranthesis_fail.png)
+![Admin panel showing an SQL query execution: SELECT /* FROM logins WHERE (username='admin' AND id > 1) AND password='437b930db84b8079c2dd804a71936b5f'; with a message: Login failed!](https://academy.hackthebox.com/storage/modules/33/paranthesis_fail.png)
 
 The above query ensures that the user's id is always greater than 1, which will prevent anyone from logging in as admin. Additionally, we also see that the password was hashed before being used in the query. This will prevent us from injecting through the password field because the input is changed to a hash.
 
 Let us try logging in with valid credentials `admin / p@ssw0rd` to see the response.
 
-![Admin panel showing an SQL query execution: SELECT \* FROM logins WHERE (username='admin' AND id > 1) AND password='0f359740bd1cda994f8b55330c86d845'; with a message: Login failed!](https://academy.hackthebox.com/storage/modules/33/paranthesis_valid_fail.png)
+![Admin panel showing an SQL query execution: SELECT /* FROM logins WHERE (username='admin' AND id > 1) AND password='0f359740bd1cda994f8b55330c86d845'; with a message: Login failed!](https://academy.hackthebox.com/storage/modules/33/paranthesis_valid_fail.png)
 
 As expected, the login failed even though we supplied valid credentials because the admin’s ID equals 1. So let us try logging in with the credentials of another user, such as `tom`.
 
-![Admin panel showing an SQL query execution: SELECT \* FROM logins WHERE (username='tom' AND id > 1) AND password='f86a3c565937e6315864d1a43c48e7'; with a message: Login successful as user: tom"](https://academy.hackthebox.com/storage/modules/33/tom_login.png)
+![Admin panel showing an SQL query execution: SELECT /* FROM logins WHERE (username='tom' AND id > 1) AND password='f86a3c565937e6315864d1a43c48e7'; with a message: Login successful as user: tom"](https://academy.hackthebox.com/storage/modules/33/tom_login.png)
 
 Logging in as the user with an id not equal to 1 was successful. So, how can we log in as the admin? We know from the previous section on comments that we can use them to comment out the rest of the query. So, let us try using `admin'--` as the username.
 
-![Admin panel showing an SQL query execution: SELECT \* FROM logins WHERE (username='admin'--' AND id > 1) AND password='437b930db84b8079c2dd804a71936b5f'; with an error message: You have an error in your SQL syntax; check the manual for the right syntax near '437b930db84b8079c2dd804a71936b5f' at line 1](https://academy.hackthebox.com/storage/modules/33/paranthesis_error.png)
+![Admin panel showing an SQL query execution: SELECT /* FROM logins WHERE (username='admin'--' AND id > 1) AND password='437b930db84b8079c2dd804a71936b5f'; with an error message: You have an error in your SQL syntax; check the manual for the right syntax near '437b930db84b8079c2dd804a71936b5f' at line 1](https://academy.hackthebox.com/storage/modules/33/paranthesis_error.png)
 
 The login failed due to a syntax error, as a closed one did not balance the open parenthesis. To execute the query successfully, we will have to add a closing parenthesis. Let us try using the username `admin')--` to close and comment out the rest.
 
-![Admin panel showing an SQL query execution: SELECT \* FROM logins WHERE (username='admin'--' AND id > 1) AND password='437b930db84b8079c2dd804a71936b5f'; with a message: Login successful as user: admin"](https://academy.hackthebox.com/storage/modules/33/paranthesis_success.png)
+![Admin panel showing an SQL query execution: SELECT /* FROM logins WHERE (username='admin'--' AND id > 1) AND password='437b930db84b8079c2dd804a71936b5f'; with a message: Login successful as user: admin"](https://academy.hackthebox.com/storage/modules/33/paranthesis_success.png)
 
 The query was successful, and we logged in as admin. The final query as a result of our input is:
 

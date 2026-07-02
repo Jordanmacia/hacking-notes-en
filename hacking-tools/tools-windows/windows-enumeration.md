@@ -1,4 +1,4 @@
----
+﻿---
 icon: windows
 ---
 
@@ -6,7 +6,7 @@ icon: windows
 
 ### Metasploit Windows Enumeration
 
-Pour trouver des exploits d'escalade de privilèges basés sur des vulnérabilités du noyau, nous pouvons utiliser **multi/recon/local\_exploit\_suggester** dans Metasploit, un module qui analyse la version du noyau pour identifier des exploits potentiels.
+Pour trouver des exploits d'escalade de privilèges basés sur des vulnérabilités du noyau, nous pouvons utiliser **multi/recon/local/_exploit/_suggester** dans Metasploit, un module qui analyse la version du noyau pour identifier des exploits potentiels.
 
 ```bash
 use multi/recon/local_exploit_suggester 
@@ -52,6 +52,6 @@ Commande :
 
 {% code overflow="wrap" %}
 ```
-CMD C:\temp> powershell.exe -ExecutionPolicy Bypass -File .\jaws-enum.ps1 -OutputFilename JAWS-Enum.txt
+CMD C:/temp> powershell.exe -ExecutionPolicy Bypass -File ./jaws-enum.ps1 -OutputFilename JAWS-Enum.txt
 ```
 {% endcode %}

@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   CSRF with Token Validation Based on HTTP Method notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: repeat
@@ -29,7 +29,7 @@ layout:
 
 #### Lab Context
 
-The email change feature is vulnerable to a CSRF attack. A defence is present, but it is only applied to certain types of requests. Purpose: Host a page on the exploit server that forces the victim to change his email address. \
+The email change feature is vulnerable to a CSRF attack. A defence is present, but it is only applied to certain types of requests. Purpose: Host a page on the exploit server that forces the victim to change his email address. /
 Credentials provided for tests: `wiener:peter`.
 
 #### Constat

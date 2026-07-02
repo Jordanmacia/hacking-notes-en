@@ -1,4 +1,4 @@
----
+﻿---
 icon: magnifying-glass
 ---
 
@@ -27,7 +27,7 @@ ffuf -t 100 -w /usr/share/SecLists/Discovery/Web-Content/common.txt -u "http://1
 {% endcode %}
 
 * getaccess
-  * fuzzing\_fun.htb
+  * fuzzing/_fun.htb
 
 {% code overflow="wrap" %}
 ```bash
@@ -35,7 +35,7 @@ gobuster vhost -w /usr/share/SecLists/Discovery/Web-Content/common.txt --append-
 ```
 {% endcode %}
 
-* hidden.fuzzing\_fun.htb
+* hidden.fuzzing/_fun.htb
   * ```
     godeep
     ```
@@ -56,7 +56,7 @@ ffuf -t 100 -w /usr/share/SecLists/Discovery/Web-Content/common.txt -u "http://h
 ```
 {% endcode %}
 
-* [http://hidden.fuzzing\_fun.htb:32318/godeep/stoneedge/bbclone/typo3/](http://hidden.fuzzing_fun.htb:32318/godeep/stoneedge/bbclone/typo3/)
-  * HTB{w3b\_fuzz1ng\_sk1lls}
+* [http://hidden.fuzzing/_fun.htb:32318/godeep/stoneedge/bbclone/typo3/](http://hidden.fuzzing_fun.htb:32318/godeep/stoneedge/bbclone/typo3/)
+  * HTB{w3b/_fuzz1ng/_sk1lls}
 
 </details>

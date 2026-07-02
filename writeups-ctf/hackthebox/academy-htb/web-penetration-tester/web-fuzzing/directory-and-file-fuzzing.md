@@ -1,4 +1,4 @@
----
+﻿---
 icon: magnifying-glass
 ---
 
@@ -85,12 +85,12 @@ The first step is to perform directory fuzzing, which helps us discover hidden d
 jordanmacia@htb[/htb]$ ffuf -w /usr/share/seclists/Discovery/Web-Content/directory-list-2.3-medium.txt -u http://IP:PORT/FUZZ
 
 
-        /'___\  /'___\           /'___\       
-       /\ \__/ /\ \__/  __  __  /\ \__/       
-       \ \ ,__\\ \ ,__\/\ \/\ \ \ \ ,__\      
-        \ \ \_/ \ \ \_/\ \ \_\ \ \ \ \_/      
-         \ \_\   \ \_\  \ \____/  \ \_\       
-          \/_/    \/_/   \/___/    \/_/       
+        /'___/  /'___/           /'___/       
+       // /__/ // /__/  __  __  // /__/       
+       / / ,__// / ,__/// /// / / / ,__/      
+        / / /_/ / / /_// / /_/ / / / /_/      
+         / /_/   / /_/  / /____/  / /_/       
+          //_/    //_/   //___/    //_/       
 
        v2.1.0-dev
 ________________________________________________
@@ -136,12 +136,12 @@ Utilize `ffuf` and a wordlist of common file names to search for hidden files wi
 jordanmacia@htb[/htb]$ ffuf -w /usr/share/seclists/Discovery/Web-Content/common.txt -u http://IP:PORT/w2ksvrus/FUZZ -e .php,.html,.txt,.bak,.js -v 
 
 
-        /'___\  /'___\           /'___\       
-       /\ \__/ /\ \__/  __  __  /\ \__/       
-       \ \ ,__\\ \ ,__\/\ \/\ \ \ \ ,__\      
-        \ \ \_/ \ \ \_/\ \ \_\ \ \ \ \_/      
-         \ \_\   \ \_\  \ \____/  \ \_\       
-          \/_/    \/_/   \/___/    \/_/       
+        /'___/  /'___/           /'___/       
+       // /__/ // /__/  __  __  // /__/       
+       / / ,__// / ,__/// /// / / / ,__/      
+        / / /_/ / / /_// / /_/ / / / /_/      
+         / /_/   / /_/  / /____/  / /_/       
+          //_/    //_/   //___/    //_/       
 
        v2.1.0-dev
 ________________________________________________
@@ -199,7 +199,7 @@ ffuf -w /usr/share/SecLists/Discovery/Web-Content/directory-list-2.3-medium.txt 
 ```
 {% endcode %}
 
-HTB{w3b\_f1l3\_fuzz1ng\_fl4g}
+HTB{w3b/_f1l3/_fuzz1ng/_fl4g}
 
 </details>
 
@@ -245,12 +245,12 @@ Let's use `ffuf` to demonstrate recursive fuzzing:
 ```bash
 jordanmacia@htb[/htb]$ ffuf -w /usr/share/seclists/Discovery/Web-Content/directory-list-2.3-medium.txt -ic -v -u http://IP:PORT/FUZZ -e .html -recursion 
 
-        /'___\  /'___\           /'___\       
-       /\ \__/ /\ \__/  __  __  /\ \__/       
-       \ \ ,__\\ \ ,__\/\ \/\ \ \ \ ,__\      
-        \ \ \_/ \ \ \_/\ \ \_\ \ \ \ \_/      
-         \ \_\   \ \_\  \ \____/  \ \_\       
-          \/_/    \/_/   \/___/    \/_/       
+        /'___/  /'___/           /'___/       
+       // /__/ // /__/  __  __  // /__/       
+       / / ,__// / ,__/// /// / / / ,__/      
+        / / /_/ / / /_// / /_/ / / / /_/      
+         / /_/   / /_/  / /____/  / /_/       
+          //_/    //_/   //___/    //_/       
 
        v2.1.0-dev
 ________________________________________________
@@ -345,7 +345,7 @@ ffuf -w /usr/share/SecLists/Discovery/Web-Content/directory-list-2.3-medium.txt 
 * level1
   * level2
     * level3
-      * _threatcon\_level2_
-        * HTB{d33p3r\_d1rector1es\_ar3\_c00l}
+      * _threatcon/_level2_
+        * HTB{d33p3r/_d1rector1es/_ar3/_c00l}
 
 </details>

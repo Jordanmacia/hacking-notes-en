@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Node HackTheBox Medium Linux machine writeup covering information leakage, API
   enumeration, hash cracking, and Cracking ZIP file, with practical commands,
@@ -37,7 +37,7 @@ layout:
 * Cracking ZIP file
 * Backup Download - Stored credentials
 * MongoDB Enumeration
-* Mongo Task Injection - Command Injection \[User Pivoting]
+* Mongo Task Injection - Command Injection /[User Pivoting]
 * SUID Backup Binary Exploitation - Dynamic Analysis
 {% endhint %}
 
@@ -65,7 +65,7 @@ nmap -p- --open -sS -n -Pn -vvv --min-rate 5000 10.10.10.58 -oG allPorts
 
 <figure><img src="../../../.gitbook/assets/image (815).png" alt=""><figcaption></figcaption></figure>
 
-\*\*Analysis of open ports with extractPorts (22.3000) \*\*
+/*/*Analysis of open ports with extractPorts (22.3000) /*/*
 
 Using the extractPorts function to in a concise format display open ports and copy them to the clipboard.
 

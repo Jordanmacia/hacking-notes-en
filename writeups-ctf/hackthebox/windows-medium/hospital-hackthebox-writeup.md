@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Hospital HackTheBox Medium Windows machine writeup covering Web enumeration,
   abusing file_uploads p0wny-shell, Cracking Protected Hash Password, and File
@@ -32,7 +32,7 @@ layout:
 **Skills:**
 
 * Web Enumeration
-* Abusing file\ uploads p0wny-shell tool
+* Abusing file/ uploads p0wny-shell tool
 * Cracking Protected Hash Password
 * File command injection type .eps
 * Domain-Privilege-Escalation
@@ -52,7 +52,7 @@ Check VPN connectivity to ensure stable communication with the target machine.
 
 <figure><img src="../../../.gitbook/assets/image (1717).png" alt=""><figcaption></figcaption></figure>
 
-**Open Port Discovery with Nmap:**\
+**Open Port Discovery with Nmap:**/
 Enumerate open ports and export the results to the "allPorts" file in the Nmap directory:
 
 ```bash
@@ -61,12 +61,12 @@ nmap -p- --open -sS --min-rate 5000 -vvv -n -Pn 10.10.11.241 -oG allPorts
 
 <figure><img src="../../../.gitbook/assets/image (1719).png" alt=""><figcaption></figcaption></figure>
 
-**Analysis of open ports with extractport:**\
+**Analysis of open ports with extractport:**/
 Using the extractport function to in a concise format display open ports and copy them to the clipboard.
 
 <figure><img src="../../../.gitbook/assets/image (1720).png" alt=""><figcaption></figcaption></figure>
 
-**Port Version Scan with Nmap :**\
+**Port Version Scan with Nmap :**/
 Use Nmap to scan service versions and save the output in the "targeted" file:
 
 ```bash
@@ -170,7 +170,7 @@ stty rows 44 columns 184
 
 ## Privilege Escalation (Linux Server):
 
-**Identification of operating system version:**\
+**Identification of operating system version:**/
 Use the `cat /etc/os-release` command to check the system version, note the presence of an old version of Ubuntu ("23.04").
 
 <figure><img src="../../../.gitbook/assets/image (1705).png" alt=""><figcaption></figcaption></figure>

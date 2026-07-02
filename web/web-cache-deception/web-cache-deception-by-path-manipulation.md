@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Web Cache Deception via Path Manipulation notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: shield-halved
@@ -29,7 +29,7 @@ layout:
 
 #### Objective of the Lab
 
-Recover ** API key** from user **carlos**. \
+Recover ** API key** from user **carlos**. /
 Provided credentials: **wiener:peter**.
 
 #### Observations
@@ -67,7 +67,7 @@ From the**Exploit Server**, force a victim to load a URL of the type "static" po
 <figure><img src="../../.gitbook/assets/{6ABD89DC-A971-48F3-8542-76823C922CFC}.png" alt=""><figcaption></figcaption></figure>
 
 1. By visiting:
-* `/my-account/jordan.js`\
+* `/my-account/jordan.js`/
 one gets an answer that displays the ** carlos API key**.
 
 #### Result

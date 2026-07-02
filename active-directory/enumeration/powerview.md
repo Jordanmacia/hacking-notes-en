@@ -76,7 +76,7 @@ Add-MpPreference -ExclusionPath (Get-Location).Path
 Then, we import PowerView:
 
 ```powershell
-. .\PowerView.ps1
+. ./PowerView.ps1
 ```
 
 The dot followed by a space loads the script functions into the current PowerShell session.

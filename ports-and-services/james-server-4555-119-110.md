@@ -1,4 +1,4 @@
----
+﻿---
 icon: envelope
 description: Apache James enumeration across NNTP, remote administration, POP3 mailbox access, password reset abuse, and credential discovery.
 layout:
@@ -91,7 +91,7 @@ However, the `john` mailbox has a message that can be retrieved with `retr 1`. T
 >
 > Thanks in advance.
 >
-> Regards,\
+> Regards,/
 > James
 
 <figure><img src="../.gitbook/assets/image (2589).png" alt=""><figcaption></figcaption></figure>

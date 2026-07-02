@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Extraction of Unknown Fields with NoSQL Operators notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
@@ -27,7 +27,7 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/NoSQL-injection/lab-NoSQL-injection-extract-unknown-fields" %}
 
-The user search functionality of this lab is based on a MongoDB NoSQL database. She is vulnerable to a NoSQL injection. \
+The user search functionality of this lab is based on a MongoDB NoSQL database. She is vulnerable to a NoSQL injection. /
 The objective is to connect as **carlos**.
 
 <figure><img src="../../.gitbook/assets/{277C3925-0B53-477E-B629-508C83C44FBC}.png" alt=""><figcaption></figcaption></figure>
@@ -96,7 +96,7 @@ The original idea would be to use `$where` to check the password directly, for e
 }
 ```
 
-However, as the account is locked, this approach is not usable. \
+However, as the account is locked, this approach is not usable. /
 You must therefore go through a **password reset**.
 
 #### List User Object Fields

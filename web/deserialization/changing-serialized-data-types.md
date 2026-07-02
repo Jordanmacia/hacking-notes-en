@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Changing Serialized Data Types notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: box-open
@@ -29,7 +29,7 @@ layout:
 
 **Lab objective**
 
-This lab uses a session mechanism based on serialization and has a vulnerability to bypass authentication. \
+This lab uses a session mechanism based on serialization and has a vulnerability to bypass authentication. /
 The purpose is to modify the serialized object contained in the session cookie to access the ** admin account**, then delete the user **carlos**.
 
 **Initial access**
@@ -75,7 +75,7 @@ This object represents an instance of the `User` class with two properties:
 
 **Exploitation of vulnerability**
 
-**Changed user name**\
+**Changed user name**/
 The value of `username` is replaced by `administrator` by correctly adjusting the length of the string (`s:13`).
 
 {% code overflow="wrap" %}
@@ -84,7 +84,7 @@ O:4:"User":2:{s:8:"username";s:13:"administrator";s:12:"access_token";s:32:"rmcc
 ```
 {% endcode %}
 
-**Change in token data type**\
+**Change in token data type**/
 Instead of providing a chain-type `access_token` (`string`), its type is modified to boolean (`b:1`, equivalent to `true`).
 
 Final serialized object:

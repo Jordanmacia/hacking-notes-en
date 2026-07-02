@@ -1,4 +1,4 @@
----
+﻿---
 icon: code
 ---
 
@@ -10,7 +10,7 @@ Sur `http://localhost:3000` ➜ **Gitea** accessible.
 
 <figure><img src="../../.gitbook/assets/{1879616B-7399-4046-AD97-B5758EB0CB84}.png" alt=""><figcaption></figcaption></figure>
 
-Connexion avec les identifiants d’Axel.
+Connexion avec les credentials d’Axel.
 
 <figure><img src="../../.gitbook/assets/image (2942).png" alt=""><figcaption></figcaption></figure>
 
@@ -64,7 +64,7 @@ python -m http.server 8080
 echo "PD9waHAKJHZhbGlkX3VzZXJuYW1lID0gJ2FkbWluJzsKJHZhbGlkX3Bhc3N3b3JkID0gJ0lLdzc1ZVIwTVI3Q01JeGhIMCc7CgppZiAoIWlzc2V0KCRfU0VSVkVSWydQSFBfQVVUSF9VU0VSJ10pIHx8ICFpc3NldCgkX1NFUlZFUlsnUEhQX0FVVEhfUFcnXSkgfHwgCiAgICAkX1NFUlZFUlsnUEhQX0FVVEhfVVNFUiddICE9ICR2YWxpZF91c2VybmFtZSB8fCAkX1NFUlZFUlsnUEhQX0FVVEhfUFcnXSAhPSAkdmFsaWRfcGFzc3dvcmQpIHsKICAgIAogICAgaGVhZGVyKCdXV1ctQXV0aGVudGljYXRlOiBCYXNpYyByZWFsbT0iRW1wbG95ZWUgTWFuYWdlbWVudCInKTsKICAgIGhlYWRlcignSFRUUC8xLjAgNDAxIFVuYXV0aG9yaXplZCcpOwogICAgZXhpdDsKfQoKaGVhZGVyKCdMb2NhdGlvbjogZGFzaGJvYXJkLnBocCcpOwpleGl0Owo%2FPgoK" | base64 -d 
 ```
 
-* $valid\_username = 'admin';
-* $valid\_password = 'IKw75eR0MR7CMIxhH0';
+* $valid/_username = 'admin';
+* $valid/_password = 'IKw75eR0MR7CMIxhH0';
 
 <figure><img src="../../.gitbook/assets/image (2954).png" alt=""><figcaption></figcaption></figure>

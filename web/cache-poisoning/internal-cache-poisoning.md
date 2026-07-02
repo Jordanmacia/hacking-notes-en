@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Internal Cache Poisoning notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: face-woozy
@@ -27,7 +27,7 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/web-cache-poisoning/exploiting-implementation-flaws/lab-web-cache-poisoning-internal" %}
 
-This lab is vulnerable to poisoning of the web cache and uses several cache layers. \
+This lab is vulnerable to poisoning of the web cache and uses several cache layers. /
 A user regularly visits the home page of the site with Chrome.
 
 The goal is to poison the **internal cache** so that the home page runs `alert(document.cookie)` in the victim's browser.
@@ -88,7 +88,7 @@ The source of the script now depends on the value injected via `X-Forwarded-Host
 X-Forwarded-Host: exploit-0a27006104d786ef8150bbc601bd0070.exploit-server.net
 ```
 
-The internal cache is poisoned with a malicious response. \
+The internal cache is poisoned with a malicious response. /
 When the victim visits the home page, the browser loads the script from our server, resulting in the execution of:
 
 ```javascript

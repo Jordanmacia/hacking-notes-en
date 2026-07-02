@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Front-End Security Bypass via TE.CL notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
@@ -27,8 +27,8 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/request-smuggling/exploiting/lab-bypass-front-end-controls-te-cl" %}
 
-The system is based on a front-end server and back-end server. \
-Back-end **does not handle chunked encoding**, while front-end **locks access to /admin**. \
+The system is based on a front-end server and back-end server. /
+Back-end **does not handle chunked encoding**, while front-end **locks access to /admin**. /
 The goal is to **dissimulate a query to /admin** in order to delete the  carlos  user.
 
 Although the application supports HTTP/2, exploitation is based on HTTP/1-specific techniques.
@@ -37,7 +37,7 @@ Although the application supports HTTP/2, exploitation is based on HTTP/1-specif
 
 #### **Initial Observation**
 
-The front-end correctly interprets `Transfer-Encoding: chunked`. \
+The front-end correctly interprets `Transfer-Encoding: chunked`. /
 We first send a simple request:
 
 ```http

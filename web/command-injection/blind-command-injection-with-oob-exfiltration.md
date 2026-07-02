@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Blind Command Injection with OOB Exfiltration notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: terminal
@@ -27,15 +27,15 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/os-command-injection/lab-blind-out-of-band" %}
 
-This lab presents a vulnerability to injection of blind system commands into feedback functionality. \
-The application executes a shell command built from the data provided by the user. This execution is **asynchronous** and does not influence the response returned by the application**. \
+This lab presents a vulnerability to injection of blind system commands into feedback functionality. /
+The application executes a shell command built from the data provided by the user. This execution is **asynchronous** and does not influence the response returned by the application**. /
 It is not possible to redirect the output of the command to an accessible location. On the other hand, it is possible to cause **off-band interactions (OOB)** to an external domain.
 
 The goal of the lab is to use this injection to force the application to perform a ** DNS** request to a Burp Collaborator domain.
 
 #### **Approche**
 
-`nslookup` is used to generate an outgoing query. \
+`nslookup` is used to generate an outgoing query. /
 The injection is done in one of the fields of the form, surrounding the order with `;` to break the original syntax.
 
 Example of tested command:

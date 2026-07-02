@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Broken Brute-Force Protection with Multiple Credentials per Request notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
@@ -27,7 +27,7 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/authentication/password-based/lab-broken-brute-force-protection-with-multiple-credentials-per-request" %}
 
-This lab presents a logical flaw in the protection mechanism against brute force attacks. \
+This lab presents a logical flaw in the protection mechanism against brute force attacks. /
 The objective is to **find the password of the user carlos** and access its page **My account**.
 
 * **Target user**: `carlos`

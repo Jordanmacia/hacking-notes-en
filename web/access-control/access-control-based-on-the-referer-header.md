@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Access Control Based on the Referer Header notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: user-lock
@@ -27,7 +27,7 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/access-control/lab-referer-based-access-control" %}
 
-This lab applies a access control to administration features based on the header **Referer**. \
+This lab applies a access control to administration features based on the header **Referer**. /
 You can first explore the administration panel by connecting with **administrator:admin** credentials.
 
 To solve the lab, you need to log in with user **wiener:peter** and use the wrong validation of the Referer to get an admin role.

@@ -1,4 +1,4 @@
----
+﻿---
 icon: server
 ---
 
@@ -6,7 +6,7 @@ icon: server
 
 ## Introduction to SSRF
 
-[SSRF](https://owasp.org/Top10/A10_2021-Server-Side_Request_Forgery_\(SSRF\)/) vulnerabilities are part of OWASP's Top 10. This type of vulnerability occurs when a web application fetches additional resources from a remote location based on user-supplied data, such as a URL.
+[SSRF](https://owasp.org/Top10/A10_2021-Server-Side_Request_Forgery_/(SSRF/)/) vulnerabilities are part of OWASP's Top 10. This type of vulnerability occurs when a web application fetches additional resources from a remote location based on user-supplied data, such as a URL.
 
 ### Server-side Request Forgery
 
@@ -204,10 +204,10 @@ jordanmacia@htb[/htb]$ python2.7 gopherus.py
 
   ________              .__
  /  _____/  ____ ______ |  |__   ___________ __ __  ______
-/   \  ___ /  _ \\____ \|  |  \_/ __ \_  __ \  |  \/  ___/
-\    \_\  (  <_> )  |_> >   Y  \  ___/|  | \/  |  /\___ \
- \______  /\____/|   __/|___|  /\___  >__|  |____//____  >
-        \/       |__|        \/     \/                 \/
+/   /  ___ /  _ //____ /|  |  /_/ __ /_  __ /  |  //  ___/
+/    /_/  (  <_> )  |_> >   Y  /  ___/|  | //  |  //___ /
+ /______  //____/|   __/|___|  //___  >__|  |____//____  >
+        //       |__|        //     //                 //
 
                 author: $_SpyD3r_$
 
@@ -226,10 +226,10 @@ jordanmacia@htb[/htb]$ python2.7 gopherus.py --exploit smtp
 
   ________              .__
  /  _____/  ____ ______ |  |__   ___________ __ __  ______
-/   \  ___ /  _ \\____ \|  |  \_/ __ \_  __ \  |  \/  ___/
-\    \_\  (  <_> )  |_> >   Y  \  ___/|  | \/  |  /\___ \
- \______  /\____/|   __/|___|  /\___  >__|  |____//____  >
-        \/       |__|        \/     \/                 \/
+/   /  ___ /  _ //____ /|  |  /_/ __ /_  __ /  |  //  ___/
+/    /_/  (  <_> )  |_> >   Y  /  ___/|  | //  |  //___ /
+ /______  //____/|   __/|___|  //___  >__|  |____//____  >
+        //       |__|        //     //                 //
 
                 author: $_SpyD3r_$
 

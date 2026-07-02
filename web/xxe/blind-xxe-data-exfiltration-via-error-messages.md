@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   XXE Blind Data Filtering via Error Messages notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: file-code
@@ -52,7 +52,7 @@ Lab: The  Check stock  feature analyzes an XML without directly displaying the a
 
 <figure><img src="../../.gitbook/assets/{B6835883-87A0-49C4-82E3-FC50A3425D1A}.png" alt=""><figcaption></figcaption></figure>
 
-The parser returns an error of type:\
+The parser returns an error of type:/
 `XML parser exited with error: org.XML.sax.SAXParseException; systemId: https://qf9v476...; lineNumber: 1; columnNumber: 2; The markup declarations... must be well-formed.`
 
 2. Direct attempt to list `/etc/passwd` (problem: too many lines):

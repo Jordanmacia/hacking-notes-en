@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   UNION Attack to Extract Data from Other Tables notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
@@ -42,7 +42,7 @@ layout:
     ```
 
 When `ORDER BY N` causes an error, the number of columns < N.
-2. **Valider `UNION`** (same number of columns as the original request): \
+2. **Valider `UNION`** (same number of columns as the original request): /
 Example if the query returns 2 columns:
 
     ```sql
@@ -54,7 +54,7 @@ or with `NULL` for non-relevant columns:
     ```sql
     ' UNION SELECT NULL, NULL-- -
     ```
-3. **Extract `username` / `password`** (adjust the number/order of columns): \
+3. **Extract `username` / `password`** (adjust the number/order of columns): /
 If the original request has **2 columns**:
 
     ```sql

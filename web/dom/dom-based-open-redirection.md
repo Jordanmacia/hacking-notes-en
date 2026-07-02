@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   DOM-Based Open Redirect notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code-branch
@@ -29,12 +29,12 @@ layout:
 
 This lab contains an open redirection vulnerability on the DOM side. The goal is to exploit this vulnerability to redirect the victim to the exploit server.
 
-**Vulnerable Fragment (back to blog button)**\
+**Vulnerable Fragment (back to blog button)**/
 The action code associated with the button in the comments section is:
 
 {% code overflow="wrap" %}
 ```javascript
-onclick='returnUrl = /url=(https?:\/\/.+)/.exec(location); location.href = returnUrl ? returnUrl[1] : "/"'
+onclick='returnUrl = /url=(https?:////.+)/.exec(location); location.href = returnUrl ? returnUrl[1] : "/"'
 ```
 {% endcode %}
 
@@ -42,7 +42,7 @@ onclick='returnUrl = /url=(https?:\/\/.+)/.exec(location); location.href = retur
 
 This script extracts a `URL` parameter from the current URL using a regular expression and redirects to its value if it exists; Otherwise it returns to the root (`/`).
 
-**Operating principle**\
+**Operating principle**/
 Simply add `&URL=<cible>` to the post URL. When the user clicks on "back to blog", the script recovers this parameter and the browser is redirected to the provided target.
 
 **URL examples**

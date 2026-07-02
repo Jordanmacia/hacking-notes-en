@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Username Enumeration via Account Lockout notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
@@ -61,7 +61,7 @@ The lists provided are:
 
 <figure><img src="../../.gitbook/assets/{5623C231-62EC-451F-A3C0-D01CED6E3857}.png" alt=""><figcaption></figcaption></figure>
 
-1. Looking at the answers, we notice that the user name **`akamai`** differs from the others and reveals this behavior related to account locking. \
+1. Looking at the answers, we notice that the user name **`akamai`** differs from the others and reveals this behavior related to account locking. /
 → **`akamai` is identified as a valid user name. **
 
 #### 2. Gross Strength of Valid Account Password
@@ -76,7 +76,7 @@ The lists provided are:
 * The ** HTTP status code**.
 * The body size of the answer.
 * Absence or modification of error message.
-2. When testing the **`chelsea`** password, the answer is different (e.g. ** HTTP code different** from other attempts). \
+2. When testing the **`chelsea`** password, the answer is different (e.g. ** HTTP code different** from other attempts). /
 → It is deduced that the torque **`akamai` / `chelsea`** is correct.
 
 <figure><img src="../../.gitbook/assets/{49B33C8D-8AAB-4470-8A77-2C2A510ED0E5}.png" alt=""><figcaption></figcaption></figure>

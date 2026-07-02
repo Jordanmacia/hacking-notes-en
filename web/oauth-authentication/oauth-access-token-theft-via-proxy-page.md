@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   OAuth Access Token Theft via Proxy Page notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
@@ -29,7 +29,7 @@ layout:
 
 **Lab objective**
 
-This lab implements an OAuth service allowing authentication via a social network. \
+This lab implements an OAuth service allowing authentication via a social network. /
 Insufficient vendor-side validation OAuth allows us to **direct the access token to an arbitrary page of the client application**.
 
 The objective is:
@@ -110,7 +110,7 @@ GET /auth?client_id=bovgn6pnqo8u6y8pbvfsg&redirect_uri=https://0af800750488e51e8
 
 After authentication, the OAuth server redirects to:
 
-* /post/comment/comment-form#access\_token=ykNiftpsUeqLcCU-YsLcTQV40mETdrpdDeEIn8TpxFU
+* /post/comment/comment-form#access/_token=ykNiftpsUeqLcCU-YsLcTQV40mETdrpdDeEIn8TpxFU
 
 The **jeton is therefore exposed in the URL fragment** and then transmitted to the parent via `postMessage`.
 

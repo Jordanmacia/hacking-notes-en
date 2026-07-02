@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Backdoor HackTheBox Easy Linux machine writeup covering WordPress local file
   inclusion Vulnerability (LFI), LFI to RCE (abusing /proc/PID/cmdline),
@@ -32,7 +32,7 @@ layout:
 * WordPress Local File Inclusion Vulnerability (LFI)
 * LFI to RCE (Abusing /proc/PID/cmdline)
 * Gdbserver RCE Vulnerability
-* Abusing Screen (Privilege Escalation) \[Session synchronization]
+* Abusing Screen (Privilege Escalation) /[Session synchronization]
 {% endhint %}
 
 ## Reconnaissance:
@@ -182,7 +182,7 @@ import requests, signal, time, pdb
 
 def def_handler(sig, frame):
 
-    print("\n\n[+]] Exiting...\n")
+    print("/n/n[+]] Exiting.../n")
     sys.exit(1)
 
 # Ctrl + c 
@@ -296,7 +296,7 @@ We find the following process running:
 
 {% code overflow="wrap" %}
 ```bash
-/bin/sh -c while true;do sleep 1;find /var/run/screen/S-root/ -empty -exec screen -dmS root \;; done
+/bin/sh -c while true;do sleep 1;find /var/run/screen/S-root/ -empty -exec screen -dmS root /;; done
 ```
 {% endcode %}
 

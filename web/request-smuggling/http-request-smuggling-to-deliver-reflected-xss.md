@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   HTTP Request Smuggling to Deliver Reflected XSS notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
@@ -27,7 +27,7 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/request-smuggling/exploiting/lab-deliver-reflected-XSS" %}
 
-The lab is setting up a front-end server and a back-end server. \
+The lab is setting up a front-end server and a back-end server. /
 The front-end **does not support chunked encoding**, which paves the way for an attack of **HTTP Request Smuggling**.
 
 The application also has a vulnerability of **XSS reflected via the header&#x20;** **User-Agent**.
@@ -71,7 +71,7 @@ The idea is to use smuggling to ensure that:
 
 ### **Smuggled Application Request**
 
-You propose a POST query containing an empty body (`0\r\n\r\n`) to finish the chunked part, followed by the request for back-end
+You propose a POST query containing an empty body (`0/r/n/r/n`) to finish the chunked part, followed by the request for back-end
 
 ```http
 POST / HTTP/1.1

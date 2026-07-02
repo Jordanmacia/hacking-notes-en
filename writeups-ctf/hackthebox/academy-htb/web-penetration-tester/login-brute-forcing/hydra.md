@@ -1,4 +1,4 @@
----
+﻿---
 icon: key
 ---
 
@@ -197,7 +197,7 @@ Hydra (https://github.com/vanhauser-thc/thc-hydra) finished at 2024-09-09 16:04:
 Let's break down the command:
 
 * `-l basic-auth-user`: This specifies that the username for the login attempt is 'basic-auth-user'.
-* `-P 2023-200_most_used_passwords.txt`: This indicates that Hydra should use the password list contained in the file '2023-200\_most\_used\_passwords.txt' for its brute-force attack.
+* `-P 2023-200_most_used_passwords.txt`: This indicates that Hydra should use the password list contained in the file '2023-200/_most/_used/_passwords.txt' for its brute-force attack.
 * `127.0.0.1`: This is the target IP address, in this case, the local machine (localhost).
 * `http-get /`: This tells Hydra that the target service is an HTTP server and the attack should be performed using HTTP GET requests to the root path ('/').
 * `-s 81`: This overrides the default port for the HTTP service and sets it to 81.
@@ -216,7 +216,7 @@ hydra -l basic-auth-user -P 2023-200_most_used_passwords.txt -s 32000 154.57.164
 
 * http://basic-auth-user:Password@123@[154.57.164.74:32000](http://154.57.164.74:32000)
 
-HTB{th1s\_1s\_4\_f4k3\_fl4g}
+HTB{th1s/_1s/_4/_f4k3/_fl4g}
 
 </details>
 
@@ -378,7 +378,7 @@ Code: bash
 * `username=^USER^&password=^PASS^`: The form parameters with placeholders for Hydra.
 * `F=Invalid credentials`: The failure condition – Hydra will consider a login attempt unsuccessful if it sees this string in the response.
 
-We will be using [top-usernames-shortlist.txt](https://raw.githubusercontent.com/danielmiessler/SecLists/refs/heads/master/Usernames/top-usernames-shortlist.txt) for the username list, and [2023-200\_most\_used\_passwords.txt](https://raw.githubusercontent.com/danielmiessler/SecLists/refs/heads/master/Passwords/Common-Credentials/2023-200_most_used_passwords.txt) for the password list.
+We will be using [top-usernames-shortlist.txt](https://raw.githubusercontent.com/danielmiessler/SecLists/refs/heads/master/Usernames/top-usernames-shortlist.txt) for the username list, and [2023-200/_most/_used/_passwords.txt](https://raw.githubusercontent.com/danielmiessler/SecLists/refs/heads/master/Passwords/Common-Credentials/2023-200_most_used_passwords.txt) for the password list.
 
 This `params` string is incorporated into the Hydra command as follows. Hydra will systematically substitute `^USER^` and `^PASS^` with values from your wordlists, sending POST requests to the target and analyzing the responses for the specified failure condition. If a login attempt doesn't trigger the "Invalid credentials" message, Hydra will flag it as a potential success, revealing the valid credentials.
 
@@ -413,6 +413,6 @@ hydra -L top-usernames-shortlist.txt -P 2023-200_most_used_passwords.txt -f 154.
 * admin
 * zxcvbnm
 
-HTB{W3b\_L0gin\_Brut3F0rc3}
+HTB{W3b/_L0gin/_Brut3F0rc3}
 
 </details>

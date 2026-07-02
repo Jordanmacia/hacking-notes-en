@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Web Shell via Race Condition notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: file-arrow-up
@@ -29,10 +29,10 @@ layout:
 
 **Lab objective**
 
-This lab features a d的upload image feature with apparently robust validation. \
+This lab features a d的upload image feature with apparently robust validation. /
 However, it is possible to bypass this validation by using a **run condition** during processing of the file.
 
-The goal is to upload a web shell PHP, then use it to read the sensitive file:\
+The goal is to upload a web shell PHP, then use it to read the sensitive file:/
 `/home/carlos/secret`.
 
 **Context**

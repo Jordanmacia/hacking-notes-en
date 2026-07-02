@@ -1,4 +1,4 @@
----
+﻿---
 icon: magnifying-glass
 ---
 
@@ -156,12 +156,12 @@ As with GET parameters, manually testing POST parameter values would be ineffici
 ```bash
 jordanmacia@htb[/htb]$ ffuf -u http://IP:PORT/post.php -X POST -H "Content-Type: application/x-www-form-urlencoded" -d "y=FUZZ" -w /usr/share/seclists/Discovery/Web-Content/common.txt -mc 200 -v
 
-        /'___\  /'___\           /'___\       
-       /\ \__/ /\ \__/  __  __  /\ \__/       
-       \ \ ,__\\ \ ,__\/\ \/\ \ \ \ ,__\      
-        \ \ \_/ \ \ \_/\ \ \_\ \ \ \ \_/      
-         \ \_\   \ \_\  \ \____/  \ \_\       
-          \/_/    \/_/   \/___/    \/_/       
+        /'___/  /'___/           /'___/       
+       // /__/ // /__/  __  __  // /__/       
+       / / ,__// / ,__/// /// / / / ,__/      
+        / / /_/ / / /_// / /_/ / / / /_/      
+         / /_/   / /_/  / /____/  / /_/       
+          //_/    //_/   //___/    //_/       
 
        v2.1.0-dev
 ________________________________________________
@@ -215,8 +215,8 @@ ffuf -w /usr/share/SecLists/Discovery/Web-Content/common.txt -u "http://154.57.1
 ```
 {% endcode %}
 
-* OA\_HTML
-  * HTB{g3t\_fuzz1ng\_succ3ss}
+* OA/_HTML
+  * HTB{g3t/_fuzz1ng/_succ3ss}
 
 </details>
 
@@ -245,6 +245,6 @@ curl http://154.57.164.75:30575/post.php -d 'y=SUNWmc'
 ```
 {% endcode %}
 
-* HTB{p0st\_fuzz1ng\_succ3ss}
+* HTB{p0st/_fuzz1ng/_succ3ss}
 
 </details>

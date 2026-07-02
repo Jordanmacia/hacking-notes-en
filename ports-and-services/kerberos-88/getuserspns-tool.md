@@ -1,4 +1,4 @@
----
+﻿---
 icon: ticket
 description: Kerberoasting with Impacket GetUserSPNs.py to request and crack TGS tickets for SPN accounts.
 layout:
@@ -24,7 +24,7 @@ This command recovers a Ticket Granting Service (TGS) ticket for offline crackin
 GetUserSPNs.py active.htb/SVC_TGS:GPPstillStandingStrong2k18
 ```
 
-Add the `-request` parameter:\
+Add the `-request` parameter:/
 This option downloads TGS tickets directly for offline cracking.
 
 ```bash

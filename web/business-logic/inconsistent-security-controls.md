@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Inconsistent Security Controls notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: lightbulb
@@ -29,8 +29,8 @@ layout:
 
 **Lab objective**
 
-This lab has a logical flaw associated with inconsistent safety checks. \
-Arbitrary users can access administrative features normally reserved for company employees. \
+This lab has a logical flaw associated with inconsistent safety checks. /
+Arbitrary users can access administrative features normally reserved for company employees. /
 The goal is to access the administration panel and delete the user **carlos**.
 
 **Observation initiale**
@@ -48,7 +48,7 @@ Access to `/admin` is therefore restricted to users belonging to the **DontWanna
 A new user is registered using:
 
 * **User name**: `DontWannaCry` (already existing)
-* **Email address**: an address controlled by the attacker\
+* **Email address**: an address controlled by the attacker/
 `attacker@exploit-0a2500bc04ce231c81841ade012e0049.exploit-server.net`
 
 <figure><img src="../../.gitbook/assets/image (224).png" alt=""><figcaption></figcaption></figure>
@@ -90,7 +90,7 @@ There is no control over the legitimacy of this change.
 
 **Access to the administration interface**
 
-After changing the email, the user is now considered to belong to the domain **DontWannaCry**. \
+After changing the email, the user is now considered to belong to the domain **DontWannaCry**. /
 Access to the `/admin` interface is then allowed.
 
 <figure><img src="../../.gitbook/assets/image (229).png" alt=""><figcaption></figcaption></figure>

@@ -1,4 +1,4 @@
----
+﻿---
 icon: database
 layout:
   width: default
@@ -169,7 +169,7 @@ test' union select 1,2,group_concat(username,0x3a,password),4,5 from users-- -
 
 <div data-full-width="true"><figure><img src="../../.gitbook/assets/Pasted image 20230819204345.png" alt=""><figcaption></figcaption></figure></div>
 
-6. Ouvrons l'éditeur de texte **Nvim** et collons le texte copié, puis utilisons cette commande pour le formater correctement : `:%s/,/\r/g`
+6. Ouvrons l'éditeur de texte **Nvim** et collons le texte copié, puis utilisons cette commande pour le formater correctement : `:%s/,//r/g`
 7. Avec cette commande, ne conservons que les hachages et copions-les dans le **ClipBoart** : `cat data | awk '{print $2}' FS=":" | xclip -sel clip`
 
 <figure><img src="../../.gitbook/assets/Pasted image 20230819205327.png" alt="" width="563"><figcaption></figcaption></figure>

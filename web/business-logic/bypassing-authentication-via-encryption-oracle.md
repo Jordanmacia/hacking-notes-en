@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Bypassing Authentication via Encryption Oracle notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: lightbulb
@@ -141,7 +141,7 @@ This clearly indicates the use of **AES with padding**, operating in blocks of *
 
 #### Cipher Block Manipulation
 
-The problem encountered is the presence of invalid padding characters at the end of the message. \
+The problem encountered is the presence of invalid padding characters at the end of the message. /
 To remedy this, the injected chain is preceded by filling characters to align the blocks correctly:
 
 ```

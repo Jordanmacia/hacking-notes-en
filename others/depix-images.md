@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Offensive security notes for Depix Images, with practical commands,
   exploitation workflow, validation steps, and pentesting context.
@@ -49,9 +49,9 @@ cd Depix
 Then execute the command:
 
 ```bash
-python3 depix.py \
-    -p pixel.png \
-    -s images/searchimages/debruinseq_notepad_Windows10_closeAndSpaced.png \
+python3 depix.py /
+    -p pixel.png /
+    -s images/searchimages/debruinseq_notepad_Windows10_closeAndSpaced.png /
     -o /home/jordan/Desktop/password.png
 ```
 

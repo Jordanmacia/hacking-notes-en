@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   SameSite Strict Bypass via Client-Side Redirect notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: repeat
@@ -29,7 +29,7 @@ layout:
 
 The  change email  form of the lab is vulnerable to the CSRF. The aim is to change the victim's email address by hosting the exploit on the supplied exploit server.
 
-**Test access**\
+**Test access**/
 Account used in the lab: `wiener:peter`
 
 ### Observations Principales

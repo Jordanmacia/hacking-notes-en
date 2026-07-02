@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Sudo (double symbolic link) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: terminal
@@ -20,7 +20,7 @@ sudo --version
 ```
 
 ## Examples
-### SUDO - Clean\_synLink.sh
+### SUDO - Clean/_synLink.sh
 
 We are looking for a vulnerability that allows for privilege escalation. We discover a file with SUID permissions.
 

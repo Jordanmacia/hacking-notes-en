@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Underpass HackTheBox Easy Linux machine writeup covering UDP enumeration,
   Default Credentials [DaloRADIUS], password cracking, and privilege escalation
@@ -32,7 +32,7 @@ layout:
 **Skills:**
 
 * UDP Enumeration
-* Default Credentials \[DaloRADIUS]
+* Default Credentials /[DaloRADIUS]
 * Password Cracking
 * Privilege Escalation via SUDO (mosh-server)
 {% endhint %}
@@ -89,7 +89,7 @@ nmap -sU --top-ports 100 --open -vvv -n 10.10.11.48 -oG allPortsUDP
 
 <figure><img src="../../../.gitbook/assets/image (862).png" alt=""><figcaption></figcaption></figure>
 
-**UDP Service Version Scan :**\
+**UDP Service Version Scan :**/
 We target the identified ports for additional information:
 
 ```bash
@@ -107,7 +107,7 @@ nmap -sUCV -p161,1812,1813 10.10.11.48 -oN targetedUDP
 
 <figure><img src="../../../.gitbook/assets/image (847).png" alt="" width="563"><figcaption></figcaption></figure>
 
-**Scan directories with Gobuster:**\
+**Scan directories with Gobuster:**/
 We explore the website directories:
 
 ```bash
@@ -136,11 +136,11 @@ gobuster dir -u http://underpass.htb/daloradius/app/ -w /usr/share/SecLists/Disc
 
 <figure><img src="../../../.gitbook/assets/image (851).png" alt=""><figcaption></figcaption></figure>
 
-**Access with DaloRADIUS default credentials:**\
+**Access with DaloRADIUS default credentials:**/
 By testing the default credentials for RADIUS:
 
 * **Username:** `administrator`
-* **Password:** `radius`\
+* **Password:** `radius`/
   These credentials work on the operator panel.
 
 <figure><img src="../../../.gitbook/assets/image (852).png" alt=""><figcaption></figcaption></figure>
@@ -164,7 +164,7 @@ We use **CrackStation** to decrypt the hash:
 
 <figure><img src="../../../.gitbook/assets/image (854).png" alt=""><figcaption></figcaption></figure>
 
-**SSH connection:**\
+**SSH connection:**/
 With these credentials, we access the machine via SSH:
 
 ```bash

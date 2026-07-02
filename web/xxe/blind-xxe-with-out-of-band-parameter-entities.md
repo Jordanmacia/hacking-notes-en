@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Blind XXE with Out-of-Band XML Parameter Entities notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: file-code
@@ -29,10 +29,10 @@ layout:
 
 The  Check stock  feature of the lab analyzes XML entries. It **does not show** unexpected values and **locks** standard XML external entities on the server side.
 
-** Objective**\
+** Objective**/
 Exploit the XXE vulnerability blindly by forcing the XML parser to perform an external query (DNS / HTTP) to an OOB service (e.g. Burp Collaborator / Oastify) using a ** parameter entity**.
 
-1\) Classic external entity (locked)
+1/) Classic external entity (locked)
 
 Payload sent — a system entity referenced from an external URL, then called from `<productId>`:
 
@@ -53,7 +53,7 @@ Payload sent — a system entity referenced from an external URL, then called fr
 
 <figure><img src="../../.gitbook/assets/{5613B489-FDD2-4751-9492-545DC89FAD97}.png" alt=""><figcaption></figcaption></figure>
 
-2\) Attempt with parameter entity (OOB approach)
+2/) Attempt with parameter entity (OOB approach)
 
 To bypass the blocking, we test the use of a ** parameter entity** — the declaration uses `%` and then injects its contents into the DTD:
 

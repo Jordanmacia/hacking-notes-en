@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Active HackTheBox Easy Windows machine writeup covering SMB enumeration and privilege escalation, with practical commands, foothold analysis, and privilege escalation notes.
 icon: windows
@@ -32,7 +32,7 @@ layout:
 * Cracking and reading .PFX File (crackpkcs12)
 * Gaining SSL access with Evil-WinRM
 * Information Leakage - Reading the user's Powershell history (User Pivoting)
-* Abusing LAPS to get passwords (Get-LAPSPasswords.ps1) \[Privilege Escalation]
+* Abusing LAPS to get passwords (Get-LAPSPasswords.ps1) /[Privilege Escalation]
 {% endhint %}
 
 ## Reconnaissance:
@@ -49,7 +49,7 @@ Check VPN connectivity to ensure stable communication with the target machine.
 
 <figure><img src="../../../.gitbook/assets/image (2090).png" alt=""><figcaption></figcaption></figure>
 
-**Open Port Discovery with Nmap:**\
+**Open Port Discovery with Nmap:**/
 Enumerate open ports and export the results to the "allPorts" file in the Nmap directory:
 
 ```bash
@@ -58,12 +58,12 @@ nmap -p- --open -sS --min-rate 5000 -vvv -n -Pn 10.10.10.100 -oG allPorts
 
 <figure><img src="../../../.gitbook/assets/image (2091).png" alt=""><figcaption></figcaption></figure>
 
-**Analysis of open ports with extractport:**\
+**Analysis of open ports with extractport:**/
 Using the extractport function to in a concise format display open ports and copy them to the clipboard.
 
 <div data-full-width="true"><figure><img src="../../../.gitbook/assets/image (2092).png" alt=""><figcaption></figcaption></figure></div>
 
-**Port Version Scan with Nmap :**\
+**Port Version Scan with Nmap :**/
 Use Nmap to scan service versions and save the output in the "targeted" file:
 
 ```bash

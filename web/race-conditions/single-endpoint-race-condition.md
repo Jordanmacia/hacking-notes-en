@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Single-Endpoint Race Condition notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: stopwatch
@@ -31,7 +31,7 @@ layout:
 
 The email address change feature contains a **race condition** that allows you to associate an arbitrary address with our account.
 
-A user with the address **carlos@ginandjuice.shop** has a **pending invitation** to become an administrator, but **has not yet created an account**. \
+A user with the address **carlos@ginandjuice.shop** has a **pending invitation** to become an administrator, but **has not yet created an account**. /
 So if someone gets to **resell this address**, it automatically recovers the **admin rights**.
 
 ### Objective
@@ -41,14 +41,14 @@ So if someone gets to **resell this address**, it automatically recovers the **a
 3. Access the **Admin panel**.
 4. Delete user **carlos**.
 
-Provided credentials: **wiener:peter**\
+Provided credentials: **wiener:peter**/
 Access to an email client for addresses **@exploit-...exploit-server.net**.
 
 ### Normal Email Change Flow
 
 The first attempt is to change the e-mail to a controlled address:
 
-* New address:\
+* New address:/
   `wiener@exploit-0a10009b04efd21981a1bafc0102005d.exploit-server.net`
 
 <figure><img src="../../.gitbook/assets/{B9965F27-F99E-4E23-9E7D-9F2E94C7F043}.png" alt=""><figcaption></figcaption></figure>
@@ -59,7 +59,7 @@ Application response:
 
 <figure><img src="../../.gitbook/assets/{B366E8CE-D8D9-4D46-942E-63B9BB8FE44B}.png" alt=""><figcaption></figcaption></figure>
 
-An e-mail comes with a confirmation link, for example:\
+An e-mail comes with a confirmation link, for example:/
 `/confirm-email?user=wiener&token=ob0dI7AMlwX2Y2uw`
 
 Once the link is clicked:

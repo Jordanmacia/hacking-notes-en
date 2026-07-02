@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Monitorsthree HackTheBox Medium Linux machine writeup covering Subdomain
   enumeration, SQLI - Manual Time Based Blind Injection (Python Scripting), hash
@@ -38,7 +38,7 @@ layout:
 * Information Leakage
 * Internal Service Exploitation - Duplicati
 * Abusing Duplicati - Bypassing Login Authentication with Server Passphrase
-* Duplicati - Creating a backup for privileged reading and writing of files \[Privilege Escalation]
+* Duplicati - Creating a backup for privileged reading and writing of files /[Privilege Escalation]
 {% endhint %}
 
 ## Reconnaissance: <a href="#reconnaissance" id="reconnaissance"></a>
@@ -97,7 +97,7 @@ gobuster dir -u http://monitorsthree.htb -w /usr/share/SecLists/Discovery/Web-Co
 
 <figure><img src="../../../.gitbook/assets/image (1332).png" alt=""><figcaption></figcaption></figure>
 
-\*\* Search for files with specific extensions (PHP, HTML, TXT) in the admin directory:\*\*
+/*/* Search for files with specific extensions (PHP, HTML, TXT) in the admin directory:/*/*
 
 ```bash
 gobuster dir -u http://monitorsthree.htb/admin/ -w /usr/share/SecLists/Discovery/Web-Content/quickhits.txt -t 50 -b '' -x html,php,txt -s 200
@@ -159,7 +159,7 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(mess
 logger = logging.getLogger(__name__)
 
 def def_handler(sig, frame):
-    logger.info("\n\n[!] Exiting...\n")
+    logger.info("/n/n[!] Exiting.../n")
     sys.exit(1)
 
 signal.signal(signal.SIGINT, def_handler)
@@ -237,7 +237,7 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(mess
 logger = logging.getLogger(__name__)
 
 def def_handler(sig, frame):
-    logger.info("\n\n[!] Exiting...\n")
+    logger.info("/n/n[!] Exiting.../n")
     sys.exit(1)
 
 signal.signal(signal.SIGINT, def_handler)
@@ -318,7 +318,7 @@ if __name__ == '__main__':
     sqli(args.url, args.delay)
 ```
 
-#### **information\_schema, monitorthree\_db**
+#### **information/_schema, monitorthree/_db**
 
 <figure><img src="../../../.gitbook/assets/image (2774).png" alt=""><figcaption></figcaption></figure>
 
@@ -338,7 +338,7 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(mess
 logger = logging.getLogger(__name__)
 
 def def_handler(sig, frame):
-    logger.info("\n\n[!] Exiting...\n")
+    logger.info("/n/n[!] Exiting.../n")
     sys.exit(1)
 
 signal.signal(signal.SIGINT, def_handler)
@@ -439,7 +439,7 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(mess
 logger = logging.getLogger(__name__)
 
 def def_handler(sig, frame):
-    logger.info("\n\n[!] Exiting...\n")
+    logger.info("/n/n[!] Exiting.../n")
     sys.exit(1)
 
 signal.signal(signal.SIGINT, def_handler)
@@ -540,7 +540,7 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(mess
 logger = logging.getLogger(__name__)
 
 def def_handler(sig, frame):
-    logger.info("\n\n[!] Exiting...\n")
+    logger.info("/n/n[!] Exiting.../n")
     sys.exit(1)
 
 signal.signal(signal.SIGINT, def_handler)
@@ -649,7 +649,7 @@ We used **CrackStation** to crack hash passwords. The following credentials were
 
 <figure><img src="../../../.gitbook/assets/{99A84365-CAC2-4F99-B4C2-9ABCD5058FC7}.png" alt=""><figcaption></figcaption></figure>
 
-### \*\* List of sub-domains:\*\*
+### /*/* List of sub-domains:/*/*
 
 Using the Gobuster command to enumerate subdomains:
 
@@ -925,12 +925,12 @@ Now that we have access to the **Duplicati administration panel**, we will creat
 
 <figure><img src="../../../.gitbook/assets/{C581B276-030B-4F73-8D7F-FD97292E159D}.png" alt=""><figcaption></figcaption></figure>
 
-**Analysis of the Docker configuration**\
+**Analysis of the Docker configuration**/
 By observing the `docker-compose.yml` file, we find that the files are stored on the **source** directory of the host system, mounted in the container.
 
 <figure><img src="../../../.gitbook/assets/{107BE729-A34A-4F6E-B0DB-91C479FB46A3}.png" alt="" width="541"><figcaption></figcaption></figure>
 
-**Selection of target directory**\
+**Selection of target directory**/
 To ensure access to sensitive files, we set the destination of the **backup** on this directory by selecting:
 
 * **Source file**: `/source/home/marcus/`

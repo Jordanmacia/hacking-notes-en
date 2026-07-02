@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   XSS Reflected in the Canonical Tag notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
@@ -27,7 +27,7 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/cross-site-scripting/contexts/lab-canonical-link-tag" %}
 
-`canonical` tag that reflects in its `href` the value provided in the URL (the `<` and `>` angle brackets are escaped). \
+`canonical` tag that reflects in its `href` the value provided in the URL (the `<` and `>` angle brackets are escaped). /
 Purpose: Inject an executable **attribute** that calls `alert()` on the home page.
 
 * The source code shows that there is a `canonical` tag that takes `href` from what is put in the URL.

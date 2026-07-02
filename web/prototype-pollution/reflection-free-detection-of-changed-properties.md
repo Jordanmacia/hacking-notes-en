@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Reflection-Free Detection of Changed Properties notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code-branch
@@ -75,7 +75,7 @@ Typical response:
     "expose": true,
     "statusCode": 400,
     "status": 400,
-    "body": "{\"address_line_1\":\"Wiener HQ\",\"address_line_2\":\"One Wiener Way\",\"city\":\"Wienerville\",\"postcode\":\"BU1 1RP\",\"country\":\"UK\",\"sessionId\":\"P72CQIVn4eYngmsyw4efwGYTXt3RSMrU\r\n}",
+    "body": "{/"address_line_1/":/"Wiener HQ/",/"address_line_2/":/"One Wiener Way/",/"city/":/"Wienerville/",/"postcode/":/"BU1 1RP/",/"country/":/"UK/",/"sessionId/":/"P72CQIVn4eYngmsyw4efwGYTXt3RSMrU/r/n}",
     "type": "entity.parse.failed"
   }
 }

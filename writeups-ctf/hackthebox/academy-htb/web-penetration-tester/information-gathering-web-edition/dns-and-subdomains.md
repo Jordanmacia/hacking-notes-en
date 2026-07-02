@@ -1,4 +1,4 @@
----
+﻿---
 icon: network-wired
 ---
 
@@ -30,7 +30,7 @@ Imagine you want to visit a website like `www.example.com`. You type this friend
 
 The `hosts` file is a simple text file used to map hostnames to IP addresses, providing a manual method of domain name resolution that bypasses the DNS process. While DNS automates the translation of domain names to IP addresses, the `hosts` file allows for direct, local overrides. This can be particularly useful for development, troubleshooting, or blocking websites.
 
-The `hosts` file is located in `C:\Windows\System32\drivers\etc\hosts` on Windows and in `/etc/hosts` on Linux and MacOS. Each line in the file follows the format:
+The `hosts` file is located in `C:/Windows/System32/drivers/etc/hosts` on Windows and in `/etc/hosts` on Linux and MacOS. Each line in the file follows the format:
 
 Code: txt
 

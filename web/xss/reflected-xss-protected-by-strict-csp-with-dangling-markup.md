@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Reflected XSS Protected by a Very Strict CSP Attack by Dangling Markup notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
@@ -68,7 +68,7 @@ Content-Security-Policy: The page’s settings blocked an inline script (script-
 
 Observed CSP header:
 
-`content-security-policy`\
+`content-security-policy`/
 `default-src 'self';object-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none';`
 
 <figure><img src="../../.gitbook/assets/image (393).png" alt=""><figcaption></figcaption></figure>

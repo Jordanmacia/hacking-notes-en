@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Access to Private GraphQL Posts notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: diagram-project
@@ -45,7 +45,7 @@ Example of intercepted request:
 {% code overflow="wrap" expandable="true" %}
 ```graphql
 {
-  "query": "\nquery getBlogSummaries {\n    getAllBlogPosts {\n        image\n        title\n        summary\n        id\n    }\n}",
+  "query": "/nquery getBlogSummaries {/n    getAllBlogPosts {/n        image/n        title/n        summary/n        id/n    }/n}",
   "operationName": "getBlogSummaries"
 }
 ```
@@ -61,7 +61,7 @@ When you open an article, the application sends another query that retrieves the
 
 ```graphql
 {
-  "query": "\n    query getBlogPost($id: Int!) {\n        getBlogPost(id: $id) {\n            image\n            title\n            author\n            date\n            paragraphs\n        }\n    }",
+  "query": "/n    query getBlogPost($id: Int!) {/n        getBlogPost(id: $id) {/n            image/n            title/n            author/n            date/n            paragraphs/n        }/n    }",
   "operationName": "getBlogPost",
   "variables": {
     "id": 2

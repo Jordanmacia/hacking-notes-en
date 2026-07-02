@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Operating an Endpoint Exploiting an Endpoint Using Documentation notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: plug
@@ -29,21 +29,21 @@ layout:
 
 **Lab objective**
 
-The objective of this lab is to locate exposed API documentation and then to use an endpoint to remove the user **carlos**. \
+The objective of this lab is to locate exposed API documentation and then to use an endpoint to remove the user **carlos**. /
 A valid account is provided for testing:
 
 * **Credentials**: `wiener:peter`
 
 **Discovery of API documentation**
 
-Exploring the application identifies a route leading to a **REST API** containing its documentation. \
+Exploring the application identifies a route leading to a **REST API** containing its documentation. /
 This documentation clearly describes the available endpoints and even provides examples of ready-to-use requests, including in the form of **curl** commands.
 
 <figure><img src="../../.gitbook/assets/{F84034CF-B750-45B1-B1A0-18404C268350}.png" alt=""><figcaption></figcaption></figure>
 
 **Recovery of user information**
 
-From the documentation, it is observed that an endpoint allows a user to retrieve information by specifying his name. \
+From the documentation, it is observed that an endpoint allows a user to retrieve information by specifying his name. /
 The request provided provides user data **carlos**:
 
 * Request:
@@ -52,7 +52,7 @@ The request provided provides user data **carlos**:
 
 {% code overflow="wrap" %}
 ```bash
-curl -vgw "\n" -X GET 'https://0a73004e0348a82c81d3ca78004c00f7.web-security-academy.net/api/user/carlos'
+curl -vgw "/n" -X GET 'https://0a73004e0348a82c81d3ca78004c00f7.web-security-academy.net/api/user/carlos'
 ```
 {% endcode %}
 
@@ -70,7 +70,7 @@ curl -vgw "\n" -X GET 'https://0a73004e0348a82c81d3ca78004c00f7.web-security-aca
 
 **Deletion of the carlos user**
 
-Documentation also indicates that it is possible to delete a user via a dedicated request. \
+Documentation also indicates that it is possible to delete a user via a dedicated request. /
 Using the corresponding endpoint with the appropriate method:
 
 * Request:
@@ -79,7 +79,7 @@ Using the corresponding endpoint with the appropriate method:
 
 {% code overflow="wrap" %}
 ```bash
-curl -vgw "\n" -X DELETE 'https://0a73004e0348a82c81d3ca78004c00f7.web-security-academy.net/api/user/carlos' -d '{}'
+curl -vgw "/n" -X DELETE 'https://0a73004e0348a82c81d3ca78004c00f7.web-security-academy.net/api/user/carlos' -d '{}'
 ```
 {% endcode %}
 

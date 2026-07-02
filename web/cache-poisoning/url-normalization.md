@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   URL Normalization notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: face-woozy
@@ -27,7 +27,7 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/web-cache-poisoning/exploiting-implementation-flaws/lab-web-cache-poisoning-normalization" %}
 
-This lab contains a **XSS** vulnerability that is not directly exploitable, as the browser applies an automatic **dURL** encoding. \
+This lab contains a **XSS** vulnerability that is not directly exploitable, as the browser applies an automatic **dURL** encoding. /
 Therefore, the **Cache URL normalization process** must be used to exploit this flaw.
 
 The goal is to inject a payload that runs `alert(1)` into the victim's browser and then provide it with the malicious URL.
@@ -48,7 +48,7 @@ If an HTML tag is closed and a script is injected, it is interpreted as:
 
 #### 2) Problem Encountered
 
-If this URL is entered directly in the browser, the payload **n is not executed**. \
+If this URL is entered directly in the browser, the payload **n is not executed**. /
 The reason is that the browser **encodes automatically** special characters (`<`, `>`, `/`, etc.), which prevents script execution.
 
 <figure><img src="../../.gitbook/assets/{3A9DB60A-3A74-4826-80B7-FB0F49F6D1A2}.png" alt=""><figcaption></figcaption></figure>

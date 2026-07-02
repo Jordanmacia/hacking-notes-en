@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Subdomain enumeration techniques for discovering public DNS records,
   certificate transparency entries, indexed hosts, and exposed infrastructure.
@@ -42,7 +42,7 @@ gobuster vhost -u https://website.com --append-domain -w /usr/share/SecLists/Dis
 * **-u**: Specifies the URL of the target website.
 * **-w**: Sets the word file path to use for testing subdomains.
 * **-t**: Sets the number of threads (in this case, 100), which increases the search speed.
-* \| grep -v "403": ignore HTTP 403 responses.
+* /| grep -v "403": ignore HTTP 403 responses.
 
 <figure><img src="../.gitbook/assets/image (1081).png" alt=""><figcaption></figcaption></figure>
 
@@ -65,7 +65,7 @@ wfuzz -c -t 100 -w /usr/share/SecLists/Discovery/DNS/subdomains-top1million-5000
 
 > Sublist3r is a Python tool designed to enumerate website subdomains using OSINT. It uses many search engines such as Google, Yahoo, Bing, Baidu and Ask, and other sources like Netcraft, Virustotal, ThreatCrowd, DNSdumpster and ReverseDNS1.
 
-* **Sublist3r**: Tool for enumerating subdomains, for example:\
+* **Sublist3r**: Tool for enumerating subdomains, for example:/
   `sublist3r -d website.com`
 
 <figure><img src="../.gitbook/assets/image (622).png" alt="" width="518"><figcaption></figcaption></figure>

@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Time-Based Blind SQL Injection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
@@ -43,7 +43,7 @@ layout:
 ' || pg_sleep(10)-- -
 ```
 
-> Concrete example (cookie):\
+> Concrete example (cookie):/
 > `TrackingId=abc123' AND SLEEP(10)-- -` (MySQL)
 
 <figure><img src="../../.gitbook/assets/{1F29B9D6-1174-4B25-96AD-4470D154115D}.png" alt=""><figcaption></figcaption></figure>

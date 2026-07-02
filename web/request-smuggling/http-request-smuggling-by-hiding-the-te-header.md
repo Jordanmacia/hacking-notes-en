@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   HTTP Request Smuggling by Hiding the TE Header notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
@@ -31,10 +31,10 @@ This lab features a frontal server and an internal server. Both do not treat dup
 
 The objective is to **give a smuggled request to the back-end server** so that **the following request** interpreted by the server uses the **GPOST** method.
 
-**Note:**\
+**Note:**/
 Even if the lab supports HTTP/2, the solution is based on techniques that only work in **HTTP/1**, which must be manually selected in Burp Repeater.
 
-**Tip:**\
+**Tip:**/
 The length fields are delicate to adjust manually. The extension  HTTP Request Smuggler  of the BApp Store simplifies this work.
 
 #### **Behavior Analysis: the Front-end Favours Content-Length**

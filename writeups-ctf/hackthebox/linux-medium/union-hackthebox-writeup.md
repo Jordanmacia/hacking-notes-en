@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Union HackTheBox Medium Linux machine writeup covering SQLI (SQL Injection) -
   UNION Injection, SQLI - Read Files, HTTP Header Command Injection -
@@ -33,8 +33,8 @@ layout:
 
 * SQLI (SQL Injection) - UNION Injection
 * SQLI - Read Files
-* HTTP Header Command Injection - X-FORWARDED-FOR \[RCE]
-* Abusing sudoers privilege \[Privilege Escalation]
+* HTTP Header Command Injection - X-FORWARDED-FOR /[RCE]
+* Abusing sudoers privilege /[Privilege Escalation]
 {% endhint %}
 
 ## Recognition
@@ -228,7 +228,7 @@ uhc-11qual-global-pw
 
 ## **Privilege Escalation**
 
-### HTTP Header Command Injection - X-FORWARDED-FOR \[RCE]
+### HTTP Header Command Injection - X-FORWARDED-FOR /[RCE]
 
 If you look at the `firewall.php` file, you notice that it recovers the `HTTP_X_FORWARDED_FOR` header and uses it with `sudo` to execute a command:
 

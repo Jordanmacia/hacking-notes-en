@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   PermX HackTheBox Easy Linux machine writeup covering Subdomain enumeration,
   Chamilo exploitation, LINpeas enumeration system, and Sudoers escalation
@@ -243,7 +243,7 @@ sudo /opt/acl.sh mtz rw /home/mtz/sudoers_link
 
 <figure><img src="../../../.gitbook/assets/image (2249).png" alt=""><figcaption></figcaption></figure>
 
-We need to edit the "sudoers\_link" file, which will update the sudoers file, to give full rights to the mtz user.
+We need to edit the "sudoers/_link" file, which will update the sudoers file, to give full rights to the mtz user.
 
 ```bash
 mtz ALL=(ALL:ALL) ALL

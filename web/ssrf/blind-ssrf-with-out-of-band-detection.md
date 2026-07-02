@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Blind SSRF with Out-of-Band Detection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: server
@@ -27,12 +27,12 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/SSRF/blind/lab-out-of-band-detection" %}
 
-This lab uses an analysis module that performs an HTTP request to the URL in the **Referer** header when a product page is loaded. \
+This lab uses an analysis module that performs an HTTP request to the URL in the **Referer** header when a product page is loaded. /
 To solve the lab, you must use this behavior to trigger a request to the public server **Burp Collaborator**.
 
 <figure><img src="../../.gitbook/assets/image (344).png" alt=""><figcaption></figcaption></figure>
 
-We find that the page recovers the value of the header  Referer. \
+We find that the page recovers the value of the header  Referer. /
 The aim is therefore to redirect this request to our Collaborator body.
 
 Just send a query containing a malicious  Refererer, for example:

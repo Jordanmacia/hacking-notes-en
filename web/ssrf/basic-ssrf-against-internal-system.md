@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Basic SSRF Against an Internal System notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: server
@@ -27,7 +27,7 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/SSRF/lab-basic-SSRF-against-backend-system" %}
 
-This lab offers a stock verification feature that questions an internal service. \
+This lab offers a stock verification feature that questions an internal service. /
 The goal is to use this mechanism to analyze the internal range **192.168.0.X** looking for an administration interface on the port **8080**, then delete the user  carlos.
 
 #### **Analysis and Exploitation**

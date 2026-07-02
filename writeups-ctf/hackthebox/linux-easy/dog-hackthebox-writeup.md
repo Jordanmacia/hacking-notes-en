@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Dog HackTheBox Easy Linux machine writeup covering Extracting information from
   .git folder (information leakage), Authenticated remote code execution (CMS
@@ -34,7 +34,7 @@ layout:
 * Extracting information from .git folder (Information Leakage)
 * Authenticated Remote Code Execution (CMS Backdrop)
 * Pivoting (Password Reuse)
-* Sudo bee binary (Executing PHP Code) \[Privilege Escalation]
+* Sudo bee binary (Executing PHP Code) /[Privilege Escalation]
 {% endhint %}
 
 ## Reconnaissance:

@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Code HackTheBox Easy Linux machine writeup covering SSTI Exploit – Python Code
   Editor, SQLite Database Extraction & Hash Cracking, backy.sh Bypass via Path
@@ -33,7 +33,7 @@ layout:
 
 * SSTI Exploit – Python Code Editor
 * SQLite Database Extraction & Hash Cracking
-* backy.sh Bypass via Path Manipulation \[Privilege Escalation]
+* backy.sh Bypass via Path Manipulation /[Privilege Escalation]
 * Tar Archive Extraction from Root Directory
 {% endhint %}
 
@@ -224,7 +224,7 @@ fi
 
 allowed_paths=("/var/" "/home/")
 
-updated_json=$(/usr/bin/jq '.directories_to_archive |= map(gsub("\\.\\./"; ""))' "$json_file")
+updated_json=$(/usr/bin/jq '.directories_to_archive |= map(gsub("//.//./"; ""))' "$json_file")
 
 /usr/bin/echo "$updated_json" > "$json_file"
 

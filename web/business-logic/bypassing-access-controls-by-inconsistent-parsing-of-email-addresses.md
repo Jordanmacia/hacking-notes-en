@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Bypassing Access Controls by Inconsistent Parsing of Email Addresses notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: lightbulb
@@ -29,7 +29,7 @@ layout:
 
 #### Lab Description
 
-This lab implements email address validation to prevent registration with unauthorized domains. \
+This lab implements email address validation to prevent registration with unauthorized domains. /
 However, there is an inconsistency between the application-side validation logic and the library used to actually interpret email addresses.
 
 Using this difference in parsing, it is possible to sign up with an external email address while bypassing the restriction on the authorized domain, then access admin features and delete user **carlos**.

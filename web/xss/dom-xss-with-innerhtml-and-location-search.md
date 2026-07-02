@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   DOM XSS with innerHTML and location.search notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
@@ -45,18 +45,18 @@ if(query) {
 
 **Payloads tested**
 
-* Simple payload (not interpreted): \
+* Simple payload (not interpreted): /
 `<script>alert("XSS")</script>`
-* Test to insert an image element:\
-`<img src="test"</img>`\
+* Test to insert an image element:/
+`<img src="test"</img>`/
 (this does not trigger script execution since no event attribute is present)
 
 <figure><img src="../../.gitbook/assets/{50C1DB2A-BBDD-44E0-928A-257F04334961}.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/{24AED474-87F4-494A-AF22-B2D9ACC0341F}.png" alt=""><figcaption></figcaption></figure>
 
-Force loading error to trigger a `onerror` handler:\
-`<img src=0 onerror=alert("XSS")>` \
+Force loading error to trigger a `onerror` handler:/
+`<img src=0 onerror=alert("XSS")>` /
 (This payload uses the `onerror` event attribute to run `alert` when image loading fails)
 
 ```javascript

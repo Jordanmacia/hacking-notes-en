@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Server-side Parameter Pollution in the Query String notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: plug
@@ -27,7 +27,7 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/api-testing/server-side-parameter-pollution/lab-exploiting-server-side-parameter-pollution-in-the-query-string" %}
 
-**Lab objective**\
+**Lab objective**/
 Log in as administrator and then delete user **carlos**.
 
 #### Functionality Forgot Password
@@ -212,7 +212,7 @@ forgotPwdReady(() => {
 });
 ```
 
-This confirms the existence of a usable **reset\ token** parameter.
+This confirms the existence of a usable **reset/ token** parameter.
 
 #### Operating the `reset_token` Parameter
 

@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Developing a Custom Gadget Chain for Java Deserialization notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: box-open
@@ -350,7 +350,7 @@ rO0ABXNyACNkYXRhLnByb2R1Y3RjYXRhbG9nLlByb2R1Y3RUZW1wbGF0ZQAAAAAAAAABAgABTAACaWR0
 
 **SQL Injection Exploitation**
 
-1. **Determination of number of columns**\
+1. **Determination of number of columns**/
 → 8 columns identified
 
 ```java
@@ -363,7 +363,7 @@ rO0ABXNyACNkYXRhLnByb2R1Y3RjYXRhbG9nLlByb2R1Y3RUZW1wbGF0ZQAAAAAAAAABAgABTAACaWR0
 
 <figure><img src="../../.gitbook/assets/{078E73EB-5471-4D8E-94A1-1F3A3825C5BA}.png" alt=""><figcaption></figcaption></figure>
 
-**SELECT UNION TEST**\
+**SELECT UNION TEST**/
 → The fourth column is usable
 
 {% code overflow="wrap" %}

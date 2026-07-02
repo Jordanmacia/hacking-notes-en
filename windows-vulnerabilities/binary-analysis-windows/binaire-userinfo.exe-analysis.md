@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Analyser UserInfo.exe avec dnSpy pour comprendre son comportement et extraire
   des secrets.
@@ -22,7 +22,7 @@ Préparer l'environnement de lab, transférer l'archive et configurer la résolu
 ## Exécution contrôlée
 
 ```powershell
-.\UserInfo.exe find -first * -last *
+./UserInfo.exe find -first * -last *
 ```
 
 <figure><img src="../../.gitbook/assets/image (1534).png" alt=""><figcaption></figcaption></figure>

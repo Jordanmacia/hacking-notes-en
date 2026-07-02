@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Previse HackTheBox Easy Linux machine writeup covering Web enumeration,
   Execution After Redirect (EAR) Vulnerability - Skipping Redirects, PHP Source
@@ -38,7 +38,7 @@ layout:
 * Information Leakage
 * Database Enumeration
 * Cracking Hashes
-* Abusing Sudoers Privilege + PATH Hijacking \[Privilege Escalation]
+* Abusing Sudoers Privilege + PATH Hijacking /[Privilege Escalation]
 {% endhint %}
 
 ## Recognition
@@ -197,7 +197,7 @@ stty rows 44 columns 184
 We find a file containing credentials:
 
 * $user : root
-* $passwd : mySQL\_p@ssw0rd!:)
+* $passwd : mySQL/_p@ssw0rd!:)
 
 <figure><img src="../../../.gitbook/assets/image (662).png" alt=""><figcaption></figcaption></figure>
 

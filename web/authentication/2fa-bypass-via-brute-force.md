@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   2FA Bypass via Brute Force notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
@@ -27,8 +27,8 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/authentication/multi-factor/lab-2fa-bypass-using-a-brute-force-attack" %}
 
-This lab has two factors that are vulnerable to brute force attack. \
-User IDs are already known, but the 2FA verification code is not accessible. \
+This lab has two factors that are vulnerable to brute force attack. /
+User IDs are already known, but the 2FA verification code is not accessible. /
 The objective is to force the MFA code in order to access the account of **Carlos**.
 
 * **Victime**: `carlos`

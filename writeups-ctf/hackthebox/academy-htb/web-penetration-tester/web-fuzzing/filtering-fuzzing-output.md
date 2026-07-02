@@ -1,4 +1,4 @@
----
+﻿---
 icon: magnifying-glass
 ---
 
@@ -91,7 +91,7 @@ $ wenum -w wordlist.txt --sw 5-10 -u https://example.com/FUZZ
 $ wenum -w wordlist.txt --hs 10000 -u https://example.com/FUZZ
 
 # Filter for responses containing specific information:
-$ wenum -w wordlist.txt --sr "admin\|password" -u https://example.com/FUZZ
+$ wenum -w wordlist.txt --sr "admin/|password" -u https://example.com/FUZZ
 ```
 
 ### Feroxbuster
@@ -125,12 +125,12 @@ Throughout the module so far, you might have noticed some of the commands have b
 ```bash
 jordanmacia@htb[/htb]$ ffuf -u http://IP:PORT/post.php -X POST -H "Content-Type: application/x-www-form-urlencoded" -d "y=FUZZ" -w /usr/share/seclists/Discovery/Web-Content/common.txt -v
 
-        /'___\  /'___\           /'___\       
-       /\ \__/ /\ \__/  __  __  /\ \__/       
-       \ \ ,__\\ \ ,__\/\ \/\ \ \ \ ,__\      
-        \ \ \_/ \ \ \_/\ \ \_\ \ \ \ \_/      
-         \ \_\   \ \_\  \ \____/  \ \_\       
-          \/_/    \/_/   \/___/    \/_/       
+        /'___/  /'___/           /'___/       
+       // /__/ // /__/  __  __  // /__/       
+       / / ,__// / ,__/// /// / / / ,__/      
+        / / /_/ / / /_// / /_/ / / / /_/      
+         / /_/   / /_/  / /____/  / /_/       
+          //_/    //_/   //___/    //_/       
 
        v2.1.0-dev
 ________________________________________________
@@ -156,12 +156,12 @@ To illustrate the potential issue of not filtering, let's run the same scan whil
 jordanmacia@htb[/htb]$ ffuf -u http://IP:PORT/post.php -X POST -H "Content-Type: application/x-www-form-urlencoded" -d "y=FUZZ" -w /usr/share/seclists/Discovery/Web-Content/common.txt -v -mc all 
 
 
-        /'___\  /'___\           /'___\       
-       /\ \__/ /\ \__/  __  __  /\ \__/       
-       \ \ ,__\\ \ ,__\/\ \/\ \ \ \ ,__\      
-        \ \ \_/ \ \ \_/\ \ \_\ \ \ \ \_/      
-         \ \_\   \ \_\  \ \____/  \ \_\       
-          \/_/    \/_/   \/___/    \/_/       
+        /'___/  /'___/           /'___/       
+       // /__/ // /__/  __  __  // /__/       
+       / / ,__// / ,__/// /// / / / ,__/      
+        / / /_/ / / /_// / /_/ / / / /_/      
+         / /_/   / /_/  / /____/  / /_/       
+          //_/    //_/   //___/    //_/       
 
        v2.1.0-dev
 ________________________________________________
@@ -224,6 +224,6 @@ curl 'http://154.57.164.83:30315/post.php' -d 'y=SUNWmc'
 ```
 {% endcode %}
 
-* HTB{p0st\_fuzz1ng\_succ3ss}
+* HTB{p0st/_fuzz1ng/_succ3ss}
 
 </details>

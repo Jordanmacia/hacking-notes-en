@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Python Library Hijacking (hashlib) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: python
@@ -15,7 +15,7 @@ Python library hijacking abuses Python import resolution when a privileged scrip
 Start by confirming the local context and the exact misconfiguration before running the exploit path.
 
 ```bash
-python3 -c "import sys; print('\n'.join(sys.path))"
+python3 -c "import sys; print('/n'.join(sys.path))"
 find / -name '*.py' -writable 2>/dev/null
 ```
 

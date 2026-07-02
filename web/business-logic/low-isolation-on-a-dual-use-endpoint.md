@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Low Isolation on a Dual Use Endpoint notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: lightbulb
@@ -29,10 +29,10 @@ layout:
 
 **Description of lab**
 
-This lab is based on an erroneous assumption regarding the level of user privileges, based only on the parameters sent by the client. \
+This lab is based on an erroneous assumption regarding the level of user privileges, based only on the parameters sent by the client. /
 By exploiting a logical flaw in account management functionality, it is possible to take control of arbitrary accounts, including the administrator account.
 
-** Target:**\
+** Target:**/
 Access the admin account and delete user **carlos**.
 
 **Credentials provided:**
@@ -44,7 +44,7 @@ Access the admin account and delete user **carlos**.
 
 **Observation of password change mechanism**
 
-Once connected to the `wiener` account, a feature allows you to change the password. \
+Once connected to the `wiener` account, a feature allows you to change the password. /
 The request sent to the server is as follows:
 
 ```bash

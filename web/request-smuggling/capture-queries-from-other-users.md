@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Capture Queries from Other Users notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
@@ -27,11 +27,11 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/request-smuggling/exploiting/lab-capture-other-users-requests" %}
 
-The lab is setting up a front-end server and a back-end server. The front-end **does not support the chunked encoding**. \
-The objective is to **smuggler** a request to the back-end so that **the next user request** is **stored by the application**. \
+The lab is setting up a front-end server and a back-end server. The front-end **does not support the chunked encoding**. /
+The objective is to **smuggler** a request to the back-end so that **the next user request** is **stored by the application**. /
 Then, **recover this request** and use the **cookies of the victim** to access his account.
 
-The lab simulates a victim user: all the few POST requests sent, the victim executes his own request. \
+The lab simulates a victim user: all the few POST requests sent, the victim executes his own request. /
 Sometimes it is necessary to repeat the attack several times.
 
 > Although the lab allows the HTTP/2, the solution must use **HTTP/1** as some techniques are only possible in this protocol.
@@ -79,7 +79,7 @@ Content-Length: 130
 csrf=MWV1glEz7sP3FB0WKoGENl7Jk7EvMoqA&postId=6&comment=test&name=test&email=test%40test.com&website=http%3A%2F%2Ftest.com
 ```
 
-Result:\
+Result:/
 The smuggled query is treated as if it came from your own session, and the application publishes the comment.
 
 <figure><img src="../../.gitbook/assets/{8843211B-4439-42E0-9144-2F44B8B84C1B}.png" alt=""><figcaption></figcaption></figure>
@@ -111,7 +111,7 @@ Content-Length: 134
 csrf=MWV1glEz7sP3FB0WKoGENl7Jk7EvMoqA&postId=7&comment=HackedByJordan&name=test&email=test%40test.com&website=http%3A%2F%2Ftest.com
 ```
 
-and send a similar request. \
+and send a similar request. /
 When reloading, the app displays **Thanks for your comment**, indicating that the victim posted this comment.
 
 <figure><img src="../../.gitbook/assets/{E8F8B551-3EDC-4093-A704-DE678BE2280B}.png" alt=""><figcaption></figcaption></figure>
@@ -128,7 +128,7 @@ Content-Length: 1000
 csrf=MWV1glEz7sP3FB0WKoGENl7Jk7EvMoqA&postId=4&name=test&email=test%40test.com&website=http%3A%2F%2Ftest.com&comment=HACKED
 ```
 
-The next request sent by the victim is then absorbed into the body expected... \
+The next request sent by the victim is then absorbed into the body expected... /
 and becomes **consultable in the storage of the application**.
 
 <figure><img src="../../.gitbook/assets/{6876BA0B-A425-4EF5-9C57-A42417B48CEF}.png" alt=""><figcaption></figcaption></figure>

@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Brute Forcing a Persistent Session Cookie notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
@@ -27,10 +27,10 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/authentication/other-mechanisms/lab-brute-forcing-a-stay-logged-in-cookie" %}
 
-This lab allows users to stay connected even after they have closed their browsers. The cookie used for this feature is vulnerable to brute force. \
+This lab allows users to stay connected even after they have closed their browsers. The cookie used for this feature is vulnerable to brute force. /
 To solve the lab, you need to brute-force Carlos' cookie to access its  My account  page.
 
-**Provided credentials:** `wiener:peter`\
+**Provided credentials:** `wiener:peter`/
 ** Name of victim:** `carlos`
 
 {% embed URL="https://portswigger.net/web-security/authentication/auth-lab-passwords" %}

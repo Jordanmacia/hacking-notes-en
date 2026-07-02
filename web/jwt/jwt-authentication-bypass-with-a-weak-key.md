@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   JWT Authentication Bypass with a Weak Key notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: id-card
@@ -29,7 +29,7 @@ layout:
 
 **Description of lab**
 
-This lab uses a JWT-based session mechanism. \
+This lab uses a JWT-based session mechanism. /
 The secret key used to **sign and check tokens is extremely low**, allowing the **shrink easily** by using a list of common secrets.
 
 Objective:
@@ -38,7 +38,7 @@ Objective:
 *Forging a valid JWT with this key to access the `/admin` administration panel.
 * Delete user **carlos**.
 
-Provided credentials:\
+Provided credentials:/
 `wiener:peter`
 
 ** Initial JWT recovered**

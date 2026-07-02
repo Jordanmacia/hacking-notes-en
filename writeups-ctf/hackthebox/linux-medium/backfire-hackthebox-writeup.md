@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Backfire HackTheBox Medium Linux machine writeup covering information leakage
   (Yaotl file), Havoc-C2 exploitation (Port 40046), SSH Key Creation, and
@@ -96,7 +96,7 @@ We add this hostname in our `/etc/hosts` file for easier access.
 
 <figure><img src="../../../.gitbook/assets/image (2808).png" alt="" width="563"><figcaption></figcaption></figure>
 
-The **disable\ tls.path** file contains a patch to disable TLS on the WebSocket management port (40056) in Havoc. This patch replace "wss://" with "ws://" and removes the SSL configuration for both client and server. The author justifies this change by specifying that this port only accepts local connections via SSH forwarding, these reducing security risks. This patch also seems to be an irony on user **sergej**'s quick of work.
+The **disable/ tls.path** file contains a patch to disable TLS on the WebSocket management port (40056) in Havoc. This patch replace "wss://" with "ws://" and removes the SSL configuration for both client and server. The author justifies this change by specifying that this port only accepts local connections via SSH forwarding, these reducing security risks. This patch also seems to be an irony on user **sergej**'s quick of work.
 
 <figure><img src="../../../.gitbook/assets/image (2809).png" alt=""><figcaption></figcaption></figure>
 
@@ -341,7 +341,7 @@ We use the `--comment` field of `iptables` to inject our public key into a rule
 
 {% code overflow="wrap" %}
 ```bash
-sudo /usr/sbin/iptables -A INPUT -i lo -j ACCEPT -m comment --comment $'\nssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAcikYtchlCaD+kDGQOFivZDZ27BZ4QodyiLhBAkTgNl jordan@parrot\n'
+sudo /usr/sbin/iptables -A INPUT -i lo -j ACCEPT -m comment --comment $'/nssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAcikYtchlCaD+kDGQOFivZDZ27BZ4QodyiLhBAkTgNl jordan@parrot/n'
 ```
 {% endcode %}
 
@@ -353,7 +353,7 @@ We check that the rule has been added:
 
 <figure><img src="../../../.gitbook/assets/image (439).png" alt=""><figcaption></figcaption></figure>
 
-**Save in authorized\_keys file**
+**Save in authorized/_keys file**
 
 We save the iptables rules in a file which will be used as the root user's `authorized_keys` file:
 

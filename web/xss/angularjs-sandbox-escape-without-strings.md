@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   AngularJS Sandbox Escape without Strings notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
@@ -48,9 +48,9 @@ angular.module('labApp', []).controller('vulnCtrl',function($scope, $parse) {
 
 **Tentatives**
 
-* String test / $eval (not working): \
+* String test / $eval (not working): /
 `{{'a'.constructor.prototype.charAt=[].join;$eval('x=1} } };alert(1)//');}}`
-* Parsing can be broken by injecting via query string with `&`:\
+* Parsing can be broken by injecting via query string with `&`:/
 `&7+ 7` → `&7%2b7`
 
 <figure><img src="../../.gitbook/assets/image (3058).png" alt=""><figcaption></figcaption></figure>

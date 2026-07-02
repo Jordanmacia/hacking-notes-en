@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Delivery HackTheBox Easy Linux machine writeup covering Virtual Hosting
   enumeration, abusing Support Ticket System, Access to MatterMost, and
@@ -167,7 +167,7 @@ After validation, we connect with our credentials and access the Mattermost **ma
 In the **"Switch Channels"** section we find a message containing a username and password:
 
 * **Username**: `maildeliverer`
-* **Password**: Youve\_G0t\_Mail!
+* **Password**: Youve/_G0t/_Mail!
 
 <figure><img src="../../../.gitbook/assets/image (755).png" alt=""><figcaption></figcaption></figure>
 

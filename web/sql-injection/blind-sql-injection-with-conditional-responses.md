@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Blind SQL Injection with Conditional Responses notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
@@ -92,7 +92,7 @@ from pwn import *
 import requests, signal, time, pdb, sys, string
 
 def def_handler(sig, frame):
-    print("\nExiting...\n")
+    print("/nExiting.../n")
     sys.exit(1)
 
 # Ctrl + C

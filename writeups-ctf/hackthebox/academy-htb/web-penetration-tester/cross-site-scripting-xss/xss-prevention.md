@@ -1,4 +1,4 @@
----
+﻿---
 icon: code
 ---
 
@@ -22,7 +22,7 @@ For example, in the exercise of the `XSS Discovery` section, we saw that the web
 
 ```javascript
 function validateEmail(email) {
-    const re = /^(([^<>()[\]\\.,;:\s@\"]+(\.[^<>()[\]\\.,;:\s@\"]+)*)|(\".+\"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/;
+    const re = /^(([^<>()[/]//.,;:/s@/"]+(/.[^<>()[/]//.,;:/s@/"]+)*)|(/".+/"))@((/[[0-9]{1,3}/.[0-9]{1,3}/.[0-9]{1,3}/.[0-9]{1,3}/])|(([a-zA-Z/-0-9]+/.)+[a-zA-Z]{2,}))$/;
     return re.test($("#login input[name=email]").val());
 }
 ```
@@ -40,7 +40,7 @@ Code: javascript
 let clean = DOMPurify.sanitize( dirty );
 ```
 
-This will escape any special characters with a backslash `\`, which should help ensure that a user does not send any input with special characters (like JavaScript code), which should prevent vulnerabilities like DOM XSS.
+This will escape any special characters with a backslash `/`, which should help ensure that a user does not send any input with special characters (like JavaScript code), which should prevent vulnerabilities like DOM XSS.
 
 **Direct Input**
 

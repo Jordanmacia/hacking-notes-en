@@ -1,6 +1,6 @@
----
+﻿---
 description: >-
-  Analyse de binaires Windows pour retrouver des identifiants, endpoints ou
+  Analyse de binaires Windows pour retrouver des credentials, endpoints ou
   comportements utiles.
 hidden: true
 icon: file-code

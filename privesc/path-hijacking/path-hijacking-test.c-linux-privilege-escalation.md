@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   PATH Hijacking (test.c) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: route
@@ -29,9 +29,9 @@ Create a file in the **/tmp/test.c** directory with the following content:
 
 int main(){
 	setuid(0);
-	printf("\n[+] Currently we are the next user: \n\n");
+	printf("/n[+] Currently we are the next user: /n/n");
 	system("/usr/bin/whoami");
-	printf("\n[+] Currently we are the next user: \n\n");
+	printf("/n[+] Currently we are the next user: /n/n");
 	system("whoami");
 	return 0;
 }

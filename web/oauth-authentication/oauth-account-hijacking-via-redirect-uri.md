@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   OAuth Account Hijacking via redirect_uri notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
@@ -23,7 +23,7 @@ layout:
 ---
 # OAuth Account Hijacking via redirect_uri
 
-### OAuth Account Hijacking via Redirect\_uri
+### OAuth Account Hijacking via Redirect/_uri
 
 {% embed URL="https://portswigger.net/web-security/OAuth/lab-OAuth-account-hijacking-via-redirect-uri" %}
 

@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Injection Into the Cache Key notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: face-woozy
@@ -35,7 +35,7 @@ We need to combine multiple faults (including **cache key injection**) to execut
 
 #### Reconnaissance
 
-1\) Login behavior
+1/) Login behavior
 
 * We have a connection panel.
 * After login, we are redirected to **`/login/?lang=en`**.
@@ -43,7 +43,7 @@ We need to combine multiple faults (including **cache key injection**) to execut
 
 <figure><img src="../../.gitbook/assets/{CFDA343D-18D9-4A4E-B201-AD2D2F448C34}.png" alt=""><figcaption></figcaption></figure>
 
-2\) Reflection of the `lang` parameter
+2/) Reflection of the `lang` parameter
 
 * Our entry appears in the answer via `lang`:
 * Example: **`/login/?lang=HELLLOOOO`**

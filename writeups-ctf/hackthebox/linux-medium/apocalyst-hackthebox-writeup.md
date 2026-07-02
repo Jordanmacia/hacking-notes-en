@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Apocalyst HackTheBox Medium Linux machine writeup covering Wordpress
   enumeration, Image Stego Challenge - Steghide, information leakage - User
@@ -34,8 +34,8 @@ layout:
 * Wordpress Enumeration
 * Image Stego Challenge - Steghide
 * Information Leakage - User Enumeration
-* WordPress Exploitation - Theme Editor \[RCE]
-* Abusing misconfigured permissions \[Privilege Escalation]
+* WordPress Exploitation - Theme Editor /[RCE]
+* Abusing misconfigured permissions /[Privilege Escalation]
 {% endhint %}
 
 ## Recognition

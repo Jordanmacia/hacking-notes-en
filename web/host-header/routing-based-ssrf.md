@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Routing Based SSRF notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: globe
@@ -29,7 +29,7 @@ layout:
 
 **Description of lab**
 
-This lab has a **SSRF type vulnerability based on routing**, exploitable via **cabecera Host**. \
+This lab has a **SSRF type vulnerability based on routing**, exploitable via **cabecera Host**. /
 The application relies on the value of the `Host` field to determine the destination of requests, allowing access to unexposed internal resources.
 
 Objective:
@@ -39,7 +39,7 @@ Objective:
 
 **Observation initiale**
 
-The `/admin` access point is not accessible from outside. \
+The `/admin` access point is not accessible from outside. /
 However, the application relays requests according to the value of the `Host` field, allowing the request to be redirected to internal addresses.
 
 **Step 1 – Internal Network Scan**

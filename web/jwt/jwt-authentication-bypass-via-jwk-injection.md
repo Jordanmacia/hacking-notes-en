@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   JWT Authentication Bypass via JWK Injection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: id-card
@@ -29,7 +29,7 @@ layout:
 
 **Description of lab**
 
-This lab uses a JWT-based authentication mechanism to manage sessions. \
+This lab uses a JWT-based authentication mechanism to manage sessions. /
 The server accepts the **`jwk`** parameter in the JWT header, which allows you to directly embed the public key used to check the signature.
 
 However, implementation is vulnerable: the server **does not check if the JWK key provided comes from a reliable source**. It is therefore possible to forge a token signed with its own pair of keys.
@@ -70,7 +70,7 @@ Payload :
 
 **Generation of a new pair of RSA keys**
 
-Using **JWT Editor**, a new RSA key is generated. \
+Using **JWT Editor**, a new RSA key is generated. /
 This key includes:
 
 * `n` (modulus)
@@ -127,7 +127,7 @@ The server accepts this key without checking its origin.
 
 **Token Signing**
 
-The JWT is signed with the previously generated private key. \
+The JWT is signed with the previously generated private key. /
 The signature is therefore valid **according to the JWK key embedded** in the header.
 
 <figure><img src="../../.gitbook/assets/image (133).png" alt=""><figcaption></figcaption></figure>
@@ -140,7 +140,7 @@ eyJraWQiOiI5MWEyOTgxNi1mYjIyLTRlNmEtYTg1Ny1lNThhYWI4MmZlYmMiLCJ0eXAiOiJKV1QiLCJh
 
 **Result**
 
-Server accepts forged JWT. \
+Server accepts forged JWT. /
 Access to the `/admin` panel is granted with the admin privileges.
 
 User **carlos** can then be deleted, which validates the lab

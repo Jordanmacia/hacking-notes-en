@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Information Disclosure in Error Messages notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: eye
@@ -29,7 +29,7 @@ layout:
 
 **Lab objective**
 
-This lab is based on too verbose ** error messages** which reveal sensitive information about the application. \
+This lab is based on too verbose ** error messages** which reveal sensitive information about the application. /
 The objective is to identify and submit the version of a vulnerable third party framework** used by the server.
 
 **Observation initiale**

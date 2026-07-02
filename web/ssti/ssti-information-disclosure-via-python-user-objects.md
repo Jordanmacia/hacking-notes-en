@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   SSTI Information Disclosure via Python User Objects notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: brackets-curly
@@ -27,7 +27,7 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/server-side-template-injection/exploiting/lab-server-side-template-injection-with-information-disclosure-via-user-supplied-objects" %}
 
-The goal of the lab is to use an SSTI caused by the way an object has passed to the template to retrieve sensitive data, especially the secret key of the framework. \
+The goal of the lab is to use an SSTI caused by the way an object has passed to the template to retrieve sensitive data, especially the secret key of the framework. /
 We have an account: `content-manager: C0nt3ntM4n4g3r`.
 
 #### Analysis and Identification of ITST
@@ -44,7 +44,7 @@ The first step is to cause an error in the template engine with the following ex
 
 {% embed URL="https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Server%20Side%20Template%20Injection/Python.md#django---basic-injection" %}
 
-Then try to display more debugging information by injecting:\
+Then try to display more debugging information by injecting:/
 `{% debug %}`
 
 ```python
@@ -57,7 +57,7 @@ Then try to display more debugging information by injecting:\
 
 #### Recovery of Secret Key
 
-* Since the object passed to the template gives access to the configuration, one tries to read directly the secret key of the framework via the parameters: \
+* Since the object passed to the template gives access to the configuration, one tries to read directly the secret key of the framework via the parameters: /
 `{{settings.SECRET_KEY}}`
 
 ```python

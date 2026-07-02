@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Authentication Bypass via Host Header notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: globe
@@ -29,10 +29,10 @@ layout:
 
 **Description of lab**
 
-This lab is based on a bad server-side hypothesis: the user privilege level is determined based on the HTTP header value **Host**. \
+This lab is based on a bad server-side hypothesis: the user privilege level is determined based on the HTTP header value **Host**. /
 By handling this header it is possible to access features reserved for the administrator.
 
-** Target:**\
+** Target:**/
 Go to the admin panel and delete user **carlos**.
 
 ** Initial behaviour observed**
@@ -52,7 +52,7 @@ Response: unauthorized access
 
 **Vulnerability analysis**
 
-The application seems to grant high privileges when the request comes from a host considered to be "internal" or trustworthy, e.g. **localhost**. \
+The application seems to grant high privileges when the request comes from a host considered to be "internal" or trustworthy, e.g. **localhost**. /
 No additional verification is performed to confirm the actual origin of the request.
 
 ```http

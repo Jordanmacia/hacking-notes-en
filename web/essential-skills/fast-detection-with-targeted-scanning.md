@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Fast Detection with Targeted Scanning notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: suitcase
@@ -29,7 +29,7 @@ layout:
 
 #### Lab Context
 
-This lab contains a vulnerability to **read arbitrary files on the server**. \
+This lab contains a vulnerability to **read arbitrary files on the server**. /
 The goal is to **recover the contents of the `/etc/passwd` file in less than 10 minutes**.
 
 Due to this time constraint, it is recommended to use **Burp Scanner** rather than a full application audit.

@@ -1,4 +1,4 @@
----
+﻿---
 icon: shield-halved
 ---
 
@@ -50,7 +50,7 @@ However, when processing an integrated database, a concept is required to link o
 
 For example, we can have a `users` table in a relational database containing columns like `id`, `username`, `first_name`, `last_name`, and others. The `id` can be used as the table key. Another table, `posts`, may contain posts made by all users, with columns like `id`, `user_id`, `date`, `content`, and so on.
 
-![Database schema diagram showing 'users' table with columns: id, username, first\_name, last\_name, and 'posts' table with columns: id, user\_id, date, content. Arrows indicate relationships between user\_id in 'posts' and id in 'users'.](https://academy.hackthebox.com/storage/modules/75/web_apps_relational_db.jpg)
+![Database schema diagram showing 'users' table with columns: id, username, first/_name, last/_name, and 'posts' table with columns: id, user/_id, date, content. Arrows indicate relationships between user/_id in 'posts' and id in 'users'.](https://academy.hackthebox.com/storage/modules/75/web_apps_relational_db.jpg)
 
 We can link the `id` from the `users` table to the `user_id` in the `posts` table to retrieve the user details for each post without storing all user details with each post. A table can have more than one key, as another column can be used as a key to link with another table. So, for example, the `id` column can be used as a key to link the `posts` table to another table containing comments, each of which belongs to a particular post, and so on.
 

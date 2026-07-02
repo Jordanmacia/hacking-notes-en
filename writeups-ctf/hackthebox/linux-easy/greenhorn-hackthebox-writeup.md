@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Greenhorn HackTheBox Easy Linux machine writeup covering Discovering embedded
   passwords in Git repositories, Unhashed SHA-512 passwords, Pluck exploitation,
@@ -202,9 +202,9 @@ cd Depix
 Next, we execute the command:
 
 ```bash
-python3 depix.py \
-    -p pixel.png \
-    -s images/searchimages/debruinseq_notepad_Windows10_closeAndSpaced.png \
+python3 depix.py /
+    -p pixel.png /
+    -s images/searchimages/debruinseq_notepad_Windows10_closeAndSpaced.png /
     -o /home/jordan/Desktop/password.png
 ```
 

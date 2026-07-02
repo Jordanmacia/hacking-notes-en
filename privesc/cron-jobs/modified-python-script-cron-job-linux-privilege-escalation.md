@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Cron Jobs - Modified Script (Python) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: clock
@@ -31,7 +31,7 @@ old_process=$(ps -eo user,command)
 
 while true; do
 	new_process=$(ps -eo user,command)
-	diff <(echo "$old_process") <(echo "$new_process") | grep "[\>\<]" | grep -vE "script|command|kworker"
+	diff <(echo "$old_process") <(echo "$new_process") | grep "[/>/<]" | grep -vE "script|command|kworker"
 	old_process=$new_process
 done
 ```

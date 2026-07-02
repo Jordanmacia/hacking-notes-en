@@ -1,6 +1,6 @@
----
+﻿---
 description: >-
-  Rechercher des identifiants Windows dans les fichiers de déploiement et de
+  Rechercher des credentials Windows dans les fichiers de déploiement et de
   configuration.
 icon: file-lines
 ---
@@ -8,14 +8,14 @@ icon: file-lines
 # Identifiants dans les fichiers Windows
 
 {% hint style="info" %}
-Windows peut conserver des identifiants dans des fichiers de déploiement, de réponse ou de configuration. Ces fichiers sont particulièrement intéressants après un accès local limité.
+Windows peut conserver des credentials dans des fichiers de déploiement, de réponse ou de configuration. Ces fichiers sont particulièrement intéressants après un accès local limité.
 {% endhint %}
 
 ## Fichiers à vérifier
 
 ```
-C:\Windows\Panther\unattend.xml
-C:\Windows\Panther\Autounattend.xml
+C:/Windows/Panther/unattend.xml
+C:/Windows/Panther/Autounattend.xml
 ```
 
 Si un mot de passe est stocké en clair, il peut être réutilisable. Si l'attribut `plaintext` vaut `false`, le secret est chiffré et doit être traité différemment.

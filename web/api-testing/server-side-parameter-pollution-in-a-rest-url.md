@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Server-Side Parameter Pollution in a REST URL notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: plug
@@ -27,7 +27,7 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/api-testing/server-side-parameter-pollution/lab-exploiting-server-side-parameter-pollution-in-rest-URL" %}
 
-**Lab objective**\
+**Lab objective**/
 Log in as an administrator** and delete user**carlos**.
 
 #### 1. Functionality « Forgot Password »
@@ -167,7 +167,7 @@ Answer:  Not Found  error from API server.
 {% code overflow="wrap" %}
 ```json
 {
-  "error": "Unexpected response from API server:\n<html>\n<head>\n    <meta charset=\"UTF-8\">\n    <title>Not Found<\/title>\n<\/head>\n<body>\n    <h1>Not found<\/h1>\n    <p>The URL that you requested was not found.<\/p>\n<\/body>\n<\/html>\n"
+  "error": "Unexpected response from API server:/n<html>/n<head>/n    <meta charset=/"UTF-8/">/n    <title>Not Found<//title>/n<//head>/n<body>/n    <h1>Not found<//h1>/n    <p>The URL that you requested was not found.<//p>/n<//body>/n<//html>/n"
 }
 ```
 {% endcode %}
@@ -194,7 +194,7 @@ me deucle openapi.jsojn con mucho length
 
 ```json
 {
-  "error": "Unexpected response from API server:\n{\n  \"openapi\": \"3.0.0\",\n  \"info\": {\n    \"title\": \"User API\",\n    \"version\": \"2.0.0\"\n  },\n  \"paths\": {\n    \"/api/internal/v1/users/{username}/field/{field}\": {\n      \"get\": {\n        \"tags\": [\n          \"users\"\n        ],\n        \"summary\": \"Find user by username\",\n        \"description\": \"API Version 1\",\n        \"parameters\": [\n          {\n            \"name\": \"username\",\n            \"in\": \"path\",\n            \"description\": \"Username\",\n            \"required\": true,\n            \"schema\": {\n        ..."
+  "error": "Unexpected response from API server:/n{/n  /"openapi/": /"3.0.0/",/n  /"info/": {/n    /"title/": /"User API/",/n    /"version/": /"2.0.0/"/n  },/n  /"paths/": {/n    /"/api/internal/v1/users/{username}/field/{field}/": {/n      /"get/": {/n        /"tags/": [/n          /"users/"/n        ],/n        /"summary/": /"Find user by username/",/n        /"description/": /"API Version 1/",/n        /"parameters/": [/n          {/n            /"name/": /"username/",/n            /"in/": /"path/",/n            /"description/": /"Username/",/n            /"required/": true,/n            /"schema/": {/n        ..."
 }
 ```
 

@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Client-Side Prototype Pollution via Browser APIs notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code-branch
@@ -29,7 +29,7 @@ layout:
 
 #### Lab Context
 
-This lab is vulnerable to a **DOM XSS** triggered via a **client-side prototype pollution**. \
+This lab is vulnerable to a **DOM XSS** triggered via a **client-side prototype pollution**. /
 The developers have identified a potential gadget and tried to fix it, but it is possible to **circle the patch**.
 
 Objective:
@@ -56,7 +56,7 @@ In the browser console:
 console.log({}.foo)
 ```
 
-Result: `bar`\
+Result: `bar`/
 This confirms that one manages to inject a property into the global prototype.
 
 <figure><img src="../../.gitbook/assets/image (123).png" alt=""><figcaption></figcaption></figure>

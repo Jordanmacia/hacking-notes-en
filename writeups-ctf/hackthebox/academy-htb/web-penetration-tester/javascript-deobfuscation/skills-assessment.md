@@ -1,4 +1,4 @@
----
+﻿---
 icon: code
 ---
 
@@ -26,7 +26,7 @@ curl -s http://154.57.164.67:30750/ | grep "<script"
 
 <summary>Once you find the JavaScript code, try to run it to see if it does any interesting functions. Did you get something in return?</summary>
 
-* HTB{j4v45cr1p7\_3num3r4710n\_15\_k3y}
+* HTB{j4v45cr1p7/_3num3r4710n/_15/_k3y}
 
 </details>
 
@@ -34,7 +34,7 @@ curl -s http://154.57.164.67:30750/ | grep "<script"
 
 <summary>As you may have noticed, the JavaScript code is obfuscated. Try applying the skills you learned in this module to deobfuscate the code, and retrieve the 'flag' variable.</summary>
 
-* HTB{n3v3r\_run\_0bfu5c473d\_c0d3!}
+* HTB{n3v3r/_run/_0bfu5c473d/_c0d3!}
 
 </details>
 
@@ -68,6 +68,6 @@ curl -s -X POST http://154.57.164.67:30750/keys.php -d "key=API_p3n_73571n6_15_f
 ```
 {% endcode %}
 
-* HTB{r34dy\_70\_h4ck\_my\_w4y\_1n\_2\_HTB}
+* HTB{r34dy/_70/_h4ck/_my/_w4y/_1n/_2/_HTB}
 
 </details>

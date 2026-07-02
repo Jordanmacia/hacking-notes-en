@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Remote Code Execution via Server Side Prototype Pollution notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code-branch
@@ -36,7 +36,7 @@ layout:
 
 #### Vulnerable Point of Entry: Address Update
 
-The  update address  function accepts a JSON. \
+The  update address  function accepts a JSON. /
 It can include pollution via `constructor.prototype` (proof that fusion is dangerous):
 
 ```json
@@ -101,13 +101,13 @@ And the server answers with:
 }
 ```
 
-Key observation: in the background, it seems that a Node.js process launches these tasks via a **child\ process** mechanism.
+Key observation: in the background, it seems that a Node.js process launches these tasks via a **child/ process** mechanism.
 
 {% embed URL="https://nodejs.org/api/child_process.HTML" %}
 
 #### Exploitation : Injecter Des Arguments Node via `execArgv`
 
-In Node.js, some executions can pass arguments to runtime via `execArgv`. \
+In Node.js, some executions can pass arguments to runtime via `execArgv`. /
 Idea: pollute `Object.prototype.execArgv` to inject a `--eval=...` that executes a system command via `child_process.execSync`.
 
 ```javascript

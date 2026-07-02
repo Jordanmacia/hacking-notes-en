@@ -35,8 +35,8 @@ layout:
 They are used to find more quickly:
 
 * specific paths;
-* des mauvaises configurations ;
+* misconfigurations;
 * privileged users;
 * sensitive groups;
-* des relations dangereuses ;
+* dangerous relationships;
 * poorly configured delegations.

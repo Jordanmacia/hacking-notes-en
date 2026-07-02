@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Race Conditions that Bypass Limits notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: stopwatch
@@ -66,7 +66,7 @@ csrf=7QYFGBaACc8P5YOfUHR4S85oo95uA0Vb&coupon=PROMO20
 
 <figure><img src="../../.gitbook/assets/{7930725F-7452-4FEB-9AE5-5A3B6689234F}.png" alt="" width="563"><figcaption></figcaption></figure>
 
-* Duplicate the request tab \~20 times (**Duplicate tab**).
+* Duplicate the request tab /~20 times (**Duplicate tab**).
 
 <figure><img src="../../.gitbook/assets/{584C98C5-87B5-4093-BA1A-FDFF28468AC2}.png" alt=""><figcaption></figcaption></figure>
 
@@ -76,7 +76,7 @@ Send requests **in parallel**.
 
 <figure><img src="../../.gitbook/assets/{E6CDA436-5E4B-491A-ACA0-74973BB14353}.png" alt=""><figcaption></figcaption></figure>
 
-The result is that most requests are **validated**, and the total becomes **\~37**, which allows you to purchase despite the original price ($1300) and the limited credit.
+The result is that most requests are **validated**, and the total becomes **/~37**, which allows you to purchase despite the original price ($1300) and the limited credit.
 
 <figure><img src="../../.gitbook/assets/{BF3732E3-06D8-4A81-B5B6-2190386B9AC9}.png" alt=""><figcaption></figcaption></figure>
 

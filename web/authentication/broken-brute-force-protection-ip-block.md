@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Broken Brute-Force Protection with IP-Based Blocking notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
@@ -25,7 +25,7 @@ layout:
 
 ### Broken Brute-force Protection, IP Block
 
-This lab has a logical flaw in its protection against brute force attacks. \
+This lab has a logical flaw in its protection against brute force attacks. /
 The goal is to **strengthen the victim's password** and then log in to his account.
 
 * **Provided credentials:** wiener / peter

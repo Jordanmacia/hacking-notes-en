@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Information Disclosure via Version Control History notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: eye
@@ -29,7 +29,7 @@ layout:
 
 **Description of lab**
 
-This lab exposes sensitive information through the history of a version control repository. \
+This lab exposes sensitive information through the history of a version control repository. /
 The goal is to retrieve the user's password **administrator**, then log in with this account to delete user **carlos**.
 
 **Initial analysis**
@@ -44,7 +44,7 @@ This indicates that the complete Git repository is publicly displayed, potential
 
 **Exploitation**
 
-**Extraction of Git Deposit**\
+**Extraction of Git Deposit**/
 The  git-dumper  tool is used to download the contents of the `.git` directory:
 
 ```bash
@@ -53,7 +53,7 @@ git-dumper https://0a7800030384626580b39ee5001e00b1.web-security-academy.net/.gi
 
 <figure><img src="../../.gitbook/assets/image (208).png" alt=""><figcaption></figcaption></figure>
 
-**Analysis of commit history**\
+**Analysis of commit history**/
 Once the repository has been reconstructed locally, the history of the commit is consulted:
 
 ```bash
@@ -64,7 +64,7 @@ The analysis reveals that a commit contains the removal of an administrator pass
 
 <figure><img src="../../.gitbook/assets/image (209).png" alt=""><figcaption></figcaption></figure>
 
-**Inspection of differences**\
+**Inspection of differences**/
 The exact content of this commit is reviewed to identify the deleted information:
 
 ```bash

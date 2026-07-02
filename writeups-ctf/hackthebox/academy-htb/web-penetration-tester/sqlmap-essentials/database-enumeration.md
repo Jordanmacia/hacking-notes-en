@@ -1,4 +1,4 @@
----
+﻿---
 icon: database
 ---
 
@@ -39,7 +39,7 @@ Code: xml
     ...SNIP...
 ```
 
-For example, if a user wants to retrieve the "banner" (switch `--banner`) for the target based on MySQL DBMS, the `VERSION()` query will be used for such purpose.\
+For example, if a user wants to retrieve the "banner" (switch `--banner`) for the target based on MySQL DBMS, the `VERSION()` query will be used for such purpose./
 In case of retrieval of the current user name (switch `--current-user`), the `CURRENT_USER()` query will be used.
 
 Another example is retrieving all the usernames (i.e., tag `<users>`). There are two queries used, depending on the situation. The query marked as `inband` is used in all non-blind situations (i.e., UNION-query and error-based SQLi), where the query results can be expected inside the response itself. The query marked as `blind`, on the other hand, is used for all blind situations, where data has to be retrieved row-by-row, column-by-column, and bit-by-bit.
@@ -151,7 +151,7 @@ Table: users
 
 The console output shows that the table is dumped in formatted CSV format to a local file, `users.csv`.
 
-Tip: Apart from default CSV, we can specify the output format with the option \`--dump-format\` to HTML or SQLite, so that we can later further investigate the DB in an SQLite environment.
+Tip: Apart from default CSV, we can specify the output format with the option /`--dump-format/` to HTML or SQLite, so that we can later further investigate the DB in an SQLite environment.
 
 ![Database table showing columns for data type, table name, column name, and privileges with sample entries.](https://academy.hackthebox.com/storage/modules/58/pVBXxRz.png)
 
@@ -228,7 +228,7 @@ In such cases, a user is also advised to include the switch `--exclude-sysdbs` (
 sqlmap -u "http://154.57.164.68:31182/case1.php?id=1" --dump -D testdb -T flag1
 ```
 
-* HTB{c0n6r475\_y0u\_kn0w\_h0w\_70\_run\_b451c\_5qlm4p\_5c4n}
+* HTB{c0n6r475/_y0u/_kn0w/_h0w/_70/_run/_b451c/_5qlm4p/_5c4n}
 
 </details>
 
@@ -471,7 +471,7 @@ database management system users password hashes:
 sqlmap -u "http://154.57.164.83:30965/case1.php?id=1" --search -C style
 ```
 
-* PARAMETER\_STYLE
+* PARAMETER/_STYLE
 
 </details>
 

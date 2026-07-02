@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Basic OS Command Injection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: terminal
@@ -27,7 +27,7 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/os-command-injection/lab-simple" %}
 
-This lab presents a vulnerability to injection of system commands into a product's stock verification tool. \
+This lab presents a vulnerability to injection of system commands into a product's stock verification tool. /
 The application executes a shell command that includes the product and store credentials provided by the user, then directly returns the raw output of this command in the response.
 
 The goal of the lab is to execute the **whoami** command to identify the current user name.

@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Offline Password Cracking notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
@@ -27,12 +27,12 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/authentication/other-mechanisms/lab-offline-password-cracking" %}
 
-This lab stores a **pass password in a cookie**. In addition, the comment functionality has a **XSS** vulnerability. \
+This lab stores a **pass password in a cookie**. In addition, the comment functionality has a **XSS** vulnerability. /
 Purpose: to retrieve the **carlos**  stay-logged-in  cookie, to break its offline password, and then log in as it to delete its account.
 
 **Provided credentials:**
 
-* wiener : peter\
+* wiener : peter/
   **Victime :** carlos
 
 <figure><img src="../../.gitbook/assets/{8D6D842C-F790-48A4-AC29-DCAC18AD2362}.png" alt=""><figcaption></figcaption></figure>

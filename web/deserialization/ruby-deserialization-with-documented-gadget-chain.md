@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Ruby Deserialization with a Documented Gadget notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: box-open
@@ -29,10 +29,10 @@ layout:
 
 **Lab Background**
 
-This lab uses a session mechanism based on serialization and is based on the **Ruby on Rails** framework. \
+This lab uses a session mechanism based on serialization and is based on the **Ruby on Rails** framework. /
 There are publicly documented** gadgets that allow a ** remote code execution (NCE)** via `Marshal`.
 
-Objective:\
+Objective:/
 Create a malicious serialized object, inject into the session cookie and delete the file:
 
 ```bash

@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Blind SQL Injection with Conditional Errors notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
@@ -75,7 +75,7 @@ from string import ascii_letters, digits
 
 # Clean Ctrl+C handling
 def def_handler(sig, frame):
-    print("\nInterrupted. Exiting.\n")
+    print("/nInterrupted. Exiting./n")
     sys.exit(1)
 signal.signal(signal.SIGINT, def_handler)
 
@@ -159,7 +159,7 @@ if __name__ == "__main__":
     # detect length then extract
     detected_len = detect_length(max_len=30)   # adjust max_len according to the environment
     recovered = extract_password(length=detected_len)
-    print(f"\n[=] Recovered password (partial/estimated): {recovered}\n")
+    print(f"/n[=] Recovered password (partial/estimated): {recovered}/n")
 ```
 
 <figure><img src="../../.gitbook/assets/{3C0B8C0B-3EB1-47F4-BD9A-BB49DE8B3E9B}.png" alt=""><figcaption></figcaption></figure>

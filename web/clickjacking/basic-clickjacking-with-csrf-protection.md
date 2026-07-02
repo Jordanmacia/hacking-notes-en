@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Basic Clickjacking with CSRF Protection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-pointer
@@ -27,7 +27,7 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/clickjacking/lab-basic-CSRF-protected" %}
 
-This lab contains a connection feature as well as a  Delete account  button protected by a **CRF token**. \
+This lab contains a connection feature as well as a  Delete account  button protected by a **CRF token**. /
 The aim is to encourage the user to click on an item displaying the word "Click" on a lure site, so as to delete his account.
 
 **Provided credentials:**
@@ -95,7 +95,7 @@ left: 70px;
 <iframe src ="https://0aff004103a38073e5623c7500bd0041.web-security-academy.net/my-account"</iframe>
 ```
 
-If the bottom of the page does not appear, it is probably due to the absence of the `frameborder="0"` parameter or to a site security policy. \
+If the bottom of the page does not appear, it is probably due to the absence of the `frameborder="0"` parameter or to a site security policy. /
 The appearance can be adjusted as follows:
 
 <figure><img src="../../.gitbook/assets/image (362).png" alt=""><figcaption></figcaption></figure>

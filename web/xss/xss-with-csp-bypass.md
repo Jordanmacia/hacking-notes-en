@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   XSS with CSP and Bypass Technique notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
@@ -37,7 +37,7 @@ Find a thoughtful XSS vector that bypasses the CSP and calls the `alert()` funct
 
 Observations
 
-* By injecting a `<script>` tag into the parameter, the tag appears in HTML but JavaScript does not run:\
+* By injecting a `<script>` tag into the parameter, the tag appears in HTML but JavaScript does not run:/
 Example injected: `'</h1><script>alert(0)</script>` — the tag is visible but blocked by the CSP.
 
 ```javascript

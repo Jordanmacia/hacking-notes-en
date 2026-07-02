@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Discovery of Rewriting by the Front End notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
@@ -27,8 +27,8 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/request-smuggling/exploiting/lab-reveal-front-end-request-rewriting" %}
 
-The site is based on a front-end server and a back-end server. The front-end** does not accept chunked encoding**. \
-Access to the admin board  /admin  is reserved for users from **127.0.0.1**. \
+The site is based on a front-end server and a back-end server. The front-end** does not accept chunked encoding**. /
+Access to the admin board  /admin  is reserved for users from **127.0.0.1**. /
 Before forwarding requests to the back-end, the front-end ** adds a custom header containing the customer's IP address**. This behavior looks like the classic  X-Forwarded-For, but the header name is different.
 
 The objective is twofold:
@@ -70,7 +70,7 @@ search=test
 
 the excess bytes (here,
 
-* By increasing the Content-Length to 125, the answer exposes the header added by the front-end. \
+* By increasing the Content-Length to 125, the answer exposes the header added by the front-end. /
 This header is:
 
 ```http

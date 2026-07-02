@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Password Reset Poisoning via Dangling Markup notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: globe
@@ -29,7 +29,7 @@ layout:
 
 **Description of lab**
 
-This lab is vulnerable to a **password reset poisoning via dangling markup**. \
+This lab is vulnerable to a **password reset poisoning via dangling markup**. /
 By using the wrong HTML management in the reset email, it is possible to divert the link sent to a user and retrieve his new password.
 
 **Objective:** log in to **carlos account**.
@@ -47,7 +47,7 @@ All emails can be viewed via the email client of the operating server**.
 
 **Observation initiale**
 
-A password reset feature is available. \
+A password reset feature is available. /
 After the request, an HTML email is sent with the following content:
 
 {% code overflow="wrap" %}
@@ -66,7 +66,7 @@ If you change the Host header to include an arbitrary port:
 Host: 0a2e00ee040867fe812cd4f900e700cb.web-security-academy.net:1234
 ```
 
-The port is correctly reflected in the email received. \
+The port is correctly reflected in the email received. /
 This confirms that the value of **Host** is embedded without strict validation in the HTML of the email.
 
 <figure><img src="../../.gitbook/assets/{44D69839-06A8-496E-864D-14534E60BC53}.png" alt=""><figcaption></figcaption></figure>
@@ -95,7 +95,7 @@ Host: 0a2e00ee040867fe812cd4f900e700cb.web-security-academy.net:1234' <a href="h
 
 **Result**
 
-When email is generated and sent to **carlos**, the email client interprets the injected HTML. \
+When email is generated and sent to **carlos**, the email client interprets the injected HTML. /
 The new password is then included in the URL and transmitted automatically to the operating **server**.
 
 Carlos' password is retrieved from the server logs, which allows you to log in to his account and validate the lab.

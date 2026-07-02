@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   GraphQL Cached Endpoint Discovery notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: diagram-project
@@ -29,7 +29,7 @@ layout:
 
 **Lab Background**
 
-The user management features of this lab are based on a GraphQL **hidden** endpoint. \
+The user management features of this lab are based on a GraphQL **hidden** endpoint. /
 It is not possible to discover this simply by navigating the site, and **PlotQL** defence mechanisms are in place.
 
 **Objective:**
@@ -41,7 +41,7 @@ It is not possible to discover this simply by navigating the site, and **PlotQL*
 
 **Reconnaissance initiale**
 
-By navigating the application normally, no visible clues reveal the use of GraphQL. \
+By navigating the application normally, no visible clues reveal the use of GraphQL. /
 It is therefore necessary to manually test the most common GraphQL paths.
 
 **Testing Common GraphQL Routes**

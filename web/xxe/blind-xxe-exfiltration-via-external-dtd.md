@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Blind XXE Exfiltration via External DTD notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: file-code
@@ -27,7 +27,7 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/XXE/blind/lab-XXE-with-out-of-band-exfiltration" %}
 
-Lab: feature **"Check stock"** which analyzes XML but **does not show** injected content (blue XXE / OOB). \
+Lab: feature **"Check stock"** which analyzes XML but **does not show** injected content (blue XXE / OOB). /
 Observed behaviour: The parser accepts a DOCTYPE statement linking an external DTD and makes requests to it.
 
 Silently extract local server data (e.g. `/etc/hostname`) by forcing the XML parser to load a malicious external DTD that itself reads the file and triggers an HTTP(S) request to our control server (collaborator / exploit server) containing read content.

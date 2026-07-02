@@ -1,4 +1,4 @@
----
+﻿---
 icon: folder-tree
 description: LDAP enumeration with ldapsearch for naming contexts, domain objects, users, groups, and sensitive attributes.
 layout:
@@ -66,14 +66,14 @@ ldapsearch -x -H ldap://10.10.10.175 -b 'DC=EGOTISTICAL-BANK,DC=LOCAL' | grep "d
 This command uses an account to authenticate and query the LDAP server:
 
 ```bash
-ldapsearch -x -H ldap://<SERVER_IP> -D '<DOMAIN>\<USER>' -w '<PASSWORD>' -b '<BASE_DN>'
+ldapsearch -x -H ldap://<SERVER_IP> -D '<DOMAIN>/<USER>' -w '<PASSWORD>' -b '<BASE_DN>'
 ```
 
 ```bash
-ldapsearch -x -H ldap://10.10.11.174 -D 'support.htb\ldap' -w 'nvEfEK16^1aM4$e7AclUf8x$tRWxPWO1%lmz' -b "DC=<1_SUBDOMAIN>,DC=<TLD>"
+ldapsearch -x -H ldap://10.10.11.174 -D 'support.htb/ldap' -w 'nvEfEK16^1aM4$e7AclUf8x$tRWxPWO1%lmz' -b "DC=<1_SUBDOMAIN>,DC=<TLD>"
 ```
 
-* `-D 'support.htb\ldap'`: Specifies the user account for authentication.
+* `-D 'support.htb/ldap'`: Specifies the user account for authentication.
 * `-w 'password'`: Password of the account used.
 * This command returns all data accessible with this account.
 

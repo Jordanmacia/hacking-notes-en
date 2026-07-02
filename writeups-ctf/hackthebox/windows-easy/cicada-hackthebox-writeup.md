@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Cicada HackTheBox Easy Windows machine writeup covering SMB enumeration
   (RID-Brute), information leakage (User Description) [netexec], privilege
@@ -32,10 +32,10 @@ layout:
 **Skills:**
 
 * SMB Enumeration (RID-Brute)
-* Information Leakage (User Description) \[netexec]
+* Information Leakage (User Description) /[netexec]
 * Privilege Escalation (SeBackupPrivilege)
-* SAM Extraction \[pypykatz]
-* Pass-the-Hash \[EvilWinRM]
+* SAM Extraction /[pypykatz]
+* Pass-the-Hash /[EvilWinRM]
 {% endhint %}
 
 ## Recognition
@@ -129,7 +129,7 @@ The file contains a password
 crackmapexec smb 10.10.11.35 -u 'Guest' -p "" --rid-brute
 ```
 
-> The `--rid-brute` parameter is used to perform a \*\* gross force attack\*\* on **RID (Related Identifiers)** users in a Windows domain. A RID is part of a user's unique identifier in a Windows system and is generally used to identify user accounts and groups
+> The `--rid-brute` parameter is used to perform a /*/* gross force attack/*/* on **RID (Related Identifiers)** users in a Windows domain. A RID is part of a user's unique identifier in a Windows system and is generally used to identify user accounts and groups
 
 <figure><img src="../../../.gitbook/assets/{2A5D72BB-3931-490A-A31B-C3A9D1B42C52}.png" alt=""><figcaption></figcaption></figure>
 
@@ -176,7 +176,7 @@ This reveals the user's clear password **david.orelious**:
 * username: `david.orelious`
 * password: `aRt$Lp#7t*VQ!3`
 
-\*\*Validation and SMB enumeration with the credentials in \*\* **david.orelious**
+/*/*Validation and SMB enumeration with the credentials in /*/* **david.orelious**
 
 ### Pivoting User David
 
@@ -202,16 +202,16 @@ We then connect to DEV sharing with smbclient:
 smbclient //10.10.11.35/DEV -U david.orelious
 ```
 
-In this sharing we find a script named backup\ script.ps1.
+In this sharing we find a script named backup/ script.ps1.
 
 <figure><img src="../../../.gitbook/assets/{DD71513F-0CE1-4AC7-BC20-E1974106A32A}.png" alt=""><figcaption></figcaption></figure>
 
 ### Pivoting User Emily
 
-We download the backup\ script.ps1 script with the get command and discover user IDs emily.oscars
+We download the backup/ script.ps1 script with the get command and discover user IDs emily.oscars
 
 * username: emily.oscars
-* password: Q!3@Lp#M6b\*7t\*Vt
+* password: Q!3@Lp#M6b/*7t/*Vt
 
 <figure><img src="../../../.gitbook/assets/image (810).png" alt=""><figcaption></figcaption></figure>
 
@@ -277,8 +277,8 @@ upload SeBackupPrivilegeUtils.dll
 Once the DLL files are downloaded, load them into the PowerShell session using the following commands:
 
 ```powershell
-Import-Module .\SeBackupPrivilegeCmdLets.dll
-Import-Module .\SeBackupPrivilegeUtils.dll
+Import-Module ./SeBackupPrivilegeCmdLets.dll
+Import-Module ./SeBackupPrivilegeUtils.dll
 ```
 
 **Back up the SAM and SYSTEM files**
@@ -286,8 +286,8 @@ Import-Module .\SeBackupPrivilegeUtils.dll
 We will now save the `SAM` and `SYSTEM` files that contain the user identification information. Use the following commands to save them:
 
 ```powershell
-reg save hklm\sam sam
-reg save hklm\system system
+reg save hklm/sam sam
+reg save hklm/system system
 ```
 
 <figure><img src="../../../.gitbook/assets/image (2715).png" alt=""><figcaption></figcaption></figure>

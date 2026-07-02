@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Blocky HackTheBox Easy Linux machine writeup covering WordPress enumeration,
   information leakage, Analyzing a jar file - JD-Gui + SSH Access, and abusing
@@ -34,7 +34,7 @@ layout:
 * WordPress Enumeration
 * Information Leakage
 * Analyzing a jar file - JD-Gui + SSH Access
-* Abusing Sudoers Privilege \[Privilege Escalation]
+* Abusing Sudoers Privilege /[Privilege Escalation]
 {% endhint %}
 
 ## Recognition
@@ -137,7 +137,7 @@ We notice that the user belongs to the **sudo** group, which allows us to use **
 
 <figure><img src="../../../.gitbook/assets/image (963).png" alt=""><figcaption></figcaption></figure>
 
-**Running the sudo su command:**\
+**Running the sudo su command:**/
 We run the following command to get a root shell:
 
 ```bash

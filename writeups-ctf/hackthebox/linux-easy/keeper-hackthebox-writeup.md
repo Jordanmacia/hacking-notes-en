@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Keeper HackTheBox Easy Linux machine writeup covering abusing Request Tracker,
   information leakage, and Obtaining KeePass password through memory dump
@@ -33,7 +33,7 @@ layout:
 
 * Abusing Request Tracker
 * Information Leakage
-* Obtaining KeePass password through memory dump \[Privilege Escalation]
+* Obtaining KeePass password through memory dump /[Privilege Escalation]
 {% endhint %}
 
 ## Reconaisssance
@@ -44,7 +44,7 @@ Set up the workspace by creating three folders to store important content, explo
 
 <figure><img src="../../../.gitbook/assets/image (2858).png" alt="" width="563"><figcaption></figcaption></figure>
 
-**VPN Connectivity Check**\
+**VPN Connectivity Check**/
 Check VPN connectivity to ensure stable communication with the target machine.
 
 <figure><img src="../../../.gitbook/assets/image (2859).png" alt="" width="563"><figcaption></figcaption></figure>

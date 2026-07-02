@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Web Cache Deception via HTTP Request Smuggling notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
@@ -29,7 +29,7 @@ layout:
 
 This lab features a front server and a background server. The front server does not support  chunked encoding  and caches some static resources.
 
-The goal is to perform a  request smuggling  attack so that the next request sent by a victim causes the recording of its API key in the cache. Then you will have to recover this API key from the cache and submit it to validate the lab. \
+The goal is to perform a  request smuggling  attack so that the next request sent by a victim causes the recording of its API key in the cache. Then you will have to recover this API key from the cache and submit it to validate the lab. /
 It is necessary to wait **30 seconds** after accessing the lab before trying to trap the victim.
 
 You can connect to your own account with: **wiener:peter**

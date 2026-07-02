@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Bypassing Access Control Based on HTTP Method notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: user-lock
@@ -33,7 +33,7 @@ The goal is to connect with _wiener:peter_ credentials and exploit the wrong imp
 
 <figure><img src="../../.gitbook/assets/{8AB498A1-1904-4707-905C-D860EE732248}.png" alt=""><figcaption></figcaption></figure>
 
-After connecting as an administrator, we discover the interface to increase or decrease the privileges of a user. \
+After connecting as an administrator, we discover the interface to increase or decrease the privileges of a user. /
 By intercepting the request sent during a modification:
 
 ```http

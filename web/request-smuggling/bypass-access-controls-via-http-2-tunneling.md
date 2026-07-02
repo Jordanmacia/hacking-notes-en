@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Bypass Access Controls via HTTP 2 Tunneling notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
@@ -29,7 +29,7 @@ layout:
 
 #### **Description of Lab**
 
-This lab is vulnerable to the  request smuggling  because the frontal server downgrades HTTP/2 requests to HTTP/1 while miscleaning incoming header names. \
+This lab is vulnerable to the  request smuggling  because the frontal server downgrades HTTP/2 requests to HTTP/1 while miscleaning incoming header names. /
 To solve the lab, you must access the admin panel located at **/admin** as administrator, then delete user **carlos**.
 
 The front server does not reuse the connection with the internal server, so it is not vulnerable to the classic  request smuggling  attacks. On the other hand, he remains exposed to the **Tunning HTTP/2**.
@@ -70,7 +70,7 @@ search=testing
 
 <figure><img src="../../.gitbook/assets/{611419D9-7309-45E6-ACA2-0A358C186459}.png" alt="" width="316"><figcaption></figcaption></figure>
 
-the front server is confused because of this additional header. \
+the front server is confused because of this additional header. /
 By increasing the **Content-Length** to about **150**, the server returns internal headers:
 
 ```http

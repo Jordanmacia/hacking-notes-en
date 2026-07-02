@@ -1,4 +1,4 @@
----
+﻿---
 icon: shield-halved
 ---
 
@@ -143,11 +143,11 @@ jordanmacia@htb[/htb]$ wpscan -h
 
 _______________________________________________________________
          __          _______   _____
-         \ \        / /  __ \ / ____|
-          \ \  /\  / /| |__) | (___   ___  __ _ _ __ ®
-           \ \/  \/ / |  ___/ \___ \ / __|/ _` | '_ \
-            \  /\  /  | |     ____) | (__| (_| | | | |
-             \/  \/   |_|    |_____/ \___|\__,_|_| |_|
+         / /        / /  __ / / ____|
+          / /  //  / /| |__) | (___   ___  __ _ _ __ ®
+           / //  // / |  ___/ /___ / / __|/ _` | '_ /
+            /  //  /  | |     ____) | (__| (_| | | | |
+             //  //   |_|    |_____/ /___|/__,_|_| |_|
 
          WordPress Security Scanner by the WPScan Team
                          Version 3.8.7
@@ -340,7 +340,7 @@ http://blog.inlanefreight.local/wp-content/uploads/2021/08/flag.txt
 ```
 {% endcode %}
 
-* 0ptions\_ind3xeS\_ftw!
+* 0ptions/_ind3xeS/_ftw!
 
 </details>
 
@@ -392,7 +392,7 @@ The second attack discussed in this module is [Insecure Direct Object References
 
 **XML External Entity (XXE) Injection**
 
-The third and final web attack we will discuss is [XML External Entity (XXE) Injection](https://owasp.org/www-community/vulnerabilities/XML_External_Entity_\(XXE\)_Processing). Many web applications process XML data as part of their functionality. Suppose a web application utilizes outdated XML libraries to parse and process XML input data from the front-end user. In that case, it may be possible to send malicious XML data to disclose local files stored on the back-end server. These files may be configuration files that may contain sensitive information like passwords or even the source code of the web application, which would enable us to perform a Whitebox Penetration Test on the web application to identify more vulnerabilities. XXE attacks can even be leveraged to steal the hosting server's credentials, which would compromise the entire server and allow for remote code execution.
+The third and final web attack we will discuss is [XML External Entity (XXE) Injection](https://owasp.org/www-community/vulnerabilities/XML_External_Entity_/(XXE/)_Processing). Many web applications process XML data as part of their functionality. Suppose a web application utilizes outdated XML libraries to parse and process XML input data from the front-end user. In that case, it may be possible to send malicious XML data to disclose local files stored on the back-end server. These files may be configuration files that may contain sensitive information like passwords or even the source code of the web application, which would enable us to perform a Whitebox Penetration Test on the web application to identify more vulnerabilities. XXE attacks can even be leveraged to steal the hosting server's credentials, which would compromise the entire server and allow for remote code execution.
 
 Let's get started by discussing the first of these attacks in the next section.
 
@@ -460,7 +460,7 @@ jordanmacia@htb[/htb]$ curl http://blog.inlanefreight.local/wp-content/themes/tw
 uid=33(www-data) gid=33(www-data) groups=33(www-data)
 ```
 
-The [wp\_admin\_shell\_upload](https://www.rapid7.com/db/modules/exploit/unix/webapp/wp_admin_shell_upload/) module from Metasploit can be used to upload a shell and execute it automatically.
+The [wp/_admin/_shell/_upload](https://www.rapid7.com/db/modules/exploit/unix/webapp/wp_admin_shell_upload/) module from Metasploit can be used to upload a shell and execute it automatically.
 
 The module uploads a malicious plugin and then uses it to execute a PHP Meterpreter shell. We first need to set the necessary options.
 
@@ -715,7 +715,7 @@ curl -s "http://blog.inlanefreight.local/wp-content/plugins/mail-masta/inc/campa
 ```
 {% endcode %}
 
-* l00k\_ma\_unAuth\_rc3!
+* l00k/_ma/_unAuth/_rc3!
 
 </details>
 
@@ -1032,7 +1032,7 @@ We now know that we are dealing with a Joomla e-commerce site. If we can gain ac
 
 During the Joomla enumeration phase and the general research hunting for company data, we may come across leaked credentials that we can use for our purposes. Using the credentials that we obtained in the examples from the last section, `admin:admin`, let's log in to the target backend at `http://dev.inlanefreight.local/administrator`. Once logged in, we can see many options available to us. For our purposes, we would like to add a snippet of PHP code to gain RCE. We can do this by customizing a template.
 
-If you receive an error stating "An error has occurred. Call to a member function format() on null" after logging in, navigate to "http://dev.inlanefreight.local/administrator/index.php?option=com\_plugins" and disable the "Quick Icon - PHP Version Check" plugin. This will allow the control panel to display properly.<i class="fa-arrow-circle-left">:arrow-circle-left:</i><i class="fa-arrow-right">:arrow-right:</i><i class="fa-redo">:redo:</i><i class="fa-home">:home:</i><i class="fa-bars">:bars:</i>
+If you receive an error stating "An error has occurred. Call to a member function format() on null" after logging in, navigate to "http://dev.inlanefreight.local/administrator/index.php?option=com/_plugins" and disable the "Quick Icon - PHP Version Check" plugin. This will allow the control panel to display properly.<i class="fa-arrow-circle-left">:arrow-circle-left:</i><i class="fa-arrow-right">:arrow-right:</i><i class="fa-redo">:redo:</i><i class="fa-home">:home:</i><i class="fa-bars">:bars:</i>
 
 <figure><img src="https://academy.hackthebox.com/storage/modules/113/joomla_admin.png" alt=""><figcaption></figcaption></figure>
 
@@ -1083,11 +1083,11 @@ jordanmacia@htb[/htb]$ python2.7 joomla_dir_trav.py --url "http://dev.inlanefrei
 # Versions: Joomla 1.5.0 through Joomla 3.9.4
 # https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2019-10945    
  _    _          ____   ____   ____  ____  
-| |  | |   /\   |  _ \ / __ \ / __ \|  _ \ 
-| |__| |  /  \  | |_) | |  | | |  | | |_) |
-|  __  | / /\ \ |  _ <| |  | | |  | |  _ < 
-| |  | |/ ____ \| |_) | |__| | |__| | |_) |
-|_|  |_/_/    \_\____/ \____/ \____/|____/ 
+| |  | |   //   |  _ / / __ / / __ /|  _ / 
+| |__| |  /  /  | |_) | |  | | |  | | |_) |
+|  __  | / // / |  _ <| |  | | |  | |  _ < 
+| |  | |/ ____ /| |_) | |__| | |__| | |_) |
+|_|  |_/_/    /_/____/ /____/ /____/|____/ 
                                                                        
 
 
@@ -1129,7 +1129,7 @@ curl -s 'http://dev.inlanefreight.local/templates/protostar/error.php?dcfdd5e021
 ```
 {% endcode %}
 
-* j00mla\_c0re\_d1rtrav3rsal!
+* j00mla/_c0re/_d1rtrav3rsal!
 
 </details>
 
@@ -1366,8 +1366,8 @@ Running the script with the `-h` flag shows us the help menu.
 jordanmacia@htb[/htb]$ python2.7 drupalgeddon.py 
 
   ______                          __     _______  _______ _____    
- |   _  \ .----.--.--.-----.---.-|  |   |   _   ||   _   | _   |   
- |.  |   \|   _|  |  |  _  |  _  |  |   |___|   _|___|   |.|   |   
+ |   _  / .----.--.--.-----.---.-|  |   |   _   ||   _   | _   |   
+ |.  |   /|   _|  |  |  _  |  _  |  |   |___|   _|___|   |.|   |   
  |.  |    |__| |_____|   __|___._|__|      /   |___(__   `-|.  |   
  |:  1    /          |__|                 |   |  |:  1   | |:  |   
  |::.. . /                                |   |  |::.. . | |::.|   
@@ -1436,7 +1436,7 @@ Now let's see if we can log in as an admin. We can! Now from here, we could obta
 
 <figure><img src="https://academy.hackthebox.com/storage/modules/113/drupalgeddon.png" alt=""><figcaption></figcaption></figure>
 
-We could also use the [exploit/multi/http/drupal\_drupageddon](https://www.rapid7.com/db/modules/exploit/multi/http/drupal_drupageddon/) Metasploit module to exploit this.
+We could also use the [exploit/multi/http/drupal/_drupageddon](https://www.rapid7.com/db/modules/exploit/multi/http/drupal_drupageddon/) Metasploit module to exploit this.
 
 ### Drupalgeddon2
 
@@ -1602,6 +1602,6 @@ http://drupal-qa.inlanefreight.local/node/5?dcfdd5e021a869fcc6dfaef8bf31377e=cat
 ```
 {% endcode %}
 
-* DrUp@l\_drUp@l\_3veryWh3Re!
+* DrUp@l/_drUp@l/_3veryWh3Re!
 
 </details>

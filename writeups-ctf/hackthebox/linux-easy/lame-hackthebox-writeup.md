@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Lame HackTheBox Easy Linux machine writeup covering exploitation Port 3632 -
   distcc [CVE-2004-2687} and abusing SUID Nmap (privilege escalation), with
@@ -31,7 +31,7 @@ layout:
 {% hint style="warning" %}
 **Skills:**
 
-* Explotation Port 3632 - distcc \[CVE-2004-2687}
+* Explotation Port 3632 - distcc /[CVE-2004-2687}
 * Abusing SUID Nmap (Privilege Escalation)
 {% endhint %}
 

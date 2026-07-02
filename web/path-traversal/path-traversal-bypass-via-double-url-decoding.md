@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Path Traversal Bypass via Double URL Decoding notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: folder-tree
@@ -27,7 +27,7 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/file-path-traversal/lab-superfluous-URL-decode" %}
 
-This lab presents a vulnerability of  path traversal  when displaying the images produced. \
+This lab presents a vulnerability of  path traversal  when displaying the images produced. /
 The application blocks the crossover sequences in the filename provided by the user, then applies an additional URL decoding before using this value.
 
 The objective is to read the contents of the `/etc/passwd` file.

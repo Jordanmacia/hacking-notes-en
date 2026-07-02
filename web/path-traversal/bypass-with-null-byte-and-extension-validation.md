@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Bypass with Null Byte and Extension Validation notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: folder-tree
@@ -27,7 +27,7 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/file-path-traversal/lab-validate-file-extension-null-byte-bypass" %}
 
-This lab presents a vulnerability of  path traversal  when displaying the product images. \
+This lab presents a vulnerability of  path traversal  when displaying the product images. /
 The application checks that the filename provided ends well with the expected extension.
 
 The objective is to read the contents of the **/etc/passwd** file.
@@ -42,7 +42,7 @@ If the path is provided directly
 
 The application returns an error because it requires the file to have the extension **.jpg**.
 
-In older versions of PHP (before **5.3.4**), it was possible to use a zero **byte (%00)** to bypass this validation: \
+In older versions of PHP (before **5.3.4**), it was possible to use a zero **byte (%00)** to bypass this validation: /
 the PHP engine stopped reading the file name at the null byte, while the application continued to see a valid extension.
 
 <figure><img src="../../.gitbook/assets/image (256).png" alt=""><figcaption></figcaption></figure>

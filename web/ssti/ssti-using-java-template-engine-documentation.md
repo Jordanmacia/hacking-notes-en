@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   SSTI Using Java Template Engine Documentation notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: brackets-curly
@@ -27,7 +27,7 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/server-side-template-injection/exploiting/lab-server-side-template-injection-using-documentation" %}
 
-This lab presents a vulnerability **SSTI**. The goal is to identify the template engine used, consult its documentation to understand how to execute arbitrary code, and then delete the  moral file. txt  in the Carlos directory. \
+This lab presents a vulnerability **SSTI**. The goal is to identify the template engine used, consult its documentation to understand how to execute arbitrary code, and then delete the  moral file. txt  in the Carlos directory. /
 The credentials provided are: **content-manager: C0nt3ntM4n4g3r**.
 
 <figure><img src="../../.gitbook/assets/image (290).png" alt=""><figcaption></figcaption></figure>

@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Timelapse HackTheBox Easy Windows machine writeup covering SMB enumeration,
   Cracking ZIp Password Protected File (fcrackzip), Cracking and reading .PFX
@@ -36,7 +36,7 @@ layout:
 * Cracking and reading .PFX File (crackpkcs12)
 * Gaining SSL access with Evil-WinRM
 * Information Leakage - Reading the user's Powershell history (User Pivoting)
-* Abusing LAPS to get passwords (Get-LAPSPasswords.ps1) \[Privilege Escalation]
+* Abusing LAPS to get passwords (Get-LAPSPasswords.ps1) /[Privilege Escalation]
 {% endhint %}
 
 ## Reconnaissance: <a href="#reconnaissance" id="reconnaissance"></a>
@@ -61,12 +61,12 @@ nmap -p- --open -sS --min-rate 5000 -vvv -n -Pn 10.10.11.152 -oG allPorts
 
 <figure><img src="../../../.gitbook/assets/image (1615).png" alt=""><figcaption></figcaption></figure>
 
-**Analysis of open ports with extractport:**\
+**Analysis of open ports with extractport:**/
 Using the extractport function to in a concise format display open ports and copy them to the clipboard.
 
 <figure><img src="../../../.gitbook/assets/image (1616).png" alt=""><figcaption></figcaption></figure>
 
-**Port Version Scan with Nmap :**\
+**Port Version Scan with Nmap :**/
 Use Nmap to scan service versions and save the output in the "targeted" file:
 
 ```bash
@@ -189,14 +189,14 @@ Identification of users and privileges on the domain controller.
 
 <figure><img src="../../../.gitbook/assets/image (1638).png" alt=""><figcaption></figcaption></figure>
 
-#### **Analysis of user groups and discovery of user membership "svc\ deploy" in the group "LAPS\ Readers"**
+#### **Analysis of user groups and discovery of user membership "svc/ deploy" in the group "LAPS/ Readers"**
 
 <figure><img src="../../../.gitbook/assets/image (1639).png" alt=""><figcaption></figcaption></figure>
 
-#### **Get user password "svc\ deploy" by reading the PowerShell history**
+#### **Get user password "svc/ deploy" by reading the PowerShell history**
 
 ```bash
-type AppData\Roaming\Microsoft\Windows\PowerShell\PSReadline\ConsoleHost_history.txt
+type AppData/Roaming/Microsoft/Windows/PowerShell/PSReadline/ConsoleHost_history.txt
 ```
 
 <figure><img src="../../../.gitbook/assets/image (1640).png" alt=""><figcaption></figcaption></figure>
@@ -211,9 +211,9 @@ crackmapexec smb 10.10.11.152 -u 'svc_deploy' -p 'E3R$Q62^12p7PLlC%KWaxuaV'
 
 <figure><img src="../../../.gitbook/assets/image (1641).png" alt=""><figcaption></figcaption></figure>
 
-### **Login to Evil-WinRM using the user credentials "svc\ deploy"**
+### **Login to Evil-WinRM using the user credentials "svc/ deploy"**
 
-Connecting to the remote system using the user credentials "svc\ deploy" with Evil-WinRM.
+Connecting to the remote system using the user credentials "svc/ deploy" with Evil-WinRM.
 
 <pre class="language-bash"><code class="lang-bash"><strong>evil-winrm -i 10.10.11.152 -u 'svc_deploy' -p 'E3R$Q62^12p7PLlC%KWaxuaV' -S
 </strong></code></pre>

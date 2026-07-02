@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   SSRF with Whitelist-Based Filtering notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: server
@@ -27,8 +27,8 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/SSRF/lab-SSRF-with-whitelist-filter" %}
 
-The stock check feature sends requests to an internal system. \
-The objective is to modify the URL used in the `stockApi` parameter to reach the administration interface located at `HTTP://localhost/admin`, then delete the user **carlos**. \
+The stock check feature sends requests to an internal system. /
+The objective is to modify the URL used in the `stockApi` parameter to reach the administration interface located at `HTTP://localhost/admin`, then delete the user **carlos**. /
 The developer has put in place an anti-SSRF defense based on a **whitelist of authorized hosts**, which must be bypassed.
 
 ```javascript
@@ -51,7 +51,7 @@ External stock check host must be stock.weliketoshop.net
 
 #### **Bypassing the Whitelist**
 
-The idea is to use the `username:password@host` syntax in URLs. \
+The idea is to use the `username:password@host` syntax in URLs. /
 This method allows us to **force the host validated by the whitelist to appear in the "authority"** part, while actually directing the request to `localhost`.
 
 ```bash

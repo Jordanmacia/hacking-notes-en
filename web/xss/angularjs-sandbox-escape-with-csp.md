@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   AngularJS Sandbox Escape with CSP notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
@@ -29,7 +29,7 @@ layout:
 
 Conduct a reflective cross-site scripting attack that bypasses the Content Security Policy, escapes from the AngularJS sandbox and runs `alert(document.cookie)`.
 
-**Comments**\
+**Comments**/
 The site uses a CSP policy that prevents script execution from an external domain:
 
 ```javascript

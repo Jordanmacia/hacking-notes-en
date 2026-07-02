@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Basic Poisoning of the Password Reset Mechanism notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: globe
@@ -29,7 +29,7 @@ layout:
 
 **Description of lab**
 
-This lab presents a vulnerability to poisoning of the password reset process. \
+This lab presents a vulnerability to poisoning of the password reset process. /
 User **carlos** clicks without caution on all links received by email.
 
 Objective:

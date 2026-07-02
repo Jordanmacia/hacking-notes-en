@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Cache Poisoning via Unindexed Query Parameter notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: face-woozy
@@ -27,8 +27,8 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/web-cache-poisoning/exploiting-implementation-flaws/lab-web-cache-poisoning-unkeyed-param" %}
 
-This lab is vulnerable to a web cache poisoning attack as a query parameter is not included in the cache key. \
-A user regularly visits the home page of the site using Chrome. \
+This lab is vulnerable to a web cache poisoning attack as a query parameter is not included in the cache key. /
+A user regularly visits the home page of the site using Chrome. /
 The goal is to poison the cache so that the home page serves a reply running `alert(1)` in the victim's browser.
 
 **Initial analysis**
@@ -50,7 +50,7 @@ Injecting a payload like:
 
 **Identified problem**
 
-The cache considers each variation of the `?test` parameter as a new input. \
+The cache considers each variation of the `?test` parameter as a new input. /
 Thus, with each change in value, the cache is regenerated and poisoning does not persist.
 
 However, some parameters are **totally ignored** by the cache key:

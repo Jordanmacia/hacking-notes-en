@@ -1,4 +1,4 @@
----
+﻿---
 icon: shield-halved
 ---
 
@@ -36,6 +36,6 @@ echo -n 'cat /flag.txt' | base64
 ```
 {% endcode %}
 
-* HTB{c0mm4nd3r\_1nj3c70r}
+* HTB{c0mm4nd3r/_1nj3c70r}
 
 </details>

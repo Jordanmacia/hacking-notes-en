@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Offensive security notes for Brute Force - ZIP Archive, with practical
   commands, exploitation workflow, validation steps, and pentesting context.
@@ -27,7 +27,7 @@ layout:
 
 ### Zip2john
 
-**Unpacking the `.zip` file - Password Bruteforce**\
+**Unpacking the `.zip` file - Password Bruteforce**/
 The `.zip` file is password protected.
 
 <figure><img src="../../.gitbook/assets/image (1148).png" alt="" width="563"><figcaption></figcaption></figure>

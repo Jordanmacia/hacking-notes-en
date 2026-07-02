@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Web Cache Poisoning via a Fat GET Request notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: face-woozy
@@ -27,8 +27,8 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/web-cache-poisoning/exploiting-implementation-flaws/lab-web-cache-poisoning-fat-get" %}
 
-This lab is vulnerable to poisoning of the web cache because it accepts **GET requests with a body**, but **the body is not included in the cache key**. \
-A user regularly visits the home page of the site with Chrome. \
+This lab is vulnerable to poisoning of the web cache because it accepts **GET requests with a body**, but **the body is not included in the cache key**. /
+A user regularly visits the home page of the site with Chrome. /
 The goal is to poison the cache so that the response runs `alert(1)` in the victim's browser.
 
 **Initial analysis**
@@ -48,7 +48,7 @@ This cookie is generated from the JavaScript file loaded by the page:
 
 **Analysis of `geolocate.js`**
 
-Accessing the following directly:\
+Accessing the following directly:/
 `/js/geolocate.js?callback=setCountryCookie`
 
 The following code is obtained:
@@ -72,7 +72,7 @@ We observe that:
 
 **Exploitation of vulnerability**
 
-When loading the home page, the site automatically calls:\
+When loading the home page, the site automatically calls:/
 `/js/geolocate.js?callback=setCountryCookie`
 
 By exploiting the fact that:

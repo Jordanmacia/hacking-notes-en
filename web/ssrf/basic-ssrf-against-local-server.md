@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Basic SSRF Against the Local Server notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: server
@@ -27,7 +27,7 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/SSRF/lab-basic-SSRF-against-localhost" %}
 
-This lab offers a stock verification feature that questions an internal service. \
+This lab offers a stock verification feature that questions an internal service. /
 The objective is to modify the URL used by this check to access the administration interface available on `HTTP://localhost/admin` and then delete the user **carlos**.
 
 #### **Analysis and Exploitation**
@@ -38,7 +38,7 @@ The **stockApi** parameter sends a query to an internal URL:
 stockApi=http://stock.weliketoshop.net:8080/product/stock/check?productId=1&storeId=1
 ```
 
-By intercepting the request, it is possible to replace this URL with a local target. \
+By intercepting the request, it is possible to replace this URL with a local target. /
 The server correctly processes the following value:
 
 ```javascript

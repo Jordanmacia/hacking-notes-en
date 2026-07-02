@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   JWT Authentication Bypass via kid Path Traversal notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: id-card
@@ -29,7 +29,7 @@ layout:
 
 #### Lab Context
 
-The application uses JWT to manage sessions. To check the signature, the server reads the header of the JWT and recovers the check key from the **file system** based on the value of the `kid` field ( Key ID ). \
+The application uses JWT to manage sessions. To check the signature, the server reads the header of the JWT and recovers the check key from the **file system** based on the value of the `kid` field ( Key ID ). /
 Problem: The `kid` value is not properly validated, allowing a **path cross** to point to an arbitrary system file.
 
 Purpose: forge a JWT giving access to `/admin`, then delete user **carlos**.
@@ -63,7 +63,7 @@ You generate a zero byte and you encode it in Base64:
 * Commande :
 
 ```bash
-echo -ne '\0' | base64
+echo -ne '/0' | base64
 
 AA==
 ```

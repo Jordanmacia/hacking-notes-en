@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Username Enumeration via Subtly Different Responses notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
@@ -27,8 +27,8 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/authentication/password-based/lab-username-enumeration-via-subtly-different-responses" %}
 
-The site is slightly vulnerable to the enumeration of user names as well as to the gross password force. \
-An account uses a username and password present in the provided wordlists. \
+The site is slightly vulnerable to the enumeration of user names as well as to the gross password force. /
+An account uses a username and password present in the provided wordlists. /
 Purpose: Find a valid user name, brute-force password, and then access the **My account** page.
 
 #### Lab Data
@@ -48,7 +48,7 @@ Purpose: Find a valid user name, brute-force password, and then access the **My 
 <figure><img src="../../.gitbook/assets/{A9AEDE98-3182-4F84-8B46-6CDE553E6F73}.png" alt=""><figcaption></figcaption></figure>
 
 * Run an attack on the **username** parameter using the user name wordlist.
-* By default, the server returns the message:\
+* By default, the server returns the message:/
 `Invalid username or password`.
 
 <figure><img src="../../.gitbook/assets/{67CBD3B5-A971-4FB9-BC5F-AE3223CE9A7A}.png" alt=""><figcaption></figcaption></figure>
@@ -57,7 +57,7 @@ Purpose: Find a valid user name, brute-force password, and then access the **My 
 
 <figure><img src="../../.gitbook/assets/{5511E563-9259-4565-8B7A-F2D5BB4378E2}.png" alt=""><figcaption></figcaption></figure>
 
-* In observing the results, we find an entry whose response differs slightly: \
+* In observing the results, we find an entry whose response differs slightly: /
 a response without the usual point in the message, associated with the user **alpha**.
 
 <figure><img src="../../.gitbook/assets/{A935B1D0-1C22-4C85-9E6E-5086C6E04B2B}.png" alt=""><figcaption></figcaption></figure>

@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Password Reset Poisoning via Middleware notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
@@ -27,7 +27,7 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/authentication/other-mechanisms/lab-password-reset-poisoning-via-middleware" %}
 
-This lab is vulnerable to an attack of **password reset poisoning**. \
+This lab is vulnerable to an attack of **password reset poisoning**. /
 The user **carlos** systematically clicks on the links contained in the emails he receives.
 
 Final objective: **access the carlos account**.

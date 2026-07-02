@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Web Cache Poisoning via HTTP Request Smuggling notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
@@ -27,7 +27,7 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/request-smuggling/exploiting/lab-perform-web-cache-poisoning" %}
 
-The front-end and back-end treat HTTP requests differently. \
+The front-end and back-end treat HTTP requests differently. /
 The front-end **does not support chunked encoding** and some responses are **cached**.
 
 The objective is to carry out an attack of **request smuggling** allowing to poison the cache**: in a subsequent query to a JavaScript file, the victim should be redirected to the exploit server, which will return a script displaying `document.cookie`.

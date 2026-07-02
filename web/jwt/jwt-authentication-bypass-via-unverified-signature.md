@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   JWT Authentication Bypass via Unverified Signature notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: id-card
@@ -29,7 +29,7 @@ layout:
 
 **Lab Background**
 
-This lab uses **JSON Web Tokens (JWT)** to manage user sessions. \
+This lab uses **JSON Web Tokens (JWT)** to manage user sessions. /
 Due to a critical implementation failure, **the server does not check the signature of the received JWT**.
 
 **Objective:**

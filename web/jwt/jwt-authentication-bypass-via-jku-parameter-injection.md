@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   JWT Authentication Bypass via JKU Parameter Injection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: id-card
@@ -29,7 +29,7 @@ layout:
 
 **Lab Background**
 
-This lab uses a JWT-based session management mechanism. \
+This lab uses a JWT-based session management mechanism. /
 The server supports the **jku** parameter in the header of the JWT, which indicates the URL from which to retrieve the public key (JWK) used to verify the signature.
 
 Vulnerability is due to the fact that the **server does not check whether the URL provided in `jku` belongs to a trusted domain**. It is therefore possible to force the server to recover a public key controlled by the attacker.

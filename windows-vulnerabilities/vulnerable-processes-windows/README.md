@@ -1,7 +1,7 @@
----
+﻿---
 description: >-
   Abus de processus, services ou applications Windows exposant une élévation ou
-  des identifiants.
+  des credentials.
 hidden: true
 icon: gears
 ---

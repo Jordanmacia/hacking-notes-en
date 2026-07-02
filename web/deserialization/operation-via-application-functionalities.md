@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Exploiting Application Functionality notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: box-open
@@ -27,7 +27,7 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/deserialization/exploiting/lab-deserialization-using-application-functionality-to-exploit-insecure-deserialization" %}
 
-This lab uses a session mechanism based on **serialization**. \
+This lab uses a session mechanism based on **serialization**. /
 An application functionality invokes a **hazardous method** from data contained in a user-controlled serialized object.
 
 Modify the serialized object in the session cookie to cause the **`morale.txt`** file to be deleted from the personal directory of **Carlos**.

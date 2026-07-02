@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Oracle Database Enumeration notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
@@ -32,7 +32,7 @@ layout:
 
 ### Concise Steps (payloads Provided)
 
-1. **Determine the number of columns**\
+1. **Determine the number of columns**/
 Test `ORDER BY` incremental until error:
 
     ```sql
@@ -53,7 +53,7 @@ Test `ORDER BY` incremental until error:
 
 (Adapt `NULL`/number of columns according to the vulnerable query.)
 
-4. List columns of an identified table (here USERS\ JREIFY):
+4. List columns of an identified table (here USERS/ JREIFY):
 
 ```sql
 ' UNION SELECT NULL, column_name
@@ -79,9 +79,9 @@ Adjust order/types; use `TO_CHAR`, `CAST` or `NULL` to match types if necessary.
 
 Useful technical details
 
-* If UNION fails due to different types, replace columns with null or TO\ CHAR(col) to force compatibility.
-* Metadata exponent views (ALL\ TABLES, ALL\ TAB\ COLUMNS, DBA\ \*) may be restricted by DB account privileges; access varies according to the application rights.
-* Oracle often requires names in MAJUSCULES for comparison table\ name = 'USERS\ JREIFY' unless the table was created between quotes.
+* If UNION fails due to different types, replace columns with null or TO/ CHAR(col) to force compatibility.
+* Metadata exponent views (ALL/ TABLES, ALL/ TAB/ COLUMNS, DBA/ /*) may be restricted by DB account privileges; access varies according to the application rights.
+* Oracle often requires names in MAJUSCULES for comparison table/ name = 'USERS/ JREIFY' unless the table was created between quotes.
 
 Impact
 

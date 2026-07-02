@@ -1,4 +1,4 @@
----
+﻿---
 icon: key
 ---
 
@@ -94,6 +94,6 @@ ssh thomas@154.57.164.66 -p 30473
 ```
 {% endcode %}
 
-* HTB{brut3f0rc1ng\_succ3ssful}
+* HTB{brut3f0rc1ng/_succ3ssful}
 
 </details>

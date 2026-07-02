@@ -1,4 +1,4 @@
----
+﻿---
 icon: network-wired
 description: SMB remote command execution with PsExec, Impacket psexec.py, Metasploit, and Pass-the-Hash.
 layout:
@@ -37,11 +37,11 @@ psexec.py active.htb/Administrator:Ticketmaster1968@10.10.10.100 cmd.exe
 Allows you to launch commands or scripts directly on a remote machine, without opening a user session.
 
 ```bash
-psexec \\<ip_address> -u <user> -p <password> <command>
+psexec //<ip_address> -u <user> -p <password> <command>
 ```
 
 ```bash
-psexec \\192.168.1.100 -u Administrator -p Password123 cmd /c "ipconfig /all"
+psexec //192.168.1.100 -u Administrator -p Password123 cmd /c "ipconfig /all"
 ```
 
 ### **Remote file upload**
@@ -49,11 +49,11 @@ psexec \\192.168.1.100 -u Administrator -p Password123 cmd /c "ipconfig /all"
 PsExec allows you to copy a local file to the remote machine before executing it.
 
 ```bash
-psexec \\<ip_address> -c <file_path>
+psexec //<ip_address> -c <file_path>
 ```
 
 ```bash
-psexec.py \\192.168.1.100 -c C:\path\to\my_file.exe
+psexec.py //192.168.1.100 -c C:/path/to/my_file.exe
 ```
 
 ## Metasploit

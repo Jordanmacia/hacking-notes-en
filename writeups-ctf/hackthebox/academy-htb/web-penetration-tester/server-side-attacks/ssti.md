@@ -1,4 +1,4 @@
----
+﻿---
 icon: brackets-curly
 ---
 
@@ -63,7 +63,7 @@ The process of identifying an SSTI vulnerability is similar to the process of id
 Code: txt
 
 ```txt
-${{<%[%'"}}%\.
+${{<%[%'"}}%/.
 ```
 
 Since the above test string should almost certainly violate the template syntax, it should result in an error if the web application is vulnerable to SSTI. This behavior is similar to how injecting a single quote (`'`) into a web application vulnerable to SQL injection can break an SQL query's syntax, resulting in an SQL error.
@@ -198,7 +198,7 @@ However, as we can see, the amount of information is limited compared to `Jinja`
 
 ### Local File Inclusion (LFI)
 
-Reading local files (without using the same way as we will use for RCE) is not possible using internal functions directly provided by Twig. However, the PHP web framework [Symfony](https://symfony.com/) defines additional Twig filters. One of these filters is [file\_excerpt](https://symfony.com/doc/current/reference/twig_reference.html#file-excerpt) and can be used to read local files:
+Reading local files (without using the same way as we will use for RCE) is not possible using internal functions directly provided by Twig. However, the PHP web framework [Symfony](https://symfony.com/) defines additional Twig filters. One of these filters is [file/_excerpt](https://symfony.com/doc/current/reference/twig_reference.html#file-excerpt) and can be used to read local files:
 
 Code: twig
 
@@ -256,9 +256,9 @@ $ python3 sstimap.py
     ╔══════╦══════╦═══════╗ ▀█▀
     ║ ╔════╣ ╔════╩══╗ ╔══╝═╗▀╔═
     ║ ╚════╣ ╚════╗ ║ ║ ║{║ _ __ ___ __ _ _ __
-    ╚════╗ ╠════╗ ║ ║ ║ ║*║ | '_ ` _ \ / _` | '_ \
+    ╚════╗ ╠════╗ ║ ║ ║ ║*║ | '_ ` _ / / _` | '_ /
     ╔════╝ ╠════╝ ║ ║ ║ ║}║ | | | | | | (_| | |_) |
-    ╚══════╩══════╝ ╚═╝ ╚╦╝ |_| |_| |_|\__,_| .__/
+    ╚══════╩══════╝ ╚═╝ ╚╦╝ |_| |_| |_|/__,_| .__/
                              │ | |
                                                 |_|
 [*] Version: 1.2.0

@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Broken 2FA Logic notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
@@ -27,8 +27,8 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/authentication/multi-factor/lab-2fa-broken-logic" %}
 
-The application introduces two-factor authentication: \
-After login/password, a **code 2FA** is sent by **email**. \
+The application introduces two-factor authentication: /
+After login/password, a **code 2FA** is sent by **email**. /
 We have:
 
 * Our credentials: `wiener:peter`
@@ -84,7 +84,7 @@ verify=carlos
 <figure><img src="../../.gitbook/assets/{8FB4058E-CA1B-4381-919C-D636554A5B71}.png" alt=""><figcaption></figcaption></figure>
 
 1. We're launching the brutal force attack.
-2. Among the responses, we find the one that no longer contains the error message and returns a ** HTTP code 302** (direction). \
+2. Among the responses, we find the one that no longer contains the error message and returns a ** HTTP code 302** (direction). /
 → This answer corresponds to **code 2FA correct** on behalf of **carlos**.
 
 <figure><img src="../../.gitbook/assets/{E0F88A65-57C7-47C7-B14C-78FEB9C9801C}.png" alt=""><figcaption></figcaption></figure>

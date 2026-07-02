@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Offensive security notes for Brute Force - Salted Hashes, with practical
   commands, exploitation workflow, validation steps, and pentesting context.
@@ -66,7 +66,7 @@ def find_matching_password(dictionary_file, target_hash, salt, iterations=50000,
             count += 1
             print(f"Count: {count}: {password}")
             if hash_value == target_hash_bytes:
-                print(f"\nFound password: {password}")
+                print(f"/nFound password: {password}")
                 return password
         print("Password not found.")
         return None

@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Client-Side Prototype Pollution in Third-Party Libraries notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code-branch
@@ -29,12 +29,12 @@ layout:
 
 #### Lab Context
 
-This lab is vulnerable to a **DOM XSS via a client-side pollution prototype**. \
+This lab is vulnerable to a **DOM XSS via a client-side pollution prototype**. /
 The particularity here is that the vulnerable **gadget is located in a third-party JavaScript library**, whose code is **minified**, making manual analysis more complex.
 
 The lab is inspired by real vulnerabilities highlighted by **PortSwigger Research**, notably in the article  Widespread prototype pollution gadgets  by **Gareth Heyes**.
 
-Final objective:\
+Final objective:/
 ** Run `alert(document.cookie)` in the victim's browser**, using the provided exploit server.
 
 ### Recommended Approach: Automatic Attack with DOM Invader

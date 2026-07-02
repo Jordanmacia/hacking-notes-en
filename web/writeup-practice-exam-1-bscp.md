@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   BSCP Practice Exam 1 Writeup notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: shield
@@ -48,8 +48,8 @@ Direct use of `document.cookie` triggers the WAF ("Potentially dangerous search 
 Payload de test (Bypass) :
 
 ```javascript
-"};alert(document['\x63\x6f\x6f\x6b\x69\x65']);//
-"};alert(document['\u0063\u006f\u006f\u006b\u0069\u0065']);//
+"};alert(document['/x63/x6f/x6f/x6b/x69/x65']);//
+"};alert(document['/u0063/u006f/u006f/u006b/u0069/u0065']);//
 "};with(document)alert(cookie);//
 ```
 

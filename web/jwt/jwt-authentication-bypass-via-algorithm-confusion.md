@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   JWT Authentication Bypass via Algorithm Confusion notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: id-card
@@ -29,8 +29,8 @@ layout:
 
 **Description of lab**
 
-This lab uses a JWT-based session mechanism. \
-Tokens are normally signed and checked using a robust **RSA** key pair. \
+This lab uses a JWT-based session mechanism. /
+Tokens are normally signed and checked using a robust **RSA** key pair. /
 However, a poor implementation makes the application vulnerable to a **confusion of algorithm**.
 
 Objective:

@@ -1,4 +1,4 @@
----
+﻿---
 icon: chart-simple
 description: Elasticsearch index enumeration, data exposure review, keyword filtering, and base64 credential recovery.
 layout:
@@ -47,5 +47,5 @@ echo -n "dXNlcjogc2VjdXJpdHkg" | base64 -d; echo
 
 <figure><img src="../.gitbook/assets/image (2347).png" alt=""><figcaption></figcaption></figure>
 
-**User:** `security`\
+**User:** `security`/
 **Password:** `spanish.is.key`

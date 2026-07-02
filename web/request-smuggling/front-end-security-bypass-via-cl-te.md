@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Front-End Security Bypass via CL.TE notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
@@ -27,8 +27,8 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/request-smuggling/exploiting/lab-bypass-front-end-controls-cl-te" %}
 
-The lab uses a **front-end** server and a **back-end**. \
-The front-end **does not support the chunked encoding**, while the back-end accepts it. \
+The lab uses a **front-end** server and a **back-end**. /
+The front-end **does not support the chunked encoding**, while the back-end accepts it. /
 Access to the administration panel located at **/admin** is blocked by the front-end.
 
 The goal is to **smuggle a request** to the backend allowing access to the admin panel, then **remove the user carlos**.

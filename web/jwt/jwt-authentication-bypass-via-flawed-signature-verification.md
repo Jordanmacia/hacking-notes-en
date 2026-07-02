@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   JWT Authentication Bypass via Flawed Signature Verification notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: id-card
@@ -29,7 +29,7 @@ layout:
 
 **Lab Background**
 
-This lab uses **JSON Web Tokens (JWT)** to manage user sessions. \
+This lab uses **JSON Web Tokens (JWT)** to manage user sessions. /
 The server configuration is incorrect: it ** accepts unsigned JWT**, allowing falsifying a valid token without owning the private key.
 
 **Objective:**
@@ -56,7 +56,7 @@ eyJraWQiOiJhZTJhMTg3MS05MDJkLTQ2YTctYWFiOC1mOTU1OGJiMGU2NGUiLCJhbGciOiJSUzI1NiJ9
 
 **Payload Modification**
 
-The goal is to pretend to be an administrator. \
+The goal is to pretend to be an administrator. /
 The `sub` field is modified in the payload:
 
 ```json
@@ -71,7 +71,7 @@ The `sub` field is modified in the payload:
 
 **Exploitation of incorrect verification**
 
-The server accepts JWT with `none` algorithm. \
+The server accepts JWT with `none` algorithm. /
 The **header** is then modified:
 
 ```json

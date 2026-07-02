@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   CSRF with Token Tied to a Cookie but not to the Session notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: repeat
@@ -54,7 +54,7 @@ hello csrfKey=aZCI65XauInHYlpP2MXHzMAssSvvyn74
 
 <figure><img src="../../.gitbook/assets/{644F54F1-925E-4763-8BF0-1E5F8495A8D3}.png" alt=""><figcaption></figcaption></figure>
 
-On the other hand, with **back cart + line jump** (`\r` = `%0d`, `\n` = `%0a`):
+On the other hand, with **back cart + line jump** (`/r` = `%0d`, `/n` = `%0a`):
 
 ```
 man ascii

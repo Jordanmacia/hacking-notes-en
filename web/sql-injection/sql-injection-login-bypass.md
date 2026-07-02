@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   SQL Injection Login Bypass notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
@@ -27,7 +27,7 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/SQL-injection/lab-login-bypass" %}
 
-* **Context / Vulnerability:** Vulnerable connection function to SQL injection. Typical server-side query:\
+* **Context / Vulnerability:** Vulnerable connection function to SQL injection. Typical server-side query:/
 `SELECT * FROM users WHERE username = 'administrator'--' AND password = ''`
 * **Lab objective:** Login as a `administrator` user without knowing the password.
 * **Vulnerable parameter:** `username` field (or `password` according to implementation).

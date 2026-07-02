@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Usage HackTheBox Easy Linux machine writeup covering Subdomain enumeration,
   SQLI - Boolean-Based Blind Injection (MANUAL) + BurpSuite Tips, Python
@@ -37,7 +37,7 @@ Skills:
 * Cracking Hashes
 * Laravel-admin Exploitation (RCE by abusing file upload)
 * Binary Analysis (GHIDRA)
-* Abusing Sudoers Privilege + Custom Binary in order to get Root SSH Private Key \[Privilege Escalation]
+* Abusing Sudoers Privilege + Custom Binary in order to get Root SSH Private Key /[Privilege Escalation]
 {% endhint %}
 
 ## Reconnaissance:
@@ -112,9 +112,9 @@ We check this assumption by running a conditional injection using the `substring
 
 Exemples d'injection :
 
-* Test the first letter of the database name:\
+* Test the first letter of the database name:/
   `dwwdw' or substring(database(),1,1)='u'-- -`
-* Test the second letter of the database name:\
+* Test the second letter of the database name:/
   `dwwdw' or substring(database(),2,1)='s'-- -`
 
 <figure><img src="../../../.gitbook/assets/image (1137).png" alt=""><figcaption></figcaption></figure>
@@ -130,7 +130,7 @@ import requests, signal, sys, time, string
 
 # Handle exit signals
 def def_handler(sig, frame):
-    print("\n\n[!] Exiting...\n")
+    print("/n/n[!] Exiting.../n")
     sys.exit(1)
 
 # Ctrl + C to exit
@@ -207,7 +207,7 @@ import requests, signal, sys, time, string
 
 # Handle exit signals
 def def_handler(sig, frame):
-    print("\n\n[!] Exiting...\n")
+    print("/n/n[!] Exiting.../n")
     sys.exit(1)
 
 # Ctrl + C to exit
@@ -285,7 +285,7 @@ import requests, signal, sys, time, string
 
 # Handle exit signals
 def def_handler(sig, frame):
-    print("\n\n[!] Exiting...\n")
+    print("/n/n[!] Exiting.../n")
     sys.exit(1)
 
 # Ctrl + C to exit
@@ -364,7 +364,7 @@ import requests, signal, sys, time, string
 
 # Handle exit signals
 def def_handler(sig, frame):
-    print("\n\n[!] Exiting...\n")
+    print("/n/n[!] Exiting.../n")
     sys.exit(1)
 
 # Ctrl + C to exit
@@ -442,7 +442,7 @@ import requests, signal, sys, time, string
 
 # Handle exit signals
 def def_handler(sig, frame):
-    print("\n\n[!] Exiting...\n")
+    print("/n/n[!] Exiting.../n")
     sys.exit(1)
 
 # Ctrl + C to exit

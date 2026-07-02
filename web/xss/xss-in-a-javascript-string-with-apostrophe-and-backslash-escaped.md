@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   XSS in a JavaScript String with Apostrophe and Backslash Escaped notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
@@ -38,8 +38,8 @@ Objective
 Observations actuelles
 
 * If `testing` is sent, the value is stored in the `searchTerm` variable of the script.
-* Attempt to introduce a new variable:\
-`testing'; var=test='thisIsATest`\
+* Attempt to introduce a new variable:/
+`testing'; var=test='thisIsATest`/
 → It is observed that quotation marks and antislashes () are injected/present and prevent direct injection.
 
 ```bash

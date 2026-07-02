@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Antique HackTheBox Easy Linux machine writeup covering SNMP enumeration,
   Network Printer Abuse, CUPS Administration exploitation (ErrorLog), and
@@ -34,7 +34,7 @@ Skills:
 * SNMP Enumeration
 * Network Printer Abuse
 * CUPS Administration Exploitation (ErrorLog)
-* EXTRA -> (DirtyPipe) \[CVE-2022-0847]
+* EXTRA -> (DirtyPipe) /[CVE-2022-0847]
 {% endhint %}
 
 ## Reconnaissance:
@@ -234,7 +234,7 @@ Finally, just run the script:
 ./exploit
 ```
 
-This allows us to gain `root`\*\* access to the machine
+This allows us to gain `root`/*/* access to the machine
 
 <figure><img src="../../../.gitbook/assets/image (1028).png" alt=""><figcaption></figcaption></figure>
 

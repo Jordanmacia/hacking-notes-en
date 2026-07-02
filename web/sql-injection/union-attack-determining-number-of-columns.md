@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   UNION Attack Column Count Detection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
@@ -57,6 +57,6 @@ layout:
 
 (Lets visually identify which columns of the response correspond to the injected columns.)
 
-* If UNION fails due to types, replace some constants with CAST(NULL AS VARCHAR2) / NULL according to DBMS, or adapt types with CAST/TO\ CHAR.
+* If UNION fails due to types, replace some constants with CAST(NULL AS VARCHAR2) / NULL according to DBMS, or adapt types with CAST/TO/ CHAR.
 
 Expected result: an additional row containing NULL (or constants) will display → number of columns determined.

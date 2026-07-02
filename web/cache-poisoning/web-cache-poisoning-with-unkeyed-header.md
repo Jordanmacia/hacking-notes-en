@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Cache Poisoning with an Unkeyed Header notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: face-woozy
@@ -27,10 +27,10 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/web-cache-poisoning/exploiting-design-flaws/lab-web-cache-poisoning-with-an-unkeyed-header" %}
 
-This application is vulnerable to a **web cache poisoning** because it deals dangerously with an entry from a **unkeyed header**. \
+This application is vulnerable to a **web cache poisoning** because it deals dangerously with an entry from a **unkeyed header**. /
 A legitimate user regularly visits the home page of the site.
 
-** Target:**\
+** Target:**/
 Poison the cache so that the home page serves a response that executes `alert(document.cookie)` in the victim's browser.
 
 <figure><img src="../../.gitbook/assets/{179229EB-5D9E-4D9E-9E35-A159EA43085D}.png" alt=""><figcaption></figcaption></figure>

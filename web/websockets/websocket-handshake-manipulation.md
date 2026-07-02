@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   WebSocket Handshake Manipulation notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: plug
@@ -27,7 +27,7 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/websockets/lab-manipulating-handshake-to-exploit-vulnerabilities" %}
 
-This online shop has real-time chat functionality based on **WebSockets**. \
+This online shop has real-time chat functionality based on **WebSockets**. /
 An XSS filter is present: it is aggressive but has exploitable faults.
 
 A chat field allows you to send messages that are displayed in real time on the support agent side.
@@ -67,7 +67,7 @@ X-Forwarded-For: 0.0.0.0
 
 <figure><img src="../../.gitbook/assets/{945882E2-E46A-4509-9A6D-D108717481CB}.png" alt=""><figcaption></figcaption></figure>
 
-The server again accepts the connection. \
+The server again accepts the connection. /
 To avoid having to add manually each time, this header is configured **permanently in the proxy**.
 
 <figure><img src="../../.gitbook/assets/{F1745B76-CF31-4A2D-A7F3-676136BE4FD5}.png" alt=""><figcaption></figcaption></figure>

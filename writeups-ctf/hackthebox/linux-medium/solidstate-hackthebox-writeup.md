@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Solidstate HackTheBox Medium Linux machine writeup covering abusing James
   Remote Administration Tool, Changing a user's email password, information
@@ -36,7 +36,7 @@ layout:
 * Information Leakage
 * Escaping Restricted Bash (rbash)
 * Creating a bash script in order to detect cron jobs (procmon.sh)
-* Abusing Cron Job \[Privilege Escalation]
+* Abusing Cron Job /[Privilege Escalation]
 {% endhint %}
 
 ## Recognition
@@ -170,7 +170,7 @@ However, the user `john` has a message that we recover with the `retr 1` command
 >
 > Merci d'avance.
 >
-> Cordialement,\
+> Cordialement,/
 > James
 
 <figure><img src="../../../.gitbook/assets/image (2589).png" alt=""><figcaption></figcaption></figure>
@@ -228,7 +228,7 @@ old_process=$(ps -eo user,command)
 
 while true; do
 	new_process=$(ps -eo user,command)
-	diff <(echo "$old_process") <(echo "$new_process") | grep "[\>\<]" | grep -vE "script|command|kworker"
+	diff <(echo "$old_process") <(echo "$new_process") | grep "[/>/<]" | grep -vE "script|command|kworker"
 	old_process=$new_process
 done
 ```

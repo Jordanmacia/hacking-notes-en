@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Partial Construction Race Condition notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: stopwatch
@@ -164,11 +164,11 @@ New attempt:
 #### Timing Observation
 
 * The **register** request is slower:
-* \~ **199 ms**
+* /~ **199 ms**
 
 The **confirm** request is faster:
 
-* \~ **78 ms**
+* /~ **78 ms**
 
 <figure><img src="../../.gitbook/assets/{289847AD-FA12-4C23-A653-682E363F7785}.png" alt=""><figcaption></figcaption></figure>
 

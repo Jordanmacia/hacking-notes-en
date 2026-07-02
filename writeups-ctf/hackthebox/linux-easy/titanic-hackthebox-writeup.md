@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Titanic HackTheBox Easy Linux machine writeup covering local file inclusion
   (LFI), Gitea Database Extraction, and ImageMagick Exploit [ privilege
@@ -33,7 +33,7 @@ layout:
 
 * **Local File Inclusion (LFI)**
 * **Gitea Database Extraction**
-* **ImageMagick Exploit \[ Privilege Escalation ]**
+* **ImageMagick Exploit /[ Privilege Escalation ]**
 {% endhint %}
 
 ## Recognition
@@ -220,7 +220,7 @@ def find_matching_password(dictionary_file, target_hash, salt, iterations=50000,
             count += 1
             print(f"Count: {count}: {password}")
             if hash_value == target_hash_bytes:
-                print(f"\nFound password: {password}")
+                print(f"/nFound password: {password}")
                 return password
         print("Password not found.")
         return None

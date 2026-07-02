@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Blind Command Injection with Time Delay notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: terminal
@@ -27,8 +27,8 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/os-command-injection/lab-blind-time-delays" %}
 
-This lab presents a vulnerability to injection of system commands into feedback functionality. \
-The application executes a shell command built from the data provided by the user. The output of this command ** does not appear in the HTTP response**, which makes it a blind injection. \
+This lab presents a vulnerability to injection of system commands into feedback functionality. /
+The application executes a shell command built from the data provided by the user. The output of this command ** does not appear in the HTTP response**, which makes it a blind injection. /
 The objective is to exploit this flaw to cause a 10-second delay**.
 
 #### **Analysis of the Form**

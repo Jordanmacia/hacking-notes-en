@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   SSRF with Blacklist-Based Filtering notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: server
@@ -27,8 +27,8 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/SSRF/lab-SSRF-with-blacklist-filter" %}
 
-The lab offers a stock verification function that allows recovery of data from an internal system. \
-The objective is to access the administration interface on `HTTP://localhost/admin` and delete the user **carlos**. \
+The lab offers a stock verification function that allows recovery of data from an internal system. /
+The objective is to access the administration interface on `HTTP://localhost/admin` and delete the user **carlos**. /
 Two blacklist-based weak defence mechanisms must be bypassed.
 
 #### Analysis and Circumvention

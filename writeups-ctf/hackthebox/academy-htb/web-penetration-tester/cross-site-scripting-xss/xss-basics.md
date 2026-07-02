@@ -1,4 +1,4 @@
----
+﻿---
 icon: code
 ---
 
@@ -22,7 +22,7 @@ XSS vulnerabilities can facilitate a wide range of attacks, which can be anythin
 
 As XSS attacks execute JavaScript code within the browser, they are limited to the browser's JS engine (i.e., V8 in Chrome). They cannot execute system-wide JavaScript code to do something like system-level code execution. In modern browsers, they are also limited to the same domain of the vulnerable website. Nevertheless, being able to execute JavaScript in a user's browser may still lead to a wide variety of attacks, as mentioned above. In addition to this, if a skilled researcher identifies a binary vulnerability in a web browser (e.g., a Heap overflow in Chrome), they can utilize an XSS vulnerability to execute a JavaScript exploit on the target's browser, which eventually breaks out of the browser's sandbox and executes code on the user's machine.
 
-XSS vulnerabilities may be found in almost all modern web applications and have been actively exploited for the past two decades. A well-known XSS example is the [Samy Worm](https://en.wikipedia.org/wiki/Samy_\(computer_worm\)), which was a browser-based worm that exploited a stored XSS vulnerability in the social networking website MySpace back in 2005. It executed when viewing an infected webpage by posting a message on the victim's MySpace page that read, "Samy is my hero." The message itself also contained the same JavaScript payload to re-post the same message when viewed by others. Within a single day, more than a million MySpace users had this message posted on their pages. Even though this specific payload did not do any actual harm, the vulnerability could have been utilized for much more nefarious purposes, like stealing users' credit card information, installing key loggers on their browsers, or even exploiting a binary vulnerability in user's web browsers (which was more common in web browsers back then).
+XSS vulnerabilities may be found in almost all modern web applications and have been actively exploited for the past two decades. A well-known XSS example is the [Samy Worm](https://en.wikipedia.org/wiki/Samy_/(computer_worm/)), which was a browser-based worm that exploited a stored XSS vulnerability in the social networking website MySpace back in 2005. It executed when viewing an infected webpage by posting a message on the victim's MySpace page that read, "Samy is my hero." The message itself also contained the same JavaScript payload to re-post the same message when viewed by others. Within a single day, more than a million MySpace users had this message posted on their pages. Even though this specific payload did not do any actual harm, the vulnerability could have been utilized for much more nefarious purposes, like stealing users' credit card information, installing key loggers on their browsers, or even exploiting a binary vulnerability in user's web browsers (which was more common in web browsers back then).
 
 In 2014, a security researcher accidentally identified an [XSS vulnerability](https://blog.sucuri.net/2014/06/serious-cross-site-scripting-vulnerability-in-tweetdeck-twitter.html) in Twitter's TweetDeck dashboard. This vulnerability was exploited to create a [self-retweeting tweet](https://twitter.com/derGeruhn/status/476764918763749376) in Twitter, which led the tweet to be retweeted more than 38,000 times in under two minutes. Eventually, it forced Twitter to [temporarily shut down TweetDeck](https://www.theguardian.com/technology/2014/jun/11/twitter-tweetdeck-xss-flaw-users-vulnerable) while they patched the vulnerability.
 
@@ -68,7 +68,7 @@ We use this payload as it is a very easy-to-spot method to know when our XSS pay
 
 <figure><img src="https://academy.hackthebox.com/storage/modules/103/xss_stored_xss_alert.jpg" alt=""><figcaption></figcaption></figure>
 
-As we can see, we did indeed get the alert, which means that the page is vulnerable to XSS, since our payload executed successfully. We can confirm this further by looking at the page source by clicking \[`CTRL+U`] or right-clicking and selecting `View Page Source`, and we should see our payload in the page source:
+As we can see, we did indeed get the alert, which means that the page is vulnerable to XSS, since our payload executed successfully. We can confirm this further by looking at the page source by clicking /[`CTRL+U`] or right-clicking and selecting `View Page Source`, and we should see our payload in the page source:
 
 ```html
 <div></div><ul class="list-unstyled" id="todo"><ul><script>alert(window.origin)</script>
@@ -91,7 +91,7 @@ To see whether the payload is persistent and stored on the back-end, we can refr
 ```
 {% endcode %}
 
-HTB{570r3d\_f0r\_3v3ry0n3\_70\_533}
+HTB{570r3d/_f0r/_3v3ry0n3/_70/_533}
 
 </details>
 
@@ -127,7 +127,7 @@ If we visit the `Reflected` page again, the error message no longer appears, and
 
 `But if the XSS vulnerability is Non-Persistent, how would we target victims with it?`
 
-This depends on which HTTP request is used to send our input to the server. We can check this through the Firefox `Developer Tools` by clicking \[`CTRL+Shift+I`] and selecting the `Network` tab. Then, we can put our `test` payload again and click `Add` to send it:
+This depends on which HTTP request is used to send our input to the server. We can check this through the Firefox `Developer Tools` by clicking /[`CTRL+Shift+I`] and selecting the `Network` tab. Then, we can put our `test` payload again and click `Add` to send it:
 
 <figure><img src="https://academy.hackthebox.com/storage/modules/103/xss_reflected_network.jpg" alt=""><figcaption></figcaption></figure>
 
@@ -145,7 +145,7 @@ As we can see, the first row shows that our request was a `GET` request. `GET` r
 ```
 {% endcode %}
 
-* HTB{r3fl3c73d\_b4ck\_2\_m3}
+* HTB{r3fl3c73d/_b4ck/_2/_m3}
 
 </details>
 
@@ -163,7 +163,7 @@ However, if we open the `Network` tab in the Firefox Developer Tools, and re-add
 
 We see that the input parameter in the URL is using a hashtag `#` for the item we added, which means that this is a client-side parameter that is completely processed on the browser. This indicates that the input is being processed at the client-side through JavaScript and never reaches the back-end; hence it is a `DOM-based XSS`.
 
-Furthermore, if we look at the page source by hitting \[`CTRL+U`], we will notice that our `test` string is nowhere to be found. This is because the JavaScript code is updating the page when we click the `Add` button, which is after the page source is retrieved by our browser, hence the base page source will not show our input, and if we refresh the page, it will not be retained (i.e. `Non-Persistent`). We can still view the rendered page source with the Web Inspector tool by clicking \[`CTRL+SHIFT+C`]:
+Furthermore, if we look at the page source by hitting /[`CTRL+U`], we will notice that our `test` string is nowhere to be found. This is because the JavaScript code is updating the page when we click the `Add` button, which is after the page source is retrieved by our browser, hence the base page source will not show our input, and if we refresh the page, it will not be retained (i.e. `Non-Persistent`). We can still view the rendered page source with the Web Inspector tool by clicking /[`CTRL+SHIFT+C`]:
 
 <figure><img src="https://academy.hackthebox.com/storage/modules/103/xss_dom_inspector.jpg" alt=""><figcaption></figcaption></figure>
 
@@ -230,7 +230,7 @@ To target a user with this DOM XSS vulnerability, we can once again copy the URL
 ```
 {% endcode %}
 
-* HTB{pur3ly\_cl13n7\_51d3}
+* HTB{pur3ly/_cl13n7/_51d3}
 
 </details>
 

@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Waldo HackTheBox Medium Linux machine writeup covering LFI (local file
   inclusion) - Filter Bypass, Obtaining a user's SSH private key through the
@@ -35,7 +35,7 @@ layout:
 * Obtaining a user's SSH private key through the LFI
 * Escaping from a container
 * Restricted Shell Bypass
-* Abusing Capabilities (cap\_dac\_read\_search+ei) \[Privilege Escalation]
+* Abusing Capabilities (cap/_dac/_read/_search+ei) /[Privilege Escalation]
 {% endhint %}
 
 ## Reconnaissance:

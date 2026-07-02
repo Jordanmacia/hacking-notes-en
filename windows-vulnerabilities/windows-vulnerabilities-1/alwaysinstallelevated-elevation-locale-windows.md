@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Vérifier et exploiter une configuration AlwaysInstallElevated dans un lab
   Windows.
@@ -16,8 +16,8 @@ icon: box-open
 La configuration est intéressante lorsque les deux clés suivantes valent `1`:
 
 ```powershell
-reg query HKCU\Software\Policies\Microsoft\Windows\Installer /v AlwaysInstallElevated
-reg query HKLM\Software\Policies\Microsoft\Windows\Installer /v AlwaysInstallElevated
+reg query HKCU/Software/Policies/Microsoft/Windows/Installer /v AlwaysInstallElevated
+reg query HKLM/Software/Policies/Microsoft/Windows/Installer /v AlwaysInstallElevated
 ```
 
 <figure><img src="../../.gitbook/assets/image (2332).png" alt=""><figcaption></figcaption></figure>

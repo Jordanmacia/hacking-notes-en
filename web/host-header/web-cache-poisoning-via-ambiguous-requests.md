@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Web Cache Poisoning via Ambiguous Requests notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: globe
@@ -29,10 +29,10 @@ layout:
 
 **Description of lab**
 
-This lab is vulnerable to a **web cache poisoning** due to differences in how the **Cache System** and **Backend Server** interpret ambiguous requests. \
+This lab is vulnerable to a **web cache poisoning** due to differences in how the **Cache System** and **Backend Server** interpret ambiguous requests. /
 A legitimate user regularly visits the home page of the site.
 
-** Target:**\
+** Target:**/
 Poison the cache so that the home page runs `alert(document.cookie)` in the victim's browser.
 
 **Observation initiale**

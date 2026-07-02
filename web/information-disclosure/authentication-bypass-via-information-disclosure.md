@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Authentication Bypass via Information Disclosure notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: eye
@@ -27,7 +27,7 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/information-disclosure/exploiting/lab-infoleak-authentication-bypass" %}
 
-The application administration interface includes an authentication bypass mechanism. This is based on a custom HTTP header used by the front-end, but unknown a priori. \
+The application administration interface includes an authentication bypass mechanism. This is based on a custom HTTP header used by the front-end, but unknown a priori. /
 To solve the lab, you need to identify the name of this header, use it to bypass authentication, access the administration interface and delete user **carlos**.
 
 **Initial access to the administration interface**
@@ -68,7 +68,7 @@ X-Custom-Ip-Authorization: 127.0.0.1
 
 <figure><img src="../../.gitbook/assets/image (206).png" alt=""><figcaption></figcaption></figure>
 
-the server considers the request local. \
+the server considers the request local. /
 The administration interface then becomes accessible without additional authentication.
 
 **Exploitation finale**

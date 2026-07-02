@@ -1,4 +1,4 @@
----
+﻿---
 icon: file-code
 ---
 
@@ -488,7 +488,7 @@ Code: php
 ```php
 <?php
 if(isset($_GET['content'])){
-    error_log("\n\n" . base64_decode($_GET['content']));
+    error_log("/n/n" . base64_decode($_GET['content']));
 }
 ?>
 ```
@@ -631,7 +631,7 @@ cat ~/Escritorio/cwes/XXEinjector/Logs/10.129.8.215/327a6c4304ad5938eaf0efb6cc3e
 ```
 {% endcode %}
 
-* HTB{1\_d0n7\_n33d\_0u7pu7\_70\_3xf1l7r473\_d474}
+* HTB{1/_d0n7/_n33d/_0u7pu7/_70/_3xf1l7r473/_d474}
 
 </details>
 
@@ -643,7 +643,7 @@ We have seen that XXE vulnerabilities mainly occur when an unsafe XML input refe
 
 While other input validation web vulnerabilities are usually prevented through secure coding practices (e.g., XSS, IDOR, SQLi, OS Injection), this is not entirely necessary to prevent XXE vulnerabilities. This is because XML input is usually not handled manually by the web developers but by the built-in XML libraries instead. So, if a web application is vulnerable to XXE, this is very likely due to an outdated XML library that parses the XML data.
 
-For example, PHP's [libxml\_disable\_entity\_loader](https://www.php.net/manual/en/function.libxml-disable-entity-loader.php) function is deprecated since it allows a developer to enable external entities in an unsafe manner, which leads to XXE vulnerabilities. If we visit PHP's documentation for this function, we see the following warning:
+For example, PHP's [libxml/_disable/_entity/_loader](https://www.php.net/manual/en/function.libxml-disable-entity-loader.php) function is deprecated since it allows a developer to enable external entities in an unsafe manner, which leads to XXE vulnerabilities. If we visit PHP's documentation for this function, we see the following warning:
 
 **Warning**
 

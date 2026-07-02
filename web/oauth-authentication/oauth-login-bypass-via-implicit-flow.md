@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   OAuth Login Bypass via Implicit Flow notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
@@ -29,10 +29,10 @@ layout:
 
 #### Lab Context
 
-This lab uses a **OAuth** supplier to enable connection via a social network account. \
+This lab uses a **OAuth** supplier to enable connection via a social network account. /
 Due to an insufficient **validation on client application**, it is possible to connect to another user account **without knowing his password**.
 
-Objective: to connect as **carlos** (email: `carlos@carlos-montoya.net`). \
+Objective: to connect as **carlos** (email: `carlos@carlos-montoya.net`). /
 Social media account available: `wiener:peter`.
 
 #### Observations

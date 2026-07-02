@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   PATH Hijacking (tar) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: route
@@ -27,8 +27,8 @@ ltrace <binary> 2>/dev/null
 find / -perm -4000 2>/dev/null
 ```
 
-Outcome: An interesting binary file was found:\
-\&#xNAN;**`/usr/bin/pandora_backup`**.
+Outcome: An interesting binary file was found:/
+/&#xNAN;**`/usr/bin/pandora_backup`**.
 
 <figure><img src="../../.gitbook/assets/image (974).png" alt=""><figcaption></figcaption></figure>
 

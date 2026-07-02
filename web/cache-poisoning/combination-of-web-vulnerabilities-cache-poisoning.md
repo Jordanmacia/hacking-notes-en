@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Combination of Web Vulnerabilities Cache Poisoning notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: face-woozy
@@ -251,7 +251,7 @@ The translation script only executes if:
 
 * `lang !== 'en'`
 
-The victim initially `lang=en`. \
+The victim initially `lang=en`. /
 Even if we control the JSON file, **l
 
 We must therefore **strengthen the passage in Spanish**.
@@ -275,10 +275,10 @@ We send another query to `/` with:
 The cache serves an answer that defines `lang=es` for visitors.
 
 ```http
-X-Original-Url: /setlang\es
+X-Original-Url: /setlang/es
 ```
 
-`X-Original-URL: /setlang\es` → `302 Found`
+`X-Original-URL: /setlang/es` → `302 Found`
 
 This road:
 

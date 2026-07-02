@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   DBMS Version Detection (MySQL, MSSQL, PostgreSQL) notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
@@ -30,7 +30,7 @@ layout:
 * **Context / Vulnerability:** `category` filter vulnerable to SQL injection; application concate the user value in `WHERE` clause. Using `ORDER BY` / `UNION` allows to enumerate the number of columns and then extract a version value.
 * **Got:** show the GBS release string.
 * **Quick Methodology:**
-1. **Determine the number of columns**:\
+1. **Determine the number of columns**:/
 Payload:
 
       ```sql
@@ -39,7 +39,7 @@ Payload:
       ```
 
 * (increment the index until it causes an error to find the exact number of columns).
-2. **Valider UNION** (choose a `UNION SELECT` with the same number of columns): \
+2. **Valider UNION** (choose a `UNION SELECT` with the same number of columns): /
 Minimum example 2 columns:
 
       ```sql

@@ -1,4 +1,4 @@
----
+﻿---
 icon: rocket
 ---
 
@@ -9,7 +9,7 @@ icon: rocket
 1. **Scan de version FTP**
    * Recherche : `search type:auxiliary name:ftp`
    * Utiliser : `auxiliary/scanner/ftp/ftp_version`
-2. **Brute force des identifiants FTP**
+2. **Brute force des credentials FTP**
    * Utiliser : `auxiliary/scanner/ftp/ftp_login`
 3. **Vérification de l'existence de l'utilisateur "anonymous"**
    * Utiliser : `auxiliary/scanner/ftp/anonymous`
@@ -21,7 +21,7 @@ icon: rocket
      * Utiliser : `auxiliary/scanner/smb/smb_enumusers`
    * **Énumération des partages SMB**
      * Utiliser : `auxiliary/scanner/smb/smb_enumshares`
-   * **Brute force des identifiants SMB**
+   * **Brute force des credentials SMB**
      * Utiliser : `auxiliary/scanner/smb/smb_login`
 5. **Énumération HTTP**
    * Recherche : `search type:auxiliary name:http`
@@ -33,12 +33,12 @@ icon: rocket
      * Utiliser : `auxiliary/scanner/http/dir_scanner`
    * **Brute force des fichiers HTTP**
      * Utiliser : `auxiliary/scanner/http/files_dir`
-   * **Brute force des identifiants HTTP**
+   * **Brute force des credentials HTTP**
      * Utiliser : `auxiliary/scanner/http/http_login`
 6. **MySQL**
    * **Scan de version MySQL**
      * Utiliser : `auxiliary/scanner/mysql/mysql_version`
-   * **Brute force des identifiants MySQL**
+   * **Brute force des credentials MySQL**
      * Utiliser : `auxiliary/scanner/mysql/mysql_login`
    * **Énumération MySQL**
      * Utiliser : `auxiliary/scanner/mysql/mysql_enum`
@@ -49,7 +49,7 @@ icon: rocket
 7. **SSH**
    * **Scan de version SSH**
      * Utiliser : `auxiliary/scanner/ssh/ssh_version`
-   * **Brute force des identifiants SSH**
+   * **Brute force des credentials SSH**
      * Utiliser : `auxiliary/scanner/ssh/ssh_login`
    * **Énumération des utilisateurs SSH**
      * Utiliser : `auxiliary/scanner/ssh/ssh_enumusers`

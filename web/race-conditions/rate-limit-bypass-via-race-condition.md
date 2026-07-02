@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Rate Limit Bypass via Race Condition notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: stopwatch
@@ -27,7 +27,7 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/race-conditions/lab-race-conditions-bypassing-rate-limits" %}
 
-The authentication mechanism sets up a **limit of the number of attempts** to prevent brute force attacks. \
+The authentication mechanism sets up a **limit of the number of attempts** to prevent brute force attacks. /
 However, ** it is observed** that this protection can be circumvented because of a **race condition** when processing simultaneous requests.
 
 Lab objective:

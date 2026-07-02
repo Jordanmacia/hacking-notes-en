@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   EscapeTwo HackTheBox Easy Windows machine writeup covering SMB enumeration,
   Information Password Leakage (zip, Excel file), MSSQL (Microsoft SQL)
@@ -35,7 +35,7 @@ layout:
 * Information Password Leakage (zip, Excel file)
 * MSSQL (Microsoft SQL) Exploitation RCE
 * BloodHund Enumeration
-* WriteOwner CA\_SVC User \[Privilege Escalation]
+* WriteOwner CA/_SVC User /[Privilege Escalation]
 {% endhint %}
 
 In this Windows environment penetration test, we have the following credentials:
@@ -116,7 +116,7 @@ crackmapexec smb 10.10.11.51 -u 'rose' -p 'KxEPkKe6R8su' --shares
 
 <figure><img src="../../../.gitbook/assets/image (2724).png" alt=""><figcaption></figcaption></figure>
 
-\*\* Connect to SMB sharing with smbclient\*\*
+/*/* Connect to SMB sharing with smbclient/*/*
 
 We access **Accounting Department**:
 
@@ -317,12 +317,12 @@ bloodhound-python -u "ryan" -p "WqSZAF6CysDQbGb3" -d sequel.htb -ns 10.10.11.51 
 
 ## WriteOwner:
 
-**Observation :**\
-The **Ryan** user has the `WriteOwner` authorization in the **CA\ SVC** account, which is also the certificate issuer. This means that we can modify the account owner **CA\ SVC** to associate **Ryan**.
+**Observation :**/
+The **Ryan** user has the `WriteOwner` authorization in the **CA/ SVC** account, which is also the certificate issuer. This means that we can modify the account owner **CA/ SVC** to associate **Ryan**.
 
 <figure><img src="../../../.gitbook/assets/image (2788).png" alt=""><figcaption></figcaption></figure>
 
-### Take control of CA\_SVC with BloodyAD
+### Take control of CA/_SVC with BloodyAD
 
 #### Change of account owner
 
@@ -332,7 +332,7 @@ bloodyAD --host '10.10.11.51' -d 'sequel.htb' -u 'ryan' -p 'WqSZAF6CysDQbGb3' se
 ```
 {% endcode %}
 
-The command uses BloodyAD to modify the owner of **CA\ SVC** and define it on **Ryan**. As owner, **Ryan** can now change the authorities associated with the account.
+The command uses BloodyAD to modify the owner of **CA/ SVC** and define it on **Ryan**. As owner, **Ryan** can now change the authorities associated with the account.
 
 ### Modify permissions with Dacledit
 
@@ -344,7 +344,7 @@ dacledit.py -action write -rights FullControl -principal ryan -target ca_svc seq
 ```
 {% endcode %}
 
-This command modifies the **DACL** (Discretionary Access Control List) of the **CA\ SVC** account to give total control to **Ryan**. This allows Ryan to reset the password or manipulate authentication keys.
+This command modifies the **DACL** (Discretionary Access Control List) of the **CA/ SVC** account to give total control to **Ryan**. This allows Ryan to reset the password or manipulate authentication keys.
 
 <figure><img src="../../../.gitbook/assets/image (2795).png" alt=""><figcaption></figcaption></figure>
 
@@ -360,9 +360,9 @@ certipy shadow auto -u 'ryan@sequel.htb' -p "WqSZAF6CysDQbGb3" -account 'ca_svc'
 
 <figure><img src="../../../.gitbook/assets/image (2793).png" alt=""><figcaption></figcaption></figure>
 
-NT hash for **CA\_SVC**: `3b181b914e7a9d5508ea1e20bc2b7fce`
+NT hash for **CA/_SVC**: `3b181b914e7a9d5508ea1e20bc2b7fce`
 
-The **Certipy** command generates an identification key for **CA\ SVC**, enabling certificate-based authentication. A `.ccache` file is also generated, which facilitates Kerberos-based attacks.
+The **Certipy** command generates an identification key for **CA/ SVC**, enabling certificate-based authentication. A `.ccache` file is also generated, which facilitates Kerberos-based attacks.
 
 ### Modification of the model certificate
 

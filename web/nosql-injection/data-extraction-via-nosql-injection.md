@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Data Extraction via NoSQL Injection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
@@ -29,10 +29,10 @@ layout:
 
 **Lab Background**
 
-The user search functionality of this lab is based on a database NoSQL **MongoDB**. \
+The user search functionality of this lab is based on a database NoSQL **MongoDB**. /
 She is vulnerable to a ** NoSQL injection**.
 
-** Target:**\
+** Target:**/
 Extract the user's password **administrator** and then log in to his account.
 
 A valid account is provided:

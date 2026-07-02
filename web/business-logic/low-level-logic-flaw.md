@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Low-Level Logic Failure notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: lightbulb
@@ -58,7 +58,7 @@ After enough iterations, the **total price of the basket becomes negative**.
 
 **Cause of the problem**
 
-Vulnerability comes from a signed **overflow**. \
+Vulnerability comes from a signed **overflow**. /
 The application uses a **integer signed on 32 bits**, whose limits are:
 
 * Valeur minimale : `-2 147 483 648`

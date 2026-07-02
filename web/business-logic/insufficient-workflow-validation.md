@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Insufficient Workflow Validation notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: lightbulb
@@ -31,7 +31,7 @@ layout:
 
 This lab is based on incorrect assumptions about the logical sequence of the stages of the purchasing process. The application does not properly verify that all the necessary conditions (including actual payment) have been met before validating an order.
 
-** Target:**\
+** Target:**/
 Use this flaw to buy the product **
 
 **Credentials provided:**

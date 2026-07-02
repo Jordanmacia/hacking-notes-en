@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   HTTP/2 Request Splitting via CRLF Injection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
@@ -27,8 +27,8 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/request-smuggling/advanced/lab-request-smuggling-h2-request-splitting-via-crlf-injection" %}
 
-The front-end downgrades HTTP/2 requests to HTTP/1 and does not properly clean the headers. \
-This flaw allows a  request splitting  attack, used here to poison the response line and access the administration panel to remove user **carlos**. \
+The front-end downgrades HTTP/2 requests to HTTP/1 and does not properly clean the headers. /
+This flaw allows a  request splitting  attack, used here to poison the response line and access the administration panel to remove user **carlos**. /
 An administrator connects every **10 seconds** and the back-end connection is reset every **10 requests**, making it easy to get back on a clean connection.
 
 * Even if the query is poorly formed, the server does not return any error message.
@@ -66,7 +66,7 @@ Transfer-Encoding: chunked
 
 #### CRLF Injection via HTTP/2 Headers
 
-By placing the headers controlled via HTTP/2, the CRLF injection is accepted. \
+By placing the headers controlled via HTTP/2, the CRLF injection is accepted. /
 You can then insert an additional query after the legitimate request during the downgrade to HTTP/1.
 
 Example smuggled payload:
@@ -84,7 +84,7 @@ Host: 0a28000a0454ccd8800dee4e00990069.web-security-academy.net
 
 #### Exploitation
 
-1. Inject a smuggled query targeting:\
+1. Inject a smuggled query targeting:/
 **GET / HTTP Admin/1.1**
 
 <figure><img src="../../.gitbook/assets/{48C15764-C6B1-414B-9F0F-41B2496BB7FB}.png" alt=""><figcaption></figcaption></figure>

@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Basic SSTI in a Python Code Context notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: brackets-curly
@@ -27,7 +27,7 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/server-side-template-injection/exploiting/lab-server-side-template-injection-basic-code-context" %}
 
-This lab presents a vulnerability **Server-Side Template Injection (SSTI)** due to unsecured use of a **Tornadotemplate**. \
+This lab presents a vulnerability **Server-Side Template Injection (SSTI)** due to unsecured use of a **Tornadotemplate**. /
 The goal is to run arbitrary code via the template engine, then delete the `morale.txt` file located in Carlos' personal directory.
 
 Un compte de test est fourni : **wiener : peter**.

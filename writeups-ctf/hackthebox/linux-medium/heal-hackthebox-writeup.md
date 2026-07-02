@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Heal HackTheBox Medium Linux machine writeup covering LFI (local file
   inclusion), RCE (remote code execution) in LimeSurvey, Hash Cracking with
@@ -136,7 +136,7 @@ Use **Hashcat** to try cracking the hashes with `rockyou.txt`:
 hashcat -m 3200 hash /usr/share/wordlists/rockyou.txt
 ```
 
-> Result: we find the password for **ralph**\
+> Result: we find the password for **ralph**/
 > `ralph@heal.htb : 147258369`
 
 <figure><img src="../../../.gitbook/assets/image (559).png" alt=""><figcaption></figcaption></figure>

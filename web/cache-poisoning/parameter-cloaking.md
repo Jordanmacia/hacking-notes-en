@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Parameter Cloaking notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: face-woozy
@@ -27,11 +27,11 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/web-cache-poisoning/exploiting-implementation-flaws/lab-web-cache-poisoning-param-cloaking" %}
 
-This lab is vulnerable to **web cache poisoning** because a specific parameter is excluded from the cache key. \
-In addition, there is a **incoherence in the interpretation of parameters** between the cache system and the back-end. \
+This lab is vulnerable to **web cache poisoning** because a specific parameter is excluded from the cache key. /
+In addition, there is a **incoherence in the interpretation of parameters** between the cache system and the back-end. /
 A user regularly visits the home page of the site with **Google Chrome**.
 
-Objective:\
+Objective:/
 Poison the cache using the **parameter cloaking** technique to run `alert(1)` in the victim's browser.
 
 **Observation initiale**
@@ -42,7 +42,7 @@ The following cookie appears in the request:
 Cookie: country=[object Object]
 ```
 
-In the server response, a **geolocate** script is loaded. \
+In the server response, a **geolocate** script is loaded. /
 This script uses the cookie value to define the user's country on the client side.
 
 <figure><img src="../../.gitbook/assets/{D9BBC0AD-F7D9-4429-9D29-5FF0E36D48E1}.png" alt=""><figcaption></figcaption></figure>

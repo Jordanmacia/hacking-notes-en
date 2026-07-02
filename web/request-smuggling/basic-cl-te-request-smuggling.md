@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Basic CL.TE Vulnerability notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
@@ -31,10 +31,10 @@ In this lab, the infrastructure consists of a frontal server and a back server. 
 
 The objective is to **smuggle a query to the back-end** server so that **the following query interpreted by the server appears to use the `GPOST`** method.
 
-> Note:\
+> Note:/
 " Even if the lab accepts HTTP/2, the necessary technique is based exclusively on HTTP/1. The protocol must be changed manually in Burp Repeater via the  Request attributes  section of the Inspector.
 
-> Tip:\
+> Tip:/
 > Manually handling lengths in a request smuggling attack can be complex. The Burp extension  HTTP Request Smuggler, available in the BApp Store, can facilitate this task.
 
 #### ** Valid Example Observed**

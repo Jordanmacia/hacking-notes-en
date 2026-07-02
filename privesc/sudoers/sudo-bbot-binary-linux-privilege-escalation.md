@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Sudo (bbot Binary) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: terminal
@@ -41,7 +41,7 @@ import re
 import sys
 from bbot.cli import main
 if __name__ == '__main__':
-    sys.argv[0] = re.sub(r'(-script\.pyw|\.exe)?$', '', sys.argv[0])
+    sys.argv[0] = re.sub(r'(-script/.pyw|/.exe)?$', '', sys.argv[0])
     sys.exit(main())
 ```
 

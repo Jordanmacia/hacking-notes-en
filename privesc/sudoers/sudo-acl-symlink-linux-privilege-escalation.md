@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Sudo ACL / symbolic link notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: terminal
@@ -53,7 +53,7 @@ sudo /opt/acl.sh mtz rw /home/mtz/sudoers_link
 
 <figure><img src="../../.gitbook/assets/image (2249).png" alt=""><figcaption></figcaption></figure>
 
-We need to modify the file "suders\ link", which will update the sudoers file, to give all rights to the mtz user.
+We need to modify the file "suders/ link", which will update the sudoers file, to give all rights to the mtz user.
 
 ```bash
 mtz ALL=(ALL:ALL) ALL

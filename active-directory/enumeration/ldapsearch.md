@@ -110,11 +110,11 @@ Please note: in Active Directory, the standard container is generally called `CN
 
 {% code overflow="wrap" %}
 ```bash
-ldapsearch -x -H ldap://172.16.0.100 -D 'WHOAMI\user1' -w 'password' -b "CN=Administradores,CN=Builtin,DC=whoami,DC=local"
+ldapsearch -x -H ldap://172.16.0.100 -D 'WHOAMI\user1' -w 'password' -b "CN=Administrators,CN=Builtin,DC=whoami,DC=local"
 ```
 {% endcode %}
 
-This command targets the built-in local group `Administradores` in the `Builtin` container.
+This command targets the built-in local group `Administrators` in the `Builtin` container.
 
 <figure><img src="../../.gitbook/assets/image (3216).png" alt=""><figcaption></figcaption></figure>
 

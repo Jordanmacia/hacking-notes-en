@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Haystack HackTheBox Easy Linux machine writeup covering LFI, CVE exploitation, and privilege escalation, with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
@@ -135,7 +135,7 @@ echo -n "dXNlcjogc2VjdXJpdHkg" | base64 -d; echo
 
 <figure><img src="../../../.gitbook/assets/image (2347).png" alt=""><figcaption></figcaption></figure>
 
-**User:** `security`\
+**User:** `security`/
 **Password:** `spanish.is.key`
 
 ### SSH connection
@@ -275,7 +275,7 @@ By accessing Logstash, we discover three configuration files:
 In summary, Logstash runs a cron job that checks every 10 seconds if a file named `logstash_*` exists in the `/opt/kibana/` directory. If a matching file is found and contains a command with a specific input, in the form:
 {% endhint %}
 
-`"message" => "Ejecutar\scomando\s:\s+%{GREEDYDATA:comando}"`
+`"message" => "Ejecutar/scomando/s:/s+%{GREEDYDATA:comando}"`
 
 <figure><img src="../../../.gitbook/assets/image (1192).png" alt=""><figcaption></figcaption></figure>
 

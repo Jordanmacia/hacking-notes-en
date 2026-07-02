@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Injecting Arbitrary Objects in PHP notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: box-open
@@ -29,7 +29,7 @@ layout:
 
 **Description of lab**
 
-This lab uses a session mechanism based on PHP** serialization and is vulnerable to a ** injection of arbitrary objects**. \
+This lab uses a session mechanism based on PHP** serialization and is vulnerable to a ** injection of arbitrary objects**. /
 The goal is to **make and inject a malicious serialized object** in order to delete the `morale.txt` file located in Carlos' personal directory.
 
 Identifier provided:
@@ -39,7 +39,7 @@ Identifier provided:
 
 **Connecting and observing the session**
 
-After connecting to the provided credentials, a **session cookie** is set. \
+After connecting to the provided credentials, a **session cookie** is set. /
 Its content is a serialized PHP object of type `User`, for example:
 
 {% code overflow="wrap" %}

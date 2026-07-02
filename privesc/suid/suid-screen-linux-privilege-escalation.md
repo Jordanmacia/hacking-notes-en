@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   SUID (screen) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: id-card
@@ -43,7 +43,7 @@ We find the following process under way:
 
 {% code overflow="wrap" %}
 ```bash
-/bin/sh -c while true;do sleep 1;find /var/run/screen/S-root/ -empty -exec screen -dmS root \;; done
+/bin/sh -c while true;do sleep 1;find /var/run/screen/S-root/ -empty -exec screen -dmS root /;; done
 ```
 {% endcode %}
 

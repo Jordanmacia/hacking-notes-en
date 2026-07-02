@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Non-Oracle Database Enumeration notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
@@ -38,7 +38,7 @@ layout:
 
 #### Metodología (concise Phases)
 
-1. **Determine the number of columns**\
+1. **Determine the number of columns**/
 Example:
 
     ```sql
@@ -47,7 +47,7 @@ Example:
     ```
 
 * Increase the index until you cause an error → know the number of columns for `UNION`.
-2. **Valider `UNION SELECT`**\
+2. **Valider `UNION SELECT`**/
 Example (2 columns):
 
     ```sql
@@ -76,7 +76,7 @@ Example (2 columns):
 
 5. Extract Content (dump)
 
-Example (columns identified password\ qxbwwb, username\ lidnwi):
+Example (columns identified password/ qxbwwb, username/ lidnwi):
 
 ```sql
 ' UNION SELECT password_qxbwwb, username_lidnwi

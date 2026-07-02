@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   CL.0 Request Smuggling notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
@@ -39,7 +39,7 @@ After a few tests, we find that the URL:
 /resources/images/blog.svg
 ```
 
-is treated differently by the backend:\
+is treated differently by the backend:/
 even if  Content-Length  is set to zero, the server recovers **all content provided**, creating a perfect window for CL.0 based smuggling.
 
 #### **Injection of a Hidden Request**

@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Detection of NoSQL Injection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
@@ -29,7 +29,7 @@ layout:
 
 **Lab objective**
 
-This lab contains an e-commerce application whose category filter is based on a database **MongoDB (NoSQL)**. \
+This lab contains an e-commerce application whose category filter is based on a database **MongoDB (NoSQL)**. /
 A NoSQL injection vulnerability allows you to display **unpublished products**.
 
 The aim is to exploit this vulnerability in order to force the application to return all products, including those that should not be visible.

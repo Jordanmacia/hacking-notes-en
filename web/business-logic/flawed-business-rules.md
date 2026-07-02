@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Poorly Applied Business Rules notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: lightbulb
@@ -27,7 +27,7 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-flawed-enforcement-of-business-rules" %}
 
-This lab contains a logical flaw in the purchasing process. \
+This lab contains a logical flaw in the purchasing process. /
 The objective is to exploit this weakness in order to buy a **
 
 Identifier provided:

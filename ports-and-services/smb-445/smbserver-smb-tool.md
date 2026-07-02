@@ -1,4 +1,4 @@
----
+﻿---
 icon: network-wired
 description: Creating a temporary SMB file share with smbserver.py for file transfer during penetration tests.
 layout:
@@ -25,5 +25,5 @@ smbserver.py share $(pwd) -smb2support
 Once the SMB server is launched, you can access your share from another device using the following address:
 
 ```bash
-\\10.10.10.10\share\file
+//10.10.10.10/share/file
 ```

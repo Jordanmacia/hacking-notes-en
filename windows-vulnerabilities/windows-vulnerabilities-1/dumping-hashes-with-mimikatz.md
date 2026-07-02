@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Extraire des hashes et secrets Windows avec Mimikatz ou Kiwi dans un lab
   autorisé.
@@ -19,7 +19,7 @@ load kiwi
 
 <figure><img src="../../.gitbook/assets/image (2923).png" alt=""><figcaption></figcaption></figure>
 
-Lister les identifiants accessibles:
+Lister les credentials accessibles:
 
 ```
 creds_all
@@ -58,6 +58,6 @@ sekurlsa::logonpasswords
 
 ## À retenir
 
-* LSASS peut contenir des identifiants de sessions actives.
+* LSASS peut contenir des credentials de sessions actives.
 * La SAM contient les hashes NTLM des comptes locaux.
 * En défense, activer Credential Guard, limiter les privilèges locaux et surveiller l'accès à LSASS.

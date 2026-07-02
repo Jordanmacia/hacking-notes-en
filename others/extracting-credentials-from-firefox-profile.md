@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Offensive security notes for Extracting Firefox profile credentials, with
   practical commands, exploitation workflow, validation steps, and pentesting
@@ -59,4 +59,4 @@ We enter `jiujitsu` as the master password and recover:
 >
 > Website: https://chaos.htb:10000
 >
-> Username: 'root' Password: 'Thiv8wrej\~
+> Username: 'root' Password: 'Thiv8wrej/~

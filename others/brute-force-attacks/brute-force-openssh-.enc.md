@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Offensive security notes for Brute Force - OpenSSH ENC Key, with practical
   commands, exploitation workflow, validation steps, and pentesting context.
@@ -57,7 +57,7 @@ We use a Bash script to test a list of passwords (example: `rockyou.txt`).
 #!/bin/bash
 
 function ctrl_c(){
-    echo -e "\n\n[!] Exiting...\n"
+    echo -e "/n/n[!] Exiting.../n"
     tput cnorm; exit 1
 }
 
@@ -69,7 +69,7 @@ for password in $(cat /usr/share/wordlists/rockyou.txt); do
     openssl aes-256-cbc -d -in drupal.enc -out drupal.decrypted -pass pass:$password &>/dev/null
 
     if [ "$(echo $?)" == "0" ]; then
-        echo -e "\n[+] The password is : $password\n"
+        echo -e "/n[+] The password is : $password/n"
         exit 0
     fi
 done; tput cnorm

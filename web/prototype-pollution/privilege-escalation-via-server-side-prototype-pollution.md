@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Privilege Escalation via Server-Side Prototype Pollution notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code-branch
@@ -29,7 +29,7 @@ layout:
 
 #### Lab Context
 
-The application (Node.js + Express) **Merges a user-controlled JSON object** in a server-side JavaScript object, **without filtering** dangerous keys such as `__proto__`. \
+The application (Node.js + Express) **Merges a user-controlled JSON object** in a server-side JavaScript object, **without filtering** dangerous keys such as `__proto__`. /
 Result: we can **polute `Object.prototype`** and inject properties that will be inherited by other objects.
 
 In this lab, it is easy to spot because **the properties inherited via the prototype chain reappear in the HTTP response**.

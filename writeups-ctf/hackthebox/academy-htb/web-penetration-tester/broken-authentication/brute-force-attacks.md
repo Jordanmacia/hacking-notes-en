@@ -1,4 +1,4 @@
----
+﻿---
 icon: key
 ---
 
@@ -57,11 +57,11 @@ While differences in the web application's response are the simplest and most ob
 
 {% code overflow="wrap" %}
 ```bash
-ffuf -w /usr/share/SecLists/Usernames/xato-net-10-million-usernames.txt \
-     -u http://154.57.164.68:30213/index.php \
-     -X POST \
-     -H "Content-Type: application/x-www-form-urlencoded" \
-     -d "username=FUZZ&password=password123" \
+ffuf -w /usr/share/SecLists/Usernames/xato-net-10-million-usernames.txt /
+     -u http://154.57.164.68:30213/index.php /
+     -X POST /
+     -H "Content-Type: application/x-www-form-urlencoded" /
+     -d "username=FUZZ&password=password123" /
      -fr "Unknown user"
 ```
 {% endcode %}

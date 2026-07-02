@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   WebSocket Message Manipulation notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: plug
@@ -25,8 +25,8 @@ layout:
 
 ### Manipulating WebSocket Messages to Exploit Vulnerabilities
 
-This online shop has a real-time **chat feature** implemented using **WebSockets**. \
-Messages sent by the user are displayed instantly in the browser of a **support agent**. \
+This online shop has a real-time **chat feature** implemented using **WebSockets**. /
+Messages sent by the user are displayed instantly in the browser of a **support agent**. /
 The lab's goal is to **start a `alert()`** popup in the agent browser by manipulating a WebSocket message.
 
 A chat field is available on the app.
@@ -52,7 +52,7 @@ Try to send the following payload via the chat:
 <script>alert(0)</script>
 ```
 
-Result observed:\
+Result observed:/
 The content is ** escaped on the server side** and interpreted as text:
 
 ```javascript

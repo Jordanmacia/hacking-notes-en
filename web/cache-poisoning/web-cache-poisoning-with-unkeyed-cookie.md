@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Cache Poisoning with an Unkeyed Cookie notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: face-woozy
@@ -27,7 +27,7 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/web-cache-poisoning/exploiting-design-flaws/lab-web-cache-poisoning-with-an-unkeyed-cookie" %}
 
-This lab is vulnerable to  web cache poisoning  as cookies are not included in the cache key. A legitimate user regularly visits the home page. \
+This lab is vulnerable to  web cache poisoning  as cookies are not included in the cache key. A legitimate user regularly visits the home page. /
 The goal is to poison the cache with a response that executes `alert(1)` in the victim's browser.
 
 #### Analysis of the Response

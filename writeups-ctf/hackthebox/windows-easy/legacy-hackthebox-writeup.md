@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Legacy HackTheBox Easy Windows machine writeup covering SMB enumeration and
   Eternalblue exploitation (MS17-010) [Triple Z Exploit], with practical
@@ -32,7 +32,7 @@ layout:
 **Skills:**
 
 * SMB Enumeration
-* Eternalblue Exploitation (MS17-010) \[Triple Z Exploit]
+* Eternalblue Exploitation (MS17-010) /[Triple Z Exploit]
 {% endhint %}
 
 ## Recognition
@@ -75,7 +75,7 @@ nmap -sCV -p135,139,445 10.10.10.4 -oN targeted
 
 <figure><img src="../../../.gitbook/assets/{031F43E8-FAFD-4C91-B986-A335F8C8C367}.png" alt=""><figcaption></figcaption></figure>
 
-## Eternalblue Exploitation - SMB \[MS17-010]
+## Eternalblue Exploitation - SMB /[MS17-010]
 
 Nmap analysis tells us that the target server runs a version of Windows XP, allowing us to try to exploit the MS17-010 vulnerability.
 

@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Password Filtering via Parameter Controlled Id notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: user-lock
@@ -27,7 +27,7 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/access-control/lab-user-id-controlled-by-request-parameter-with-password-disclosure" %}
 
-This lab has a user profile page in which the current password appears in a pre-filled field, but masked by a  password  input. \
+This lab has a user profile page in which the current password appears in a pre-filled field, but masked by a  password  input. /
 The user ID is controlled via a parameter in the URL, allowing arbitrary access to the profile of other accounts.
 
 The goal is to retrieve the administrator password, then use it to delete the  carlos  user.

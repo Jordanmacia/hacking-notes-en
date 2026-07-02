@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Basic Ruby Server-Side Template Injection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: brackets-curly
@@ -27,20 +27,20 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/server-side-template-injection/exploiting/lab-server-side-template-injection-basic" %}
 
-The application uses ERB templates unsecured, making it vulnerable to a **Server-Side Template Injection (SSTI)**.\
-The objective is to execute arbitrary code for **delete file** `morale.txt` located in Carlos' home:\
+The application uses ERB templates unsecured, making it vulnerable to a **Server-Side Template Injection (SSTI)**./
+The objective is to execute arbitrary code for **delete file** `morale.txt` located in Carlos' home:/
 `/home/carlos/morale.txt`.
 
 {% embed URL="https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Server%20Side%20Template%20Injection/Ruby.md" %}
 
 #### 1. Identification of the Vulnerable Parameter
 
-We find a `message` parameter in the application that **reflects our input** directly in the page. \
+We find a `message` parameter in the application that **reflects our input** directly in the page. /
 This field will be used to inject ERB code.
 
 <figure><img src="../../.gitbook/assets/image (282).png" alt=""><figcaption></figcaption></figure>
 
-#### 2. Check Code Execution (test with 7\*7)
+#### 2. Check Code Execution (test with 7/*7)
 
 A simple Ruby expression is injected to confirm the SSTI:
 

@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   CSRF with Broken Referer Validation notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: repeat
@@ -43,7 +43,7 @@ If the `Referer` header is missing, the check also fails (the request is refused
 <figure><img src="../../.gitbook/assets/image (3067).png" alt=""><figcaption></figcaption></figure>
 
 * The validation is looking for a **match** containing a certain string in `Referer`. It therefore accepts a `Referer` which **contains** this string, even if there is additional text around.
-* Example of accepted string detected:\
+* Example of accepted string detected:/
 `https://JORD4N.PRO0aa7004f039e530680480331005c00f0.web-security-academy.net`
 
 <figure><img src="../../.gitbook/assets/image (3068).png" alt=""><figcaption></figcaption></figure>

@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Bypass via Flawed State Machine notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: lightbulb
@@ -62,7 +62,7 @@ Continue the flow without this validation.
 
 **Result**
 
-The application wrongly considers that all steps have been properly validated. \
+The application wrongly considers that all steps have been properly validated. /
 The user accesses the ** admin panel** directly, without having selected or validated a legitimate role.
 
 From there it is possible to remove the user **carlos** and validate the lab.

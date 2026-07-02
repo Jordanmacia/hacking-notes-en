@@ -1,4 +1,4 @@
----
+﻿---
 icon: shield-halved
 ---
 
@@ -75,7 +75,7 @@ WHOIS data serves as a treasure trove of information for penetration testers dur
 * `Discovering Network Infrastructure`: Technical details like name servers and IP addresses provide clues about the target's network infrastructure. This can help penetration testers identify potential entry points or misconfigurations.
 * `Historical Data Analysis`: Accessing historical WHOIS records through services like [WhoisFreaks](https://whoisfreaks.com/) can reveal changes in ownership, contact information, or technical details over time. This can be useful for tracking the evolution of the target's digital presence.
 
-\
+/
 Utilising WHOIS
 
 Let's consider three scenarios to help illustrate the value of WHOIS data.

@@ -1,4 +1,4 @@
----
+﻿---
 icon: shield-halved
 ---
 
@@ -191,7 +191,7 @@ xfreerdp3 /v:10.129.95.200 /u:Administrator /p:'xcyj8izxNVzhf4z' /floatbar +clip
 ```
 {% endcode %}
 
-* C:\inetpub\wwwroot\bin\multimasterapi.dll
+* C:/inetpub/wwwroot/bin/multimasterapi.dll
 
 > `s e r v e r = l o c a l h o s t ; d a t a b a s e = H u b _ D B ; u i d = f i n d e r ; p a s s w o r d = D 3 v e L 0 p M 3 n T ! ;`
 

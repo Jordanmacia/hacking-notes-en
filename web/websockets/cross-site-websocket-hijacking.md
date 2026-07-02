@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Cross-Site WebSocket Hijacking notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: plug
@@ -27,7 +27,7 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/websockets/cross-site-websocket-hijacking/lab" %}
 
-The app is an online store with a **live chat** feature implemented using **WebSockets**. \
+The app is an online store with a **live chat** feature implemented using **WebSockets**. /
 Every time you visit the chat page, **the entire conversation history is automatically loaded**, without strict control of the origin of the query.
 
 <figure><img src="../../.gitbook/assets/{94E83C7A-8139-4ADB-9792-CB0929065B1A}.png" alt=""><figcaption></figcaption></figure>

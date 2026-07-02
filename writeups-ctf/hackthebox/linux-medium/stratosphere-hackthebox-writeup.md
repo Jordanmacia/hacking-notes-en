@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Stratosphere HackTheBox Medium Linux machine writeup covering Apache Struts
   exploitation (CVE-2017-5638) and Python Library Hijacking (privilege
@@ -77,7 +77,7 @@ nmap -sCV -p22,80,8080 10.10.10.64 -oN targeted
 
 <figure><img src="../../../.gitbook/assets/{41D954D6-ADEE-408F-B7EC-6A5EB45F634E}.png" alt=""><figcaption></figcaption></figure>
 
-### \*\*Exploration of web services (Ports 80 and 8080) \*\*
+### /*/*Exploration of web services (Ports 80 and 8080) /*/*
 
 Ports 80 and 8080 host the same website.
 
@@ -183,8 +183,8 @@ python struts-pwn.py -u http://10.10.10.64/Monitoring/example/Register.action -c
 ```
 {% endcode %}
 
-* user: ssn\_admin / admin
-* pass=AWs64@on\*& / admin
+* user: ssn/_admin / admin
+* pass=AWs64@on/*& / admin
 
 <figure><img src="../../../.gitbook/assets/{181FE3A3-E633-4BE4-B255-18DC1364214D}.png" alt=""><figcaption></figcaption></figure>
 

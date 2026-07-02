@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Bypassing Validation by Connection State notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: globe
@@ -39,7 +39,7 @@ This allows to inject a later malicious request on the same connection, bypassin
 
 **Lab objective**
 
-* Access the internal administration panel:\
+* Access the internal administration panel:/
 `HTTP://192.168.0.1/admin`
 * Delete user **carlos**
 

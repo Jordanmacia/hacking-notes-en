@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   SSRF via OpenID Dynamic Client Registration notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
@@ -129,7 +129,7 @@ This confirms that dynamic recording is active and not restrictive.
 
 **Injection SSRF via `logo_uri`**
 
-The `logo_uri` field, designed to load an image associated with the client, is particularly interesting. \
+The `logo_uri` field, designed to load an image associated with the client, is particularly interesting. /
 It is recovered on the server side without strict URL validation.
 
 A new client is recorded with a `logo_uri` pointing to the AWS internal IP:

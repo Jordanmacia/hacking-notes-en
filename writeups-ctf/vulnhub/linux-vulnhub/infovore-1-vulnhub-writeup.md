@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Infovore 1 VulnHub Linux machine writeup covering Web enumeration, LFI (local
   file inclusion), abusing file_uploads visible in info.php (LFI2RCE via
@@ -33,11 +33,11 @@ Skills:
 
 * Web Enumeration
 * LFI (Local File Inclusion)
-* Abusing file\_uploads visible in info.php (LFI2RCE via phpinfo() + Race Condition)
+* Abusing file/_uploads visible in info.php (LFI2RCE via phpinfo() + Race Condition)
 * System Enumeration (Linpeas)
 * Cracking Protected Private SSH Key
 * Abusing ssh key pair trust to escape the container
-* Abusing docker group \[Privilege Escalation]
+* Abusing docker group /[Privilege Escalation]
 {% endhint %}
 
 ## Reconnaissance:
@@ -250,7 +250,7 @@ mv .oldkeys.tgz oldkeys.tgz
 tar -xf oldkeys.tgz
 ```
 
-### \*\* Private Protected SSH Key Crack:\*\*
+### /*/* Private Protected SSH Key Crack:/*/*
 
 #### Identification of private SSH key
 
@@ -288,7 +288,7 @@ We get access to the machine as root.
 
 ### **Abusing SSH Key Pair Trust to Escape the Container:**
 
-We try to migrate to another machine using the known\ hosts configuration in the container ssh directory, allowing us to connect to the admin user on the host machine.
+We try to migrate to another machine using the known/ hosts configuration in the container ssh directory, allowing us to connect to the admin user on the host machine.
 
 <figure><img src="../../../.gitbook/assets/image (2001).png" alt=""><figcaption></figcaption></figure>
 

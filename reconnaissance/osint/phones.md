@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Phone number OSINT techniques for analyzing carriers, temporary numbers,
   public traces, and identity information linked to phone numbers.
@@ -57,7 +57,7 @@ Telegram is a great ally in OSINT investigations thanks to its bots. Some specia
 
 <figure><img src="../../.gitbook/assets/{570F73D2-44C7-4334-9268-EA2BD42DB502}.png" alt=""><figcaption></figcaption></figure>
 
-### **OSINT\_BOT**
+### **OSINT/_BOT**
 
 > Multifunctional, it allows you to search for information not only on numbers, but also on email addresses and social networks.
 

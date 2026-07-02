@@ -1,4 +1,4 @@
----
+﻿---
 icon: print
 ---
 
@@ -104,18 +104,18 @@ Once it's installed, pass the domain you want to check as an argument to the too
 jordanmacia@htb[/htb]$ wafw00f inlanefreight.com
 
                 ______
-               /      \
+               /      /
               (  W00f! )
-               \  ____/
+               /  ____/
                ,,    __            404 Hack Not Found
            |`-.__   / /                      __     __
-           /"  _/  /_/                       \ \   / /
-          *===*    /                          \ \_/ /  405 Not Allowed
-         /     )__//                           \   /
+           /"  _/  /_/                       / /   / /
+          *===*    /                          / /_/ /  405 Not Allowed
+         /     )__//                           /   /
     /|  /     /---`                        403 Forbidden
-    \\/`   \ |                                 / _ \
-    `\    /_\\_              502 Bad Gateway  / / \ \  500 Internal Error
-      `_____``-`                             /_/   \_\
+    ///`   / |                                 / _ /
+    `/    /_//_              502 Bad Gateway  / / / /  500 Internal Error
+      `_____``-`                             /_/   /_/
 
                         ~ WAFW00F : v2.2.0 ~
         The Web Application Firewall Fingerprinting Toolkit

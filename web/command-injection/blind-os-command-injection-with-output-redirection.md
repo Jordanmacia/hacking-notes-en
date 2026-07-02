@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Blind OS Command Injection with Output Redirection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: terminal
@@ -32,7 +32,7 @@ layout:
 * The application presents a vulnerability to injection of system commands **blind** in feedback functionality.
 * User input data is injected into a server-side shell command.
 * The output of this command ** is not returned** directly in the HTTP response.
-* There is, however, an accessible record in writing:\
+* There is, however, an accessible record in writing:/
 `/var/www/images/`
 * The application serves the catalogue images produced from this directory.
 * So we can **direct the output** of the command to a file in this folder and then read this file via the image loading URL.
@@ -45,7 +45,7 @@ layout:
 
 #### Injection Detection (time Delay)
 
-The feedback form is used. \
+The feedback form is used. /
 The **email** field is vulnerable: when you inject a delay, the response takes about 10 seconds.
 
 Payload injected into the `email` field:

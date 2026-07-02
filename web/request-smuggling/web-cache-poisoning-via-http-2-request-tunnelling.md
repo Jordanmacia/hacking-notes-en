@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Web Cache Poisoning via HTTP/2 Request Tunnelling notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
@@ -27,8 +27,8 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/request-smuggling/advanced/request-tunnelling/lab-request-smuggling-h2-web-cache-poisoning-via-request-tunnelling" %}
 
-This lab is vulnerable to the  request smuggling  because the frontal server downgrades HTTP/2 requests to HTTP/1.1 and does not properly clean some incoming headers. \
-The goal is to poison the cache so that when the victim visits the home page, his browser runs `alert(1)`. \
+This lab is vulnerable to the  request smuggling  because the frontal server downgrades HTTP/2 requests to HTTP/1.1 and does not properly clean some incoming headers. /
+The goal is to poison the cache so that when the victim visits the home page, his browser runs `alert(1)`. /
 A victim user automatically accesses the page every 15 seconds.
 
 The front server does not reuse connections to the back-end. Classic smuggling attacks therefore do not work, but the request tunnelling remains usable.
@@ -76,7 +76,7 @@ GET /resources/labheader/js?<script>alert(0)</script>AAAAAAAAAAAAAAAAAAAAAAAAAAA
 Host: 0a5f0056044523a1803062c000bb00e3.web-security-academy.net
 ```
 
-This load is reinterpreted by the server following the tunnelling. \
+This load is reinterpreted by the server following the tunnelling. /
 The injected content is rewritten in the JavaScript resource's response, allowing you to poison the cache.
 
 When the victim revisits the home page, his browser loads this poisoned version and executes `alert(1)`.

@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Inconsistent Management of Exceptional Entries notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: lightbulb
@@ -29,14 +29,14 @@ layout:
 
 **Description of lab**
 
-This lab shows poor validation of user inputs in the registration process. This logical flaw allows access to administrative features normally reserved for employees. \
+This lab shows poor validation of user inputs in the registration process. This logical flaw allows access to administrative features normally reserved for employees. /
 Purpose: to access the administration panel and delete user **carlos**.
 
 <figure><img src="../../.gitbook/assets/{F003D286-BE02-4F2A-A816-581F8D5EEF6F}.png" alt=""><figcaption></figcaption></figure>
 
 **Observation initiale**
 
-Upon registration, a validation email is sent to the address provided. \
+Upon registration, a validation email is sent to the address provided. /
 The operating server receives ** all emails** associated with the domain and its subdomains:
 
 ```bash
@@ -93,7 +93,7 @@ The application, after truncation, interprets the address as belonging to the `d
 
 <figure><img src="../../.gitbook/assets/{93850A5C-CF01-4546-B764-B99452FC0F3B}.png" alt=""><figcaption></figcaption></figure>
 
-The account is considered to be internal or trustworthy. \
+The account is considered to be internal or trustworthy. /
 Once connected, access to the **Administration Board** is allowed without additional control.
 
 <figure><img src="../../.gitbook/assets/{C6B8D516-BD7F-4F2B-9990-8657AE424C98}.png" alt=""><figcaption></figcaption></figure>

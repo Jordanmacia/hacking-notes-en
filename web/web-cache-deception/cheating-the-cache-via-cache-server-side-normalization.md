@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Cheating the Cache via Cache Server Side Normalization notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: shield-halved
@@ -29,7 +29,7 @@ layout:
 
 #### Objective of the Lab
 
-Recover the ** API key** from user **carlos** by abusing a **URL normalization behavior** (difference of interpretation between application and cache server). \
+Recover the ** API key** from user **carlos** by abusing a **URL normalization behavior** (difference of interpretation between application and cache server). /
 Connection available: **wiener:peter**.
 
 {% embed URL="https://portswigger.net/web-security/web-cache-deception/wcd-lab-delimiter-list" %}

@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Bypassing URL Based Access Control notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: user-lock
@@ -27,14 +27,14 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/access-control/lab-URL-based-access-control-can-be-circumvented" %}
 
-In this exercise, the site has an administration panel located at **/admin**, officially blocked by a frontal filter that prevents external access. \
+In this exercise, the site has an administration panel located at **/admin**, officially blocked by a frontal filter that prevents external access. /
 However, the back-end application uses a framework that recognizes the **X-Original-URL** header, thus bypassing the restriction.
 
 <figure><img src="../../.gitbook/assets/{A7EE16C1-9554-4C45-AF00-1074A5C6D75A}.png" alt=""><figcaption></figcaption></figure>
 
 #### **Analysis and Exploitation**
 
-By attempting to access directly to **/admin**, access is denied. \
+By attempting to access directly to **/admin**, access is denied. /
 To bypass this filter, simply intercept a query (e.g. to the `/` root) and add the following header:
 
 ```http

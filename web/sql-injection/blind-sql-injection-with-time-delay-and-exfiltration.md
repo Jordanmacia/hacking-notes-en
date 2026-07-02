@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Time-Based Blind SQL Injection Data Exfiltration notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
@@ -170,14 +170,14 @@ def extract_password():
     return pwd
 
 def sigint_handler(sig, frame):
-    print("\nInterrupted. Exiting.")
+    print("/nInterrupted. Exiting.")
     sys.exit(0)
 
 if __name__ == "__main__":
     signal.signal(signal.SIGINT, sigint_handler)
     print("[*] Starting extraction (time-based)")
     recovered = extract_password()
-    print(f"\n[=] Recovered password (partial/estimated): {recovered}\n")
+    print(f"/n[=] Recovered password (partial/estimated): {recovered}/n")
 ```
 
 * For **Postgres**, `DBMS="postgres"`.

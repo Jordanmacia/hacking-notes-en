@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Netmon HackTheBox Easy Windows machine writeup covering FTP enumeration,
   Information leakage, PRTG Network Monitor credential disclosure, and PRTG
@@ -75,7 +75,7 @@ Port 80 exposes a **PRTG Network Monitor** web interface.
 Review the configuration directory:
 
 ```
-ProgramData\Paessler\PRTG Network Monitor\
+ProgramData/Paessler/PRTG Network Monitor/
 ```
 
 <figure><img src="../../../.gitbook/assets/image (2627).png" alt=""><figcaption></figcaption></figure>

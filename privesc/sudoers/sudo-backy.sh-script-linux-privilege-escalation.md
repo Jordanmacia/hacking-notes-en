@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Sudo - backy.sh (script) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: terminal
@@ -52,7 +52,7 @@ fi
 
 allowed_paths=("/var/" "/home/")
 
-updated_json=$(/usr/bin/jq '.directories_to_archive |= map(gsub("\\.\\./"; ""))' "$json_file")
+updated_json=$(/usr/bin/jq '.directories_to_archive |= map(gsub("//.//./"; ""))' "$json_file")
 
 /usr/bin/echo "$updated_json" > "$json_file"
 

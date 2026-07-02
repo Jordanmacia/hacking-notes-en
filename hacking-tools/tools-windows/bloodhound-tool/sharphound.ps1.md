@@ -1,4 +1,4 @@
----
+﻿---
 icon: diagram-project
 ---
 
@@ -29,7 +29,7 @@ Invoke-BloodHound -CollectionMethod All
 #### Nous transférons le fichier zip à notre équipe.
 
 ```bash
-download C:\Users\svc-alfresco\Desktop\bh\20240329121547_BloodHound.zip data.zip
+download C:/Users/svc-alfresco/Desktop/bh/20240329121547_BloodHound.zip data.zip
 ```
 
 <figure><img src="../../../.gitbook/assets/image (2123).png" alt=""><figcaption></figcaption></figure>

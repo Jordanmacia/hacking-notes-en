@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Flawed Logic in Password Reset notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
@@ -25,7 +25,7 @@ layout:
 
 ### Password Reset Broken Logic
 
-The lab presents a vulnerability in the password reset mechanism. The objective is to reset the password for **Carlos** and then access its  My account  page. \
+The lab presents a vulnerability in the password reset mechanism. The objective is to reset the password for **Carlos** and then access its  My account  page. /
 Identifier provided:
 
 * **wiener:peter**
@@ -47,7 +47,7 @@ From this section it is possible to change the email address associated with the
 
 <figure><img src="../../.gitbook/assets/{94555F78-AEF9-48D4-908D-2A9C3A417138}.png" alt=""><figcaption></figcaption></figure>
 
-Once the email is changed, a message containing a reset link is sent. \
+Once the email is changed, a message containing a reset link is sent. /
 The email includes a temporary **token** in the URL:
 
 ```http
@@ -68,7 +68,7 @@ Support team
 
 #### 3. Form Submission
 
-By accessing this link, the application asks to enter a new password. \
+By accessing this link, the application asks to enter a new password. /
 The parameters sent are similar to:
 
 ```bash
@@ -82,7 +82,7 @@ new-password-2=test
 
 #### 4. Exploitation of Defective Logic
 
-The server does not check **not** that the token actually matches the user mentioned in the query. \
+The server does not check **not** that the token actually matches the user mentioned in the query. /
 Simply replace the field **username=wiener** with **username=carlos**:
 
 ```bash

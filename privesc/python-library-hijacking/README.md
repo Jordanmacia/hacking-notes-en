@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Python library hijacking notes for abusing import resolution order and writable working directories during sudo-executed Python scripts.
 icon: python
@@ -17,7 +17,7 @@ Python library hijacking abuses Python import resolution when a privileged scrip
 ## Quick Checks
 
 ```bash
-python3 -c "import sys; print('\n'.join(sys.path))"
+python3 -c "import sys; print('/n'.join(sys.path))"
 find / -name '*.py' -writable 2>/dev/null
 ```
 

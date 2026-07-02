@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Bolt HackTheBox Medium Linux machine writeup covering information leakage,
   Subdomain enumeration, SSTI (Server Side Template Injection), and abusing
@@ -158,7 +158,7 @@ mkdir extracted_layers
 ```
 
 ```bash
-find . -name "layer.tar" -exec tar -xvf {} -C extracted_layers \;
+find . -name "layer.tar" -exec tar -xvf {} -C extracted_layers /;
 ```
 
 <figure><img src="../../../.gitbook/assets/{AA747C6A-4D75-4795-B0EC-A5F5247ED17B}.png" alt=""><figcaption></figcaption></figure>

@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Overconfidence on the Client Side notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: lightbulb
@@ -29,8 +29,8 @@ layout:
 
 **Description of lab**
 
-This application does not properly validate the data sent by the client. \
-It is possible to exploit a logical flaw in the purchasing process in order to change the price of a product. \
+This application does not properly validate the data sent by the client. /
+It is possible to exploit a logical flaw in the purchasing process in order to change the price of a product. /
 The objective is to buy a **
 
 Identifier provided:
@@ -72,7 +72,7 @@ the server accepts the request without performing strict validation.
 
 **Result**
 
-The product is added to the basket and the purchase can be validated, despite a handled price on the customer side. \
+The product is added to the basket and the purchase can be validated, despite a handled price on the customer side. /
 This demonstrates an excessive reliance on browser-side controls, allowing the expected business logic to be circumvented.
 
 <figure><img src="../../.gitbook/assets/image (215).png" alt=""><figcaption></figcaption></figure>

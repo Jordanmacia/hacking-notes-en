@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Secret HackTheBox Easy Linux machine writeup covering privilege escalation, with practical commands, foothold analysis, and privilege escalation notes.
 icon: linux
@@ -30,7 +30,7 @@ layout:
 * Code Analysis
 * Abusing an API
 * Json Web Tokens (JWT)
-* Abusing/Leveraging Core Dump \[Privilege Escalation]
+* Abusing/Leveraging Core Dump /[Privilege Escalation]
 {% endhint %}
 
 ## Reconnaissance:
@@ -289,7 +289,7 @@ curl -s -X GET -G "http://secret.htb:3000/api/logs" -H "auth-token: eyJhbGciOiJI
 
 <figure><img src="../../../.gitbook/assets/image (2317).png" alt=""><figcaption></figcaption></figure>
 
-**Traitement du terminal :**\
+**Traitement du terminal :**/
 Once you have access to the Linux server, here are the commands to run for efficient processing in the terminal:
 
 ```bash

@@ -1,4 +1,4 @@
----
+﻿---
 description: >-
   Data Filtering During Redirection with Parameter Controlled Id notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: user-lock
@@ -27,8 +27,8 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/access-control/lab-user-id-controlled-by-request-parameter-with-data-leakage-in-redirect" %}
 
-This lab presents an access control vulnerability in which sensitive information is disclosed in the body of a redirect response. \
-The goal is to get the API key from the  carlos  user and submit it in solution. \
+This lab presents an access control vulnerability in which sensitive information is disclosed in the body of a redirect response. /
+The goal is to get the API key from the  carlos  user and submit it in solution. /
 Credentials provided: **wiener:peter**
 
 #### **Analysis and Exploitation**
