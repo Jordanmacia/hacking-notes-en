@@ -22,7 +22,7 @@ layout:
 
 # Attaque de proxy Squid
 
-<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-server" style="color:$primary;">:server:</i></h3></td><td><h4>Proxy Squid - Techniques - Test d'intrusion Web</h4></td><td></td><td><a href="proxys-squid-techniques-pentesting-web.md">proxys-squid-techniques-pentesting-web.md</a></td></tr></tbody></table>
+<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-shield-halved" style="color:$primary;">:shield-halved:</i></h3></td><td><h4>Proxy Squid - Techniques - Test d'intrusion Web</h4></td><td></td><td><a href="proxys-squid-techniques-pentesting-web.md">proxys-squid-techniques-pentesting-web.md</a></td></tr></tbody></table>
 
 {% hint style="info" %}
 L'**exploitation des proxys Squid** concerne l'exploitation de vulnérabilités dans le serveur proxy Squid, telles que des erreurs de configuration ou des failles de sécurité dans le code. Les attaquants peuvent intercepter des communications, contourner des contrôles d'accès ou provoquer des dénis de service. La protection passe par la mise à jour régulière de Squid, une configuration correcte des ACL et une surveillance des journaux pour détecter des activités suspectes.
