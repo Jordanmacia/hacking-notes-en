@@ -26,7 +26,7 @@ jobs:
         env:
           GITBOOK_TOKEN: ${{ secrets.GITBOOK_TOKEN }}
           GITBOOK_ORG_ID: Lg1G4cDxiXSno2qwVbCx
-          GITBOOK_SITE_ID: site_CaVzD
+          GITBOOK_SITE_ID: site_VMULo
           GITBOOK_HOME_PATH: README.md
         run: node .github/scripts/update-gitbook-visits.mjs
 
