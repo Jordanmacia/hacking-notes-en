@@ -1,9 +1,22 @@
-﻿---
+---
 description: >-
-  Underpass HackTheBox Easy Linux machine writeup covering UDP enumeration,
-  Default Credentials [DaloRADIUS], password cracking, and privilege escalation
-  via SUDO (mosh-server), with practical commands,
+  Underpass HackTheBox Easy Linux machine writeup covering UDP Enumeration, Default
+  Credentials (DaloRADIUS), Password Cracking, Privilege Escalation via SUDO (mosh-server),
+  with practical enumeration, exploitation, foothold, and privilege escalation notes.
 icon: linux
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - underpass
+  - udp-enumeration
+  - default-credentials-daloradius
+  - password-cracking
+  - privilege-escalation-via-sudo-mosh-server
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +32,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -32,12 +45,12 @@ layout:
 **Skills:**
 
 * UDP Enumeration
-* Default Credentials /[DaloRADIUS]
+* Default Credentials (DaloRADIUS)
 * Password Cracking
 * Privilege Escalation via SUDO (mosh-server)
 {% endhint %}
 
-## Recognition
+## Reconnaissance
 
 **Workspace Setup:**
 

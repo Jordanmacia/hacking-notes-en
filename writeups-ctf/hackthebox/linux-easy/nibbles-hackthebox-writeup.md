@@ -1,9 +1,19 @@
-﻿---
+---
 description: >-
-  Nibbles HackTheBox Easy Linux machine writeup covering abusing Nibbleblog -
-  remote code execution via File Upload and abusing Sudoers Privilege [privilege
-  escalation], with practical commands, foothol
+  Nibbles HackTheBox Easy Linux machine writeup covering Abusing Nibbleblog - Remote Code
+  Execution via File Upload, Abusing Sudoers Privilege (Privilege Escalation), with practical
+  enumeration, exploitation, foothold, and privilege escalation notes.
 icon: linux
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - nibbles
+  - abusing-sudoers-privilege-privilege-escalation
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +29,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -32,10 +42,10 @@ layout:
 **Skills:**
 
 * Abusing Nibbleblog - Remote Code Execution via File Upload
-* Abusing Sudoers Privilege /[Privilege Escalation]
+* Abusing Sudoers Privilege (Privilege Escalation)
 {% endhint %}
 
-## Recognition
+## Reconnaissance
 
 **Workspace Setup:**
 
@@ -161,7 +171,7 @@ In the terminal, we perform the following steps to stabilize the session:
 
 ```bash
 script /dev/null -c bash
-#contrôle Z
+# Ctrl+Z
 
 stty raw -echo; fg
 reset xterm

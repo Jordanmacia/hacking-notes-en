@@ -1,9 +1,23 @@
 ---
 description: >-
-  NodeBlog HackTheBox Easy Linux machine writeup covering NoSQL Injection
-  (Authentication Bypass), XXE File Read, NodeJS Deserialization Attack (IIFE
-  abusing), and Mongo Database enumeration, with pract
+  NodeBlog HackTheBox Easy Linux machine writeup covering NoSQL Injection (Authentication
+  Bypass), XXE File Read, NodeJS Deserialization Attack (IIFE Abusing), Mongo Database
+  Enumeration, with practical enumeration, exploitation, foothold, and privilege escalation
+  notes.
 icon: linux
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - nodeblog
+  - nosql-injection-authentication-bypass
+  - xxe-file-read
+  - nodejs-deserialization-attack-iife-abusing
+  - mongo-database-enumeration
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +33,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -37,7 +51,7 @@ layout:
 * Mongo Database Enumeration
 {% endhint %}
 
-## Recognition
+## Reconnaissance
 
 **VPN Connectivity Check**
 

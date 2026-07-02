@@ -1,9 +1,22 @@
-﻿---
+---
 description: >-
-  Sniper HackTheBox Medium Windows machine writeup covering local file inclusion
-  (LFI), Remote File Inclusion (RFI) [Failed], Remote File Inclusion through SMB
-  Server (net usershare technique) [Success]
+  Sniper HackTheBox Medium Windows machine writeup covering Local File Inclusion (LFI), Remote
+  File Inclusion (RFI) (Failed), Remote File Inclusion through SMB Server (net usershare
+  technique) (Success), Creating a webshell and achieving remote command execution (RCE),
+  with practical enumeration, exploitation, foothold, and privilege escalation notes.
 icon: windows
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - windows
+  - medium
+  - sniper
+  - local-file-inclusion-lfi
+  - remote-file-inclusion-rfi-failed
+  - information-leakage-user-pivoting
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +32,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -32,15 +45,15 @@ layout:
 Skills:
 
 * Local File Inclusion (LFI)
-* Remote File Inclusion (RFI) /[Failed]
-* Remote File Inclusion through SMB Server (net usershare technique) /[Success]
-* Creating a webshell and achieving remote command execution /[RCE]
-* Information Leakage /[User Pivoting]
+* Remote File Inclusion (RFI) (Failed)
+* Remote File Inclusion through SMB Server (net usershare technique) (Success)
+* Creating a webshell and achieving remote command execution (RCE)
+* Information Leakage (User Pivoting)
 * Playing with Chisel and ScriptBlocks using Invoke-Command
-* Creating a malicious CHM file (Out-CHM.ps1) /[Privilege Escalation]
+* Creating a malicious CHM file (Out-CHM.ps1) (Privilege Escalation)
 {% endhint %}
 
-## Reconnaissance:
+## Reconnaissance
 
 **Workspace Setup:**
 
@@ -123,7 +136,7 @@ php://filter/convet.base64-encode/ressource=/inetpub/wwwroot/index.php
 
 <figure><img src="../../../.gitbook/assets/{0D4D16A0-7B64-4E4E-8675-A9F2ADF10280}.png" alt="" width="563"><figcaption></figcaption></figure>
 
-### Remote File Inclusion (RFI) /[Failed]
+### Remote File Inclusion (RFI) (Failed)
 
 #### RFI test via remote web server:
 
@@ -382,7 +395,7 @@ In the root of **Windows**, we found a folder **docs** containing a `note.txt` f
 
 <figure><img src="../../../.gitbook/assets/image (2495).png" alt=""><figcaption></figcaption></figure>
 
-> Salut Chris,
+> Hi Chris,
 >
 > Your PHP skills are really bad. Contact Yamitenshi to teach you how to use it, then fix the site because there are a lot of bugs on it. I also hope you prepared the documentation for our new application. Put her down here when you're done.
 >

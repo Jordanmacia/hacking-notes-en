@@ -1,9 +1,24 @@
-﻿---
+---
 description: >-
-  Solidstate HackTheBox Medium Linux machine writeup covering abusing James
-  Remote Administration Tool, Changing a user's email password, information
-  leakage, and Escaping Restricted Bash (rbash), with
+  Solidstate HackTheBox Medium Linux machine writeup covering Abusing James Remote
+  Administration Tool, Changing a user's email password, Information Leakage, Escaping
+  Restricted Bash (rbash), with practical enumeration, exploitation, foothold, and privilege
+  escalation notes.
 icon: linux
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - medium
+  - solidstate
+  - abusing-james-remote-administration-tool
+  - changing-a-user-s-email-password
+  - information-leakage
+  - escaping-restricted-bash-rbash
+  - abusing-cron-job-privilege-escalation
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +34,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -36,10 +51,10 @@ layout:
 * Information Leakage
 * Escaping Restricted Bash (rbash)
 * Creating a bash script in order to detect cron jobs (procmon.sh)
-* Abusing Cron Job /[Privilege Escalation]
+* Abusing Cron Job (Privilege Escalation)
 {% endhint %}
 
-## Recognition
+## Reconnaissance
 
 **Workspace Setup:**
 
@@ -168,7 +183,7 @@ However, the user `john` has a message that we recover with the `retr 1` command
 >
 > Can you restrict Mindy's access until she's allowed to join the program? Also make sure to send her a temporary password so she can connect to her accounts.
 >
-> Merci d'avance.
+> Thanks in advance.
 >
 > Cordialement,/
 > James
@@ -208,7 +223,7 @@ We then use the following commands to process the terminal and get a complete sh
 
 ```bash
 script /dev/null -c bash
-#contrôle Z
+# Ctrl+Z
 
 stty raw -echo; fg
 reset xterm

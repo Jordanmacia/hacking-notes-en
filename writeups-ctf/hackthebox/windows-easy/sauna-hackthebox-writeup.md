@@ -1,7 +1,26 @@
-﻿---
+---
 description: >-
-  Sauna HackTheBox Easy Windows machine writeup covering SMB enumeration and privilege escalation, with practical commands, foothold analysis, and privilege escalation notes.
+  Sauna HackTheBox Easy Windows machine writeup covering Information Leakage, LDAP
+  Enumeration, Kerberos User Enumeration - Kerbrute, AS-REP Roasting Attack (GetNPUsers), with
+  practical enumeration, exploitation, foothold, and privilege escalation notes.
 icon: windows
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - windows
+  - easy
+  - sauna
+  - information-leakage
+  - ldap-enumeration
+  - kerberos-user-enumeration-kerbrute
+  - as-rep-roasting-attack-getnpusers
+  - cracking-hashes
+  - system-enumeration-winpeas
+  - autologon-credentials
+  - bloodhound-sharphound-ps1
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -17,10 +36,11 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
+
 # Sauna HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/229" %}
 
@@ -28,18 +48,18 @@ layout:
 **Skills**:
 
 * Information Leakage
-* Ldap Enumeration
+* LDAP Enumeration
 * Kerberos User Enumeration - Kerbrute
-* ASRepRoast Attack (GetNPUsers)
+* AS-REP Roasting Attack (GetNPUsers)
 * Cracking Hashes
 * System Enumeration - WinPEAS
 * AutoLogon Credentials
 * BloodHound - SharpHound.ps1
-* DCSync Attack - Secretsdump /[Privilege Escalation]
-* PassTheHash
+* DCSync Attack - Secretsdump (Privilege Escalation)
+* Pass-the-Hash
 {% endhint %}
 
-## Reconnaissance: <a href="#reconnaissance" id="reconnaissance"></a>
+## Reconnaissance <a href="#reconnaissance" id="reconnaissance"></a>
 
 **Workspace Setup:**
 
@@ -77,7 +97,7 @@ nmap -sCV -p53,80,88,135,139,389,445,464,593,636,3268,3269,5985,9389,49668,49675
 
 ## **List and exploitation:**
 
-### **Recognition SMB:**
+### **SMB Reconnaissance:**
 
 Using CrackMapExec to identify the operating system
 
@@ -111,7 +131,7 @@ smbclient -L 10.10.10.175 -N
 
 <figure><img src="../../../.gitbook/assets/image (1593).png" alt=""><figcaption></figcaption></figure>
 
-### **Recognition RPC:**
+### **RPC Reconnaissance:**
 
 Use of rpcclient to interact with CPP services and collect resource information
 
@@ -122,7 +142,7 @@ enumdomusers
 
 <figure><img src="../../../.gitbook/assets/image (1594).png" alt=""><figcaption></figcaption></figure>
 
-### **Recognition LDAP:**
+### **LDAP Reconnaissance:**
 
 {% embed url="https://book.hacktricks.xyz/network-services-pentesting/pentesting-ldap#ldapsearch" %}
 

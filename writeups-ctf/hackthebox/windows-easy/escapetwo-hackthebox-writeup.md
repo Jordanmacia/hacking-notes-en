@@ -1,9 +1,24 @@
-﻿---
+---
 description: >-
-  EscapeTwo HackTheBox Easy Windows machine writeup covering SMB enumeration,
-  Information Password Leakage (zip, Excel file), MSSQL (Microsoft SQL)
-  exploitation RCE, and BloodHund enumeration, with prac
+  EscapeTwo HackTheBox Easy Windows machine writeup covering SMB Enumeration, Information
+  Password Leakage (zip, Excel file), MSSQL (Microsoft SQL) Exploitation RCE, BloodHund
+  Enumeration, with practical enumeration, exploitation, foothold, and privilege escalation
+  notes.
 icon: windows
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - windows
+  - easy
+  - escapetwo
+  - smb-enumeration
+  - information-password-leakage-zip-excel-file
+  - mssql-microsoft-sql-exploitation-rce
+  - bloodhund-enumeration
+  - writeowner-ca-svc-user-privilege-escalation
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +34,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -35,7 +50,7 @@ layout:
 * Information Password Leakage (zip, Excel file)
 * MSSQL (Microsoft SQL) Exploitation RCE
 * BloodHund Enumeration
-* WriteOwner CA/_SVC User /[Privilege Escalation]
+* WriteOwner CA/_SVC User (Privilege Escalation)
 {% endhint %}
 
 In this Windows environment penetration test, we have the following credentials:
@@ -43,7 +58,7 @@ In this Windows environment penetration test, we have the following credentials:
 * username: `rose`
 * password: `KxEPkKe6R8su`
 
-## Recognition
+## Reconnaissance
 
 **Workspace Setup:**
 

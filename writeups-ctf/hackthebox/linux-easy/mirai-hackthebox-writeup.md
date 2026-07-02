@@ -1,7 +1,20 @@
 ---
 description: >-
-  Mirai HackTheBox Easy Linux machine writeup covering Identifying an IoT device and Forensic file recovery, with practical commands, foothold analysis, and privilege escalation notes.
+  Mirai HackTheBox Easy Linux machine writeup covering Identifying an IoT device, Forensic
+  file recovery, with practical enumeration, exploitation, foothold, and privilege escalation
+  notes.
 icon: linux
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - mirai
+  - identifying-an-iot-device
+  - forensic-file-recovery
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -17,10 +30,11 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
+
 # Mirai HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/64" %}
 
@@ -31,7 +45,7 @@ layout:
 * Forensic file recovery
 {% endhint %}
 
-## Reconnaissance:
+## Reconnaissance
 
 **Workspace Setup:**
 

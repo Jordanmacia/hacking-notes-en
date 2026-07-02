@@ -1,9 +1,21 @@
-﻿---
+---
 description: >-
-  Hawk HackTheBox Medium Linux machine writeup covering OpenSSL Cipher Brute
-  Force and Decryption, Drupal enumeration/exploitation, and H2 Database
-  exploitation, with practical commands, foothold analys
+  Hawk HackTheBox Medium Linux machine writeup covering OpenSSL Cipher Brute Force and
+  Decryption, Drupal Enumeration/Exploitation, H2 Database Exploitation, with practical
+  enumeration, exploitation, foothold, and privilege escalation notes.
 icon: linux
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - medium
+  - hawk
+  - openssl-cipher-brute-force-and-decryption
+  - drupal-enumeration-exploitation
+  - h2-database-exploitation
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +31,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -36,7 +48,7 @@ layout:
 * H2 Database Exploitation
 {% endhint %}
 
-## Recognition
+## Reconnaissance
 
 **Workspace Setup:**
 
@@ -224,7 +236,7 @@ To manage the terminal, the following commands are used:
 
 ```bash
 script /dev/null -c bash
-#contrôle Z
+# Ctrl+Z
 
 stty raw -echo; fg
 reset xterm
@@ -320,7 +332,7 @@ This will allow you to access a normal Bash shell from the Python interpreter.
 
 <figure><img src="../../../.gitbook/assets/image (866).png" alt=""><figcaption></figcaption></figure>
 
-## Explotation H2 Database
+## Exploitation H2 Database
 
 /*/* Analysis of open ports/*/*
 

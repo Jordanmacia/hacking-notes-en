@@ -1,9 +1,22 @@
-﻿---
+---
 description: >-
-  PermX HackTheBox Easy Linux machine writeup covering Subdomain enumeration,
-  Chamilo exploitation, LINpeas enumeration system, and Sudoers escalation
-  privilege (permissions changed /etc/sudoers file),
+  PermX HackTheBox Easy Linux machine writeup covering Subdomain Enumeration, Chamilo
+  Exploitation, LINpeas enumeration system, Sudoers escalation privilege (permissions changed
+  /etc/sudoers file), with practical enumeration, exploitation, foothold, and privilege
+  escalation notes.
 icon: linux
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - permx
+  - subdomain-enumeration
+  - chamilo-exploitation
+  - linpeas-enumeration-system
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +32,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -32,12 +45,12 @@ layout:
 **Skills:**
 
 * Subdomain Enumeration
-* Chamilo Explotation
+* Chamilo Exploitation
 * LINpeas enumeration system
 * Sudoers escalation privilege (permissions changed /etc/sudoers file)
 {% endhint %}
 
-## Reconnaissance: <a href="#reconnaissance" id="reconnaissance"></a>
+## Reconnaissance <a href="#reconnaissance" id="reconnaissance"></a>
 
 **Workspace Setup:**
 
@@ -174,7 +187,7 @@ nc -nlvp 4444
 
 <figure><img src="../../../.gitbook/assets/image (1448).png" alt="" width="563"><figcaption></figcaption></figure>
 
-## Privilege Escalation: <a href="#elevation-de-privileges" id="elevation-de-privileges"></a>
+## Privilege Escalation <a href="#elevation-de-privileges" id="elevation-de-privileges"></a>
 
 **System Enumeration (**[**LinPEAS**](https://github.com/carlospolop/PEASS-ng/tree/master/linPEAS)**):**
 

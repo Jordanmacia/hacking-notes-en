@@ -1,9 +1,24 @@
-﻿---
+---
 description: >-
-  Chaos HackTheBox Medium Linux machine writeup covering Password Guessing,
-  abusing e-mail service (claws-mail), Crypto Challenge (Decrypt Secret Message
-  - AES Encrypted), and LaTeX Injection (RCE), wit
+  Chaos HackTheBox Medium Linux machine writeup covering Password Guessing, Abusing e-mail
+  service (claws-mail), Crypto Challenge (Decrypt Secret Message - AES Encrypted), LaTeX
+  Injection (RCE), with practical enumeration, exploitation, foothold, and privilege
+  escalation notes.
 icon: linux
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - medium
+  - chaos
+  - password-guessing
+  - abusing-e-mail-service-claws-mail
+  - latex-injection-rce
+  - bypassing-rbash-restricted-bash
+  - extracting-credentials-from-firefox-profile
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +34,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -39,7 +54,7 @@ layout:
 * Extracting Credentials from Firefox Profile
 {% endhint %}
 
-## Reconnaissance:
+## Reconnaissance
 
 **Workspace Setup:**
 
@@ -152,7 +167,7 @@ claws-mail
 
 In an email we find two attached files and the message:
 
-> Salut, Sahay
+> Hi, Sahay
 >
 > Check the enmsg.txt file. You're the XD password. I also attached the script I used to encrypt. Thank you.
 
@@ -186,7 +201,7 @@ cat im_msg.txt | base64 -d; echo
 
 Message reveals a LaTeX service on `http://chaos.htb/J00_w1ll_f1Nd_n07H1n9_H3r3`
 
-> **Salut Sahay,**
+> **Hi Sahay,**
 >
 > Please discover our new service that creates PDFs.
 >
@@ -194,9 +209,9 @@ Message reveals a LaTeX service on `http://chaos.htb/J00_w1ll_f1Nd_n07H1n9_H3r3`
 >
 > [http://chaos.htb/J00/_w1ll/_f1Nd/_n07H1n9/_H3r3](http://chaos.htb/J00_w1ll_f1Nd_n07H1n9_H3r3)
 >
-> **Contrôles de blocage**
+> **Blocking controls**
 >
-> Merci,/
+> Thanks,
 > **Ayush**
 >
 > Thanks, Ayush

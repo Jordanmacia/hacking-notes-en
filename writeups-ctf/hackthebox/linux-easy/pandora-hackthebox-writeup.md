@@ -1,9 +1,22 @@
-﻿---
+---
 description: >-
-  Pandora HackTheBox Easy Linux machine writeup covering SNMP Fast enumeration,
-  information leakage, Local Port Forwarding, and SQL Injection - Admin Session
-  Hijacking, with practical commands, foothold
+  Pandora HackTheBox Easy Linux machine writeup covering SNMP Fast Enumeration, Information
+  Leakage, Local Port Forwarding, SQL Injection - Admin Session Hijacking, with practical
+  enumeration, exploitation, foothold, and privilege escalation notes.
 icon: linux
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - pandora
+  - snmp-fast-enumeration
+  - information-leakage
+  - local-port-forwarding
+  - sql-injection-admin-session-hijacking
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +32,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -35,11 +48,11 @@ layout:
 * Information Leakage
 * Local Port Forwarding
 * SQL Injection - Admin Session Hijacking
-* PandoraFMS v7.0NG Authenticated Remote Code Execution /[CVE-2019-20224]
-* Abusing Custom Binary - PATH Hijacking /[Privilege Escalation]
+* PandoraFMS v7.0NG Authenticated Remote Code Execution (CVE-2019-20224]
+* Abusing Custom Binary - PATH Hijacking (Privilege Escalation)
 {% endhint %}
 
-## Recognition
+## Reconnaissance
 
 **Workspace Setup:**
 
@@ -203,7 +216,7 @@ Using the cookie to access the dashboard as administrator.
 
 <figure><img src="../../../.gitbook/assets/image (2549).png" alt=""><figcaption></figcaption></figure>
 
-### **Remote Code Execution (RCE) - /[CVE-2019-20224]**
+### **Remote Code Execution (RCE) - (CVE-2019-20224]**
 
 Navigate to **File Manager**.
 
@@ -240,7 +253,7 @@ Access gained as user `matt`.
 
 ```bash
 script /dev/null -c bash
-#contrôle Z
+# Ctrl+Z
 
 stty raw -echo; fg
 reset xterm

@@ -1,9 +1,19 @@
-﻿---
+---
 description: >-
-  Jerry HackTheBox Easy Windows machine writeup covering information leakage and
-  abusing Tomcat [Intrusion & privilege escalation], with practical commands,
-  foothold analysis, and privilege escalation n
+  Jerry HackTheBox Easy Windows machine writeup covering Information Leakage, Abusing Tomcat
+  (Intrusion and Privilege Escalation), with practical enumeration, exploitation, foothold, and
+  privilege escalation notes.
 icon: windows
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - windows
+  - easy
+  - jerry
+  - information-leakage
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +29,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -32,10 +42,10 @@ layout:
 **Skills:**
 
 * Information Leakage
-* Abusing Tomcat /[Intrusion & Privilege Escalation]
+* Abusing Tomcat (Intrusion and Privilege Escalation)
 {% endhint %}
 
-## Reconnaissance:
+## Reconnaissance
 
 **Workspace Setup:**
 

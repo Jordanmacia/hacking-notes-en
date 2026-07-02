@@ -1,9 +1,22 @@
-﻿---
+---
 description: >-
-  Tabby HackTheBox Easy Linux machine writeup covering local file inclusion
-  (LFI), abusing Tomcat Virtual Host Manager, abusing Tomcat Text-Based Manager
-  - Deploy Malicious War (Curl Method), and LXD ex
+  Tabby HackTheBox Easy Linux machine writeup covering Local File Inclusion (LFI), Abusing
+  Tomcat Virtual Host Manager, Abusing Tomcat Text-Based Manager - Deploy Malicious War (Curl
+  Method), LXD Exploitation (Privilege Escalation), with practical enumeration, exploitation,
+  foothold, and privilege escalation notes.
 icon: linux
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - tabby
+  - local-file-inclusion-lfi
+  - abusing-tomcat-virtual-host-manager
+  - lxd-exploitation-privilege-escalation
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +32,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -37,7 +50,7 @@ layout:
 * LXD Exploitation (Privilege Escalation)
 {% endhint %}
 
-## Recognition
+## Reconnaissance
 
 **Workspace Setup:**
 
@@ -231,7 +244,7 @@ Once you have access to the Linux server, here are the commands to perform for t
 
 ```bash
 script /dev/null -c bash
-#contrôle Z
+# Ctrl+Z
 
 stty raw -echo; fg
 reset xterm

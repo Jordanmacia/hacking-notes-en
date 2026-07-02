@@ -1,9 +1,21 @@
-﻿---
+---
 description: >-
-  LinkVortex HackTheBox Easy Linux machine writeup covering Subdomain
-  enumeration, Extracting Information from .git Directory (Git-Dumper),
-  information leakage, and LFI exploitation (Ghost), with practi
+  LinkVortex HackTheBox Easy Linux machine writeup covering Subdomain Enumeration, Extracting
+  Information from .git Directory (Git-Dumper), Information Leakage, LFI Exploitation (Ghost),
+  with practical enumeration, exploitation, foothold, and privilege escalation notes.
 icon: linux
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - linkvortex
+  - subdomain-enumeration
+  - information-leakage
+  - lfi-exploitation-ghost
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +31,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -38,7 +50,7 @@ layout:
 * Abusing Sudo Privileges via Script (Double Symbolic Link)
 {% endhint %}
 
-## Recognition
+## Reconnaissance
 
 **Workspace Setup:**
 
@@ -88,7 +100,7 @@ nmap -sCV -p22,80 linkvortex.htb -oN targeted
 
 <figure><img src="../../../.gitbook/assets/{22282BA5-7486-47EC-9FE7-8279FB952AF9}.png" alt=""><figcaption></figcaption></figure>
 
-### **Recognition of Directories**
+### **Directory Enumeration**
 
 ```bash
 wfuzz -c -t 100 --hc=404,301 -w /usr/share/SecLists/Discovery/Web-Content/directory-list-2.3-medium.txt http://linkvortex.htb/FUZZ/

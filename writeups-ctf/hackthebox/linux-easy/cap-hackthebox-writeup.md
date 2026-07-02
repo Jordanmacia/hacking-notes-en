@@ -1,9 +1,20 @@
-﻿---
+---
 description: >-
-  Cap HackTheBox Easy Linux machine writeup covering Insecure Directory Object
-  Reference (IDOR), information leakage, and abusing Capabilities (Python3.8)
-  [privilege escalation], with practical commands
+  Cap HackTheBox Easy Linux machine writeup covering Insecure Directory Object Reference
+  (IDOR), Information Leakage, Abusing Capabilities (Python3.8) (Privilege Escalation), with
+  practical enumeration, exploitation, foothold, and privilege escalation notes.
 icon: linux
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - cap
+  - insecure-directory-object-reference-idor
+  - information-leakage
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +30,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -33,10 +44,10 @@ Skills:
 
 * Insecure Directory Object Reference (IDOR)
 * Information Leakage
-* Abusing Capabilities (Python3.8) /[Privilege Escalation]
+* Abusing Capabilities (Python3.8) (Privilege Escalation)
 {% endhint %}
 
-## Recognition
+## Reconnaissance
 
 **Workspace Setup:**
 

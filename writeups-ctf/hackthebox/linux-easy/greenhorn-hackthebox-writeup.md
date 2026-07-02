@@ -1,9 +1,22 @@
-﻿---
+---
 description: >-
-  Greenhorn HackTheBox Easy Linux machine writeup covering Discovering embedded
-  passwords in Git repositories, Unhashed SHA-512 passwords, Pluck exploitation,
-  and Decrypting pixelated passwords (using D
+  Greenhorn HackTheBox Easy Linux machine writeup covering Discovering embedded passwords in
+  Git repositories, Unhashed SHA-512 passwords, Pluck Exploitation, Decrypting pixelated
+  passwords (using DEPIX), with practical enumeration, exploitation, foothold, and privilege
+  escalation notes.
 icon: linux
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - greenhorn
+  - unhashed-sha-512-passwords
+  - pluck-exploitation
+  - decrypting-pixelated-passwords-using-depix
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +32,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -33,11 +46,11 @@ layout:
 
 * Discovering embedded passwords in Git repositories
 * Unhashed SHA-512 passwords
-* Pluck Explotation
+* Pluck Exploitation
 * Decrypting pixelated passwords (using DEPIX)
 {% endhint %}
 
-## Reconnaissance: <a href="#reconnaissance" id="reconnaissance"></a>
+## Reconnaissance <a href="#reconnaissance" id="reconnaissance"></a>
 
 **Workspace Setup:**
 
@@ -107,7 +120,7 @@ This hash is in SHA512. After decryption, we obtain the password **`iloveyou1`**
 
 <figure><img src="../../../.gitbook/assets/image (1432).png" alt=""><figcaption></figcaption></figure>
 
-## Vulnerability Pluck (cms): <a href="#vulnerabilite-chamilo-gestionnaire-de-contenu" id="vulnerabilite-chamilo-gestionnaire-de-contenu"></a>
+## Vulnerability Pluck (cms) <a href="#vulnerabilite-chamilo-gestionnaire-de-contenu" id="vulnerabilite-chamilo-gestionnaire-de-contenu"></a>
 
 On port 80 we find a Pluck web service.
 
@@ -164,7 +177,7 @@ By inspecting the `/etc/passwd` file, we discover the user "junior". We succeed 
 
 <figure><img src="../../../.gitbook/assets/image (2255).png" alt="" width="563"><figcaption></figcaption></figure>
 
-## Privilege Escalation: <a href="#elevation-de-privileges" id="elevation-de-privileges"></a>
+## Privilege Escalation <a href="#elevation-de-privileges" id="elevation-de-privileges"></a>
 
 1. We locate the PDF file: `Using OpenVAS.pdf`.
 2. Transfer the file using Python 3 by running:

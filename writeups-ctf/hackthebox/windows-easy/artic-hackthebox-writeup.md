@@ -1,9 +1,22 @@
-﻿---
+---
 description: >-
-  Artic HackTheBox Easy Windows machine writeup covering Adobe ColdFusion 8
-  exploitation, directory traversal, hash cracking, and abusing Scheduled Tasks
-  - Creating malicious JSP file, with practical co
+  Artic HackTheBox Easy Windows machine writeup covering Adobe ColdFusion 8 Exploitation,
+  Directory Traversal Vulnerability, Cracking Hashes, Abusing Scheduled Tasks - Creating
+  malicious JSP file, with practical enumeration, exploitation, foothold, and privilege
+  escalation notes.
 icon: windows
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - windows
+  - easy
+  - artic
+  - adobe-coldfusion-8-exploitation
+  - directory-traversal-vulnerability
+  - cracking-hashes
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +32,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -33,10 +46,10 @@ layout:
 * Directory Traversal Vulnerability
 * Cracking Hashes
 * Abusing Scheduled Tasks - Creating malicious JSP file
-* Abusing SeImpersonate Privilege /[Privilege Escalation]
+* Abusing SeImpersonate Privilege (Privilege Escalation)
 {% endhint %}
 
-## Recognition
+## Reconnaissance
 
 **Workspace Setup:**
 

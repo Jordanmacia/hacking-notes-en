@@ -1,9 +1,23 @@
-﻿---
+---
 description: >-
-  Apocalyst HackTheBox Medium Linux machine writeup covering Wordpress
-  enumeration, Image Stego Challenge - Steghide, information leakage - User
-  enumeration, and WordPress exploitation - Theme Editor [R
+  Apocalyst HackTheBox Medium Linux machine writeup covering Wordpress Enumeration, Image
+  Stego Challenge - Steghide, Information Leakage - User Enumeration, WordPress Exploitation -
+  Theme Editor (RCE), with practical enumeration, exploitation, foothold, and privilege
+  escalation notes.
 icon: linux
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - medium
+  - apocalyst
+  - wordpress-enumeration
+  - image-stego-challenge-steghide
+  - information-leakage-user-enumeration
+  - wordpress-exploitation-theme-editor-rce
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +33,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -34,11 +48,11 @@ layout:
 * Wordpress Enumeration
 * Image Stego Challenge - Steghide
 * Information Leakage - User Enumeration
-* WordPress Exploitation - Theme Editor /[RCE]
-* Abusing misconfigured permissions /[Privilege Escalation]
+* WordPress Exploitation - Theme Editor (RCE)
+* Abusing misconfigured permissions (Privilege Escalation)
 {% endhint %}
 
-## Recognition
+## Reconnaissance
 
 **Workspace Setup:**
 
@@ -246,7 +260,7 @@ curl -s -X GET "http://apocalyst.htb/?p=404.php"
 
 ```bash
 script /dev/null -c bash
-#contrôle Z
+# Ctrl+Z
 
 stty raw -echo; fg
 reset xterm

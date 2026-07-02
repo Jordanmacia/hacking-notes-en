@@ -1,9 +1,26 @@
-﻿---
+---
 description: >-
-  Support HackTheBox Easy Windows machine writeup covering SMB enumeration, EXE
-  Binary Analysis, Debugging with DNSpy, and Setting breakpoints and getting an
-  LDAP password in clear text (DNSpy), with pr
+  Support HackTheBox Easy Windows machine writeup covering SMB Enumeration, EXE Binary
+  Analysis, Debugging with DNSpy, Setting breakpoints and getting an LDAP password in clear
+  text (DNSpy), with practical enumeration, exploitation, foothold, and privilege escalation
+  notes.
 icon: windows
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - windows
+  - easy
+  - support
+  - smb-enumeration
+  - exe-binary-analysis
+  - debugging-with-dnspy
+  - kerberos-user-enumeration-kerbrute
+  - ldap-enumeration-ldapsearch
+  - information-leakage
+  - abusing-remote-management-users-group-evil-winrm
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +36,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -36,18 +53,18 @@ layout:
 * Debugging with DNSpy
 * Setting breakpoints and getting an LDAP password in clear text (DNSpy)
 * Kerberos User Enumeration (kerbrute)
-* Ldap Enumeration (ldapsearch)
+* LDAP Enumeration (ldapsearch)
 * Information Leakage
 * Abusing Remote Management Users group (Evil-WinRM)
 * SharpHound + BloodHound Enumeration
-* Abusing Shared Support Accounts (GenericAll) (rbcd Attack) /[Resource Based Constrained Delegation]
+* Abusing Shared Support Accounts (GenericAll) (RBCD attack) (Resource Based Constrained Delegation)
 * Resource Based Constrained Delegation Attack - Creating a Computer Object (powermad.ps1)
 * Resource Based Constrained Delegation Attack - PowerView.ps1
 * Resource Based Constrained Delegation Attack - Getting the impersonated service ticket (getST.py)
-* Using the ticket to gain Administrator access /[Privilege Escalation]
+* Using the ticket to gain Administrator access (Privilege Escalation)
 {% endhint %}
 
-## Reconnaissance: <a href="#reconnaissance" id="reconnaissance"></a>
+## Reconnaissance <a href="#reconnaissance" id="reconnaissance"></a>
 
 **Workspace Setup:**
 
@@ -264,7 +281,7 @@ Connect to the target system via Evil-WinRM using the identified information obt
 
 <figure><img src="../../../.gitbook/assets/image (1548).png" alt=""><figcaption></figcaption></figure>
 
-## Privilege Elevation: <a href="#elevation-de-privilege" id="elevation-de-privilege"></a>
+## Privilege Elevation <a href="#elevation-de-privilege" id="elevation-de-privilege"></a>
 
 ### **Review of current privileges:**<br>
 

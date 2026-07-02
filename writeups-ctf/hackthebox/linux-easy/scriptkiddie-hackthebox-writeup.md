@@ -1,9 +1,20 @@
-﻿---
+---
 description: >-
-  Scriptkiddie HackTheBox Easy Linux machine writeup covering Msfvenom
-  exploitation [CVE-2020-7384] [RCE], abusing Logs + Cron Job [Command Injection
-  / User Pivoting], and abusing Sudoers Privilege [Msf
+  Scriptkiddie HackTheBox Easy Linux machine writeup covering Msfvenom Exploitation
+  (CVE-2020-7384) (RCE), Abusing Logs + Cron Job (Command Injection and User Pivoting),
+  Abusing Sudoers Privilege (Msfconsole Privilege Escalation), with practical enumeration,
+  exploitation, foothold, and privilege escalation notes.
 icon: linux
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - scriptkiddie
+  - msfvenom-exploitation-cve-2020-7384-rce
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +30,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -31,12 +42,12 @@ layout:
 {% hint style="warning" %}
 Skills:
 
-* Msfvenom Exploitation /[CVE-2020-7384] /[RCE]
-* Abusing Logs + Cron Job /[Command Injection / User Pivoting]
-* Abusing Sudoers Privilege /[Msfconsole Privilege Escalation]
+* Msfvenom Exploitation (CVE-2020-7384) (RCE)
+* Abusing Logs + Cron Job (Command Injection and User Pivoting)
+* Abusing Sudoers Privilege (Msfconsole Privilege Escalation)
 {% endhint %}
 
-## Recognition
+## Reconnaissance
 
 **Workspace Setup:**
 
@@ -190,7 +201,7 @@ Once the APK is sent and executed on the target machine, we get a remote shell.
 
 ```bash
 script /dev/null -c bash
-#contrôle Z
+# Ctrl+Z
 
 stty raw -echo; fg
 reset xterm

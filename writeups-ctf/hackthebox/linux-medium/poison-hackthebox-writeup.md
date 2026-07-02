@@ -1,9 +1,21 @@
-﻿---
+---
 description: >-
-  Poison HackTheBox Medium Linux machine writeup covering local file inclusion
-  (LFI), Cracking ZIP file, and abusing VNC - vncviewer [privilege escalation],
-  with practical commands, foothold analysis, a
+  Poison HackTheBox Medium Linux machine writeup covering Local File Inclusion (LFI), Cracking
+  ZIP file, Abusing VNC - vncviewer (Privilege Escalation), with practical enumeration,
+  exploitation, foothold, and privilege escalation notes.
 icon: linux
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - medium
+  - poison
+  - local-file-inclusion-lfi
+  - cracking-zip-file
+  - abusing-vnc-vncviewer-privilege-escalation
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +31,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -33,7 +45,7 @@ layout:
 
 * Local File Inclusion (LFI)
 * Cracking ZIP file
-* Abusing VNC - vncviewer /[Privilege Escalation]
+* Abusing VNC - vncviewer (Privilege Escalation)
 {% endhint %}
 
 ## Reconnaissance
@@ -173,7 +185,7 @@ We test the reuse of the password previously discovered:
 
 `secret` file contains strange characters, suggesting an access key
 
-### Explotation 5800,5801,5900,5901 - VNC
+### Exploitation 5800,5801,5900,5901 - VNC
 
 We identify listening ports:
 

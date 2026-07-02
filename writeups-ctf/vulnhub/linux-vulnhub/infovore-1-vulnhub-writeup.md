@@ -1,9 +1,23 @@
-﻿---
+---
 description: >-
-  Infovore 1 VulnHub Linux machine writeup covering Web enumeration, LFI (local
-  file inclusion), abusing file_uploads visible in info.php (LFI2RCE via
-  phpinfo() + Race Condition), and System enumeration
+  Infovore: 1 VulnHub Linux machine writeup covering Web Enumeration, LFI (Local File
+  Inclusion), Abusing file/_uploads visible in info.php (LFI2RCE via phpinfo() + Race
+  Condition), System Enumeration (Linpeas), with practical enumeration, exploitation,
+  foothold, and privilege escalation notes.
 icon: linux
+tags:
+  - ctf-writeup
+  - vulnhub
+  - vulnhub-machine
+  - linux
+  - infovore-1
+  - web-enumeration
+  - lfi-local-file-inclusion
+  - system-enumeration-linpeas
+  - cracking-protected-private-ssh-key
+  - abusing-docker-group-privilege-escalation
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +33,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -37,10 +51,10 @@ Skills:
 * System Enumeration (Linpeas)
 * Cracking Protected Private SSH Key
 * Abusing ssh key pair trust to escape the container
-* Abusing docker group /[Privilege Escalation]
+* Abusing docker group (Privilege Escalation)
 {% endhint %}
 
-## Reconnaissance:
+## Reconnaissance
 
 #### **Workspace Setup:**
 
@@ -48,7 +62,7 @@ Set up the workspace by creating three folders to store important content, explo
 
 <figure><img src="../../../.gitbook/assets/image (1971).png" alt=""><figcaption></figcaption></figure>
 
-#### **Recognition of IP address via arp-scan:**
+#### **IP address discovery with arp-scan:**
 
 Using the arp-scan command to detect the machine's IP address:
 
@@ -206,7 +220,7 @@ We manage to obtain access to the machine by exploiting the race condition.
 
 ```bash
 script /dev/null -c bash
-#contrôle Z
+# Ctrl+Z
 
 stty raw -echo; fg
 reset xterm

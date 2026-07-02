@@ -1,9 +1,20 @@
-﻿---
+---
 description: >-
-  Granny HackTheBox Easy Windows machine writeup covering abusing PUT & MOVE
-  Methods - Uploading Aspx WebShell, Microsoft IIS 6.0 - WebDAV
-  'ScStoragePathFromUrl' Remote Buffer Overflow [RCE], and Token
+  Granny HackTheBox Easy Windows machine writeup covering Abusing PUT & MOVE Methods -
+  Uploading Aspx WebShell, Microsoft IIS 6.0 - WebDAV 'ScStoragePathFromUrl' Remote Buffer
+  Overflow (RCE), Token Kidnapping - Churrasco (Privilege Escalation), with practical
+  enumeration, exploitation, foothold, and privilege escalation notes.
 icon: windows
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - windows
+  - easy
+  - granny
+  - token-kidnapping-churrasco-privilege-escalation
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +30,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -32,11 +43,11 @@ layout:
 **Skills:**
 
 * Abusing PUT & MOVE Methods - Uploading Aspx WebShell
-* Microsoft IIS 6.0 - WebDAV 'ScStoragePathFromUrl' Remote Buffer Overflow /[RCE]
-* Token Kidnapping - Churrasco /[Privilege Escalation]
+* Microsoft IIS 6.0 - WebDAV 'ScStoragePathFromUrl' Remote Buffer Overflow (RCE)
+* Token Kidnapping - Churrasco (Privilege Escalation)
 {% endhint %}
 
-## Recognition
+## Reconnaissance
 
 **Workspace Setup:**
 
@@ -174,7 +185,7 @@ Run reverse shell command from WebShell:
 
 ## **Privilege Escalation :**
 
-### Explotation du Kernel - Windows Server 2003
+### Kernel Exploitation - Windows Server 2003
 
 Using the `systeminfo` command, we find that the equipment is very old (Windows Server 2003):
 

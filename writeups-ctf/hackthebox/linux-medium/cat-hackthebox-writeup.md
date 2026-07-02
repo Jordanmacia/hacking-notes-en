@@ -1,9 +1,27 @@
-﻿---
+---
 description: >-
-  Cat HackTheBox Medium Linux machine writeup covering Directory Fuzzing (.git
-  file), Source Code Analysis (Git Repository Dump), Stored XSS exploitation &
-  Session Hijacking, and SQL Injection (SQLite)
+  Cat HackTheBox Medium Linux machine writeup covering Directory Fuzzing (.git file), Source
+  Code Analysis (Git Repository Dump), Stored XSS Exploitation & Session Hijacking, SQL
+  Injection (SQLite) using sqlmap, with practical enumeration, exploitation, foothold, and
+  privilege escalation notes.
 icon: linux
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - medium
+  - cat
+  - directory-fuzzing-git-file
+  - source-code-analysis-git-repository-dump
+  - stored-xss-exploitation-and-session-hijacking
+  - sql-injection-sqlite-using-sqlmap
+  - password-hash-cracking
+  - port-forwarding-via-ssh
+  - exploitation-of-gitea-v1-22-0-stored-xss
+  - sensitive-data-exfiltration-via-xss-payloads
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +37,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -41,7 +59,7 @@ layout:
 * Sensitive Data Exfiltration via XSS Payloads
 {% endhint %}
 
-## Recognition
+## Reconnaissance
 
 **Workspace Setup:**
 

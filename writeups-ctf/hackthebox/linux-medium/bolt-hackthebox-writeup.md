@@ -1,9 +1,23 @@
-﻿---
+---
 description: >-
-  Bolt HackTheBox Medium Linux machine writeup covering information leakage,
-  Subdomain enumeration, SSTI (Server Side Template Injection), and abusing
-  PassBolt, with practical commands, foothold analysi
+  Bolt HackTheBox Medium Linux machine writeup covering Information Leakage, Subdomain
+  Enumeration, SSTI (Server Side Template Injection), Abusing PassBolt, with practical
+  enumeration, exploitation, foothold, and privilege escalation notes.
 icon: linux
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - medium
+  - bolt
+  - information-leakage
+  - subdomain-enumeration
+  - ssti-server-side-template-injection
+  - abusing-passbolt
+  - abusing-gpg
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +33,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -38,7 +52,7 @@ layout:
 * Abusing GPG
 {% endhint %}
 
-## Reconnaissance:
+## Reconnaissance
 
 **Workspace Setup:**
 
@@ -285,7 +299,7 @@ We send the payload with `curl` to retrieve and execute the command:
 
 ```bash
 script /dev/null -c bash
-#contrôle Z
+# Ctrl+Z
 
 stty raw -echo; fg
 reset xterm

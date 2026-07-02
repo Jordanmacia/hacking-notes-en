@@ -1,9 +1,23 @@
-﻿---
+---
 description: >-
-  Netmon HackTheBox Easy Windows machine writeup covering FTP enumeration,
-  Information leakage, PRTG Network Monitor credential disclosure, and PRTG
-  notification command execution, with practical comman
+  Netmon HackTheBox Easy Windows machine writeup covering FTP enumeration, Information
+  leakage, PRTG Network Monitor credential disclosure, PRTG notification command execution,
+  with practical enumeration, exploitation, foothold, and privilege escalation notes.
 icon: windows
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - windows
+  - easy
+  - netmon
+  - ftp-enumeration
+  - information-leakage
+  - prtg-network-monitor-credential-disclosure
+  - prtg-notification-command-execution
+  - powershell-reverse-shell-delivery
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +33,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -38,7 +52,7 @@ layout:
 * PowerShell reverse shell delivery
 {% endhint %}
 
-## Recognition
+## Reconnaissance
 
 Create the workspace and run the full TCP scan:
 

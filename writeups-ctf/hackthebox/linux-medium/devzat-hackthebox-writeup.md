@@ -1,9 +1,22 @@
 ---
 description: >-
-  Devzat HackTheBox Medium Linux machine writeup covering Fuzzing Directory, Web
-  Injection (RCE), abusing InfluxDB (CVE-2019-20933), and abusing Devzat Chat
-  /file command (privilege escalation), with pr
+  Devzat HackTheBox Medium Linux machine writeup covering Fuzzing Directory, Web Injection
+  (RCE), Abusing InfluxDB (CVE-2019-20933), Abusing Devzat Chat /file command (Privilege
+  Escalation), with practical enumeration, exploitation, foothold, and privilege escalation
+  notes.
 icon: linux
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - medium
+  - devzat
+  - fuzzing-directory
+  - web-injection-rce
+  - abusing-influxdb-cve-2019-20933
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +32,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -243,7 +256,7 @@ To stabilize our session, we use the following commands:
 
 ```bash
 script /dev/null -c bash
-#contrôle Z
+# Ctrl+Z
 
 stty raw -echo; fg
 reset xterm

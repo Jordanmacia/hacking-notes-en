@@ -1,7 +1,23 @@
-﻿---
+---
 description: >-
-  Active HackTheBox Easy Windows machine writeup covering SMB enumeration and privilege escalation, with practical commands, foothold analysis, and privilege escalation notes.
+  Active HackTheBox Easy Windows machine writeup covering SMB Enumeration, Cracking ZIP
+  Password Protected File (fcrackzip), Cracking and reading .PFX File (crackpkcs12), Gaining
+  SSL access with Evil-WinRM, with practical enumeration, exploitation, foothold, and
+  privilege escalation notes.
 icon: windows
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - windows
+  - easy
+  - active
+  - smb-enumeration
+  - cracking-zip-password-protected-file-fcrackzip
+  - cracking-and-reading-pfx-file-crackpkcs12
+  - gaining-ssl-access-with-evil-winrm
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -17,10 +33,11 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
+
 # Active HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/148" %}
 
@@ -28,14 +45,14 @@ layout:
 **Skills**:
 
 * SMB Enumeration
-* Cracking ZIp Password Protected File (fcrackzip)
+* Cracking ZIP Password Protected File (fcrackzip)
 * Cracking and reading .PFX File (crackpkcs12)
 * Gaining SSL access with Evil-WinRM
 * Information Leakage - Reading the user's Powershell history (User Pivoting)
-* Abusing LAPS to get passwords (Get-LAPSPasswords.ps1) /[Privilege Escalation]
+* Abusing LAPS to get passwords (Get-LAPSPasswords.ps1) (Privilege Escalation)
 {% endhint %}
 
-## Reconnaissance:
+## Reconnaissance
 
 **Workspace Setup:**
 

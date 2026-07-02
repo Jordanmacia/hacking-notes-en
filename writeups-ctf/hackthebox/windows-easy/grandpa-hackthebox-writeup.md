@@ -1,9 +1,20 @@
-﻿---
+---
 description: >-
-  Grandpa HackTheBox Easy Windows machine writeup covering Microsoft IIS 6.0 -
-  WebDAV 'ScStoragePathFromUrl' Remote Buffer Overflow [RCE] and Token
-  Kidnapping - Churrasco [privilege escalation], with pr
+  Grandpa HackTheBox Easy Windows machine writeup covering Microsoft IIS 6.0 - WebDAV
+  'ScStoragePathFromUrl' Remote Buffer Overflow (RCE), Token Kidnapping - Churrasco
+  (Privilege Escalation), with practical enumeration, exploitation, foothold, and privilege
+  escalation notes.
 icon: windows
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - windows
+  - easy
+  - grandpa
+  - token-kidnapping-churrasco-privilege-escalation
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +30,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -31,11 +42,11 @@ layout:
 {% hint style="warning" %}
 **Skills:**
 
-* Microsoft IIS 6.0 - WebDAV 'ScStoragePathFromUrl' Remote Buffer Overflow /[RCE]
-* Token Kidnapping - Churrasco /[Privilege Escalation]
+* Microsoft IIS 6.0 - WebDAV 'ScStoragePathFromUrl' Remote Buffer Overflow (RCE)
+* Token Kidnapping - Churrasco (Privilege Escalation)
 {% endhint %}
 
-## Recognition
+## Reconnaissance
 
 **Workspace Setup:**
 
@@ -247,7 +258,7 @@ python2 iis6webdav.py 10.10.10.14 80 10.10.14.32 443
 
 ## Privilege Escalation
 
-### Explotation du Kernel - Windows Server 2003 <a href="#explotation-du-kernel-windows-server-2003" id="explotation-du-kernel-windows-server-2003"></a>
+### Kernel Exploitation - Windows Server 2003 <a href="#exploitation-du-kernel-windows-server-2003" id="exploitation-du-kernel-windows-server-2003"></a>
 
 By running the `systeminfo` command, we find that the target equipment is running under **Windows Server 2003**, an obsolete and vulnerable operating system:
 
@@ -257,7 +268,7 @@ systeminfo
 
 <figure><img src="../../../.gitbook/assets/{F5CDE9FC-A2A2-412F-B585-D9CBB15E317E}.png" alt=""><figcaption></figcaption></figure>
 
-In addition, we have the privilege **SeImpersonatePprivilege**, which allows us to try to increase privileges by using well-known techniques.
+In addition, we have the privilege **SeImpersonatePrivilege**, which allows us to try to increase privileges by using well-known techniques.
 
 <figure><img src="../../../.gitbook/assets/{E5C81EE1-4019-4E9F-89FD-9FE9A1BC8C7F}.png" alt="" width="542"><figcaption></figcaption></figure>
 

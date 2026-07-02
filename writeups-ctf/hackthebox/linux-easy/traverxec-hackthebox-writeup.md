@@ -1,9 +1,21 @@
-﻿---
+---
 description: >-
-  Traverxec HackTheBox Easy Linux machine writeup covering Nostromo
-  exploitation, abusing Nostromo HomeDirs Configuration, and Exploiting
-  Journalctl (privilege escalation), with practical commands, foot
+  Traverxec HackTheBox Easy Linux machine writeup covering Nostromo Exploitation, Abusing
+  Nostromo HomeDirs Configuration, Exploiting Journalctl (Privilege Escalation), with
+  practical enumeration, exploitation, foothold, and privilege escalation notes.
 icon: linux
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - traverxec
+  - nostromo-exploitation
+  - abusing-nostromo-homedirs-configuration
+  - exploiting-journalctl-privilege-escalation
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +31,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -36,8 +48,7 @@ layout:
 * Exploiting Journalctl (Privilege Escalation)
 {% endhint %}
 
-## Recognition <a href="#reconnaissance" id="reconnaissance"></a>
-
+## Reconnaissance <a href="#reconnaissance" id="reconnaissance"></a>
 **Workspace Setup:**
 
 Set up the workspace by creating three folders to store important content, exploits, and Nmap reconnaissance results.
@@ -161,7 +172,7 @@ To make the terminal interactive:
 
 ```bash
 script /dev/null -c bash
-#contrôle Z
+# Ctrl+Z
 
 stty raw -echo; fg
 reset xterm
@@ -170,7 +181,7 @@ export SHELL=bash
 stty rows 44 columns 184
 ```
 
-## Privilege Escalation: <a href="#elevation-de-privileges-suid" id="elevation-de-privileges-suid"></a>
+## Privilege Escalation <a href="#elevation-de-privileges-suid" id="elevation-de-privileges-suid"></a>
 
 **Access to Nostromo Configuration Files**:
 

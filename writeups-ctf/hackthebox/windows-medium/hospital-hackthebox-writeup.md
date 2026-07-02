@@ -1,9 +1,23 @@
-﻿---
+---
 description: >-
-  Hospital HackTheBox Medium Windows machine writeup covering Web enumeration,
-  abusing file_uploads p0wny-shell, Cracking Protected Hash Password, and File
-  command injection type .eps, with practical co
+  Hospital HackTheBox Medium Windows machine writeup covering Web Enumeration, Abusing file/
+  uploads p0wny-shell tool, Cracking Protected Hash Password, File command injection type
+  .eps, with practical enumeration, exploitation, foothold, and privilege escalation notes.
 icon: windows
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - windows
+  - medium
+  - hospital
+  - web-enumeration
+  - abusing-file-uploads-p0wny-shell-tool
+  - cracking-protected-hash-password
+  - file-command-injection-type-eps
+  - domain-privilege-escalation
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +33,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -38,7 +52,7 @@ layout:
 * Domain-Privilege-Escalation
 {% endhint %}
 
-## Reconnaissance:
+## Reconnaissance
 
 **Workspace Setup:**
 
@@ -159,7 +173,7 @@ Run a shell reverse to establish interactive access to the target machine and ge
 
 ```bash
 script /dev/null -c bash
-#contrôle Z
+# Ctrl+Z
 
 stty raw -echo; fg
 reset xterm

@@ -1,7 +1,23 @@
 ---
 description: >-
-  Sightless HackTheBox Easy Linux machine writeup covering CVE exploitation and privilege escalation, with practical commands, foothold analysis, and privilege escalation notes.
+  Sightless HackTheBox Easy Linux machine writeup covering SQLPad Exploitation, LINpeas
+  enumeration system, Cracking Hashes (John), Port Forwarding (chisel), with practical
+  enumeration, exploitation, foothold, and privilege escalation notes.
 icon: linux
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - sightless
+  - sqlpad-exploitation
+  - linpeas-enumeration-system
+  - cracking-hashes-john
+  - port-forwarding-chisel
+  - froxlor-command-injection
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -17,24 +33,25 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
+
 # Sightless HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/Sightless" %}
 
 {% hint style="warning" %}
 **Skills**:
 
-* SQLPad Explotation
+* SQLPad Exploitation
 * LINpeas enumeration system
 * Cracking Hashes (John)
 * Port Forwarding (chisel)
 * Froxlor (command injection )
 {% endhint %}
 
-## Reconnaissance: <a href="#reconnaissance" id="reconnaissance"></a>
+## Reconnaissance <a href="#reconnaissance" id="reconnaissance"></a>
 
 **Workspace Setup:**
 
@@ -121,7 +138,7 @@ We listen on port 443 with `nc`, and gain access.
 
 <figure><img src="../../../.gitbook/assets/image (1372).png" alt=""><figcaption></figcaption></figure>
 
-## Privilege Escalation: <a href="#elevation-de-privileges" id="elevation-de-privileges"></a>
+## Privilege Escalation <a href="#elevation-de-privileges" id="elevation-de-privileges"></a>
 
 Accessing the system root, we find two users: `michael` and `node`, as well as a script named `linpeas.sh`. The latter is used to enumerate the system to detect potential vulnerabilities.
 

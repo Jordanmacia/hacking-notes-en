@@ -1,9 +1,20 @@
-﻿---
+---
 description: >-
-  Driver HackTheBox Easy Windows machine writeup covering Password Guessing, SCF
-  Malicious File, and Print Spooler Local privilege escalation (PrintNightmare)
-  [CVE-2021-1675], with practical commands, f
+  Driver HackTheBox Easy Windows machine writeup covering Password Guessing, SCF Malicious
+  File, Print Spooler Local Privilege Escalation (PrintNightmare) (CVE-2021-1675], with
+  practical enumeration, exploitation, foothold, and privilege escalation notes.
 icon: windows
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - windows
+  - easy
+  - driver
+  - password-guessing
+  - scf-malicious-file
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +30,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -33,10 +44,10 @@ layout:
 
 * Password Guessing
 * SCF Malicious File
-* Print Spooler Local Privilege Escalation (PrintNightmare) /[CVE-2021-1675]
+* Print Spooler Local Privilege Escalation (PrintNightmare) (CVE-2021-1675]
 {% endhint %}
 
-## Reconnaissance:
+## Reconnaissance
 
 **Workspace Setup:**
 
@@ -196,7 +207,7 @@ Transfer of tool **winPEASx64.exe** to victim machine:
 
 <figure><img src="../../../.gitbook/assets/image (1181).png" alt=""><figcaption></figcaption></figure>
 
-## **Exploitation de PrintNightmare /[CVE-2021-1675] :**
+## **Exploitation de PrintNightmare (CVE-2021-1675] :**
 
 A vulnerable **spoolsv** process is detected, listening on a TCP port.
 

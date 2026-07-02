@@ -1,9 +1,25 @@
-﻿---
+---
 description: >-
-  Previse HackTheBox Easy Linux machine writeup covering Web enumeration,
-  Execution After Redirect (EAR) Vulnerability - Skipping Redirects, PHP Source
-  Code Analysis, and Command Injection (RCE), with p
+  Previse HackTheBox Easy Linux machine writeup covering Web Enumeration, Execution After
+  Redirect (EAR) Vulnerability - Skipping Redirects, PHP Source Code Analysis, Command
+  Injection (RCE), with practical enumeration, exploitation, foothold, and privilege
+  escalation notes.
 icon: linux
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - previse
+  - web-enumeration
+  - php-source-code-analysis
+  - command-injection-rce
+  - information-leakage
+  - database-enumeration
+  - cracking-hashes
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +35,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -38,10 +54,10 @@ layout:
 * Information Leakage
 * Database Enumeration
 * Cracking Hashes
-* Abusing Sudoers Privilege + PATH Hijacking /[Privilege Escalation]
+* Abusing Sudoers Privilege + PATH Hijacking (Privilege Escalation)
 {% endhint %}
 
-## Recognition
+## Reconnaissance
 
 **Workspace Setup:**
 
@@ -181,7 +197,7 @@ We are now user `www-data`.
 
 ```bash
 script /dev/null -c bash
-#contrôle Z
+# Ctrl+Z
 
 stty raw -echo; fg
 reset xterm

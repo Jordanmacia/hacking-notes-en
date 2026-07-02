@@ -1,9 +1,23 @@
-﻿---
+---
 description: >-
-  Heal HackTheBox Medium Linux machine writeup covering LFI (local file
-  inclusion), RCE (remote code execution) in LimeSurvey, Hash Cracking with
-  Hashcat, and User Pivoting, with practical commands, foo
+  Heal HackTheBox Medium Linux machine writeup covering LFI (Local File Inclusion), RCE
+  (Remote Code Execution) in LimeSurvey, Hash Cracking with Hashcat, User Pivoting, with
+  practical enumeration, exploitation, foothold, and privilege escalation notes.
 icon: linux
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - medium
+  - heal
+  - lfi-local-file-inclusion
+  - rce-remote-code-execution-in-limesurvey
+  - hash-cracking-with-hashcat
+  - user-pivoting
+  - privilege-escalation-via-consul
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +33,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -38,7 +52,7 @@ layout:
 * Privilege Escalation via Consul
 {% endhint %}
 
-## Recognition
+## Reconnaissance
 
 **Workspace Setup:**
 
@@ -218,7 +232,7 @@ python3 exploit.py http://take-survey.heal.htb ralph 147258369 80
 
 ```bash
 script /dev/null -c bash
-#contrôle Z
+# Ctrl+Z
 
 stty raw -echo; fg
 reset xterm

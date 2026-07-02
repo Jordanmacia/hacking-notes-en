@@ -1,9 +1,26 @@
-﻿---
+---
 description: >-
-  Backfire HackTheBox Medium Linux machine writeup covering information leakage
-  (Yaotl file), Havoc-C2 exploitation (Port 40046), SSH Key Creation, and
-  Pivoting (User: Sergej), with practical commands,
+  Backfire HackTheBox Medium Linux machine writeup covering Information Leakage (Yaotl file),
+  Havoc-C2 Exploitation (Port 40046), SSH Key Creation, Pivoting (User: Sergej), with
+  practical enumeration, exploitation, foothold, and privilege escalation notes.
 icon: linux
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - medium
+  - backfire
+  - information-leakage-yaotl-file
+  - havoc-c2-exploitation-port-40046
+  - ssh-key-creation
+  - pivoting-user-sergej
+  - hardhat-exploitation-port-7096
+  - hardhat-bypass-authentication
+  - hardhat-remote-code-execution
+  - sudo-privilege-escalation-iptables
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +36,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -41,7 +58,7 @@ layout:
 * Sudo Privilege Escalation (IPTables)
 {% endhint %}
 
-## Reconnaissance:
+## Reconnaissance
 
 **Workspace Setup:**
 
@@ -141,7 +158,7 @@ The user **ilya** allows you to connect to the target machine.
 #### Traitement de la terminal
 
 <pre class="language-bash"><code class="lang-bash">script /dev/null -c bash
-#contrôle Z
+# Ctrl+Z
 
 stty raw -echo; fg
 reset xterm

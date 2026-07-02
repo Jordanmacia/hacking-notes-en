@@ -1,7 +1,20 @@
 ---
 description: >-
-  Editorial HackTheBox Easy Linux machine writeup covering SSRF, Git Log, and Git Python, with practical commands, foothold analysis, and privilege escalation notes.
+  Editorial HackTheBox Easy Linux machine writeup covering SSRF, Git Log, Git Python, with
+  practical enumeration, exploitation, foothold, and privilege escalation notes.
 icon: linux
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - editorial
+  - ssrf
+  - git-log
+  - git-python
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -17,10 +30,11 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
+
 # Editorial HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/Editorial" %}
 
@@ -32,7 +46,7 @@ layout:
 * Git Python
 {% endhint %}
 
-## Reconnaissance: <a href="#reconnaissance" id="reconnaissance"></a>
+## Reconnaissance <a href="#reconnaissance" id="reconnaissance"></a>
 
 **Workspace Setup:**
 
@@ -120,13 +134,13 @@ We then try to connect to `SSH` via port 22, which is open, and succeed in obtai
 
 <figure><img src="../../../.gitbook/assets/image (2239).png" alt=""><figcaption></figcaption></figure>
 
-## Privilege Escalation: <a href="#elevation-de-privileges" id="elevation-de-privileges"></a>
+## Privilege Escalation <a href="#elevation-de-privileges" id="elevation-de-privileges"></a>
 
 #### After accessing the Linux server, it is recommended to run the following commands in the terminal to optimize working efficiency and comfort:
 
 ```bash
 script /dev/null -c bash
-#contrôle Z
+# Ctrl+Z
 
 stty raw -echo; fg
 reset xterm

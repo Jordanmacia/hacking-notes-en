@@ -1,9 +1,20 @@
-﻿---
+---
 description: >-
-  Keeper HackTheBox Easy Linux machine writeup covering abusing Request Tracker,
-  information leakage, and Obtaining KeePass password through memory dump
-  [privilege escalation], with practical commands,
+  Keeper HackTheBox Easy Linux machine writeup covering Abusing Request Tracker, Information
+  Leakage, Obtaining KeePass password through memory dump (Privilege Escalation), with
+  practical enumeration, exploitation, foothold, and privilege escalation notes.
 icon: linux
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - keeper
+  - abusing-request-tracker
+  - information-leakage
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +30,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -33,7 +44,7 @@ layout:
 
 * Abusing Request Tracker
 * Information Leakage
-* Obtaining KeePass password through memory dump /[Privilege Escalation]
+* Obtaining KeePass password through memory dump (Privilege Escalation)
 {% endhint %}
 
 ## Reconaisssance

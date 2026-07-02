@@ -1,9 +1,21 @@
-﻿---
+---
 description: >-
-  TwoMillion HackTheBox Easy Linux machine writeup covering abusing the API to
-  generate a valid invite code, abusing the API to elevate our privilege to
-  administrator, Command injection via poorly desig
+  TwoMillion HackTheBox Easy Linux machine writeup covering Abusing the API to generate a
+  valid invite code, Abusing the API to elevate our privilege to administrator, Command
+  injection via poorly designed API functionality, Information Leakage, with practical
+  enumeration, exploitation, foothold, and privilege escalation notes.
 icon: linux
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - twomillion
+  - abusing-the-api-to-generate-a-valid-invite-code
+  - information-leakage
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +31,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -166,7 +178,7 @@ Answer: Not allowed.
 
 <figure><img src="../../../.gitbook/assets/image (458).png" alt=""><figcaption></figcaption></figure>
 
-#### Modification de notre rôle via l’API
+#### Modifying our role through the API
 
 <figure><img src="../../../.gitbook/assets/image (459).png" alt=""><figcaption></figcaption></figure>
 

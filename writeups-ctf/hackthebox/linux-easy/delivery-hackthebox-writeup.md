@@ -1,9 +1,24 @@
-﻿---
+---
 description: >-
-  Delivery HackTheBox Easy Linux machine writeup covering Virtual Hosting
-  enumeration, abusing Support Ticket System, Access to MatterMost, and
-  information leakage, with practical commands, foothold ana
+  Delivery HackTheBox Easy Linux machine writeup covering Virtual Hosting Enumeration, Abusing
+  Support Ticket System, Access to MatterMost, Information Leakage, with practical
+  enumeration, exploitation, foothold, and privilege escalation notes.
 icon: linux
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - delivery
+  - virtual-hosting-enumeration
+  - abusing-support-ticket-system
+  - access-to-mattermost
+  - information-leakage
+  - database-enumeration-mysql
+  - cracking-hashes
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +34,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -41,7 +56,7 @@ layout:
 * Playing with sucrack to find out a user's password
 {% endhint %}
 
-## Recognition
+## Reconnaissance
 
 **Workspace Setup:**
 

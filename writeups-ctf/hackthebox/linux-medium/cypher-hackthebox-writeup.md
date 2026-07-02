@@ -1,9 +1,23 @@
-﻿---
+---
 description: >-
-  Cypher HackTheBox Medium Linux machine writeup covering Java .jar file reverse
-  engineering with JD-GUI, Vulnerability analysis of custom Java code, Cypher
-  injection in Neo4j, and remote code execution
+  Cypher HackTheBox Medium Linux machine writeup covering Java .jar file reverse engineering
+  with JD-GUI, Vulnerability analysis of custom Java code, Cypher injection in Neo4j, Remote
+  Code Execution (RCE) through unsanitized input, with practical enumeration, exploitation,
+  foothold, and privilege escalation notes.
 icon: linux
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - medium
+  - cypher
+  - java-jar-file-reverse-engineering-with-jd-gui
+  - vulnerability-analysis-of-custom-java-code
+  - cypher-injection-in-neo4j
+  - secure-flag-extraction-and-cleanup-procedures
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +33,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -40,7 +54,7 @@ layout:
 * Secure flag extraction and cleanup procedures
 {% endhint %}
 
-## Recognition
+## Reconnaissance
 
 **Workspace Setup:**
 
@@ -174,7 +188,7 @@ Use the joint injection to call this **custom.getUrlStatusCode**
 
 ```bash
 script /dev/null -c bash
-#contrôle Z
+# Ctrl+Z
 
 stty raw -echo; fg
 reset xterm

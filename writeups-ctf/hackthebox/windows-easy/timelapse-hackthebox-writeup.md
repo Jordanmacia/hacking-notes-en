@@ -1,9 +1,23 @@
-﻿---
+---
 description: >-
-  Timelapse HackTheBox Easy Windows machine writeup covering SMB enumeration,
-  Cracking ZIp Password Protected File (fcrackzip), Cracking and reading .PFX
-  File (crackpkcs12), and Gaining SSL access with
+  TimeLapse HackTheBox Easy Windows machine writeup covering SMB Enumeration, Cracking ZIP
+  Password Protected File (fcrackzip), Cracking and reading .PFX File (crackpkcs12), Gaining
+  SSL access with Evil-WinRM, with practical enumeration, exploitation, foothold, and
+  privilege escalation notes.
 icon: windows
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - windows
+  - easy
+  - timelapse
+  - smb-enumeration
+  - cracking-zip-password-protected-file-fcrackzip
+  - cracking-and-reading-pfx-file-crackpkcs12
+  - gaining-ssl-access-with-evil-winrm
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +33,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -32,14 +46,14 @@ layout:
 **Skills:**
 
 * SMB Enumeration
-* Cracking ZIp Password Protected File (fcrackzip)
+* Cracking ZIP Password Protected File (fcrackzip)
 * Cracking and reading .PFX File (crackpkcs12)
 * Gaining SSL access with Evil-WinRM
 * Information Leakage - Reading the user's Powershell history (User Pivoting)
-* Abusing LAPS to get passwords (Get-LAPSPasswords.ps1) /[Privilege Escalation]
+* Abusing LAPS to get passwords (Get-LAPSPasswords.ps1) (Privilege Escalation)
 {% endhint %}
 
-## Reconnaissance: <a href="#reconnaissance" id="reconnaissance"></a>
+## Reconnaissance <a href="#reconnaissance" id="reconnaissance"></a>
 
 **Workspace Setup:**
 

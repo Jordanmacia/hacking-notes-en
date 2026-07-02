@@ -1,9 +1,24 @@
-﻿---
+---
 description: >-
-  Cicada HackTheBox Easy Windows machine writeup covering SMB enumeration
-  (RID-Brute), information leakage (User Description) [netexec], privilege
-  escalation (SeBackupPrivilege), and SAM Extraction [pyp
+  Cicada HackTheBox Easy Windows machine writeup covering SMB Enumeration (RID-Brute),
+  Information Leakage (User Description) (netexec), Privilege Escalation (SeBackupPrivilege),
+  SAM Extraction (pypykatz), with practical enumeration, exploitation, foothold, and
+  privilege escalation notes.
 icon: windows
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - windows
+  - easy
+  - cicada
+  - smb-enumeration-rid-brute
+  - information-leakage-user-description-netexec
+  - privilege-escalation-sebackupprivilege
+  - sam-extraction-pypykatz
+  - pass-the-hash-evilwinrm
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +34,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -32,13 +47,13 @@ layout:
 **Skills:**
 
 * SMB Enumeration (RID-Brute)
-* Information Leakage (User Description) /[netexec]
+* Information Leakage (User Description) (netexec)
 * Privilege Escalation (SeBackupPrivilege)
-* SAM Extraction /[pypykatz]
-* Pass-the-Hash /[EvilWinRM]
+* SAM Extraction (pypykatz)
+* Pass-the-Hash (EvilWinRM)
 {% endhint %}
 
-## Recognition
+## Reconnaissance
 
 **Workspace Setup:**
 

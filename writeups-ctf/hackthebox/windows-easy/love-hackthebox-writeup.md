@@ -1,9 +1,23 @@
-﻿---
+---
 description: >-
-  Love HackTheBox Easy Windows machine writeup covering SQL injection (SQLI),
-  Server Side Request Forgery (SSRF), File Upload Abuse, and Exploiting Voting
-  System, with practical commands, foothold analy
+  Love HackTheBox Easy Windows machine writeup covering SQL injection (SQLI), Server Side
+  Request Forgery (SSRF), File Upload Abuse, Exploiting Voting System, with practical
+  enumeration, exploitation, foothold, and privilege escalation notes.
 icon: windows
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - windows
+  - easy
+  - love
+  - sql-injection-sqli
+  - server-side-request-forgery-ssrf
+  - file-upload-abuse
+  - exploiting-voting-system
+  - abusing-alwaysinstallelevated-msiexec-msi-file
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +33,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -38,7 +52,7 @@ layout:
 * Abusing AlwaysInstallElevated (msiexec/msi file)
 {% endhint %}
 
-## Reconnaissance:
+## Reconnaissance
 
 **Workspace Setup:**
 

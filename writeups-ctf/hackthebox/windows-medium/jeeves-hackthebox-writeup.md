@@ -1,9 +1,24 @@
-﻿---
+---
 description: >-
-  Jeeves HackTheBox Medium Windows machine writeup covering Jenkins exploitation
-  (Groovy Script Console), Breaking KeePass, PassTheHash (Psexec), and
-  RottenPotato (SeImpersonatePrivilege), with practica
+  Jeeves HackTheBox Medium Windows machine writeup covering Jenkins Exploitation (Groovy
+  Script Console), Breaking KeePass, Pass-the-Hash (Psexec), RottenPotato
+  (SeImpersonatePrivilege), with practical enumeration, exploitation, foothold, and privilege
+  escalation notes.
 icon: windows
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - windows
+  - medium
+  - jeeves
+  - jenkins-exploitation-groovy-script-console
+  - breaking-keepass
+  - pass-the-hash-psexec
+  - rottenpotato-seimpersonateprivilege
+  - alternate-data-streams-ads
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +34,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -33,12 +48,12 @@ layout:
 
 * Jenkins Exploitation (Groovy Script Console)
 * Breaking KeePass
-* PassTheHash (Psexec)
+* Pass-the-Hash (Psexec)
 * RottenPotato (SeImpersonatePrivilege)
 * Alternate Data Streams (ADS)
 {% endhint %}
 
-## Recognition
+## Reconnaissance
 
 **Workspace Setup:**
 
@@ -252,11 +267,11 @@ We check if the hash corresponds to an account **Administrator** with **CrackMap
 crackmapexec smb 10.10.10.63 -u 'Administrator' -H 'aad3b435b51404eeaad3b435b51404ee:e0fb1fb85756c24235ff238cbe81fe00'
 ```
 
-The hash is valid, and we can now carry out an attack **PassTheHash**.
+The hash is valid, and we can now carry out an attack **Pass-the-Hash**.
 
 <div data-full-width="true"><figure><img src="../../../.gitbook/assets/{482B7D81-5A5E-419F-BF3B-4CBC713C9747}.png" alt=""><figcaption></figcaption></figure></div>
 
-### **PassTheHash - PsExec**
+### **Pass-the-Hash - PsExec**
 
 We use **PsExec** to connect to the target machine using the discovered NTLM v2. This gives us administrative privileges
 

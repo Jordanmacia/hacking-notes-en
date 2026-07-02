@@ -1,9 +1,23 @@
-﻿---
+---
 description: >-
-  Monitorsthree HackTheBox Medium Linux machine writeup covering Subdomain
-  enumeration, SQLI - Manual Time Based Blind Injection (Python Scripting), hash
-  cracking, and Cacti exploitation (CVE-2024-25642
+  MonitorsThree HackTheBox Medium Linux machine writeup covering Subdomain Enumeration, SQLI -
+  Manual Time Based Blind Injection (Python Scripting), Cracking Hashes, Cacti Exploitation
+  (CVE-2024-25642) - Malicious Package Import, with practical enumeration, exploitation,
+  foothold, and privilege escalation notes.
 icon: linux
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - medium
+  - monitorsthree
+  - subdomain-enumeration
+  - cracking-hashes
+  - information-leakage
+  - internal-service-exploitation-duplicati
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +33,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -38,10 +52,10 @@ layout:
 * Information Leakage
 * Internal Service Exploitation - Duplicati
 * Abusing Duplicati - Bypassing Login Authentication with Server Passphrase
-* Duplicati - Creating a backup for privileged reading and writing of files /[Privilege Escalation]
+* Duplicati - Creating a backup for privileged reading and writing of files (Privilege Escalation)
 {% endhint %}
 
-## Reconnaissance: <a href="#reconnaissance" id="reconnaissance"></a>
+## Reconnaissance <a href="#reconnaissance" id="reconnaissance"></a>
 
 **Workspace Setup:**
 
@@ -786,7 +800,7 @@ We will redirect the internal port **8200** from the server to our local machine
 ssh -i id_rsa -L 8200:127.0.0.1:8200 marcus@10.10.11.30 -N
 ```
 
-## Duplicati Explotation:
+## Duplicati Exploitation:
 
 ### Duplicati byPass Login Authentication
 

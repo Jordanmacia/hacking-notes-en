@@ -1,7 +1,23 @@
-﻿---
+---
 description: >-
-  Haystack HackTheBox Easy Linux machine writeup covering LFI, CVE exploitation, and privilege escalation, with practical commands, foothold analysis, and privilege escalation notes.
+  Haystack HackTheBox Easy Linux machine writeup covering ElasticSearch Enumeration,
+  Information Leakage, Kibana Enumeration, Kibana Exploitation (CVE-2018-17246), with
+  practical enumeration, exploitation, foothold, and privilege escalation notes.
 icon: linux
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - haystack
+  - elasticsearch-enumeration
+  - information-leakage
+  - kibana-enumeration
+  - kibana-exploitation-cve-2018-17246
+  - abusing-logstash-privilege-escalation
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -17,10 +33,11 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
+
 # Haystack HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/195" %}
 
@@ -34,7 +51,7 @@ layout:
 * Abusing Logstash (Privilege Escalation)
 {% endhint %}
 
-## Reconnaissance: <a href="#reconnaissance" id="reconnaissance"></a>
+## Reconnaissance <a href="#reconnaissance" id="reconnaissance"></a>
 
 **Workspace Setup:**
 
@@ -156,7 +173,7 @@ ssh security@10.10.10.115
 
 ```bash
 script /dev/null -c bash
-#contrôle Z
+# Ctrl+Z
 
 stty raw -echo; fg
 reset xterm

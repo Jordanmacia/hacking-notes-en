@@ -1,9 +1,22 @@
-﻿---
+---
 description: >-
-  Antique HackTheBox Easy Linux machine writeup covering SNMP enumeration,
-  Network Printer Abuse, CUPS Administration exploitation (ErrorLog), and
-  (DirtyPipe) [CVE-2022-0847], with practical commands, f
+  Antique HackTheBox Easy Linux machine writeup covering SNMP Enumeration, Network Printer
+  Abuse, CUPS Administration Exploitation (ErrorLog), EXTRA -> (DirtyPipe) (CVE-2022-0847],
+  with practical enumeration, exploitation, foothold, and privilege escalation notes.
 icon: linux
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - antique
+  - snmp-enumeration
+  - network-printer-abuse
+  - cups-administration-exploitation-errorlog
+  - extra-dirtypipe-cve-2022-0847
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +32,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -34,10 +47,10 @@ Skills:
 * SNMP Enumeration
 * Network Printer Abuse
 * CUPS Administration Exploitation (ErrorLog)
-* EXTRA -> (DirtyPipe) /[CVE-2022-0847]
+* EXTRA -> (DirtyPipe) (CVE-2022-0847]
 {% endhint %}
 
-## Reconnaissance:
+## Reconnaissance
 
 **Workspace Setup:**
 
@@ -176,7 +189,7 @@ Next, we manipulate the shell session to gain better control:
 
 ```bash
 python3 -c 'import pty; pty.spawn("/bin/bash")'
-#contrôle Z
+# Ctrl+Z
 
 stty raw -echo; fg
 reset xterm

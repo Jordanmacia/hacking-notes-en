@@ -1,7 +1,22 @@
-﻿---
+---
 description: >-
-  Remote HackTheBox Easy Windows machine writeup covering SMB enumeration and privilege escalation, with practical commands, foothold analysis, and privilege escalation notes.
+  Remote HackTheBox Easy Windows machine writeup covering Web Enumeration, NFS Enumeration -
+  Showmount, Information Leakage, Abusing Umbraco Admin Panel, with practical enumeration,
+  exploitation, foothold, and privilege escalation notes.
 icon: windows
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - windows
+  - easy
+  - remote
+  - web-enumeration
+  - nfs-enumeration-showmount
+  - information-leakage
+  - abusing-umbraco-admin-panel
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -17,10 +32,11 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
+
 # Remote HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/234" %}
 
@@ -32,10 +48,10 @@ layout:
 * Information Leakage
 * Abusing Umbraco Admin Panel
 * Umbraco CMS - Remote Code Execution by authenticated administrators
-* Obtaining the TeamViewer password from the system registers (AES128 - CBC) /[Privilege Escalation]
+* Obtaining the TeamViewer password from the system registers (AES128 - CBC) (Privilege Escalation)
 {% endhint %}
 
-## Reconnaissance:
+## Reconnaissance
 
 **Workspace Setup:**
 

@@ -1,9 +1,22 @@
-﻿---
+---
 description: >-
-  Optium HackTheBox Easy Windows machine writeup covering HttpFileServer 2.3
-  exploitation [RCE], System Recognition - Windows Exploit Suggester, and
-  Windows Server 12 (MS16-032) [privilege escalation],
+  Optium HackTheBox Easy Windows machine writeup covering HttpFileServer 2.3 Exploitation
+  (RCE), System Enumeration - Windows Exploit Suggester, Windows Server 12 (MS16-032)
+  (Privilege Escalation), with practical enumeration, exploitation, foothold, and privilege
+  escalation notes.
 icon: windows
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - windows
+  - easy
+  - optium
+  - httpfileserver-2-3-exploitation-rce
+  - system-enumeration-windows-exploit-suggester
+  - windows-server-12-ms16-032-privilege-escalation
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +32,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -31,12 +44,12 @@ layout:
 {% hint style="warning" %}
 **Skills:**
 
-* HttpFileServer 2.3 Exploitation /[RCE]
-* System Recognition - Windows Exploit Suggester
-* Windows Server 12 (MS16-032) /[Privilege Escalation]
+* HttpFileServer 2.3 Exploitation (RCE)
+* System Enumeration - Windows Exploit Suggester
+* Windows Server 12 (MS16-032) (Privilege Escalation)
 {% endhint %}
 
-## Reconnaissance:
+## Reconnaissance
 
 **Workspace Setup:**
 
@@ -194,7 +207,7 @@ In addition, the tool revealed that the machine was running Windows Server 2012 
 
 <figure><img src="../../../.gitbook/assets/{658C8C8D-AFCC-4458-A750-A49B85BEF8C8}.png" alt=""><figcaption></figcaption></figure>
 
-### Kernel Explotation:
+### Kernel Exploitation:
 
 We looked for specific Windows Server 2012 R2 exploits for local escalation of privileges. The **MS16-032** exploit proved to be relevant for this version of Windows.
 

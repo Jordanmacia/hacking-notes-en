@@ -1,7 +1,23 @@
-﻿---
+---
 description: >-
-  Sea HackTheBox Easy Linux machine writeup covering XSS, LFI, CVE exploitation, and privilege escalation, with practical commands, foothold analysis, and privilege escalation notes.
+  Sea HackTheBox Easy Linux machine writeup covering Wonder CMS Exploitation, CSRF
+  Vulnerability, (XSS to RCE), Port Forwarding, with practical enumeration, exploitation,
+  foothold, and privilege escalation notes.
 icon: linux
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - sea
+  - wonder-cms-exploitation
+  - csrf-vulnerability
+  - xss-to-rce
+  - port-forwarding
+  - lfi-rce-log-poisoning-vulnerability
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -17,24 +33,25 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
+
 # Sea HackTheBox Writeup
 {% embed url="https://app.hackthebox.com/machines/Sea" %}
 
 {% hint style="warning" %}
 **Skills**:
 
-* Wonder CMS Explotation
+* Wonder CMS Exploitation
 * CSRF Vulnerability
 * (XSS to RCE)
 * Port Forwarding
 * (LFI - RCE) Log Poisoning Vulnerability
 {% endhint %}
 
-## Reconnaissance: <a href="#reconnaissance" id="reconnaissance"></a>
+## Reconnaissance <a href="#reconnaissance" id="reconnaissance"></a>
 
 **Workspace Setup:**
 
@@ -242,11 +259,11 @@ nc -nlvp 4444
 
 <figure><img src="../../../.gitbook/assets/image (2273).png" alt=""><figcaption></figcaption></figure>
 
-#### Once you have access to the Linux server, use the following commands to stabilize the terminal: <a href="#terminal-stabilization" id="terminal-stabilization"></a>
+#### Once you have access to the Linux server, use the following commands to stabilize the terminal <a href="#terminal-stabilization" id="terminal-stabilization"></a>
 
 ```bash
 script /dev/null -c bash
-#contrôle Z
+# Ctrl+Z
 
 stty raw -echo; fg
 reset xterm

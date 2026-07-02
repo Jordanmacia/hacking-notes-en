@@ -1,9 +1,23 @@
-﻿---
+---
 description: >-
-  Usage HackTheBox Easy Linux machine writeup covering Subdomain enumeration,
-  SQLI - Boolean-Based Blind Injection (MANUAL) + BurpSuite Tips, Python
-  Scripting in order to exploit SQLI, and hash cracking
+  Usage HackTheBox Easy Linux machine writeup covering Subdomain Enumeration, SQLI -
+  Boolean-Based Blind Injection (MANUAL) + BurpSuite Tips, Python Scripting in order to
+  exploit SQLI, Cracking Hashes, with practical enumeration, exploitation, foothold, and
+  privilege escalation notes.
 icon: linux
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - usage
+  - subdomain-enumeration
+  - python-scripting-in-order-to-exploit-sqli
+  - cracking-hashes
+  - binary-analysis-ghidra
+  - penetration-testing
+  - privilege-escalation
 layout:
   width: default
   title:
@@ -19,7 +33,7 @@ layout:
   metadata:
     visible: true
   tags:
-    visible: true
+    visible: false
   actions:
     visible: true
 ---
@@ -37,10 +51,10 @@ Skills:
 * Cracking Hashes
 * Laravel-admin Exploitation (RCE by abusing file upload)
 * Binary Analysis (GHIDRA)
-* Abusing Sudoers Privilege + Custom Binary in order to get Root SSH Private Key /[Privilege Escalation]
+* Abusing Sudoers Privilege + Custom Binary in order to get Root SSH Private Key (Privilege Escalation)
 {% endhint %}
 
-## Reconnaissance:
+## Reconnaissance
 
 **Workspace Setup:**
 
@@ -563,7 +577,7 @@ Run the following commands to make the shell session more interactive:
 
 ```bash
 script /dev/null -c bash
-#contrôle Z
+# Ctrl+Z
 
 stty raw -echo; fg
 reset xterm
