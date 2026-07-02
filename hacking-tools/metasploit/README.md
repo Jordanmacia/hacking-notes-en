@@ -1,12 +1,24 @@
 ---
 description: >-
-  Metasploit Framework usage notes covering modules, payloads, exploitation, databases, sessions, and post-exploitation workflow.
+  Metasploit Framework methodology notes covering msfconsole, module search, auxiliary modules, exploit modules, payloads, encoders, msfvenom, Meterpreter, database workspaces, sessions, service enumeration, SMB exploitation, post-exploitation, and reporting-focused validation.
 icon: rocket
 tags:
   - metasploit
   - msfconsole
   - exploitation-framework
   - payloads
+  - meterpreter
+  - msfvenom
+  - exploit-modules
+  - auxiliary-modules
+  - post-exploitation
+  - service-enumeration
+  - smb-exploitation
+  - reverse-shell
+  - encoders
+  - database-workspaces
+  - sessions
+  - vulnerability-validation
 layout:
   width: default
   title:
@@ -36,6 +48,14 @@ Metasploit is an open source penetration testing platform widely used by IT secu
 {% endhint %}
 
 By default, all core files related to Metasploit Framework can be found `/usr/share/metasploit-framework`
+
+## Metasploit Workflow
+
+1. Identify the exposed service, version, platform, and likely vulnerability before selecting a module.
+2. Search modules by service, CVE, platform, type, rank, and name, then review module information and references.
+3. Configure target options, payload options, listener addresses, and target selection with the smallest reliable setup.
+4. Run checks where available, execute only confirmed modules, and preserve module output for reporting.
+5. Manage sessions, workspaces, loot, credentials, services, and hosts through the Metasploit database when the assessment grows.
 
 ### **Modules:**
 

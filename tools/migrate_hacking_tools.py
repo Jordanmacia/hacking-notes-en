@@ -44,14 +44,14 @@ SEO = {
     "hacking-tools/README.md": {
         "title": "Tools",
         "icon": "toolbox",
-        "description": "Offensive security tools, scanners, frameworks, and external references for penetration testing workflows.",
-        "tags": ["pentesting-tools", "offensive-security", "security-scanners", "exploitation-frameworks"],
+        "description": "Offensive security tooling methodology for penetration testing, including Burp Suite, Metasploit, SQLMap, Nessus, Searchsploit, Git-Dumper, DNS enumeration, Windows enumeration, Linux privilege escalation tooling, exploit research, payload generation, and external operator references.",
+        "tags": ["pentesting-tools", "offensive-security", "security-scanners", "exploitation-frameworks", "burp-suite", "metasploit", "sqlmap", "nessus", "searchsploit", "exploit-db", "git-dumper", "dns-enumeration", "web-vulnerability-scanning", "windows-enumeration", "linux-privilege-escalation", "bloodhound", "sharphound", "winpeas", "linpeas", "gtfobins", "reverse-shells", "payload-generation", "vulnerability-assessment", "post-exploitation"],
     },
     "hacking-tools/metasploit/README.md": {
         "title": "Metasploit",
         "icon": "rocket",
-        "description": "Metasploit Framework usage notes covering modules, payloads, exploitation, databases, sessions, and post-exploitation workflow.",
-        "tags": ["metasploit", "msfconsole", "exploitation-framework", "payloads"],
+        "description": "Metasploit Framework methodology notes covering msfconsole, module search, auxiliary modules, exploit modules, payloads, encoders, msfvenom, Meterpreter, database workspaces, sessions, service enumeration, SMB exploitation, post-exploitation, and reporting-focused validation.",
+        "tags": ["metasploit", "msfconsole", "exploitation-framework", "payloads", "meterpreter", "msfvenom", "exploit-modules", "auxiliary-modules", "post-exploitation", "service-enumeration", "smb-exploitation", "reverse-shell", "encoders", "database-workspaces", "sessions", "vulnerability-validation"],
     },
     "hacking-tools/metasploit/metasploit-enumeration-services.md": {
         "title": "Service Enumeration with Metasploit",
@@ -62,8 +62,8 @@ SEO = {
     "hacking-tools/sqlmap/README.md": {
         "title": "SQLMap",
         "icon": "database",
-        "description": "SQLMap usage notes for detecting and exploiting SQL injection, enumerating databases, dumping data, and opening SQL shells.",
-        "tags": ["sqlmap", "sql-injection", "database-enumeration"],
+        "description": "SQLMap penetration testing notes for SQL injection detection, DBMS fingerprinting, database enumeration, table and column discovery, data dumping, cookie-based testing, risk and level tuning, OS shell workflows, SQLite testing, and manual SQL injection validation.",
+        "tags": ["sqlmap", "sql-injection", "database-enumeration", "dbms-fingerprinting", "union-sql-injection", "sqlite-injection", "mysql-injection", "data-dumping", "os-shell", "cookie-testing", "burp-suite-request", "manual-sql-injection", "web-application-pentesting", "database-extraction"],
     },
     "hacking-tools/sqlmap/injection-sql-sqlmap-et-manuel.md": {
         "title": "SQL Injection with SQLMap and Manual Testing",
@@ -80,8 +80,8 @@ SEO = {
     "hacking-tools/burpsuite.md": {
         "title": "Burp Suite",
         "icon": "bug",
-        "description": "Burp Suite workflow notes for Repeater, Intruder, Proxy, and Comparer during web application security testing.",
-        "tags": ["burp-suite", "web-pentesting", "proxy", "intruder"],
+        "description": "Burp Suite web penetration testing notes for Proxy interception, Repeater validation, Intruder automation, Comparer analysis, HTTP request manipulation, payload testing, authentication testing, vulnerability confirmation, and evidence collection.",
+        "tags": ["burp-suite", "web-pentesting", "proxy", "intruder", "repeater", "comparer", "http-proxy", "request-manipulation", "payload-testing", "authentication-testing", "web-vulnerability-validation", "manual-testing", "web-application-security", "evidence-collection"],
     },
     "hacking-tools/searchsploit.md": {
         "title": "Searchsploit",
@@ -110,14 +110,14 @@ SEO = {
     "hacking-tools/dns-enumeration/README.md": {
         "title": "DNS Enumeration",
         "icon": "network-wired",
-        "description": "DNS enumeration tools and references for discovering records, zones, hosts, and subdomains.",
-        "tags": ["dns-enumeration", "subdomains", "reconnaissance"],
+        "description": "DNS enumeration tooling notes for passive DNS discovery, subdomain enumeration, DNS records, zone transfer checks, dnsrecon, dnsenum, DNSDumpster, brute forcing, host discovery, and reconnaissance workflows.",
+        "tags": ["dns-enumeration", "subdomains", "reconnaissance", "passive-dns", "zone-transfer", "dns-records", "dnsdumpster", "dnsrecon", "dnsenum", "subdomain-bruteforce", "host-discovery", "attack-surface-mapping"],
     },
     "hacking-tools/tools-windows/README.md": {
         "title": "Windows Tools",
         "icon": "windows",
-        "description": "Windows offensive security tools for local enumeration, Active Directory mapping, and privilege escalation checks.",
-        "tags": ["windows-tools", "windows-enumeration", "active-directory", "privilege-escalation"],
+        "description": "Windows offensive security tooling notes for local enumeration, privilege checks, Active Directory attack path mapping, BloodHound, SharpHound, WinPEAS, PrivescCheck, LOLBAS, PowerUp, Invoke-Obfuscation, Shellter, and post-exploitation validation.",
+        "tags": ["windows-tools", "windows-enumeration", "active-directory", "privilege-escalation", "bloodhound", "sharphound", "winpeas", "privesccheck", "lolbas", "powerup", "invoke-obfuscation", "windows-privileges", "whoami", "local-admin-discovery", "attack-path-analysis", "post-exploitation"],
     },
     "hacking-tools/tools-windows/windows-enumeration.md": {
         "title": "Windows Enumeration",
@@ -146,8 +146,8 @@ SEO = {
     "hacking-tools/tools-linux-privilege-escalation/README.md": {
         "title": "Linux Privilege Escalation Tools",
         "icon": "linux",
-        "description": "Linux privilege escalation tools for local enumeration, kernel exploit suggestions, GTFOBins checks, and misconfiguration discovery.",
-        "tags": ["linux-tools", "linux-privilege-escalation", "linpeas", "gtfobins"],
+        "description": "Linux privilege escalation tooling notes for LinPEAS, GTFOBins, Linux Exploit Suggester, LinEnum, Smart Enumeration, kernel CVE checks, local misconfiguration discovery, SUID and sudo validation, capabilities review, cron monitoring, and post-exploitation evidence collection.",
+        "tags": ["linux-tools", "linux-privilege-escalation", "linpeas", "gtfobins", "linux-exploit-suggester", "linenum", "smart-enumeration", "kernel-exploits", "sudo-enumeration", "suid-binaries", "linux-capabilities", "cron-jobs", "writable-files", "local-enumeration", "post-exploitation"],
     },
     "hacking-tools/tools-linux-privilege-escalation/linux-exploit-suggester.md": {
         "title": "Linux Exploit Suggester",

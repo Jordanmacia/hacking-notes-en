@@ -1,12 +1,22 @@
 ---
 description: >-
-  Burp Suite workflow notes for Repeater, Intruder, Proxy, and Comparer during web application security testing.
+  Burp Suite web penetration testing notes for Proxy interception, Repeater validation, Intruder automation, Comparer analysis, HTTP request manipulation, payload testing, authentication testing, vulnerability confirmation, and evidence collection.
 icon: bug
 tags:
   - burp-suite
   - web-pentesting
   - proxy
   - intruder
+  - repeater
+  - comparer
+  - http-proxy
+  - request-manipulation
+  - payload-testing
+  - authentication-testing
+  - web-vulnerability-validation
+  - manual-testing
+  - web-application-security
+  - evidence-collection
 layout:
   width: default
   title:
@@ -32,6 +42,14 @@ layout:
 {% hint style="info" %}
 **Burp Suite** is a widely used cybersecurity tool for assessing vulnerabilities in web applications. It offers a set of features that enable security professionals to identify, exploit and mitigate potential weaknesses in websites and applications through penetration testing and security analysis.
 {% endhint %}
+
+## Burp Suite Workflow
+
+1. Configure the browser proxy and capture the request that represents the target behavior.
+2. Use Proxy history to understand parameters, cookies, headers, redirects, and authentication state.
+3. Send interesting requests to Repeater for manual validation with minimal payload changes.
+4. Use Intruder only after confirming the payload position and expected response signal.
+5. Compare requests and responses when the vulnerability depends on subtle differences in status, length, headers, or body content.
 
 ## Repeater:
 
