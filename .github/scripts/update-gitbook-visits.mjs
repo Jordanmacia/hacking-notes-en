@@ -13,6 +13,8 @@ if (!token) {
 }
 
 const endpoint = `https://api.gitbook.com/v1/orgs/${organizationId}/sites/${siteId}/insights/events/aggregate`;
+const siteEndpoint = `https://api.gitbook.com/v1/orgs/${organizationId}/sites/${siteId}`;
+const sitesEndpoint = `https://api.gitbook.com/v1/orgs/${organizationId}/sites`;
 const payload = {
   range: 'last30Days',
   select: [{ column: 'visitorsCount' }, { column: 'eventsCount' }],
@@ -69,14 +71,13 @@ function pickMetric(data, preferredNames) {
   return numbers.length ? Math.max(...numbers.map((item) => item.value)) : null;
 }
 
-async function fetchAnalytics() {
-  const response = await fetch(endpoint, {
-    method: 'POST',
+async function requestJson(url, options = {}) {
+  const response = await fetch(url, {
+    ...options,
     headers: {
       Authorization: `Bearer ${token}`,
-      'Content-Type': 'application/json',
+      ...(options.headers || {}),
     },
-    body: JSON.stringify(payload),
   });
 
   const body = await response.text();
@@ -87,8 +88,58 @@ async function fetchAnalytics() {
     data = { raw: body };
   }
 
+  return { response, body, data };
+}
+
+function summarizeSite(site) {
+  const id = site?.id || site?.siteId || site?.objectID || 'unknown-id';
+  const title = site?.title || site?.name || site?.hostname || site?.defaultDomain || 'untitled';
+  return `${id} (${title})`;
+}
+
+async function assertSiteExists() {
+  const { response, body } = await requestJson(siteEndpoint);
+  if (response.ok) {
+    return;
+  }
+
+  if (response.status !== 404) {
+    throw new Error(
+      `Unable to validate GitBook site ${siteId} in org ${organizationId}: ${response.status} ${response.statusText} ${body}`,
+    );
+  }
+
+  const sitesResult = await requestJson(sitesEndpoint);
+  let visibleSites = 'Unable to list visible sites.';
+  if (sitesResult.response.ok) {
+    const sites = Array.isArray(sitesResult.data?.items)
+      ? sitesResult.data.items
+      : Array.isArray(sitesResult.data)
+        ? sitesResult.data
+        : [];
+    visibleSites = sites.length ? sites.map(summarizeSite).join(', ') : 'No sites visible to this token.';
+  }
+
+  throw new Error(
+    `GitBook site not found: site=${siteId}, org=${organizationId}. Check GITBOOK_SITE_ID, GITBOOK_ORG_ID, and token access. Visible sites: ${visibleSites}`,
+  );
+}
+
+async function fetchAnalytics() {
+  await assertSiteExists();
+
+  const { response, body, data } = await requestJson(endpoint, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+    },
+    body: JSON.stringify(payload),
+  });
+
   if (!response.ok) {
-    throw new Error(`Unable to fetch GitBook analytics: ${response.status} ${response.statusText} ${body}`);
+    throw new Error(
+      `Unable to fetch GitBook analytics for site=${siteId}, org=${organizationId}: ${response.status} ${response.statusText} ${body}`,
+    );
   }
 
   const visitors = pickMetric(data, ['visitorsCount', 'visitors', 'users']);

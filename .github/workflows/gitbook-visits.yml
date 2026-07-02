@@ -25,7 +25,7 @@ jobs:
       - name: Update home analytics block
         env:
           GITBOOK_TOKEN: ${{ secrets.GITBOOK_TOKEN }}
-          GITBOOK_ORG_ID: Lg1G4cDxiXSno2qwVbCx
+          GITBOOK_ORG_ID: 65huRZJYKeDBQIB41sNm
           GITBOOK_SITE_ID: site_VMULo
           GITBOOK_HOME_PATH: README.md
         run: node .github/scripts/update-gitbook-visits.mjs
