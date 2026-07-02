@@ -30,7 +30,7 @@ In the advanced security settings of an Active Directory object, there are gener
 
 The **Permissions** tab displays users or groups who have rights to the object.
 
-Exemples de permissions possibles :
+Examples of possible permissions:
 
 * read the object;
 * modify certain attributes;

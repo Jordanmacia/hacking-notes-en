@@ -32,14 +32,14 @@ In BloodHound, you can search for a user, for example:
 
 <figure><img src="../../.gitbook/assets/image (3233).png" alt=""><figcaption></figcaption></figure>
 
-BloodHound affiche alors :
+BloodHound then displays:
 
 * its groups;
-* ses relations ;
+* its relationships;
 * their rights;
 * linked machines;
-* les sessions connues ;
-* les chemins d’attaque possibles.
+* known sessions;
+* possible attack paths.
 
 <figure><img src="../../.gitbook/assets/image (3234).png" alt=""><figcaption></figcaption></figure>
 
@@ -55,12 +55,12 @@ This allows you to know which users or groups are direct members of a given grou
 
 The **Analysis** tab contains very useful predefined queries.
 
-Exemples :
+Examples:
 
-* trouver tous les Domain Admins ;
+* find all Domain Admins;
 * find paths to Domain Admins;
 * find users with local administrator rights;
-* trouver les sessions actives ;
+* find active sessions;
 * find paths to high-value targets.
 
 <figure><img src="../../.gitbook/assets/image (3236).png" alt="" width="467"><figcaption></figcaption></figure>
@@ -104,7 +104,7 @@ BloodHound often provides explanations in its help menu or in relationship detai
 You can find there:
 
 * explanations about the relationship type;
-* des exemples de commandes ;
+* command examples;
 * GitHub references;
 * technical references;
 * sometimes links to NIST, blogs or videos.

@@ -26,7 +26,7 @@ layout:
 
 ### With the Active Directory module
 
-Lister tous les ordinateurs :
+List all computers:
 
 {% code overflow="wrap" %}
 ```powershell

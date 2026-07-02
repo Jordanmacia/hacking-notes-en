@@ -28,7 +28,7 @@ layout:
 
 Authentication is said to be **interactive** when the user directly provides their connection information.
 
-Exemples :
+Examples:
 
 * connection via the Windows login screen;
 * local session opening;

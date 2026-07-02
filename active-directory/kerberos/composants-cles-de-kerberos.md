@@ -45,14 +45,14 @@ It occurs when the user connects to the domain.
 
 The **TGS** is the part of the KDC responsible for providing tickets to access specific services.
 
-Exemples de services :
+Service examples:
 
 * SMB share;
-* service HTTP ;
-* MSSQL ;
-* LDAP ;
-* CIFS ;
-* service applicatif interne.
+* HTTP service;
+* MSSQL;
+* LDAP;
+* CIFS;
+* internal application service.
 
 #### krbtgt account
 

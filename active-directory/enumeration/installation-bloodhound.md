@@ -34,7 +34,7 @@ It can visualize:
 
 * relationships between users, groups and machines;
 * the paths of privilege;
-* les sessions ;
+* sessions;
 * local administration rights;
 * pathways to high-value accounts;
 * Bad Active Directory configurations.

@@ -34,11 +34,11 @@ In particular, it allows you to retrieve information on:
 
 * domain users;
 * groups;
-* les ordinateurs ;
-* les sessions actives ;
+* computers;
+* active sessions;
 * network shares;
-* les GPO ;
-* les ACL ;
+* GPOs;
+* ACLs;
 * domain controllers;
 * forest and domain relationships.
 

@@ -30,7 +30,7 @@ layout:
 
 An **SPN**, or **Service Principal Name**, associates a service with an Active Directory account.
 
-Exemples de SPN :
+SPN examples:
 
 {% code overflow="wrap" %}
 ```bash
@@ -43,7 +43,7 @@ MailSrv/MS01.corp.local
 
 ### Objective
 
-L’objectif du Kerberoasting est de cibler des comptes de service.
+The goal of Kerberoasting is to target service accounts.
 
 If the service account password is weak, the recovered ticket may be cracked offline.
 

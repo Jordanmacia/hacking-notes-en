@@ -36,13 +36,13 @@ Get-ADDomainController
 
 This command can return:
 
-* le nom du DC ;
-* son hostname ;
-* son site AD ;
-* son IPv4 ;
-* ses rôles ;
-* his domain;
-* his forest.
+* the DC name;
+* its hostname;
+* its AD site;
+* its IPv4 address;
+* its roles;
+* its domain;
+* its forest.
 
 <figure><img src="../../.gitbook/assets/image (3202).png" alt=""><figcaption></figcaption></figure>
 

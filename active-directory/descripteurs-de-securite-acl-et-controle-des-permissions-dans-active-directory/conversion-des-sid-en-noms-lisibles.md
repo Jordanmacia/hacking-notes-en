@@ -50,7 +50,7 @@ Convert-SidToName S-1-5-18
 ```
 {% endcode %}
 
-Autres exemples :
+Other examples:
 
 {% code overflow="wrap" %}
 ```bash

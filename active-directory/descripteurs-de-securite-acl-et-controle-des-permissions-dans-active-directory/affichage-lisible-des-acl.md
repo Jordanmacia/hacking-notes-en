@@ -34,8 +34,8 @@ Get-DomainObjectAcl -Identity "Admins. del dominio" | select @{name="Name";expre
 
 This command displays:
 
-* le nom du principal ;
-* le type d’ACE ;
+* the principal name;
+* the ACE type;
 * the associated Active Directory rights.
 
 <figure><img src="../../.gitbook/assets/image (3250).png" alt=""><figcaption></figcaption></figure>

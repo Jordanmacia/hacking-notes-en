@@ -24,19 +24,17 @@ layout:
 
 # Difference Between ACL, DACL, SACL, and ACE
 
-#Difference between ACL, DACL, SACL and ACE
-
 | Element | Meaning | Role |
 | ------- | --------------------------------- | -------------------------------- |
-| LCD | Access Control List | Access Control List |
+| ACL | Access Control List | Access Control List |
 | DACL | Discretionary Access Control List | Defines who has access to the object |
 | SACL | System Access Control List | Defines what is audited |
 | ACE | Access Control Entry | Individual entry in an ACL |
 
 To remember:
 
-* la **DACL** contrôle les permissions ;
-* la **SACL** contrôle l’audit ;
+* The **DACL** controls permissions.
+* The **SACL** controls auditing.
 * An **ACE** is a specific line in an ACL.
 
 <figure><img src="../../.gitbook/assets/image (3246).png" alt=""><figcaption></figcaption></figure>

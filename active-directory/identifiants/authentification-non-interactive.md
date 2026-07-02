@@ -32,7 +32,7 @@ In this case, the user does not re-enter their credentials.
 
 Windows reuses already established information to access network services.
 
-Exemples :
+Examples:
 
 * access to an SMB share;
 * connection to another machine;
