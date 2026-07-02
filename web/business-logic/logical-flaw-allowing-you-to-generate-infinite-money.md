@@ -54,7 +54,7 @@ The problem is that the coupon can be applied when purchasing these cards.
 
 <figure><img src="../../.gitbook/assets/{A5CC399E-BDD2-43A3-AC1A-7FF29C413D6D}.png" alt=""><figcaption></figcaption></figure>
 
-#### Exemple D’exploitation Initiale
+#### Initial Exploitation Example
 
 * Purchase of a gift card of **$10**
 * Coupon application `SIGNUP30`
@@ -90,7 +90,7 @@ No limitation prevents automation of this process.
 
 <figure><img src="../../.gitbook/assets/{9C7CB844-596C-4813-8814-5CD251A30BE7}.png" alt=""><figcaption></figcaption></figure>
 
-### Automatisation De L’attaque (macro)
+### Attack Automation (macro)
 
 To exploit the large-scale fault, a **macro Burp Suite** is implemented.
 
@@ -100,7 +100,7 @@ To exploit the large-scale fault, a **macro Burp Suite** is implemented.
 
 1. Add a product **Gift card** to the basket
 2. Application of the newsletter coupon (`SIGNUP30`)
-3. Validation of the command ( place order )
+3. Order validation (`place order`)
 4. Recovery of order confirmation response
 5. Registration of gift card on user account
 
@@ -108,7 +108,7 @@ To exploit the large-scale fault, a **macro Burp Suite** is implemented.
 
 #### Key Macro Points
 
-* The **gift card code** is extracted dynamically since the `cart/order-confirmation` response.
+* The **gift card code** is extracted dynamically from the `cart/order-confirmation` response.
 
 <figure><img src="../../.gitbook/assets/{509B7CC2-BE19-44A3-9990-84933C1553E9}.png" alt=""><figcaption></figcaption></figure>
 
@@ -125,16 +125,16 @@ The applied coupon recovers its value from a previous query, allowing for automa
 
 Once the macro is configured:
 
-All requests for the **URLscope** automatically trigger the macro.
+All requests for the **URL scope** automatically trigger the macro.
 
 * A **Intruder** query is sent to the site root.
 * Configuration:
-* **500 queries**
+* **500 requests**
 * **Payload null**
 
 <figure><img src="../../.gitbook/assets/{FB2280E9-9ABE-4875-93B2-CBD08DCB4B7B}.png" alt=""><figcaption></figcaption></figure>
 
-**Resource pool** limited to **1 competing request**
+**Resource pool** limited to **1 concurrent request**
 
 <figure><img src="../../.gitbook/assets/{7B673C75-A05B-4061-8C29-80E55C2DBF87}.png" alt="" width="364"><figcaption></figcaption></figure>
 

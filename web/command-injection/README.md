@@ -39,3 +39,7 @@ OS command injection, blind command injection, time delays, output redirection, 
 ## Labs
 
 @@proTECT0@@@proTECT1@@@@proTECT2@@@proTECT3@@@proTECT4@@@proTECT5@@@proTECT@@@@proTECT@@@proTECT@@proTECT@@proTECT@@proTECT@@proTECT@@@proTECT@@@proTECT@@proTECT@@proTECT@@proTECT@@proTECT@@proTECT@@proTECT@@proTECT@@proTECT@@proTECT@@proTECT@@proT@proT@proTECT@@proTECT@@proTECT@@@proTECT@@proTECT@@proTECT@proT@proT@proTECT@proT@proT@proTECT@proT@proT@proTECT@proT@proT@proT@proT
+
+## Labs
+
+<table><thead><tr><th data-type="content-ref"></th></tr></thead><tbody><tr><td><a href="basic-os-command-injection.md">Basic OS Command Injection</a></td></tr><tr><td><a href="blind-command-injection-with-oob-exfiltration.md">Blind Command Injection with OOB Exfiltration</a></td></tr><tr><td><a href="blind-command-injection-with-oob-interaction.md">Blind Command Injection with OOB Interaction</a></td></tr><tr><td><a href="blind-command-injection-with-time-delay.md">Blind Command Injection with Time Delay</a></td></tr><tr><td><a href="blind-os-command-injection-with-output-redirection.md">Blind OS Command Injection with Output Redirection</a></td></tr></tbody></table>

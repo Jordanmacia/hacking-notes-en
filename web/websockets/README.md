@@ -38,4 +38,4 @@ WebSocket testing, message manipulation, handshake abuse, cross-site WebSocket h
 
 ## Labs
 
-<table><thead><tr><th data-type="content-ref"></th></tr></thead><tbody><tr><td><a href="detournement-de-websocket-inter-sites.md">Cross-Site WebSocket Hijacking</a></td></tr><tr><td><a href="manipulation-de-messages-websocket.md">WebSocket Message Manipulation</a></td></tr><tr><td><a href="manipulation-du-handshake-websocket.md">WebSocket Handshake Manipulation</a></td></tr></tbody></table>
+<table><thead><tr><th data-type="content-ref"></th></tr></thead><tbody><tr><td><a href="cross-site-websocket-hijacking.md">Cross-Site WebSocket Hijacking</a></td></tr><tr><td><a href="websocket-handshake-manipulation.md">WebSocket Handshake Manipulation</a></td></tr><tr><td><a href="websocket-message-manipulation.md">WebSocket Message Manipulation</a></td></tr></tbody></table>

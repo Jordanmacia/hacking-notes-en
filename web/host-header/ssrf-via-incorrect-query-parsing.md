@@ -29,7 +29,7 @@ layout:
 
 This lab is vulnerable to a **SSRF based on routing**. The server misinterprets the host actually targeted by the query. The goal is to reach the internal administration panel, then delete the user **carlos**.
 
-### Observation Initiale
+### Initial Observation
 
 Edit directly the `Host` header does not work. The request remains blocked.
 

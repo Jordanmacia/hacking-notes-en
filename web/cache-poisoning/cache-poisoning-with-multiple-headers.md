@@ -25,7 +25,7 @@ layout:
 
 ### Web Cache Poisoning with Multiple Headers
 
-{% embed URL="https://portswigger.net/web-security/web-cache-poisoning/exploiting-design-flaws/lab-web-cache-poisoning-with-multiple-headers" %}
+{% embed URL="https://portswigger.net/web-security/web-cache-poisoning/exploiting-design-flaws/lab-cache-poisoning-with-multiple-headers" %}
 
 This lab presents a vulnerability to poisoning the exploitable web cache only by combining several HTTP headers. \
 A user visits the home page about once a minute. \

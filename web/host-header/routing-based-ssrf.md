@@ -72,7 +72,7 @@ GET /admin/delete?username=carlos HTTP/2
 Host: 192.168.0.221
 ```
 
-L’interface d’administration interne devient accessible.
+The internal administration interface becomes accessible.
 
 <figure><img src="../../.gitbook/assets/{DF27F02D-DD3C-43FF-BEAC-DF0A39126856}.png" alt=""><figcaption></figcaption></figure>
 

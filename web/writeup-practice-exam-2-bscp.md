@@ -67,7 +67,7 @@ Vector: Inject SQL in the `order` parameter of the filtered search. Database: Po
 
 The injection is confirmed with a simple condition that does not break the sorting: `ASC,(CASE WHEN (1=1) THEN 1 ELSE 2 END)`
 
-#### 2. Automatisation De L'extraction (Blind SQLi)
+#### 2. Extraction Automation (Blind SQLi)
 
 Since the application does not return a direct error with the content, one uses a time-based attack.
 

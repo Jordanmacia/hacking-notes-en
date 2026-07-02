@@ -85,4 +85,4 @@ sqlmap -u 'http://192.168.71.147/dashboard.php?id=1' --cookie "PHPSESSID=s9f7kln
 
 ### Toutes les notes
 
-<table><thead><tr><th data-type="content-ref"></th></tr></thead><tbody><tr><td><a href="injection-sql-sqlite-sqlmap.md">injection-sql-sqlite-sqlmap.md</a></td></tr><tr><td><a href="injection-sql-sqlmap-et-manuel.md">injection-sql-sqlmap-et-manuel.md</a></td></tr></tbody></table>
+<table><thead><tr><th data-type="content-ref"></th></tr></thead><tbody><tr><td><a href="sql-injection-sqlite-sqlmap.md">sql-injection-sqlite-sqlmap.md</a></td></tr><tr><td><a href="sql-injection-sqlmap-et-manuel.md">sql-injection-sqlmap-et-manuel.md</a></td></tr></tbody></table>

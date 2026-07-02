@@ -43,7 +43,7 @@ Access to `/admin` is therefore restricted to users belonging to the **DontWanna
 
 <figure><img src="../../.gitbook/assets/image (221).png" alt=""><figcaption></figcaption></figure>
 
-**Tentative d’inscription**
+**Registration attempt**
 
 A new user is registered using:
 

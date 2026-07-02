@@ -52,9 +52,9 @@ X-Forwarded-Host: test.com
 
 <figure><img src="../../.gitbook/assets/{A03C2EB7-E5ED-45A7-A18B-77D763D71D8E}.png" alt=""><figcaption></figcaption></figure>
 
-However, this modification is visible only if the header is kept through internal queries.
+However, this modification is visible only if the header is kept through internal requests.
 
-By sending numerous queries with this header, the server ends up **caching the internal response**.
+By sending numerous requests with this header, the server ends up **caching the internal response**.
 
 ** Impact on cached content**
 

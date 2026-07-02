@@ -29,7 +29,7 @@ layout:
 
 #### Lab Description
 
-This lab implements e-email address validation to prevent registration with unauthorized domains. \
+This lab implements email address validation to prevent registration with unauthorized domains. \
 However, there is an inconsistency between the application-side validation logic and the library used to actually interpret email addresses.
 
 Using this difference in parsing, it is possible to sign up with an external email address while bypassing the restriction on the authorized domain, then access admin features and delete user **carlos**.
@@ -60,7 +60,7 @@ Please check your emails for your account registration link
 
 <figure><img src="../../.gitbook/assets/{60489A7B-5F54-45E9-A387-952C9FE53DB8}.png" alt=""><figcaption></figcaption></figure>
 
-It is therefore necessary to receive this e-mail to finalize the registration.
+It is therefore necessary to receive this email to finalize the registration.
 
 {% embed URL="https://portswigger.net/research/splitting-the-email-atom" %}
 
@@ -74,11 +74,11 @@ The fault is based on the use of a **Encoded-word** (RFC 2047), the format of wh
 =?<charset>?<encoding>?<encoded-text>?=
 ```
 
-This mechanism allows to encode certain parts of an email address.
+This mechanism allows encoding certain parts of an email address.
 
-The application validator rejects some encodings, while the final e-mail parser correctly interprets them.
+The application validator rejects some encodings, while the final email parser correctly interprets them.
 
-#### Blocage Initial
+#### Initial Block
 
 A simple encoding attempt in UTF-8 (quoted-printable) is blocked by the WAF:
 
@@ -94,11 +94,11 @@ Registration blocked for security reasons
 
 <figure><img src="../../.gitbook/assets/{325666A1-4BCE-4A2E-9FE4-FB626AD43AE9}.png" alt=""><figcaption></figcaption></figure>
 
-#### By-pass Technique
+#### Bypass Technique
 
 To bypass this filtering, **UTF-7 encoding with Base64** is used.
 
-Principe :
+Principle:
 
 * Encode a character in UTF-16
 
@@ -118,7 +118,7 @@ Example of character encoding `a`:
 
 * UTF-16 → Base64 : `AGE=`
 
-Payload minimal fonctionnel :
+Minimal working payload:
 
 ```bash
 =?utf-7?&AGE-=?=@ginandjuice.shop
@@ -130,7 +130,7 @@ This value is accepted by the validation logic.
 
 #### Full Operation with a Controlled Address
 
-Adresse de l’attaquant :
+Attacker address:
 
 ```bash
 attacker@exploit-0ad8006c04c7300d8050fcb8013600a0.exploit-server.net

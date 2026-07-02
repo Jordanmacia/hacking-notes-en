@@ -38,4 +38,4 @@ Burp Suite workflow, targeted scanning, non-standard data analysis, browser test
 
 ## Labs
 
-<table><thead><tr><th data-type="content-ref"></th></tr></thead><tbody><tr><td><a href="analyse-de-structures-de-donnees-non-standard.md">Analysis of Non-standard Data Structures</a></td></tr><tr><td><a href="analysis-of-non-standard-data-structures.md">Analysis of Non Standard Data Structures</a></td></tr><tr><td><a href="detection-rapide-avec-un-scan-cible.md">Quick Detection with a Target Scan</a></td></tr><tr><td><a href="fast-detection-with-targeted-scanning.md">Fast Detection with Targeted Scanning</a></td></tr></tbody></table>
+<table><thead><tr><th data-type="content-ref"></th></tr></thead><tbody><tr><td><a href="analyzing-non-standard-data-structures.md">Analysis of Non-standard Data Structures</a></td></tr><tr><td><a href="fast-detection-with-targeted-scanning.md">Fast Detection with Targeted Scanning</a></td></tr><tr><td><a href="quick-detection-with-a-target-scan.md">Quick Detection with a Target Scan</a></td></tr></tbody></table>

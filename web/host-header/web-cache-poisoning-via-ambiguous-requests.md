@@ -29,7 +29,7 @@ layout:
 
 **Description of lab**
 
-This lab is vulnerable to a **web cache poisoning** due to differences in how the **Cache System** and **Backend Server** interpret ambiguous queries. \
+This lab is vulnerable to a **web cache poisoning** due to differences in how the **Cache System** and **Backend Server** interpret ambiguous requests. \
 A legitimate user regularly visits the home page of the site.
 
 ** Target:**\
