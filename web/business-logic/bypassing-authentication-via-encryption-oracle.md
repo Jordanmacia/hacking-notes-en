@@ -36,9 +36,9 @@ Identifier provided:
 * User: `wiener`
 * Password: `peter`
 
-**Observation initiale**
+**Initial observation**
 
-On the login page, the option **
+On the login page, the **Stay logged in** option is available.
 
 <figure><img src="../../.gitbook/assets/{3E36DA00-915F-4E99-A834-06AC0A639BAC}.png" alt=""><figcaption></figcaption></figure>
 
@@ -49,7 +49,7 @@ When used, a cookie encrypted in **Base64** is generated and stored on the custo
 ```bash
 echo '0HE6oMYJL//S1fLwttqR7WMF3EX4KJmvfFRI53qpVnk=' | base64 -d
 
-�q:�� /�����ڑ�c�E�(��|TH�z�Vy%
+# The decoded value is binary ciphertext, not readable text.
 ```
 
 ### Identification of Encryption Oracle

@@ -38,8 +38,4 @@ Host header attacks, password reset poisoning, routing-based SSRF, cache poisoni
 
 ## Labs
 
-@@proTECT0@@proTECT1@proTECT@@proTECT2@@proTECT3@@proTECT4@@@proTECT5@@proTECT@@proTECT@wwwproTECT@orTECT@proTECT@proTECT@proTECT@proTECT@@proTECT@@proTECT@@proTECT@@proTECT@proTECT@proTECT@proTECT@proTECT@proTECT@proTECT@proTECT@proTECT@proTECT@proTECT@proTECT@proT@proT@proTECT@proT@proTECT@proT@proT@proTECT@proT@proT@proTECT@proT@proT@proTECT@proT@proTECT@proT@proT@proTECT@proT@proT@proTECT@proTEC
-
-## Labs
-
 <table><thead><tr><th data-type="content-ref"></th></tr></thead><tbody><tr><td><a href="authentication-bypass-via-host-header.md">Authentication Bypass via Host Header</a></td></tr><tr><td><a href="basic-password-reset-poisoning.md">Basic Poisoning of the Password Reset Mechanism</a></td></tr><tr><td><a href="bypass-of-connection-state-validation.md">Bypass of Connection State Validation</a></td></tr><tr><td><a href="bypassing-validation-by-connection-state.md">Bypassing Validation by Connection State</a></td></tr><tr><td><a href="password-reset-poisoning-via-dangling-markup.md">Password Reset Poisoning via Dangling Markup</a></td></tr><tr><td><a href="routing-based-ssrf.md">Routing Based SSRF</a></td></tr><tr><td><a href="ssrf-via-incorrect-request-parsing.md">SSRF via Incorrect Parsing of Request</a></td></tr><tr><td><a href="ssrf-via-incorrect-query-parsing.md">SSRF via Incorrect Query Parsing</a></td></tr><tr><td><a href="web-cache-poisoning-via-ambiguous-requests.md">Web Cache Poisoning via Ambiguous Requests</a></td></tr></tbody></table>

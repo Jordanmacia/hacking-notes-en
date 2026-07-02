@@ -29,7 +29,9 @@ def main() -> None:
     for readme in sorted(WEB.glob("*/README.md")):
         text = readme.read_text(encoding="utf-8", errors="ignore")
         table = table_for(readme.parent)
-        if "<table" in text:
+        if re.search(r"(?m)^## Labs\s*$", text):
+            new_text = re.sub(r"(?ms)^## Labs\s*.*$", "## Labs\n\n" + table + "\n", text)
+        elif "<table" in text:
             new_text = re.sub(r"<table.*?</table>\s*$", table + "\n", text, flags=re.S)
         else:
             new_text = text.rstrip() + "\n\n## Labs\n\n" + table + "\n"
