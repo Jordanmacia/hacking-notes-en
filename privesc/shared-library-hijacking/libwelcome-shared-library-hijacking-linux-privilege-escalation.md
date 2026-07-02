@@ -28,7 +28,7 @@ strace -f <binary> 2>&1 | grep -i open
 
 </details>
 
-Search for files with permissions [SUID](../suid):
+Search for files with [SUID](../suid/README.md) permissions:
 
 ```bash
 find / -perm -4000 2>/dev/null
@@ -36,21 +36,21 @@ find / -perm -4000 2>/dev/null
 
 <figure><img src="../../.gitbook/assets/Pasted image 20231206224757.png" alt=""><figcaption></figcaption></figure>
 
-If we had the **writing ability**, we could have indicated **the path to which libwelcome.so must go:
+If the library search path were writable, we could place `libwelcome.so` directly in the directory loaded by the binary.
 
 <figure><img src="../../.gitbook/assets/Pasted image 20231206225136.png" alt=""><figcaption></figcaption></figure>
 
-By examining the ** configuration files**, we can see that the library is pointing to a path that does not exist (/home/student/lib):
+By examining the configuration files, we can see that the library path points to a directory that does not exist: `/home/student/lib`.
 
 <figure><img src="../../.gitbook/assets/Pasted image 20231206225437.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/Pasted image 20231206225516.png" alt=""><figcaption></figcaption></figure>
 
-What we will do will be to **create a folder bearing the name of lib with the test.c** file:
+Create the missing `lib` directory and place a controlled `test.c` payload there:
 
 <figure><img src="../../.gitbook/assets/Pasted image 20231206230137.png" alt=""><figcaption></figcaption></figure>
 
-This test.c script ** will give us a Bash** terminal as root user:
+This `test.c` payload spawns a Bash shell as root when the privileged binary loads it:
 
 ```c
 #include <stdio.h>
@@ -64,7 +64,7 @@ int welcome(){
 }
 ```
 
-Once the script is created, let's finally create the **libwelcome.so** file:
+Compile the payload as the expected `libwelcome.so` shared object:
 
 ```bash
 gcc -fPIC -shared test.c -o libwelcome.so
@@ -72,7 +72,7 @@ gcc -fPIC -shared test.c -o libwelcome.so
 
 <figure><img src="../../.gitbook/assets/Pasted image 20231206230751.png" alt=""><figcaption></figcaption></figure>
 
-Once created, ** let's put it in the dir directory** and he interprets it perfectly:
+Move the compiled shared object into the missing `lib` directory and confirm that the binary resolves it:
 
 ```bash
 ldd /usr/bin/welcome
@@ -81,6 +81,6 @@ mv libwelcome.so lib
 
 <figure><img src="../../.gitbook/assets/Pasted image 20231206231008.png" alt=""><figcaption></figcaption></figure>
 
-Let's run again **/usr/bin/welcome** and now he **sends us a Bash terminal as root**:
+Run `/usr/bin/welcome` again. The binary loads the malicious library and returns a Bash shell as root:
 
 <figure><img src="../../.gitbook/assets/Pasted image 20231206231427.png" alt=""><figcaption></figcaption></figure>
