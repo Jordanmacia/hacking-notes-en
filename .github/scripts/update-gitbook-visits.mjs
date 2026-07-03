@@ -194,16 +194,26 @@ function removeStrayAnalytics(content) {
 }
 
 function replaceBlock(content, block) {
-  content = removeStrayAnalytics(content);
-
   const start = content.indexOf(startMarker);
   const end = content.indexOf(endMarker);
 
   if (start === -1 || end === -1 || end < start) {
+    const strayAnalyticsPattern =
+      /\n*<p align="center">(?:(?!<\/p>).)*(?:Last 30 days|30 derniers jours)(?:(?!<\/p>).)*(?:visitors|visiteurs)(?:(?!<\/p>).)*(?:views|vues)(?:(?!<\/p>).)*<\/p>\n*/is;
+
+    if (strayAnalyticsPattern.test(content)) {
+      return content.replace(strayAnalyticsPattern, `\n${block}\n`);
+    }
+
     return `${content.trimEnd()}\n\n${block}\n`;
   }
 
-  return `${content.slice(0, start)}${block}${content.slice(end + endMarker.length)}`;
+  content = removeStrayAnalytics(content);
+
+  const nextStart = content.indexOf(startMarker);
+  const nextEnd = content.indexOf(endMarker);
+
+  return `${content.slice(0, nextStart)}${block}${content.slice(nextEnd + endMarker.length)}`;
 }
 
 const analytics = await fetchAnalytics();

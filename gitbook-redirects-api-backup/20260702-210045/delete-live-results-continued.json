@@ -1,0 +1,3271 @@
+[
+  {
+    "id": "siterdt_WefAw",
+    "source": "/web-vulnerabilities/cross-origin-resource-sharing-cors-attack/cors-origin-pentesting-web.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_xLcWq",
+    "source": "/web-vulnerabilities/css-injection-cssi.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_5kxHv",
+    "source": "/web-vulnerabilities/css-injection-cssi.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_AfC5J",
+    "source": "/web-vulnerabilities/css-injection-cssi/cssi-techniques-pentesting-web.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_VnZYS",
+    "source": "/web-vulnerabilities/cross-origin-resource-sharing-cors-attack.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_vbqMp",
+    "source": "/web-vulnerabilities/cross-origin-resource-sharing-cors-attack/cors-origin-pentesting-web.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_owJqV",
+    "source": "/web-vulnerabilities/css-injection-cssi/cssi-techniques-pentesting-web.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_xLcyq",
+    "source": "/web-vulnerabilities/deserialization-attack.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_E92Z4",
+    "source": "/web-vulnerabilities/deserialization-attack.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_SO4sC",
+    "source": "/web-vulnerabilities/deserialization-attack/node.js-deserialization-rce-pentesting-web.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_zF8nI",
+    "source": "/web-vulnerabilities/deserialization-attack/php-deserialization-rce-pentesting-web.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_lsYch",
+    "source": "/web-vulnerabilities/deserialization-attack/php-deserialization-rce-pentesting-web.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_mlQ1K",
+    "source": "/web-vulnerabilities/deserialization-attack/node.js-deserialization-base64-pentesting-web.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_wGMyn",
+    "source": "/web-vulnerabilities/deserialization-attack/node.js-deserialization-base64-pentesting-web.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_iqWaT",
+    "source": "/web-vulnerabilities/deserialization-attack/node.js-deserialization-rce-pentesting-web.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_LvT7u",
+    "source": "/web-vulnerabilities/deserialization-pickle-attack.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_3x1li",
+    "source": "/web-vulnerabilities/deserialization-pickle-attack.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_IcPY1",
+    "source": "/web-vulnerabilities/deserialization-pickle-attack/des-pickle-rce-pentesting-web.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_T6wpH",
+    "source": "/web-vulnerabilities/deserialization-pickle-attack/des-pickle-rce-pentesting-web.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_UWJ8o",
+    "source": "/web-vulnerabilities/deserialization-yaml-attack.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_YjcQx",
+    "source": "/web-vulnerabilities/deserialization-yaml-attack.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_6zGHg",
+    "source": "/web-vulnerabilities/execution-after-redirect-ear-attack.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_kNupb",
+    "source": "/web-vulnerabilities/execution-after-redirect-ear-attack.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_CXmhr",
+    "source": "/web-vulnerabilities/execution-after-redirect-ear-attack/ear-execution-after-redirect-pentesting-web.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_8ROZP",
+    "source": "/web-vulnerabilities/execution-after-redirect-ear-attack/ear-execution-after-redirect-pentesting-web.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_ZM2xE",
+    "source": "/web-vulnerabilities/deserialization-yaml-attack/des-yaml-base64-url-pentesting-web.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_queM6",
+    "source": "/web-vulnerabilities/deserialization-yaml-attack/des-yaml-base64-url-pentesting-web.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_dPCxA",
+    "source": "/web-vulnerabilities/file-upload-attack.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_Yjc9x",
+    "source": "/web-vulnerabilities/file-upload-attack.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_j5irL",
+    "source": "/web-vulnerabilities/file-upload-attack/file-upload-+-capture-ntlmv2-.chm-file-pentesting-web.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_ciUYD",
+    "source": "/web-vulnerabilities/file-upload-attack/file-upload-+-capture-ntlmv2-.chm-file-pentesting-web.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_2BLEk",
+    "source": "/web-vulnerabilities/file-upload-attack/file-upload-+-capture-ntlmv2-.scf-file-pentesting-web.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_R1ADU",
+    "source": "/web-vulnerabilities/file-upload-attack/file-upload-+-capture-ntlmv2-.scf-file-pentesting-web.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_G8SUd",
+    "source": "/web-vulnerabilities/file-upload-attack/file-upload-+-reverse-shell-.eps-pentesting-web.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_HgnW8",
+    "source": "/web-vulnerabilities/file-upload-attack/file-upload-php-pentesting-web.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_r7Kms",
+    "source": "/web-vulnerabilities/file-upload-attack/file-upload-php-pentesting-web.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_UWJJo",
+    "source": "/web-vulnerabilities/file-upload-attack/file-upload-phpinfo-pentesting-web.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_6zGdg",
+    "source": "/web-vulnerabilities/file-upload-attack/file-upload-phpinfo-pentesting-web.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_gIdJR",
+    "source": "/web-vulnerabilities/file-upload-attack/file-upload-.phar-extension-pentesting-web.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_1Df9W",
+    "source": "/web-vulnerabilities/file-upload-attack/file-upload-.phar-extension-pentesting-web.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_DTore",
+    "source": "/web-vulnerabilities/file-upload-attack/file-upload-+-reverse-shell-.eps-pentesting-web.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_quej6",
+    "source": "/web-vulnerabilities/graphql-attack.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_Nmpmy",
+    "source": "/web-vulnerabilities/graphql-attack.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_B4vKN",
+    "source": "/web-vulnerabilities/graphql-attack/graphql-introspection-pentesting-web.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_JtsaZ",
+    "source": "/web-vulnerabilities/graphql-attack/graphql-introspection-pentesting-web.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_VnEBS",
+    "source": "/web-vulnerabilities/graphql-attack/graphql-idor-pentesting-web.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_xLDwq",
+    "source": "/web-vulnerabilities/graphql-attack/graphql-idor-pentesting-web.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_5kq8v",
+    "source": "/web-vulnerabilities/graphql-attack/graphql-mutation-pentesting-web.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_AfrvJ",
+    "source": "/web-vulnerabilities/graphql-attack/graphql-mutation-pentesting-web.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_yKFOY",
+    "source": "/web-vulnerabilities/http-header-command-injection.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_vb69p",
+    "source": "/web-vulnerabilities/http-header-command-injection.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_owZ6V",
+    "source": "/web-vulnerabilities/http-header-command-injection/http-header-command-injection-x-forwarded-for-pentesting-web.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_E9kE4",
+    "source": "/web-vulnerabilities/http-header-command-injection/http-header-command-injection-x-forwarded-for-pentesting-web.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_s0Lk2",
+    "source": "/web-vulnerabilities/insecure-direct-object-reference-idor-attack.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_SOm2C",
+    "source": "/web-vulnerabilities/insecure-direct-object-reference-idor-attack/idors-techniques-pentesting-web.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_gIASR",
+    "source": "/web-vulnerabilities/insecure-direct-object-reference-idor-attack/idors-techniques-pentesting-web.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_zFPOI",
+    "source": "/web-vulnerabilities/insecure-direct-object-reference-idor-attack.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_lsxDh",
+    "source": "/web-vulnerabilities/insecure-direct-object-reference-idor-attack/idors-url-snapshot-pentesting-web.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_ml3WK",
+    "source": "/web-vulnerabilities/json-web-token-jwt-attack.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_wG9Yn",
+    "source": "/web-vulnerabilities/json-web-token-jwt-attack.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_iqwlT",
+    "source": "/web-vulnerabilities/json-web-token-jwt-attack/json-rce-pentesting-web.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_3xWhi",
+    "source": "/web-vulnerabilities/insecure-direct-object-reference-idor-attack/idors-url-snapshot-pentesting-web.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_Icfx1",
+    "source": "/web-vulnerabilities/json-web-token-jwt-attack/json-rce-pentesting-web.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_UWZPo",
+    "source": "/web-vulnerabilities/json-web-token-jwt-attack/jwt-pivoting-user-pentesting-web.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_YjD3x",
+    "source": "/web-vulnerabilities/latex-injection-attack.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_6zd8g",
+    "source": "/web-vulnerabilities/json-web-token-jwt-attack/jwt-pivoting-user-pentesting-web.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_kNzFb",
+    "source": "/web-vulnerabilities/latex-injection-attack.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_CXK5r",
+    "source": "/web-vulnerabilities/latex-injection-attack/latex-injection-vulnerability-file-read-rce-pentesting-web.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_8RXEP",
+    "source": "/web-vulnerabilities/latex-injection-attack/latex-injection-vulnerability-file-read-rce-pentesting-web.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_yKc8Y",
+    "source": "/web-vulnerabilities/latex-injection-attack/latex-injection-techniques-pentesting-web.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_quG96",
+    "source": "/web-vulnerabilities/latex-injection-attack/latex-injection-techniques-pentesting-web.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_dPrqA",
+    "source": "/web-vulnerabilities/lightweight-directory-access-protocol-ldap-attack.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_YjDax",
+    "source": "/web-vulnerabilities/lightweight-directory-access-protocol-ldap-attack.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_j5TsL",
+    "source": "/web-vulnerabilities/lightweight-directory-access-protocol-ldap-attack/ldap-techniques-pentesting-web.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_2Bu4k",
+    "source": "/web-vulnerabilities/mass-assignment-attack.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_R1JeU",
+    "source": "/web-vulnerabilities/mass-assignment-attack.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_G8Cod",
+    "source": "/web-vulnerabilities/lightweight-directory-access-protocol-ldap-attack/ldap-techniques-pentesting-web.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_HgOw8",
+    "source": "/web-vulnerabilities/mass-assignment-attack/mass-assignment-attack-is_admin-pentesting-web.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_r7jKs",
+    "source": "/web-vulnerabilities/mass-assignment-attack/mass-assignment-attack-is_admin-pentesting-web.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_UWZZo",
+    "source": "/web-vulnerabilities/mass-assignment-attack/mass-assignment-attack-role-admin-pentesting-web.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_6zdAg",
+    "source": "/web-vulnerabilities/mass-assignment-attack/mass-assignment-attack-role-admin-pentesting-web.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_DTVse",
+    "source": "/web-vulnerabilities/nosql-attack.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_pQRCF",
+    "source": "/web-vulnerabilities/nosql-attack.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_owEuV",
+    "source": "/web-vulnerabilities/nosql-attack/cypher-neo4j-injection-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_R1J1U",
+    "source": "/web-vulnerabilities/nosql-attack/cypher-neo4j-injection-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_NmFKy",
+    "source": "/web-vulnerabilities/nosql-attack/nosql-injection-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_h2qb5",
+    "source": "/web-vulnerabilities/nosql-attack/nosql-injection-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_B4pjN",
+    "source": "/web-vulnerabilities/nosql-attack/postgresql-injection-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_Jt2lZ",
+    "source": "/web-vulnerabilities/nosql-attack/postgresql-injection-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_WeMZw",
+    "source": "/web-vulnerabilities/nosql-attack/nosql-injection-content-type-modification-web-pentesting.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_Vn4NS",
+    "source": "/web-vulnerabilities/nosql-attack/nosql-injection-content-type-modification-web-pentesting.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_xLenq",
+    "source": "/web-vulnerabilities/open-redirect-attack.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_5k6Pv",
+    "source": "/web-vulnerabilities/open-redirect-attack.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_AfspJ",
+    "source": "/web-vulnerabilities/open-redirect-attack/open-redirect-aucune-protection-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_Vn4qS",
+    "source": "/web-vulnerabilities/open-redirect-attack/open-redirect-block-.-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_yKcXY",
+    "source": "/web-vulnerabilities/open-redirect-attack/open-redirect-block-.-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_vbgap",
+    "source": "/web-vulnerabilities/open-redirect-attack/open-redirect-block-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_owEgV",
+    "source": "/web-vulnerabilities/open-redirect-attack/open-redirect-block-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_Khi4j",
+    "source": "/web-vulnerabilities/open-redirect-attack/open-redirect-aucune-protection-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_E9Qm4",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_s0ub2",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_4a3Lm",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/ssrf-api-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_SOKkC",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/ssrf-api-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_zFfXI",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/ssrf-curl-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_mliwK",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/ssrf-curl-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_wGaxn",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/ssrf-email-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_iqnhT",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/ssrf-email-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_3xw5i",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/ssrf-wfuzz-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_T6OcH",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/ssrf-wfuzz-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_j5H2L",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-client-side-template-injection-csti.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_ciVqD",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-client-side-template-injection-csti/csti-techniques-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_2Bzmk",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-client-side-template-injection-csti/csti-techniques-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_G8rVd",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-cross-site-request-forgery-csrf.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_HgXn8",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-client-side-template-injection-csti.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_r7Ljs",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-cross-site-request-forgery-csrf/csrf-manipulation-information-utilisateur-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_6zAJg",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-cross-site-request-forgery-csrf.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_gIJER",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-cross-site-scripting-xss.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_DTS2e",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-cross-site-scripting-xss/xss-session-cookie-stealing.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_pQUrF",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-cross-site-request-forgery-csrf/csrf-manipulation-information-utilisateur-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_ow4zV",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-cross-site-scripting-xss.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_F3okc",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-cross-site-scripting-xss/xss-session-cookie-stealing.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_by1NQ",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-cross-site-scripting-xss/xss-techniques-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_Nmcjy",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-cross-site-scripting-xss/xss-techniques-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_h26Q5",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-cross-site-scripting-xss/xxs-source-code-theft.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_We9Ew",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-local-file-inclusion-lfi.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_xLGOq",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-local-file-inclusion-lfi/lfi-http-python3.9-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_5kgfv",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-cross-site-scripting-xss/xxs-source-code-theft.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_Af2FJ",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-local-file-inclusion-lfi.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_yKD7Y",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-local-file-inclusion-lfi/lfi-http-python3.9-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_vbRlp",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-local-file-inclusion-lfi/lfi-proc-logs-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_ow4RV",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-local-file-inclusion-lfi/lfi-proc-logs-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_KhTmj",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-local-file-inclusion-lfi/lfi-tomcat-credentials-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_xLd6q",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-local-file-inclusion-to-remote-code-execution-lfi-to-rce.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_E93K4",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-local-file-inclusion-to-remote-code-execution-lfi-to-rce/log-poisoning-rce-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_s0zQ2",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-local-file-inclusion-lfi/lfi-tomcat-credentials-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_4aium",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-local-file-inclusion-to-remote-code-execution-lfi-to-rce.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_gIZrR",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-remote-file-inclusion-rfi.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_zFt7I",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-remote-file-inclusion-rfi.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_ls6Gh",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-local-file-inclusion-to-remote-code-execution-lfi-to-rce/log-poisoning-rce-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_wGlqn",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-server-side-request-forgery-ssrf.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_iqO5T",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-server-side-request-forgery-ssrf.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_3xnvi",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-remote-file-inclusion-rfi/rfi-smb-server-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_IcM61",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-remote-file-inclusion-rfi/rfi-smb-server-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_upf6z",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-server-side-request-forgery-ssrf/ssrf-api-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_UW4to",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-server-side-request-forgery-ssrf/ssrf-curl-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_YjGTx",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-server-side-request-forgery-ssrf/ssrf-curl-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_kN1Db",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-server-side-request-forgery-ssrf/ssrf-api-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_yKefY",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-server-side-request-forgery-ssrf/ssrf-email-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_QYw43",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-server-side-request-forgery-ssrf/ssrf-email-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_dP2gA",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-server-side-request-forgery-ssrf/ssrf-wfuzz-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_j58kL",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-server-side-request-forgery-ssrf/ssrf-wfuzz-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_ciS6D",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-server-side-template-injection-ssti/ssti-+-mail-flask-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_2BIKk",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-server-side-template-injection-ssti/ssti-+-mail-flask-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_R1EdU",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-server-side-template-injection-ssti.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_G8sSd",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-server-side-template-injection-ssti.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_Hg7O8",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-server-side-template-injection-ssti/ssti-flask-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_UW44o",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-server-side-template-injection-ssti/ssti-flask-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_1D9hW",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-server-side-template-injection-ssti/ssti-node.js-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_pQosF",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-server-side-template-injection-ssti/ssti-python-code-editor-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_owmIV",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-server-side-template-injection-ssti/ssti-python-code-editor-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_F3Vbc",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-server-side-template-injection-ssti/ssti-node.js-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_byWyQ",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-sql-injection-sqli.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_quAz6",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-sql-injection-sqli.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_R1EwU",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-server-side-template-injection-ssti/ssti-python-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_NmDLy",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-server-side-template-injection-ssti/ssti-python-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_VnKgS",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-sql-injection-sqli/sqli-conditional-responses-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_yKe0Y",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-sql-injection-sqli/sqli-conditional-responses-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_owmUV",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-sql-injection-sqli/sqli-pagename-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_KhHKj",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-sql-injection-sqli/sqli-password-recoverry-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_0EcNB",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-sql-injection-sqli/sqli-pagename-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_xLAgq",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-sql-injection-sqli/sqli-pokermax-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_E9ij4",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-sql-injection-sqli/sqli-pokermax-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_s0I32",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-sql-injection-sqli/sqli-password-recoverry-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_4aTzm",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-sql-injection-sqli/sqli-read-files-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_SOLQC",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-sql-injection-sqli/sqli-techniques-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_gIEsR",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-sql-injection-sqli/sqli-time-based-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_zFM0I",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-sql-injection-sqli/sqli-read-files-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_lsgdh",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-sql-injection-sqli/sqli-union-based-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_mlHOK",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-sql-injection-sqli/sqli-union-based-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_wGh6n",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-sql-injection-sqli/sqli-time-based-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_iqXvT",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-sql-injection-sqli/sqli-techniques-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_Lvfyu",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-sql-injection-sqli/sqli-union-injection-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_3xOpi",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-sql-injection-sqli/sqli-union-injection-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_Ic9g1",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-xml-external-entity-injection-xxe.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_uptgz",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-xml-external-entity-injection-xxe/xxe-techniques-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_UWmMo",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-xml-external-entity-injection-xxe.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_6zZtg",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-xml-external-entity-injection-xxe/xxe-techniques-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_kNWeb",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-xml-external-entity-injection-xxe/xxe-vulnerability-file-reader-web-penetration-testing.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_CXuFr",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-xml-external-entity-injection-xxe/xxe-vulnerability-file-reader-web-penetration-testing.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_8RBKP",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/xss-session-cookie-stealing.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_yKGtY",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-xml-external-entity-injection-xxe/xxe-user-enumeration-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_quJh6",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-xml-external-entity-injection-xxe/xxe-user-enumeration-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_QYnm3",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/xss-techniques-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_dPkRA",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/xss-session-cookie-stealing.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_ciCgD",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/xxs-source-code-theft.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_2B1jk",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/xss-techniques-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_R14AU",
+    "source": "/web-vulnerabilities/padding-oracle-attack.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_G82Cd",
+    "source": "/web-vulnerabilities/padding-oracle-attack.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_r7zus",
+    "source": "/web-vulnerabilities/owasp-top-10-vulnerabilities/xxs-source-code-theft.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_UWmmo",
+    "source": "/web-vulnerabilities/padding-oracle-attack/padding-oracle-techniques-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_6zZEg",
+    "source": "/web-vulnerabilities/padding-oracle-attack/padding-oracle-techniques-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_pQV2F",
+    "source": "/web-vulnerabilities/prototype-pollution-attack.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_owK1V",
+    "source": "/web-vulnerabilities/prototype-pollution-attack.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_eHsHG",
+    "source": "/web-vulnerabilities/prototype-pollution-attack/prototype-pollution-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_bywYQ",
+    "source": "/web-vulnerabilities/prototype-pollution-attack/prototype-pollution-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_quJI6",
+    "source": "/web-vulnerabilities/proxys-squid-attack.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_R14nU",
+    "source": "/web-vulnerabilities/proxys-squid-attack.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_Nmeuy",
+    "source": "/web-vulnerabilities/proxys-squid-attack/proxys-squid-techniques-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_h2Ri5",
+    "source": "/web-vulnerabilities/proxys-squid-attack/proxys-squid-techniques-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_JtQvZ",
+    "source": "/web-vulnerabilities/race-condition-attack.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_Welmw",
+    "source": "/web-vulnerabilities/race-condition-attack.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_xLA7q",
+    "source": "/web-vulnerabilities/race-condition-attack/race-condition-automatisation-script-phpinfolfi.py-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_5kUMv",
+    "source": "/web-vulnerabilities/race-condition-attack/race-condition-rce-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_AfbDJ",
+    "source": "/web-vulnerabilities/session-puzzling-attack.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_VnjRS",
+    "source": "/web-vulnerabilities/race-condition-attack/race-condition-rce-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_owKoV",
+    "source": "/web-vulnerabilities/race-condition-attack/race-condition-automatisation-script-phpinfolfi.py-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_KhPLj",
+    "source": "/web-vulnerabilities/race-condition-attack/race-condition-file-write-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_0EDyB",
+    "source": "/web-vulnerabilities/race-condition-attack/race-condition-file-write-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_xLJRq",
+    "source": "/web-vulnerabilities/session-puzzling-attack.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_E9TL4",
+    "source": "/web-vulnerabilities/session-puzzling-attack/session-puzzling-simple-jwt-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_s01i2",
+    "source": "/web-vulnerabilities/shellshock-attack.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_4aHIm",
+    "source": "/web-vulnerabilities/session-puzzling-attack/session-puzzling-simple-jwt-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_gI42R",
+    "source": "/web-vulnerabilities/shellshock-attack.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_lsRAh",
+    "source": "/web-vulnerabilities/shellshock-attack/shellshock-status-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_ml8XK",
+    "source": "/web-vulnerabilities/shellshock-attack/shellshock-status-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_wG5gn",
+    "source": "/web-vulnerabilities/shellshock-attack/shellshock-user.sh-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_iq7pT",
+    "source": "/web-vulnerabilities/shellshock-attack/shellshock-user.sh-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_LvtYu",
+    "source": "/web-vulnerabilities/sql-truncation-attack.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_3xXFi",
+    "source": "/web-vulnerabilities/sql-truncation-attack.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_T60GH",
+    "source": "/web-vulnerabilities/sql-truncation-attack/sql-truncation-registration-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_YjA8x",
+    "source": "/web-vulnerabilities/sql-truncation-attack/sql-truncation-registration-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_6zEMg",
+    "source": "/web-vulnerabilities/type-juggling-attack.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_kNwGb",
+    "source": "/web-vulnerabilities/type-juggling-attack.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_quZ56",
+    "source": "/web-vulnerabilities/type-juggling-attack/type-juggling-imf-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_QYOK3",
+    "source": "/web-vulnerabilities/type-juggling-attack/type-juggling-md5-et-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_dPbUA",
+    "source": "/web-vulnerabilities/type-juggling-attack/type-juggling-md5-et-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_YjAvx",
+    "source": "/web-vulnerabilities/type-juggling-attack/type-juggling-techniques-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_j5fQL",
+    "source": "/web-vulnerabilities/type-juggling-attack/type-juggling-techniques-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_cirRD",
+    "source": "/web-vulnerabilities/webdav-attack.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_2BWLk",
+    "source": "/web-vulnerabilities/type-juggling-attack/type-juggling-imf-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_R1mJU",
+    "source": "/web-vulnerabilities/webdav-attack.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_G8krd",
+    "source": "/web-vulnerabilities/webdav-attack/webdav-microsoft-iis-6.0-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_HgB78",
+    "source": "/web-vulnerabilities/webdav-attack/webdav-microsoft-iis-6.0-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_r7Izs",
+    "source": "/web-vulnerabilities/webdav-attack/webdav-techniques-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_gI4KR",
+    "source": "/web-vulnerabilities/webdav-attack/webdav-techniques-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_1DlvW",
+    "source": "/web-vulnerabilities/webdav-attack/webdav-webshell-aspx-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_DTsQe",
+    "source": "/web-vulnerabilities/xpath-injection-attack.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_pQSkF",
+    "source": "/web-vulnerabilities/xpath-injection-attack.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_F3C3c",
+    "source": "/web-vulnerabilities/webdav-attack/webdav-webshell-aspx-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_bynxQ",
+    "source": "/web-vulnerabilities/xpath-injection-attack/xpath-injection-techniques-pentesting-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_quZ16",
+    "source": "/web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_R1mOU",
+    "source": "/web-vulnerabilities/xpath-injection-attack/xpath-injection-techniques-pentesting-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_NmGzy",
+    "source": "/web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_LvMxu",
+    "source": "/web/attaques-llm-web.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_3x7ci",
+    "source": "/web/attaques-llm-web.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_up9Uz",
+    "source": "/web/attaques-llm-web/exploitation-de-vulnerabilites-dans-des-apis-de-llm.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_UWjao",
+    "source": "/web/attaques-llm-web/exploitation-de-llm-apis-avec-une-agentivite-excessive.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_YjJPx",
+    "source": "/web/attaques-llm-web/exploitation-de-llm-apis-avec-une-agentivite-excessive.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_6z49g",
+    "source": "/web/attaques-llm-web/explotation-par-gestion-dangereuse-des-sorties-dans-les-llm.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_kNndb",
+    "source": "/web/attaques-llm-web/explotation-par-gestion-dangereuse-des-sorties-dans-les-llm.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_8RyLP",
+    "source": "/web/attaques-llm-web/exploitation-de-vulnerabilites-dans-des-apis-de-llm.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_ZMToE",
+    "source": "/web/attaques-llm-web/injection-indirecte-de-prompts.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_quEv6",
+    "source": "/web/authentication.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_QYXj3",
+    "source": "/web/authentication.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_dPQoA",
+    "source": "/web/attaques-llm-web/injection-indirecte-de-prompts.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_cisUD",
+    "source": "/web/authentication/2fa-bypass-par-attaque-de-force-brute.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_2Bwuk",
+    "source": "/web/authentication/2fa-bypass-par-attaque-de-force-brute.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_G8bsd",
+    "source": "/web/authentication/bypass-simple-dune-authentification-a-deux-facteurs-2fa.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_HgN08",
+    "source": "/web/authentication/bypass-simple-dune-authentification-a-deux-facteurs-2fa.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_r71Is",
+    "source": "/web/authentication/brute-forcage-dun-cookie-de-session-persistante.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_UWjjo",
+    "source": "/web/authentication/brute-forcage-dun-cookie-de-session-persistante.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_gImjR",
+    "source": "/web/authentication/cracking-offline-de-mots-de-passe.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_1DhpW",
+    "source": "/web/authentication/cracking-offline-de-mots-de-passe.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_pQCbF",
+    "source": "/web/authentication/enumeration-de-nom-dutilisateur-par-verrouillage-de-compte.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_owLwV",
+    "source": "/web/authentication/empoisonnement-du-reset-de-mot-de-passe-via-un-middleware.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_F3ric",
+    "source": "/web/authentication/empoisonnement-du-reset-de-mot-de-passe-via-un-middleware.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_byOqQ",
+    "source": "/web/authentication/enumeration-de-noms-dutilisateur-via-reponses-subtilement-differentes.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_R1KXU",
+    "source": "/web/authentication/enumeration-de-nom-dutilisateur-par-verrouillage-de-compte.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_h2oH5",
+    "source": "/web/authentication/enumeration-de-noms-dutilisateur-via-reponses-subtilement-differentes.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_B4G1N",
+    "source": "/web/authentication/enumeration-dutilisateurs-par-temps-de-reponse.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_JtiFZ",
+    "source": "/web/authentication/enumeration-dutilisateurs-par-temps-de-reponse.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_Vnu6S",
+    "source": "/web/authentication/force-brute-du-mot-de-passe-via-la-fonctionnalite-de-changement-de-mot-de-passe.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_xLZBq",
+    "source": "/web/authentication/force-brute-du-mot-de-passe-via-la-fonctionnalite-de-changement-de-mot-de-passe.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_5kVav",
+    "source": "/web/authentication/enumeration-dutilisateurs-via-des-reponses-differentes.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_Af3GJ",
+    "source": "/web/authentication/enumeration-dutilisateurs-via-des-reponses-differentes.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_owuCV",
+    "source": "/web/authentication/logique-de-2fa-cassee.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_Khtzj",
+    "source": "/web/authentication/logique-de-2fa-cassee.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_0EGxB",
+    "source": "/web/authentication/logique-defaillante-dans-la-reinitialisation-de-mot-de-passe.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_E98z4",
+    "source": "/web/authentication/logique-defaillante-dans-la-reinitialisation-de-mot-de-passe.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_s0wH2",
+    "source": "/web/authentication/protection-brisee-blocage-base-sur-ladresse-ip.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_4aPWm",
+    "source": "/web/authentication/protection-brisee-blocage-base-sur-ladresse-ip.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_SOITC",
+    "source": "/web/authentication/protection-cassee-plusieurs-identifiants-par-requete.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_gIKbR",
+    "source": "/web/authentication/protection-cassee-plusieurs-identifiants-par-requete.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_mlf0K",
+    "source": "/web/bscp-certification-guide-pratique.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_wGpUn",
+    "source": "/web/bscp-certification-guide-pratique.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_6zmKg",
+    "source": "/web/clickjacking.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_gIKLR",
+    "source": "/web/clickjacking.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_1D5FW",
+    "source": "/web/clickjacking/clickjacking-avec-script-anti-frame.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_DTkie",
+    "source": "/web/clickjacking/clickjacking-avec-script-anti-frame.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_eHbfG",
+    "source": "/web/clickjacking/clickjacking-basique-avec-protection-csrf.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_byX6Q",
+    "source": "/web/clickjacking/clickjacking-basique-avec-protection-csrf.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_R1j7U",
+    "source": "/web/clickjacking/clickjacking-en-plusieurs-etapes.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_NmA1y",
+    "source": "/web/clickjacking/clickjacking-en-plusieurs-etapes.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_h2V85",
+    "source": "/web/clickjacking/clickjacking-champs-de-formulaire-preremplis-via-parametre-durl.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_B4dWN",
+    "source": "/web/clickjacking/clickjacking-champs-de-formulaire-preremplis-via-parametre-durl.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_JtTcZ",
+    "source": "/web/clickjacking/exploitation-clickjacking-pour-declencher-une-xss-dom.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_AfidJ",
+    "source": "/web/clickjacking/exploitation-clickjacking-pour-declencher-une-xss-dom.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_KhMIj",
+    "source": "/web/competences-essentielles/analyse-de-structures-de-donnees-non-standard.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_0EdqB",
+    "source": "/web/competences-essentielles/analyse-de-structures-de-donnees-non-standard.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_E9PI4",
+    "source": "/web/competences-essentielles.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_s0n82",
+    "source": "/web/competences-essentielles.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_4afwm",
+    "source": "/web/competences-essentielles/detection-rapide-avec-un-scan-cible.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_lsVEh",
+    "source": "/web/controle-dacces.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_mltBK",
+    "source": "/web/competences-essentielles/detection-rapide-avec-un-scan-cible.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_wGFon",
+    "source": "/web/controle-dacces/contournement-du-controle-dacces-base-sur-la-methode-http.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_iqNDT",
+    "source": "/web/controle-dacces.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_3xBei",
+    "source": "/web/controle-dacces/contournement-du-controle-dacces-base-sur-lurl.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_Ic5V1",
+    "source": "/web/controle-dacces/contournement-du-controle-dacces-base-sur-lurl.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_uplVz",
+    "source": "/web/controle-dacces/controle-dacces-base-sur-len-tete-referer.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_UWuho",
+    "source": "/web/controle-dacces/contournement-du-controle-dacces-base-sur-la-methode-http.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_6zKlg",
+    "source": "/web/controle-dacces/controle-dacces-base-sur-len-tete-referer.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_kNXJb",
+    "source": "/web/controle-dacces/filtrage-de-donnees-lors-dune-redirection-avec-id-controle-par-parametre.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_CXWGr",
+    "source": "/web/controle-dacces/filtrage-de-donnees-lors-dune-redirection-avec-id-controle-par-parametre.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_ZM8SE",
+    "source": "/web/controle-dacces/fonctionnalite-dadministration-avec-url-imprevisible.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_qumF6",
+    "source": "/web/controle-dacces/filtration-du-mot-de-passe-via-un-id-controle-par-parametre.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_QY0u3",
+    "source": "/web/controle-dacces/filtration-du-mot-de-passe-via-un-id-controle-par-parametre.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_YjEcx",
+    "source": "/web/controle-dacces/fonctionnalite-dadministration-avec-url-imprevisible.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_j59TL",
+    "source": "/web/controle-dacces/fonctionnalite-dadministration-non-protegee.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_cikVD",
+    "source": "/web/controle-dacces/fonctionnalite-dadministration-non-protegee.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_G83kd",
+    "source": "/web/controle-dacces/id-utilisateur-controle-par-parametre.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_HgYN8",
+    "source": "/web/controle-dacces/id-utilisateur-controle-par-parametre.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_UWuuo",
+    "source": "/web/controle-dacces/id-utilisateur-controle-par-parametre-guid-imprevisible.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_6zKjg",
+    "source": "/web/controle-dacces/id-utilisateur-controle-par-parametre-guid-imprevisible.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_DTbTe",
+    "source": "/web/controle-dacces/modification-du-role-dans-le-profil-utilisateur.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_pQs3F",
+    "source": "/web/controle-dacces/modification-du-role-dans-le-profil-utilisateur.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_owzOV",
+    "source": "/web/controle-dacces/processus-multi-etapes-sans-controle-dacces.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_eHQtG",
+    "source": "/web/controle-dacces/references-directes-non-securisees-aux-objets.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_by7gQ",
+    "source": "/web/controle-dacces/processus-multi-etapes-sans-controle-dacces.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_qumn6",
+    "source": "/web/controle-dacces/references-directes-non-securisees-aux-objets.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_NmJWy",
+    "source": "/web/controle-dacces/role-utilisateur-controle-par-un-parametre.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_h2SP5",
+    "source": "/web/cors.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_B4AwN",
+    "source": "/web/cors.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_JtHDZ",
+    "source": "/web/controle-dacces/role-utilisateur-controle-par-un-parametre.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_VnIRS",
+    "source": "/web/cors/cors-origine-null-consideree-comme-fiable.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_5kChv",
+    "source": "/web/cors/cors-avec-protocoles-non-securises-de-confiance.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_AfTAJ",
+    "source": "/web/cors/cors-avec-protocoles-non-securises-de-confiance.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_yKEqY",
+    "source": "/web/cors/cors-reflexion-basique-de-lorigine.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_vbsDp",
+    "source": "/web/cors/cors-reflexion-basique-de-lorigine.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_owIsV",
+    "source": "/web/cors/cors-origine-null-consideree-comme-fiable.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_quKO6",
+    "source": "/web/csrf.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_R1uBU",
+    "source": "/web/csrf.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_h2Cf5",
+    "source": "/web/csrf/bypass-de-samesite-lax-via-rafraichissement-de-cookie.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_WeFzw",
+    "source": "/web/csrf/bypass-de-samesite-lax-via-rafraichissement-de-cookie.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_Vn1US",
+    "source": "/web/csrf/bypass-samesite-strict-via-domaine-frere-sibling-domain.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_5kr5v",
+    "source": "/web/csrf/contournement-samesite-lax-via-override-de-methode.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_Af8ZJ",
+    "source": "/web/csrf/contournement-samesite-lax-via-override-de-methode.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_VnWrS",
+    "source": "/web/csrf/bypass-samesite-strict-via-domaine-frere-sibling-domain.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_vb2ep",
+    "source": "/web/csrf/csrf-avec-jeton-lie-a-un-cookie-non-lie-a-la-session.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_KhaWj",
+    "source": "/web/csrf/csrf-avec-jeton-non-lie-a-la-session.html",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_0EJgB",
+    "source": "/web/csrf/csrf-avec-jeton-non-lie-a-la-session.md",
+    "status": 205,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_xLKCq",
+    "source": "/web/csrf/csrf-avec-jeton-lie-a-un-cookie-non-lie-a-la-session.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_E9tW4",
+    "source": "/web/csrf/csrf-avec-validation-du-jeton-selon-la-methode-http.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_4aMOm",
+    "source": "/web/csrf/csrf-avec-validation-du-jeton-selon-la-methode-http.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_SOwPC",
+    "source": "/web/csrf/csrf-avrc-jeton-duplique-dans-un-cookie-double-submit.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_gIuiR",
+    "source": "/web/csrf/csrf-avrc-jeton-duplique-dans-un-cookie-double-submit.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_lsCmh",
+    "source": "/web/csrf/csrf-validation-du-header-referer-si-present.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_wGDSn",
+    "source": "/web/csrf/csrf-validation-du-header-referer-si-present.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_3xydi",
+    "source": "/web/csrf/samesite-strict-contournement-via-redirection-cote-client.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_IcpC1",
+    "source": "/web/csrf/csrf-validation-referer-vulnerable.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_up5Cz",
+    "source": "/web/csrf/csrf-validation-referer-vulnerable.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_UWIvo",
+    "source": "/web/csrf/csrf-vulnerabilite-sans-protection.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_Yjm9x",
+    "source": "/web/csrf/csrf-vulnerabilite-sans-protection.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_6zL5g",
+    "source": "/web/csrf/samesite-strict-contournement-via-redirection-cote-client.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_kN0Eb",
+    "source": "/web/deserialisation.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_CXnAr",
+    "source": "/web/deserialisation.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_yK45Y",
+    "source": "/web/deserialisation/chaine-personnalisee-pour-une-deserialisation-php-gadget-chain.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_ZMfrE",
+    "source": "/web/deserialisation/chaine-personnalisee-pour-une-deserialisation-php-gadget-chain.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_Yjmex",
+    "source": "/web/deserialisation/deserialisation-phar-avec-chaine-personnalisee.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_j5l8L",
+    "source": "/web/deserialisation/deserialisation-phar-avec-chaine-personnalisee.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_ciQCD",
+    "source": "/web/deserialisation/deserialisation-java-avec-apache-commons.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_2B7Wk",
+    "source": "/web/deserialisation/deserialisation-java-avec-apache-commons.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_R1zKU",
+    "source": "/web/deserialisation/deserialisation-php-avec-une-gadget-chain-preconstruite.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_HgqY8",
+    "source": "/web/deserialisation/deserialisation-php-avec-une-gadget-chain-preconstruite.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_r7Ons",
+    "source": "/web/deserialisation/deserialisation-ruby-avec-gadget-documente.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_UWIIo",
+    "source": "/web/deserialisation/deserialisation-ruby-avec-gadget-documente.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_1DFeW",
+    "source": "/web/deserialisation/developpement-dune-chaine-de-gadgets-personnalisee-pour-la-deserialisation-java.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_DT38e",
+    "source": "/web/deserialisation/exploitation-via-les-fonctionnalites-de-lapplication.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_pQkTF",
+    "source": "/web/deserialisation/exploitation-via-les-fonctionnalites-de-lapplication.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_F3bPc",
+    "source": "/web/deserialisation/injection-dobjets-arbitraires-en-php.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_eHi9G",
+    "source": "/web/deserialisation/developpement-dune-chaine-de-gadgets-personnalisee-pour-la-deserialisation-java.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_R1zNU",
+    "source": "/web/deserialisation/modification-des-types-de-donnees-serialisees.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_NmEny",
+    "source": "/web/deserialisation/injection-dobjets-arbitraires-en-php.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_h2rt5",
+    "source": "/web/deserialisation/modification-des-types-de-donnees-serialisees.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_JtPGZ",
+    "source": "/web/deserialisation/modification-dobjets-serialises.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_WecIw",
+    "source": "/web/deserialisation/modification-dobjets-serialises.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_E9Mw4",
+    "source": "/web/desillusion-du-cache.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_s07t2",
+    "source": "/web/desillusion-du-cache.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_SOnfC",
+    "source": "/web/desillusion-du-cache/tromper-le-cache-avec-des-delimiteurs-dans-le-chemin.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_zFp6I",
+    "source": "/web/desillusion-du-cache/tromper-le-cache-par-manipulation-de-chemins.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_lsrKh",
+    "source": "/web/desillusion-du-cache/tromper-le-cache-avec-des-delimiteurs-dans-le-chemin.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_mlaYK",
+    "source": "/web/desillusion-du-cache/tromper-le-cache-par-manipulation-de-chemins.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_iqxdT",
+    "source": "/web/desillusion-du-cache/tromper-le-cache-via-la-normalisation-cote-serveur-de-cache.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_Lv5Uu",
+    "source": "/web/desillusion-du-cache/tromper-le-cache-via-la-normalisation-cote-serveur-de-cache.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_IcFr1",
+    "source": "/web/desillusion-du-cache/tromper-le-cache-via-la-normalisation-cote-serveur-dorigine.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_T6q4H",
+    "source": "/web/desillusion-du-cache/tromper-le-cache-via-la-normalisation-cote-serveur-dorigine.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_UW1po",
+    "source": "/web/desillusion-du-cache/tromperie-du-cache-avec-des-regles-de-correspondance-exacte.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_YjKax",
+    "source": "/web/desillusion-du-cache/tromperie-du-cache-avec-des-regles-de-correspondance-exacte.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_QYy13",
+    "source": "/web/dom.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_j5hPL",
+    "source": "/web/dom.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_2B0wk",
+    "source": "/web/dom/bypass-des-filtres-html-par-clobbering-dom.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_R1IjU",
+    "source": "/web/dom/bypass-des-filtres-html-par-clobbering-dom.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_G8H3d",
+    "source": "/web/dom/manipulation-des-cookies-via-dom.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_Hg6x8",
+    "source": "/web/dom/manipulation-des-cookies-via-dom.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_r7XOs",
+    "source": "/web/dom/redirection-ouverte-basee-sur-le-dom.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_6zuzg",
+    "source": "/web/dom/xss-dom-avec-web-messages-et-json.parse.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_gIz1R",
+    "source": "/web/dom/redirection-ouverte-basee-sur-le-dom.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_pQbHF",
+    "source": "/web/dom/xss-dom-via-web-messages-et-url-javascript.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_owW0V",
+    "source": "/web/dom/xss-dom-via-web-messages.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_eHTaG",
+    "source": "/web/dom/xss-dom-avec-web-messages-et-json.parse.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_byNoQ",
+    "source": "/web/dom/xss-dom-via-web-messages-et-url-javascript.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_quL76",
+    "source": "/web/dom/xss-dom-via-web-messages.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_R1IyU",
+    "source": "/web/dom/xss-par-clobbering-dom.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_Nm4Oy",
+    "source": "/web/dom/xss-par-clobbering-dom.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_JtfdZ",
+    "source": "/web/empoisonnement-du-cache/combinaison-de-vulnerabilites-de-web-cache-poisoning.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_WeD1w",
+    "source": "/web/empoisonnement-du-cache.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_VnwVS",
+    "source": "/web/empoisonnement-du-cache.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_5kkFv",
+    "source": "/web/empoisonnement-du-cache/empoisonnement-de-cache-cible-via-un-header-inconnu.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_Aff4J",
+    "source": "/web/empoisonnement-du-cache/empoisonnement-de-cache-cible-via-un-header-inconnu.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_yKKRY",
+    "source": "/web/empoisonnement-du-cache/combinaison-de-vulnerabilites-de-web-cache-poisoning.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_owwbV",
+    "source": "/web/empoisonnement-du-cache/empoisonnement-du-cache-avec-plusieurs-en-tetes.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_Khhnj",
+    "source": "/web/empoisonnement-du-cache/empoisonnement-du-cache-avec-plusieurs-en-tetes.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_xLLsq",
+    "source": "/web/empoisonnement-du-cache/empoisonnement-du-cache-avec-un-en-tete-non-indexe.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_E99n4",
+    "source": "/web/empoisonnement-du-cache/empoisonnement-du-cache-avec-un-en-tete-non-indexe.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_SOOtC",
+    "source": "/web/empoisonnement-du-cache/empoisonnement-du-cache-interne.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_gIIHR",
+    "source": "/web/empoisonnement-du-cache/empoisonnement-du-cache-interne.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_lssjh",
+    "source": "/web/empoisonnement-du-cache/empoisonnement-du-cache-via-un-parametre-de-requete-non-indexe.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_mllxK",
+    "source": "/web/empoisonnement-du-cache/empoisonnement-du-cache-pour-exploiter-une-xss-dom-avec-cache-strict.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_wGGrn",
+    "source": "/web/empoisonnement-du-cache/empoisonnement-du-cache-pour-exploiter-une-xss-dom-avec-cache-strict.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_iqqAT",
+    "source": "/web/empoisonnement-du-cache/empoisonnement-du-cache-via-une-query-string-non-indexee.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_Lvvou",
+    "source": "/web/empoisonnement-du-cache/empoisonnement-du-cache-via-une-query-string-non-indexee.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_Iccs1",
+    "source": "/web/empoisonnement-du-cache/empoisonnement-du-cache-via-un-parametre-de-requete-non-indexe.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_UWWFo",
+    "source": "/web/empoisonnement-du-cache/injection-dans-la-cle-de-cache.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_Yjjlx",
+    "source": "/web/empoisonnement-du-cache/injection-dans-la-cle-de-cache.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_6zzpg",
+    "source": "/web/empoisonnement-du-cache/empoisonnement-du-cache-via-une-requete-get-anormale.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_kNNmb",
+    "source": "/web/empoisonnement-du-cache/empoisonnement-du-cache-via-une-requete-get-anormale.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_CXXZr",
+    "source": "/web/empoisonnement-du-cache/normalisation-durl.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_ZMM2E",
+    "source": "/web/empoisonnement-du-cache/normalisation-durl.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_quuG6",
+    "source": "/web/empoisonnement-du-cache/parameter-cloaking.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_dPP2A",
+    "source": "/web/empoisonnement-du-cache/poisoning-avec-cookie-non-indexe.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_Yjjdx",
+    "source": "/web/empoisonnement-du-cache/parameter-cloaking.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_j55fL",
+    "source": "/web/empoisonnement-du-cache/poisoning-avec-cookie-non-indexe.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_ciisD",
+    "source": "/web/en-tete-host.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_R11LU",
+    "source": "/web/en-tete-host/contournement-dauthentification-via-len-tete-host.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_G88id",
+    "source": "/web/en-tete-host/contournement-dauthentification-via-len-tete-host.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_r77Xs",
+    "source": "/web/en-tete-host.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_UWWWo",
+    "source": "/web/en-tete-host/contournement-de-la-validation-par-etat-de-connexion.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_gIIWR",
+    "source": "/web/en-tete-host/contournement-de-la-validation-par-etat-de-connexion.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_1DDdW",
+    "source": "/web/en-tete-host/empoisonnement-basique-du-mecanisme-de-reinitialisation-de-mot-de-passe.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_DTTfe",
+    "source": "/web/en-tete-host/empoisonnement-basique-du-mecanisme-de-reinitialisation-de-mot-de-passe.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_owwBV",
+    "source": "/web/en-tete-host/empoisonnement-de-la-reinitialisation-de-mot-de-passe-via-dangling-markup.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_eHHlG",
+    "source": "/web/en-tete-host/empoisonnement-de-la-reinitialisation-de-mot-de-passe-via-dangling-markup.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_byyVQ",
+    "source": "/web/en-tete-host/empoisonnement-du-cache-web-via-requetes-ambigues.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_R11YU",
+    "source": "/web/en-tete-host/ssrf-base-sur-le-routage.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_NmmXy",
+    "source": "/web/en-tete-host/ssrf-base-sur-le-routage.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_B447N",
+    "source": "/web/en-tete-host/empoisonnement-du-cache-web-via-requetes-ambigues.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_JttAZ",
+    "source": "/web/en-tete-host/ssrf-via-parsing-incorrect-de-la-requete.html",
+    "status": 204,
+    "ok": true,
+    "body": null
+  },
+  {
+    "id": "siterdt_WeeWw",
+    "source": "/web/en-tete-host/ssrf-via-parsing-incorrect-de-la-requete.md",
+    "status": 204,
+    "ok": true,
+    "body": null
+  }
+]

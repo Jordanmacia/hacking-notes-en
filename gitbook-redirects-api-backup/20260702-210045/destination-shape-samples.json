@@ -1,0 +1,82 @@
+[
+  {
+    "id": "siterdt_qLyC6",
+    "source": "/2/boot-linux-without-password.html",
+    "destination": {
+      "kind": "external",
+      "url": "https://hacking-notes.jord4n.pro/others/boot-linux-without-password"
+    }
+  },
+  {
+    "id": "siterdt_RIqkU",
+    "source": "/2/alternate-data-streams-ads.md",
+    "destination": {
+      "kind": "external",
+      "url": "https://hacking-notes.jord4n.pro/others/alternate-data-streams-ads"
+    }
+  },
+  {
+    "id": "siterdt_N47Vy",
+    "source": "/2/alternate-data-streams-ads.html",
+    "destination": {
+      "kind": "external",
+      "url": "https://hacking-notes.jord4n.pro/others/alternate-data-streams-ads"
+    }
+  },
+  {
+    "id": "siterdt_BEXSN",
+    "source": "/2/boot-linux-without-password.md",
+    "destination": {
+      "kind": "external",
+      "url": "https://hacking-notes.jord4n.pro/others/boot-linux-without-password"
+    }
+  },
+  {
+    "id": "siterdt_WDzgw",
+    "source": "/2/brute-force-attacks/brute-force-.pfx.html",
+    "destination": {
+      "kind": "external",
+      "url": "https://hacking-notes.jord4n.pro/others/brute-force-attacks/brute-force-.pfx"
+    }
+  },
+  {
+    "id": "siterdt_VwRfS",
+    "source": "/2/brute-force-attacks/brute-force-.pfx.md",
+    "destination": {
+      "kind": "external",
+      "url": "https://hacking-notes.jord4n.pro/others/brute-force-attacks/brute-force-.pfx"
+    }
+  },
+  {
+    "id": "siterdt_52aLv",
+    "source": "/2/brute-force-attacks/brute-force-.zip.html",
+    "destination": {
+      "kind": "external",
+      "url": "https://hacking-notes.jord4n.pro/others/brute-force-attacks/brute-force-.zip"
+    }
+  },
+  {
+    "id": "siterdt_VwRaS",
+    "source": "/2/brute-force-attacks.html",
+    "destination": {
+      "kind": "external",
+      "url": "https://hacking-notes.jord4n.pro/others/brute-force-attacks"
+    }
+  },
+  {
+    "id": "siterdt_ym0TY",
+    "source": "/2/brute-force-attacks.md",
+    "destination": {
+      "kind": "external",
+      "url": "https://hacking-notes.jord4n.pro/others/brute-force-attacks"
+    }
+  },
+  {
+    "id": "siterdt_oWghV",
+    "source": "/2/brute-force-attacks/brute-force-ftp-hydra.html",
+    "destination": {
+      "kind": "external",
+      "url": "https://hacking-notes.jord4n.pro/others/brute-force-attacks/brute-force-ftp-hydra"
+    }
+  }
+]
