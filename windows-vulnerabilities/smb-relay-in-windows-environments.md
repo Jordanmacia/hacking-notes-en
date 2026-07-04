@@ -1,9 +1,6 @@
 ---
 description: Capture and relay NTLM authentication over SMB in an authorized Windows lab environment.
 icon: network-wired
-hidden: true
-noIndex: true
-noRobotsIndex: true
 tags:
   - smb-relay
   - ntlm-relay

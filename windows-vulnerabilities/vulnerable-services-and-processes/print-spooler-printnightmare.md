@@ -1,9 +1,6 @@
 ---
 description: Validate Windows Print Spooler exploitation conditions and test PrintNightmare in an authorized lab.
 icon: print
-hidden: true
-noIndex: true
-noRobotsIndex: true
 tags:
   - printnightmare
   - cve-2021-1675

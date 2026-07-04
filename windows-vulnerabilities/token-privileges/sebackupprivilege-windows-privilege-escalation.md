@@ -1,9 +1,6 @@
 ---
 description: Abuse SeBackupPrivilege to export SAM and SYSTEM registry hives and extract local Windows hashes.
 icon: floppy-disk
-hidden: true
-noIndex: true
-noRobotsIndex: true
 tags:
   - sebackupprivilege
   - sam-dump

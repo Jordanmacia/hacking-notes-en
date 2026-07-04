@@ -4,9 +4,6 @@ description: >-
   exposed credentials, PrintNightmare lab exploitation, and insecure third-party
   application configuration.
 icon: gears
-hidden: true
-noIndex: true
-noRobotsIndex: true
 tags:
   - windows-services
   - vulnerable-processes

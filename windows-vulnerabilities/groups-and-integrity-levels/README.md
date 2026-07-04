@@ -1,9 +1,6 @@
 ---
 description: Interpret whoami /groups output, Windows integrity levels, and service interaction paths during local privilege escalation.
 icon: users-gear
-hidden: true
-noIndex: true
-noRobotsIndex: true
 tags:
   - windows-groups
   - whoami-groups

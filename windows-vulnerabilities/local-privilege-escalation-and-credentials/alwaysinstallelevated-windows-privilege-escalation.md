@@ -1,9 +1,6 @@
 ---
 description: Detect and exploit AlwaysInstallElevated MSI misconfiguration for Windows local privilege escalation.
 icon: box-open
-hidden: true
-noIndex: true
-noRobotsIndex: true
 tags:
   - alwaysinstallelevated
   - windows-privilege-escalation

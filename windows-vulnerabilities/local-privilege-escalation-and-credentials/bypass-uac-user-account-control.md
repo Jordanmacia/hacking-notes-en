@@ -1,9 +1,6 @@
 ---
 description: Check the Windows UAC level and validate UAC bypass behavior in an authorized lab.
 icon: user-shield
-hidden: true
-noIndex: true
-noRobotsIndex: true
 tags:
   - uac-bypass
   - windows-privilege-escalation

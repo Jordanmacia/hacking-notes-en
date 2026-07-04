@@ -1,9 +1,6 @@
 ---
 description: Identify and exploit SeImpersonatePrivilege for Windows local privilege escalation in compatible lab targets.
 icon: user-secret
-hidden: true
-noIndex: true
-noRobotsIndex: true
 tags:
   - seimpersonateprivilege
   - juicy-potato

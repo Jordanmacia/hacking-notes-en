@@ -1,9 +1,6 @@
 ---
 description: Understand Windows integrity levels and their impact on service interaction during privilege escalation.
 icon: layer-group
-hidden: true
-noIndex: true
-noRobotsIndex: true
 tags:
   - windows-integrity-levels
   - whoami-groups

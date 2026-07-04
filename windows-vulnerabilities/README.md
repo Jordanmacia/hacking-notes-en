@@ -4,9 +4,6 @@ description: >-
   AlwaysInstallElevated, credential access, token privileges, vulnerable
   services, SMB relay, kernel exploits, and binary analysis.
 icon: windows
-hidden: true
-noIndex: true
-noRobotsIndex: true
 tags:
   - windows-privilege-escalation
   - windows-post-exploitation

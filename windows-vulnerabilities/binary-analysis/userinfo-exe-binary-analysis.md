@@ -1,9 +1,6 @@
 ---
 description: Analyze UserInfo.exe with dnSpy to understand behavior and extract sensitive information from a .NET binary.
 icon: file-code
-hidden: true
-noIndex: true
-noRobotsIndex: true
 tags:
   - userinfo-exe
   - dnspy

@@ -1,9 +1,6 @@
 ---
 description: Extract and decrypt a TeamViewer password stored in the Windows registry on older installations.
 icon: desktop
-hidden: true
-noIndex: true
-noRobotsIndex: true
 tags:
   - teamviewer
   - registry-password

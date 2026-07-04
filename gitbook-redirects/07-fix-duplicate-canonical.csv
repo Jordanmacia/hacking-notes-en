@@ -1,5 +1,0 @@
-source,destination
-/privesc/sudoers-escalation-techniques/sudo-mosh-server-linux-privilege-escalation,https://hacking-notes.jord4n.pro/privesc/sudoers/sudo-mosh-server-linux-privilege-escalation
-/web/jwt-json-web-tokens/bypass-dauthentification-jwt-via-path-traversal-dans-kid,https://hacking-notes.jord4n.pro/web/jwt/jwt-authentication-bypass-via-kid-path-traversal
-/web/access-control-vulnerabilities/controle-dacces-base-sur-len-tete-referer,https://hacking-notes.jord4n.pro/web/access-control/access-control-based-on-the-referer-header
-/active-directory/collecte-dinformations-dans-active-directory/powerview,https://hacking-notes.jord4n.pro/active-directory/enumeration/powerview

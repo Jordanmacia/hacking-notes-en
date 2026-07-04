@@ -3,9 +3,6 @@ description: >-
   Windows binary analysis notes for finding hardcoded credentials, endpoints,
   authentication logic, and other useful behavior in executables.
 icon: file-code
-hidden: true
-noIndex: true
-noRobotsIndex: true
 tags:
   - windows-binary-analysis
   - dnspy

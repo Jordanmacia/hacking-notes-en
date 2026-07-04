@@ -4,9 +4,6 @@ description: >-
   bypass, AlwaysInstallElevated, Mimikatz, SAM extraction, LSASS secrets, and
   credentials stored in deployment files.
 icon: windows
-hidden: true
-noIndex: true
-noRobotsIndex: true
 tags:
   - windows-privilege-escalation
   - windows-credentials

@@ -1,9 +1,6 @@
 ---
 description: Extract Windows hashes and secrets with Mimikatz or Meterpreter Kiwi in an authorized lab.
 icon: key
-hidden: true
-noIndex: true
-noRobotsIndex: true
 tags:
   - mimikatz
   - kiwi

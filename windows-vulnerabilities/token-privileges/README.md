@@ -3,9 +3,6 @@ description: >-
   Windows token privilege abuse notes for interpreting whoami /priv output and
   escalating through SeImpersonatePrivilege or SeBackupPrivilege.
 icon: user-lock
-hidden: true
-noIndex: true
-noRobotsIndex: true
 tags:
   - windows-token-privileges
   - whoami-priv

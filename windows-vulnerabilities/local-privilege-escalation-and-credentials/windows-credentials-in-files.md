@@ -1,9 +1,6 @@
 ---
 description: Search for Windows credentials stored in deployment, answer, and configuration files.
 icon: file-lines
-hidden: true
-noIndex: true
-noRobotsIndex: true
 tags:
   - windows-credentials
   - unattend-xml
