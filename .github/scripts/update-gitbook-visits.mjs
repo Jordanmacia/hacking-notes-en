@@ -15,8 +15,12 @@ if (!token) {
 const endpoint = `https://api.gitbook.com/v1/orgs/${organizationId}/sites/${siteId}/insights/events/aggregate`;
 const siteEndpoint = `https://api.gitbook.com/v1/orgs/${organizationId}/sites/${siteId}`;
 const sitesEndpoint = `https://api.gitbook.com/v1/orgs/${organizationId}/sites`;
+const analyticsFrom = '2026-07-01T00:00:00Z';
 const payload = {
-  range: 'last30Days',
+  range: {
+    from: analyticsFrom,
+    to: new Date().toISOString(),
+  },
   select: [{ column: 'visitorsCount' }, { column: 'eventsCount' }],
   where: [{ column: 'eventType', values: ['page_view'] }],
 };
@@ -172,13 +176,13 @@ function buildBlock({ visitors, views }) {
   const updatedAt = formatDate(new Date());
 
   return `${startMarker}
-<p align="center"><i class="fa-chart-line" style="color:$primary;">:chart-line:</i> <sub>Last 30 days: <strong>${formatNumber(visitors)}</strong> visitors · <strong>${formatNumber(views)}</strong> views · Updated ${updatedAt}</sub></p>
+<p align="center"><i class="fa-chart-line" style="color:$primary;">:chart-line:</i> <sub>Statistics: <strong>${formatNumber(visitors)}</strong> visitors · <strong>${formatNumber(views)}</strong> views · Updated ${updatedAt}</sub></p>
 ${endMarker}`;
 }
 
 function removeStrayAnalytics(content) {
   const strayAnalyticsPattern =
-    /\n*<p align="center">(?:(?!<\/p>).)*(?:Last 30 days|30 derniers jours)(?:(?!<\/p>).)*(?:visitors|visiteurs)(?:(?!<\/p>).)*(?:views|vues)(?:(?!<\/p>).)*<\/p>\n*/gis;
+    /\n*<p align="center">(?:(?!<\/p>).)*(?:Statistics|Last 30 days|30 derniers jours)(?:(?!<\/p>).)*(?:visitors|visiteurs)(?:(?!<\/p>).)*(?:views|vues)(?:(?!<\/p>).)*<\/p>\n*/gis;
   const start = content.indexOf(startMarker);
   const end = content.indexOf(endMarker);
 
@@ -199,7 +203,7 @@ function replaceBlock(content, block) {
 
   if (start === -1 || end === -1 || end < start) {
     const strayAnalyticsPattern =
-      /\n*<p align="center">(?:(?!<\/p>).)*(?:Last 30 days|30 derniers jours)(?:(?!<\/p>).)*(?:visitors|visiteurs)(?:(?!<\/p>).)*(?:views|vues)(?:(?!<\/p>).)*<\/p>\n*/is;
+      /\n*<p align="center">(?:(?!<\/p>).)*(?:Statistics|Last 30 days|30 derniers jours)(?:(?!<\/p>).)*(?:visitors|visiteurs)(?:(?!<\/p>).)*(?:views|vues)(?:(?!<\/p>).)*<\/p>\n*/is;
 
     if (strayAnalyticsPattern.test(content)) {
       return content.replace(strayAnalyticsPattern, `\n${block}\n`);
