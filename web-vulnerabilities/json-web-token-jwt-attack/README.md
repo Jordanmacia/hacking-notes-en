@@ -1,5 +1,8 @@
-﻿---
+---
 icon: id-card
+hidden: true
+noIndex: true
+noRobotsIndex: true
 layout:
   width: default
   title:
@@ -20,15 +23,15 @@ layout:
     visible: true
 ---
 
-# Attaque JSON Web Token (JWT)
+# JSON Web Token (JWT) Attacks
 
-<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-check-to-slot" style="color:$primary;">:check-to-slot:</i></h3></td><td><h4>JWT Pivotement User - Pentesting Web</h4></td><td></td><td><a href="jwt-pivoting-user-pentesting-web.md">jwt-pivoting-user-pentesting-web.md</a></td></tr><tr><td><h3><i class="fa-id-card" style="color:$primary;">:id-card:</i></h3></td><td><h4>JSON (RCE) - Test d'intrusion Web</h4></td><td></td><td><a href="json-rce-pentesting-web.md">json-rce-pentesting-web.md</a></td></tr></tbody></table>
+<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-check-to-slot" style="color:$primary;">:check-to-slot:</i></h3></td><td><h4>JWT User Pivoting</h4></td><td></td><td><a href="jwt-pivoting-user-pentesting-web.md">jwt-pivoting-user-pentesting-web.md</a></td></tr><tr><td><h3><i class="fa-id-card" style="color:$primary;">:id-card:</i></h3></td><td><h4>JSON (RCE)</h4></td><td></td><td><a href="json-rce-pentesting-web.md">json-rce-pentesting-web.md</a></td></tr></tbody></table>
 
 {% hint style="info" %}
-Les **JSON Web Tokens** (JWT) sont un type de jeton utilisé dans l'authentification et l'autorisation des utilisateurs sur les applications web. JWT est une norme ouverte (RFC 7519) qui définit un format compact et sécurisé pour transmettre des informations entre différentes parties de manière fiable. En ce qui concerne la phase d'énumération et d'exploitation d'un JWT, cela se produit lorsque un attaquant est capable d'obtenir des informations sur les JWT utilisés dans l'application, ce qui pourrait permettre à l'attaquant d'exploiter les faiblesses dans l'authentification et l'autorisation de l'application.
+The **JSON Web Tokens** (JWT) are a type de jetwe utilisé in the authentication et the authorization of users sur the applications web. JWT is a norme ouverte (RFC 7519) that définit a format compact et sécurisé to transmettre of informations entre différentes parties de manière fiable. En ce that concerne the phase d'enumeration et d'exploitation of a JWT, cethe se produit lorsthat a attacker is capabthe d'obtenir of informations sur the JWT utilisés in the application, ce that pourrait permettre to the attacker d'exploiter the weaksses in the authentication et the authorization de the application.
 
 /
-L'exploitation des JWT se produit lorsque un attaquant utilise les informations obtenues lors de l'énumération du JWT pour exploiter les faiblesses de l'application. Par exemple, si l'application web utilise JWT pour l'authentification, mais ne valide pas correctement la signature du JWT, un attaquant pourrait falsifier le jeton et accéder à l'application web comme s'il était un utilisateur légitime.
+The exploitation of JWT se produit lorsthat a attacker utilise the informations obtenues lors de the enumeration of the JWT to exploiter the weaksses de the application. Par exemple, si the application web utilise JWT to the authentication, mais ne valide pas properly the signature of the JWT, a attacker pourrait falsifier the jetwe et accéder to the application web comme s'il était a user légitime.
 {% endhint %}
 
 <table><thead><tr><th data-type="content-ref"></th></tr></thead><tbody><tr><td><a href="jwt-pivoting-user-pentesting-web.md">jwt-pivoting-user-pentesting-web.md</a></td></tr><tr><td><a href="json-rce-pentesting-web.md">json-rce-pentesting-web.md</a></td></tr></tbody></table>

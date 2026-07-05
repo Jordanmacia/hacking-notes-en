@@ -1,5 +1,8 @@
 ---
 icon: share-from-square
+hidden: true
+noIndex: true
+noRobotsIndex: true
 layout:
   width: default
   title:
@@ -20,12 +23,12 @@ layout:
     visible: true
 ---
 
-# Attaque de redirection ouverte
+# Open Redirect Attacks
 
-<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-share-from-square" style="color:$primary;">:share-from-square:</i></h3></td><td><h4>Redirection ouverte - aucune protection - Test d'intrusion Web</h4></td><td></td><td><a href="open-redirect-aucune-protection-pentesting-web.md">open-redirect-aucune-protection-pentesting-web.md</a></td></tr><tr><td><h3><i class="fa-share-from-square" style="color:$primary;">:share-from-square:</i></h3></td><td><h4>Redirection ouverte (blocage de .) - Test d'intrusion Web</h4></td><td></td><td><a href="open-redirect-block-.-pentesting-web.md">open-redirect-block-.-pentesting-web.md</a></td></tr><tr><td><h3><i class="fa-share-from-square" style="color:$primary;">:share-from-square:</i></h3></td><td><h4>Redirection ouverte (blocage de /) - Test d'intrusion Web</h4></td><td></td><td><a href="open-redirect-block-pentesting-web.md">open-redirect-block-pentesting-web.md</a></td></tr></tbody></table>
+<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-share-from-square" style="color:$primary;">:share-from-square:</i></h3></td><td><h4>Open Redirect - no protection</h4></td><td></td><td><a href="open-redirect-aucune-protection-pentesting-web.md">open-redirect-aucune-protection-pentesting-web.md</a></td></tr><tr><td><h3><i class="fa-share-from-square" style="color:$primary;">:share-from-square:</i></h3></td><td><h4>Open Redirect (blocking .)</h4></td><td></td><td><a href="open-redirect-block-.-pentesting-web.md">open-redirect-block-.-pentesting-web.md</a></td></tr><tr><td><h3><i class="fa-share-from-square" style="color:$primary;">:share-from-square:</i></h3></td><td><h4>Open Redirect (blocking /)</h4></td><td></td><td><a href="open-redirect-block-pentesting-web.md">open-redirect-block-pentesting-web.md</a></td></tr></tbody></table>
 
 {% hint style="info" %}
-Une **attaque Open Redirect** survient lorsqu'une application web permet à un attaquant de rediriger un utilisateur vers une URL malveillante sans validation appropriée. L'attaquant manipule les paramètres d'URL pour forcer la redirection vers un site de phishing ou un site contenant des logiciels malveillants. Cela peut nuire à la réputation de l'application et permettre des attaques par ingénierie sociale. Pour se protéger, il est essentiel de valider et de filtrer les URL de redirection afin de s'assurer qu'elles pointent vers des sites légitimes.
+A **attack Open Redirect** survient lorsqu'a application web allows to a attacker de rediriger a user vers a URL malveillante sans validation appropriée. The attacker maniputhe the paramètres d'URL to forcer the redirectiwe vers a site de phishing ou a site contenant of logiciels malveillants. This can nuire to the réputatiwe de the application et permettre of attacks par social engineering. Pour se protéger, il is essentiel de valider et de filtrer the URL de redirectiwe to s'assurer qu'elthe pointent vers of sites légitimes.
 {% endhint %}
 
 <table><thead><tr><th data-type="content-ref"></th><th data-type="content-ref"></th></tr></thead><tbody><tr><td><a href="open-redirect-aucune-protection-pentesting-web.md">open-redirect-aucune-protection-pentesting-web.md</a></td><td></td></tr><tr><td><a href="open-redirect-block-.-pentesting-web.md">open-redirect-block-.-pentesting-web.md</a></td><td></td></tr><tr><td><a href="open-redirect-block-pentesting-web.md">open-redirect-block-pentesting-web.md</a></td><td></td></tr></tbody></table>

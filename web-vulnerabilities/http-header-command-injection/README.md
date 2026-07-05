@@ -1,13 +1,16 @@
 ---
 icon: globe
+hidden: true
+noIndex: true
+noRobotsIndex: true
 ---
 
-# Injection de commandes via en-tête HTTP
+# HTTP Header Command Injection
 
-<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-globe" style="color:$primary;">:globe:</i></h3></td><td><h4>Injection de commandes via les en-têtes HTTP - X-FORWARDED-FOR - Test d'intrusion Web</h4></td><td></td><td><a href="http-header-command-injection-x-forwarded-for-pentesting-web.md">http-header-command-injection-x-forwarded-for-pentesting-web.md</a></td></tr></tbody></table>
+<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-globe" style="color:$primary;">:globe:</i></h3></td><td><h4>Command Injection via the HTTP Headers - X-FORWARDED-FOR</h4></td><td></td><td><a href="http-header-command-injection-x-forwarded-for-pentesting-web.md">http-header-command-injection-x-forwarded-for-pentesting-web.md</a></td></tr></tbody></table>
 
 {% hint style="info" %}
-L'**HTTP Header Command Injection** est une vulnérabilité qui permet à un attaquant d'injecter des commandes arbitraires dans les en-têtes HTTP envoyés au serveur. Cela se produit lorsque l'application web ne filtre pas correctement les entrées utilisateur dans les en-têtes HTTP comme `User-Agent`, `Referer` ou `X-Forwarded-For`. L'attaquant peut exploiter cette faille pour exécuter des commandes système sur le serveur, souvent via des appels mal sécurisés à des fonctions comme `system()` ou `exec()`.
+The **HTTP Header Command Injection** is a vulnerability that allows to a attacker d'injecter of commanof arbitraires in the headers HTTP envoyés au server. Cethe se produit lorsthat the application web ne filtre pas properly the entrées user in the headers HTTP comme `User-Agent`, `Referer` ou `X-Forwarded-For`. The attacker can exploiter cette failthe to execute commands system sur the server, souvent via of appels mal sécurisés to of fonctions comme `system()` ou `exec()`.
 {% endhint %}
 
 <table><thead><tr><th data-type="content-ref"></th></tr></thead><tbody><tr><td><a href="http-header-command-injection-x-forwarded-for-pentesting-web.md">http-header-command-injection-x-forwarded-for-pentesting-web.md</a></td></tr></tbody></table>

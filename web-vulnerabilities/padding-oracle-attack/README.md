@@ -1,5 +1,8 @@
 ---
 icon: database
+hidden: true
+noIndex: true
+noRobotsIndex: true
 layout:
   width: default
   title:
@@ -20,12 +23,12 @@ layout:
     visible: true
 ---
 
-# Attaque par oracle de padding
+# Padding Oracle Attack
 
-<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-database" style="color:$primary;">:database:</i></h3></td><td><h4>Padding Oracle - Techniques - Test d'intrusion Web</h4></td><td></td><td><a href="padding-oracle-techniques-pentesting-web.md">padding-oracle-techniques-pentesting-web.md</a></td></tr></tbody></table>
+<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-database" style="color:$primary;">:database:</i></h3></td><td><h4>Padding Oracthe - Techniques</h4></td><td></td><td><a href="padding-oracle-techniques-pentesting-web.md">padding-oracle-techniques-pentesting-web.md</a></td></tr></tbody></table>
 
 {% hint style="info" %}
-Le **Padding Oracle Attack** cible les systèmes de chiffrement par bloc, comme **CBC**, qui ajoutent un padding pour rendre la taille des données compatible avec la taille du bloc. Si l'implémentation du déchiffrement ne gère pas correctement les erreurs liées au padding, un attaquant peut exploiter cette faille. En envoyant des textes chiffrés modifiés et en observant les erreurs de padding (valides ou invalides), l'attaquant peut petit à petit déduire le texte en clair sans avoir accès à la clé de chiffrement.
+The **Padding Oracthe Attack** cibthe the systèmes de encryptiwe par bloc, comme **CBC**, that ajoutent a padding to rendre the tailthe of data compatibthe with the tailthe of the bloc. Si the implémentatiwe of the déencryptiwe ne gère pas properly the errors liées au padding, a attacker can exploiter cette faille. En envoyant of textes chiffrés modifiés et en observant the errors de padding (valiof ou invalides), the attacker can petit to petit déduire the text en clair sans avoir accès to the clé de encryption.
 {% endhint %}
 
 <div data-full-width="false"><figure><img src="../../.gitbook/assets/Pasted image 20230926231415.png" alt=""><figcaption></figcaption></figure></div>
