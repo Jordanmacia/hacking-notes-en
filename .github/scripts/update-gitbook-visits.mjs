@@ -166,6 +166,7 @@ function formatNumber(value) {
 
 function formatDate(date) {
   return new Intl.DateTimeFormat('en-US', {
+    timeZone: 'Europe/Madrid',
     month: 'long',
     day: 'numeric',
     year: 'numeric',

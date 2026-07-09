@@ -9,8 +9,7 @@ on:
       - '.github/workflows/gitbook-visits.yml'
       - '.github/scripts/update-gitbook-visits.mjs'
   schedule:
-    - cron: '0 22 * * *'
-    - cron: '0 23 * * *'
+    - cron: '15 0 * * *'
 
 permissions:
   contents: write
@@ -20,21 +19,10 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Check Spanish midnight
-        id: spanish-midnight
-        run: |
-          if [ "${{ github.event_name }}" != "schedule" ] || [ "$(TZ=Europe/Madrid date +%H)" = "00" ]; then
-            echo "should_run=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "should_run=false" >> "$GITHUB_OUTPUT"
-          fi
-
       - name: Checkout repository
-        if: steps.spanish-midnight.outputs.should_run == 'true'
         uses: actions/checkout@v4
 
       - name: Update home analytics block
-        if: steps.spanish-midnight.outputs.should_run == 'true'
         env:
           GITBOOK_TOKEN: ${{ secrets.GITBOOK_TOKEN }}
           GITBOOK_ORG_ID: 65huRZJYKeDBQIB41sNm
@@ -43,7 +31,6 @@ jobs:
         run: node .github/scripts/update-gitbook-visits.mjs
 
       - name: Commit changes
-        if: steps.spanish-midnight.outputs.should_run == 'true'
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: Update GitBook visit stats
