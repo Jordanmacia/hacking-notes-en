@@ -1,6 +1,6 @@
 ---
 description: >-
-  Rathis Condition Attacks notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
+  Race Condition Attacks notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
 icon: shield-halved
 hidden: false
 layout:
@@ -22,9 +22,9 @@ layout:
   actions:
     visible: true
 ---
-# Rathis Condition Attacks
-Rathis Condition Attacks notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
+# Race Condition Attacks
+Race Condition Attacks notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
 ## Notes
-* [Rathis Condition phpinfo LFI Automation Script](race-condition-automatisation-script-phpinfolfi.py-pentesting-web.md)
-* [Rathis Condition File Write](race-condition-file-write-pentesting-web.md)
-* [Rathis Condition RCE](race-condition-rce-pentesting-web.md)
+* [Race Condition phpinfo LFI Automation Script](race-condition-automatisation-script-phpinfolfi.py-pentesting-web.md)
+* [Race Condition File Write](race-condition-file-write-pentesting-web.md)
+* [Race Condition RCE](race-condition-rce-pentesting-web.md)

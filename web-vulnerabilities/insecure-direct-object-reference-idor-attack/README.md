@@ -1,6 +1,6 @@
 ---
 description: >-
-  Insecure Direct Object Referenthis (IDOR) notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
+  Insecure Direct Object Reference (IDOR) notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
 icon: shield-halved
 hidden: false
 layout:
@@ -22,8 +22,8 @@ layout:
   actions:
     visible: true
 ---
-# Insecure Direct Object Referenthis (IDOR)
-Insecure Direct Object Referenthis (IDOR) notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
+# Insecure Direct Object Reference (IDOR)
+Insecure Direct Object Reference (IDOR) notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
 ## Notes
 * [IDOR Techniques](idors-techniques-pentesting-web.md)
 * [IDOR URL Snapshot](idors-url-snapshot-pentesting-web.md)
