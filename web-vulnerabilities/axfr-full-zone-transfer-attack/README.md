@@ -1,15 +1,28 @@
 ---
-description: Legacy web vulnerability notes for AXFR Full Zone Transfer. These pages remain hidden and noindexed while the section is reviewed.
+description: >-
+  AXFR Zone Transfer notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
 icon: shield-halved
-hidden: true
-noIndex: true
-noRobotsIndex: true
+hidden: false
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# AXFR Full Zone Transfer
-
-Legacy web vulnerability notes for AXFR Full Zone Transfer. These pages remain hidden and noindexed while the section is reviewed.
-
-### Notes
-
-<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-shield-halved" style="color:$primary;">:shield-halved:</i></h3></td><td><h4>Dig Outil AXFR</h4></td><td><a href="dig-outil-axfr-pentesting-web.md">dig-outil-axfr-pentesting-web.md</a></td></tr></tbody></table>
+# AXFR Zone Transfer
+AXFR Zone Transfer notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
+## Notes
+* [AXFR Zone Transfer with dig](dig-outil-axfr-pentesting-web.md)

@@ -1,15 +1,30 @@
 ---
-description: Legacy web vulnerability notes for Open Redirect Attacks. These pages remain hidden and noindexed while the section is reviewed.
+description: >-
+  Open Redirect Attacks notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
 icon: shield-halved
-hidden: true
-noIndex: true
-noRobotsIndex: true
+hidden: false
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
 # Open Redirect Attacks
-
-Legacy web vulnerability notes for Open Redirect Attacks. These pages remain hidden and noindexed while the section is reviewed.
-
-### Notes
-
-<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-stopwatch" style="color:$primary;">:stopwatch:</i></h3></td><td><h4>Open Redirect Aucune Protection</h4></td><td><a href="open-redirect-aucune-protection-pentesting-web.md">open-redirect-aucune-protection-pentesting-web.md</a></td></tr><tr><td><h3><i class="fa-stopwatch" style="color:$primary;">:stopwatch:</i></h3></td><td><h4>Open Redirect Block .</h4></td><td><a href="open-redirect-block-.-pentesting-web.md">open-redirect-block-.-pentesting-web.md</a></td></tr><tr><td><h3><i class="fa-stopwatch" style="color:$primary;">:stopwatch:</i></h3></td><td><h4>Open Redirect Block</h4></td><td><a href="open-redirect-block-pentesting-web.md">open-redirect-block-pentesting-web.md</a></td></tr></tbody></table>
+Open Redirect Attacks notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
+## Notes
+* [Open Redirect Without Protection](open-redirect-aucune-protection-pentesting-web.md)
+* [Open Redirect Block .](open-redirect-block-.-pentesting-web.md)
+* [Open Redirect Block](open-redirect-block-pentesting-web.md)

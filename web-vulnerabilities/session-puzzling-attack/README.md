@@ -1,15 +1,28 @@
 ---
-description: Session and token notes covering weak validation, state confusion, and privilege pivoting.
+description: >-
+  Session Puzzling notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
 icon: shield-halved
-hidden: true
-noIndex: true
-noRobotsIndex: true
+hidden: false
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# Session Puzzling Attack
-
-Session and token notes covering weak validation, state confusion, and privilege pivoting.
-
-### Notes
-
-<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-user-lock" style="color:$primary;">:user-lock:</i></h3></td><td><h4>Session Puzzling Simple JWT</h4></td><td><a href="session-puzzling-simple-jwt-pentesting-web.md">session-puzzling-simple-jwt-pentesting-web.md</a></td></tr></tbody></table>
+# Session Puzzling
+Session Puzzling notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
+## Notes
+* [Session Puzzling Simple JWT](session-puzzling-simple-jwt-pentesting-web.md)

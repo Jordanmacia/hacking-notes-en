@@ -1,15 +1,36 @@
 ---
-description: Legacy lab notes for common OWASP-style web vulnerabilities and exploitation patterns.
+description: >-
+  OWASP Top 10 Vulnerabilities notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
 icon: shield-halved
-hidden: true
-noIndex: true
-noRobotsIndex: true
+hidden: false
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
 # OWASP Top 10 Vulnerabilities
-
-Legacy lab notes for common OWASP-style web vulnerabilities and exploitation patterns.
-
-### Notes
-
-<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-diagram-project" style="color:$primary;">:diagram-project:</i></h3></td><td><h4>SSRF API</h4></td><td><a href="ssrf-api-pentesting-web.md">ssrf-api-pentesting-web.md</a></td></tr><tr><td><h3><i class="fa-shield-halved" style="color:$primary;">:shield-halved:</i></h3></td><td><h4>SSRF Curl</h4></td><td><a href="ssrf-curl-pentesting-web.md">ssrf-curl-pentesting-web.md</a></td></tr><tr><td><h3><i class="fa-shield-halved" style="color:$primary;">:shield-halved:</i></h3></td><td><h4>SSRF Email</h4></td><td><a href="ssrf-email-pentesting-web.md">ssrf-email-pentesting-web.md</a></td></tr><tr><td><h3><i class="fa-shield-halved" style="color:$primary;">:shield-halved:</i></h3></td><td><h4>SSRF Wfuzz</h4></td><td><a href="ssrf-wfuzz-pentesting-web.md">ssrf-wfuzz-pentesting-web.md</a></td></tr><tr><td><h3><i class="fa-code" style="color:$primary;">:code:</i></h3></td><td><h4>Cross-Site Scripting (XSS)</h4></td><td><a href="vulnerability-cross-site-scripting-xss.md">vulnerability-cross-site-scripting-xss.md</a></td></tr><tr><td><h3><i class="fa-shield-halved" style="color:$primary;">:shield-halved:</i></h3></td><td><h4>Server-Side Request Forgery (SSRF)</h4></td><td><a href="vulnerability-server-side-request-forgery-ssrf.md">vulnerability-server-side-request-forgery-ssrf.md</a></td></tr><tr><td><h3><i class="fa-code" style="color:$primary;">:code:</i></h3></td><td><h4>XSS Session Cookie Stealing</h4></td><td><a href="xss-session-cookie-stealing.md">xss-session-cookie-stealing.md</a></td></tr><tr><td><h3><i class="fa-code" style="color:$primary;">:code:</i></h3></td><td><h4>XSS Techniques</h4></td><td><a href="xss-techniques-pentesting-web.md">xss-techniques-pentesting-web.md</a></td></tr><tr><td><h3><i class="fa-code" style="color:$primary;">:code:</i></h3></td><td><h4>XSS Source Code Theft</h4></td><td><a href="xxs-source-code-theft.md">xxs-source-code-theft.md</a></td></tr><tr><td><h3><i class="fa-code" style="color:$primary;">:code:</i></h3></td><td><h4>Client-Side Template Injection (CSTI)</h4></td><td><a href="vulnerability-client-side-template-injection-csti/">vulnerability-client-side-template-injection-csti/</a></td></tr><tr><td><h3><i class="fa-shield-halved" style="color:$primary;">:shield-halved:</i></h3></td><td><h4>Cross-Site Request Forgery (CSRF)</h4></td><td><a href="vulnerability-cross-site-request-forgery-csrf/">vulnerability-cross-site-request-forgery-csrf/</a></td></tr><tr><td><h3><i class="fa-file-code" style="color:$primary;">:file-code:</i></h3></td><td><h4>Local File Inclusion (LFI)</h4></td><td><a href="vulnerability-local-file-inclusion-lfi/">vulnerability-local-file-inclusion-lfi/</a></td></tr><tr><td><h3><i class="fa-file-code" style="color:$primary;">:file-code:</i></h3></td><td><h4>LFI to Remote Code Execution</h4></td><td><a href="vulnerability-local-file-inclusion-to-remote-code-execution-lfi-to-rce/">vulnerability-local-file-inclusion-to-remote-code-execution-lfi-to-rce/</a></td></tr><tr><td><h3><i class="fa-file-code" style="color:$primary;">:file-code:</i></h3></td><td><h4>Remote File Inclusion (RFI)</h4></td><td><a href="vulnerability-remote-file-inclusion-rfi/">vulnerability-remote-file-inclusion-rfi/</a></td></tr><tr><td><h3><i class="fa-shield-halved" style="color:$primary;">:shield-halved:</i></h3></td><td><h4>Server-Side Template Injection (SSTI)</h4></td><td><a href="vulnerability-server-side-template-injection-ssti/">vulnerability-server-side-template-injection-ssti/</a></td></tr><tr><td><h3><i class="fa-database" style="color:$primary;">:database:</i></h3></td><td><h4>SQL Injection (SQLi)</h4></td><td><a href="vulnerability-sql-injection-sqli/">vulnerability-sql-injection-sqli/</a></td></tr><tr><td><h3><i class="fa-file-code" style="color:$primary;">:file-code:</i></h3></td><td><h4>XML External Entity Injection (XXE)</h4></td><td><a href="vulnerability-xml-external-entity-injection-xxe/">vulnerability-xml-external-entity-injection-xxe/</a></td></tr></tbody></table>
+OWASP Top 10 Vulnerabilities notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
+## Notes
+* [SSRF API](ssrf-api-pentesting-web.md)
+* [SSRF Curl](ssrf-curl-pentesting-web.md)
+* [SSRF Email](ssrf-email-pentesting-web.md)
+* [SSRF Wfuzz](ssrf-wfuzz-pentesting-web.md)
+* [Cross-Site Scripting (XSS)](vulnerability-cross-site-scripting-xss.md)
+* [Server-Side Request Forgery (SSRF)](vulnerability-server-side-request-forgery-ssrf.md)
+* [XSS Session Cookie Stealing](xss-session-cookie-stealing.md)
+* [XSS Techniques](xss-techniques-pentesting-web.md)
+* [XSS Source Code Theft](xxs-source-code-theft.md)

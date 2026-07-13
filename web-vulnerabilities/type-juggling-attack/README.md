@@ -1,15 +1,30 @@
 ---
-description: Legacy web vulnerability notes for Type Juggling Attack. These pages remain hidden and noindexed while the section is reviewed.
+description: >-
+  Type Juggling notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
 icon: shield-halved
-hidden: true
-noIndex: true
-noRobotsIndex: true
+hidden: false
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# Type Juggling Attack
-
-Legacy web vulnerability notes for Type Juggling Attack. These pages remain hidden and noindexed while the section is reviewed.
-
-### Notes
-
-<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-shield-halved" style="color:$primary;">:shield-halved:</i></h3></td><td><h4>Type Juggling Imf</h4></td><td><a href="type-juggling-imf-pentesting-web.md">type-juggling-imf-pentesting-web.md</a></td></tr><tr><td><h3><i class="fa-shield-halved" style="color:$primary;">:shield-halved:</i></h3></td><td><h4>Type Juggling Md5 Et</h4></td><td><a href="type-juggling-md5-et-pentesting-web.md">type-juggling-md5-et-pentesting-web.md</a></td></tr><tr><td><h3><i class="fa-shield-halved" style="color:$primary;">:shield-halved:</i></h3></td><td><h4>Type Juggling Techniques</h4></td><td><a href="type-juggling-techniques-pentesting-web.md">type-juggling-techniques-pentesting-web.md</a></td></tr></tbody></table>
+# Type Juggling
+Type Juggling notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
+## Notes
+* [Type Juggling IMF](type-juggling-imf-pentesting-web.md)
+* [Type Juggling MD5 and](type-juggling-md5-et-pentesting-web.md)
+* [Type Juggling Techniques](type-juggling-techniques-pentesting-web.md)

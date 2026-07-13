@@ -1,15 +1,30 @@
 ---
-description: API security notes covering endpoint abuse, object access, authentication, and schema-driven testing.
+description: >-
+  GraphQL Attacks notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
 icon: shield-halved
-hidden: true
-noIndex: true
-noRobotsIndex: true
+hidden: false
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
 # GraphQL Attacks
-
-API security notes covering endpoint abuse, object access, authentication, and schema-driven testing.
-
-### Notes
-
-<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-diagram-project" style="color:$primary;">:diagram-project:</i></h3></td><td><h4>Graphql IDOR</h4></td><td><a href="graphql-idor-pentesting-web.md">graphql-idor-pentesting-web.md</a></td></tr><tr><td><h3><i class="fa-diagram-project" style="color:$primary;">:diagram-project:</i></h3></td><td><h4>Graphql Introspection</h4></td><td><a href="graphql-introspection-pentesting-web.md">graphql-introspection-pentesting-web.md</a></td></tr><tr><td><h3><i class="fa-diagram-project" style="color:$primary;">:diagram-project:</i></h3></td><td><h4>Graphql Mutation</h4></td><td><a href="graphql-mutation-pentesting-web.md">graphql-mutation-pentesting-web.md</a></td></tr></tbody></table>
+GraphQL Attacks notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
+## Notes
+* [GraphQL IDOR](graphql-idor-pentesting-web.md)
+* [GraphQL Introspection](graphql-introspection-pentesting-web.md)
+* [GraphQL Mutation](graphql-mutation-pentesting-web.md)

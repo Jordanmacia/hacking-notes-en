@@ -1,15 +1,28 @@
 ---
-description: Legacy web vulnerability notes for Squid Proxy Attacks. These pages remain hidden and noindexed while the section is reviewed.
+description: >-
+  Squid Proxy Attacks notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
 icon: shield-halved
-hidden: true
-noIndex: true
-noRobotsIndex: true
+hidden: false
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
 # Squid Proxy Attacks
-
-Legacy web vulnerability notes for Squid Proxy Attacks. These pages remain hidden and noindexed while the section is reviewed.
-
-### Notes
-
-<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-shield-halved" style="color:$primary;">:shield-halved:</i></h3></td><td><h4>Proxys Squid Techniques</h4></td><td><a href="proxys-squid-techniques-pentesting-web.md">proxys-squid-techniques-pentesting-web.md</a></td></tr></tbody></table>
+Squid Proxy Attacks notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
+## Notes
+* [Squid Proxy Techniques](proxys-squid-techniques-pentesting-web.md)

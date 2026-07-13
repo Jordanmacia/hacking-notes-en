@@ -1,15 +1,28 @@
 ---
-description: Legacy web vulnerability notes for Prototype Pollution Attack. These pages remain hidden and noindexed while the section is reviewed.
+description: >-
+  Prototype Pollution notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
 icon: shield-halved
-hidden: true
-noIndex: true
-noRobotsIndex: true
+hidden: false
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
 ---
-
-# Prototype Pollution Attack
-
-Legacy web vulnerability notes for Prototype Pollution Attack. These pages remain hidden and noindexed while the section is reviewed.
-
-### Notes
-
-<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-user-lock" style="color:$primary;">:user-lock:</i></h3></td><td><h4>Prototype Pollution</h4></td><td><a href="prototype-pollution-pentesting-web.md">prototype-pollution-pentesting-web.md</a></td></tr></tbody></table>
+# Prototype Pollution
+Prototype Pollution notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
+## Notes
+* [Prototype Pollution](prototype-pollution-pentesting-web.md)
