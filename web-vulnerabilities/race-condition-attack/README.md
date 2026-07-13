@@ -22,9 +22,13 @@ layout:
   actions:
     visible: true
 ---
+
 # Race Condition Attacks
+
 Race Condition Attacks notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
+
 ## Notes
+
 * [Race Condition phpinfo LFI Automation Script](race-condition-automatisation-script-phpinfolfi.py-pentesting-web.md)
 * [Race Condition File Write](race-condition-file-write-pentesting-web.md)
 * [Race Condition RCE](race-condition-rce-pentesting-web.md)

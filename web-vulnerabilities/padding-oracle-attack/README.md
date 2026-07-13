@@ -22,7 +22,11 @@ layout:
   actions:
     visible: true
 ---
+
 # Padding Oracle
+
 Padding Oracle notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
+
 ## Notes
+
 * [Padding Oracle Techniques](padding-oracle-techniques-pentesting-web.md)

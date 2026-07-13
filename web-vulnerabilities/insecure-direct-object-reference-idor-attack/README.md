@@ -22,8 +22,12 @@ layout:
   actions:
     visible: true
 ---
+
 # Insecure Direct Object Reference (IDOR)
+
 Insecure Direct Object Reference (IDOR) notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
+
 ## Notes
+
 * [IDOR Techniques](idors-techniques-pentesting-web.md)
 * [IDOR URL Snapshot](idors-url-snapshot-pentesting-web.md)

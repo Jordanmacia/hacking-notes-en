@@ -24,15 +24,18 @@ layout:
 ---
 
 # Web Vulnerabilities
+
 Structured web vulnerability notes for penetration testing, payload validation, exploitation workflows, impact review, and remediation context.
 
 ## Testing Workflow
+
 1. Identify the affected input, parser, trust boundary, or state transition.
 2. Reproduce the behavior with the smallest controlled payload.
 3. Validate impact with a clear proof path and keep lab-specific values explicit.
 4. Record remediation context so the note is useful for exploitation and reporting.
 
 ## Vulnerability Categories
+
 * [OWASP Top 10 Vulnerabilities](owasp-top-10-vulnerabilities/README.md)
 * [API Abuse](api-attack/README.md)
 * [AXFR Zone Transfer](axfr-full-zone-transfer-attack/README.md)

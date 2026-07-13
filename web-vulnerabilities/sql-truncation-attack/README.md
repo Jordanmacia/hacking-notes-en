@@ -22,7 +22,11 @@ layout:
   actions:
     visible: true
 ---
+
 # SQL Truncation
+
 SQL Truncation notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
+
 ## Notes
+
 * [SQL Truncation Registration](sql-truncation-registration-pentesting-web.md)

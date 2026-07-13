@@ -22,8 +22,12 @@ layout:
   actions:
     visible: true
 ---
+
 # Mass Assignment
+
 Mass Assignment notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
+
 ## Notes
+
 * [Mass Assignment Attack Is_Admin](mass-assignment-attack-is_admin-pentesting-web.md)
 * [Mass Assignment Attack Role Admin](mass-assignment-attack-role-admin-pentesting-web.md)

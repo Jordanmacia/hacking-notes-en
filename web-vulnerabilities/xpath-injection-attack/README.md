@@ -22,7 +22,11 @@ layout:
   actions:
     visible: true
 ---
+
 # XPath Injection
+
 XPath Injection notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
+
 ## Notes
+
 * [XPath Injection Techniques](xpath-injection-techniques-pentesting-web.md)

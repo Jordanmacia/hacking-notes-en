@@ -22,7 +22,11 @@ layout:
   actions:
     visible: true
 ---
+
 # Prototype Pollution
+
 Prototype Pollution notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
+
 ## Notes
+
 * [Prototype Pollution](prototype-pollution-pentesting-web.md)

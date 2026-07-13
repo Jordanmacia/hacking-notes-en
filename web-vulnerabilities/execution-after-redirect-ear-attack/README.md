@@ -22,7 +22,11 @@ layout:
   actions:
     visible: true
 ---
+
 # Execution After Redirect (EAR)
+
 Execution After Redirect (EAR) notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
+
 ## Notes
-* [Ear Execution After Redirect](ear-execution-after-redirect-pentesting-web.md)
+
+* [Execution After Redirect](ear-execution-after-redirect-pentesting-web.md)

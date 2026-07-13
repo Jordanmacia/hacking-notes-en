@@ -22,7 +22,11 @@ layout:
   actions:
     visible: true
 ---
+
 # LDAP Injection
+
 LDAP Injection notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
+
 ## Notes
+
 * [LDAP Techniques](ldap-techniques-pentesting-web.md)

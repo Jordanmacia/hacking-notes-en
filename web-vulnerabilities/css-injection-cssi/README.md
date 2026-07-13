@@ -22,7 +22,11 @@ layout:
   actions:
     visible: true
 ---
+
 # CSS Injection (CSSI)
+
 CSS Injection (CSSI) notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
+
 ## Notes
+
 * [CSSI Techniques](cssi-techniques-pentesting-web.md)

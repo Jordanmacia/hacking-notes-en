@@ -22,7 +22,11 @@ layout:
   actions:
     visible: true
 ---
+
 # Squid Proxy Attacks
+
 Squid Proxy Attacks notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
+
 ## Notes
+
 * [Squid Proxy Techniques](proxys-squid-techniques-pentesting-web.md)

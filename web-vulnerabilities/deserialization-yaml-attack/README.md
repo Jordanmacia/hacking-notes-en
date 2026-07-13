@@ -22,7 +22,11 @@ layout:
   actions:
     visible: true
 ---
+
 # YAML Deserialization
+
 YAML Deserialization notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
+
 ## Notes
-* [Des Yaml Base64 URL](des-yaml-base64-url-pentesting-web.md)
+
+* [YAML Deserialization Base64 URL](des-yaml-base64-url-pentesting-web.md)

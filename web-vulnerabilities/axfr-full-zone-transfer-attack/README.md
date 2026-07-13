@@ -22,7 +22,11 @@ layout:
   actions:
     visible: true
 ---
+
 # AXFR Zone Transfer
+
 AXFR Zone Transfer notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
+
 ## Notes
+
 * [AXFR Zone Transfer with dig](dig-outil-axfr-pentesting-web.md)

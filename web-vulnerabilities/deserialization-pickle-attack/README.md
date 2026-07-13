@@ -22,7 +22,11 @@ layout:
   actions:
     visible: true
 ---
+
 # Pickle Deserialization
+
 Pickle Deserialization notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
+
 ## Notes
-* [Des Pickle RCE](des-pickle-rce-pentesting-web.md)
+
+* [Pickle Deserialization RCE](des-pickle-rce-pentesting-web.md)

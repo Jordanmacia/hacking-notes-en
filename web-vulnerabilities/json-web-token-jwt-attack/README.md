@@ -22,8 +22,12 @@ layout:
   actions:
     visible: true
 ---
+
 # JSON Web Token (JWT) Attacks
+
 JSON Web Token (JWT) Attacks notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
+
 ## Notes
+
 * [JSON RCE](json-rce-pentesting-web.md)
 * [JWT Pivoting User](jwt-pivoting-user-pentesting-web.md)

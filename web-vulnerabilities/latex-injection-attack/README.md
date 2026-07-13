@@ -22,8 +22,12 @@ layout:
   actions:
     visible: true
 ---
+
 # LaTeX Injection
+
 LaTeX Injection notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
+
 ## Notes
+
 * [LaTeX Injection Techniques](latex-injection-techniques-pentesting-web.md)
 * [LaTeX Injection Vulnerability File Read RCE](latex-injection-vulnerability-file-read-rce-pentesting-web.md)
