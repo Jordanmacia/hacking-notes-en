@@ -1,7 +1,7 @@
 ---
 description: >-
   LDAP Injection notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
-icon: shield-halved
+icon: sitemap
 hidden: false
 layout:
   width: default

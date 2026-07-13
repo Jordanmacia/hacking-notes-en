@@ -1,7 +1,7 @@
 ---
 description: >-
   API Abuse notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
-icon: shield-halved
+icon: diagram-project
 hidden: false
 layout:
   width: default

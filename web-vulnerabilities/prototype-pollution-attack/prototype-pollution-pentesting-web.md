@@ -1,7 +1,7 @@
 ---
 description: >-
   Prototype Pollution notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
-icon: shield-halved
+icon: code-branch
 hidden: false
 layout:
   width: default
