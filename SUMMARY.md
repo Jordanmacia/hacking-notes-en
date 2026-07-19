@@ -817,6 +817,12 @@
     * [DNSDumpster](https://dnsdumpster.com/)
     * [dnsrecon](https://github.com/darkoperator/dnsrecon)
     * [dnsenum (brute force)](https://github.com/fwaeytens/dnsenum)
+  * [OSINT and Research Tools](hacking-tools/osint-and-research-tools/README.md)
+    * [Maps and Geospatial Intelligence](hacking-tools/osint-and-research-tools/maps-and-geospatial-intelligence.md)
+    * [Image and Video Analysis](hacking-tools/osint-and-research-tools/image-and-video-analysis.md)
+    * [Social Media Intelligence](hacking-tools/osint-and-research-tools/social-media-intelligence.md)
+    * [People and Breach Research](hacking-tools/osint-and-research-tools/people-and-breach-research.md)
+    * [Websites and Infrastructure](hacking-tools/osint-and-research-tools/websites-and-infrastructure.md)
   * [Crackstation](https://crackstation.net/)
   * [Reverse shell generator](https://www.revshells.com/)
   * [Exploit-DB](https://www.exploit-db.com/)
@@ -1018,12 +1024,3 @@
     * [WebDAV ASPX Web Shell](web-vulnerabilities/webdav-attack/webdav-webshell-aspx-pentesting-web.md)
   * [XPath Injection](web-vulnerabilities/xpath-injection-attack/README.md)
     * [XPath Injection Techniques](web-vulnerabilities/xpath-injection-attack/xpath-injection-techniques-pentesting-web.md)
-
-## Research Resource Hub
-
-* [Research Resource Hub](useful-resources/README.md)
-  * [Maps and Geospatial Intelligence](useful-resources/maps-and-geospatial-intelligence.md)
-  * [Image and Video Analysis](useful-resources/image-and-video-analysis.md)
-  * [Social Media Intelligence](useful-resources/social-media-intelligence.md)
-  * [People and Breach Research](useful-resources/people-and-breach-research.md)
-  * [Websites and Infrastructure](useful-resources/websites-and-infrastructure.md)

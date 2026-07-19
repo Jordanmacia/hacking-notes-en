@@ -19,21 +19,11 @@ Credential leak analysis helps identify exposed emails, reused passwords, breach
 
 ## Exposed email addresses:
 
-{% embed url="https://haveibeenpwned.com/" %}
-
-> This site checks to see if your email address or phone number has been involved in known data leaks. It can also check if specific passwords have been compromised in attacks. This is a reliable tool for determining whether you need to update your credentials.
+Centralized breach and exposure tools are listed in [People and Breach Research](../../hacking-tools/osint-and-research-tools/people-and-breach-research.md). Use this page for methodology notes and the Hacking Tools hub for the maintained external resource list.
 
 <figure><img src="../../.gitbook/assets/{CA54C687-C544-4CA8-85DC-55A410083F23}.png" alt=""><figcaption></figcaption></figure>
 
 ## Exposed passwords:
-
-### DeHashed
-
-{% embed url="https://www.dehashed.com/" %}
-
-> DeHashed allows you to search for information in leaked databases. It is an advanced tool for finding compromised credentials, IP addresses, and other data related to security breaches.
-
-<figure><img src="../../.gitbook/assets/{0E6DF955-4898-4A4B-B77B-3E7146E710F5}.png" alt=""><figcaption></figcaption></figure>
 
 ### Phonebook
 
