@@ -12,7 +12,7 @@ Metadata analysis extracts hidden information from files and images, including E
 ## Locating photographs by metadata:
 
 {% hint style="info" %}
-Metadata tooling is centralized in [Image and Video Analysis](../../hacking-tools/osint-and-research-tools/image-and-video-analysis.md). Use this page for the investigation workflow and the Hacking Tools hub for the maintained tool catalog.
+Metadata tooling is centralized in [Image and Video Analysis](image-and-video-analysis.md). Use this page for the investigation workflow and the Hacking Tools hub for the maintained tool catalog.
 {% endhint %}
 
 To analyze an image file, use the following command:
@@ -39,10 +39,10 @@ With these coordinates, it is possible to identify the exact location where the 
 Images can also be used to perform reverse searches and obtain additional information, such as their origin or where they were published. These tools are useful for surveys and analyses.
 {% endhint %}
 
-Reverse image search can help identify where an image was first published, whether it appears in other contexts, and whether similar versions exist. The maintained list of reverse image search and visual verification tools is available in [Image and Video Analysis](../../hacking-tools/osint-and-research-tools/image-and-video-analysis.md).
+Reverse image search can help identify where an image was first published, whether it appears in other contexts, and whether similar versions exist. The maintained list of reverse image search and visual verification tools is available in [Image and Video Analysis](image-and-video-analysis.md).
 
 ## Image and face research tools
 
 {% hint style="info" %}
-Reverse image search, image forensics, metadata review, and face-comparison tools are centralized in [Image and Video Analysis](../../hacking-tools/osint-and-research-tools/image-and-video-analysis.md).
+Reverse image search, image forensics, metadata review, and face-comparison tools are centralized in [Image and Video Analysis](image-and-video-analysis.md).
 {% endhint %}

@@ -1,7 +1,8 @@
 ---
 description: >-
-  Credential and password tooling references for breach checks, password
-  strength review, hash lookup, password cracking, and wordlist research.
+  Credential and identity tooling references for breach checks, password
+  strength review, hash lookup, password cracking, default credentials,
+  wordlists, and username resources.
 icon: key
 tags:
   - password-cracking
@@ -9,6 +10,8 @@ tags:
   - hash-cracking
   - wordlists
   - breach-checks
+  - identity-research
+  - username-generation
 layout:
   width: default
   title:
@@ -29,9 +32,9 @@ layout:
     visible: true
 ---
 
-# Credential and Password Tools
+# Credential and Identity Tools
 
-Use these resources for credential exposure checks, password strength review, hash lookup, password cracking workflows, and wordlist research. Methodology and command examples should live in the relevant brute-force or reconnaissance pages; this page is the central tool catalog.
+Use these resources for credential exposure checks, password strength review, hash lookup, password cracking workflows, default credential review, wordlist research, and username preparation. Methodology and command examples should live in the relevant brute-force, OSINT, or assessment pages; this page is the central credential and identity tool catalog.
 
 ## Tools
 
