@@ -11,48 +11,20 @@ Credential leak analysis helps identify exposed emails, reused passwords, breach
 
 ## Secure passwords:
 
-{% embed url="https://www.security.org/how-secure-is-my-password/" %}
-
-> **This section allows you to evaluate the security of your passwords.** You can enter a password (securely, because it is not stored), and the tool provides an estimate of how long it would take an attacker to crack it with common techniques. It also offers tips for improving the strength of your passwords.
-
-<figure><img src="../../.gitbook/assets/{588CFBB5-A586-4396-8F34-B087DDF7AE14}.png" alt=""><figcaption></figcaption></figure>
+Password strength, hash lookup, cracking, and wordlist tools are centralized in [Credential and Password Tools](../../hacking-tools/credential-and-password-tools.md). Use this page for the investigation workflow and the Hacking Tools hub for the maintained tool catalog.
 
 ## Exposed email addresses:
 
 Centralized breach and exposure tools are listed in [People and Breach Research](../../hacking-tools/osint-and-research-tools/people-and-breach-research.md). Use this page for methodology notes and the Hacking Tools hub for the maintained external resource list.
 
-<figure><img src="../../.gitbook/assets/{CA54C687-C544-4CA8-85DC-55A410083F23}.png" alt=""><figcaption></figcaption></figure>
-
 ## Exposed passwords:
 
-### Phonebook
-
-{% embed url="https://phonebook.cz/" %}
-
-> This site acts as a directory to search for information associated with email addresses, phone numbers, and other public databases. It is useful for identifying personal information available online.
-
-<figure><img src="../../.gitbook/assets/image (1086).png" alt=""><figcaption></figcaption></figure>
+People lookup and breach research tools are centralized in [People and Breach Research](../../hacking-tools/osint-and-research-tools/people-and-breach-research.md).
 
 ## Crack passwords:
 
-### CrackStation
-
-{% embed url="https://crackstation.net/" %}
-
-> CrackStation is a free tool for decrypting hashed passwords using a large database of pre-computed hashes (rainbow tables). It supports popular hashing algorithms such as MD5, SHA-1 and SHA-256. It is a useful tool for testing password security during audits or ethics reviews.
-
-<figure><img src="../../.gitbook/assets/image (1088).png" alt=""><figcaption></figcaption></figure>
-
-### John the Ripper
-
-> John the Ripper is an advanced password cracking tool that supports a wide variety of hashes and attack methods, including dictionary, brute force, and custom combination attacks. Highly customizable, it is ideal for penetration testing and security audits. Its flexibility allows it to be integrated with external dictionaries (like those of Weakpass) and adapted to different systems and scenarios.
-
-<figure><img src="../../.gitbook/assets/image (1089).png" alt=""><figcaption></figcaption></figure>
+Hash lookup and cracking tools are listed in [Credential and Password Tools](../../hacking-tools/credential-and-password-tools.md).
 
 ## Large password dictionaries
 
-{% embed url="https://weakpass.com/" %}
-
-> **Weakpass** offers a collection of dictionaries designed for brute force attacks. These dictionaries include lists of common passwords, cultural patterns, and other frequently used combinations. Files are categorized by size and purpose, making them easy to use with tools like Hashcat or John the Ripper.
-
-<figure><img src="../../.gitbook/assets/{1C9753F5-6629-4A38-BF74-EF9F0867D90F}.png" alt=""><figcaption></figcaption></figure>
+Wordlist resources are listed in [Credential and Password Tools](../../hacking-tools/credential-and-password-tools.md).

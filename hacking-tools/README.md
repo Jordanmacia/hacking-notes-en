@@ -1,32 +1,20 @@
 ---
 description: >-
-  Offensive security tooling methodology for penetration testing, including Burp Suite, Metasploit, SQLMap, Nessus, Searchsploit, Git-Dumper, DNS enumeration, Windows enumeration, Linux privilege escalation tooling, exploit research, payload generation, and external operator references.
+  Central catalog of offensive security tools for web testing, network service
+  assessment, exploitation, DNS enumeration, OSINT, credential research, payload
+  references, bug bounty research, and operator workflows.
 icon: toolbox
 tags:
+  - hacking-tools
   - pentesting-tools
   - offensive-security
-  - security-scanners
-  - exploitation-frameworks
-  - burp-suite
-  - metasploit
-  - sqlmap
-  - nessus
-  - searchsploit
-  - exploit-db
-  - git-dumper
-  - dns-enumeration
-  - web-vulnerability-scanning
-  - windows-enumeration
-  - linux-privilege-escalation
-  - bloodhound
-  - sharphound
-  - winpeas
-  - linpeas
-  - gtfobins
-  - reverse-shells
-  - payload-generation
-  - vulnerability-assessment
-  - post-exploitation
+  - web-testing
+  - network-assessment
+  - exploitation
+  - osint
+  - credential-research
+  - bug-bounty
+  - payloads
 layout:
   width: default
   title:
@@ -49,36 +37,31 @@ layout:
 
 # Hacking Tools
 
-Offensive security tools are useful only when they support a clear testing workflow: enumerate, validate, exploit, document, and keep evidence reproducible. This section groups scanners, exploitation frameworks, web testing tools, enumeration helpers, and external references used during penetration tests, CTF labs, and internal security assessments.
+This section is the main tool catalog for authorized security testing. It keeps tools, references, and external utilities grouped by workflow so each item has a clear purpose instead of becoming a mixed list of links.
 
-## Tooling Workflow
+Use it as a map: start from the type of task, open the matching category, and keep methodology or exploitation steps in the dedicated technical pages.
 
-1. Map the target surface with service discovery, DNS enumeration, web profiling, and local context collection.
-2. Select the smallest tool that validates the hypothesis: proxy, scanner, exploit search, framework module, or manual payload.
-3. Confirm findings manually before relying on automated output, especially for scanners and exploit suggesters.
-4. Convert validated findings into a controlled proof of concept: file read, credential discovery, shell, privilege escalation, or attack path.
-5. Preserve exact commands, payloads, versions, screenshots, and tool output for reporting and retesting.
+## Main Areas
 
-## Tool Categories
+<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-bug" style="color:$primary;">:bug:</i></h3></td><td><h4>Web Testing</h4></td><td>Burp Suite, SQLMap, WMAP, fuzzing, profiling, payloads, WAF detection, and bypass references.</td><td><a href="web-recon-and-bypass-resources.md">web-recon-and-bypass-resources.md</a></td></tr><tr><td><h3><i class="fa-network-wired" style="color:$primary;">:network-wired:</i></h3></td><td><h4>Network Services</h4></td><td>SMB, Kerberos, LDAP, SNMP, NFS, RPC, Active Directory, and authentication testing tools.</td><td><a href="network-service-assessment-tools.md">network-service-assessment-tools.md</a></td></tr><tr><td><h3><i class="fa-rocket" style="color:$primary;">:rocket:</i></h3></td><td><h4>Exploitation</h4></td><td>Metasploit, Searchsploit, exploit research, vulnerability databases, and module-driven validation.</td><td><a href="metasploit">metasploit</a></td></tr><tr><td><h3><i class="fa-compass" style="color:$primary;">:compass:</i></h3></td><td><h4>OSINT and Research</h4></td><td>Maps, imagery, social platforms, people lookup, breach research, websites, and infrastructure monitoring.</td><td><a href="osint-and-research-tools">osint-and-research-tools</a></td></tr><tr><td><h3><i class="fa-key" style="color:$primary;">:key:</i></h3></td><td><h4>Credentials</h4></td><td>Breach checks, password strength review, hash lookup, cracking, default credentials, and wordlists.</td><td><a href="credential-and-password-tools.md">credential-and-password-tools.md</a></td></tr><tr><td><h3><i class="fa-book-open" style="color:$primary;">:book-open:</i></h3></td><td><h4>Bug Bounty Research</h4></td><td>Public writeups, exploit references, vulnerability databases, methodology notes, and research sources.</td><td><a href="bug-bounty-and-research-resources.md">bug-bounty-and-research-resources.md</a></td></tr><tr><td><h3><i class="fa-desktop" style="color:$primary;">:desktop:</i></h3></td><td><h4>Windows Tools</h4></td><td>Windows enumeration, BloodHound, SharpHound, local privilege checks, and AD attack path support.</td><td><a href="tools-windows">tools-windows</a></td></tr><tr><td><h3><i class="fa-linux" style="color:$primary;">:linux:</i></h3></td><td><h4>Linux Tools</h4></td><td>Linux enumeration, GTFOBins, LinPEAS, LinEnum, Smart Enumeration, and exploit suggestion workflows.</td><td><a href="tools-linux-privilege-escalation">tools-linux-privilege-escalation</a></td></tr></tbody></table>
 
-* **Web application testing:** Burp Suite, SQLMap, WMAP, WAFW00F, PayloadsAllTheThings, and reverse shell payload references.
-* **Exploitation and post-exploitation:** Metasploit, Searchsploit, Exploit-DB, Rapid7 module references, and payload generation workflows.
-* **Enumeration and discovery:** DNS enumeration tools, Git-Dumper, Nessus, Windows enumeration, BloodHound, SharpHound, and Linux local enumeration tools.
-* **Privilege escalation support:** LinPEAS, WinPEAS, GTFOBins, Linux Exploit Suggester, PrivescCheck, LOLBAS, and Smart Enumeration.
-* **OSINT and research:** maps, satellite imagery, reverse image search, metadata analysis, social media discovery, people lookup, breach intelligence, and website monitoring.
+## Core Standalone Tools
 
-## Core Tools
+<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-database" style="color:$primary;">:database:</i></h3></td><td><h4>SQLMap</h4></td><td>Automated SQL injection detection, DBMS fingerprinting, dumping, and validation support.</td><td><a href="sqlmap">sqlmap</a></td></tr><tr><td><h3><i class="fa-bug" style="color:$primary;">:bug:</i></h3></td><td><h4>Burp Suite</h4></td><td>Web proxy, Repeater, Intruder, Comparer, and manual application testing workflow.</td><td><a href="burpsuite.md">burpsuite.md</a></td></tr><tr><td><h3><i class="fa-magnifying-glass" style="color:$primary;">:magnifying-glass:</i></h3></td><td><h4>Searchsploit</h4></td><td>Local exploit and Exploit-DB searching for vulnerability research.</td><td><a href="searchsploit.md">searchsploit.md</a></td></tr><tr><td><h3><i class="fa-code-branch" style="color:$primary;">:code-branch:</i></h3></td><td><h4>Git-Dumper</h4></td><td>Recovery and review of exposed Git repositories on web targets.</td><td><a href="git-dumper.md">git-dumper.md</a></td></tr><tr><td><h3><i class="fa-shield-halved" style="color:$primary;">:shield-halved:</i></h3></td><td><h4>Nessus</h4></td><td>Network and system vulnerability scanning with evidence-focused validation.</td><td><a href="nessus-scan-network-and-system.md">nessus-scan-network-and-system.md</a></td></tr><tr><td><h3><i class="fa-earth-americas" style="color:$primary;">:earth-americas:</i></h3></td><td><h4>DNS Enumeration</h4></td><td>Tools and methods to discover zones, hosts, records, and subdomains.</td><td><a href="dns-enumeration">dns-enumeration</a></td></tr><tr><td><h3><i class="fa-user-tag" style="color:$primary;">:user-tag:</i></h3></td><td><h4>Phishing and Username Tools</h4></td><td>Username generation and naming-pattern resources for authorized assessments.</td><td><a href="phishing-and-username-tools.md">phishing-and-username-tools.md</a></td></tr></tbody></table>
 
-<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-rocket" style="color:$primary;">:rocket:</i></h3></td><td><h4>Metasploit</h4></td><td>Exploitation framework, modules, payloads, and post-exploitation.</td><td><a href="metasploit">metasploit</a></td></tr><tr><td><h3><i class="fa-database" style="color:$primary;">:database:</i></h3></td><td><h4>SQLMap</h4></td><td>Automated SQL injection detection and exploitation.</td><td><a href="sqlmap">sqlmap</a></td></tr><tr><td><h3><i class="fa-bug" style="color:$primary;">:bug:</i></h3></td><td><h4>Burp Suite</h4></td><td>Web proxy, Repeater, Intruder, and application testing workflow.</td><td><a href="burpsuite.md">burpsuite.md</a></td></tr><tr><td><h3><i class="fa-magnifying-glass" style="color:$primary;">:magnifying-glass:</i></h3></td><td><h4>Searchsploit</h4></td><td>Local exploit and Exploit-DB reference searching.</td><td><a href="searchsploit.md">searchsploit.md</a></td></tr><tr><td><h3><i class="fa-code-branch" style="color:$primary;">:code-branch:</i></h3></td><td><h4>Git-Dumper</h4></td><td>Recovery of exposed Git repositories on web targets.</td><td><a href="git-dumper.md">git-dumper.md</a></td></tr><tr><td><h3><i class="fa-shield-halved" style="color:$primary;">:shield-halved:</i></h3></td><td><h4>Nessus</h4></td><td>Network and system vulnerability scanning.</td><td><a href="nessus-scan-network-and-system.md">nessus-scan-network-and-system.md</a></td></tr><tr><td><h3><i class="fa-globe" style="color:$primary;">:globe:</i></h3></td><td><h4>WMAP</h4></td><td>Web vulnerability scanning from Metasploit.</td><td><a href="wmap-scan-web-vulnerabilities.md">wmap-scan-web-vulnerabilities.md</a></td></tr><tr><td><h3><i class="fa-network-wired" style="color:$primary;">:network-wired:</i></h3></td><td><h4>DNS Enumeration</h4></td><td>Tools and methods to discover zones, hosts, and subdomains.</td><td><a href="dns-enumeration">dns-enumeration</a></td></tr><tr><td><h3><i class="fa-compass" style="color:$primary;">:compass:</i></h3></td><td><h4>OSINT and Research Tools</h4></td><td>Maps, imagery, social media, people lookup, breach research, websites, and infrastructure monitoring.</td><td><a href="osint-and-research-tools">osint-and-research-tools</a></td></tr></tbody></table>
+## Workflow
 
-## External References
+1. Start with discovery: DNS, web profiling, service enumeration, OSINT, and vulnerability scanning.
+2. Move into validation: Burp Suite, SQLMap, protocol-specific tools, exploit research, and manual checks.
+3. Use exploitation frameworks only when they match a verified issue and the expected impact is clear.
+4. Keep credentials, payloads, privilege escalation helpers, and research references in their dedicated categories.
+5. Record exact versions, commands, screenshots, payloads, and evidence so findings can be reproduced later.
 
-<table data-view="cards" data-full-width="false" data-search="true"><thead><tr><th>Image</th><th>Name</th><th>Description</th><th>Official Link</th></tr></thead><tbody><tr><td><em>Image placeholder</em></td><td><strong>Crackstation</strong></td><td>Fast lookup and cracking of known hashes.</td><td><a href="https://crackstation.net/">https://crackstation.net/</a></td></tr><tr><td><em>Image placeholder</em></td><td><strong>Reverse Shell Generator</strong></td><td>Reverse shell generation for common environments.</td><td><a href="https://www.revshells.com/">https://www.revshells.com/</a></td></tr><tr><td><em>Image placeholder</em></td><td><strong>Exploit-DB</strong></td><td>Public exploits, proof-of-concept code, and CVE references.</td><td><a href="https://www.exploit-db.com/">https://www.exploit-db.com/</a></td></tr><tr><td><em>Image placeholder</em></td><td><strong>Rapid7</strong></td><td>Modules, security advisories, and exposure references.</td><td><a href="https://www.rapid7.com/db/">https://www.rapid7.com/db/</a></td></tr><tr><td><em>Image placeholder</em></td><td><strong>HackTricks</strong></td><td>Playbooks and attack paths for many environments.</td><td><a href="https://book.hacktricks.xyz/">https://book.hacktricks.xyz/</a></td></tr><tr><td><em>Image placeholder</em></td><td><strong>WAFW00F</strong></td><td>Fast web application firewall detection.</td><td><a href="https://github.com/EnableSecurity/wafw00f">https://github.com/EnableSecurity/wafw00f</a></td></tr><tr><td><em>Image placeholder</em></td><td><strong>PayloadsAllTheThings</strong></td><td>Payloads, bypasses, and vulnerability references.</td><td><a href="https://github.com/swisskyrepo/PayloadsAllTheThings">https://github.com/swisskyrepo/PayloadsAllTheThings</a></td></tr><tr><td><em>Image placeholder</em></td><td><strong>Aware Online OSINT</strong></td><td>Public information search and identity correlation resources.</td><td><a href="https://www.aware-online.com/en/osint-tools/people-search-tool/">https://www.aware-online.com/en/osint-tools/people-search-tool/</a></td></tr><tr><td><em>Image placeholder</em></td><td><strong>Default Passwords</strong></td><td>Default credential lookup for products and services.</td><td><a href="https://default-password.info/">https://default-password.info/</a></td></tr><tr><td><em>Image placeholder</em></td><td><strong>theHarvester</strong></td><td>Collection of emails, hosts, and public OSINT data.</td><td><a href="https://github.com/laramies/theHarvester">https://github.com/laramies/theHarvester</a></td></tr></tbody></table>
+## Navigation Guide
 
-## Recommended Tooling Paths
-
-* [Burp Suite](burpsuite.md) and [SQLMap](sqlmap/README.md) for web application testing and SQL injection validation.
-* [Metasploit](metasploit/README.md), [Searchsploit](searchsploit.md), and Exploit-DB for exploit research and module-driven validation.
-* [Nessus](nessus-scan-network-and-system.md), [DNS Enumeration](dns-enumeration/README.md), and [Git-Dumper](git-dumper.md) for exposure discovery.
-* [Windows Tools](tools-windows/README.md), [BloodHound](tools-windows/bloodhound-tool/README.md), and [Linux Privilege Escalation Tools](tools-linux-privilege-escalation/README.md) for local enumeration and attack path analysis.
-* [OSINT and Research Tools](osint-and-research-tools/README.md) for external research resources grouped by maps, imagery, social platforms, people lookup, breaches, and websites.
+* Use [Web Recon and Bypass Resources](web-recon-and-bypass-resources.md) for fuzzing, profiling, payload references, WAF detection, and web bypass material.
+* Use [Network Service Assessment Tools](network-service-assessment-tools.md) for SMB, Kerberos, LDAP, SNMP, NFS, RPC, and authentication testing utilities.
+* Use [Credential and Password Tools](credential-and-password-tools.md) for breach checks, hash lookup, cracking support, default credentials, and wordlists.
+* Use [OSINT and Research Tools](osint-and-research-tools/README.md) for public-source research, people lookup, breaches, infrastructure, maps, images, and social platforms.
+* Use [Bug Bounty and Research Resources](bug-bounty-and-research-resources.md) for writeups, vulnerability databases, exploit references, and broad research sources.
+* Use [Windows Tools](tools-windows/README.md) and [Linux Tools](tools-linux-privilege-escalation/README.md) for local enumeration and privilege escalation support.

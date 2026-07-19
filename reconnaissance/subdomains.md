@@ -93,6 +93,6 @@ This command will display all indexed subdomains of **website.com** using Google
 
 <figure><img src="../.gitbook/assets/{DBF2DD2D-392C-4C3E-AAD8-6F31141AFD5F}.png" alt=""><figcaption></figcaption></figure>
 
-## **Phonebook :**
+## Additional OSINT Resources
 
-> You can use [**Phonebook** ](https://phonebook.cz/) to directly search for subdomains or domains related to a business or website. This service provides details about the target organization's public online resources.
+Phonebook and other public OSINT resources are centralized in [People and Breach Research](../hacking-tools/osint-and-research-tools/people-and-breach-research.md).
