@@ -27,7 +27,7 @@ layout:
 
 ### XSS on Gitea (v1.22.0)
 
-Sur `http://localhost:3000` ➜ **Gitea** accessible.
+On `http://localhost:3000` -> **Gitea** is accessible.
 
 <figure><img src="../../.gitbook/assets/{1879616B-7399-4046-AD97-B5758EB0CB84}.png" alt=""><figcaption></figcaption></figure>
 

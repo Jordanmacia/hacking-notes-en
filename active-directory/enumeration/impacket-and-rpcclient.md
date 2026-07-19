@@ -24,7 +24,7 @@ layout:
 
 # Impacket and rpcclient
 
-### Configuration DNS locale
+### Local DNS Configuration
 
 On the Linux machine, we add the DNS resolutions in `/etc/hosts`:
 

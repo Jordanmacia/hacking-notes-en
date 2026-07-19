@@ -29,7 +29,7 @@ layout:
   actions:
     visible: true
 ---
-# GraphQL
+# GraphQL Attacks
 
 GraphQL notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

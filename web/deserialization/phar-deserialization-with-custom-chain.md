@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   PHAR Deserialization with Customized Chain notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: box-open
@@ -294,7 +294,7 @@ string(216) "O:14:"CustomTemplate":1:{s:18:"template_file_path";O:4:"Blog":2:{s:
 ```
 {% endcode %}
 
-* Upload de `out.jpg` comme avatar
+* Upload `out.jpg` as the avatar
 
 <figure><img src="../../.gitbook/assets/image (243).png" alt=""><figcaption></figcaption></figure>
 

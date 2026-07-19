@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   Authentication Bypass via Information Disclosure notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: eye
@@ -71,7 +71,7 @@ X-Custom-Ip-Authorization: 127.0.0.1
 the server considers the request local. /
 The administration interface then becomes accessible without additional authentication.
 
-**Exploitation finale**
+**Final Exploitation**
 
 Once connected to the administration panel, it is possible to remove the target user by accessing the following URL:
 

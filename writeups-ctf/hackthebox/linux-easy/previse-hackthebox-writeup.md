@@ -149,7 +149,7 @@ $output = exec("/usr/bin/python /opt/scripts/log_process.py {$_POST['delim']}");
 
 <figure><img src="../../../.gitbook/assets/image (659).png" alt=""><figcaption></figcaption></figure>
 
-### **Exploitation de la Command Injection (RCE)**
+### **Command Injection Exploitation (RCE)**
 
 <figure><img src="../../../.gitbook/assets/{EBF128BE-7EE2-48A5-B5B0-F293CF9B9F65}.png" alt=""><figcaption></figcaption></figure>
 
@@ -257,7 +257,7 @@ select username, password from accounts;
 
 <figure><img src="../../../.gitbook/assets/image (664).png" alt="" width="563"><figcaption></figcaption></figure>
 
-### **Cracking du Hash**
+### **Hash Cracking**
 
 We use Hashcat to decrypt it:
 

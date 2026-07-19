@@ -124,7 +124,7 @@ When we attempt a basic SQL injection, it succeeds and we receive the same error
 
 We check this assumption by running a conditional injection using the `substring` function to extract the first letters of the database name.
 
-Exemples d'injection :
+Injection examples:
 
 * Test the first letter of the database name:/
   `dwwdw' or substring(database(),1,1)='u'-- -`

@@ -72,7 +72,7 @@ window.addEventListener('message', function(e) {
 
 Sending a stringed JSON message allows the script to interpret the requested action.
 
-Charger une URL normale :
+Load a normal URL:
 
 ```javascript
 window.postMessage(JSON.stringify({

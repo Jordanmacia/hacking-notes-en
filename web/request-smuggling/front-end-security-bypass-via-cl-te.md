@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   Front-End Security Bypass via CL.TE notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
@@ -39,7 +39,7 @@ The goal is to **smuggle a request** to the backend allowing access to the admin
 
 The front-end interprets  Content-Length, while the back-end uses  Transfer-Encoding.
 
-Payload de base CL.TE :
+Basic CL.TE Payload:
 
 ```http
 POST / HTTP/1.1

@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   Front-End Security Bypass via TE.CL notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
@@ -76,7 +76,7 @@ test=testing
 
 ```
 
-#### **Ajustement Des Tailles**
+#### **Size Adjustment**
 
 A minimum `Content-Length` on the front-end side is fixed, followed by a chunk containing the smuggled query:
 

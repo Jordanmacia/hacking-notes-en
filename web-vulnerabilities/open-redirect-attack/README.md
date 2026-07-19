@@ -29,6 +29,6 @@ Open Redirect Attacks notes for web application penetration testing, exploitatio
 
 ## Notes
 
-* [Open Redirect Without Protection](open-redirect-aucune-protection-pentesting-web.md)
+* [Open Redirect Without Protection](open-redirect-no-protection-pentesting-web.md)
 * [Open Redirect Block .](open-redirect-block-.-pentesting-web.md)
 * [Open Redirect Block](open-redirect-block-pentesting-web.md)

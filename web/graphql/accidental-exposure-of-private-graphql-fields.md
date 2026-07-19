@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   Accidental Exposure of Private GraphQL Fields notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: diagram-project
@@ -149,7 +149,7 @@ By sending requests to **Target → Site map**, several requests appear (about 5
 
 <figure><img src="../../.gitbook/assets/{0DFE5367-C789-4545-B1C4-217E80A633D8}.png" alt=""><figcaption></figcaption></figure>
 
-Une query ressort : **`getUser`**.
+One query stands out: **`getUser`**.
 
 <figure><img src="../../.gitbook/assets/{616BB823-8239-4448-9C7C-533E21AAEBD9}.png" alt=""><figcaption></figcaption></figure>
 

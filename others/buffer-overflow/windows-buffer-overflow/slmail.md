@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   SLMail Windows buffer overflow notes for POP3 fuzzing, offset discovery, JMP ESP
   selection, shellcode delivery, and exploit validation.
@@ -23,11 +23,11 @@ layout:
     visible: true
 ---
 
-# SLMail
+# SLMail Buffer Overflow
 
 <details>
 
-<summary>Installation de l'environnement Buffer Overflow</summary>
+<summary>Buffer Overflow Environment Installation</summary>
 
 1. Download the machine [Windows 7 Basic 32 bits](https://lecrabeinfo.net/telecharger/windows-7-edition-familiale-basique-sp1-x86):
 2. Inside the machine, download the [debugger ](https://www.immunityinc.com/products/debugger/):
@@ -39,7 +39,7 @@ bcdedit.exe /set {current} nx AlwaysOff
 
 4. Copy this [script ](https://www.immunityinc.com/products/debugger/) to a.py file:
 5. Paste the script into `c:/Program Files/Immunity Inc/Immunity Debugger/PyCommands`
-6. Finalement on devra installer [slmail](https://slmail.software.informer.com/download/) :
+6. Finally, install [slmail](https://slmail.software.informer.com/download/):
 
 ![](<../../../.gitbook/assets/Pasted image 20231215185617.png>)
 

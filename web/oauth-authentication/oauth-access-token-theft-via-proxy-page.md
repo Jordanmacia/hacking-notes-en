@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   OAuth Access Token Theft via Proxy Page notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
@@ -94,7 +94,7 @@ Key Points:
 
 The comment form can therefore be used as **proxy page**.
 
-**Exploitation via OAuth (flux implicite)**
+**OAuth Exploitation via Implicit Flow**
 
 The OAuth redirect is modified to point to the comment form:
 

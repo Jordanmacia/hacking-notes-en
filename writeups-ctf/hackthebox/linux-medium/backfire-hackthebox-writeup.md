@@ -155,10 +155,10 @@ The user **ilya** allows you to connect to the target machine.
 
 <figure><img src="../../../.gitbook/assets/image (2810).png" alt=""><figcaption></figcaption></figure>
 
-#### Traitement de la terminal
+#### Terminal Stabilization
 
 <pre class="language-bash"><code class="lang-bash">script /dev/null -c bash
-# Ctrl+Z
+Press `Ctrl+Z`, then stabilize the terminal:
 
 stty raw -echo; fg
 reset xterm
@@ -235,7 +235,7 @@ On port 7096 we find the HardHat CMS.
 
 <figure><img src="../../../.gitbook/assets/{CAF9B213-D2BF-438F-920E-62388C3679DA}.png" alt=""><figcaption></figcaption></figure>
 
-### **Bypass d'authentification HardHat C2 :**
+### **HardHat C2 Authentication Bypass**
 
 {% embed url="https://blog.sth.sh/hardhatc2-0-days-rce-authn-bypass-96ba683d9dd7" %}
 

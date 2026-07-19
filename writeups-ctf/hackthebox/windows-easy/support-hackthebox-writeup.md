@@ -217,7 +217,7 @@ enumdomgroups
 
 <figure><img src="../../../.gitbook/assets/image (1543).png" alt=""><figcaption></figcaption></figure>
 
-#### Description des users:
+#### User Descriptions:
 
 ```bash
 querydispinfo
@@ -281,7 +281,7 @@ Connect to the target system via Evil-WinRM using the identified information obt
 
 <figure><img src="../../../.gitbook/assets/image (1548).png" alt=""><figcaption></figcaption></figure>
 
-## Privilege Elevation <a href="#elevation-de-privilege" id="elevation-de-privilege"></a>
+## Privilege Escalation
 
 ### **Review of current privileges:**<br>
 
@@ -381,7 +381,7 @@ impacket-psexec -k dc.support.htb
 
 <figure><img src="../../../.gitbook/assets/image (2150).png" alt=""><figcaption></figcaption></figure>
 
-### Flag finale :)
+### Final Flag :)
 
 <figure><img src="../../../.gitbook/assets/image (2151).png" alt=""><figcaption></figcaption></figure>
 

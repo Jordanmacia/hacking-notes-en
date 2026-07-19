@@ -29,7 +29,7 @@ layout:
 
 ```bash
 script /dev/null -c bash
-#contrôle Z
+#Ctrl+Z
 
 stty raw -echo; fg
 reset xterm
@@ -40,7 +40,7 @@ stty rows 44 columns 184
 
 ```bash
 python3 -c 'import pty; pty.spawn("/bin/bash")'
-#contrôle Z
+#Ctrl+Z
 
 stty raw -echo; fg
 reset xterm

@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   OAuth Account Hijacking via redirect_uri notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
@@ -76,7 +76,7 @@ redirect_uri=https://test.com/oauth-callback
 
 <figure><img src="../../.gitbook/assets/{406946D8-98A3-400F-ABE7-E4D9FD190DD4}.png" alt=""><figcaption></figcaption></figure>
 
-on observe que :
+the following behavior is observed:
 
 * OAuth supplier redirects well to this field
 * **OAuth** authorization code is included in the redirect URL

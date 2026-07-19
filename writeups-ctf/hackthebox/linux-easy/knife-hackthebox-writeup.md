@@ -99,7 +99,7 @@ whatweb http://10.10.10.242
 
 ## **Exploitation - RCE via `User-Agent`**
 
-on trouve une vulnerabilite associe au user-agent de php de cette version
+A vulnerability associated with the PHP user agent for this version is identified.
 
 {% embed url="https://www.exploit-db.com/exploits/49933" %}
 

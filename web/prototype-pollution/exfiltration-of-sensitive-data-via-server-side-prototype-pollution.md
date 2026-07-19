@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   Exfiltration of Sensitive Data via Server Side Prototype Pollution notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code-branch
@@ -73,7 +73,7 @@ Request sent:
 
 **Confirmation of pollution**
 
-The server response confirms `Object.prototype` pollution and elevation of privileges:
+The server response confirms `Object.prototype` pollution and privilege escalation:
 
 ```json
 {

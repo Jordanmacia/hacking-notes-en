@@ -4,7 +4,7 @@ description: >-
 icon: terminal
 ---
 
-# Sudoers
+# Sudoers Privilege Escalation
 
 Sudoers privilege escalation starts with the commands a user can run through `sudo`. Misconfigured binaries, unsafe script arguments, symlink handling, and vulnerable sudo versions can turn limited sudo rights into a root shell.
 

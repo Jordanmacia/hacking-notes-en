@@ -46,7 +46,7 @@ The target page listens to posted messages and treats the received data as a URL
 window.postMessage('https://jord4n.pro', '*');
 ```
 
-provoque bien une redirection sur `https://jord4n.pro`.
+successfully triggers a redirect to `https://jord4n.pro`.
 
 <figure><img src="../../.gitbook/assets/image (3077).png" alt=""><figcaption></figcaption></figure>
 

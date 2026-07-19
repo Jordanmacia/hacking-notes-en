@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   Low-Level Logic Failure notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: lightbulb
@@ -89,7 +89,7 @@ To obtain an amount ** above $0 and below $100**, the following calculation is m
 Batch submission (`quantity = 99`):
 
 ```bash
-10 484 / 99 ≈ 105 envois
+10,484 / 99 ≈ 105 requests
 ```
 
 **Final Cart Composition**

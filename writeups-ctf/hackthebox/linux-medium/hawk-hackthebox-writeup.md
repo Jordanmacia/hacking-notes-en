@@ -178,7 +178,7 @@ whatweb 10.10.10.102
 
 <figure><img src="../../../.gitbook/assets/image (2678).png" alt=""><figcaption></figcaption></figure>
 
-**Authentification - Access with password**
+**Authentication - Access with Password**
 
 Try to connect with the `PencilKeyboardScanner123` password for the user `admin` and authentication succeeds.
 
@@ -231,7 +231,7 @@ python3 drupa7-CVE-2018-7602.py admin PencilKeyboardScanner123 http://10.10.10.1
 
 <div data-full-width="true"><figure><img src="../../../.gitbook/assets/image (870).png" alt=""><figcaption></figcaption></figure></div>
 
-**Traitement terminal**/
+**Terminal Stabilization**
 To manage the terminal, the following commands are used:
 
 ```bash

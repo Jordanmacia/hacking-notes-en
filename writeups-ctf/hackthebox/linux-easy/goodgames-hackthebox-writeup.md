@@ -106,7 +106,7 @@ We use Gobuster to search directories on the site:
 gobuster dir -u http://GoodGames.htb -w /usr/share/SecLists/Discovery/Web-Content/directory-list-2.3-medium.txt -t 100 --exclude-length 9265
 ```
 
-on trouve un repertoire signup
+We find a signup directory.
 
 <figure><img src="../../../.gitbook/assets/image (1313).png" alt=""><figcaption></figcaption></figure>
 
@@ -118,7 +118,7 @@ Using **Burp Suite**, we can intercept the request allowing us to test SQL injec
 
 <figure><img src="../../../.gitbook/assets/image (1316).png" alt=""><figcaption></figcaption></figure>
 
-### Injection SQL de Base:
+### Basic SQL Injection:
 
 To bypass authentication with a simple injection, we use:
 
@@ -166,7 +166,7 @@ Result: `information_schema`, `main`
 
 <figure><img src="../../../.gitbook/assets/image (1326).png" alt=""><figcaption></figcaption></figure>
 
-#### Lister les Tables
+#### List Tables
 
 After identifying the `main` database, we list the tables in this database to explore the stored structures:
 
@@ -180,7 +180,7 @@ Tables found: `blog`, `blog_comments`, `users`.
 
 <figure><img src="../../../.gitbook/assets/image (1327).png" alt=""><figcaption></figcaption></figure>
 
-Lister les Colonnes d'une Table
+List the Columns of a Table
 
 For the `users` table, we list the available columns:
 

@@ -85,7 +85,7 @@ When `ORDER BY N` causes an error, the number of columns is `< N`.
       ```
 * If some columns require numerical types, leave `NULL` for them and place the text only in the candidate column.
 
-#### 5) Si Un WAF / Filtrage Bloque `UNION`
+#### 5) If a WAF / Filter Blocks `UNION`
 
 * Vary comment / spacing: `-- -`, `--`, `/*... */`.
 * Build the chain via functions (e.g. `CONCAT('P','jNkGQ')`) to bypass strict normalization.

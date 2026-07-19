@@ -163,7 +163,7 @@ An attempt to create a shell reverse service is made with `sc.exe`, but without 
 **VMTools service modification**/
 To operate an existing service, `nc.exe` is transferred to the target machine, then the `VMTools` service is modified to run a shell reverse:
 
-* **Transfert de Netcat**
+* **Netcat Transfer**
 
 ```bash
 cp /home/jordan/Desktop/htb/artic/scripts/netcat/nc.exe .

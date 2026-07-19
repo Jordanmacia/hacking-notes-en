@@ -51,7 +51,7 @@ Observations and approach (reworded)
 
 <figure><img src="../../.gitbook/assets/{CF497047-9854-4EB4-ABF3-0C2C4E2A8C28}.png" alt=""><figcaption></figcaption></figure>
 
-Preuve de concept final (exfiltration via redirection)
+Final Proof of Concept (exfiltration via redirection)
 
 * We build a URL that injects the custom tag with a `onfocus` calling `alert(document.cookie)` and force the focus by `tabindex=1`.
 * Example payload to send to the victim (injection URL-encoded in the `search` parameter):

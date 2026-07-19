@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   JWT Authentication Bypass via JKU Parameter Injection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: id-card
@@ -121,7 +121,7 @@ The **kid** field is updated to match that of the hosted JWK, and the **jku** po
 
 <figure><img src="../../.gitbook/assets/image (140).png" alt=""><figcaption></figcaption></figure>
 
-**Signature and elevation of privileges**
+**Signature and Privilege Escalation**
 
 The JWT is signed with the **private key** corresponding to the public key displayed.
 

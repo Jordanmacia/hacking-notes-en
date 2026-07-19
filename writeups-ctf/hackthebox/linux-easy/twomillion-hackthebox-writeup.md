@@ -155,7 +155,7 @@ We use this code to create an account on the site.
 
 <figure><img src="../../../.gitbook/assets/image (3025).png" alt="" width="389"><figcaption></figcaption></figure>
 
-## Exploitation de l'API HACKTHEBOX
+## HackTheBox API Exploitation
 
 <figure><img src="../../../.gitbook/assets/image (3026).png" alt=""><figcaption></figcaption></figure>
 
@@ -322,7 +322,7 @@ When connecting, a message informs us of the presence of a **new email**. By rea
 This message puts us on the trail of a **known vulnerability in OverlayFS**:/
 **CVE-2023-0386** – a local privilege escalation vulnerability in the Linux kernel.
 
-## Exploitation de CVE-2023-0386 – OverlayFS Privilege Escalation
+## CVE-2023-0386 Exploitation - OverlayFS Privilege Escalation
 
 > OverlayFS allows you to overlay file systems. In some versions of the Linux kernel, poor capacity management allows an unprivileged user to execute code with **root rights**.
 

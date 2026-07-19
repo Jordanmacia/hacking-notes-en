@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   Remote Code Execution via Server Side Prototype Pollution notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code-branch
@@ -105,7 +105,7 @@ Key observation: in the background, it seems that a Node.js process launches the
 
 {% embed URL="https://nodejs.org/api/child_process.HTML" %}
 
-#### Exploitation : Injecter Des Arguments Node via `execArgv`
+#### Exploitation: Inject Node Arguments via `execArgv`
 
 In Node.js, some executions can pass arguments to runtime via `execArgv`. /
 Idea: pollute `Object.prototype.execArgv` to inject a `--eval=...` that executes a system command via `child_process.execSync`.

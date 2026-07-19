@@ -258,7 +258,7 @@ python2 iis6webdav.py 10.10.10.14 80 10.10.14.32 443
 
 ## Privilege Escalation
 
-### Kernel Exploitation - Windows Server 2003 <a href="#exploitation-du-kernel-windows-server-2003" id="exploitation-du-kernel-windows-server-2003"></a>
+### Kernel Exploitation - Windows Server 2003 <a href="#windows-server-2003-kernel-exploitation" id="windows-server-2003-kernel-exploitation"></a>
 
 By running the `systeminfo` command, we find that the target equipment is running under **Windows Server 2003**, an obsolete and vulnerable operating system:
 

@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   Rate Limit Bypass via Race Condition notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: stopwatch
@@ -129,7 +129,7 @@ Observation: By sending in parallel, **the blocking does not occur** in this cas
 
 <figure><img src="../../.gitbook/assets/{A72871DD-FBA1-4E1B-A2E5-5140404D9120}.png" alt=""><figcaption></figcaption></figure>
 
-* Choix du script **`race single packet attack.py`**.
+* Select the **`race single packet attack.py`** script.
 
 <figure><img src="../../.gitbook/assets/{9F0CF1A4-47D8-4629-A43D-73672EC2D55E}.png" alt=""><figcaption></figcaption></figure>
 

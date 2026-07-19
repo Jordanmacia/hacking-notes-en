@@ -134,7 +134,7 @@ Result: `mysql,information_schema,performance_schema,sys, november`
 
 <figure><img src="../../../.gitbook/assets/image (2745).png" alt=""><figcaption></figcaption></figure>
 
-Lister les tables de `november` :
+List the tables in `november`:
 
 ```sql
 jordan' union select group_concat(table_name) from information_schema.tables where table_schema='november'-- -
@@ -142,7 +142,7 @@ jordan' union select group_concat(table_name) from information_schema.tables whe
 
 <figure><img src="../../../.gitbook/assets/image (2746).png" alt=""><figcaption></figcaption></figure>
 
-Lister les colonnes de la table `players` :
+List the columns in the `players` table:
 
 ```sql
 jordan' union select group_concat(column_name) from information_schema.columns where table_schema='november' and table_name='players' -- -
@@ -259,7 +259,7 @@ If you look at the `firewall.php` file, you notice that it recovers the `HTTP_X_
 
 Since this variable can be controlled via an HTTP request, we can inject an arbitrary command.
 
-**rxploitation**
+**Exploitation**
 
 As this is an HTTP header, we can inject a command, for example using `curl` to contact our web server.
 
@@ -299,7 +299,7 @@ Once connected, we are the user `www-data`.
 
 <figure><img src="../../../.gitbook/assets/image (2754).png" alt=""><figcaption></figcaption></figure>
 
-#### Traitement Terminal
+#### Terminal Stabilization
 
 ```bash
 script /dev/null -c bash

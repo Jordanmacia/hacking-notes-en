@@ -36,7 +36,7 @@ Each process launched on behalf of this user receives a copy of this token.
 
 #### Content of a token
 
-Un token peut contenir :
+A token can contain:
 
 * the user's SID;
 * group SIDs;

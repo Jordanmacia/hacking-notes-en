@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   Server-Side Parameter Pollution in a REST URL notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: plug
@@ -186,7 +186,7 @@ csrf=CiKtg4vkiqLtNS3lAtIhUaMNSuOfnjh1&username=../../../../administrator%23
 ```
 {% endcode %}
 
-me deucle openapi.jsojn con mucho length
+It returns `openapi.json` with a large response length.
 
 <figure><img src="../../.gitbook/assets/{B2BA4C55-BA6E-47B8-BFE7-1DE9A39BFF09}.png" alt=""><figcaption></figcaption></figure>
 

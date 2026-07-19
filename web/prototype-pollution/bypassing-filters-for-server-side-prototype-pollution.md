@@ -72,7 +72,7 @@ Instead of using `__proto__`, use:
 
 * `constructor` → `prototype`
 
-Payload de test (preuve de concept) :
+Test Payload (Proof of Concept):
 
 ```json
 {
@@ -87,7 +87,7 @@ Payload de test (preuve de concept) :
 
 This payload is accepted, which confirms that the filter is bypassable
 
-#### Escalade : Pollution De `isAdmin`
+#### Escalation: `isAdmin` Pollution
 
 `foo` is replaced by a useful lab property, here `isAdmin`:
 

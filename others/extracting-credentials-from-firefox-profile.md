@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   Firefox credential extraction notes for locating browser profiles, recovering saved
   logins, handling key databases, and auditing exposed user secrets.
@@ -25,7 +25,7 @@ layout:
 
 # Extracting Firefox profile credentials
 
-## **Extraction des Credentials Firefox**
+## **Firefox Credential Extraction**
 
 In Ayush's `.mozilla` folder, we find `key4.db` and `logins.json`.
 

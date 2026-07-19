@@ -47,7 +47,7 @@ layout:
     visible: true
 ---
 
-# Tools
+# Hacking Tools
 
 Offensive security tools are useful only when they support a clear testing workflow: enumerate, validate, exploit, document, and keep evidence reproducible. This section groups scanners, exploitation frameworks, web testing tools, enumeration helpers, and external references used during penetration tests, CTF labs, and internal security assessments.
 

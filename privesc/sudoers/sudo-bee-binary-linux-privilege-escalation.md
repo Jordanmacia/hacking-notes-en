@@ -32,7 +32,7 @@ We can run **/usr/local/bin/bee** as root.
 
 <figure><img src="../../.gitbook/assets/image (645).png" alt=""><figcaption></figcaption></figure>
 
-**Analyse de Bee**
+**Bee Analysis**
 
 {% hint style="info" %}
 Bee is an administration tool for **Backdrop CMS**, similar to **Drush** for Drupal. It allows the execution of various commands.

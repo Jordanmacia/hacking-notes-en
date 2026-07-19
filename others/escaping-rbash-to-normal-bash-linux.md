@@ -39,7 +39,7 @@ ssh mindy@10.10.10.51 -t "bash --noprofile"
 
 <figure><img src="../.gitbook/assets/image (2593).png" alt=""><figcaption></figcaption></figure>
 
-### **Contournement de rbash - tar**
+### **rbash Bypass - tar**
 
 We log in as Ayush, but we are limited to a `rbash` shell.
 

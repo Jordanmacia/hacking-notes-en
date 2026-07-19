@@ -23,7 +23,7 @@ layout:
     visible: true
 ---
 
-# Nmap
+# Nmap Reconnaissance
 
 Nmap is used during reconnaissance to identify live hosts, open ports, service versions, operating systems, NSE script results, and potential attack paths.
 

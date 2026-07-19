@@ -29,7 +29,7 @@ find / -perm -4000 2>/dev/null
 
 <figure><img src="../../.gitbook/assets/image (886).png" alt=""><figcaption></figcaption></figure>
 
-#### Identification de Nmap
+#### Nmap Identification
 
 Among the files listed we find **Nmap**.
 

@@ -152,7 +152,7 @@ We discover **dev.titanic.htb**, which we add to `/etc/hosts`.
 
 <figure><img src="../../../.gitbook/assets/image (577).png" alt="" width="563"><figcaption></figcaption></figure>
 
-## Exploitation de Gitea
+## Gitea Exploitation
 
 On the **dev** subdomain, we find a **Gitea** instance.
 
@@ -166,7 +166,7 @@ We find a password stored in plain text (database):
 
 <figure><img src="../../../.gitbook/assets/image (582).png" alt=""><figcaption></figcaption></figure>
 
-En explorant la base SQLite de Gitea, on trouve son chemin :
+While exploring the Gitea SQLite database, we find its path:
 
 <figure><img src="../../../.gitbook/assets/image (583).png" alt=""><figcaption></figcaption></figure>
 
@@ -191,7 +191,7 @@ SELECT lower_name, passwd, salt FROM user;
 
 <figure><img src="../../../.gitbook/assets/image (586).png" alt=""><figcaption></figcaption></figure>
 
-### Bruteforce des Salted Hashes
+### Salted Hash Brute Force
 
 #### Hash:
 

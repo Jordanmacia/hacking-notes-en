@@ -4,7 +4,7 @@ description: >-
 icon: docker
 ---
 
-# Docker Escape (SUID Permission Manipulation) - Linux Privilege Escalation
+# Docker SUID Escape Privilege Escalation
 
 ## What It Is
 

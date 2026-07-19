@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   XSS in a JavaScript String with Encoded Angle Brackets, Encoded Double Quotes, and Escaped Apostrophe notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
@@ -21,7 +21,7 @@ layout:
   actions:
     visible: true
 ---
-# XSS in a JavaScript String with Encoded Angle Brackets, Encoded Double Quotes, and Escaped Apostrophe
+# XSS in JavaScript String Encoding
 
 ### Reflected XSS Into a JavaScript String with Angle Brackets and Double Quotes HTML-encoded and Single Quotes Escaped
 

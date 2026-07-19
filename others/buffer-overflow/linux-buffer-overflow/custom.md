@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   Custom Linux buffer overflow notes for building exploits, controlling execution flow,
   crafting payloads, and documenting memory corruption methodology.
@@ -23,7 +23,7 @@ layout:
     visible: true
 ---
 
-# Custom
+# Custom Linux Buffer Overflow
 
 ## First example of custom binary (Pdmenu/exim):
 
@@ -91,7 +91,7 @@ layout:
 
 </details>
 
-> The second example concerns a **Buffer Overflow** in a custom [binaire](https://hack4u.io/wp-content/uploads/2023/04/custom) on a 32-bit Linux machine with active protections and ASLR enabled. In this case, we will focus on operating a ret2libc in a binary that has SUID permissions and is owned by root. Through buffer overflow, we will demonstrate how to inject privileged commands and, therefore, elevate user privileges.
+> The second example concerns a **Buffer Overflow** in a custom [binary](https://hack4u.io/wp-content/uploads/2023/04/custom) on a 32-bit Linux machine with active protections and ASLR enabled. In this case, we focus on exploiting ret2libc in a binary that has SUID permissions and is owned by root. Through buffer overflow, we demonstrate how to inject privileged commands and elevate user privileges.
 
 ***Buffer Overflow** involves overwriting certain system registers, and since the binary is created by the user and belongs to the root group, **it will run as a privileged user**:
 
@@ -190,7 +190,7 @@ import sys
 offset = 112
 before_eip = b"A" * 112
 
-# ret2libc -> system + exit + bin_sh
+# Custom Linux Buffer Overflow
 
 base_libc_addr = 0xb7595000
 

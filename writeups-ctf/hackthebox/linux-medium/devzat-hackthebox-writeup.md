@@ -250,7 +250,7 @@ Once again, we listen to port 443 and get an inverted shell.
 
 <figure><img src="../../../.gitbook/assets/image (1071).png" alt=""><figcaption></figcaption></figure>
 
-#### **Traitement du terminal :**
+#### **Terminal Handling:**
 
 To stabilize our session, we use the following commands:
 
@@ -271,7 +271,7 @@ We note the need for increased privileges. We need to rotate to get access to th
 
 <figure><img src="../../../.gitbook/assets/{EF5A21DE-32A7-4617-B4E1-A482FD19E514}.png" alt="" width="563"><figcaption></figcaption></figure>
 
-#### Identification des Ports Ouverts
+#### Open Port Identification
 
 First, we observe the ports opened internally using the following command:
 
@@ -287,7 +287,7 @@ Les ports ouverts sont :
 
 <figure><img src="../../../.gitbook/assets/image (1057).png" alt=""><figcaption></figcaption></figure>
 
-### Redirection de Ports (SSH)
+### Port Forwarding (SSH)
 
 We redirect internal ports to our attack machine using the user's private key and applying the right permissions:
 
@@ -311,7 +311,7 @@ nmap -sCV -p5000,8443,8086 localhost -oN targeted
 
 <figure><img src="../../../.gitbook/assets/{69CEF75F-40D1-417F-ACA3-029B008322D5}.png" alt=""><figcaption></figcaption></figure>
 
-We note that this port is linked to the same service found on port 8000, which does not allow us to further exploit this door.
+We note that this port is linked to the same service found on port 8000, which does not give us an additional exploitation path.
 
 <figure><img src="../../../.gitbook/assets/{6459213A-204C-4E09-9877-D206807DE9E4}.png" alt=""><figcaption></figcaption></figure>
 

@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   Parameter Cloaking notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: face-woozy
@@ -91,7 +91,7 @@ Adding the parameter ignored by the cache:
 /js/geolocate.js?callback=setCountryCookie=test?utm_content=z9111
 ```
 
-On observe que :
+The following behavior is observed:
 
 * The `test` value is reflected in the response
 * The cache remains unchanged

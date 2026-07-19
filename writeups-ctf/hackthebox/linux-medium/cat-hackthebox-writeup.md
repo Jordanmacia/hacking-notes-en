@@ -263,7 +263,7 @@ Services identified
 
 <figure><img src="../../../.gitbook/assets/image (2945).png" alt=""><figcaption></figcaption></figure>
 
-#### Redirection de ports
+#### Port Forwarding
 
 ```bash
 sudo ssh -L 3000:127.0.0.1:3000 -L 587:127.0.0.1:587 -L 25:127.0.0.1:25 axel@cat.htb
@@ -271,7 +271,7 @@ sudo ssh -L 3000:127.0.0.1:3000 -L 587:127.0.0.1:587 -L 25:127.0.0.1:25 axel@cat
 
 ### XSS Vulnerability in Gitea v1.22.0
 
-Sur `http://localhost:3000` ➜ **Gitea** accessible.
+On `http://localhost:3000` -> **Gitea** is accessible.
 
 <figure><img src="../../../.gitbook/assets/{1879616B-7399-4046-AD97-B5758EB0CB84}.png" alt=""><figcaption></figcaption></figure>
 
@@ -334,7 +334,7 @@ echo "PD9waHAKJHZhbGlkX3VzZXJuYW1lID0gJ2FkbWluJzsKJHZhbGlkX3Bhc3N3b3JkID0gJ0lLdz
 
 <figure><img src="../../../.gitbook/assets/image (2954).png" alt=""><figcaption></figcaption></figure>
 
-#### Escalade root
+#### Root Escalation
 
 There is a reuse of credentials for the root user
 

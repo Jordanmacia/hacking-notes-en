@@ -5,7 +5,7 @@ description: >-
 icon: radar
 ---
 
-# OSINT
+# OSINT Reconnaissance
 
 OSINT supports reconnaissance by collecting public information that can reveal users, domains, credentials, exposed files, metadata, and external attack surface.
 

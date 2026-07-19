@@ -28,7 +28,7 @@ layout:
   actions:
     visible: true
 ---
-# SSRF
+# SSRF Vulnerabilities
 
 SSRF notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

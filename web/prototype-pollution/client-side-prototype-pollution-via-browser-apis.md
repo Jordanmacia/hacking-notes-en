@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   Client-Side Prototype Pollution via Browser APIs notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code-branch
@@ -23,7 +23,7 @@ layout:
 ---
 # Client-Side Prototype Pollution via Browser APIs
 
-### Prototype Pollution En El Lado Cliente Usando APIs Del Navegador
+### Client-Side Prototype Pollution Using Browser APIs
 
 {% embed URL="https://portswigger.net/web-security/prototype-pollution/client-side/browser-apis/lab-prototype-pollution-client-side-prototype-pollution-via-browser-apis" %}
 
@@ -134,7 +134,7 @@ So if we inject the right property into `Object.prototype`, it is used as the so
 
 #### Step 1: Prove the Gadget
 
-En injectant :
+By injecting:
 
 ```bash
 /?__proto__[value]=bar

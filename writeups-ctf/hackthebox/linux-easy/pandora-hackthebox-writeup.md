@@ -171,7 +171,7 @@ By exploring the directories accessible to user `daniel`, we identified interest
 
 This directory contains the PandoraFMS website, which does not appear to be accessible directly from the outside.
 
-**Redirection de Port**
+**Port Forwarding**
 
 To access the PandoraFMS interface via our local machine, we configured an SSH tunnel:
 
@@ -181,7 +181,7 @@ ssh -L 80:127.0.0.1:80 daniel@10.10.11.136
 
 ## Exploitation Pandora FMS - SQL Injection
 
-### **SQL Injection : Hijacking de Session Admin**
+### **SQL Injection : Admin Session Hijacking**
 
 This command redirects local HTTP requests to the internal web server.
 

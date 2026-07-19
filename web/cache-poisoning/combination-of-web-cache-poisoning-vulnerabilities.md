@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   Combination of Web Cache Poisoning Vulnerabilities notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: face-woozy
@@ -35,8 +35,8 @@ We must **poison the cache of the home page** with a version that runs **`alert(
 
 On the homepage, we observe:
 
-* Une cookie `lang` (ex. `lang=es`) + `session=...`
-* Un script de traduction : **`/resources/js/translations.js`**
+* A `lang` cookie (for example, `lang=es`) + `session=...`
+* A translation script: **`/resources/js/translations.js`**
 
 {% code overflow="wrap" %}
 ```http
@@ -93,11 +93,11 @@ This script reads `lang` from cookies, then makes a `fetch()` to a JSON:
         "name": "English"
     },
     "es": {
-        "name": "español",
+        "name": "Spanish",
         "translations": {
             "Return to list": "Volver a la lista",
             "View details": "Ver detailes",
-            "Description:": "Descripción:"
+            "Description:": "Description:"
         }
     },
     "cn": {
@@ -152,7 +152,7 @@ This script reads `lang` from cookies, then makes a `fetch()` to a JSON:
         "name": "Suomalainen",
         "translations": {
             "Return to list": "Palaa luetteloon",
-            "View details": "Näytä kuvaus",
+            "View details": "View details",
             "Description:": "Kuvaus:"
         }
     },
@@ -221,11 +221,11 @@ We host on the exploit serve a fake `translations.json` containing an XSS inject
         "name": "English"
     },
     "es": {
-        "name": "español",
+        "name": "Spanish",
         "translations": {
             "Return to list": "Hola",
             "View details": "></a><img src=0 onerror=alert(document.cookie)>",
-            "Description:": "Descripción:"
+            "Description:": "Description:"
         }
     }
 }

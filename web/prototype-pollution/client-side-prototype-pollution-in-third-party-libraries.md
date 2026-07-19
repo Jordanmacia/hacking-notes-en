@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   Client-Side Prototype Pollution in Third-Party Libraries notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code-branch
@@ -39,7 +39,7 @@ Final objective:/
 
 ### Recommended Approach: Automatic Attack with DOM Invader
 
-#### Activation De DOM Invader
+#### DOM Invader Activation
 
 1. Open the built-in browser to **Burp Suite**.
 
@@ -63,7 +63,7 @@ Activer :
 
 <figure><img src="../../.gitbook/assets/image (94).png" alt=""><figcaption></figcaption></figure>
 
-#### Recherche Automatique De Gadgets
+#### Automatic Gadget Discovery
 
 1. Launch **Scan for gadgets** from DOM Invader.
 
@@ -145,7 +145,7 @@ About 3000 lines, minified code.
 
 <figure><img src="../../.gitbook/assets/image (101).png" alt=""><figcaption></figcaption></figure>
 
-### Identification Manuelle Du Gadget
+### Manual Gadget Identification
 
 #### Tracing Technique with `Object.defineProperty`
 

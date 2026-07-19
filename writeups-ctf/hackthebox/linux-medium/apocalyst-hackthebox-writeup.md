@@ -106,7 +106,7 @@ We find a valid user: **falaraki**.
 
 <figure><img src="../../../.gitbook/assets/image (736).png" alt="" width="563"><figcaption></figcaption></figure>
 
-#### **Exploitation de SSH**
+#### **SSH Exploitation**
 
 Since the version of SSH is outdated, we can use an exploit to validate the user on the system:
 
@@ -228,7 +228,7 @@ We find **falaraki**'s password: **Transclisiation**.
 
 <figure><img src="../../../.gitbook/assets/{E4E8EE06-2FC9-4BBA-B81F-13A52FC03472}.png" alt=""><figcaption></figcaption></figure>
 
-### **Exploitation de WordPress - Remote Code Execution (RCE)**
+### **WordPress Exploitation - Remote Code Execution (RCE)**
 
 <figure><img src="../../../.gitbook/assets/{C6CEFE52-1E03-4C72-9C22-8A7FBFFED8AD}.png" alt=""><figcaption></figcaption></figure>
 

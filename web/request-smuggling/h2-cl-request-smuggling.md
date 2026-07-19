@@ -102,7 +102,7 @@ On the other hand, other paths are not.
 
 <figure><img src="../../.gitbook/assets/{BE9B35B3-50E4-40C7-B98B-9AB38093AD5E}.png" alt=""><figcaption></figcaption></figure>
 
-#### **Injection Du Script Malveillant**
+#### **Malicious Script Injection**
 
 We place our payload in the file provided by the exploit server:
 

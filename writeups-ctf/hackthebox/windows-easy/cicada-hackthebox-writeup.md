@@ -287,7 +287,7 @@ upload SeBackupPrivilegeUtils.dll
 
 <figure><img src="../../../.gitbook/assets/image (2713).png" alt=""><figcaption></figcaption></figure>
 
-**Chargement des modules DLL**
+**Loading DLL Modules**
 
 Once the DLL files are downloaded, load them into the PowerShell session using the following commands:
 

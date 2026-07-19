@@ -1,4 +1,7 @@
-﻿---
+---
+description: >-
+  Web request cheat sheet with cURL commands, API request examples, and browser
+  DevTools shortcuts for HTTP testing.
 icon: file
 ---
 

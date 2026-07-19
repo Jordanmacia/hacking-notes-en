@@ -230,7 +230,7 @@ We are looking for a vulnerability that allows for privilege escalation. We disc
 
 #### **Symlink Cleanup Script Analysis**
 
-> We analyze a script named `clean_symlink.sh`, which checks if the file provided as an argument is a symlink pointing to a file `.png`. If the symlink points to a critical file, the script deletes it. Otherwise, it moves the symlink to the `/var/quarantined/` directory. If the `CHECK_CONTENT` environment variable is set to `true`, the script attempts to read the contents of the file.
+> We analyze a script named `clean_symlink.sh`, which checks if the file provided as an argument is a symlink pointing to a `.png` file. If the symlink points to a critical file, the script deletes it. Otherwise, it moves the symlink to the `/var/quarantined/` directory. If the `CHECK_CONTENT` environment variable is set to `true`, the script attempts to read the contents of the file.
 
 Here is the command to create the symlinks necessary for exploitation:
 

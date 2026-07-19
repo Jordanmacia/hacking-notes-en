@@ -97,7 +97,7 @@ To resolve domain names into IP addresses via DNS, we insert the domain name ass
 
 <figure><img src="../../../.gitbook/assets/image (1364).png" alt=""><figcaption></figcaption></figure>
 
-On trouve un mail potentiel "`sales@sightless.htb`"
+We find a potential email: `sales@sightless.htb`
 
 <figure><img src="../../../.gitbook/assets/image (1367).png" alt="" width="563"><figcaption></figcaption></figure>
 
@@ -138,7 +138,7 @@ We listen on port 443 with `nc`, and gain access.
 
 <figure><img src="../../../.gitbook/assets/image (1372).png" alt=""><figcaption></figcaption></figure>
 
-## Privilege Escalation <a href="#elevation-de-privileges" id="elevation-de-privileges"></a>
+## Privilege Escalation
 
 Accessing the system root, we find two users: `michael` and `node`, as well as a script named `linpeas.sh`. The latter is used to enumerate the system to detect potential vulnerabilities.
 
@@ -172,7 +172,7 @@ By logging in with user `michael`, we obtain the file `user.txt`. However, the r
 
 <figure><img src="../../../.gitbook/assets/image (1377).png" alt=""><figcaption></figcaption></figure>
 
-### **Chisel (redirection de port)**
+### **Chisel (Port Forwarding)**
 
 We will first observe the open ports internally with the following command:
 

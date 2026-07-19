@@ -207,7 +207,7 @@ Transfer of tool **winPEASx64.exe** to victim machine:
 
 <figure><img src="../../../.gitbook/assets/image (1181).png" alt=""><figcaption></figcaption></figure>
 
-## **Exploitation de PrintNightmare (CVE-2021-1675] :**
+## **PrintNightmare Exploitation (CVE-2021-1675)**
 
 A vulnerable **spoolsv** process is detected, listening on a TCP port.
 

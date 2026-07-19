@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   Client-Side Prototype Pollution via Flawed Sanitization notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code-branch
@@ -88,7 +88,7 @@ After sanitization:
 
 So it's like:
 
-* `?__proto__[foo]=bar` → pollution du prototype global
+* `?__proto__[foo]=bar` -> global prototype pollution
 
 Check in console:
 

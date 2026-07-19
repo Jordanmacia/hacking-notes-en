@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   Race Conditions that Bypass Limits notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: stopwatch
@@ -59,7 +59,7 @@ The coupon application query looks like this (form URL-encoded):
 csrf=7QYFGBaACc8P5YOfUHR4S85oo95uA0Vb&coupon=PROMO20
 ```
 
-### Exploitation Manuelle (Burp Repeater)
+### Manual Exploitation (Burp Repeater)
 
 1. Send the application request to **Repeater**.
 2. Create a **group** in Repeater.
@@ -80,7 +80,7 @@ The result is that most requests are **validated**, and the total becomes **/~37
 
 <figure><img src="../../.gitbook/assets/{BF3732E3-06D8-4A81-B5B6-2190386B9AC9}.png" alt=""><figcaption></figcaption></figure>
 
-### Exploitation “automatique” (Custom Action Burp Suite Pro)
+### Automated Exploitation (Burp Suite Pro Custom Action)
 
 The lab recommends using **Trigger race conditions** (Burp Suite Professional) via a **Custom action**.
 

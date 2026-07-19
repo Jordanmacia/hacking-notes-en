@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   Windows Alternate Data Streams (ADS) notes for hiding data in NTFS files, discovering
   streams, extracting content, and validating forensic evidence during pentests.
@@ -69,7 +69,7 @@ This runs `winpeas.exe`, although it is hidden in an ADS.
 
 A symbolic link can be used to trick a user into executing a hidden binary.
 
-**Exemple** :
+**Example**:
 
 ```sh
 mklink wupadate.exe C:/Temp/windowslog.txt:winpeas.exe

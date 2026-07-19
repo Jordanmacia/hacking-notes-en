@@ -116,7 +116,7 @@ gobuster dir -u http://permx.htb -w /usr/share/SecLists/Discovery/Web-Content/di
 
 <figure><img src="../../../.gitbook/assets/image (1456).png" alt=""><figcaption></figcaption></figure>
 
-### [Subdomain](permx-hackthebox-writeup.md#enumeration-de-sous-domaine) Enumeration
+### Subdomain Enumeration
 
 To enumerate the subdomains of a website using the Wfuzz tool via the console, you can use the following command:
 
@@ -136,7 +136,7 @@ Make sure to update the `/etc/hosts` file to include the discovered subdomains:
 
 <figure><img src="../../../.gitbook/assets/image (1459).png" alt=""><figcaption></figcaption></figure>
 
-## Vulnerability Chamilo (gestionnaire de contenu):
+## Chamilo CMS Vulnerability:
 
 Chamilo presents a vulnerability, identified as CVE-2023-4220, allowing remote code execution (RCE). To exploit this flaw, you can use the following script available on GitHub:
 
@@ -187,7 +187,7 @@ nc -nlvp 4444
 
 <figure><img src="../../../.gitbook/assets/image (1448).png" alt="" width="563"><figcaption></figcaption></figure>
 
-## Privilege Escalation <a href="#elevation-de-privileges" id="elevation-de-privileges"></a>
+## Privilege Escalation
 
 **System Enumeration (**[**LinPEAS**](https://github.com/carlospolop/PEASS-ng/tree/master/linPEAS)**):**
 

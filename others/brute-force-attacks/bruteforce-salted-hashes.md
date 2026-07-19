@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   Salted hash cracking notes for identifying salt formats, preparing hashcat or John
   inputs, choosing modes, and validating recovered passwords.
@@ -25,7 +25,7 @@ layout:
 
 # Brute Force - Salted Hashes
 
-### Bruteforce des Salted Hashes
+### Salted Hash Brute Force
 
 #### Hash:
 

@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   WebSocket Handshake Manipulation notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: plug
@@ -34,7 +34,7 @@ A chat field allows you to send messages that are displayed in real time on the 
 
 <figure><img src="../../.gitbook/assets/{BD656235-BB53-498B-9FDC-C64F9A2A7784}.png" alt=""><figcaption></figcaption></figure>
 
-#### Test Initial Du Filtre XSS
+#### Initial XSS Filter Test
 
 When sending the following payload into the chat:
 

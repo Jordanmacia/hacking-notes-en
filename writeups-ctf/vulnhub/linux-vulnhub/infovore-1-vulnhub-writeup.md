@@ -158,7 +158,7 @@ This is a Test
 
 <figure><img src="../../../.gitbook/assets/image (1982).png" alt=""><figcaption></figcaption></figure>
 
-**Injection de code PHP:**
+**PHP Code Injection:**
 
 Try to inject PHP code using the same Burp Suite structure. Change the contents of the file to be injected.
 
@@ -174,7 +174,7 @@ Content-Type: text/plain
 ----pwned
 ```
 
-#### Confirmation de l'injection:
+#### Injection Confirmation:
 
 Check if the injection was successful by confirming the presence of the "cmd.php" file on the server.
 
@@ -202,7 +202,7 @@ Unfortunately, we cannot list the contents of the cmd.php file due to the consta
 
 Use an [automated script](https://www.insomniasec.com/downloads/publications/phpinfolfi.py) to exploit the race condition in the process.
 
-#### Adaptation du script
+#### Script Adaptation
 
 We adapt the script to our particular situation.
 

@@ -180,6 +180,6 @@ test' union select 1,2,group_concat(username,0x3a,password),4,5 from users-- -
 
 <figure><img src="../../.gitbook/assets/Pasted image 20230819205327.png" alt="" width="563"><figcaption></figcaption></figure>
 
-8. Finally, with the [hashes](__KEEP_0__) website, let's get the passwords in **plain text**:
+8. Finally, with the [Hashes.com](https://hashes.com/en/decrypt/hash) website, get the passwords in **plain text**:
 
 <figure><img src="../../.gitbook/assets/Pasted image 20230819205812.png" alt="" width="563"><figcaption></figcaption></figure>

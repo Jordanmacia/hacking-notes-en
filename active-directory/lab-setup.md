@@ -26,7 +26,7 @@ layout:
 
 ## Installation and configuration of the domain controller (DC)
 
-#### 1. Installation de Windows Server
+#### 1. Windows Server Installation
 
 * Download **Windows Server 2022** ISO
 

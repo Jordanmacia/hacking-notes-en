@@ -155,7 +155,7 @@ Access WebShell via the browser:
 
 <figure><img src="../../../.gitbook/assets/image (884).png" alt=""><figcaption></figcaption></figure>
 
-### **Reverse Shell via la WebShell :**
+### **Reverse Shell via the WebShell:**
 
 Place a Netcat executable in the current directory:
 

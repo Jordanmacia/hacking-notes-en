@@ -459,11 +459,11 @@ rlwrap nc -nlvp 443
 <figure><img src="../../../.gitbook/assets/image (1034).png" alt="" width="563"><figcaption></figcaption></figure>
 
 /*/* Problem encountered:/*/*/
-Although the CHM file was viewed, we did not receive a shell reverse. However, we managed to capture a **SMB Relay V2** on our server. This provided us with a hash of authentication for user `Administrator`
+Although the CHM file was viewed, we did not receive a reverse shell. However, we managed to capture a **SMB Relay V2** on our server. This provided us with a hash of authentication for user `Administrator`
 
 <figure><img src="../../../.gitbook/assets/image (1035).png" alt=""><figcaption></figcaption></figure>
 
-#### **Crack du hash de l'administrateur :**
+#### **Crack the Administrator Hash:**
 
 ```bash
 john --wordlist=/usr/share/wordlists/rockyou.txt hash

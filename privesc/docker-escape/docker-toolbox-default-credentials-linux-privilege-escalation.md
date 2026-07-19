@@ -4,7 +4,7 @@ description: >-
 icon: docker
 ---
 
-# Docker Escape (Docker Toolbox Default Credentials) - Linux Privilege Escalation
+# Docker Toolbox Default Credentials Escape
 
 ## What It Is
 

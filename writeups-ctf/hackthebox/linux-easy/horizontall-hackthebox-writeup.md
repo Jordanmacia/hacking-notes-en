@@ -110,7 +110,7 @@ We add it to **/etc/hosts**
 
 <figure><img src="../../../.gitbook/assets/{7680AD3B-455B-41F6-979D-9E254C5E5058}.png" alt=""><figcaption></figcaption></figure>
 
-### Fuzzing des Directoires API
+### API Directory Fuzzing
 
 We perform an analysis of the directories accessible on the API subdomain:
 
@@ -271,7 +271,7 @@ Then, on the victim machine, we configured the Chisel client to redirect port 80
 
 <figure><img src="../../../.gitbook/assets/{B6238774-9C13-4390-9F5B-45510B38D907}.png" alt=""><figcaption></figcaption></figure>
 
-## Exploitation de Laravel CMS (CVE-2021-3129)
+## Laravel CMS Exploitation (CVE-2021-3129)
 
 {% embed url="https://github.com/0x0d3ad/CVE-2021-3129" %}
 

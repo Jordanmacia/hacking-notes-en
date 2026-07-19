@@ -45,7 +45,7 @@ for port in 22 80 443; do
 done
 ```
 
-## Liste d'IP et d'un port unique
+## IP List and Single Port
 
 To check if a given port (for example, 22) is open on multiple IPs:
 

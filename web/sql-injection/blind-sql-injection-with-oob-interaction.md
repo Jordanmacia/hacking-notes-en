@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   Blind SQL Injection with Out-of-Band Interaction notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
@@ -31,7 +31,7 @@ layout:
 
 <figure><img src="../../.gitbook/assets/{3D22500E-DCC2-48EB-B6B0-08E588C47033}.png" alt=""><figcaption></figcaption></figure>
 
-### Techniques Et Vecteurs
+### Techniques and Vectors
 
 #### Oracle — XML External Entity (XXE) via `EXTRACTVALUE` / `xmltype`
 
@@ -51,10 +51,10 @@ layout:
 * `SELECT... INTO OUTFILE '//BURP-COLLAB-SUBDOMAIN/a'` writes a file on a network sharing, often causing observable network interaction on the Collaborator side.
 * Note: these techniques are highly dependent on configuration (DB account privileges, server options, outgoing network access).
 
-#### Notes Pratiques
+#### Practical Notes
 
-* For Burp Collaborator / OAST, use the subdomain provided (e.g. `abcd.oastify.com`) in the URL/path of the entity or path UNC.
-* Some servers truncate/filtrate the payloads: test different variations in encoding (URL-encode, `%` escape → `%25`, comment variations, etc.).
+* For Burp Collaborator / OAST, use the subdomain provided (e.g. `abcd.oastify.com`) in the URL/path of the entity or UNC path.
+* Some servers truncate/filter the payloads: test different variations in encoding (URL-encode, `%` escape → `%25`, comment variations, etc.).
 * When the Collaborator request arrives, you have proof of OOB execution (DNS/HTTP/SMB), which confirms the vulnerability.
 
 #### Example — Variant with Encoding (note: You Have Already Tested and Received the Request)

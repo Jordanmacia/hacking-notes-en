@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   BSCP Practice Exam 1 Writeup notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: shield
@@ -45,7 +45,7 @@ var searchResultsObj = {"results":[],"searchTerm":"test"}
 
 Direct use of `document.cookie` triggers the WAF ("Potentially dangerous search term"). To circumvent this, hexadecimal/unicode encoding or `with` function is used.
 
-Payload de test (Bypass) :
+Test Payload (Bypass):
 
 ```javascript
 "};alert(document['/x63/x6f/x6f/x6b/x69/x65']);//

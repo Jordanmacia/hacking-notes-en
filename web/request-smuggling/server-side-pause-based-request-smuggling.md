@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   Server-Side Pause-Based Request Smuggling notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
@@ -58,7 +58,7 @@ To exploit this behavior, we use **Turbo Intruder**.
 
 <figure><img src="../../.gitbook/assets/image (317).png" alt=""><figcaption></figcaption></figure>
 
-#### **Script De Base**
+#### **Base Script**
 
 The default script is modified to insert a pause of **61 000 ms** after sending the marker (`pauseMarker`), so that the second query is injected after the delay:
 

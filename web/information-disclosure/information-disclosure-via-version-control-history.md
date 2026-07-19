@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   Information Disclosure via Version Control History notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: eye
@@ -44,7 +44,7 @@ This indicates that the complete Git repository is publicly displayed, potential
 
 **Exploitation**
 
-**Extraction of Git Deposit**/
+**Git Repository Extraction**/
 The  git-dumper  tool is used to download the contents of the `.git` directory:
 
 ```bash

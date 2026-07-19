@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   SameSite Strict Bypass via Client-Side Redirect notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: repeat
@@ -42,7 +42,7 @@ Account used in the lab: `wiener:peter`
 
 <figure><img src="../../.gitbook/assets/{F725B8E6-39FA-4AB5-B021-83E05A2866ED}.png" alt=""><figcaption></figcaption></figure>
 
-En envoyant une redirection JavaScript comme :
+By sending a JavaScript redirect like this:
 
 ```javascript
 <script>

@@ -28,7 +28,7 @@ layout:
 
 **LSASS**, or **Local Security Authority Subsystem Service**, is a critical Windows process.
 
-Son processus est :
+Its process is:
 
 ```bash
 lsass.exe

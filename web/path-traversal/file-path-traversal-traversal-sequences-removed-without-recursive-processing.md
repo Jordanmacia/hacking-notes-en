@@ -21,7 +21,7 @@ layout:
   actions:
     visible: true
 ---
-# File Path Traversal Traversal Sequences Removed without Recursive Processing
+# Path Traversal Sequence Stripping Bypass
 
 ### File Path Traversal, Traversal Sequences Stripped Non-recursively
 

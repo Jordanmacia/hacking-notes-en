@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   Password Reset Poisoning via Middleware notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
@@ -56,7 +56,7 @@ This link redirects to a page to define a new password using a temporary **token
 
 <figure><img src="../../.gitbook/assets/{0586464B-2D04-473F-A6F1-BC69D274F120}.png" alt=""><figcaption></figcaption></figure>
 
-**Test de manipulation via Burp Suite**
+**Manipulation Test via Burp Suite**
 
 By intercepting the password reset request with **Burp Suite**, we add the following HTTP header:
 

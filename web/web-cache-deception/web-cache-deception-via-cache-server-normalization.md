@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   Web Cache Deception via Cache Server-Side Normalization notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: shield-halved
@@ -48,8 +48,8 @@ There are different responses according to certain characters, and the server ac
 
 * `#`
 * `?`
-* `%23` (URL-encoding de `#`)
-* `%3f` (URL-encoding de `?`)
+* `%23` (URL encoding for `#`)
+* `%3f` (URL encoding for `?`)
 
 <figure><img src="../../.gitbook/assets/{7EA33773-EA97-4E65-8E3C-9B67B911E404}.png" alt=""><figcaption></figcaption></figure>
 

@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   JWT Authentication Bypass via Algorithm Confusion without Exposed Public Key notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: id-card
@@ -21,7 +21,7 @@ layout:
   actions:
     visible: true
 ---
-# JWT Authentication Bypass via Algorithm Confusion without Exposed Public Key
+# JWT Algorithm Confusion without Public Key
 
 ### JWT Authentication Bypass via Algorithm Confusion with No Exposed Key
 

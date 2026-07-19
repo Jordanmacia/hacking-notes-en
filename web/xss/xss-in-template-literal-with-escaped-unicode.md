@@ -45,8 +45,8 @@ Example of JS interpolation difference (illustration):
 
 ```javascript
 variable = "Testing";
-console.log("La variable est: ${variable}")
-console.log(`La variable est: ${variable}`)
+console.log("The variable is: ${variable}")
+console.log(`The variable is: ${variable}`)
 ```
 
 <figure><img src="../../.gitbook/assets/image (418).png" alt=""><figcaption></figcaption></figure>

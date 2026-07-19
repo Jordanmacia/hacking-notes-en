@@ -158,7 +158,7 @@ By testing the default credentials for RADIUS:
 
 <figure><img src="../../../.gitbook/assets/image (852).png" alt=""><figcaption></figcaption></figure>
 
-### **Extraction d'informations sensibles:**
+### **Sensitive Information Extraction:**
 
 In the **Management** section we find a **username** and a **password hash**:
 

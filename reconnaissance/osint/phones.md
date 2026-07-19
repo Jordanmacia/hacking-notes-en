@@ -1,11 +1,11 @@
-﻿---
+---
 description: >-
   Phone number OSINT techniques for analyzing carriers, temporary numbers,
   public traces, and identity information linked to phone numbers.
 icon: mobile-screen-button
 ---
 
-# Phones
+# OSINT Phone Enumeration
 
 Phone number OSINT can reveal carriers, regions, temporary numbers, spam reports, linked profiles, business records, and other identity traces.
 

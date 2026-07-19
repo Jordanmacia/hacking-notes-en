@@ -189,7 +189,7 @@ evil-winrm -i 10.10.11.152 -c certificate.pem -k priv-key.pem -S
 
 ### **Get first flag**
 
-Acquisition du premier flag "user.txt"
+Obtaining the first flag, "user.txt"
 
 <figure><img src="../../../.gitbook/assets/image (1636).png" alt=""><figcaption></figcaption></figure>
 

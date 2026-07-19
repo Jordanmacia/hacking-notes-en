@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   Custom String for Php Deserialization Gadget Chain notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: box-open
@@ -119,7 +119,7 @@ class DefaultMap {
 
 #### Automatic Input Point: `CustomTemplate::__wakeup()`
 
-* Pendant `unserialize()`, PHP appelle automatiquement `__wakeup()`.
+* During `unserialize()`, PHP automatically calls `__wakeup()`.
 * Ici, `__wakeup()` appelle `build_product()`.
 
 #### Propagation to `Product`
@@ -136,13 +136,13 @@ So **code attempts to access a dynamic property** on the `$desc` object, with `$
 
 #### Deciding Gadget: `DefaultMap::__get($name)`
 
-Si `$desc` est un objet `DefaultMap` :
+If `$desc` is a `DefaultMap` object:
 
 * it has no real property called `HTML_DESC` / `TEXT_DESC` / or other chain that is imposed,
 * so PHP triggers `__get($name)`,
 * `__get()` made: `call_user_func($this->callback, $name)`.
 
-Si on met `callback = "system"`, on obtient `system($name)`.
+If `callback = "system"` is set, the result is `system($name)`.
 
 #### 2) Chain Objective
 
@@ -152,7 +152,7 @@ Run:
 
 #### 3) Chain Construction (logical)
 
-On fabrique un objet :
+Build an object:
 
 * `CustomTemplate->default_desc_type` = **"rm /home/carlos/morale.txt"**/
 (this will be the property name of `DefaultMap`, so the argument passed to `system`)

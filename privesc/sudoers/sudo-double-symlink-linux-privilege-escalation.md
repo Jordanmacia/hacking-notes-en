@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   Sudo (double symbolic link) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: terminal
@@ -26,7 +26,7 @@ We are looking for a vulnerability that allows for privilege escalation. We disc
 
 <figure><img src="../../.gitbook/assets/image (2615).png" alt=""><figcaption></figcaption></figure>
 
-#### **Analyse du Script de Nettoyage de Symlink**
+#### **Symlink Cleanup Script Analysis**
 
 > We analyze a script called `clean_symlink.sh`, which checks if the file provided as an argument is a symlink pointing to a `.png` file. If the symlink points to a critical file, the script deletes it. Otherwise, it moves the symlink to the `/var/quarantined/` directory. If the environment variable `CHECK_CONTENT` is set to `true`, the script attempts to read the contents of the file.
 

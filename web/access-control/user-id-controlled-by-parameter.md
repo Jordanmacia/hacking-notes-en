@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   User Id Controlled by Parameter notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: user-lock
@@ -27,7 +27,7 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/access-control/lab-user-id-controlled-by-request-parameter" %}
 
-This lab presents a vulnerability of horizontal elevation of privileges** on the user account page. /
+This lab presents a **horizontal privilege escalation** issue on the user account page. /
 To resolve the lab, you need to recover the **user API key&#x20;** **carlos**  and submit it as a solution. /
 You can connect with the following credentials: **wiener:peter**.
 

@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   Extraction of Unknown Fields with NoSQL Operators notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
@@ -205,7 +205,7 @@ The value of the token is then extracted:
 
 <figure><img src="../../.gitbook/assets/{A83C7CEC-440F-4296-9542-64CFD169FC13}.png" alt=""><figcaption></figcaption></figure>
 
-* Envoi via **Intruder** (Cluster Bomb)
+* Send via **Intruder** (Cluster Bomb)
 
 #### Result
 
@@ -217,7 +217,7 @@ The **carlos** reset token is recovered:
 
 <figure><img src="../../.gitbook/assets/{A83C7CEC-440F-4296-9542-64CFD169FC13}.png" alt=""><figcaption></figcaption></figure>
 
-#### Exploitation Finale
+#### Final Exploitation
 
 With this token, you can access the password reset feature and set a new password for **carlos**, allowing you to log in to your account and validate the lab.
 

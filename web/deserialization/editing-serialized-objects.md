@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   Editing Serialized Objects notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: box-open
@@ -27,7 +27,7 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/deserialization/exploiting/lab-deserialization-modifying-serialized-objects" %}
 
-This lab uses a session mechanism based on **serialization** and presents a vulnerability allowing a **elevation of privileges**. /
+This lab uses a session mechanism based on **serialization** and presents a vulnerability that allows **privilege escalation**. /
 The goal is to modify the serialized object stored in the session cookie to get admin privileges, then delete user **carlos**.
 
 A user account is provided to start:

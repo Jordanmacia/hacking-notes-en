@@ -107,7 +107,7 @@ gobuster dir -u http://10.10.10.64/ -b 404,400 -w /usr/share/SecLists/Discovery/
 We discover the following roads:
 
 * `/manager` - Interface Tomcat Manager
-* `/monitoring` - Section de monitoring
+* `/monitoring` - Monitoring section
 
 <figure><img src="../../../.gitbook/assets/{2F68200E-1F15-43F1-A4C8-9572F3747869}.png" alt=""><figcaption></figcaption></figure>
 
@@ -170,7 +170,7 @@ python struts-pwn.py -u http://10.10.10.64/Monitoring/example/Register.action -c
 
 Unfortunately, this approach fails.
 
-### **Extraction d'informations sensibles**
+### **Sensitive Information Extraction**
 
 We list the files on the server:
 

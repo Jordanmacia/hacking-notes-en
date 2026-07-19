@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   Subdomain enumeration techniques for discovering public DNS records,
   certificate transparency entries, indexed hosts, and exposed infrastructure.
@@ -95,4 +95,4 @@ This command will display all indexed subdomains of **website.com** using Google
 
 ## **Phonebook :**
 
-> Vous pouvez utiliser [**Phonebook** ](https://phonebook.cz/) to directly search for subdomains or domains related to a business or website. This service provides details about the target organization's public online resources.
+> You can use [**Phonebook** ](https://phonebook.cz/) to directly search for subdomains or domains related to a business or website. This service provides details about the target organization's public online resources.

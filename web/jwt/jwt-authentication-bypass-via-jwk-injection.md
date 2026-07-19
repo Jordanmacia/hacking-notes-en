@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   JWT Authentication Bypass via JWK Injection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: id-card
@@ -76,7 +76,7 @@ This key includes:
 * `n` (modulus)
 * `e` (exponent)
 * `d`, `p`, `q`, etc.
-* un nouveau `kid`
+* a new `kid`
 
 This pair of keys is fully controlled by the attacker.
 

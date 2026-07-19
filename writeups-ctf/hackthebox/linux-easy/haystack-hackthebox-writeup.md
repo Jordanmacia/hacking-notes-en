@@ -109,7 +109,7 @@ By analyzing the image found on the server with `strings`, we discover a base64 
 
 <figure><img src="../../../.gitbook/assets/image (2348).png" alt=""><figcaption></figcaption></figure>
 
-Once decoded, this string reveals the following message: _"la aguja en el pajar es 'clave'"_.
+Once decoded, this string reveals the following message: _"the needle in the haystack is 'key'"_.
 
 <figure><img src="../../../.gitbook/assets/image (2349).png" alt="" width="563"><figcaption></figcaption></figure>
 
@@ -133,7 +133,7 @@ By accessing the `/_cat/indices?` URL, we get a list of indices with their UUIDs
 
 **Data Filtering with Curl**
 
-Using the index `quotes` and filtering on the keyword _clave_, we find relevant information:
+Using the index `quotes` and filtering on the challenge keyword, relevant information is found:
 
 ```bash
 curl -s -X GET "http://haystack.htb:9200/quotes/_search?pretty=true&size=1000" | jq | grep -Ei "clave"
@@ -186,7 +186,7 @@ stty rows 44 columns 184
 
 ## Privilege Escalation :
 
-### Kibana (Redirection de port)
+### Kibana (Port Forwarding)
 
 **Step 1: Identifying Open Ports**
 

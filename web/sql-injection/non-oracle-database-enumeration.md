@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   Non-Oracle Database Enumeration notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
@@ -36,7 +36,7 @@ layout:
 
 * Identify the name of the table containing the credentials, discover its columns, extract `username` / `password` pairs and connect as `administrator`.
 
-#### Metodología (concise Phases)
+#### Methodology (Concise Phases)
 
 1. **Determine the number of columns**/
 Example:

@@ -30,7 +30,7 @@ layout:
   actions:
     visible: true
 ---
-# XSS
+# XSS Vulnerabilities
 
 XSS notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

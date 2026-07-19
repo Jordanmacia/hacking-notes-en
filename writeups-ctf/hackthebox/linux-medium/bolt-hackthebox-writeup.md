@@ -295,7 +295,7 @@ We send the payload with `curl` to retrieve and execute the command:
 
 <figure><img src="../../../.gitbook/assets/{F035C0DC-C166-405E-852C-744974C4FCE7}.png" alt=""><figcaption></figcaption></figure>
 
-**Traitement de la terminal :**
+**Terminal Stabilization :**
 
 ```bash
 script /dev/null -c bash

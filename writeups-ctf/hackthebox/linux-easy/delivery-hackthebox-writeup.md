@@ -126,7 +126,7 @@ The `helpdesk.delivery.htb` subdomain allows you to create support tickets. We a
 
 <figure><img src="../../../.gitbook/assets/{D0BF59CE-783B-4519-9920-BFD438BE8AC4}.png" alt=""><figcaption></figcaption></figure>
 
-**Ouverture d'un ticket**
+**Opening a Ticket**
 
 * `jordan@delivery.com`
 
@@ -135,7 +135,7 @@ The `helpdesk.delivery.htb` subdomain allows you to create support tickets. We a
 A new ticket is opened, and we receive an email containing an identifier:
 
 * **Email** : 7990131@delivery.htb
-* **Identifiant du ticket** : 7990131
+* **Ticket ID**: 7990131
 
 <figure><img src="../../../.gitbook/assets/{744DC8C7-DE38-4AE0-8091-C986BC92526A}.png" alt=""><figcaption></figcaption></figure>
 
@@ -275,7 +275,7 @@ hashid hash
 
 <figure><img src="../../../.gitbook/assets/{1694F1C2-3C17-42FB-9D7D-9BF0B3B59F4C}.png" alt=""><figcaption></figcaption></figure>
 
-On constate que c'est **bcrypt**.
+The hash is identified as **bcrypt**.
 
 With **John the Ripper**, we will launch a brute force attack by specifying the **bcrypt** format:
 

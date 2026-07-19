@@ -63,7 +63,7 @@ Examples:
 
 Each entry is called an **ACE**, or **Access Control Entry**.
 
-Une ACE indique :
+An ACE indicates:
 
 * the user or group concerned;
 * the type of access;

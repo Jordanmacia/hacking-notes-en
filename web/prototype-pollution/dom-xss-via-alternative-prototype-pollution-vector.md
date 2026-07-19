@@ -78,7 +78,7 @@ Retourne bien `bar`.
 
 `Object.prototype` pollution works with this format, indicating that the parser accepts `__proto__.key` notation.
 
-#### Identification Du Gadget
+#### Gadget Identification
 
 The `searchLoggerAlternative.js` file contains the following code:
 
@@ -116,7 +116,7 @@ Key Points:
 * Its value is integrated **directly into a chain passed to `eval()`**.
 * No validation is performed on the type or content.
 
-`eval()` constitue donc un **gadget exploitable**.
+`eval()` is therefore an **exploitable gadget**.
 
 #### Exploitation
 

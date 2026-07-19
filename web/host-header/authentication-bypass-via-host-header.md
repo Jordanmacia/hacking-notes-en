@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   Authentication Bypass via Host Header notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: globe
@@ -75,7 +75,7 @@ Result: Authorized access to the administration panel
 
 <figure><img src="../../.gitbook/assets/{D9A1CBB4-5DE0-4245-B55A-E1D004716379}.png" alt=""><figcaption></figcaption></figure>
 
-**Action finale**
+**Final Action**
 
 Once administrator access is obtained, it is possible to delete the target user:
 

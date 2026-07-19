@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   Cache Poisoning with an Unkeyed Cookie notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: face-woozy
@@ -71,7 +71,7 @@ fehost=test
 
 <figure><img src="../../.gitbook/assets/{BEF704EB-BEDE-42C4-8612-2C71E2DE82A2}.png" alt=""><figcaption></figcaption></figure>
 
-#### Injection De Payload
+#### Payload Injection
 
 * A malicious value is then injected into the cookie to break the JavaScript context and execute arbitrary code:
 

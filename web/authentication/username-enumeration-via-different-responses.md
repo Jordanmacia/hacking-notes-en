@@ -40,7 +40,7 @@ The aim is:
 
 <figure><img src="../../.gitbook/assets/{61DF05E8-D935-493C-A8BA-42F89F5BF167}.png" alt=""><figcaption></figcaption></figure>
 
-#### Mise En Place
+#### Setup
 
 * The site offers a classic **login** form.
 * There are lists of **usernames** and **passwords** provided by the lab.

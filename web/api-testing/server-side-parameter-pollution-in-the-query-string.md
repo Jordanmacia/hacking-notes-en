@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   Server-side Parameter Pollution in the Query String notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: plug
@@ -101,7 +101,7 @@ This indicates the existence of a **field** parameter expected on the server sid
 
 #### Discovery of the `field` Parameter
 
-On envoie alors :
+Send the following request:
 
 ```bash
 csrf=MTAvOmFchCqpCjEEyY6azPU4tdsDvpQl&username=administrator&field=test

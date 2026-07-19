@@ -1,4 +1,4 @@
-﻿---
+---
 icon: chart-simple
 description: Elasticsearch index enumeration, data exposure review, keyword filtering, and base64 credential recovery.
 layout:
@@ -28,7 +28,7 @@ Accessing the `/_cat/indices?` URL returns a list of indices with their UUIDs. T
 
 **Data Filtering with Curl**
 
-Using the `quotes` index and filtering on the keyword _clave_, relevant information is found:
+Using the `quotes` index and filtering on the challenge keyword, relevant information is found:
 
 ```bash
 curl -s -X GET "http://haystack.htb:9200/quotes/_search?pretty=true&size=1000" | jq | grep -Ei "clave"

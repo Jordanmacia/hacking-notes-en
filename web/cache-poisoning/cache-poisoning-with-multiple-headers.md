@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   Cache Poisoning with Multiple Headers notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: face-woozy
@@ -48,7 +48,7 @@ The target is to poison the cache so that the response in the victim's browser t
 
 <figure><img src="../../.gitbook/assets/{7C3850DE-C0EE-4358-BB2E-E2E6E02221D7}.png" alt=""><figcaption></figcaption></figure>
 
-**Test de `X-Forwarded-Scheme`**
+**`X-Forwarded-Scheme` Test**
 
 * This header indicates whether the query is treated as coming from HTTP or HTTPS.
 * Sending:

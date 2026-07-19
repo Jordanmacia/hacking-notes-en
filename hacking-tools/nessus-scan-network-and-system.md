@@ -40,7 +40,7 @@ Nessus is a powerful vulnerability scanning tool that performs in-depth scans to
 
 <figure><img src="../.gitbook/assets/image (2913).png" alt=""><figcaption></figcaption></figure>
 
-* **Options de Scan** :
+* **Scan Options:**
 
 Nessus offers a wide range of configurable scanning options, allowing you to specifically target vulnerabilities present on hosts, services, applications or even operating systems. These options can be adjusted according to the needs of the penetration test or security audit.
 

@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   GraphQL Anti-Brute-Force Protection Bypass notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: diagram-project
@@ -210,7 +210,7 @@ But if we repeat the same field without distinction, GraphQL refuses it because 
 
 <figure><img src="../../.gitbook/assets/{0F7BAFE4-E404-4570-9590-22D491E764F0}.png" alt="" width="473"><figcaption></figcaption></figure>
 
-Invalid example (structure incorrecte / collision de champs) :
+Invalid example (incorrect structure / field collision):
 
 ```graphql
 mutation login {

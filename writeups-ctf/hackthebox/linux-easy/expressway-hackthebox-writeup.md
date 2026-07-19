@@ -168,7 +168,7 @@ By auditing the user's groups, we see that we belong to the proxy group. We are 
 
 <figure><img src="../../../.gitbook/assets/image (61).png" alt=""><figcaption></figcaption></figure>
 
-En examinant les logs de Squid (`/var/log/squid/access.log.1`)
+By examining the Squid logs (`/var/log/squid/access.log.1`)
 
 ```bash
 find / -group proxy 2>/dev/null

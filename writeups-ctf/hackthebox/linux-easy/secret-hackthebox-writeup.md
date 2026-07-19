@@ -124,7 +124,7 @@ curl -s -X POST http://secret.htb:3000/api/user/register -H "Content-Type: appli
 
 <figure><img src="../../../.gitbook/assets/image (1237).png" alt=""><figcaption></figcaption></figure>
 
-## Authentification API
+## Authentication API
 
 To connect:
 
@@ -304,7 +304,7 @@ curl -s -X GET -G "http://secret.htb:3000/api/logs" -H "auth-token: eyJhbGciOiJI
 
 <figure><img src="../../../.gitbook/assets/image (2317).png" alt=""><figcaption></figcaption></figure>
 
-**Traitement du terminal :**/
+**Terminal Handling:**/
 Once you have access to the Linux server, here are the commands to run for efficient processing in the terminal:
 
 ```bash
@@ -336,7 +336,7 @@ When running this binary, it asks us to provide a file, then it lists the total 
 
 <figure><img src="../../../.gitbook/assets/image (2320).png" alt="" width="563"><figcaption></figcaption></figure>
 
-### Core Dump Binaire
+### Core Dump Binary
 
 By examining the source code, we can observe that a core dump is generated, temporarily storing the contents in case of an error.
 
@@ -370,7 +370,7 @@ _(Put to background)_
     ```bash
     kill -BUS 'PID'
     ```
-5.  **Relancer le binaire :**
+5.  **Rerun the binary:**
 
     ```bash
     fg

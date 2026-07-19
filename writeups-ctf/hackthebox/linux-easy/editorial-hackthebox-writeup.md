@@ -98,7 +98,7 @@ The "Browse" button allows us to download a file that is supposed to be an image
 
 <figure><img src="../../../.gitbook/assets/image (2232).png" alt=""><figcaption></figcaption></figure>
 
-#### **Ouverture de** [**BurpSuite** ](https://hacking-notes-jordan.gitbook.io/notes/autres/burpsuite)**:**
+#### **Opening** [**Burp Suite**](../../../hacking-tools/burpsuite.md)**:**
 
 When an image is uploaded to the server, a link to its storage location is provided.
 
@@ -134,7 +134,7 @@ We then try to connect to `SSH` via port 22, which is open, and succeed in obtai
 
 <figure><img src="../../../.gitbook/assets/image (2239).png" alt=""><figcaption></figcaption></figure>
 
-## Privilege Escalation <a href="#elevation-de-privileges" id="elevation-de-privileges"></a>
+## Privilege Escalation
 
 #### After accessing the Linux server, it is recommended to run the following commands in the terminal to optimize working efficiency and comfort:
 

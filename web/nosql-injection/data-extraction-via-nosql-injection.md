@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   Data Extraction via NoSQL Injection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
@@ -74,7 +74,7 @@ Your username is: wiener (role: user)
 
 **Detection of vulnerability NoSQL**
 
-En injectant une simple apostrophe :
+By injecting a single apostrophe:
 
 ```bash
 administrator'
@@ -90,7 +90,7 @@ The server returns an error:
 
 <figure><img src="../../.gitbook/assets/{84D85DEC-5577-4A66-B50F-6ACA05636613}.png" alt=""><figcaption></figcaption></figure>
 
-En revanche, en ajoutant une condition toujours vraie :
+However, by adding an always-true condition:
 
 ```bash
 administrator' || true ||'

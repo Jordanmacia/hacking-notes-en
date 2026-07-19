@@ -106,7 +106,7 @@ Before you start searching for subdomains, configure the virtual hosting for the
 
 <figure><img src="../../../.gitbook/assets/image (1938).png" alt=""><figcaption></figcaption></figure>
 
-**Identification des utilisateurs potentiels sur le site:**
+**Potential user identification on the site:**
 
 Explore the site to identify potential users. In this case, two users, Kelly Bowen and Hugh Morgan, are identified as points of interest.
 

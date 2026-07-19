@@ -238,7 +238,7 @@ An exploit for gdbserver is available on **Searchsploit**:
 
 <figure><img src="../../../.gitbook/assets/image (948).png" alt=""><figcaption></figcaption></figure>
 
-**Exploitation de gdbserver :**
+**gdbserver exploitation:**
 
 ```bash
 searchsploit -m linux/remote/50539.py
@@ -285,7 +285,7 @@ stty rows 44 columns 184
 
 ### SUID - Screen:
 
-#### Identification du binaire SUID
+#### SUID Binary Identification
 
 We will search for files that have the SUID bit enabled on the system using the following command:
 

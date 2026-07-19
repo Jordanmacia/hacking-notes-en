@@ -107,7 +107,7 @@ This does not work.
 
 <figure><img src="../../../.gitbook/assets/image (2842).png" alt=""><figcaption></figcaption></figure>
 
-### Contournement du filtre LFI
+### LFI Filter Bypass
 
 We are testing a bypass with
 
@@ -195,7 +195,7 @@ We find ourselves in a small shell (`rbash`).
 
 <figure><img src="../../../.gitbook/assets/image (2852).png" alt=""><figcaption></figcaption></figure>
 
-### Contournement du shell restreint
+### Restricted Shell Bypass
 
 We start a SSH session by specifying `bash`:
 

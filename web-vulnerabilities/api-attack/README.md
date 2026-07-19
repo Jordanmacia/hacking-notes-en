@@ -32,4 +32,4 @@ API Abuse notes for web application penetration testing, exploitation workflow, 
 * [HackTheBox API Abuse](abus-api-hackthebox.md)
 * [API Abuse](abus-dapi-pentesting-web.md)
 * [API Abuse RCE](abus-dapi-rce-pentesting-web.md)
-* [Authentication API](authentification-api-pentesting-web.md)
+* [Authentication API](authentication-api-pentesting-web.md)

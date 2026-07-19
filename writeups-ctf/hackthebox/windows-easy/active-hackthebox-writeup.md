@@ -249,9 +249,9 @@ GetUserSPNs.py active.htb/SVC_TGS:GPPstillStandingStrong2k18 -request
 
 <figure><img src="../../../.gitbook/assets/image (2101).png" alt=""><figcaption></figcaption></figure>
 
-## **Exploitation Finale :**
+## **Final Exploitation:**
 
-### **Cracking des Hashes:**
+### **Hash Cracking:**
 
 Use John to try cracking the obtained hashes.
 

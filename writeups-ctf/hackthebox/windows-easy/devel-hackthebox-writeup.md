@@ -163,7 +163,7 @@ From the webshell, we locate the **`nc.exe`** file on the target server:
 dir /s C:/nc.exe
 ```
 
-### **Mise en place du reverse shell**
+### **Setting up the reverse shell**
 
 <figure><img src="../../../.gitbook/assets/image (2517).png" alt=""><figcaption></figcaption></figure>
 
@@ -203,7 +203,7 @@ OS VERSION: 6.1.7600 N/A Build 7600
 
 <figure><img src="../../../.gitbook/assets/image (2523).png" alt=""><figcaption></figcaption></figure>
 
-### **Exploitation Vulnerability** MS11-046 <a href="#exploitation-vulnerabilite-ms16-032" id="exploitation-vulnerabilite-ms16-032"></a>
+### **MS11-046 Vulnerability Exploitation** <a href="#ms11-046-vulnerability-exploitation" id="ms11-046-vulnerability-exploitation"></a>
 
 This allows us to know that the machine may be vulnerable to some known faults, such as **MS11-046**, a vulnerability in the service **Windows SMB**.
 

@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   Injection Into Cache Key notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: face-woozy
@@ -108,7 +108,7 @@ man ascii
 
 <figure><img src="../../.gitbook/assets/image (3098).png" alt=""><figcaption></figcaption></figure>
 
-#### 1) Test : Injection De Cookie
+#### 1) Test: Cookie Injection
 
 We send:
 
@@ -118,7 +118,7 @@ Result: the cookie is well interpreted on the answer side.
 
 <figure><img src="../../.gitbook/assets/{51717951-1BA3-466A-849A-AE795F6B5783}.png" alt=""><figcaption></figcaption></figure>
 
-#### Injection De JavaScript En Manipulant `Content-Length`
+#### JavaScript Injection by Manipulating `Content-Length`
 
 We then try to inject content into the response with:
 

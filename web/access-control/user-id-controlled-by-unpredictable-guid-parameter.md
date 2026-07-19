@@ -1,4 +1,4 @@
-﻿---
+---
 description: >-
   User ID Controlled by Unpredictable GUID Parameter notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: user-lock
@@ -27,7 +27,7 @@ layout:
 
 {% embed URL="https://portswigger.net/web-security/access-control/lab-user-id-controlled-by-request-parameter-with-unpredictable-user-ids" %}
 
-This lab presents a ** horizontal elevation of privileges** on the user account page. /
+This lab presents a **horizontal privilege escalation** issue on the user account page. /
 The particularity is that **users are identified by GUIDs**, i.e. long and random credentials, for example:
 
 ```bash

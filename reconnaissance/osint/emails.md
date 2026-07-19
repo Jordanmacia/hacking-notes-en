@@ -5,7 +5,7 @@ description: >-
 icon: envelope-open
 ---
 
-# Emails
+# OSINT Email Enumeration
 
 Email OSINT, helps identify valid addresses, naming patterns, employee accounts, exposed inboxes, and potential usernames for password spraying or phishing simulations.
 
