@@ -1,15 +1,11 @@
-﻿---
+---
 icon: users
 ---
 
 # Attacks on common applications
-
-<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-shield-halved" style="color:$primary;">:shield-halved:</i></h3></td><td><h4>Setting the Stage</h4></td><td></td><td><a href="setting-the-stage.md">setting-the-stage.md</a></td></tr><tr><td><h3><i class="fa-shield-halved" style="color:$primary;">:shield-halved:</i></h3></td><td><h4>Content Management Systems (CMS)</h4></td><td></td><td><a href="content-management-systems-cms.md">content-management-systems-cms.md</a></td></tr><tr><td><h3><i class="fa-shield-halved" style="color:$primary;">:shield-halved:</i></h3></td><td><h4>Common Gateway Interfaces</h4></td><td></td><td><a href="common-gateway-interfaces.md">common-gateway-interfaces.md</a></td></tr><tr><td><h3><i class="fa-shield-halved" style="color:$primary;">:shield-halved:</i></h3></td><td><h4>Conclusion</h4></td><td></td><td><a href="closing-out.md">closing-out.md</a></td></tr><tr><td><h3><i class="fa-shield-halved" style="color:$primary;">:shield-halved:</i></h3></td><td><h4>Skills Assessments</h4></td><td></td><td><a href="skills-assessments.md">skills-assessments.md</a></td></tr></tbody></table>
-
 <figure><img src="../../../../../.gitbook/assets/{73C8497F-3CE6-466B-A52F-C3C362555AC6}.png" alt="" width="563"><figcaption></figcaption></figure>
 
 <table data-card-size="large" data-view="cards"><thead><tr><th data-type="content-ref"></th><th data-hidden></th><th data-hidden data-type="checkbox"></th></tr></thead><tbody><tr><td><a href="setting-the-stage.md">setting-the-stage.md</a></td><td></td><td>false</td></tr><tr><td><a href="content-management-systems-cms.md">content-management-systems-cms.md</a></td><td></td><td>false</td></tr><tr><td><a href="common-gateway-interfaces.md">common-gateway-interfaces.md</a></td><td></td><td>false</td></tr><tr><td><a href="closing-out.md">closing-out.md</a></td><td></td><td>false</td></tr><tr><td><a href="skills-assessments.md">skills-assessments.md</a></td><td></td><td>false</td></tr></tbody></table>
-
 <details>
 
 <summary>Cheatsheet</summary>

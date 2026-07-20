@@ -1,15 +1,11 @@
-﻿---
+---
 icon: key
 ---
 
 # Login Brute Forcing
-
-<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-key" style="color:$primary;">:key:</i></h3></td><td><h4>Brute Force Attacks</h4></td><td></td><td><a href="brute-force-attacks.md">brute-force-attacks.md</a></td></tr><tr><td><h3><i class="fa-key" style="color:$primary;">:key:</i></h3></td><td><h4>Hydra</h4></td><td></td><td><a href="hydra.md">hydra.md</a></td></tr><tr><td><h3><i class="fa-key" style="color:$primary;">:key:</i></h3></td><td><h4>Medusa</h4></td><td></td><td><a href="medusa.md">medusa.md</a></td></tr><tr><td><h3><i class="fa-key" style="color:$primary;">:key:</i></h3></td><td><h4>Skills Assessment</h4></td><td></td><td><a href="skills-assessment.md">skills-assessment.md</a></td></tr></tbody></table>
-
 <figure><img src="../../../../../.gitbook/assets/image (3167).png" alt="" width="563"><figcaption></figcaption></figure>
 
 <table data-card-size="large" data-view="cards"><thead><tr><th data-type="content-ref"></th><th data-hidden></th><th data-hidden data-type="checkbox"></th></tr></thead><tbody><tr><td><a href="brute-force-attacks.md">brute-force-attacks.md</a></td><td></td><td>false</td></tr><tr><td><a href="hydra.md">hydra.md</a></td><td></td><td>false</td></tr><tr><td><a href="medusa.md">medusa.md</a></td><td></td><td>false</td></tr><tr><td><a href="skills-assessment.md">skills-assessment.md</a></td><td></td><td>false</td></tr></tbody></table>
-
 <details>
 
 <summary>Cheatsheet</summary>
