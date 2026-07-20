@@ -43,4 +43,3 @@ structure, evidence flow, LaTeX report material, and example report content.
 1. Group evidence by finding, impact, reproduction, and remediation.
 2. Keep commands, screenshots, timestamps, and affected assets close to the finding they support.
 3. Use templates for consistency, then adjust wording for the target audience.
-

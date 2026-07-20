@@ -54,4 +54,3 @@ helpers, exploit development labs, report writing, and certification notes.
 * Use [Exploit Development](exploit-development/README.md) for Linux and Windows buffer overflow practice.
 * Use [Reporting](reporting/README.md) for LaTeX report material and examples.
 * Use [Certifications](certifications/README.md) for exam preparation notes.
-
