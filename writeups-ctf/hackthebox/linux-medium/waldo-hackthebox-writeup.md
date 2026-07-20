@@ -1,22 +1,9 @@
 ---
 description: >-
-  Waldo HackTheBox Medium Linux machine writeup covering LFI (Local File Inclusion) - Filter
-  Bypass, Obtaining a user's SSH private key through the LFI, Escaping from a container,
-  Restricted Shell Bypass, with practical enumeration, exploitation, foothold, and privilege
-  escalation notes.
+  Waldo HackTheBox Medium Linux machine writeup covering LFI (Local File
+  Inclusion) - Filter Bypass, Obtaining a user's SSH private key through the
+  LFI, Escaping from a container, Restricted Shell Bypas
 icon: linux
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - linux
-  - medium
-  - waldo
-  - lfi-local-file-inclusion-filter-bypass
-  - escaping-from-a-container
-  - restricted-shell-bypass
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -35,6 +22,18 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - medium
+  - waldo
+  - lfi-local-file-inclusion-filter-bypass
+  - escaping-from-a-container
+  - restricted-shell-bypass
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # Waldo HackTheBox Writeup
@@ -48,7 +47,7 @@ layout:
 * Obtaining a user's SSH private key through the LFI
 * Escaping from a container
 * Restricted Shell Bypass
-* Abusing Capabilities (cap_dac_read_search+ei) (Privilege Escalation)
+* Abusing Capabilities (cap\_dac\_read\_search+ei) (Privilege Escalation)
 {% endhint %}
 
 ## Reconnaissance

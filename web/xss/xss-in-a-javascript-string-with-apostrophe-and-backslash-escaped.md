@@ -1,6 +1,8 @@
-﻿---
+---
 description: >-
-  XSS in a JavaScript String with Apostrophe and Backslash Escaped notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  XSS in a JavaScript String with Apostrophe and Backslash Escaped notes for
+  PortSwigger Web Security Academy labs, including exploitation workflow,
+  payload testing, Burp Suite validation, and remediati
 icon: code
 layout:
   width: default
@@ -21,11 +23,10 @@ layout:
   actions:
     visible: true
 ---
+
 # XSS in a JavaScript String with Apostrophe and Backslash Escaped
 
 ### Reflected XSS Into a JavaScript String with Single Quote and Backslash Escaped
-
-{% embed URL="https://portswigger.net/web-security/cross-site-scripting/contexts/lab-JavaScript-string-single-quote-backslash-escaped" %}
 
 Reflected XSS in the search terms tracking feature. The value reflected is inserted into a JavaScript string; Simple apostrophes and backslashes have escaped, making escape difficult.
 
@@ -38,9 +39,7 @@ Objective
 Observations actuelles
 
 * If `testing` is sent, the value is stored in the `searchTerm` variable of the script.
-* Attempt to introduce a new variable:/
-`testing'; var=test='thisIsATest`/
-→ It is observed that quotation marks and antislashes () are injected/present and prevent direct injection.
+* Attempt to introduce a new variable:/ `testing'; var=test='thisIsATest`/ → It is observed that quotation marks and antislashes () are injected/present and prevent direct injection.
 
 ```bash
 testing'; var=test='thisIsATest

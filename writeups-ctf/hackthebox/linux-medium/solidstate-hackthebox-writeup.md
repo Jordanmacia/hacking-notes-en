@@ -1,24 +1,9 @@
 ---
 description: >-
-  Solidstate HackTheBox Medium Linux machine writeup covering Abusing James Remote
-  Administration Tool, Changing a user's email password, Information Leakage, Escaping
-  Restricted Bash (rbash), with practical enumeration, exploitation, foothold, and privilege
-  escalation notes.
+  Solidstate HackTheBox Medium Linux machine writeup covering Abusing James
+  Remote Administration Tool, Changing a user's email password, Information
+  Leakage, Escaping Restricted Bash (rbash), with prac
 icon: linux
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - linux
-  - medium
-  - solidstate
-  - abusing-james-remote-administration-tool
-  - changing-a-user-s-email-password
-  - information-leakage
-  - escaping-restricted-bash-rbash
-  - abusing-cron-job-privilege-escalation
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -37,6 +22,20 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - medium
+  - solidstate
+  - abusing-james-remote-administration-tool
+  - changing-a-user-s-email-password
+  - information-leakage
+  - escaping-restricted-bash-rbash
+  - abusing-cron-job-privilege-escalation
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # Solidstate HackTheBox Writeup
@@ -185,8 +184,7 @@ However, the user `john` has a message that we recover with the `retr 1` command
 >
 > Thanks in advance.
 >
-> Cordialement,/
-> James
+> Cordialement,/ James
 
 <figure><img src="../../../.gitbook/assets/image (2589).png" alt=""><figcaption></figcaption></figure>
 

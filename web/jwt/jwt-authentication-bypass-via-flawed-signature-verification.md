@@ -1,6 +1,8 @@
-﻿---
+---
 description: >-
-  JWT Authentication Bypass via Flawed Signature Verification notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  JWT Authentication Bypass via Flawed Signature Verification notes for
+  PortSwigger Web Security Academy labs, including exploitation workflow,
+  payload testing, Burp Suite validation, and remediation co
 icon: id-card
 layout:
   width: default
@@ -21,16 +23,14 @@ layout:
   actions:
     visible: true
 ---
+
 # JWT Authentication Bypass via Flawed Signature Verification
 
 ### JWT Authentication Bypass via Flawed Signature Verification
 
-{% embed URL="https://portswigger.net/web-security/JWT/lab-JWT-authentication-bypass-via-flawed-signature-verification" %}
-
 **Lab Background**
 
-This lab uses **JSON Web Tokens (JWT)** to manage user sessions. /
-The server configuration is incorrect: it ** accepts unsigned JWT**, allowing falsifying a valid token without owning the private key.
+This lab uses **JSON Web Tokens (JWT)** to manage user sessions. / The server configuration is incorrect: it \*\* accepts unsigned JWT\*\*, allowing falsifying a valid token without owning the private key.
 
 **Objective:**
 
@@ -42,7 +42,7 @@ The server configuration is incorrect: it ** accepts unsigned JWT**, allowing fa
 * User: `wiener`
 * Password: `peter`
 
-** Initial JWT analysis**
+\*\* Initial JWT analysis\*\*
 
 After login, a JWT session cookie is provided:
 
@@ -56,8 +56,7 @@ eyJraWQiOiJhZTJhMTg3MS05MDJkLTQ2YTctYWFiOC1mOTU1OGJiMGU2NGUiLCJhbGciOiJSUzI1NiJ9
 
 **Payload Modification**
 
-The goal is to pretend to be an administrator. /
-The `sub` field is modified in the payload:
+The goal is to pretend to be an administrator. / The `sub` field is modified in the payload:
 
 ```json
 {
@@ -71,8 +70,7 @@ The `sub` field is modified in the payload:
 
 **Exploitation of incorrect verification**
 
-The server accepts JWT with `none` algorithm. /
-The **header** is then modified:
+The server accepts JWT with `none` algorithm. / The **header** is then modified:
 
 ```json
 {
@@ -85,7 +83,7 @@ The **header** is then modified:
 
 Next:
 
-* The signature is completely deleted**
+* The signature is completely deleted\*\*
 * Final JWT ends with one point (`.`)
 
 {% code overflow="wrap" %}
@@ -96,7 +94,7 @@ eyJraWQiOiJhZTJhMTg3MS05MDJkLTQ2YTctYWFiOC1mOTU1OGJiMGU2NGUiLCJhbGciOiJub25lIn0%
 
 **Result**
 
-* Server ** accepts unsigned JWT**
+* Server \*\* accepts unsigned JWT\*\*
 * Access to `/admin` panel is allowed
 * User **carlos** may be deleted
 

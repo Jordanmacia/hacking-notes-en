@@ -1,6 +1,8 @@
 ---
 description: >-
-  Web Cache Deception via Origin Server-Side Normalization notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Web Cache Deception via Origin Server-Side Normalization notes for PortSwigger
+  Web Security Academy labs, including exploitation workflow, payload testing,
+  Burp Suite validation, and remediation conte
 icon: shield-halved
 layout:
   width: default
@@ -21,15 +23,14 @@ layout:
   actions:
     visible: true
 ---
+
 # Web Cache Deception via Origin Server-Side Normalization
 
 ### Exploiting Origin Server Normalization for Web Cache Deception
 
-{% embed URL="https://portswigger.net/web-security/web-cache-deception/lab-wcd-exploiting-origin-server-normalization" %}
-
 #### Objective of the Lab
 
-Recover the ** API key** from user **carlos** by abusing a **cache** behavior triggered by a normalization of URL by the **original server**.
+Recover the \*\* API key\*\* from user **carlos** by abusing a **cache** behavior triggered by a normalization of URL by the **original server**.
 
 #### Access
 

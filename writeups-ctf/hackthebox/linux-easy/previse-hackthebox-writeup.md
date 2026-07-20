@@ -1,25 +1,9 @@
 ---
 description: >-
-  Previse HackTheBox Easy Linux machine writeup covering Web Enumeration, Execution After
-  Redirect (EAR) Vulnerability - Skipping Redirects, PHP Source Code Analysis, Command
-  Injection (RCE), with practical enumeration, exploitation, foothold, and privilege
-  escalation notes.
+  Previse HackTheBox Easy Linux machine writeup covering Web Enumeration,
+  Execution After Redirect (EAR) Vulnerability - Skipping Redirects, PHP Source
+  Code Analysis, Command Injection (RCE), with pract
 icon: linux
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - linux
-  - easy
-  - previse
-  - web-enumeration
-  - php-source-code-analysis
-  - command-injection-rce
-  - information-leakage
-  - database-enumeration
-  - cracking-hashes
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -38,6 +22,21 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - previse
+  - web-enumeration
+  - php-source-code-analysis
+  - command-injection-rce
+  - information-leakage
+  - database-enumeration
+  - cracking-hashes
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # Previse HackTheBox Writeup
@@ -213,7 +212,7 @@ stty rows 44 columns 184
 We find a file containing credentials:
 
 * $user : root
-* $passwd : mySQL/_p@ssw0rd!:)
+* $passwd : mySQL/\_p@ssw0rd!:)
 
 <figure><img src="../../../.gitbook/assets/image (662).png" alt=""><figcaption></figcaption></figure>
 

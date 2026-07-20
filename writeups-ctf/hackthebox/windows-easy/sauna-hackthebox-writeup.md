@@ -1,26 +1,9 @@
 ---
 description: >-
-  Sauna HackTheBox Easy Windows machine writeup covering Information Leakage, LDAP
-  Enumeration, Kerberos User Enumeration - Kerbrute, AS-REP Roasting Attack (GetNPUsers), with
-  practical enumeration, exploitation, foothold, and privilege escalation notes.
+  Sauna HackTheBox Easy Windows machine writeup covering Information Leakage,
+  LDAP Enumeration, Kerberos User Enumeration - Kerbrute, AS-REP Roasting Attack
+  (GetNPUsers), with practical enumeration, exp
 icon: windows
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - windows
-  - easy
-  - sauna
-  - information-leakage
-  - ldap-enumeration
-  - kerberos-user-enumeration-kerbrute
-  - as-rep-roasting-attack-getnpusers
-  - cracking-hashes
-  - system-enumeration-winpeas
-  - autologon-credentials
-  - bloodhound-sharphound-ps1
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -39,9 +22,27 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - windows
+  - easy
+  - sauna
+  - information-leakage
+  - ldap-enumeration
+  - kerberos-user-enumeration-kerbrute
+  - as-rep-roasting-attack-getnpusers
+  - cracking-hashes
+  - system-enumeration-winpeas
+  - autologon-credentials
+  - bloodhound-sharphound-ps1
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # Sauna HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/229" %}
 
 {% hint style="warning" %}
@@ -81,13 +82,11 @@ nmap -p- --open -sS --min-rate 5000 -vvv -n -Pn 10.10.10.175 -oG allPorts
 
 <figure><img src="../../../.gitbook/assets/image (1586).png" alt=""><figcaption></figcaption></figure>
 
-**Analysis of open ports with extractport:**/
-Using the extractport function to in a concise format display open ports and copy them to the clipboard.
+**Analysis of open ports with extractport:**/ Using the extractport function to in a concise format display open ports and copy them to the clipboard.
 
 <figure><img src="../../../.gitbook/assets/image (1587).png" alt=""><figcaption></figcaption></figure>
 
-**Port Version Scan with Nmap :**/
-Use Nmap to scan service versions and save the output in the "targeted" file:
+**Port Version Scan with Nmap :**/ Use Nmap to scan service versions and save the output in the "targeted" file:
 
 ```bash
 nmap -sCV -p53,80,88,135,139,389,445,464,593,636,3268,3269,5985,9389,49668,49675,49676,49677,49736,49802 10.10.10.175 -oN targeted
@@ -258,7 +257,7 @@ crackmapexec smb 10.10.10.175 -u 'fsmith' -p 'Thestrokes23'
 
 <figure><img src="../../../.gitbook/assets/image (1604).png" alt=""><figcaption></figcaption></figure>
 
-In this example, connection is possible because the user  fsmith  is a member of the /*Remote Management Users group
+In this example, connection is possible because the user fsmith is a member of the /\*Remote Management Users group
 
 ```bash
 crackmapexec winrm 10.10.10.175 -u 'fsmith' -p 'Thestrokes23'

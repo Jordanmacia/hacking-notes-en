@@ -1,22 +1,9 @@
 ---
 description: >-
-  Remote HackTheBox Easy Windows machine writeup covering Web Enumeration, NFS Enumeration -
-  Showmount, Information Leakage, Abusing Umbraco Admin Panel, with practical enumeration,
-  exploitation, foothold, and privilege escalation notes.
+  Remote HackTheBox Easy Windows machine writeup covering Web Enumeration, NFS
+  Enumeration - Showmount, Information Leakage, Abusing Umbraco Admin Panel,
+  with practical enumeration, exploitation, footho
 icon: windows
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - windows
-  - easy
-  - remote
-  - web-enumeration
-  - nfs-enumeration-showmount
-  - information-leakage
-  - abusing-umbraco-admin-panel
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -35,9 +22,23 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - windows
+  - easy
+  - remote
+  - web-enumeration
+  - nfs-enumeration-showmount
+  - information-leakage
+  - abusing-umbraco-admin-panel
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # Remote HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/234" %}
 
 {% hint style="warning" %}
@@ -65,8 +66,7 @@ Check VPN connectivity to ensure stable communication with the target machine.
 
 <figure><img src="../../../.gitbook/assets/image (1263).png" alt="" width="563"><figcaption></figcaption></figure>
 
-**Open Port Discovery with Nmap:**/
-Enumerate open ports and export the results to the "allPorts" file in the Nmap directory:
+**Open Port Discovery with Nmap:**/ Enumerate open ports and export the results to the "allPorts" file in the Nmap directory:
 
 ```bash
 nmap -p- --open -sS --min-rate 5000 -vvv -n -Pn 10.10.10.180 -oG allPorts
@@ -74,13 +74,11 @@ nmap -p- --open -sS --min-rate 5000 -vvv -n -Pn 10.10.10.180 -oG allPorts
 
 <figure><img src="../../../.gitbook/assets/image (1264).png" alt=""><figcaption></figcaption></figure>
 
-**Analysis of open ports with extractport:**/
-Using the extractport function to in a concise format display open ports and copy them to the clipboard.
+**Analysis of open ports with extractport:**/ Using the extractport function to in a concise format display open ports and copy them to the clipboard.
 
 <figure><img src="../../../.gitbook/assets/image (1265).png" alt=""><figcaption></figcaption></figure>
 
-**Port Version Scan with Nmap :**/
-Use Nmap to scan service versions and save the output in the "targeted" file:
+**Port Version Scan with Nmap :**/ Use Nmap to scan service versions and save the output in the "targeted" file:
 
 ```bash
 nmap -sCV -p21,80,111,135,139,445,2049,5985,47001,49664,49665,49666,49667,49678,49679,49680 10.10.10.180 -oN targeted
@@ -227,8 +225,7 @@ We will change login, password and host settings in the script.
 
 <figure><img src="../../../.gitbook/assets/image (1288).png" alt="" width="563"><figcaption></figcaption></figure>
 
-**Check connectivity with ping:**/
-We will execute this command for the server, and we will listen with tcpdump
+**Check connectivity with ping:**/ We will execute this command for the server, and we will listen with tcpdump
 
 ```bash
 /c ping 10.10.14.6

@@ -1,23 +1,9 @@
 ---
 description: >-
-  Hospital HackTheBox Medium Windows machine writeup covering Web Enumeration, Abusing file/
-  uploads p0wny-shell tool, Cracking Protected Hash Password, File command injection type
-  .eps, with practical enumeration, exploitation, foothold, and privilege escalation notes.
+  Hospital HackTheBox Medium Windows machine writeup covering Web Enumeration,
+  Abusing file/ uploads p0wny-shell tool, Cracking Protected Hash Password, File
+  command injection type .eps, with practical
 icon: windows
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - windows
-  - medium
-  - hospital
-  - web-enumeration
-  - abusing-file-uploads-p0wny-shell-tool
-  - cracking-protected-hash-password
-  - file-command-injection-type-eps
-  - domain-privilege-escalation
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -36,6 +22,20 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - windows
+  - medium
+  - hospital
+  - web-enumeration
+  - abusing-file-uploads-p0wny-shell-tool
+  - cracking-protected-hash-password
+  - file-command-injection-type-eps
+  - domain-privilege-escalation
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # Hospital HackTheBox Writeup
@@ -66,8 +66,7 @@ Check VPN connectivity to ensure stable communication with the target machine.
 
 <figure><img src="../../../.gitbook/assets/image (1717).png" alt=""><figcaption></figcaption></figure>
 
-**Open Port Discovery with Nmap:**/
-Enumerate open ports and export the results to the "allPorts" file in the Nmap directory:
+**Open Port Discovery with Nmap:**/ Enumerate open ports and export the results to the "allPorts" file in the Nmap directory:
 
 ```bash
 nmap -p- --open -sS --min-rate 5000 -vvv -n -Pn 10.10.11.241 -oG allPorts
@@ -75,13 +74,11 @@ nmap -p- --open -sS --min-rate 5000 -vvv -n -Pn 10.10.11.241 -oG allPorts
 
 <figure><img src="../../../.gitbook/assets/image (1719).png" alt=""><figcaption></figcaption></figure>
 
-**Analysis of open ports with extractport:**/
-Using the extractport function to in a concise format display open ports and copy them to the clipboard.
+**Analysis of open ports with extractport:**/ Using the extractport function to in a concise format display open ports and copy them to the clipboard.
 
 <figure><img src="../../../.gitbook/assets/image (1720).png" alt=""><figcaption></figcaption></figure>
 
-**Port Version Scan with Nmap :**/
-Use Nmap to scan service versions and save the output in the "targeted" file:
+**Port Version Scan with Nmap :**/ Use Nmap to scan service versions and save the output in the "targeted" file:
 
 ```bash
 nmap -sCV -p22,53,88,135,139,389,443,445,464,593,636,1801,2103,2105,2107,2179,3268,3269,3389,5985,6059,6404,6406,6407,6410,6617,6639,8080,9389 10.10.11.241 -oN targeted
@@ -184,8 +181,7 @@ stty rows 44 columns 184
 
 ## Privilege Escalation (Linux Server):
 
-**Identification of operating system version:**/
-Use the `cat /etc/os-release` command to check the system version, note the presence of an old version of Ubuntu ("23.04").
+**Identification of operating system version:**/ Use the `cat /etc/os-release` command to check the system version, note the presence of an old version of Ubuntu ("23.04").
 
 <figure><img src="../../../.gitbook/assets/image (1705).png" alt=""><figcaption></figcaption></figure>
 

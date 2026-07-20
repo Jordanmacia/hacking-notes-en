@@ -1,23 +1,9 @@
 ---
 description: >-
-  Cypher HackTheBox Medium Linux machine writeup covering Java .jar file reverse engineering
-  with JD-GUI, Vulnerability analysis of custom Java code, Cypher injection in Neo4j, Remote
-  Code Execution (RCE) through unsanitized input, with practical enumeration, exploitation,
-  foothold, and privilege escalation notes.
+  Cypher HackTheBox Medium Linux machine writeup covering Java .jar file reverse
+  engineering with JD-GUI, Vulnerability analysis of custom Java code, Cypher
+  injection in Neo4j, Remote Code Execution (RC
 icon: linux
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - linux
-  - medium
-  - cypher
-  - java-jar-file-reverse-engineering-with-jd-gui
-  - vulnerability-analysis-of-custom-java-code
-  - cypher-injection-in-neo4j
-  - secure-flag-extraction-and-cleanup-procedures
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -36,6 +22,19 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - medium
+  - cypher
+  - java-jar-file-reverse-engineering-with-jd-gui
+  - vulnerability-analysis-of-custom-java-code
+  - cypher-injection-in-neo4j
+  - secure-flag-extraction-and-cleanup-procedures
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # Cypher HackTheBox Writeup
@@ -126,7 +125,7 @@ String[] command = { "/bin/sh", "-c", "curl -s -o /dev/null --connect-timeout 1 
 
 <figure><img src="../../../.gitbook/assets/image (533).png" alt=""><figcaption></figcaption></figure>
 
-**Vulnerability**: URL is not escaped, allowing a /*/* shell/*/* injection.
+**Vulnerability**: URL is not escaped, allowing a /_/_ shell/_/_ injection.
 
 ## Injection Neo4j Cypher
 

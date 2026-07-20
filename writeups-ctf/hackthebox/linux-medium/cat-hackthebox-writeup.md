@@ -1,27 +1,9 @@
 ---
 description: >-
-  Cat HackTheBox Medium Linux machine writeup covering Directory Fuzzing (.git file), Source
-  Code Analysis (Git Repository Dump), Stored XSS Exploitation & Session Hijacking, SQL
-  Injection (SQLite) using sqlmap, with practical enumeration, exploitation, foothold, and
-  privilege escalation notes.
+  Cat HackTheBox Medium Linux machine writeup covering Directory Fuzzing (.git
+  file), Source Code Analysis (Git Repository Dump), Stored XSS Exploitation &
+  Session Hijacking, SQL Injection (SQLite) usin
 icon: linux
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - linux
-  - medium
-  - cat
-  - directory-fuzzing-git-file
-  - source-code-analysis-git-repository-dump
-  - stored-xss-exploitation-and-session-hijacking
-  - sql-injection-sqlite-using-sqlmap
-  - password-hash-cracking
-  - port-forwarding-via-ssh
-  - exploitation-of-gitea-v1-22-0-stored-xss
-  - sensitive-data-exfiltration-via-xss-payloads
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -40,6 +22,23 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - medium
+  - cat
+  - directory-fuzzing-git-file
+  - source-code-analysis-git-repository-dump
+  - stored-xss-exploitation-and-session-hijacking
+  - sql-injection-sqlite-using-sqlmap
+  - password-hash-cracking
+  - port-forwarding-via-ssh
+  - exploitation-of-gitea-v1-22-0-stored-xss
+  - sensitive-data-exfiltration-via-xss-payloads
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # Cat HackTheBox Writeup
@@ -240,7 +239,7 @@ cat /var/log/apache2/access.log | grep "axel"
 Credentials found:
 
 * Username: axel
-* Password : aNdZwgC4tI9gnVXv/_e3Q
+* Password : aNdZwgC4tI9gnVXv/\_e3Q
 
 <figure><img src="../../../.gitbook/assets/image (2939).png" alt=""><figcaption></figcaption></figure>
 
@@ -329,8 +328,8 @@ python -m http.server 8080
 echo "PD9waHAKJHZhbGlkX3VzZXJuYW1lID0gJ2FkbWluJzsKJHZhbGlkX3Bhc3N3b3JkID0gJ0lLdzc1ZVIwTVI3Q01JeGhIMCc7CgppZiAoIWlzc2V0KCRfU0VSVkVSWydQSFBfQVVUSF9VU0VSJ10pIHx8ICFpc3NldCgkX1NFUlZFUlsnUEhQX0FVVEhfUFcnXSkgfHwgCiAgICAkX1NFUlZFUlsnUEhQX0FVVEhfVVNFUiddICE9ICR2YWxpZF91c2VybmFtZSB8fCAkX1NFUlZFUlsnUEhQX0FVVEhfUFcnXSAhPSAkdmFsaWRfcGFzc3dvcmQpIHsKICAgIAogICAgaGVhZGVyKCdXV1ctQXV0aGVudGljYXRlOiBCYXNpYyByZWFsbT0iRW1wbG95ZWUgTWFuYWdlbWVudCInKTsKICAgIGhlYWRlcignSFRUUC8xLjAgNDAxIFVuYXV0aG9yaXplZCcpOwogICAgZXhpdDsKfQoKaGVhZGVyKCdMb2NhdGlvbjogZGFzaGJvYXJkLnBocCcpOwpleGl0Owo%2FPgoK" | base64 -d 
 ```
 
-* $valid/_username = 'admin';
-* $valid/_password = 'IKw75eR0MR7CMIxhH0';
+* $valid/\_username = 'admin';
+* $valid/\_password = 'IKw75eR0MR7CMIxhH0';
 
 <figure><img src="../../../.gitbook/assets/image (2954).png" alt=""><figcaption></figcaption></figure>
 

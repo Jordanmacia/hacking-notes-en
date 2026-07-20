@@ -1,20 +1,9 @@
 ---
 description: >-
-  Stratosphere HackTheBox Medium Linux machine writeup covering Apache Struts Exploitation
-  (CVE-2017-5638), Python Library Hijacking (Privilege Escalation), with practical
-  enumeration, exploitation, foothold, and privilege escalation notes.
+  Stratosphere HackTheBox Medium Linux machine writeup covering Apache Struts
+  Exploitation (CVE-2017-5638), Python Library Hijacking (Privilege Escalation),
+  with practical enumeration, exploitation, foo
 icon: linux
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - linux
-  - medium
-  - stratosphere
-  - apache-struts-exploitation-cve-2017-5638
-  - python-library-hijacking-privilege-escalation
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -33,6 +22,17 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - medium
+  - stratosphere
+  - apache-struts-exploitation-cve-2017-5638
+  - python-library-hijacking-privilege-escalation
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # Stratosphere HackTheBox Writeup
@@ -88,7 +88,7 @@ nmap -sCV -p22,80,8080 10.10.10.64 -oN targeted
 
 <figure><img src="../../../.gitbook/assets/{41D954D6-ADEE-408F-B7EC-6A5EB45F634E}.png" alt=""><figcaption></figcaption></figure>
 
-### /*/*Exploration of web services (Ports 80 and 8080) /*/*
+### /_/Exploration of web services (Ports 80 and 8080) //_
 
 Ports 80 and 8080 host the same website.
 
@@ -194,8 +194,8 @@ python struts-pwn.py -u http://10.10.10.64/Monitoring/example/Register.action -c
 ```
 {% endcode %}
 
-* user: ssn/_admin / admin
-* pass=AWs64@on/*& / admin
+* user: ssn/\_admin / admin
+* pass=AWs64@on/\*& / admin
 
 <figure><img src="../../../.gitbook/assets/{181FE3A3-E633-4BE4-B255-18DC1364214D}.png" alt=""><figcaption></figcaption></figure>
 

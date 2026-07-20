@@ -1,6 +1,8 @@
 ---
 description: >-
-  Path Traversal with Absolute Bypass When Sequences Are Blocked notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Path Traversal with Absolute Bypass When Sequences Are Blocked notes for
+  PortSwigger Web Security Academy labs, including exploitation workflow,
+  payload testing, Burp Suite validation, and remediation
 icon: folder-tree
 layout:
   width: default
@@ -21,11 +23,10 @@ layout:
   actions:
     visible: true
 ---
+
 # Path Traversal with Absolute Bypass When Sequences Are Blocked
 
 ### File Path Traversal, Traversal Sequences Blocked with Absolute Path Bypass
-
-{% embed URL="https://portswigger.net/web-security/file-path-traversal/lab-absolute-path-bypass" %}
 
 The application blocks the crossover sequences (`../`), but treats the filename provided as relating to a default work directory.
 

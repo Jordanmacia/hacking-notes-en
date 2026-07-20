@@ -1,19 +1,9 @@
 ---
 description: >-
-  Nibbles HackTheBox Easy Linux machine writeup covering Abusing Nibbleblog - Remote Code
-  Execution via File Upload, Abusing Sudoers Privilege (Privilege Escalation), with practical
-  enumeration, exploitation, foothold, and privilege escalation notes.
+  Nibbles HackTheBox Easy Linux machine writeup covering Abusing Nibbleblog -
+  Remote Code Execution via File Upload, Abusing Sudoers Privilege (Privilege
+  Escalation), with practical enumeration, exploit
 icon: linux
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - linux
-  - easy
-  - nibbles
-  - abusing-sudoers-privilege-privilege-escalation
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -32,6 +22,16 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - nibbles
+  - abusing-sudoers-privilege-privilege-escalation
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # Nibbles HackTheBox Writeup

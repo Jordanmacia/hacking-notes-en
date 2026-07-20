@@ -1,21 +1,9 @@
 ---
 description: >-
-  LinkVortex HackTheBox Easy Linux machine writeup covering Subdomain Enumeration, Extracting
-  Information from .git Directory (Git-Dumper), Information Leakage, LFI Exploitation (Ghost),
-  with practical enumeration, exploitation, foothold, and privilege escalation notes.
+  LinkVortex HackTheBox Easy Linux machine writeup covering Subdomain
+  Enumeration, Extracting Information from .git Directory (Git-Dumper),
+  Information Leakage, LFI Exploitation (Ghost), with practical
 icon: linux
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - linux
-  - easy
-  - linkvortex
-  - subdomain-enumeration
-  - information-leakage
-  - lfi-exploitation-ghost
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -34,6 +22,18 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - linkvortex
+  - subdomain-enumeration
+  - information-leakage
+  - lfi-exploitation-ghost
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # LinkVortex HackTheBox Writeup
@@ -222,7 +222,7 @@ We use the password `fibber-talented-worth` to log in and access the file `user.
 
 ## Flag root.txt :)
 
-### SUDO - Clean/_synLink.sh
+### SUDO - Clean/\_synLink.sh
 
 We are looking for a vulnerability that allows for privilege escalation. We discover a file with SUID permissions.
 

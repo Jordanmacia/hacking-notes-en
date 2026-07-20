@@ -1,23 +1,9 @@
 ---
 description: >-
-  Heal HackTheBox Medium Linux machine writeup covering LFI (Local File Inclusion), RCE
-  (Remote Code Execution) in LimeSurvey, Hash Cracking with Hashcat, User Pivoting, with
-  practical enumeration, exploitation, foothold, and privilege escalation notes.
+  Heal HackTheBox Medium Linux machine writeup covering LFI (Local File
+  Inclusion), RCE (Remote Code Execution) in LimeSurvey, Hash Cracking with
+  Hashcat, User Pivoting, with practical enumeration, expl
 icon: linux
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - linux
-  - medium
-  - heal
-  - lfi-local-file-inclusion
-  - rce-remote-code-execution-in-limesurvey
-  - hash-cracking-with-hashcat
-  - user-pivoting
-  - privilege-escalation-via-consul
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -36,6 +22,20 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - medium
+  - heal
+  - lfi-local-file-inclusion
+  - rce-remote-code-execution-in-limesurvey
+  - hash-cracking-with-hashcat
+  - user-pivoting
+  - privilege-escalation-via-consul
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # Heal HackTheBox Writeup
@@ -150,8 +150,7 @@ Use **Hashcat** to try cracking the hashes with `rockyou.txt`:
 hashcat -m 3200 hash /usr/share/wordlists/rockyou.txt
 ```
 
-> Result: we find the password for **ralph**/
-> `ralph@heal.htb : 147258369`
+> Result: we find the password for **ralph**/ `ralph@heal.htb : 147258369`
 
 <figure><img src="../../../.gitbook/assets/image (559).png" alt=""><figcaption></figcaption></figure>
 

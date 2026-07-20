@@ -1,6 +1,8 @@
 ---
 description: >-
-  Client-Side Prototype Pollution in Third-Party Libraries notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Client-Side Prototype Pollution in Third-Party Libraries notes for PortSwigger
+  Web Security Academy labs, including exploitation workflow, payload testing,
+  Burp Suite validation, and remediation conte
 icon: code-branch
 layout:
   width: default
@@ -21,21 +23,18 @@ layout:
   actions:
     visible: true
 ---
+
 # Client-Side Prototype Pollution in Third-Party Libraries
 
 ### Client-side Prototype Pollution in Third-party Libraries
 
-{% embed URL="https://portswigger.net/web-security/prototype-pollution/client-side/lab-prototype-pollution-client-side-prototype-pollution-in-third-party-libraries" %}
-
 #### Lab Context
 
-This lab is vulnerable to a **DOM XSS via a client-side pollution prototype**. /
-The particularity here is that the vulnerable **gadget is located in a third-party JavaScript library**, whose code is **minified**, making manual analysis more complex.
+This lab is vulnerable to a **DOM XSS via a client-side pollution prototype**. / The particularity here is that the vulnerable **gadget is located in a third-party JavaScript library**, whose code is **minified**, making manual analysis more complex.
 
-The lab is inspired by real vulnerabilities highlighted by **PortSwigger Research**, notably in the article  Widespread prototype pollution gadgets  by **Gareth Heyes**.
+The lab is inspired by real vulnerabilities highlighted by **PortSwigger Research**, notably in the article Widespread prototype pollution gadgets by **Gareth Heyes**.
 
-Final objective:/
-** Run `alert(document.cookie)` in the victim's browser**, using the provided exploit server.
+Final objective:/ \*\* Run `alert(document.cookie)` in the victim's browser\*\*, using the provided exploit server.
 
 ### Recommended Approach: Automatic Attack with DOM Invader
 
@@ -59,7 +58,7 @@ Activer :
 #### Identification of the Vulnerable Source
 
 * In the **DOM Invader** tab, a **source of prototype pollution** is automatically detected.
-* DOM Invader indicates that pollution is possible via the ** URLfragment (`#`)**, and not via conventional settings (`?`).
+* DOM Invader indicates that pollution is possible via the \*\* URLfragment (`#`)\*\*, and not via conventional settings (`?`).
 
 <figure><img src="../../.gitbook/assets/image (94).png" alt=""><figcaption></figcaption></figure>
 
@@ -105,7 +104,7 @@ When the victim loads the page, JavaScript is executed in its browser
 
 #### Conventional Pollution Attempts (failure)
 
-The following payloads ** do not work**:
+The following payloads \*\* do not work\*\*:
 
 ```bash
 /?__proto__[foo]=bar
@@ -122,7 +121,7 @@ console.log({}.foo); // undefined
 
 #### Pollution via URL Fragment (success)
 
-However, the pollution ** works with `#`**:
+However, the pollution \*\* works with `#`\*\*:
 
 ```javascript
 #__proto__[foo]=bar
@@ -174,7 +173,7 @@ By intercepting the HTML response, we inject:
 
 <figure><img src="../../.gitbook/assets/image (103).png" alt=""><figcaption></figcaption></figure>
 
-The browser stops on **
+The browser stops on \*\*
 
 <figure><img src="../../.gitbook/assets/image (104).png" alt=""><figcaption></figcaption></figure>
 
@@ -244,7 +243,7 @@ Uncaught ReferenceError: polluted is not defined
 
 <figure><img src="../../.gitbook/assets/image (108).png" alt=""><figcaption></figcaption></figure>
 
-* The `hitCallback` gadget allows an arbitrary ** JavaScript execution**, leading to a **DOM XSS**.
+* The `hitCallback` gadget allows an arbitrary \*\* JavaScript execution\*\*, leading to a **DOM XSS**.
 
 ```javascript
 Zc.prototype.stopPropagation = function () {

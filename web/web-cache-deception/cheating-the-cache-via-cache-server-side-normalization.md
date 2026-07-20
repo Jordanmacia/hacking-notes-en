@@ -1,6 +1,8 @@
 ---
 description: >-
-  Cheating the Cache via Cache Server Side Normalization notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Cheating the Cache via Cache Server Side Normalization notes for PortSwigger
+  Web Security Academy labs, including exploitation workflow, payload testing,
+  Burp Suite validation, and remediation context
 icon: shield-halved
 layout:
   width: default
@@ -21,18 +23,14 @@ layout:
   actions:
     visible: true
 ---
+
 # Cheating the Cache via Cache Server Side Normalization
 
 ### Exploiting Cache Server Normalization for Web Cache Deception
 
-{% embed URL="https://portswigger.net/web-security/web-cache-deception/lab-wcd-exploiting-cache-server-normalization" %}
-
 #### Objective of the Lab
 
-Recover the ** API key** from user **carlos** by abusing a **URL normalization behavior** (difference of interpretation between application and cache server). /
-Connection available: **wiener:peter**.
-
-{% embed URL="https://portswigger.net/web-security/web-cache-deception/wcd-lab-delimiter-list" %}
+Recover the \*\* API key\*\* from user **carlos** by abusing a **URL normalization behavior** (difference of interpretation between application and cache server). / Connection available: **wiener:peter**.
 
 #### Initial Observation
 
@@ -95,6 +93,6 @@ Since the exploit server, the victim is redirected to the trapped URL:
 
 #### Result
 
-Once the victim has passed through this URL, the resource served from the cache is recovered and the ** carlos API key** is obtained, which validates the lab.
+Once the victim has passed through this URL, the resource served from the cache is recovered and the \*\* carlos API key\*\* is obtained, which validates the lab.
 
 <figure><img src="../../.gitbook/assets/{894F3806-E4A6-4A0C-8C5E-266C61681C7D}.png" alt=""><figcaption></figcaption></figure>

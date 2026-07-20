@@ -1,22 +1,9 @@
 ---
 description: >-
-  Pandora HackTheBox Easy Linux machine writeup covering SNMP Fast Enumeration, Information
-  Leakage, Local Port Forwarding, SQL Injection - Admin Session Hijacking, with practical
-  enumeration, exploitation, foothold, and privilege escalation notes.
+  Pandora HackTheBox Easy Linux machine writeup covering SNMP Fast Enumeration,
+  Information Leakage, Local Port Forwarding, SQL Injection - Admin Session
+  Hijacking, with practical enumeration, exploitat
 icon: linux
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - linux
-  - easy
-  - pandora
-  - snmp-fast-enumeration
-  - information-leakage
-  - local-port-forwarding
-  - sql-injection-admin-session-hijacking
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -35,6 +22,19 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - pandora
+  - snmp-fast-enumeration
+  - information-leakage
+  - local-port-forwarding
+  - sql-injection-admin-session-hijacking
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # Pandora HackTheBox Writeup
@@ -187,7 +187,7 @@ This command redirects local HTTP requests to the internal web server.
 
 <figure><img src="../../../.gitbook/assets/image (2543).png" alt=""><figcaption></figcaption></figure>
 
-Version detected: **v7.0NG.742/_FIX/_PERL2020**.
+Version detected: **v7.0NG.742/\_FIX/\_PERL2020**.
 
 <figure><img src="../../../.gitbook/assets/image (2544).png" alt=""><figcaption></figcaption></figure>
 
@@ -276,8 +276,7 @@ Allows increased comfort of use in an interactive terminal.
 find / -perm -4000 2>/dev/null
 ```
 
-Result: An interesting binary file was found:/
-/&#xNAN;**`/usr/bin/pandora_backup`**.
+Result: An interesting binary file was found:/ /\&#xNAN;**`/usr/bin/pandora_backup`**.
 
 <figure><img src="../../../.gitbook/assets/image (974).png" alt=""><figcaption></figcaption></figure>
 
@@ -291,7 +290,7 @@ To understand how the binary works, we used **`ltrace`** (a system call tracing 
 ltrace /usr/bin/pandora_backup
 ```
 
-This allowed us to see that the binary was executing the **KEEP/_0/_/_** command without using an absolute path to the executable, which creates a potential vulnerability. In other words, if we modify our **`PATH`** to include a directory containing a malicious executable called `tar`, this would be executed instead of the original.
+This allowed us to see that the binary was executing the **KEEP/**_**0/**_**/\_** command without using an absolute path to the executable, which creates a potential vulnerability. In other words, if we modify our **`PATH`** to include a directory containing a malicious executable called `tar`, this would be executed instead of the original.
 
 <figure><img src="../../../.gitbook/assets/image (977).png" alt=""><figcaption></figcaption></figure>
 

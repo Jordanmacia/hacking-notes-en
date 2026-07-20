@@ -1,24 +1,9 @@
 ---
 description: >-
-  Chaos HackTheBox Medium Linux machine writeup covering Password Guessing, Abusing e-mail
-  service (claws-mail), Crypto Challenge (Decrypt Secret Message - AES Encrypted), LaTeX
-  Injection (RCE), with practical enumeration, exploitation, foothold, and privilege
-  escalation notes.
+  Chaos HackTheBox Medium Linux machine writeup covering Password Guessing,
+  Abusing e-mail service (claws-mail), Crypto Challenge (Decrypt Secret Message
+  - AES Encrypted), LaTeX Injection (RCE), with pr
 icon: linux
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - linux
-  - medium
-  - chaos
-  - password-guessing
-  - abusing-e-mail-service-claws-mail
-  - latex-injection-rce
-  - bypassing-rbash-restricted-bash
-  - extracting-credentials-from-firefox-profile
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -37,6 +22,20 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - medium
+  - chaos
+  - password-guessing
+  - abusing-e-mail-service-claws-mail
+  - latex-injection-rce
+  - bypassing-rbash-restricted-bash
+  - extracting-credentials-from-firefox-profile
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # Chaos HackTheBox Writeup
@@ -207,12 +206,11 @@ Message reveals a LaTeX service on `http://chaos.htb/J00_w1ll_f1Nd_n07H1n9_H3r3`
 >
 > P.S. – As you advised me, I encrypted the important message.
 >
-> [http://chaos.htb/J00/_w1ll/_f1Nd/_n07H1n9/_H3r3](http://chaos.htb/J00_w1ll_f1Nd_n07H1n9_H3r3)
+> [http://chaos.htb/J00/\_w1ll/\_f1Nd/\_n07H1n9/\_H3r3](http://chaos.htb/J00_w1ll_f1Nd_n07H1n9_H3r3)
 >
 > **Blocking controls**
 >
-> Thanks,
-> **Ayush**
+> Thanks, **Ayush**
 >
 > Thanks, Ayush
 
@@ -358,7 +356,7 @@ We enter `jiujitsu` as the main password and recover:
 >
 > Website: https://chaos.htb:10000
 >
-> Username: 'root' Password: 'Thiv8wrej/~
+> Username: 'root' Password: 'Thiv8wrej/\~
 
 Root connection:
 

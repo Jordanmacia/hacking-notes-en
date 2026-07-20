@@ -1,20 +1,9 @@
 ---
 description: >-
-  Expressway HackTheBox Easy Linux machine writeup covering Knowledge about enumerating and
-  exploiting the IKE service, Linux system enumeration, Exploiting CVE-2025-32462, with
-  practical enumeration, exploitation, foothold, and privilege escalation notes.
+  Expressway HackTheBox Easy Linux machine writeup covering Knowledge about
+  enumerating and exploiting the IKE service, Linux system enumeration,
+  Exploiting CVE-2025-32462, with practical enumeration, e
 icon: linux
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - linux
-  - easy
-  - expressway
-  - linux-system-enumeration
-  - exploiting-cve-2025-32462
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -33,6 +22,17 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - expressway
+  - linux-system-enumeration
+  - exploiting-cve-2025-32462
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # Expressway HackTheBox Writeup

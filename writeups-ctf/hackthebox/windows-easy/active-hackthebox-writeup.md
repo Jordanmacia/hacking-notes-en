@@ -1,23 +1,9 @@
 ---
 description: >-
-  Active HackTheBox Easy Windows machine writeup covering SMB Enumeration, Cracking ZIP
-  Password Protected File (fcrackzip), Cracking and reading .PFX File (crackpkcs12), Gaining
-  SSL access with Evil-WinRM, with practical enumeration, exploitation, foothold, and
-  privilege escalation notes.
+  Active HackTheBox Easy Windows machine writeup covering SMB Enumeration,
+  Cracking ZIP Password Protected File (fcrackzip), Cracking and reading .PFX
+  File (crackpkcs12), Gaining SSL access with Evil-Wi
 icon: windows
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - windows
-  - easy
-  - active
-  - smb-enumeration
-  - cracking-zip-password-protected-file-fcrackzip
-  - cracking-and-reading-pfx-file-crackpkcs12
-  - gaining-ssl-access-with-evil-winrm
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -36,9 +22,23 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - windows
+  - easy
+  - active
+  - smb-enumeration
+  - cracking-zip-password-protected-file-fcrackzip
+  - cracking-and-reading-pfx-file-crackpkcs12
+  - gaining-ssl-access-with-evil-winrm
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # Active HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/148" %}
 
 {% hint style="warning" %}
@@ -66,8 +66,7 @@ Check VPN connectivity to ensure stable communication with the target machine.
 
 <figure><img src="../../../.gitbook/assets/image (2090).png" alt=""><figcaption></figcaption></figure>
 
-**Open Port Discovery with Nmap:**/
-Enumerate open ports and export the results to the "allPorts" file in the Nmap directory:
+**Open Port Discovery with Nmap:**/ Enumerate open ports and export the results to the "allPorts" file in the Nmap directory:
 
 ```bash
 nmap -p- --open -sS --min-rate 5000 -vvv -n -Pn 10.10.10.100 -oG allPorts
@@ -75,13 +74,11 @@ nmap -p- --open -sS --min-rate 5000 -vvv -n -Pn 10.10.10.100 -oG allPorts
 
 <figure><img src="../../../.gitbook/assets/image (2091).png" alt=""><figcaption></figcaption></figure>
 
-**Analysis of open ports with extractport:**/
-Using the extractport function to in a concise format display open ports and copy them to the clipboard.
+**Analysis of open ports with extractport:**/ Using the extractport function to in a concise format display open ports and copy them to the clipboard.
 
 <div data-full-width="true"><figure><img src="../../../.gitbook/assets/image (2092).png" alt=""><figcaption></figcaption></figure></div>
 
-**Port Version Scan with Nmap :**/
-Use Nmap to scan service versions and save the output in the "targeted" file:
+**Port Version Scan with Nmap :**/ Use Nmap to scan service versions and save the output in the "targeted" file:
 
 ```bash
 nmap -sCV -p53,88,135,139,389,445,464,593,636,3268,3269,5722,9389,47001,49152,49153,49154,49155,49157,49158,49165,49168,49173 10.10.10.100 -oN targeted

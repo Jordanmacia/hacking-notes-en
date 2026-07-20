@@ -1,22 +1,9 @@
 ---
 description: >-
-  Underpass HackTheBox Easy Linux machine writeup covering UDP Enumeration, Default
-  Credentials (DaloRADIUS), Password Cracking, Privilege Escalation via SUDO (mosh-server),
-  with practical enumeration, exploitation, foothold, and privilege escalation notes.
+  Underpass HackTheBox Easy Linux machine writeup covering UDP Enumeration,
+  Default Credentials (DaloRADIUS), Password Cracking, Privilege Escalation via
+  SUDO (mosh-server), with practical enumeration,
 icon: linux
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - linux
-  - easy
-  - underpass
-  - udp-enumeration
-  - default-credentials-daloradius
-  - password-cracking
-  - privilege-escalation-via-sudo-mosh-server
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -35,6 +22,19 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - underpass
+  - udp-enumeration
+  - default-credentials-daloradius
+  - password-cracking
+  - privilege-escalation-via-sudo-mosh-server
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # Underpass HackTheBox Writeup
@@ -102,8 +102,7 @@ nmap -sU --top-ports 100 --open -vvv -n 10.10.11.48 -oG allPortsUDP
 
 <figure><img src="../../../.gitbook/assets/image (862).png" alt=""><figcaption></figcaption></figure>
 
-**UDP Service Version Scan :**/
-We target the identified ports for additional information:
+**UDP Service Version Scan :**/ We target the identified ports for additional information:
 
 ```bash
 nmap -sUCV -p161,1812,1813 10.10.11.48 -oN targetedUDP
@@ -120,8 +119,7 @@ nmap -sUCV -p161,1812,1813 10.10.11.48 -oN targetedUDP
 
 <figure><img src="../../../.gitbook/assets/image (847).png" alt="" width="563"><figcaption></figcaption></figure>
 
-**Scan directories with Gobuster:**/
-We explore the website directories:
+**Scan directories with Gobuster:**/ We explore the website directories:
 
 ```bash
 gobuster dir -u http://underpass.htb/daloradius/ -w /usr/share/SecLists/Discovery/Web-Content/directory-list-2.3-medium.txt -t 100
@@ -149,12 +147,10 @@ gobuster dir -u http://underpass.htb/daloradius/app/ -w /usr/share/SecLists/Disc
 
 <figure><img src="../../../.gitbook/assets/image (851).png" alt=""><figcaption></figcaption></figure>
 
-**Access with DaloRADIUS default credentials:**/
-By testing the default credentials for RADIUS:
+**Access with DaloRADIUS default credentials:**/ By testing the default credentials for RADIUS:
 
 * **Username:** `administrator`
-* **Password:** `radius`/
-  These credentials work on the operator panel.
+* **Password:** `radius`/ These credentials work on the operator panel.
 
 <figure><img src="../../../.gitbook/assets/image (852).png" alt=""><figcaption></figcaption></figure>
 
@@ -177,8 +173,7 @@ We use **CrackStation** to decrypt the hash:
 
 <figure><img src="../../../.gitbook/assets/image (854).png" alt=""><figcaption></figcaption></figure>
 
-**SSH connection:**/
-With these credentials, we access the machine via SSH:
+**SSH connection:**/ With these credentials, we access the machine via SSH:
 
 ```bash
 ssh svcMosh@underpass.htb

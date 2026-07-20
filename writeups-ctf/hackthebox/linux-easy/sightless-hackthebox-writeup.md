@@ -1,23 +1,9 @@
 ---
 description: >-
-  Sightless HackTheBox Easy Linux machine writeup covering SQLPad Exploitation, LINpeas
-  enumeration system, Cracking Hashes (John), Port Forwarding (chisel), with practical
-  enumeration, exploitation, foothold, and privilege escalation notes.
+  Sightless HackTheBox Easy Linux machine writeup covering SQLPad Exploitation,
+  LINpeas enumeration system, Cracking Hashes (John), Port Forwarding (chisel),
+  with practical enumeration, exploitation, fo
 icon: linux
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - linux
-  - easy
-  - sightless
-  - sqlpad-exploitation
-  - linpeas-enumeration-system
-  - cracking-hashes-john
-  - port-forwarding-chisel
-  - froxlor-command-injection
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -36,9 +22,24 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - sightless
+  - sqlpad-exploitation
+  - linpeas-enumeration-system
+  - cracking-hashes-john
+  - port-forwarding-chisel
+  - froxlor-command-injection
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # Sightless HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/Sightless" %}
 
 {% hint style="warning" %}

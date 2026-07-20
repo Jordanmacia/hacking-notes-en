@@ -1,23 +1,9 @@
 ---
 description: >-
-  TimeLapse HackTheBox Easy Windows machine writeup covering SMB Enumeration, Cracking ZIP
-  Password Protected File (fcrackzip), Cracking and reading .PFX File (crackpkcs12), Gaining
-  SSL access with Evil-WinRM, with practical enumeration, exploitation, foothold, and
-  privilege escalation notes.
+  TimeLapse HackTheBox Easy Windows machine writeup covering SMB Enumeration,
+  Cracking ZIP Password Protected File (fcrackzip), Cracking and reading .PFX
+  File (crackpkcs12), Gaining SSL access with Evil
 icon: windows
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - windows
-  - easy
-  - timelapse
-  - smb-enumeration
-  - cracking-zip-password-protected-file-fcrackzip
-  - cracking-and-reading-pfx-file-crackpkcs12
-  - gaining-ssl-access-with-evil-winrm
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -36,6 +22,19 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - windows
+  - easy
+  - timelapse
+  - smb-enumeration
+  - cracking-zip-password-protected-file-fcrackzip
+  - cracking-and-reading-pfx-file-crackpkcs12
+  - gaining-ssl-access-with-evil-winrm
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # TimeLapse HackTheBox Writeup
@@ -75,13 +74,11 @@ nmap -p- --open -sS --min-rate 5000 -vvv -n -Pn 10.10.11.152 -oG allPorts
 
 <figure><img src="../../../.gitbook/assets/image (1615).png" alt=""><figcaption></figcaption></figure>
 
-**Analysis of open ports with extractport:**/
-Using the extractport function to in a concise format display open ports and copy them to the clipboard.
+**Analysis of open ports with extractport:**/ Using the extractport function to in a concise format display open ports and copy them to the clipboard.
 
 <figure><img src="../../../.gitbook/assets/image (1616).png" alt=""><figcaption></figcaption></figure>
 
-**Port Version Scan with Nmap :**/
-Use Nmap to scan service versions and save the output in the "targeted" file:
+**Port Version Scan with Nmap :**/ Use Nmap to scan service versions and save the output in the "targeted" file:
 
 ```bash
 nmap -sCV -p53,88,135,139,389,445,464,593,636,3268,3269,5986,9389,49667,49673,49674,49726,59126 10.10.11.152 -oN targeted

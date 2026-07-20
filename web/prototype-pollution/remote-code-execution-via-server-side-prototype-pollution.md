@@ -1,6 +1,8 @@
 ---
 description: >-
-  Remote Code Execution via Server Side Prototype Pollution notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Remote Code Execution via Server Side Prototype Pollution notes for
+  PortSwigger Web Security Academy labs, including exploitation workflow,
+  payload testing, Burp Suite validation, and remediation cont
 icon: code-branch
 layout:
   width: default
@@ -21,11 +23,10 @@ layout:
   actions:
     visible: true
 ---
+
 # Remote Code Execution via Server Side Prototype Pollution
 
 ### Remote Code Execution via Server-side Prototype Pollution
-
-{% embed URL="https://portswigger.net/web-security/prototype-pollution/server-side/lab-remote-code-execution-via-server-side-prototype-pollution" %}
 
 #### Lab Context
 
@@ -36,8 +37,7 @@ layout:
 
 #### Vulnerable Point of Entry: Address Update
 
-The  update address  function accepts a JSON. /
-It can include pollution via `constructor.prototype` (proof that fusion is dangerous):
+The update address function accepts a JSON. / It can include pollution via `constructor.prototype` (proof that fusion is dangerous):
 
 ```json
 {
@@ -66,8 +66,8 @@ As an admin, a **Run maintenance jobs** button is visible.
 
 When you click, the application performs tasks (e.g. cleanup) and displays:
 
-*  Database cleanup  → success
-*  Filesystem cleanup  → success
+* Database cleanup → success
+* Filesystem cleanup → success
 
 The client sends a similar JSON:
 
@@ -103,12 +103,9 @@ And the server answers with:
 
 Key observation: in the background, it seems that a Node.js process launches these tasks via a **child/ process** mechanism.
 
-{% embed URL="https://nodejs.org/api/child_process.HTML" %}
-
 #### Exploitation: Inject Node Arguments via `execArgv`
 
-In Node.js, some executions can pass arguments to runtime via `execArgv`. /
-Idea: pollute `Object.prototype.execArgv` to inject a `--eval=...` that executes a system command via `child_process.execSync`.
+In Node.js, some executions can pass arguments to runtime via `execArgv`. / Idea: pollute `Object.prototype.execArgv` to inject a `--eval=...` that executes a system command via `child_process.execSync`.
 
 ```javascript
 --eval=require('child_process').execSync('id')

@@ -1,6 +1,8 @@
-﻿---
+---
 description: >-
-  Bypassing Access Controls by Inconsistent Parsing of Email Addresses notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Bypassing Access Controls by Inconsistent Parsing of Email Addresses notes for
+  PortSwigger Web Security Academy labs, including exploitation workflow,
+  payload testing, Burp Suite validation, and remed
 icon: lightbulb
 layout:
   width: default
@@ -21,16 +23,14 @@ layout:
   actions:
     visible: true
 ---
+
 # Bypassing Access Controls by Inconsistent Parsing of Email Addresses
 
 ### Bypassing Access Controls Using Email Address Parsing Discrepancies
 
-{% embed URL="https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-bypassing-access-controls-using-email-address-parsing-discrepancies" %}
-
 #### Lab Description
 
-This lab implements email address validation to prevent registration with unauthorized domains. /
-However, there is an inconsistency between the application-side validation logic and the library used to actually interpret email addresses.
+This lab implements email address validation to prevent registration with unauthorized domains. / However, there is an inconsistency between the application-side validation logic and the library used to actually interpret email addresses.
 
 Using this difference in parsing, it is possible to sign up with an external email address while bypassing the restriction on the authorized domain, then access admin features and delete user **carlos**.
 
@@ -61,8 +61,6 @@ Please check your emails for your account registration link
 <figure><img src="../../.gitbook/assets/{60489A7B-5F54-45E9-A387-952C9FE53DB8}.png" alt=""><figcaption></figcaption></figure>
 
 It is therefore necessary to receive this email to finalize the registration.
-
-{% embed URL="https://portswigger.net/research/splitting-the-email-atom" %}
 
 #### Origin of Vulnerability
 
@@ -102,13 +100,9 @@ Principle:
 
 * Encode a character in UTF-16
 
-{% embed URL="https://gchq.github.io/CyberChef/#recipe=Encode_text(" %}
-
 <figure><img src="../../.gitbook/assets/{6A6E4381-B010-4CA5-AC1A-F12DA40DA498}.png" alt=""><figcaption></figcaption></figure>
 
 * Convert this result to Base64
-
-{% embed URL="https://gchq.github.io/CyberChef/#recipe=Encode_text(" %}
 
 <figure><img src="../../.gitbook/assets/{AF647B10-FDF7-4366-A51A-81F8C1C9BA3A}.png" alt=""><figcaption></figcaption></figure>
 

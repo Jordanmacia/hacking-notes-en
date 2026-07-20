@@ -1,23 +1,9 @@
 ---
 description: >-
-  Bolt HackTheBox Medium Linux machine writeup covering Information Leakage, Subdomain
-  Enumeration, SSTI (Server Side Template Injection), Abusing PassBolt, with practical
-  enumeration, exploitation, foothold, and privilege escalation notes.
+  Bolt HackTheBox Medium Linux machine writeup covering Information Leakage,
+  Subdomain Enumeration, SSTI (Server Side Template Injection), Abusing
+  PassBolt, with practical enumeration, exploitation, foo
 icon: linux
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - linux
-  - medium
-  - bolt
-  - information-leakage
-  - subdomain-enumeration
-  - ssti-server-side-template-injection
-  - abusing-passbolt
-  - abusing-gpg
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -36,6 +22,20 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - medium
+  - bolt
+  - information-leakage
+  - subdomain-enumeration
+  - ssti-server-side-template-injection
+  - abusing-passbolt
+  - abusing-gpg
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # Bolt HackTheBox Writeup

@@ -1,26 +1,9 @@
 ---
 description: >-
-  Backfire HackTheBox Medium Linux machine writeup covering Information Leakage (Yaotl file),
-  Havoc-C2 Exploitation (Port 40046), SSH Key Creation, Pivoting (User: Sergej), with
-  practical enumeration, exploitation, foothold, and privilege escalation notes.
+  Backfire HackTheBox Medium Linux machine writeup covering Information Leakage
+  (Yaotl file), Havoc-C2 Exploitation (Port 40046), SSH Key Creation, Pivoting
+  (User: Sergej), with practical enumeration, e
 icon: linux
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - linux
-  - medium
-  - backfire
-  - information-leakage-yaotl-file
-  - havoc-c2-exploitation-port-40046
-  - ssh-key-creation
-  - pivoting-user-sergej
-  - hardhat-exploitation-port-7096
-  - hardhat-bypass-authentication
-  - hardhat-remote-code-execution
-  - sudo-privilege-escalation-iptables
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -39,6 +22,23 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - medium
+  - backfire
+  - information-leakage-yaotl-file
+  - havoc-c2-exploitation-port-40046
+  - ssh-key-creation
+  - pivoting-user-sergej
+  - hardhat-exploitation-port-7096
+  - hardhat-bypass-authentication
+  - hardhat-remote-code-execution
+  - sudo-privilege-escalation-iptables
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # Backfire HackTheBox Writeup
@@ -370,7 +370,7 @@ We check that the rule has been added:
 
 <figure><img src="../../../.gitbook/assets/image (439).png" alt=""><figcaption></figcaption></figure>
 
-**Save in authorized/_keys file**
+**Save in authorized/\_keys file**
 
 We save the iptables rules in a file which will be used as the root user's `authorized_keys` file:
 

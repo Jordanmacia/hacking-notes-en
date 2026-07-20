@@ -1,6 +1,8 @@
-﻿---
+---
 description: >-
-  Developing a Custom Gadget Chain for Java Deserialization notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Developing a Custom Gadget Chain for Java Deserialization notes for
+  PortSwigger Web Security Academy labs, including exploitation workflow,
+  payload testing, Burp Suite validation, and remediation cont
 icon: box-open
 layout:
   width: default
@@ -21,22 +23,21 @@ layout:
   actions:
     visible: true
 ---
+
 # Developing a Custom Gadget Chain for Java Deserialization
 
 ### Developing a Custom Gadget Chain for Java Deserialization
 
-{% embed URL="https://portswigger.net/web-security/deserialization/exploiting/lab-deserialization-developing-a-custom-gadget-chain-for-java-deserialization" %}
-
 **Lab objective**
 
-This lab is based on a session mechanism using Java serialization. By building a ** custom gadgets string**, it is possible to exploit unsecured deserialization in order to **retrieve the administrator's password**, then connect with this account and delete user **carlos**.
+This lab is based on a session mechanism using Java serialization. By building a \*\* custom gadgets string\*\*, it is possible to exploit unsecured deserialization in order to **retrieve the administrator's password**, then connect with this account and delete user **carlos**.
 
 Identifier provided:
 
 * User: `wiener`
 * Password: `peter`
 
-** Initial analysis of the session**
+\*\* Initial analysis of the session\*\*
 
 The observed session cookie is encoded in Base64:
 
@@ -46,7 +47,7 @@ rO0ABXNyAC9sYWIuYWN0aW9ucy5jb21tb24uc2VyaWFsaXphYmxlLkFjY2Vzc1Rva2VuVXNlchlR/OUS
 ```
 {% endcode %}
 
-After decoding, a Java** serialization is clearly identified, which confirms the use of `ObjectInputStream` on the server side.
+After decoding, a Java\*\* serialization is clearly identified, which confirms the use of `ObjectInputStream` on the server side.
 
 {% code overflow="wrap" %}
 ```bash
@@ -205,8 +206,6 @@ Main.java
 
 Classes are voluntarily simplified to allow only **serialization**, without internal logic.
 
-{% embed URL="https://github.com/PortSwigger/serialization-examples/blob/master/java/solution/Main.java" %}
-
 ```java
 import data.productcatalog.ProductTemplate;
 import java.io.ByteArrayInputStream;
@@ -350,8 +349,7 @@ rO0ABXNyACNkYXRhLnByb2R1Y3RjYXRhbG9nLlByb2R1Y3RUZW1wbGF0ZQAAAAAAAAABAgABTAACaWR0
 
 **SQL Injection Exploitation**
 
-1. **Determination of number of columns**/
-→ 8 columns identified
+1. **Determination of number of columns**/ → 8 columns identified
 
 ```java
         ProductTemplate originalObject = new ProductTemplate("' order by 8-- -");
@@ -363,8 +361,7 @@ rO0ABXNyACNkYXRhLnByb2R1Y3RjYXRhbG9nLlByb2R1Y3RUZW1wbGF0ZQAAAAAAAAABAgABTAACaWR0
 
 <figure><img src="../../.gitbook/assets/{078E73EB-5471-4D8E-94A1-1F3A3825C5BA}.png" alt=""><figcaption></figcaption></figure>
 
-**SELECT UNION TEST**/
-→ The fourth column is usable
+**SELECT UNION TEST**/ → The fourth column is usable
 
 {% code overflow="wrap" %}
 ```bash

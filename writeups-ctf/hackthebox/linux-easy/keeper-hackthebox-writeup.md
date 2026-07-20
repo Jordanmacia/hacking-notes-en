@@ -1,20 +1,9 @@
 ---
 description: >-
-  Keeper HackTheBox Easy Linux machine writeup covering Abusing Request Tracker, Information
-  Leakage, Obtaining KeePass password through memory dump (Privilege Escalation), with
-  practical enumeration, exploitation, foothold, and privilege escalation notes.
+  Keeper HackTheBox Easy Linux machine writeup covering Abusing Request Tracker,
+  Information Leakage, Obtaining KeePass password through memory dump (Privilege
+  Escalation), with practical enumeration, e
 icon: linux
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - linux
-  - easy
-  - keeper
-  - abusing-request-tracker
-  - information-leakage
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -33,6 +22,17 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - keeper
+  - abusing-request-tracker
+  - information-leakage
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # Keeper HackTheBox Writeup
@@ -55,8 +55,7 @@ Set up the workspace by creating three folders to store important content, explo
 
 <figure><img src="../../../.gitbook/assets/image (2858).png" alt="" width="563"><figcaption></figcaption></figure>
 
-**VPN Connectivity Check**/
-Check VPN connectivity to ensure stable communication with the target machine.
+**VPN Connectivity Check**/ Check VPN connectivity to ensure stable communication with the target machine.
 
 <figure><img src="../../../.gitbook/assets/image (2859).png" alt="" width="563"><figcaption></figcaption></figure>
 

@@ -1,6 +1,8 @@
-﻿---
+---
 description: >-
-  Privilege Escalation via Server-Side Prototype Pollution notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Privilege Escalation via Server-Side Prototype Pollution notes for PortSwigger
+  Web Security Academy labs, including exploitation workflow, payload testing,
+  Burp Suite validation, and remediation conte
 icon: code-branch
 layout:
   width: default
@@ -21,16 +23,14 @@ layout:
   actions:
     visible: true
 ---
+
 # Privilege Escalation via Server-Side Prototype Pollution
 
 ### Privilege Escalation via Server-side Prototype Pollution
 
-{% embed URL="https://portswigger.net/web-security/prototype-pollution/server-side/lab-privilege-escalation-via-server-side-prototype-pollution" %}
-
 #### Lab Context
 
-The application (Node.js + Express) **Merges a user-controlled JSON object** in a server-side JavaScript object, **without filtering** dangerous keys such as `__proto__`. /
-Result: we can **polute `Object.prototype`** and inject properties that will be inherited by other objects.
+The application (Node.js + Express) **Merges a user-controlled JSON object** in a server-side JavaScript object, **without filtering** dangerous keys such as `__proto__`. / Result: we can **polute `Object.prototype`** and inject properties that will be inherited by other objects.
 
 In this lab, it is easy to spot because **the properties inherited via the prototype chain reappear in the HTTP response**.
 
@@ -89,7 +89,7 @@ The server response reflects the `foo` property.
 
 This confirms that:
 
-* The server ** merges directly the user object**
+* The server \*\* merges directly the user object\*\*
 * **pollution of the global prototype (`Object.prototype`) is possible**
 * The inherited properties are visible and exploited
 
@@ -118,7 +118,7 @@ This property is then injected into the global prototype:
 **Result**
 
 * The `isAdmin` property is now inherited from `Object.prototype`
-* During authorisation checks, the application considers the user as ** administrator**
+* During authorisation checks, the application considers the user as \*\* administrator\*\*
 
 <figure><img src="../../.gitbook/assets/image (113).png" alt=""><figcaption></figcaption></figure>
 

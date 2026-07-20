@@ -1,6 +1,8 @@
 ---
 description: >-
-  Reflected XSS in a JavaScript String with HTML-Encoded Angle Brackets notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Reflected XSS in a JavaScript String with HTML-Encoded Angle Brackets notes
+  for PortSwigger Web Security Academy labs, including exploitation workflow,
+  payload testing, Burp Suite validation, and reme
 icon: code
 layout:
   width: default
@@ -21,13 +23,12 @@ layout:
   actions:
     visible: true
 ---
+
 # Reflected XSS in a JavaScript String with HTML-Encoded Angle Brackets
 
 ### Reflected XSS Into a JavaScript String with Angle Brackets HTML Encoded
 
-{% embed URL="https://portswigger.net/web-security/cross-site-scripting/contexts/lab-JavaScript-string-angle-brackets-HTML-encoded" %}
-
-This lab contains a XSS-type vulnerability reflected in the search query tracking mechanism: the angle brackets (`<` and `>`) are encoded in HTML, but the reflected value is inserted inside a ** JavaScript string**. The goal is to get out of this JS string and call `alert()`.
+This lab contains a XSS-type vulnerability reflected in the search query tracking mechanism: the angle brackets (`<` and `>`) are encoded in HTML, but the reflected value is inserted inside a \*\* JavaScript string\*\*. The goal is to get out of this JS string and call `alert()`.
 
 **Extract relevant to the code observed**
 

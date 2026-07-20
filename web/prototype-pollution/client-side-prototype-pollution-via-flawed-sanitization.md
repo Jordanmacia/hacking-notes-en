@@ -1,6 +1,8 @@
 ---
 description: >-
-  Client-Side Prototype Pollution via Flawed Sanitization notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Client-Side Prototype Pollution via Flawed Sanitization notes for PortSwigger
+  Web Security Academy labs, including exploitation workflow, payload testing,
+  Burp Suite validation, and remediation contex
 icon: code-branch
 layout:
   width: default
@@ -21,11 +23,10 @@ layout:
   actions:
     visible: true
 ---
+
 # Client-Side Prototype Pollution via Flawed Sanitization
 
 ### Client-side Prototype Pollution via Flawed Sanitization
-
-{% embed URL="https://portswigger.net/web-security/prototype-pollution/client-side/lab-prototype-pollution-client-side-prototype-pollution-via-flawed-sanitization" %}
 
 #### (1) Background and General Idea
 
@@ -34,8 +35,7 @@ The application reads the URL settings and then turns them into JavaScript objec
 * It builds `config = { params: deparam(...) }`
 * Then it uses `config.transport_url` to load a `<script src="...">`
 
-To avoid the pollution prototype, the devs added `sanitizeKey()` which removes the following substrings in the keys:/
-`constructor`, `__proto__`, `prototype`.
+To avoid the pollution prototype, the devs added `sanitizeKey()` which removes the following substrings in the keys:/ `constructor`, `__proto__`, `prototype`.
 
 Problem: this sanitization is just a **replaceAll**. If **cut** the prohibited word into pieces, after replacement it can **reconstruct**.
 
@@ -73,8 +73,7 @@ window.addEventListener("load", searchLogger);
 
 #### 2) Source: Bypass Filter and Pollute `Object.prototype`
 
-The filter removes `__proto__` If it is present as it is. /
-It is rebuilt by putting `__proto__` **in the middle** of a larger key, so that, after deletion, the final key becomes exactly `__proto__`.
+The filter removes `__proto__` If it is present as it is. / It is rebuilt by putting `__proto__` **in the middle** of a larger key, so that, after deletion, the final key becomes exactly `__proto__`.
 
 Payload:
 

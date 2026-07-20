@@ -1,22 +1,9 @@
 ---
 description: >-
-  SQLMap penetration testing notes for SQL injection detection, DBMS fingerprinting, database enumeration, table and column discovery, data dumping, cookie-based testing, risk and level tuning, OS shell workflows, SQLite testing, and manual SQL injection validation.
+  SQLMap penetration testing notes for SQL injection detection, DBMS
+  fingerprinting, database enumeration, table and column discovery, data
+  dumping, cookie-based testing, risk and level tuning, OS shell
 icon: database
-tags:
-  - sqlmap
-  - sql-injection
-  - database-enumeration
-  - dbms-fingerprinting
-  - union-sql-injection
-  - sqlite-injection
-  - mysql-injection
-  - data-dumping
-  - os-shell
-  - cookie-testing
-  - burp-suite-request
-  - manual-sql-injection
-  - web-application-pentesting
-  - database-extraction
 layout:
   width: default
   title:
@@ -35,9 +22,24 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - sqlmap
+  - sql-injection
+  - database-enumeration
+  - dbms-fingerprinting
+  - union-sql-injection
+  - sqlite-injection
+  - mysql-injection
+  - data-dumping
+  - os-shell
+  - cookie-testing
+  - burp-suite-request
+  - manual-sql-injection
+  - web-application-pentesting
+  - database-extraction
 ---
 
-# SQLMap Usage
+# SQLMap
 
 {% hint style="info" %}
 **SQLMap** is an open-source penetration testing tool specifically designed to detect and exploit SQL injection vulnerabilities in web applications. It automates the process of detecting and exploiting SQL vulnerabilities by interacting with the underlying databases. SQLMap is used by IT security professionals and security researchers to assess the security of web applications by identifying and exploiting SQL-related security vulnerabilities.
@@ -112,4 +114,4 @@ sqlmap -u 'http://192.168.71.147/dashboard.php?id=1' --cookie "PHPSESSID=s9f7kln
 
 ### All Notes
 
-<table><thead><tr><th data-type="content-ref"></th></tr></thead><tbody><tr><td><a href="sql-injection-sqlmap-and-manual-testing.md">SQL Injection with SQLMap and Manual Testing</a></td></tr><tr><td><a href="injection-sql-sqlite-sqlmap.md">SQLite SQL Injection with SQLMap</a></td></tr></tbody></table>
+<table><thead><tr><th data-type="content-ref"></th></tr></thead><tbody><tr><td><a href="sql-injection-sqlmap-and-manual-testing.md">sql-injection-sqlmap-and-manual-testing.md</a></td></tr><tr><td><a href="injection-sql-sqlite-sqlmap.md">injection-sql-sqlite-sqlmap.md</a></td></tr></tbody></table>

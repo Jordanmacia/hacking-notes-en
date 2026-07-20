@@ -1,6 +1,8 @@
-﻿---
+---
 description: >-
-  Reflected XSS Protected by a Very Strict CSP Attack by Dangling Markup notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Reflected XSS Protected by a Very Strict CSP Attack by Dangling Markup notes
+  for PortSwigger Web Security Academy labs, including exploitation workflow,
+  payload testing, Burp Suite validation, and rem
 icon: code
 layout:
   width: default
@@ -21,11 +23,10 @@ layout:
   actions:
     visible: true
 ---
+
 # Reflected XSS Protected by a Very Strict CSP Attack by Dangling Markup
 
 ### Reflected XSS Protected by Very Strict CSP, with Dangling Markup Attack
-
-{% embed URL="https://portswigger.net/web-security/cross-site-scripting/content-security-policy/lab-very-strict-CSP-with-dangling-markup-attack" %}
 
 #### Lab Objective
 
@@ -50,7 +51,7 @@ test"><h1>test</h1>
 
 <figure><img src="../../.gitbook/assets/image (390).png" alt="" width="422"><figcaption></figcaption></figure>
 
-* `test"><script>alert(0)</script>` → `<script>` appears in the form but ** is not executed**.
+* `test"><script>alert(0)</script>` → `<script>` appears in the form but \*\* is not executed\*\*.
 
 ```javascript
 test"><script>alert(0)</script>
@@ -68,14 +69,13 @@ Content-Security-Policy: The page's settings blocked an inline script (script-sr
 
 Observed CSP header:
 
-`content-security-policy`/
-`default-src 'self';object-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none';`
+`content-security-policy`/ `default-src 'self';object-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none';`
 
 <figure><img src="../../.gitbook/assets/image (393).png" alt=""><figcaption></figcaption></figure>
 
 #### Attack Strategy (dangling Markup)
 
-* Instead of injecting a `<script>` (locked by the CSP), the current form is closed and a new form** is created with the `action` attribute pointing to our exploit server (exploit server). This form contains a button called "Click Me" to encourage the user to click.
+* Instead of injecting a `<script>` (locked by the CSP), the current form is closed and a new form\*\* is created with the `action` attribute pointing to our exploit server (exploit server). This form contains a button called "Click Me" to encourage the user to click.
 
 Example of an injection that closes the form and creates a new one (URL-encoded format in the redirect):
 

@@ -1,22 +1,9 @@
 ---
 description: >-
-  Burp Suite web penetration testing notes for Proxy interception, Repeater validation, Intruder automation, Comparer analysis, HTTP request manipulation, payload testing, authentication testing, vulnerability confirmation, and evidence collection.
+  Burp Suite web penetration testing notes for Proxy interception, Repeater
+  validation, Intruder automation, Comparer analysis, HTTP request manipulation,
+  payload testing, authentication testing, vulner
 icon: bug
-tags:
-  - burp-suite
-  - web-pentesting
-  - proxy
-  - intruder
-  - repeater
-  - comparer
-  - http-proxy
-  - request-manipulation
-  - payload-testing
-  - authentication-testing
-  - web-vulnerability-validation
-  - manual-testing
-  - web-application-security
-  - evidence-collection
 layout:
   width: default
   title:
@@ -35,6 +22,21 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - burp-suite
+  - web-pentesting
+  - proxy
+  - intruder
+  - repeater
+  - comparer
+  - http-proxy
+  - request-manipulation
+  - payload-testing
+  - authentication-testing
+  - web-vulnerability-validation
+  - manual-testing
+  - web-application-security
+  - evidence-collection
 ---
 
 # Burp Suite

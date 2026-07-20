@@ -1,22 +1,9 @@
 ---
 description: >-
-  Blunder HackTheBox Easy Linux machine writeup covering Bludit CMS Exploitation, Bypassing IP
-  Blocking (X-Forwarded-For Header), Directory Traversal Image File Upload (Playing with
-  .htaccess), Abusing sudo privilege (CVE-2019-14287), with practical enumeration,
-  exploitation, foothold, and privilege escalation notes.
+  Blunder HackTheBox Easy Linux machine writeup covering Bludit CMS
+  Exploitation, Bypassing IP Blocking (X-Forwarded-For Header), Directory
+  Traversal Image File Upload (Playing with .htaccess), Abusing
 icon: linux
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - linux
-  - easy
-  - blunder
-  - bludit-cms-exploitation
-  - bypassing-ip-blocking-x-forwarded-for-header
-  - abusing-sudo-privilege-cve-2019-14287
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -35,6 +22,18 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - blunder
+  - bludit-cms-exploitation
+  - bypassing-ip-blocking-x-forwarded-for-header
+  - abusing-sudo-privilege-cve-2019-14287
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # Blunder HackTheBox Writeup

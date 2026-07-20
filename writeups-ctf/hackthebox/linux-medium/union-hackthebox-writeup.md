@@ -1,22 +1,9 @@
 ---
 description: >-
-  Union HackTheBox Medium Linux machine writeup covering SQLI (SQL Injection) - UNION
-  Injection, SQLI - Read Files, HTTP Header Command Injection - X-FORWARDED-FOR (RCE),
-  Abusing sudoers privilege (Privilege Escalation), with practical enumeration, exploitation,
-  foothold, and privilege escalation notes.
+  Union HackTheBox Medium Linux machine writeup covering SQLI (SQL Injection) -
+  UNION Injection, SQLI - Read Files, HTTP Header Command Injection -
+  X-FORWARDED-FOR (RCE), Abusing sudoers privilege (Priv
 icon: linux
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - linux
-  - medium
-  - union
-  - sqli-sql-injection-union-injection
-  - sqli-read-files
-  - abusing-sudoers-privilege-privilege-escalation
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -35,6 +22,18 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - medium
+  - union
+  - sqli-sql-injection-union-injection
+  - sqli-read-files
+  - abusing-sudoers-privilege-privilege-escalation
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # Union HackTheBox Writeup

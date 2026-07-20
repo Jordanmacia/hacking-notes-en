@@ -1,19 +1,9 @@
 ---
 description: >-
-  Legacy HackTheBox Easy Windows machine writeup covering SMB Enumeration, Eternalblue
-  Exploitation (MS17-010) (Triple Z Exploit), with practical enumeration, exploitation,
-  foothold, and privilege escalation notes.
+  Legacy HackTheBox Easy Windows machine writeup covering SMB Enumeration,
+  Eternalblue Exploitation (MS17-010) (Triple Z Exploit), with practical
+  enumeration, exploitation, foothold, and privilege escal
 icon: windows
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - windows
-  - easy
-  - legacy
-  - smb-enumeration
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -32,6 +22,16 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - windows
+  - easy
+  - legacy
+  - smb-enumeration
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # Legacy HackTheBox Writeup

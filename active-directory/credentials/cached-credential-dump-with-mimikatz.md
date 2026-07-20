@@ -1,6 +1,8 @@
 ---
 description: >-
-  Active Directory security notes for Extracting the credential cache with Mimikatz, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
+  Active Directory security notes for Extracting the credential cache with
+  Mimikatz, covering enumeration, Kerberos, credentials, ACL abuse, lateral
+  movement, exploitation workflow, and validation steps
 icon: key
 layout:
   width: default

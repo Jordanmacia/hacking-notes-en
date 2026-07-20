@@ -1,23 +1,9 @@
 ---
 description: >-
-  Haystack HackTheBox Easy Linux machine writeup covering ElasticSearch Enumeration,
-  Information Leakage, Kibana Enumeration, Kibana Exploitation (CVE-2018-17246), with
-  practical enumeration, exploitation, foothold, and privilege escalation notes.
+  Haystack HackTheBox Easy Linux machine writeup covering ElasticSearch
+  Enumeration, Information Leakage, Kibana Enumeration, Kibana Exploitation
+  (CVE-2018-17246), with practical enumeration, exploitati
 icon: linux
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - linux
-  - easy
-  - haystack
-  - elasticsearch-enumeration
-  - information-leakage
-  - kibana-enumeration
-  - kibana-exploitation-cve-2018-17246
-  - abusing-logstash-privilege-escalation
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -36,9 +22,24 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - haystack
+  - elasticsearch-enumeration
+  - information-leakage
+  - kibana-enumeration
+  - kibana-exploitation-cve-2018-17246
+  - abusing-logstash-privilege-escalation
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # Haystack HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/195" %}
 
 {% hint style="warning" %}
@@ -152,8 +153,7 @@ echo -n "dXNlcjogc2VjdXJpdHkg" | base64 -d; echo
 
 <figure><img src="../../../.gitbook/assets/image (2347).png" alt=""><figcaption></figcaption></figure>
 
-**User:** `security`/
-**Password:** `spanish.is.key`
+**User:** `security`/ **Password:** `spanish.is.key`
 
 ### SSH connection
 

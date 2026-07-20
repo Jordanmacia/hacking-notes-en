@@ -1,6 +1,8 @@
-﻿---
+---
 description: >-
-  CSRF with Token Tied to a Cookie but not to the Session notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  CSRF with Token Tied to a Cookie but not to the Session notes for PortSwigger
+  Web Security Academy labs, including exploitation workflow, payload testing,
+  Burp Suite validation, and remediation contex
 icon: repeat
 layout:
   width: default
@@ -21,11 +23,10 @@ layout:
   actions:
     visible: true
 ---
+
 # CSRF with Token Tied to a Cookie but not to the Session
 
 ### CSRF Where Token Is Tied to Non-session Cookie
-
-{% embed URL="https://portswigger.net/web-security/CSRF/bypassing-token-validation/lab-token-tied-to-non-session-cookie" %}
 
 The email change feature is vulnerable to CSRF. It uses chips, but they are not fully integrated into the session mechanism. Accounts provided: `wiener:peter` and `carlos:montoya`.
 

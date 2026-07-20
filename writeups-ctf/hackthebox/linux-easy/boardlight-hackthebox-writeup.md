@@ -1,22 +1,9 @@
 ---
 description: >-
-  BoardLight HackTheBox Easy Linux machine writeup covering Subdomain Enumeration, Dolibarr
-  17.0.0 Exploitation - CVE-2023-30253, Information Leakage (User Pivoting), Enlightenment
-  SUID Binary Exploitation (Privilege Escalation), with practical enumeration, exploitation,
-  foothold, and privilege escalation notes.
+  BoardLight HackTheBox Easy Linux machine writeup covering Subdomain
+  Enumeration, Dolibarr 17.0.0 Exploitation - CVE-2023-30253, Information
+  Leakage (User Pivoting), Enlightenment SUID Binary Exploitat
 icon: linux
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - linux
-  - easy
-  - boardlight
-  - subdomain-enumeration
-  - dolibarr-17-0-0-exploitation-cve-2023-30253
-  - information-leakage-user-pivoting
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -35,6 +22,18 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - boardlight
+  - subdomain-enumeration
+  - dolibarr-17-0-0-exploitation-cve-2023-30253
+  - information-leakage-user-pivoting
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # BoardLight HackTheBox Writeup

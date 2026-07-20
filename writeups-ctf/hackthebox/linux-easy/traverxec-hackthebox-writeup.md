@@ -1,21 +1,9 @@
 ---
 description: >-
-  Traverxec HackTheBox Easy Linux machine writeup covering Nostromo Exploitation, Abusing
-  Nostromo HomeDirs Configuration, Exploiting Journalctl (Privilege Escalation), with
-  practical enumeration, exploitation, foothold, and privilege escalation notes.
+  Traverxec HackTheBox Easy Linux machine writeup covering Nostromo
+  Exploitation, Abusing Nostromo HomeDirs Configuration, Exploiting Journalctl
+  (Privilege Escalation), with practical enumeration, explo
 icon: linux
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - linux
-  - easy
-  - traverxec
-  - nostromo-exploitation
-  - abusing-nostromo-homedirs-configuration
-  - exploiting-journalctl-privilege-escalation
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -34,6 +22,18 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - traverxec
+  - nostromo-exploitation
+  - abusing-nostromo-homedirs-configuration
+  - exploiting-journalctl-privilege-escalation
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # Traverxec HackTheBox Writeup
@@ -49,6 +49,7 @@ layout:
 {% endhint %}
 
 ## Reconnaissance <a href="#reconnaissance" id="reconnaissance"></a>
+
 **Workspace Setup:**
 
 Set up the workspace by creating three folders to store important content, exploits, and Nmap reconnaissance results.

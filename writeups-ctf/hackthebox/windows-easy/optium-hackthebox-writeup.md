@@ -1,22 +1,9 @@
 ---
 description: >-
-  Optium HackTheBox Easy Windows machine writeup covering HttpFileServer 2.3 Exploitation
-  (RCE), System Enumeration - Windows Exploit Suggester, Windows Server 12 (MS16-032)
-  (Privilege Escalation), with practical enumeration, exploitation, foothold, and privilege
-  escalation notes.
+  Optium HackTheBox Easy Windows machine writeup covering HttpFileServer 2.3
+  Exploitation (RCE), System Enumeration - Windows Exploit Suggester, Windows
+  Server 12 (MS16-032) (Privilege Escalation), with
 icon: windows
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - windows
-  - easy
-  - optium
-  - httpfileserver-2-3-exploitation-rce
-  - system-enumeration-windows-exploit-suggester
-  - windows-server-12-ms16-032-privilege-escalation
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -35,6 +22,18 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - windows
+  - easy
+  - optium
+  - httpfileserver-2-3-exploitation-rce
+  - system-enumeration-windows-exploit-suggester
+  - windows-server-12-ms16-032-privilege-escalation
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # Optium HackTheBox Writeup

@@ -1,6 +1,8 @@
 ---
 description: >-
-  XSS Reflected in an Attribute with Encoded Angle Brackets notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  XSS Reflected in an Attribute with Encoded Angle Brackets notes for
+  PortSwigger Web Security Academy labs, including exploitation workflow,
+  payload testing, Burp Suite validation, and remediation cont
 icon: code
 layout:
   width: default
@@ -21,11 +23,10 @@ layout:
   actions:
     visible: true
 ---
+
 # XSS Reflected in an Attribute with Encoded Angle Brackets
 
 ### Reflected XSS Into Attribute with Angle Brackets HTML-encoded
-
-{% embed URL="https://portswigger.net/web-security/cross-site-scripting/contexts/lab-attribute-angle-brackets-HTML-encoded" %}
 
 This lab contains a XSS vulnerability reflected in the blog's search feature: the content provided by the user is injected into the value of a `value` attribute of a `<input>`, and the `<` and `>` angle brackets are encoded in HTML (`&lt;`, `&gt;`). The goal is to inject a new attribute that triggers `alert()`.
 

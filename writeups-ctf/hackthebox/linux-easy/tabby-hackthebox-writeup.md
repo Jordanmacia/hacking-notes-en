@@ -1,22 +1,9 @@
 ---
 description: >-
-  Tabby HackTheBox Easy Linux machine writeup covering Local File Inclusion (LFI), Abusing
-  Tomcat Virtual Host Manager, Abusing Tomcat Text-Based Manager - Deploy Malicious War (Curl
-  Method), LXD Exploitation (Privilege Escalation), with practical enumeration, exploitation,
-  foothold, and privilege escalation notes.
+  Tabby HackTheBox Easy Linux machine writeup covering Local File Inclusion
+  (LFI), Abusing Tomcat Virtual Host Manager, Abusing Tomcat Text-Based Manager
+  - Deploy Malicious War (Curl Method), LXD Exploi
 icon: linux
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - linux
-  - easy
-  - tabby
-  - local-file-inclusion-lfi
-  - abusing-tomcat-virtual-host-manager
-  - lxd-exploitation-privilege-escalation
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -35,6 +22,18 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - tabby
+  - local-file-inclusion-lfi
+  - abusing-tomcat-virtual-host-manager
+  - lxd-exploitation-privilege-escalation
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # Tabby HackTheBox Writeup
@@ -257,8 +256,7 @@ stty rows 44 columns 184
 
 ## Privilege Escalation:
 
-**Exploring the `/var/www/html`** folder/
-By examining the contents of this folder, we discover a folder `files` containing a save file: `16162020_backup.zip`.
+**Exploring the `/var/www/html`** folder/ By examining the contents of this folder, we discover a folder `files` containing a save file: `16162020_backup.zip`.
 
 **Transferring the `.zip` file to the local machine**
 
@@ -272,8 +270,7 @@ python3 -m http.server 655
 
 ### Brute Force .zip File:
 
-**Decompression of file `.zip` - Password Bruteforce**/
-The `.zip` file is password protected.
+**Decompression of file `.zip` - Password Bruteforce**/ The `.zip` file is password protected.
 
 <figure><img src="../../../.gitbook/assets/image (1148).png" alt="" width="563"><figcaption></figcaption></figure>
 
@@ -296,8 +293,7 @@ zip2john 16162020_backup.zip > hash
 
 <figure><img src="../../../.gitbook/assets/image (1150).png" alt=""><figcaption></figcaption></figure>
 
-**Content decompression and analysis**/
-Use the password to unpack the archive:
+**Content decompression and analysis**/ Use the password to unpack the archive:
 
 <figure><img src="../../../.gitbook/assets/image (1151).png" alt="" width="563"><figcaption></figcaption></figure>
 

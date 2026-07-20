@@ -1,23 +1,9 @@
 ---
 description: >-
-  MonitorsThree HackTheBox Medium Linux machine writeup covering Subdomain Enumeration, SQLI -
-  Manual Time Based Blind Injection (Python Scripting), Cracking Hashes, Cacti Exploitation
-  (CVE-2024-25642) - Malicious Package Import, with practical enumeration, exploitation,
-  foothold, and privilege escalation notes.
+  MonitorsThree HackTheBox Medium Linux machine writeup covering Subdomain
+  Enumeration, SQLI - Manual Time Based Blind Injection (Python Scripting),
+  Cracking Hashes, Cacti Exploitation (CVE-2024-25642)
 icon: linux
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - linux
-  - medium
-  - monitorsthree
-  - subdomain-enumeration
-  - cracking-hashes
-  - information-leakage
-  - internal-service-exploitation-duplicati
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -36,6 +22,19 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - medium
+  - monitorsthree
+  - subdomain-enumeration
+  - cracking-hashes
+  - information-leakage
+  - internal-service-exploitation-duplicati
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # MonitorsThree HackTheBox Writeup
@@ -111,7 +110,7 @@ gobuster dir -u http://monitorsthree.htb -w /usr/share/SecLists/Discovery/Web-Co
 
 <figure><img src="../../../.gitbook/assets/image (1332).png" alt=""><figcaption></figcaption></figure>
 
-/*/* Search for files with specific extensions (PHP, HTML, TXT) in the admin directory:/*/*
+/_/_ Search for files with specific extensions (PHP, HTML, TXT) in the admin directory:/_/_
 
 ```bash
 gobuster dir -u http://monitorsthree.htb/admin/ -w /usr/share/SecLists/Discovery/Web-Content/quickhits.txt -t 50 -b '' -x html,php,txt -s 200
@@ -332,7 +331,7 @@ if __name__ == '__main__':
     sqli(args.url, args.delay)
 ```
 
-#### **information/_schema, monitorthree/_db**
+#### **information/\_schema, monitorthree/\_db**
 
 <figure><img src="../../../.gitbook/assets/image (2774).png" alt=""><figcaption></figcaption></figure>
 
@@ -663,7 +662,7 @@ We used **CrackStation** to crack hash passwords. The following credentials were
 
 <figure><img src="../../../.gitbook/assets/{99A84365-CAC2-4F99-B4C2-9ABCD5058FC7}.png" alt=""><figcaption></figcaption></figure>
 
-### /*/* List of sub-domains:/*/*
+### /_/_ List of sub-domains:/_/_
 
 Using the Gobuster command to enumerate subdomains:
 
@@ -939,13 +938,11 @@ Now that we have access to the **Duplicati administration panel**, we will creat
 
 <figure><img src="../../../.gitbook/assets/{C581B276-030B-4F73-8D7F-FD97292E159D}.png" alt=""><figcaption></figcaption></figure>
 
-**Analysis of the Docker configuration**/
-By observing the `docker-compose.yml` file, we find that the files are stored on the **source** directory of the host system, mounted in the container.
+**Analysis of the Docker configuration**/ By observing the `docker-compose.yml` file, we find that the files are stored on the **source** directory of the host system, mounted in the container.
 
 <figure><img src="../../../.gitbook/assets/{107BE729-A34A-4F6E-B0DB-91C479FB46A3}.png" alt="" width="541"><figcaption></figcaption></figure>
 
-**Selection of target directory**/
-To ensure access to sensitive files, we set the destination of the **backup** on this directory by selecting:
+**Selection of target directory**/ To ensure access to sensitive files, we set the destination of the **backup** on this directory by selecting:
 
 * **Source file**: `/source/home/marcus/`
 

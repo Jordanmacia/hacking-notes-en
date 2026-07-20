@@ -1,22 +1,9 @@
 ---
 description: >-
-  Backdoor HackTheBox Easy Linux machine writeup covering WordPress Local File Inclusion
-  Vulnerability (LFI), LFI to RCE (Abusing /proc/PID/cmdline), Gdbserver RCE Vulnerability,
-  Abusing Screen (Privilege Escalation) (Session synchronization), with practical
-  enumeration, exploitation, foothold, and privilege escalation notes.
+  Backdoor HackTheBox Easy Linux machine writeup covering WordPress Local File
+  Inclusion Vulnerability (LFI), LFI to RCE (Abusing /proc/PID/cmdline),
+  Gdbserver RCE Vulnerability, Abusing Screen (Privile
 icon: linux
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - linux
-  - easy
-  - backdoor
-  - wordpress-local-file-inclusion-vulnerability-lfi
-  - lfi-to-rce-abusing-proc-pid-cmdline
-  - gdbserver-rce-vulnerability
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -35,6 +22,18 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - backdoor
+  - wordpress-local-file-inclusion-vulnerability-lfi
+  - lfi-to-rce-abusing-proc-pid-cmdline
+  - gdbserver-rce-vulnerability
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # Backdoor HackTheBox Writeup

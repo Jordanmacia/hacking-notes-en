@@ -1,21 +1,9 @@
 ---
 description: >-
-  Dog HackTheBox Easy Linux machine writeup covering Extracting information from .git folder
-  (Information Leakage), Authenticated Remote Code Execution (CMS Backdrop), Pivoting
-  (Password Reuse), Sudo bee binary (Executing PHP Code) (Privilege Escalation), with
-  practical enumeration, exploitation, foothold, and privilege escalation notes.
+  Dog HackTheBox Easy Linux machine writeup covering Extracting information from
+  .git folder (Information Leakage), Authenticated Remote Code Execution (CMS
+  Backdrop), Pivoting (Password Reuse), Sudo be
 icon: linux
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - linux
-  - easy
-  - dog
-  - authenticated-remote-code-execution-cms-backdrop
-  - pivoting-password-reuse
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -34,6 +22,17 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - dog
+  - authenticated-remote-code-execution-cms-backdrop
+  - pivoting-password-reuse
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # Dog HackTheBox Writeup

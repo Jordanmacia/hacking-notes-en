@@ -1,25 +1,9 @@
 ---
 description: >-
-  Node HackTheBox Medium Linux machine writeup covering Information Leakage, API Enumeration,
-  Cracking Hashes, Cracking ZIP file, with practical enumeration, exploitation, foothold, and
-  privilege escalation notes.
+  Node HackTheBox Medium Linux machine writeup covering Information Leakage, API
+  Enumeration, Cracking Hashes, Cracking ZIP file, with practical enumeration,
+  exploitation, foothold, and privilege escala
 icon: linux
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - linux
-  - medium
-  - node
-  - information-leakage
-  - api-enumeration
-  - cracking-hashes
-  - cracking-zip-file
-  - backup-download-stored-credentials
-  - mongodb-enumeration
-  - suid-backup-binary-exploitation-dynamic-analysis
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -38,6 +22,22 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - medium
+  - node
+  - information-leakage
+  - api-enumeration
+  - cracking-hashes
+  - cracking-zip-file
+  - backup-download-stored-credentials
+  - mongodb-enumeration
+  - suid-backup-binary-exploitation-dynamic-analysis
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # Node HackTheBox Writeup
@@ -81,7 +81,7 @@ nmap -p- --open -sS -n -Pn -vvv --min-rate 5000 10.10.10.58 -oG allPorts
 
 <figure><img src="../../../.gitbook/assets/image (815).png" alt=""><figcaption></figcaption></figure>
 
-/*/*Analysis of open ports with extractPorts (22.3000) /*/*
+/_/Analysis of open ports with extractPorts (22.3000) //_
 
 Using the extractPorts function to in a concise format display open ports and copy them to the clipboard.
 

@@ -1,23 +1,9 @@
 ---
 description: >-
-  Blocky HackTheBox Easy Linux machine writeup covering WordPress Enumeration, Information
-  Leakage, Analyzing a jar file - JD-Gui + SSH Access, Abusing Sudoers Privilege (Privilege
-  Escalation), with practical enumeration, exploitation, foothold, and privilege escalation
-  notes.
+  Blocky HackTheBox Easy Linux machine writeup covering WordPress Enumeration,
+  Information Leakage, Analyzing a jar file - JD-Gui + SSH Access, Abusing
+  Sudoers Privilege (Privilege Escalation), with pra
 icon: linux
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - linux
-  - easy
-  - blocky
-  - wordpress-enumeration
-  - information-leakage
-  - analyzing-a-jar-file-jd-gui-ssh-access
-  - abusing-sudoers-privilege-privilege-escalation
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -36,6 +22,19 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - blocky
+  - wordpress-enumeration
+  - information-leakage
+  - analyzing-a-jar-file-jd-gui-ssh-access
+  - abusing-sudoers-privilege-privilege-escalation
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # Blocky HackTheBox Writeup
@@ -151,8 +150,7 @@ We notice that the user belongs to the **sudo** group, which allows us to use **
 
 <figure><img src="../../../.gitbook/assets/image (963).png" alt=""><figcaption></figcaption></figure>
 
-**Running the sudo su command:**/
-We run the following command to get a root shell:
+**Running the sudo su command:**/ We run the following command to get a root shell:
 
 ```bash
 sudo su

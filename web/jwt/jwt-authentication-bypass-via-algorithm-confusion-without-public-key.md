@@ -1,6 +1,8 @@
 ---
 description: >-
-  JWT Authentication Bypass via Algorithm Confusion without Exposed Public Key notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  JWT Authentication Bypass via Algorithm Confusion without Exposed Public Key
+  notes for PortSwigger Web Security Academy labs, including exploitation
+  workflow, payload testing, Burp Suite validation, a
 icon: id-card
 layout:
   width: default
@@ -21,11 +23,10 @@ layout:
   actions:
     visible: true
 ---
-# JWT Algorithm Confusion without Public Key
+
+# JWT Authentication Bypass via Algorithm Confusion without Exposed Public Key
 
 ### JWT Authentication Bypass via Algorithm Confusion with No Exposed Key
-
-{% embed URL="https://portswigger.net/web-security/JWT/algorithm-confusion/lab-JWT-authentication-bypass-via-algorithm-confusion-with-no-exposed-key" %}
 
 #### Lab Context
 
@@ -57,10 +58,6 @@ eyJraWQiOiI2NTgwMDFjZi02NzA0LTQ1NmItOTgzZS03YWI0MzczZmYwM2IiLCJhbGciOiJSUzI1NiJ9
 ```
 
 ### Reconstruction of a Valid RSA Public Key with `sig2n`
-
-{% embed URL="https://portswigger.net/web-security/JWT/algorithm-confusion#deriving-public-keys-from-existing-tokens" %}
-
-{% embed URL="https://github.com/silentsignal/rsa_sign2n" %}
 
 We use the `sig2n` (PortSwigger) tool in Docker to rebuild a public key from **TOKEN 1** and **TOKEN 2**:
 

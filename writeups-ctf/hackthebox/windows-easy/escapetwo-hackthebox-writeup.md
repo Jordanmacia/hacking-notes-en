@@ -1,24 +1,9 @@
 ---
 description: >-
-  EscapeTwo HackTheBox Easy Windows machine writeup covering SMB Enumeration, Information
-  Password Leakage (zip, Excel file), MSSQL (Microsoft SQL) Exploitation RCE, BloodHund
-  Enumeration, with practical enumeration, exploitation, foothold, and privilege escalation
-  notes.
+  EscapeTwo HackTheBox Easy Windows machine writeup covering SMB Enumeration,
+  Information Password Leakage (zip, Excel file), MSSQL (Microsoft SQL)
+  Exploitation RCE, BloodHund Enumeration, with practica
 icon: windows
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - windows
-  - easy
-  - escapetwo
-  - smb-enumeration
-  - information-password-leakage-zip-excel-file
-  - mssql-microsoft-sql-exploitation-rce
-  - bloodhund-enumeration
-  - writeowner-ca-svc-user-privilege-escalation
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -37,6 +22,20 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - windows
+  - easy
+  - escapetwo
+  - smb-enumeration
+  - information-password-leakage-zip-excel-file
+  - mssql-microsoft-sql-exploitation-rce
+  - bloodhund-enumeration
+  - writeowner-ca-svc-user-privilege-escalation
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # EscapeTwo HackTheBox Writeup
@@ -50,7 +49,7 @@ layout:
 * Information Password Leakage (zip, Excel file)
 * MSSQL (Microsoft SQL) Exploitation RCE
 * BloodHund Enumeration
-* WriteOwner CA/_SVC User (Privilege Escalation)
+* WriteOwner CA/\_SVC User (Privilege Escalation)
 {% endhint %}
 
 In this Windows environment penetration test, we have the following credentials:
@@ -131,7 +130,7 @@ crackmapexec smb 10.10.11.51 -u 'rose' -p 'KxEPkKe6R8su' --shares
 
 <figure><img src="../../../.gitbook/assets/image (2724).png" alt=""><figcaption></figcaption></figure>
 
-/*/* Connect to SMB sharing with smbclient/*/*
+/_/_ Connect to SMB sharing with smbclient/_/_
 
 We access **Accounting Department**:
 
@@ -332,12 +331,11 @@ bloodhound-python -u "ryan" -p "WqSZAF6CysDQbGb3" -d sequel.htb -ns 10.10.11.51 
 
 ## WriteOwner:
 
-**Observation :**/
-The **Ryan** user has the `WriteOwner` authorization in the **CA/ SVC** account, which is also the certificate issuer. This means that we can modify the account owner **CA/ SVC** to associate **Ryan**.
+**Observation :**/ The **Ryan** user has the `WriteOwner` authorization in the **CA/ SVC** account, which is also the certificate issuer. This means that we can modify the account owner **CA/ SVC** to associate **Ryan**.
 
 <figure><img src="../../../.gitbook/assets/image (2788).png" alt=""><figcaption></figcaption></figure>
 
-### Take control of CA/_SVC with BloodyAD
+### Take control of CA/\_SVC with BloodyAD
 
 #### Change of account owner
 
@@ -375,7 +373,7 @@ certipy shadow auto -u 'ryan@sequel.htb' -p "WqSZAF6CysDQbGb3" -account 'ca_svc'
 
 <figure><img src="../../../.gitbook/assets/image (2793).png" alt=""><figcaption></figcaption></figure>
 
-NT hash for **CA/_SVC**: `3b181b914e7a9d5508ea1e20bc2b7fce`
+NT hash for **CA/\_SVC**: `3b181b914e7a9d5508ea1e20bc2b7fce`
 
 The **Certipy** command generates an identification key for **CA/ SVC**, enabling certificate-based authentication. A `.ccache` file is also generated, which facilitates Kerberos-based attacks.
 

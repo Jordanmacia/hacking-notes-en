@@ -1,6 +1,8 @@
 ---
 description: >-
-  Active Directory security notes for Enumerate users vulnerable to AS-REP Roasting, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
+  Active Directory security notes for Enumerate users vulnerable to AS-REP
+  Roasting, covering enumeration, Kerberos, credentials, ACL abuse, lateral
+  movement, exploitation workflow, and validation steps
 icon: ticket
 layout:
   width: default

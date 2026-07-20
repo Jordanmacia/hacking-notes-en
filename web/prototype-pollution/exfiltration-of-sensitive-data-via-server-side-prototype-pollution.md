@@ -1,6 +1,8 @@
 ---
 description: >-
-  Exfiltration of Sensitive Data via Server Side Prototype Pollution notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Exfiltration of Sensitive Data via Server Side Prototype Pollution notes for
+  PortSwigger Web Security Academy labs, including exploitation workflow,
+  payload testing, Burp Suite validation, and remedia
 icon: code-branch
 layout:
   width: default
@@ -21,11 +23,10 @@ layout:
   actions:
     visible: true
 ---
+
 # Exfiltration of Sensitive Data via Server Side Prototype Pollution
 
 ### Exfiltrating Sensitive Data via Server-side Prototype Pollution
-
-{% embed URL="https://portswigger.net/web-security/prototype-pollution/server-side/lab-exfiltrating-sensitive-data-via-server-side-prototype-pollution" %}
 
 **Description of lab**
 
@@ -36,7 +37,7 @@ Because of this configuration it is possible to pollute `Object.prototype` in or
 Lab objectives:
 
 * Identify a prototype pollution point to add arbitrary properties to `Object.prototype`.
-* Find a usable  gadget  to inject and execute system commands.
+* Find a usable gadget to inject and execute system commands.
 * Start executing a command that discloses the contents of Carlos' personal directory (`/home/carlos`) to a public **Burp Collaborator** server.
 * Exfil the contents of a secret file in this directory and submit the value obtained.
 
@@ -104,8 +105,6 @@ In the administration panel, a **Run maintenance** option is available. She send
 {% endcode %}
 
 This feature uses `child_process.execSync()` server side. This function includes `shell` and `input` parameters, which is a gadget that can be exploited via prototype pollution.
-
-{% embed URL="https://nodejs.org/api/child_process.HTML#child_processexecsynccommand-options" %}
 
 <figure><img src="../../.gitbook/assets/{C6B9AA25-EC1C-4351-A275-EFBED764B05C}.png" alt="" width="563"><figcaption></figcaption></figure>
 

@@ -1,6 +1,8 @@
-﻿---
+---
 description: >-
-  Password Brute Force via Password Change Functionality notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  Password Brute Force via Password Change Functionality notes for PortSwigger
+  Web Security Academy labs, including exploitation workflow, payload testing,
+  Burp Suite validation, and remediation context
 icon: key
 layout:
   width: default
@@ -21,14 +23,12 @@ layout:
   actions:
     visible: true
 ---
+
 # Password Brute Force via Password Change Functionality
 
 ### Password Brute-force via Password Change
 
-{% embed URL="https://portswigger.net/web-security/authentication/other-mechanisms/lab-password-brute-force-via-password-change" %}
-
-This lab presents a vulnerability in the functionality of **password change**, allowing an attack by **brute force**. /
-The goal is to identify the password of **Carlos**, then to access its page **
+This lab presents a vulnerability in the functionality of **password change**, allowing an attack by **brute force**. / The goal is to identify the password of **Carlos**, then to access its page \*\*
 
 **Provided credentials:**
 
@@ -39,10 +39,7 @@ The goal is to identify the password of **Carlos**, then to access its page **
 
 * `carlos`
 
-{% embed URL="https://portswigger.net/web-security/authentication/auth-lab-passwords" %}
-
-A section allows you to change the password after authentication. /
-When an incorrect **current password** is provided, the application returns a specific error message.
+A section allows you to change the password after authentication. / When an incorrect **current password** is provided, the application returns a specific error message.
 
 <figure><img src="../../.gitbook/assets/{DC9BF2F7-E41F-4D00-ADF9-7111E3DBF354}.png" alt=""><figcaption></figcaption></figure>
 
@@ -62,8 +59,7 @@ When replacing `wiener` with `carlos` in the query, **the error message remains 
 
 <figure><img src="../../.gitbook/assets/{E3795651-6554-4698-B348-00BE94804022}.png" alt=""><figcaption></figcaption></figure>
 
-However, for **the correct password**, the error message changes:/
-instead of the incorrect password, the application indicates that **identification information does not match**.
+However, for **the correct password**, the error message changes:/ instead of the incorrect password, the application indicates that **identification information does not match**.
 
 This difference in response allows us to **distinguish a valid password from an invalid**.
 

@@ -1,23 +1,9 @@
 ---
 description: >-
-  Usage HackTheBox Easy Linux machine writeup covering Subdomain Enumeration, SQLI -
-  Boolean-Based Blind Injection (MANUAL) + BurpSuite Tips, Python Scripting in order to
-  exploit SQLI, Cracking Hashes, with practical enumeration, exploitation, foothold, and
-  privilege escalation notes.
+  Usage HackTheBox Easy Linux machine writeup covering Subdomain Enumeration,
+  SQLI - Boolean-Based Blind Injection (MANUAL) + BurpSuite Tips, Python
+  Scripting in order to exploit SQLI, Cracking Hashes,
 icon: linux
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - linux
-  - easy
-  - usage
-  - subdomain-enumeration
-  - python-scripting-in-order-to-exploit-sqli
-  - cracking-hashes
-  - binary-analysis-ghidra
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -36,6 +22,19 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - usage
+  - subdomain-enumeration
+  - python-scripting-in-order-to-exploit-sqli
+  - cracking-hashes
+  - binary-analysis-ghidra
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # Usage HackTheBox Writeup
@@ -102,7 +101,7 @@ On port 80, we will create a user account with a fictitious email "`test@test.co
 
 <figure><img src="../../../.gitbook/assets/{B0B7A0B7-F05B-4487-A90F-D1E9B6E553CA}.png" alt=""><figcaption></figcaption></figure>
 
-## Vulnerability [SQLI](../../../web/sql-injection):
+## Vulnerability [SQLI](../../../web/sql-injection/):
 
 We discover a password reset panel vulnerable to SQL injection
 
@@ -126,10 +125,8 @@ We check this assumption by running a conditional injection using the `substring
 
 Injection examples:
 
-* Test the first letter of the database name:/
-  `dwwdw' or substring(database(),1,1)='u'-- -`
-* Test the second letter of the database name:/
-  `dwwdw' or substring(database(),2,1)='s'-- -`
+* Test the first letter of the database name:/ `dwwdw' or substring(database(),1,1)='u'-- -`
+* Test the second letter of the database name:/ `dwwdw' or substring(database(),2,1)='s'-- -`
 
 <figure><img src="../../../.gitbook/assets/image (1137).png" alt=""><figcaption></figcaption></figure>
 

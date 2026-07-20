@@ -1,26 +1,9 @@
 ---
 description: >-
-  Support HackTheBox Easy Windows machine writeup covering SMB Enumeration, EXE Binary
-  Analysis, Debugging with DNSpy, Setting breakpoints and getting an LDAP password in clear
-  text (DNSpy), with practical enumeration, exploitation, foothold, and privilege escalation
-  notes.
+  Support HackTheBox Easy Windows machine writeup covering SMB Enumeration, EXE
+  Binary Analysis, Debugging with DNSpy, Setting breakpoints and getting an LDAP
+  password in clear text (DNSpy), with practi
 icon: windows
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - windows
-  - easy
-  - support
-  - smb-enumeration
-  - exe-binary-analysis
-  - debugging-with-dnspy
-  - kerberos-user-enumeration-kerbrute
-  - ldap-enumeration-ldapsearch
-  - information-leakage
-  - abusing-remote-management-users-group-evil-winrm
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -39,6 +22,22 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - windows
+  - easy
+  - support
+  - smb-enumeration
+  - exe-binary-analysis
+  - debugging-with-dnspy
+  - kerberos-user-enumeration-kerbrute
+  - ldap-enumeration-ldapsearch
+  - information-leakage
+  - abusing-remote-management-users-group-evil-winrm
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # Support HackTheBox Writeup
@@ -140,7 +139,7 @@ We discover an interesting zip file called "UserInfo-exe-zip". To proceed, we us
 
 <figure><img src="../../../.gitbook/assets/image (1554).png" alt=""><figcaption></figcaption></figure>
 
-### /*/* Windows binary file analysis:/*/*
+### /_/_ Windows binary file analysis:/_/_
 
 We will launch a Windows executable on a machine equipped with Windows.
 

@@ -1,20 +1,9 @@
 ---
 description: >-
-  DNS enumeration tooling notes for passive DNS discovery, subdomain enumeration, DNS records, zone transfer checks, dnsrecon, dnsenum, DNSDumpster, brute forcing, host discovery, and reconnaissance workflows.
+  DNS enumeration tooling notes for passive DNS discovery, subdomain
+  enumeration, DNS records, zone transfer checks, dnsrecon, dnsenum,
+  DNSDumpster, brute forcing, host discovery, and reconnaissance wor
 icon: network-wired
-tags:
-  - dns-enumeration
-  - subdomains
-  - reconnaissance
-  - passive-dns
-  - zone-transfer
-  - dns-records
-  - dnsdumpster
-  - dnsrecon
-  - dnsenum
-  - subdomain-bruteforce
-  - host-discovery
-  - attack-surface-mapping
 layout:
   width: default
   title:
@@ -33,6 +22,19 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - dns-enumeration
+  - subdomains
+  - reconnaissance
+  - passive-dns
+  - zone-transfer
+  - dns-records
+  - dnsdumpster
+  - dnsrecon
+  - dnsenum
+  - subdomain-bruteforce
+  - host-discovery
+  - attack-surface-mapping
 ---
 
 # DNS Enumeration

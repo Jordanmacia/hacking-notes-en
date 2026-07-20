@@ -1,24 +1,9 @@
 ---
 description: >-
-  Delivery HackTheBox Easy Linux machine writeup covering Virtual Hosting Enumeration, Abusing
-  Support Ticket System, Access to MatterMost, Information Leakage, with practical
-  enumeration, exploitation, foothold, and privilege escalation notes.
+  Delivery HackTheBox Easy Linux machine writeup covering Virtual Hosting
+  Enumeration, Abusing Support Ticket System, Access to MatterMost, Information
+  Leakage, with practical enumeration, exploitation,
 icon: linux
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - linux
-  - easy
-  - delivery
-  - virtual-hosting-enumeration
-  - abusing-support-ticket-system
-  - access-to-mattermost
-  - information-leakage
-  - database-enumeration-mysql
-  - cracking-hashes
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -37,6 +22,21 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - delivery
+  - virtual-hosting-enumeration
+  - abusing-support-ticket-system
+  - access-to-mattermost
+  - information-leakage
+  - database-enumeration-mysql
+  - cracking-hashes
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # Delivery HackTheBox Writeup
@@ -182,7 +182,7 @@ After validation, we connect with our credentials and access the Mattermost **ma
 In the **"Switch Channels"** section we find a message containing a username and password:
 
 * **Username**: `maildeliverer`
-* **Password**: Youve/_G0t/_Mail!
+* **Password**: Youve/\_G0t/\_Mail!
 
 <figure><img src="../../../.gitbook/assets/image (755).png" alt=""><figcaption></figcaption></figure>
 

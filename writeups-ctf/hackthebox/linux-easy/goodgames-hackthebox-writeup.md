@@ -1,23 +1,9 @@
 ---
 description: >-
-  GoodGames HackTheBox Easy Linux machine writeup covering Exploiting Union-Based SQL
-  Injections, Hash Cracking Weak Algorithms, Password Reuse, Exploiting SSTI, with practical
-  enumeration, exploitation, foothold, and privilege escalation notes.
+  GoodGames HackTheBox Easy Linux machine writeup covering Exploiting
+  Union-Based SQL Injections, Hash Cracking Weak Algorithms, Password Reuse,
+  Exploiting SSTI, with practical enumeration, exploitation
 icon: linux
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - linux
-  - easy
-  - goodgames
-  - exploiting-union-based-sql-injections
-  - hash-cracking-weak-algorithms
-  - password-reuse
-  - exploiting-ssti
-  - basics-of-docker-breakouts
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -36,6 +22,20 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - goodgames
+  - exploiting-union-based-sql-injections
+  - hash-cracking-weak-algorithms
+  - password-reuse
+  - exploiting-ssti
+  - basics-of-docker-breakouts
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # GoodGames HackTheBox Writeup

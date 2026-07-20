@@ -1,6 +1,8 @@
-﻿---
+---
 description: >-
-  DOM XSS in an href Attribute with jQuery and location.search notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  DOM XSS in an href Attribute with jQuery and location.search notes for
+  PortSwigger Web Security Academy labs, including exploitation workflow,
+  payload testing, Burp Suite validation, and remediation c
 icon: code
 layout:
   width: default
@@ -21,16 +23,14 @@ layout:
   actions:
     visible: true
 ---
+
 # DOM XSS in an href Attribute with jQuery and location.search
 
 ### DOM XSS in JQuery Anchor href Attribute Sink Using location.search Source
 
-{% embed URL="https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-jquery-href-attribute-sink" %}
-
 Vulnerability DOM XSS on the feedback page. The site uses the `$` function of jQuery to select a `<a>` element (the back link) and replaces its `href` attribute with a value extracted from `location.search`. This value can be controlled via URL.
 
-**Study of the lab:**/
-Make the "back" link trigger `alert(document.cookie)` when you click on it (run an alert containing the cookies on the page).
+**Study of the lab:**/ Make the "back" link trigger `alert(document.cookie)` when you click on it (run an alert containing the cookies on the page).
 
 <figure><img src="../../.gitbook/assets/{DEA680DF-93BC-4DBC-8C56-DE289A554F15}.png" alt=""><figcaption></figcaption></figure>
 

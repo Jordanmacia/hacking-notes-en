@@ -1,20 +1,9 @@
 ---
 description: >-
-  Shocker HackTheBox Easy Linux machine writeup covering ShellShock Attack (User-Agent),
-  Abusing Sudoers Privilege (Perl), with practical enumeration, exploitation, foothold, and
-  privilege escalation notes.
+  Shocker HackTheBox Easy Linux machine writeup covering ShellShock Attack
+  (User-Agent), Abusing Sudoers Privilege (Perl), with practical enumeration,
+  exploitation, foothold, and privilege escalation no
 icon: linux
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - linux
-  - easy
-  - shocker
-  - shellshock-attack-user-agent
-  - abusing-sudoers-privilege-perl
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -33,9 +22,21 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - shocker
+  - shellshock-attack-user-agent
+  - abusing-sudoers-privilege-perl
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # Shocker HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/Shocker" %}
 
 {% hint style="warning" %}

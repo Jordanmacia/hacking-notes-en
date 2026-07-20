@@ -1,21 +1,9 @@
 ---
 description: >-
-  TwoMillion HackTheBox Easy Linux machine writeup covering Abusing the API to generate a
-  valid invite code, Abusing the API to elevate our privilege to administrator, Command
-  injection via poorly designed API functionality, Information Leakage, with practical
-  enumeration, exploitation, foothold, and privilege escalation notes.
+  TwoMillion HackTheBox Easy Linux machine writeup covering Abusing the API to
+  generate a valid invite code, Abusing the API to elevate our privilege to
+  administrator, Command injection via poorly desig
 icon: linux
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - linux
-  - easy
-  - twomillion
-  - abusing-the-api-to-generate-a-valid-invite-code
-  - information-leakage
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -34,6 +22,17 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - twomillion
+  - abusing-the-api-to-generate-a-valid-invite-code
+  - information-leakage
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # TwoMillion HackTheBox Writeup
@@ -200,7 +199,7 @@ curl -X PUT /
      http://2million.htb/api/v1/admin/settings/update -d '{"email": "jordan@jordan.com"}'
 ```
 
-> {"status":"danger","message":"Missing parameter: is/_admin"}
+> {"status":"danger","message":"Missing parameter: is/\_admin"}
 
 ```bash
 curl -X PUT /
@@ -211,7 +210,7 @@ curl -X PUT /
 
 > Answer:
 >
-> {"id":15,"username":"Jordan","is/_admin":1}
+> {"id":15,"username":"Jordan","is/\_admin":1}
 
 <figure><img src="../../../.gitbook/assets/image (460).png" alt=""><figcaption></figcaption></figure>
 
@@ -319,8 +318,7 @@ When connecting, a message informs us of the presence of a **new email**. By rea
 
 <figure><img src="../../../.gitbook/assets/image (471).png" alt=""><figcaption></figcaption></figure>
 
-This message puts us on the trail of a **known vulnerability in OverlayFS**:/
-**CVE-2023-0386** – a local privilege escalation vulnerability in the Linux kernel.
+This message puts us on the trail of a **known vulnerability in OverlayFS**:/ **CVE-2023-0386** – a local privilege escalation vulnerability in the Linux kernel.
 
 ## CVE-2023-0386 Exploitation - OverlayFS Privilege Escalation
 

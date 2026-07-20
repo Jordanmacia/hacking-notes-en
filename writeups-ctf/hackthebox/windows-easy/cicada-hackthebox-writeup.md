@@ -1,24 +1,9 @@
 ---
 description: >-
-  Cicada HackTheBox Easy Windows machine writeup covering SMB Enumeration (RID-Brute),
-  Information Leakage (User Description) (netexec), Privilege Escalation (SeBackupPrivilege),
-  SAM Extraction (pypykatz), with practical enumeration, exploitation, foothold, and
-  privilege escalation notes.
+  Cicada HackTheBox Easy Windows machine writeup covering SMB Enumeration
+  (RID-Brute), Information Leakage (User Description) (netexec), Privilege
+  Escalation (SeBackupPrivilege), SAM Extraction (pypykat
 icon: windows
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - windows
-  - easy
-  - cicada
-  - smb-enumeration-rid-brute
-  - information-leakage-user-description-netexec
-  - privilege-escalation-sebackupprivilege
-  - sam-extraction-pypykatz
-  - pass-the-hash-evilwinrm
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -37,6 +22,20 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - windows
+  - easy
+  - cicada
+  - smb-enumeration-rid-brute
+  - information-leakage-user-description-netexec
+  - privilege-escalation-sebackupprivilege
+  - sam-extraction-pypykatz
+  - pass-the-hash-evilwinrm
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # Cicada HackTheBox Writeup
@@ -144,7 +143,7 @@ The file contains a password
 crackmapexec smb 10.10.11.35 -u 'Guest' -p "" --rid-brute
 ```
 
-> The `--rid-brute` parameter is used to perform a /*/* brute force attack/*/* on **RID (Related Identifiers)** users in a Windows domain. A RID is part of a user's unique identifier in a Windows system and is generally used to identify user accounts and groups
+> The `--rid-brute` parameter is used to perform a /_/_ brute force attack/_/_ on **RID (Related Identifiers)** users in a Windows domain. A RID is part of a user's unique identifier in a Windows system and is generally used to identify user accounts and groups
 
 <figure><img src="../../../.gitbook/assets/{2A5D72BB-3931-490A-A31B-C3A9D1B42C52}.png" alt=""><figcaption></figcaption></figure>
 
@@ -191,7 +190,7 @@ This reveals the user's clear password **david.orelious**:
 * username: `david.orelious`
 * password: `aRt$Lp#7t*VQ!3`
 
-/*/*Validation and SMB enumeration with the credentials in /*/* **david.orelious**
+/_/Validation and SMB enumeration with the credentials in //_ **david.orelious**
 
 ### Pivoting User David
 
@@ -226,7 +225,7 @@ In this sharing we find a script named backup/ script.ps1.
 We download the backup/ script.ps1 script with the get command and discover user IDs emily.oscars
 
 * username: emily.oscars
-* password: Q!3@Lp#M6b/*7t/*Vt
+* password: Q!3@Lp#M6b/\*7t/\*Vt
 
 <figure><img src="../../../.gitbook/assets/image (810).png" alt=""><figcaption></figcaption></figure>
 

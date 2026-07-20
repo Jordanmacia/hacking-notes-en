@@ -1,6 +1,8 @@
 ---
 description: >-
-  Active Directory security notes for Creating a vulnerable environment with VulnAD, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
+  Active Directory security notes for Creating a vulnerable environment with
+  VulnAD, covering enumeration, Kerberos, credentials, ACL abuse, lateral
+  movement, exploitation workflow, and validation steps
 icon: shield-halved
 layout:
   width: default

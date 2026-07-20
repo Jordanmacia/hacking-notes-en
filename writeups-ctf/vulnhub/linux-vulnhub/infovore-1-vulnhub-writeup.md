@@ -1,23 +1,9 @@
 ---
 description: >-
-  Infovore: 1 VulnHub Linux machine writeup covering Web Enumeration, LFI (Local File
-  Inclusion), Abusing file/_uploads visible in info.php (LFI2RCE via phpinfo() + Race
-  Condition), System Enumeration (Linpeas), with practical enumeration, exploitation,
-  foothold, and privilege escalation notes.
+  Infovore: 1 VulnHub Linux machine writeup covering Web Enumeration, LFI (Local
+  File Inclusion), Abusing file/_uploads visible in info.php (LFI2RCE via
+  phpinfo() + Race Condition), System Enumeration (
 icon: linux
-tags:
-  - ctf-writeup
-  - vulnhub
-  - vulnhub-machine
-  - linux
-  - infovore-1
-  - web-enumeration
-  - lfi-local-file-inclusion
-  - system-enumeration-linpeas
-  - cracking-protected-private-ssh-key
-  - abusing-docker-group-privilege-escalation
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -36,6 +22,19 @@ layout:
     visible: false
   actions:
     visible: true
+tags:
+  - ctf-writeup
+  - vulnhub
+  - vulnhub-machine
+  - linux
+  - infovore-1
+  - web-enumeration
+  - lfi-local-file-inclusion
+  - system-enumeration-linpeas
+  - cracking-protected-private-ssh-key
+  - abusing-docker-group-privilege-escalation
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # Infovore: 1 VulnHub Writeup
@@ -47,7 +46,7 @@ Skills:
 
 * Web Enumeration
 * LFI (Local File Inclusion)
-* Abusing file/_uploads visible in info.php (LFI2RCE via phpinfo() + Race Condition)
+* Abusing file/\_uploads visible in info.php (LFI2RCE via phpinfo() + Race Condition)
 * System Enumeration (Linpeas)
 * Cracking Protected Private SSH Key
 * Abusing ssh key pair trust to escape the container
@@ -264,7 +263,7 @@ mv .oldkeys.tgz oldkeys.tgz
 tar -xf oldkeys.tgz
 ```
 
-### /*/* Private Protected SSH Key Crack:/*/*
+### /_/_ Private Protected SSH Key Crack:/_/_
 
 #### Identification of private SSH key
 

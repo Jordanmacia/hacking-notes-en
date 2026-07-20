@@ -1,6 +1,8 @@
 ---
 description: >-
-  File Path Traversal Traversal Sequences Removed without Recursive Processing notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
+  File Path Traversal Traversal Sequences Removed without Recursive Processing
+  notes for PortSwigger Web Security Academy labs, including exploitation
+  workflow, payload testing, Burp Suite validation, a
 icon: folder-tree
 layout:
   width: default
@@ -21,11 +23,10 @@ layout:
   actions:
     visible: true
 ---
-# Path Traversal Sequence Stripping Bypass
+
+# File Path Traversal Traversal Sequences Removed without Recursive Processing
 
 ### File Path Traversal, Traversal Sequences Stripped Non-recursively
-
-{% embed URL="https://portswigger.net/web-security/file-path-traversal/lab-sequences-stripped-non-recursively" %}
 
 A working payload therefore uses strings such as:
 
