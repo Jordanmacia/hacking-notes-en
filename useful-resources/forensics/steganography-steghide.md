@@ -35,7 +35,7 @@ We save the image and analyze it:
 
 1. Checking if the image contains hidden data:
 
-<figure><img src="../.gitbook/assets/{BF3E2B46-EBEB-41D5-AB60-F14D12C229A1}.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/{BF3E2B46-EBEB-41D5-AB60-F14D12C229A1}.png" alt=""><figcaption></figcaption></figure>
 
 Checking if the image contains hidden data:
 
@@ -43,7 +43,7 @@ Checking if the image contains hidden data:
 steghide info image.jpg
 ```
 
-<figure><img src="../.gitbook/assets/{B61AC2D5-D35E-4808-9E7E-C44BA34BA105}.png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/{B61AC2D5-D35E-4808-9E7E-C44BA34BA105}.png" alt="" width="563"><figcaption></figcaption></figure>
 
 Extraction of hidden data:
 
@@ -51,4 +51,4 @@ Extraction of hidden data:
 steghide extract -sf image.jpg
 ```
 
-<figure><img src="../.gitbook/assets/{1ED250B8-3960-43F4-A11F-9FCC21581E8B}.png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/{1ED250B8-3960-43F4-A11F-9FCC21581E8B}.png" alt="" width="563"><figcaption></figcaption></figure>

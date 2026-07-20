@@ -1,10 +1,57 @@
 ---
-description: Small standalone resources that support pentesting workflows.
+description: >-
+  Useful offensive security resources organized into forensics helpers, exploit
+  development practice, reporting material, and certification preparation.
 icon: bookmark
+tags:
+  - useful-resources
+  - pentesting-resources
+  - forensics
+  - exploit-development
+  - buffer-overflow
+  - reporting
+  - certifications
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: false
+  actions:
+    visible: true
 ---
 
 # Useful Resources
 
-Standalone references that do not belong to a larger methodology section:
-forensics helpers, buffer overflow practice, reporting material, and
-certification notes.
+Practical reference material that supports offensive security work but does not
+need a full methodology section. Use this page as the master map for small
+helpers, exploit development labs, report writing, and certification notes.
+
+## Resource Areas
+
+<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-fingerprint" style="color:$primary;">:fingerprint:</i></h3></td><td><h4>Forensics</h4></td><td>Steganography and image recovery helpers for CTFs, labs, and small forensic workflows.</td><td><a href="forensics/README.md">forensics/</a></td></tr><tr><td><h3><i class="fa-microchip" style="color:$primary;">:microchip:</i></h3></td><td><h4>Exploit Development</h4></td><td>Linux and Windows buffer overflow practice notes for exploit development fundamentals.</td><td><a href="exploit-development/README.md">exploit-development/</a></td></tr><tr><td><h3><i class="fa-file-lines" style="color:$primary;">:file-lines:</i></h3></td><td><h4>Reporting</h4></td><td>LaTeX reporting notes and example report material for professional pentest deliverables.</td><td><a href="reporting/README.md">reporting/</a></td></tr><tr><td><h3><i class="fa-graduation-cap" style="color:$primary;">:graduation-cap:</i></h3></td><td><h4>Certifications</h4></td><td>Practical study notes and preparation material for security certifications.</td><td><a href="certifications/README.md">certifications/</a></td></tr></tbody></table>
+
+## Workflow
+
+1. Use forensics helpers for media files, hidden data, and visual recovery tasks.
+2. Use exploit development notes for memory corruption and buffer overflow labs.
+3. Use reporting resources when structuring evidence, screenshots, and final deliverables.
+4. Use certification notes as study support alongside hands-on practice.
+
+## Navigation Guide
+
+* Use [Forensics](forensics/README.md) for Steghide and Depix workflows.
+* Use [Exploit Development](exploit-development/README.md) for Linux and Windows buffer overflow practice.
+* Use [Reporting](reporting/README.md) for LaTeX report material and examples.
+* Use [Certifications](certifications/README.md) for exam preparation notes.
+

@@ -26,14 +26,14 @@ layout:
 # Report 1 - Presidential LaTeX Write-up
 
 {% hint style="warning" %}
-Here is an example of a technical professional report, simulating that I work for Orange Cyberdefense, relating to an environmental and company audit "[Presidential](../writeups-ctf/vulnhub/linux-vulnhub/presidential-1-vulnhub-writeup.md)". For this analysis, I used a pre-configured VulnHub machine with web vulnerabilities and privilege override risks.
+Here is an example of a technical professional report, simulating that I work for Orange Cyberdefense, relating to an environmental and company audit "[Presidential](../../writeups-ctf/vulnhub/linux-vulnhub/presidential-1-vulnhub-writeup.md)". For this analysis, I used a pre-configured VulnHub machine with web vulnerabilities and privilege override risks.
 
 The report was written using the [LaTeX](https://www.overleaf.com/) software, recognized for its technical complexity but also for its great usefulness and its ability to produce professional quality reports with great freedom of customization. Below you will find the LaTeX code and the PDF file illustrating this example.
 {% endhint %}
 
-{% file src="../.gitbook/assets/presidential.pdf" %}
+{% file src="../../.gitbook/assets/presidential.pdf" %}
 
-<div data-full-width="false"><figure><img src="../.gitbook/assets/image (2034).png" alt=""><figcaption></figcaption></figure></div>
+<div data-full-width="false"><figure><img src="../../.gitbook/assets/image (2034).png" alt=""><figcaption></figcaption></figure></div>
 
 <details>
 
@@ -63,7 +63,7 @@ touch presidential.tex
 latexmk -pdf presidential.tex -pvc
 ```
 
-<img src="../.gitbook/assets/image (2033).png" alt="" data-size="original">
+<img src="../../.gitbook/assets/image (2033).png" alt="" data-size="original">
 
 </details>
 

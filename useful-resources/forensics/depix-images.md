@@ -27,11 +27,11 @@ layout:
 
 We locate the PDF file: `Using OpenVAS.pdf`.
 
-<figure><img src="../.gitbook/assets/image (2256).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (2256).png" alt="" width="563"><figcaption></figcaption></figure>
 
 When opening this file, we discover the pixelated password for the administrator account
 
-<figure><img src="../.gitbook/assets/image (2258).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (2258).png" alt=""><figcaption></figcaption></figure>
 
 ### Password decryption:
 
@@ -39,7 +39,7 @@ To crack the hidden password, we use Depix software:
 
 {% embed url="https://github.com/spipm/Depix" %}
 
-<figure><img src="../.gitbook/assets/image (2261).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (2261).png" alt=""><figcaption></figcaption></figure>
 
 ```bash
 git clone https://github.com/spipm/Depix
@@ -55,14 +55,14 @@ python3 depix.py /
     -o /home/jordan/Desktop/password.png
 ```
 
-<figure><img src="../.gitbook/assets/image (2260).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (2260).png" alt=""><figcaption></figcaption></figure>
 
 The decrypted password is:
 
-<figure><img src="../.gitbook/assets/image (2265).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (2265).png" alt=""><figcaption></figcaption></figure>
 
 `sidefromsidetheothersidesidefromsidetheotherside`
 
 We log in as root user with this password.
 
-<figure><img src="../.gitbook/assets/image (2262).png" alt="" width="554"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (2262).png" alt="" width="554"><figcaption></figcaption></figure>
