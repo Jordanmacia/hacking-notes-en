@@ -8,7 +8,7 @@ icon: key
 
 <figure><img src="../../../../../.gitbook/assets/image (36).png" alt="" width="563"><figcaption></figcaption></figure>
 
-<table data-card-size="large" data-view="cards"><thead><tr><th data-type="content-ref"></th><th data-hidden></th><th data-hidden data-type="checkbox"></th></tr></thead><tbody><tr><td><a href="../login-brute-forcing/brute-force-attacks.md">brute-force-attacks.md</a></td><td></td><td>false</td></tr><tr><td><a href="password-attacks.md">password-attacks.md</a></td><td></td><td>false</td></tr><tr><td><a href="authentication-bypasses.md">authentication-bypasses.md</a></td><td></td><td>false</td></tr><tr><td><a href="session-attacks.md">session-attacks.md</a></td><td></td><td>false</td></tr><tr><td><a href="../../../../../password-attacks/brute-force-attacks/brute-force-.zip.md">brute-force-.zip.md</a></td><td></td><td>false</td></tr></tbody></table>
+<table data-card-size="large" data-view="cards"><thead><tr><th data-type="content-ref"></th><th data-hidden></th><th data-hidden data-type="checkbox"></th></tr></thead><tbody><tr><td><a href="../login-brute-forcing/brute-force-attacks.md">brute-force-attacks.md</a></td><td></td><td>false</td></tr><tr><td><a href="password-attacks.md">password-attacks.md</a></td><td></td><td>false</td></tr><tr><td><a href="authentication-bypasses.md">authentication-bypasses.md</a></td><td></td><td>false</td></tr><tr><td><a href="session-attacks.md">session-attacks.md</a></td><td></td><td>false</td></tr><tr><td><a href="../../../../../password-attacks/brute-force-.zip.md">brute-force-.zip.md</a></td><td></td><td>false</td></tr></tbody></table>
 
 <details>
 
