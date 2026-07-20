@@ -47,4 +47,4 @@ This section covers practical reconnaissance techniques used during penetration 
 * [Subdomain enumeration](subdomains.md) with DNS queries, certificate transparency, Google Dorks, and public datasets.
 * [Web profiling](web-profiling.md) with WhatWeb, Wappalyzer, and BuiltWith to identify the target technology stack.
 * [Google Dorking](google-dorking.md) for finding indexed sensitive files, exposed panels, backups, and public information.
-* [OSINT and Research Tools](../hacking-tools/osint-and-research-tools/README.md) for emails, leaks, metadata, phone numbers, and public identity correlation.
+* [OSINT and Research Tools](../hacking-tools/osint/README.md) for emails, leaks, metadata, phone numbers, and public identity correlation.

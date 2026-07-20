@@ -115,7 +115,7 @@ python3 -m http.server 555
 
 <figure><img src="../../../.gitbook/assets/image (1391).png" alt=""><figcaption></figcaption></figure>
 
-**Intercepting the request with** [burpsuite ](../../../hacking-tools/burpsuite.md)**:**/
+**Intercepting the request with** [burpsuite ](../../../hacking-tools/web/burpsuite.md)**:**/
 We intercept the request with Burp Suite to analyze the communications.
 
 ## **Possible** [**SSRF**](../../../web/ssrf)**:**

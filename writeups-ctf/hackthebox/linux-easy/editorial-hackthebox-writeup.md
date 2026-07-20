@@ -98,7 +98,7 @@ The "Browse" button allows us to download a file that is supposed to be an image
 
 <figure><img src="../../../.gitbook/assets/image (2232).png" alt=""><figcaption></figcaption></figure>
 
-#### **Opening** [**Burp Suite**](../../../hacking-tools/burpsuite.md)**:**
+#### **Opening** [**Burp Suite**](../../../hacking-tools/web/burpsuite.md)**:**
 
 When an image is uploaded to the server, a link to its storage location is provided.
 

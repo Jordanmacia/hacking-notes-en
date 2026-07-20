@@ -95,4 +95,4 @@ This command will display all indexed subdomains of **website.com** using Google
 
 ## Additional OSINT Resources
 
-Phonebook and other public OSINT resources are centralized in [People and Breach Research](../hacking-tools/osint-and-research-tools/people-and-breach-research.md).
+Phonebook and other public OSINT resources are centralized in [People and Breach Research](../hacking-tools/osint/people-and-breach-research.md).

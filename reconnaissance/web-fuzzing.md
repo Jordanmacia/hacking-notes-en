@@ -95,4 +95,4 @@ wfuzz -c -t 100 -z range,1-200000 'http://website.com/shop/buy/detail?product_id
 
 ### Public-source discovery:
 
-If you prefer visual public-source methods, use the maintained catalog in [OSINT and Research Tools](../hacking-tools/osint-and-research-tools/README.md).
+If you prefer visual public-source methods, use the maintained catalog in [OSINT and Research Tools](../hacking-tools/osint/README.md).

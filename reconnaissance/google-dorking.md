@@ -15,7 +15,7 @@ There are a wide variety of methods for discovering information exposed on websi
 
 ## Methodology
 
-The maintained catalog of Google dorking and website research tools is available in [Websites and Infrastructure](../hacking-tools/osint-and-research-tools/websites-and-infrastructure.md). Use this page for query patterns and investigation workflow.
+The maintained catalog of Google dorking and website research tools is available in [Websites and Infrastructure](../hacking-tools/osint/websites-and-infrastructure.md). Use this page for query patterns and investigation workflow.
 
 Some examples:
 
