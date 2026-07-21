@@ -29,10 +29,10 @@ This command will provide you with a detailed overview of the technologies used 
 
 > [BuiltWith](https://builtwith.com) is one of the most detailed tools for analyzing website technologies. This online service offers a comprehensive view of the technologies used, such as servers, frameworks, libraries, marketing and security tools, and even versions of certain technologies. Although the information provided can sometimes be excessive, this tool is still great for getting a complete view.
 
-<figure><img src="../.gitbook/assets/{C791C4A5-25E0-42EC-877D-1C68EF98D1C9}.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (2) (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Wappalyzer:
 
-> [Wappalyzer ](https://www.wappalyzer.com/) is a browser extension that stands out for its simplicity and efficiency. As soon as you access a website, the extension automatically detects the technologies used, including CMS, web servers, JavaScript libraries, and more. One of Wappalyzer's strengths lies in its speed, particularly in providing essential information instantly. Additionally, it can sometimes display the versions of detected technologies.
+> [Wappalyzer ](https://www.wappalyzer.com/)is a browser extension that stands out for its simplicity and efficiency. As soon as you access a website, the extension automatically detects the technologies used, including CMS, web servers, JavaScript libraries, and more. One of Wappalyzer's strengths lies in its speed, particularly in providing essential information instantly. Additionally, it can sometimes display the versions of detected technologies.
 
 <figure><img src="../.gitbook/assets/{8EB1F383-5F8F-4264-A525-B2532475C9EC}.png" alt=""><figcaption></figcaption></figure>
