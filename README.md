@@ -33,7 +33,7 @@ layout:
 
 <h2 align="center">Offensive cybersecurity Notes</h2>
 
-<p align="center"><em>"To defend right, learn how attackers fight."</em></p>
+<p align="center"><em><mark style="color:$primary;">"To defend right, learn how attackers fight."</mark></em></p>
 
 <p align="center"><a href="mailto:jordanmacia@protonmail.com" class="button primary" data-icon="paper-plane">Contact</a> <a href="https://www.linkedin.com/in/jordanmacia/" class="button secondary" data-icon="linkedin">LinkedIn</a></p>
 
