@@ -31,7 +31,7 @@ layout:
 
 # Offensive Cybersecurity Notes
 
-<h2 align="center">Offensive <mark style="color:$primary;">Cybersecuirty</mark> Notes</h2>
+<h2 align="center">Offensive cybersecurity Notes</h2>
 
 <p align="center"><em>"To defend right, learn how attackers fight."</em></p>
 
