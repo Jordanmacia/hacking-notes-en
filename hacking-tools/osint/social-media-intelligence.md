@@ -4,7 +4,7 @@ description: >-
   X, Discord, gaming profiles, username discovery, and multi-platform OSINT.
 icon: hashtag
 layout:
-  width: default
+  width: wide
   title:
     visible: true
   description:
