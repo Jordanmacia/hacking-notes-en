@@ -93,6 +93,78 @@ This command will display all indexed subdomains of **website.com** using Google
 
 <figure><img src="../.gitbook/assets/{DBF2DD2D-392C-4C3E-AAD8-6F31141AFD5F}.png" alt=""><figcaption></figcaption></figure>
 
+## Passive Domain Enumeration
+
+Use passive sources first to collect candidate subdomains without touching the target infrastructure directly. Replace `target.com` with the authorized domain.
+
+```bash
+export TARGET="target.com"
+```
+
+### Certificate Transparency
+
+Query `crt.sh` and review the raw JSON output:
+
+```bash
+curl -s "https://crt.sh/?q=${TARGET}&output=json" | jq .
+```
+
+Extract unique hostnames from certificate transparency results:
+
+```bash
+curl -s "https://crt.sh/?q=${TARGET}&output=json" \
+  | jq -r '.[] | .name_value, .common_name' \
+  | sed 's/\*\.//g' \
+  | sort -u
+```
+
+### Project Sonar
+
+Collect subdomains, related TLDs, and reverse DNS results from public Project Sonar-style datasets:
+
+```bash
+curl -s "https://sonar.omnisint.io/subdomains/${TARGET}" | jq -r '.[]' | sort -u
+curl -s "https://sonar.omnisint.io/tlds/${TARGET}" | jq -r '.[]' | sort -u
+curl -s "https://sonar.omnisint.io/all/${TARGET}" | jq -r '.[]' | sort -u
+```
+
+Reverse DNS lookup for one IP or a CIDR range:
+
+```bash
+curl -s "https://sonar.omnisint.io/reverse/192.0.2.10" | jq -r '.[]' | sort -u
+curl -s "https://sonar.omnisint.io/reverse/192.0.2.0/24" | jq -r '.[]' | sort -u
+```
+
+### Multi-Source Collection
+
+Run `theHarvester` against multiple configured sources:
+
+```bash
+while read -r source; do
+  theHarvester -d "${TARGET}" -b "$source" -f "${source}-${TARGET}"
+done < sources.txt
+```
+
+### Resolve Subdomains to IPs
+
+Convert confirmed subdomains into a unique IP list:
+
+```bash
+while read -r subdomain; do
+  host "$subdomain" | awk '/has address/ {print $4}'
+done < subdomains.txt | sort -u > ip-addresses.txt
+```
+
+### Enrich IPs with Shodan
+
+Use Shodan to review exposed services for each resolved IP address:
+
+```bash
+while read -r ip; do
+  shodan host "$ip"
+done < ip-addresses.txt
+```
+
 ## Additional OSINT Resources
 
-Phonebook and other public OSINT resources are centralized in [People and Breach Research](../hacking-tools/osint/people-and-breach-research.md).
+Phonebook and other public OSINT resources are centralized in [People and Breach Research](../hacking-tools/osint/people-and-breach-research.md). Website infrastructure, Shodan, and archived URL resources are centralized in [Websites and Infrastructure](../hacking-tools/osint/websites-and-infrastructure.md).

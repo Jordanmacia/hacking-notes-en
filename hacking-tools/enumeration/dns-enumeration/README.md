@@ -27,8 +27,13 @@ tags:
   - subdomains
   - reconnaissance
   - passive-dns
+  - certificate-transparency
+  - project-sonar
   - zone-transfer
   - dns-records
+  - crtsh
+  - censys
+  - virustotal
   - dnsdumpster
   - dnsrecon
   - dnsenum
@@ -52,3 +57,13 @@ DNS enumeration identifies domains, subdomains, records, name servers, exposed z
 ## DNS Tools
 
 <table data-card-size="large" data-column-title-hidden data-view="cards" data-full-width="false" data-search="false"><thead><tr><th>Name</th><th>Description</th><th>Official Link</th><th data-hidden data-card-cover data-type="image">Cover image</th></tr></thead><tbody><tr><td><strong>DNSDumpster</strong></td><td>Passive DNS record and subdomain discovery.</td><td><a href="https://dnsdumpster.com/">https://dnsdumpster.com/</a></td><td><a href="../../../.gitbook/assets/image (428).png">image (428).png</a></td></tr><tr><td><strong>dnsrecon</strong></td><td>DNS enumeration, zone transfers, and subdomain brute forcing.</td><td><a href="https://github.com/darkoperator/dnsrecon">https://github.com/darkoperator/dnsrecon</a></td><td><a href="../../../.gitbook/assets/image (429).png">image (429).png</a></td></tr><tr><td><strong>dnsenum</strong></td><td>DNS brute forcing and domain information gathering.</td><td><a href="https://github.com/fwaeytens/dnsenum">https://github.com/fwaeytens/dnsenum</a></td><td><a href="../../../.gitbook/assets/image (430).png">image (430).png</a></td></tr></tbody></table>
+
+## Passive Sources
+
+| Resource | Description |
+| --- | --- |
+| [VirusTotal](https://www.virustotal.com/) | URL, domain, passive DNS, and infrastructure relationship analysis. |
+| [Censys](https://search.censys.io/) | Search engine for internet-connected hosts, certificates, and exposed services. |
+| [crt.sh](https://crt.sh/) | Certificate Transparency search for discovering names present in public TLS certificates. |
+| [Project Sonar](https://sonar.omnisint.io/) | Public subdomain, TLD, and reverse DNS lookup endpoints. |
+| [Netcraft SearchDNS](https://searchdns.netcraft.com/) | Public hostname and DNS intelligence search. |

@@ -33,6 +33,71 @@ Nmap is used during reconnaissance to identify live hosts, open ports, service v
 
 #### Common commands and explanation of parameters:
 
+## Nmap Option Reference
+
+### Target and Host Discovery
+
+| Option | Description |
+| --- | --- |
+| `10.10.10.0/24` | Target network range. |
+| `-sL` | List scan. Lists targets without scanning them. |
+| `-sn` | Disables port scanning and performs host discovery only. |
+| `-Pn` | Treats hosts as online and skips host discovery probes. |
+| `-n` | Disables DNS resolution. |
+| `-PE` | Performs host discovery using ICMP Echo Requests. |
+| `--disable-arp-ping` | Disables ARP ping requests on local networks. |
+| `--dns-server <ns>` | Performs DNS resolution using the specified name server. |
+
+### Port Selection and Scan Types
+
+| Option | Description |
+| --- | --- |
+| `--top-ports <num>` | Scans the specified number of most common ports. |
+| `-p-` | Scans all TCP ports. |
+| `-p22-110` | Scans all ports between 22 and 110. |
+| `-p22,25` | Scans only the specified ports 22 and 25. |
+| `-F` | Fast scan. Scans the top 100 ports. |
+| `-sS` | Performs a TCP SYN scan. |
+| `-sA` | Performs a TCP ACK scan, useful for firewall rule mapping. |
+| `-sU` | Performs a UDP scan. |
+| `-sV` | Detects service versions on discovered services. |
+| `-sC` | Runs NSE scripts categorized as `default`. |
+| `--script <script>` | Runs the specified NSE script or script category. |
+
+### Detection and Evasion
+
+| Option | Description |
+| --- | --- |
+| `-O` | Performs OS detection. |
+| `-A` | Enables OS detection, version detection, NSE default scripts, and traceroute. |
+| `--packet-trace` | Shows packets sent and received. |
+| `--reason` | Displays the reason Nmap reported a port or host state. |
+| `-D RND:5` | Uses five random decoys for firewall/IDS evasion. |
+| `-e <interface>` | Specifies the network interface used for the scan. |
+| `-S 10.10.10.200` | Specifies the source IP address for the scan. |
+| `-g <port>` | Specifies the source port for the scan. |
+
+### Output Options
+
+| Option | Description |
+| --- | --- |
+| `-oA filename` | Stores results in all available output formats using `filename` as the base name. |
+| `-oN filename` | Stores results in normal format. |
+| `-oG filename` | Stores results in grepable format. |
+| `-oX filename` | Stores results in XML format. |
+
+### Performance Options
+
+| Option | Description |
+| --- | --- |
+| `--max-retries <num>` | Sets the number of retries for port scan probes. |
+| `--stats-every=5s` | Displays scan status every 5 seconds. |
+| `-v` / `-vv` | Displays verbose output during the scan. |
+| `--initial-rtt-timeout 50ms` | Sets the initial RTT timeout. |
+| `--max-rtt-timeout 100ms` | Sets the maximum RTT timeout. |
+| `--min-rate 300` | Sends packets no slower than the specified rate. |
+| `-T <0-5>` | Sets the timing template, from `0` paranoid to `5` insane. |
+
 ## **Port scan**
 
 ```bash
