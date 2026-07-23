@@ -5,7 +5,7 @@ description: >-
   research, SUID and sudo review, capabilities, c
 icon: linux
 layout:
-  width: default
+  width: wide
   title:
     visible: true
   description:
@@ -63,9 +63,9 @@ Use this section to choose the right helper, then validate every finding manuall
 
 ## Recommended Linux Tools
 
-<table data-view="cards" data-full-width="false" data-search="true"><thead><tr><th>Image</th><th>Name</th><th>Description</th><th>Official Link</th></tr></thead><tbody><tr><td><em>Image placeholder</em></td><td><strong>Linux Exploit Suggester</strong></td><td>Local exploit discovery helper based on kernel, distribution, and known CVE conditions.</td><td><a href="linux-exploit-suggester.md">linux-exploit-suggester.md</a></td></tr><tr><td><em>Image placeholder</em></td><td><strong>LinPEAS</strong></td><td>Automated Linux enumeration for common misconfigurations, exposed secrets, services, permissions, and privilege escalation leads.</td><td><a href="https://github.com/peass-ng/PEASS-ng/releases">https://github.com/peass-ng/PEASS-ng/releases</a></td></tr><tr><td><em>Image placeholder</em></td><td><strong>LinEnum</strong></td><td>Local enumeration script for collecting Linux privilege escalation indicators.</td><td><a href="https://github.com/rebootuser/LinEnum">https://github.com/rebootuser/LinEnum</a></td></tr><tr><td><em>Image placeholder</em></td><td><strong>Smart Enumeration</strong></td><td>Structured Linux enumeration tool that prioritizes findings and reduces noisy output.</td><td><a href="https://github.com/diego-treitos/linux-smart-enumeration">https://github.com/diego-treitos/linux-smart-enumeration</a></td></tr><tr><td><em>Image placeholder</em></td><td><strong>GTFOBins</strong></td><td>Reference for abusing Unix binaries in privileged contexts such as sudo, SUID, capabilities, and restricted shells.</td><td><a href="https://gtfobins.github.io/">https://gtfobins.github.io/</a></td></tr></tbody></table>
+<table data-card-size="large" data-column-title-hidden data-view="cards" data-full-width="false" data-search="false"><thead><tr><th>Name</th><th>Description</th><th>Official Link</th><th data-hidden data-card-cover data-type="image">Cover image</th></tr></thead><tbody><tr><td><strong>LinPEAS</strong></td><td>Automated Linux enumeration for common misconfigurations, exposed secrets, services, permissions, and privilege escalation leads.</td><td><a href="https://github.com/peass-ng/PEASS-ng/releases">https://github.com/peass-ng/PEASS-ng/releases</a></td><td><a href="../../.gitbook/assets/image (11).png">image (11).png</a></td></tr><tr><td><strong>LinEnum</strong></td><td>Local enumeration script for collecting Linux privilege escalation indicators.</td><td><a href="https://github.com/rebootuser/LinEnum">https://github.com/rebootuser/LinEnum</a></td><td><a href="../../.gitbook/assets/image (12).png">image (12).png</a></td></tr><tr><td><strong>Smart Enumeration</strong></td><td>Structured Linux enumeration tool that prioritizes findings and reduces noisy output.</td><td><a href="https://github.com/diego-treitos/linux-smart-enumeration">https://github.com/diego-treitos/linux-smart-enumeration</a></td><td><a href="../../.gitbook/assets/image (14).png">image (14).png</a></td></tr><tr><td><strong>GTFOBins</strong></td><td>Reference for abusing Unix binaries in privileged contexts such as sudo, SUID, capabilities, and restricted shells.</td><td><a href="https://gtfobins.github.io/">https://gtfobins.github.io/</a></td><td><a href="../../.gitbook/assets/image (15).png">image (15).png</a></td></tr><tr><td><strong>Linux Exploit Suggester</strong></td><td>Local exploit discovery helper based on kernel, distribution, and known CVE conditions.</td><td><a href="linux-exploit-suggester.md">linux-exploit-suggester</a></td><td></td></tr></tbody></table>
 
-\## Related Notes
+### Related Notes
 
 * [Linux Exploit Suggester](linux-exploit-suggester.md) keeps the dedicated command workflow for kernel exploit suggestion.
 * [Linux Privilege Escalation](../../privesc/) contains the exploitation methodology, sudo paths, SUID paths, capabilities, cron jobs, writable files, Docker escapes, and kernel exploitation notes.
