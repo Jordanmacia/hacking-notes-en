@@ -42,6 +42,43 @@ tags:
 Use RuView only in authorized labs or spaces where people know they are being monitored. Treat presence, pose, fall, and vital-sign output as research signals unless you validate them independently.
 {% endhint %}
 
+## Visual Demos and Videos
+
+Use these visuals to understand the project before trying hardware. Start with the demo, then compare what the interface shows with your own controlled experiments.
+
+<figure><img src="https://raw.githubusercontent.com/ruvnet/RuView/main/assets/ruview-seed.png" alt="RuView overview graphic from the official repository"><figcaption>Official RuView visual overview.</figcaption></figure>
+
+### Online Observatory
+
+The official browser demo cycles through scenarios such as empty room, vital signs, multi-person tracking, fall detection, sleep monitoring, intrusion detection, and search and rescue.
+
+{% embed url="https://ruvnet.github.io/RuView/" %}
+
+### Pose Fusion Demo
+
+This demo is useful for understanding the difference between visual pose data and WiFi CSI interpretation. Use it as a concept view, not as proof that every room will work the same way.
+
+{% embed url="https://ruvnet.github.io/RuView/pose-fusion.html" %}
+
+### Point Cloud Demo
+
+The point cloud demo helps explain the idea of turning sensing inputs into a spatial view.
+
+{% embed url="https://ruvnet.github.io/RuView/pointcloud/" %}
+
+### Background Video
+
+This video is not RuView-specific, but it gives a simple high-level explanation of the academic idea behind DensePose from WiFi.
+
+{% embed url="https://www.youtube.com/watch?v=OhrQ0T6Yl9k" %}
+
+| Visual | What to look for |
+| --- | --- |
+| Observatory demo | Presence, movement, confidence, simulated vital signs, scenario switching. |
+| Pose Fusion | How pose-like output is visualized and why validation matters. |
+| Point Cloud | How sensing can become a spatial representation. |
+| DensePose from WiFi video | Research context behind WiFi-based body estimation. |
+
 ## What It Does
 
 RuView tries to turn WiFi signal changes into useful room-level information:
