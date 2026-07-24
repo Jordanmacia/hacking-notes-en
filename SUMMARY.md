@@ -867,6 +867,8 @@
   * [Encrypted OpenSSH Key Cracking](password-attacks/brute-force-openssh-.enc.md)
 * [Useful Resources](useful-resources/README.md)
   * [Arch Linux Hacker Setup With BSPWM](useful-resources/gh0stzk-bspwm-dotfiles.md)
+  * [Bug Bounty](useful-resources/bug-bounty/README.md)
+    * [GitBook AI Assistant Replay PoC](useful-resources/bug-bounty/gitbook-ai-assistant-replay-poc.md)
   * [Forensics](useful-resources/forensics/README.md)
     * [Steganography - Steghide](useful-resources/forensics/steganography-steghide.md)
     * [Depix Images](useful-resources/forensics/depix-images.md)
