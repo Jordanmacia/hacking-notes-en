@@ -45,7 +45,7 @@ Buy successfully the **Lightweight L33t Leather Jacket**.
 
 <figure><img src="../../.gitbook/assets/{E59C4756-54D8-443B-A799-75A464062A67}.png" alt=""><figcaption></figcaption></figure>
 
-###behavior observation
+### Behavior observation
 
 1. Add the jacket to the basket.
 2. Apply the `PROMO20` coupon.

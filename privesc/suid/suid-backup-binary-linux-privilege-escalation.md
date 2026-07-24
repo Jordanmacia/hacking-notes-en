@@ -77,7 +77,7 @@ However, the `root.txt` file contained in the archive is a lure (rabbit hole).
 
 <figure><img src="../../.gitbook/assets/image (2701).png" alt=""><figcaption></figcaption></figure>
 
-##In-depth analysis with `ltrace`
+## In-depth analysis with `ltrace`
 
 Using `ltrace`, we observe that the binary compares the path `/root` with that provided in argument. If the paths match, it displays a troll cartoon.
 

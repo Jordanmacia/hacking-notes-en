@@ -22,7 +22,7 @@ ls -la /var/run/docker.sock 2>/dev/null
 ```
 
 ## Examples
-##Bash SUID from the Docker
+## Bash SUID from the Docker
 
 Since in the Docker container we are root, we will copy the bash binary from the normal host of the machine into the home directory of `augustus`:
 
