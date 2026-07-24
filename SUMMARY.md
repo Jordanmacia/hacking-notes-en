@@ -866,7 +866,7 @@
   * [PFX Certificate Cracking](password-attacks/brute-force-.pfx.md)
   * [Encrypted OpenSSH Key Cracking](password-attacks/brute-force-openssh-.enc.md)
 * [Useful Resources](useful-resources/README.md)
-  * [gh0stzk BSPWM Dotfiles](useful-resources/gh0stzk-bspwm-dotfiles.md)
+  * [Arch Linux Hacker Setup With BSPWM](useful-resources/gh0stzk-bspwm-dotfiles.md)
   * [Forensics](useful-resources/forensics/README.md)
     * [Steganography - Steghide](useful-resources/forensics/steganography-steghide.md)
     * [Depix Images](useful-resources/forensics/depix-images.md)

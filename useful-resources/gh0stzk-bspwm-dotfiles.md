@@ -1,8 +1,7 @@
 ---
 description: >-
-  gh0stzk BSPWM dotfiles setup notes for installing and validating a complete
-  Arch Linux window manager environment with themes, Polybar, Rofi, ZSH, and
-  Neovim.
+  Arch Linux hacker setup guide with gh0stzk BSPWM dotfiles, fast installation,
+  themes, Polybar, Rofi, ZSH, Neovim, commands, and keyboard shortcuts.
 icon: desktop
 layout:
   width: default
@@ -33,7 +32,7 @@ tags:
   - zsh
 ---
 
-# gh0stzk BSPWM Dotfiles
+# Arch Linux Hacker Setup With BSPWM
 
 [gh0stzk/dotfiles](https://github.com/gh0stzk/dotfiles) is a complete BSPWM desktop environment for Arch Linux and Arch-based distributions. It includes themes, bars, launchers, terminal settings, ZSH, Neovim, Rofi applets, wallpapers, and helper scripts for switching styles quickly.
 
