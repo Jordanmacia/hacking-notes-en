@@ -809,6 +809,7 @@
     * [Nessus Network and System Scanning](hacking-tools/enumeration/nessus-scan-network-and-system.md)
     * [DNS Enumeration](hacking-tools/enumeration/dns-enumeration/README.md)
     * [Network Service Assessment Tools](hacking-tools/enumeration/network-service-assessment-tools.md)
+    * [RuView WiFi Sensing](hacking-tools/enumeration/ruview-wifi-sensing.md)
     * [Git-Dumper](hacking-tools/enumeration/git-dumper.md)
   * [Exploitation and Research Tools](hacking-tools/exploitation/README.md)
     * [Metasploit](hacking-tools/exploitation/metasploit/README.md)
