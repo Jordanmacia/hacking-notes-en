@@ -807,6 +807,7 @@
     * [SQLMap](hacking-tools/web/sqlmap/README.md)
       * [SQL Injection with SQLMap and Manual Testing](hacking-tools/web/sqlmap/sql-injection-sqlmap-and-manual-testing.md)
       * [SQLite SQL Injection with SQLMap](hacking-tools/web/sqlmap/injection-sql-sqlite-sqlmap.md)
+    * [PHP Security Scanner](hacking-tools/web/php-security-scanner.md)
     * [WMAP Web Vulnerability Scanning](hacking-tools/web/wmap-scan-web-vulnerabilities.md)
     * [Web Recon and Bypass Resources](hacking-tools/web/web-recon-and-bypass-resources.md)
   * [Discovery and Enumeration Tools](hacking-tools/enumeration/README.md)
