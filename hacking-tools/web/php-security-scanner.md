@@ -1,8 +1,7 @@
 ---
 description: >-
-  PHP Security Scanner notes for dangerous function analysis, static review
-  rules, source-to-sink triage, configuration hardening, and privilege escalation
-  risk mapping in authorized PHP assessments.
+  PHP Security Scanner function finder for dangerous PHP functions, risky
+  patterns, exploitation impact, triage notes, and remediation guidance.
 icon: shield-halved
 tags:
   - php
@@ -35,466 +34,160 @@ layout:
 
 # PHP Security Scanner
 
-{% hint style="warning" %}
-PHP Security Scanner is a subscriber-only tool for authorized security testing, secure code review, and defensive hardening. Do not run it against systems or source code you are not permitted to assess.
-{% endhint %}
+PHP Security Scanner is a subscriber-only static review tool for finding dangerous PHP functions, weak configuration, risky source-to-sink paths, and privilege escalation indicators in PHP applications.
 
-## What It Is
+Use the function finder as the main triage view: search by function name, category, impact, or severity.
 
-PHP Security Scanner is a static analysis workflow for reviewing PHP projects without executing the application code. It focuses on dangerous functions, risky language constructs, unsafe configuration, and privilege escalation indicators that commonly turn a simple PHP bug into remote code execution, file disclosure, credential exposure, or local server compromise.
+## Function Finder
 
-The scanner should not treat every dangerous function as an automatic vulnerability. A finding becomes meaningful when a risky sink is reachable from untrusted input, weak configuration, writable paths, unsafe uploads, dynamic includes, or privileged execution context.
+<table data-view="cards" data-full-width="true" data-search="true"><thead><tr><th>Function / Pattern</th><th>Category</th><th>Severity</th><th>Impact</th><th>Scanner Check</th><th>Fix</th></tr></thead><tbody>
+<tr><td><code>system()</code></td><td>Command execution</td><td>Critical</td><td>RCE as web user</td><td>Flag tainted command strings, interpolation, concatenation, and user-controlled arguments.</td><td>Use native PHP APIs or strict allow-listed commands and arguments.</td></tr>
+<tr><td><code>exec()</code></td><td>Command execution</td><td>Critical</td><td>RCE, command output capture</td><td>Check whether request, cookie, DB, file, or CLI input reaches the command.</td><td>Remove shell usage or isolate fixed commands behind allow-lists.</td></tr>
+<tr><td><code>shell_exec()</code></td><td>Command execution</td><td>Critical</td><td>RCE with returned output</td><td>Detect dynamic command construction and output rendered to responses.</td><td>Replace with safe library calls.</td></tr>
+<tr><td><code>passthru()</code></td><td>Command execution</td><td>Critical</td><td>RCE with raw output</td><td>Escalate when reachable from web routes or file processing.</td><td>Avoid shell calls; validate fixed input sets.</td></tr>
+<tr><td><code>proc_open()</code></td><td>Process control</td><td>Critical</td><td>RCE, process interaction</td><td>Review command, descriptor spec, environment, and working directory.</td><td>Use constrained workers and fixed command templates.</td></tr>
+<tr><td><code>popen()</code></td><td>Process control</td><td>Critical</td><td>RCE through process stream</td><td>Flag tainted command strings and stream reads.</td><td>Replace with PHP stream/file APIs where possible.</td></tr>
+<tr><td><code>pcntl_exec()</code></td><td>Process control</td><td>Critical</td><td>Process replacement, privesc risk</td><td>Escalate in CLI, cron, SUID, sudo, and worker contexts.</td><td>Remove privileged interpreter execution paths.</td></tr>
+<tr><td><code>`backticks`</code></td><td>Command execution</td><td>Critical</td><td>Hidden shell execution</td><td>Detect variable interpolation inside backtick expressions.</td><td>Replace with explicit safe APIs.</td></tr>
+<tr><td><code>eval()</code></td><td>Code execution</td><td>Critical</td><td>Arbitrary PHP execution</td><td>Flag all use; escalate when evaluated string is dynamic.</td><td>Use closures, parsers, fixed dispatch maps, or safe templates.</td></tr>
+<tr><td><code>assert()</code></td><td>Code execution</td><td>High</td><td>Legacy code execution risk</td><td>Flag string assertions in old PHP codebases.</td><td>Use boolean assertions only; remove dynamic strings.</td></tr>
+<tr><td><code>create_function()</code></td><td>Code execution</td><td>High</td><td>Legacy evaluated code</td><td>Detect old plugins and PHP 5/7 compatibility code.</td><td>Replace with anonymous functions.</td></tr>
+<tr><td><code>preg_replace()</code> with <code>/e</code></td><td>Code execution</td><td>High</td><td>Legacy evaluated replacement</td><td>Flag legacy regex replacement evaluation.</td><td>Use <code>preg_replace_callback()</code>.</td></tr>
+<tr><td><code>mb_ereg_replace()</code> with <code>e</code></td><td>Code execution</td><td>High</td><td>Evaluated replacement risk</td><td>Review dynamic patterns and replacement values.</td><td>Use callback-safe logic without evaluation.</td></tr>
+<tr><td><code>include</code></td><td>File inclusion</td><td>Critical</td><td>LFI/RFI to code execution</td><td>Flag user-controlled paths, wrappers, and extension tricks.</td><td>Map user choices to fixed files.</td></tr>
+<tr><td><code>include_once</code></td><td>File inclusion</td><td>Critical</td><td>LFI/RFI to code execution</td><td>Check dynamic include paths and autoload side effects.</td><td>Use fixed include maps and canonical paths.</td></tr>
+<tr><td><code>require</code></td><td>File inclusion</td><td>Critical</td><td>Application code execution</td><td>Escalate when path contains request data.</td><td>Reject dynamic filesystem input.</td></tr>
+<tr><td><code>require_once</code></td><td>File inclusion</td><td>Critical</td><td>Application code execution</td><td>Review framework loaders, plugin loaders, and template paths.</td><td>Use allow-listed modules only.</td></tr>
+<tr><td><code>file_get_contents()</code></td><td>File / network read</td><td>High</td><td>LFI, SSRF, secret disclosure</td><td>Flag tainted paths, URLs, and <code>php://input</code> parsing.</td><td>Canonicalize paths and block risky schemes.</td></tr>
+<tr><td><code>readfile()</code></td><td>File read</td><td>High</td><td>Direct file disclosure</td><td>Detect path traversal and public download handlers.</td><td>Serve files by ID from approved directories.</td></tr>
+<tr><td><code>fopen()</code></td><td>File / network access</td><td>High</td><td>LFI, SSRF, arbitrary write</td><td>Track mode, path source, and URL wrappers.</td><td>Validate scheme, mode, and canonical path.</td></tr>
+<tr><td><code>file()</code></td><td>File read</td><td>High</td><td>Line-based file disclosure</td><td>Flag user-controlled filenames.</td><td>Use fixed storage paths and boundary checks.</td></tr>
+<tr><td><code>SplFileObject</code></td><td>File access</td><td>High</td><td>LFI, path traversal</td><td>Detect dynamic constructor arguments.</td><td>Apply <code>realpath()</code> boundary enforcement.</td></tr>
+<tr><td><code>file_put_contents()</code></td><td>File write</td><td>Critical</td><td>Web shell, overwrite, config poisoning</td><td>Escalate when filename and content are tainted or path is public.</td><td>Generate filenames and write outside web root.</td></tr>
+<tr><td><code>fwrite()</code></td><td>File write</td><td>High</td><td>Arbitrary file modification</td><td>Trace handle origin from <code>fopen()</code>.</td><td>Restrict writable directories and file types.</td></tr>
+<tr><td><code>copy()</code></td><td>File write / move</td><td>High</td><td>File planting or overwrite</td><td>Check source and destination taint.</td><td>Use fixed destinations and collision-safe names.</td></tr>
+<tr><td><code>rename()</code></td><td>File move</td><td>High</td><td>Upload bypass, overwrite</td><td>Flag user-controlled destination paths.</td><td>Use generated storage names.</td></tr>
+<tr><td><code>unlink()</code></td><td>File delete</td><td>High</td><td>Arbitrary file deletion</td><td>Detect tainted paths and traversal.</td><td>Delete by object ID, not raw path.</td></tr>
+<tr><td><code>chmod()</code></td><td>Permissions</td><td>High</td><td>Privilege weakening</td><td>Flag broad modes like <code>0777</code> and tainted paths.</td><td>Use least-privilege modes and fixed paths.</td></tr>
+<tr><td><code>chown()</code> / <code>chgrp()</code></td><td>Ownership</td><td>High</td><td>Privilege manipulation</td><td>Review deployment and admin scripts.</td><td>Do not expose ownership changes to app input.</td></tr>
+<tr><td><code>mkdir()</code></td><td>Filesystem</td><td>Medium</td><td>Path traversal, weak permissions</td><td>Flag dynamic paths and permissive modes.</td><td>Normalize paths and set strict permissions.</td></tr>
+<tr><td><code>touch()</code></td><td>Filesystem</td><td>Medium</td><td>File creation, timestamp abuse</td><td>Escalate in cron or privileged directories.</td><td>Use fixed paths and ownership checks.</td></tr>
+<tr><td><code>unserialize()</code></td><td>Deserialization</td><td>Critical</td><td>PHP object injection</td><td>Flag all use with request, cookie, upload, DB, cache, or queue data.</td><td>Use JSON or restrict <code>allowed_classes</code>.</td></tr>
+<tr><td><code>Phar</code> / <code>phar://</code></td><td>Deserialization</td><td>High</td><td>Metadata-triggered object injection</td><td>Flag accepted <code>phar://</code> paths and file functions touching uploads.</td><td>Block wrappers and avoid object-bearing metadata paths.</td></tr>
+<tr><td><code>__wakeup()</code></td><td>Magic method</td><td>High</td><td>Object injection gadget</td><td>Review file, SQL, command, and network actions.</td><td>Keep magic methods side-effect free.</td></tr>
+<tr><td><code>__destruct()</code></td><td>Magic method</td><td>High</td><td>Object injection gadget</td><td>Escalate if it deletes, writes, includes, or executes.</td><td>Avoid dangerous destructor side effects.</td></tr>
+<tr><td><code>__toString()</code></td><td>Magic method</td><td>Medium</td><td>Implicit gadget execution</td><td>Check template rendering and logging paths.</td><td>Keep conversion methods pure.</td></tr>
+<tr><td><code>curl_exec()</code></td><td>Network / SSRF</td><td>High</td><td>SSRF, internal service access</td><td>Track URL, redirects, headers, proxy, and protocol options.</td><td>Allow-list hosts and block private ranges.</td></tr>
+<tr><td><code>fsockopen()</code></td><td>Network</td><td>High</td><td>Raw internal network access</td><td>Flag dynamic host and port values.</td><td>Restrict destinations and egress.</td></tr>
+<tr><td><code>pfsockopen()</code></td><td>Network</td><td>High</td><td>Persistent internal network access</td><td>Review long-lived service connections.</td><td>Use fixed endpoints.</td></tr>
+<tr><td><code>stream_socket_client()</code></td><td>Network</td><td>High</td><td>SSRF and protocol abuse</td><td>Flag dynamic schemes, hosts, and ports.</td><td>Use allow-listed network targets.</td></tr>
+<tr><td><code>SoapClient</code></td><td>Network</td><td>Medium</td><td>SSRF-style requests</td><td>Review dynamic WSDL and endpoint values.</td><td>Use fixed WSDLs and block redirects.</td></tr>
+<tr><td><code>mysqli_query()</code></td><td>SQL</td><td>High</td><td>SQL injection</td><td>Flag concatenated or interpolated SQL.</td><td>Use prepared statements.</td></tr>
+<tr><td><code>mysqli_multi_query()</code></td><td>SQL</td><td>High</td><td>Stacked SQL injection</td><td>Escalate dynamic multi-statement queries.</td><td>Avoid multi-query APIs for user-influenced data.</td></tr>
+<tr><td><code>PDO::query()</code></td><td>SQL</td><td>High</td><td>SQL injection</td><td>Flag raw query strings containing variables.</td><td>Use <code>prepare()</code> and bound parameters.</td></tr>
+<tr><td><code>PDO::exec()</code></td><td>SQL</td><td>High</td><td>SQL injection or destructive SQL</td><td>Review admin actions and migrations.</td><td>Use parameterized statements.</td></tr>
+<tr><td><code>call_user_func()</code></td><td>Dynamic dispatch</td><td>High</td><td>Callback abuse</td><td>Flag tainted callback names.</td><td>Use fixed dispatch maps.</td></tr>
+<tr><td><code>call_user_func_array()</code></td><td>Dynamic dispatch</td><td>High</td><td>Callback abuse with dynamic args</td><td>Track callback and argument sources.</td><td>Use explicit handlers and typed inputs.</td></tr>
+<tr><td><code>$fn()</code></td><td>Variable function</td><td>High</td><td>Arbitrary function dispatch</td><td>Flag function names from request or DB data.</td><td>Map names to fixed functions.</td></tr>
+<tr><td><code>$object->$method()</code></td><td>Dynamic method</td><td>High</td><td>Method dispatch abuse</td><td>Flag method names from input.</td><td>Use allow-listed method maps.</td></tr>
+<tr><td><code>ReflectionFunction</code></td><td>Reflection</td><td>Medium</td><td>Dynamic invocation</td><td>Review reflected names and invocation.</td><td>Restrict reflection to internal tooling.</td></tr>
+<tr><td><code>register_shutdown_function()</code></td><td>Deferred callback</td><td>Medium</td><td>Hidden execution path</td><td>Flag dynamic callbacks and arguments.</td><td>Use explicit fixed callbacks.</td></tr>
+<tr><td><code>move_uploaded_file()</code></td><td>Upload</td><td>High</td><td>Web shell, overwrite, path traversal</td><td>Check destination path, extension logic, public storage, and original filename use.</td><td>Rename files, allow-list extensions, store outside web root.</td></tr>
+<tr><td><code>getimagesize()</code></td><td>Upload validation</td><td>Medium</td><td>Weak content validation</td><td>Flag when used as the only upload validation.</td><td>Combine extension, MIME, content, and storage controls.</td></tr>
+<tr><td><code>ZipArchive::extractTo()</code></td><td>Archive extraction</td><td>High</td><td>Zip slip, arbitrary write</td><td>Check archive entry names and extraction directory.</td><td>Canonicalize each extracted path.</td></tr>
+<tr><td><code>phpinfo()</code></td><td>Information disclosure</td><td>Medium</td><td>Config, path, module, and environment leak</td><td>Flag if reachable outside local development.</td><td>Remove from production.</td></tr>
+<tr><td><code>var_dump()</code> / <code>print_r()</code></td><td>Debug output</td><td>Low</td><td>Data and secret leakage</td><td>Escalate when used in responses or exception paths.</td><td>Use structured logs with redaction.</td></tr>
+<tr><td><code>debug_backtrace()</code></td><td>Debug output</td><td>Medium</td><td>Path and argument disclosure</td><td>Review error handlers and debug routes.</td><td>Disable verbose debug output in production.</td></tr>
+</tbody></table>
 
-## Core Goals
+## Configuration Finder
 
-| Goal | What the Scanner Looks For |
+<table data-view="cards" data-full-width="true" data-search="true"><thead><tr><th>Directive</th><th>Severity</th><th>Risk</th><th>Scanner Check</th></tr></thead><tbody>
+<tr><td><code>disable_functions</code></td><td>High</td><td>Dangerous execution functions remain available.</td><td>Report missing or incomplete hardening, especially when command sinks exist.</td></tr>
+<tr><td><code>open_basedir</code></td><td>Medium</td><td>PHP can access broader filesystem paths.</td><td>Flag absent, empty, or overly broad values.</td></tr>
+<tr><td><code>allow_url_fopen</code></td><td>Medium</td><td>File APIs can fetch URLs.</td><td>Escalate URL-based file reads and SSRF-prone functions.</td></tr>
+<tr><td><code>allow_url_include</code></td><td>Critical</td><td>Dynamic includes may load remote resources.</td><td>Critical when enabled with dynamic include paths.</td></tr>
+<tr><td><code>display_errors</code></td><td>Medium</td><td>Stack traces, paths, and secrets may leak.</td><td>Flag enabled production configs.</td></tr>
+<tr><td><code>expose_php</code></td><td>Low</td><td>PHP version disclosure.</td><td>Recommend disabling in production.</td></tr>
+<tr><td><code>file_uploads</code></td><td>Info</td><td>Upload attack surface exists.</td><td>Pair with upload path, size, extension, and content validation checks.</td></tr>
+<tr><td><code>upload_max_filesize</code></td><td>Medium</td><td>Oversized uploads and storage abuse.</td><td>Flag values larger than the application requires.</td></tr>
+<tr><td><code>session.cookie_httponly</code></td><td>Medium</td><td>Session cookie theft via client-side script is easier.</td><td>Recommend enabled.</td></tr>
+<tr><td><code>session.cookie_secure</code></td><td>Medium</td><td>Cookies may be sent over HTTP.</td><td>Recommend enabled on HTTPS sites.</td></tr>
+<tr><td><code>session.cookie_samesite</code></td><td>Low</td><td>CSRF exposure may increase.</td><td>Recommend explicit <code>Lax</code> or <code>Strict</code>.</td></tr>
+</tbody></table>
+
+## Source-to-Sink Inputs
+
+| Source | Examples |
 |---|---|
-| Dangerous PHP functions | Execution, dynamic code evaluation, file access, network access, deserialization, dynamic callbacks, and risky process control |
-| Source-to-sink paths | User-controlled data flowing from request, cookie, file, database, queue, CLI argument, or environment input into dangerous sinks |
-| Exploitation context | Whether a risky function can lead to RCE, LFI/RFI, SSRF, arbitrary file write, object injection, data disclosure, or privilege escalation |
-| Configuration exposure | `disable_functions`, `open_basedir`, `allow_url_fopen`, `allow_url_include`, upload settings, error display, and session/cookie hardening |
-| Server privilege clues | SUID PHP, sudo rules, cron-executed PHP scripts, writable service paths, world-writable web roots, and secrets readable by the web user |
-| Remediation guidance | Safer PHP APIs, allow-list validation, prepared statements, strict upload handling, sandboxing, and least privilege |
+| Request | `$_GET`, `$_POST`, `$_REQUEST` |
+| Cookies / sessions | `$_COOKIE`, session values |
+| Uploads | `$_FILES`, original filenames, temp paths |
+| Headers | `$_SERVER['HTTP_*']`, `getallheaders()` |
+| Raw body | `php://input`, decoded JSON/XML |
+| CLI / workers | `$argv`, `STDIN`, environment variables |
+| Stored data | Database rows, cache entries, queues, serialized columns |
+| Local files | Config files, CSV imports, temporary files |
 
-## Recommended Placement
+## Rule IDs
 
-Use this page as the product and methodology note:
+| Rule ID | Severity | Meaning |
+|---|---|---|
+| `PHP-CMD-001` | Critical | Tainted input reaches command execution. |
+| `PHP-EVAL-001` | Critical | Tainted input reaches PHP code evaluation. |
+| `PHP-INCL-001` | Critical | Tainted input controls include/require paths. |
+| `PHP-DESER-001` | Critical | Tainted input reaches `unserialize()`. |
+| `PHP-WRITE-001` | Critical | User-controlled file write reaches an executable or public path. |
+| `PHP-UPLOAD-001` | High | Upload validation or storage can allow executable files. |
+| `PHP-SSRF-001` | High | Tainted URL reaches HTTP, stream, socket, or cURL sinks. |
+| `PHP-SQL-001` | High | Tainted input reaches raw SQL. |
+| `PHP-PATH-001` | High | Tainted path reaches file read/write/delete/move logic. |
+| `PHP-CALLBACK-001` | High | Tainted function or method name reaches dynamic dispatch. |
+| `PHP-CONFIG-001` | High | Dangerous PHP configuration increases exploitability. |
+| `PHP-PRIV-001` | Critical | PHP execution has SUID, sudo, cron, or privileged context. |
 
-```text
-hacking-tools/web/php-security-scanner.md
-```
+## Quick Triage
 
-Keep vulnerability-specific exploitation notes in the existing web and privilege escalation sections:
-
-| Related Area | Use For |
+| Question | Severity Boost |
 |---|---|
-| `web/command-injection/` | Manual validation of command injection behavior |
-| `web/file-upload/` | Upload workflows and web shell risk validation |
-| `web/deserialization/` | PHP object injection and gadget-chain notes |
-| `web/path-traversal/` | Local file read and wrapper-driven file access |
-| `web/ssrf/` | Server-side request forgery validation |
-| `privesc/suid/` | SUID PHP escalation conditions |
-| `privesc/sudoers/` | Sudo rules involving PHP or interpreters |
-| `privesc/cron-jobs/` | PHP scripts executed by scheduled tasks |
+| Can request data reach the function? | Raise to High or Critical. |
+| Does the function execute commands, PHP code, includes, or deserialization? | Critical. |
+| Does it touch files under the web root? | High or Critical. |
+| Does it accept URLs, wrappers, hosts, or ports? | High. |
+| Does it run from cron, sudo, SUID, workers, or deployment hooks? | Critical. |
+| Is validation based on block-lists, extensions only, or MIME only? | Raise one level. |
+| Is the value selected from a strict allow-list? | Lower confidence or severity. |
 
-## Safe Scanner Design
+## Privilege Escalation Signals
 
-The safest architecture is static-first:
-
-1. Parse PHP files into an AST.
-2. Build a symbol and call graph.
-3. Mark taint sources such as `$_GET`, `$_POST`, `$_COOKIE`, `$_REQUEST`, `$_FILES`, headers, CLI arguments, environment variables, decoded JSON, and database-loaded values.
-4. Track data flow into risky sinks.
-5. Score severity using reachability, sanitization, configuration, and execution context.
-6. Produce remediation and evidence without executing the target PHP code.
-
-{% hint style="info" %}
-Never execute uploaded customer code inside the scanner process. If dynamic analysis is later added, run it in an isolated container with strict CPU, memory, network, filesystem, and timeout controls.
-{% endhint %}
-
-## Severity Model
-
-| Severity | Pattern |
+| Signal | Risk |
 |---|---|
-| Critical | User-controlled input reaches command execution, code evaluation, unsafe deserialization, arbitrary include, arbitrary file write under web root, or privileged PHP execution |
-| High | User-controlled file path reaches read/write/delete/copy operations, URL fetch reaches internal services, upload validation can allow executable content, or secrets are exposed |
-| Medium | Dangerous function exists but input path is unclear, weak sanitization is used, hardening is missing, or risky wrappers are accepted |
-| Low | Informational dangerous function, debug setting, deprecated construct, broad file permission, or framework pattern needing manual review |
-| Info | Version, configuration, dependency, or architecture detail that changes risk but is not directly vulnerable |
+| SUID PHP binary | PHP can execute with elevated file-owner privileges. |
+| Sudo rule allows PHP | User may run PHP as another user. |
+| Root-owned cron runs writable PHP | Writable script can become privileged execution. |
+| Writable web root | File write or upload bug can become code execution. |
+| World-readable secrets | App credentials can enable lateral movement. |
+| Composer scripts run as privileged user | Dependency or script execution can affect deployment. |
 
-## Taint Sources
-
-| Source | Examples | Why It Matters |
-|---|---|---|
-| Request parameters | `$_GET`, `$_POST`, `$_REQUEST` | Most direct path from attacker-controlled input to sink |
-| Cookies and sessions | `$_COOKIE`, session values | Often trusted too much and reused in auth, file paths, redirects, or deserialization |
-| File uploads | `$_FILES`, temporary upload paths, original filenames | May influence extension, destination path, MIME handling, and post-processing |
-| Headers | `$_SERVER['HTTP_*']`, `getallheaders()` | Common SSRF, logging, routing, cache, auth, and command construction inputs |
-| Raw body | `file_get_contents('php://input')` | JSON, XML, webhook, and API payload source |
-| CLI input | `$argv`, `STDIN`, environment variables | Important for cron, workers, deployment scripts, and local privilege escalation |
-| Database or cache | ORM results, Redis, Memcached, serialized columns | Data may be attacker-controlled from a previous request or compromised workflow |
-| Filesystem | Config files, temporary files, imported CSV/XML/YAML | Local attackers may alter writable files consumed by privileged scripts |
-
-## High-Risk Sinks
-
-### Command Execution
-
-| Function or Construct | Risk | Scanner Rule |
-|---|---|---|
-| `system()` | Executes an external program and may print output | Critical if any argument contains tainted data |
-| `exec()` | Executes an external program and can capture output | Critical if command string is constructed dynamically |
-| `shell_exec()` | Executes through the shell and returns output | Critical when used with request, file, or database input |
-| `passthru()` | Executes and outputs raw command data | Critical for binary output and direct response exposure |
-| `proc_open()` | Opens a process with pipes | Critical when command or descriptors are dynamic |
-| `popen()` | Opens a process file pointer | Critical when command is attacker-influenced |
-| `pcntl_exec()` | Replaces the current process | Critical in CLI, cron, SUID, sudo, or worker contexts |
-| Backticks | Shell execution shorthand | Critical when interpolated variables are present |
-
-**Detection notes**
-
-* Flag any command execution function immediately.
-* Escalate severity when input reaches the command through concatenation, interpolation, `sprintf()`, arrays joined into strings, or wrapper helpers.
-* Lower severity only when the command is constant and all arguments are selected from a strict allow-list.
-* Prefer remediation that removes shell usage entirely. OWASP recommends using built-in library functions instead of OS commands whenever possible.
-
-### Code Evaluation
-
-| Function or Construct | Risk | Scanner Rule |
-|---|---|---|
-| `eval()` | Evaluates a string as PHP code | Critical unless the evaluated code is static and justified |
-| `assert()` | Historical risk in PHP versions before 8.0 when strings could be evaluated | High for legacy codebases and compatibility layers |
-| `create_function()` | Deprecated in PHP 7.2 and removed in PHP 8.0; evaluates code strings | High in old applications and plugins |
-| `preg_replace()` with `/e` | Deprecated in PHP 5.5 and removed in PHP 7.0 | High in legacy applications |
-| `mb_ereg_replace()` with `e` option | Replacement can be evaluated as PHP expression in affected usage | High when replacement or pattern is dynamic |
-
-**Detection notes**
-
-* Treat string-built PHP code as a critical design smell.
-* Flag template engines, plugin systems, and formula builders that compile user-controlled text into PHP.
-* Prefer closures, allow-listed dispatch tables, template sandboxing, or explicit expression parsers.
-
-### Dynamic Includes and File Loading
-
-| Function or Construct | Risk | Scanner Rule |
-|---|---|---|
-| `include`, `include_once` | Loads and executes PHP files | Critical when path is user-controlled |
-| `require`, `require_once` | Loads and executes PHP files | Critical when path is user-controlled |
-| `file_get_contents()` | Reads local files or URLs depending on wrappers/config | High when path or URL is user-controlled |
-| `readfile()` | Reads a file directly to output | High for file disclosure |
-| `fopen()`, `file()`, `SplFileObject` | Open local or remote resources | High when path, scheme, or wrapper is dynamic |
-| `copy()`, `rename()`, `move_uploaded_file()` | Can move attacker-controlled files | High when destination is dynamic or web-accessible |
-
-**Detection notes**
-
-* Flag path concatenation with request parameters.
-* Flag accepted wrappers such as `php://`, `phar://`, `data://`, `http://`, `ftp://`, `zip://`, and `expect://` where supported.
-* Escalate when `allow_url_include` or `allow_url_fopen` is enabled and dynamic paths exist.
-* Prefer fixed template maps, canonicalization, extension allow-lists, and paths outside the web root.
-
-### File Write, Delete, and Permission Changes
-
-| Function | Risk | Scanner Rule |
-|---|---|---|
-| `file_put_contents()` | Arbitrary write or web-accessible file creation | Critical if filename and content are tainted |
-| `fwrite()`, `fputs()` | File write through handles | High when handle originates from tainted path |
-| `unlink()` | File deletion | High when path is tainted |
-| `chmod()`, `chown()`, `chgrp()` | Permission or ownership manipulation | High in deployment scripts and admin panels |
-| `mkdir()`, `rmdir()` | Directory creation/deletion | Medium to high based on path control |
-| `touch()` | File creation or timestamp changes | Medium unless used in privileged paths |
-
-**Detection notes**
-
-* Treat writes under public web directories as high-risk.
-* Escalate when upload names, archive extraction paths, or user IDs influence destination paths.
-* Check for symlink handling, path traversal, extension confusion, and missing canonical path verification.
-
-### Deserialization and Object Injection
-
-| Function or Feature | Risk | Scanner Rule |
-|---|---|---|
-| `unserialize()` | PHP object injection when input is untrusted | Critical when input can be attacker-controlled |
-| `Phar` metadata parsing | Can trigger object deserialization paths in vulnerable patterns | High when `phar://` paths are accepted |
-| Magic methods | `__wakeup`, `__destruct`, `__toString`, `__call`, `__invoke` | High when classes perform file, command, SQL, network, or template actions |
-| Session serializers | Custom session handlers or serialized storage | Medium to high based on data source |
-
-**Detection notes**
-
-* Flag every `unserialize()` call.
-* Escalate when the input source is request, cookie, upload, database field, cache, queue, or signed-but-not-encrypted client data.
-* Prefer JSON for data transport, strict schema validation, and `allowed_classes` restrictions when legacy deserialization cannot be removed.
-* Map magic methods and autoloaded classes because exploitation depends on reachable behavior, not only the `unserialize()` call.
-
-### Network and SSRF-Prone Functions
-
-| Function or Extension | Risk | Scanner Rule |
-|---|---|---|
-| `file_get_contents()` with URL | SSRF, metadata service access, internal host probing | High when URL is tainted |
-| `fopen()` with URL | SSRF or remote file access | High when URL is tainted |
-| `curl_exec()` | SSRF, redirect abuse, protocol confusion | High when URL or headers are tainted |
-| `fsockopen()`, `pfsockopen()` | Raw network access | High in proxy or webhook features |
-| `stream_socket_client()` | Internal network reachability | High when host or scheme is dynamic |
-| `SoapClient` | SSRF-like request generation in some flows | Medium to high |
-
-**Detection notes**
-
-* Flag user-controlled URLs, hosts, ports, protocols, and redirects.
-* Require allow-listed schemes, domains, ports, DNS/IP validation, redirect policy, and network egress controls.
-* Treat cloud metadata IP ranges, loopback, link-local, private ranges, and UNIX sockets as blocked destinations.
-
-### Database and Injection Sinks
-
-| Sink | Risk | Scanner Rule |
-|---|---|---|
-| `mysqli_query()` | SQL injection when query is string-built | High when tainted input reaches SQL |
-| `mysqli_multi_query()` | Multiple statement execution | High or critical when dynamic |
-| `PDO::query()` | SQL injection when raw query includes tainted input | High |
-| `PDO::exec()` | SQL injection or destructive queries | High |
-| ORM raw query helpers | Framework-specific SQL injection | High when interpolation is used |
-
-**Detection notes**
-
-* Flag SQL strings built with concatenation, interpolation, `sprintf()`, or templating.
-* Prefer prepared statements and parameterized queries.
-* Treat manual escaping as lower confidence than parameterization.
-
-### Dynamic Dispatch and Callback Abuse
-
-| Function or Pattern | Risk | Scanner Rule |
-|---|---|---|
-| `call_user_func()` | Invokes a dynamic callback | Medium to high when callback name is tainted |
-| `call_user_func_array()` | Invokes a callback with dynamic args | Medium to high |
-| Variable functions | `$fn($arg)` | High when `$fn` is tainted |
-| Dynamic methods | `$object->$method()` | High when method name is tainted |
-| `ReflectionFunction`, `ReflectionMethod` | Dynamic invocation | Medium to high |
-| `register_shutdown_function()` | Deferred execution path | Medium when callback or args are dynamic |
-
-**Detection notes**
-
-* Treat dynamic callback names as dispatch surfaces.
-* Reduce severity when callbacks are selected from a hard-coded allow-list.
-* Escalate when a dynamic callback can reach execution, file, network, database, or template sinks.
-
-### Upload and Archive Handling
-
-| Function or Pattern | Risk | Scanner Rule |
-|---|---|---|
-| `move_uploaded_file()` | Saves user-provided files | High if destination is public or extension validation is weak |
-| `getimagesize()`, MIME checks | Often used as incomplete validation | Medium when used alone |
-| Original filename reuse | Path traversal, extension confusion, overwrite | High |
-| `ZipArchive::extractTo()` | Zip slip or arbitrary write | High when archive entries are not canonicalized |
-| Image processing | Parser vulnerabilities or polyglot files | Medium to high based on toolchain |
-
-**Detection notes**
-
-* Require extension allow-lists, generated filenames, size limits, MIME validation, content validation, and storage outside the web root.
-* Flag double extensions, case-sensitive bypass risk, null-byte legacy assumptions, and direct serving from upload directories.
-* Require malware scanning and asynchronous processing for high-risk file types.
-
-### Information Disclosure
-
-| Function or Setting | Risk | Scanner Rule |
-|---|---|---|
-| `phpinfo()` | Exposes environment, modules, paths, and config | Medium to high if reachable in production |
-| `var_dump()`, `print_r()` | Data disclosure | Low to high depending on content |
-| `debug_backtrace()` | Path, argument, and secret exposure | Medium |
-| `display_errors` | Production stack traces and paths | Medium |
-| `expose_php` | Version disclosure | Low |
-| Verbose exception pages | Secrets and internal routing | Medium |
-
-**Detection notes**
-
-* Escalate when secrets, tokens, database credentials, filesystem paths, or internal URLs may appear.
-* Recommend centralized logging with redaction and production-safe error pages.
-
-## PHP Configuration Checks
-
-| Directive | Risk When Weak | Recommended Scanner Behavior |
-|---|---|---|
-| `disable_functions` | Command execution functions remain available | Report missing controls, but do not rely on this as the only defense |
-| `open_basedir` | PHP can access broader filesystem paths | Flag absent or overly broad values |
-| `allow_url_fopen` | File functions can open URLs | Escalate SSRF and remote read findings |
-| `allow_url_include` | Include/require may load URL-aware resources | Critical when enabled |
-| `display_errors` | Production errors leak paths and internals | Flag as production misconfiguration |
-| `log_errors` | Missing server-side error visibility | Recommend enabled with protected logs |
-| `expose_php` | PHP version disclosure | Recommend disabled |
-| `file_uploads` | Upload surface exists | Pair with size, destination, and validation checks |
-| `upload_max_filesize` / `post_max_size` | Oversized upload DoS or storage abuse | Flag if excessive for business need |
-| `session.cookie_httponly` | JavaScript can read session cookies | Recommend enabled |
-| `session.cookie_secure` | Cookies may travel over HTTP | Recommend enabled for HTTPS sites |
-| `session.cookie_samesite` | CSRF exposure is easier | Recommend explicit `Lax` or `Strict` depending on app flow |
-
-## Privilege Escalation Mapping
-
-PHP findings become more serious when PHP runs with elevated local privileges or writes into privileged execution paths.
-
-| Condition | Why It Matters | Scanner Signal |
-|---|---|---|
-| SUID PHP binary | PHP can execute with file owner privileges | Report as critical when present |
-| Sudo rule allows PHP | User may execute PHP as another user | Report command and user mapping |
-| Root-owned cron runs writable PHP | Writable script can become privileged execution | Critical if web user or low-privileged user can write it |
-| Web root writable by PHP user | Upload or write bug can become executable code | High to critical |
-| Shared hosting weak isolation | One site can read or affect another | High when permissions are broad |
-| Composer scripts run in deployment | Package scripts may execute during install/update | Medium to high depending on privileges |
-| World-readable secrets | App credentials enable lateral movement | High if database, cloud, SSH, or API credentials are exposed |
-
-## Detection Rule Catalog
-
-Use these as starting rules for a custom scanner. The best implementation should parse PHP instead of using only regex.
-
-| Rule ID | Severity | Pattern |
-|---|---|---|
-| `PHP-CMD-001` | Critical | Tainted input reaches `system`, `exec`, `shell_exec`, `passthru`, `proc_open`, `popen`, `pcntl_exec`, or backticks |
-| `PHP-EVAL-001` | Critical | Tainted input reaches `eval` or legacy string-evaluating constructs |
-| `PHP-INCL-001` | Critical | Tainted input controls `include`, `require`, `include_once`, or `require_once` |
-| `PHP-DESER-001` | Critical | Tainted input reaches `unserialize` |
-| `PHP-WRITE-001` | Critical | Tainted filename and content reach `file_put_contents` under a public or executable path |
-| `PHP-UPLOAD-001` | High | Uploaded file destination uses original filename, weak extension checks, or public storage |
-| `PHP-SSRF-001` | High | Tainted URL reaches `curl_exec`, `file_get_contents`, `fopen`, `fsockopen`, or stream clients |
-| `PHP-SQL-001` | High | Tainted input reaches raw SQL execution without prepared statements |
-| `PHP-PATH-001` | High | Tainted path reaches file read, delete, rename, copy, archive extract, or permission functions |
-| `PHP-CALLBACK-001` | High | Tainted callback or method name reaches dynamic invocation |
-| `PHP-CONFIG-001` | High | `allow_url_include` is enabled |
-| `PHP-CONFIG-002` | Medium | `allow_url_fopen` is enabled and URL sinks exist |
-| `PHP-CONFIG-003` | Medium | `open_basedir` is absent or too broad for shared hosting |
-| `PHP-DEBUG-001` | Medium | `phpinfo`, verbose errors, or debug output is reachable in production |
-| `PHP-PRIV-001` | Critical | PHP binary has SUID bit or sudo execution rights |
-| `PHP-PRIV-002` | Critical | Writable PHP script is executed by privileged cron/systemd job |
-
-## Suggested Output Format
+## Report Template
 
 ```json
 {
   "id": "PHP-CMD-001",
   "severity": "critical",
-  "title": "User-controlled input reaches OS command execution",
+  "function": "shell_exec",
   "file": "app/Controllers/ReportController.php",
   "line": 84,
   "source": "$_POST['format']",
-  "sink": "shell_exec",
-  "confidence": "high",
   "impact": "Remote command execution as the web server user",
-  "remediation": "Replace shell execution with a PHP library API or strict allow-listed command arguments.",
-  "references": [
-    "https://cheatsheetseries.owasp.org/cheatsheets/OS_Command_Injection_Defense_Cheat_Sheet.html",
-    "https://www.php.net/manual/en/ref.exec.php"
-  ]
+  "fix": "Replace shell execution with a native PHP library or strict allow-listed arguments."
 }
-```
-
-## Manual Review Workflow
-
-1. Identify PHP version, framework, web server user, document root, upload paths, and deployment model.
-2. Run the scanner on the full repository, including Composer packages only when vendor code is modified or directly reachable.
-3. Review critical sinks first: command execution, code evaluation, dynamic includes, deserialization, file writes, and SSRF.
-4. Confirm whether each finding has a source-to-sink path from user-controlled input.
-5. Check whether sanitization is allow-list based, context-aware, and applied before the sink.
-6. Review configuration and runtime context to decide whether the impact is web-only, filesystem-level, or local privilege escalation.
-7. Document evidence with file, line, source, sink, data path, impact, and remediation.
-
-## False Positive Reduction
-
-| Situation | How to Triage |
-|---|---|
-| Constant command string | Lower severity if no dynamic arguments are used and execution is necessary |
-| Allow-listed dispatch | Lower severity when input maps to fixed handlers and cannot select arbitrary functions |
-| Sanitized paths | Confirm canonicalization with `realpath()` and directory boundary checks |
-| Prepared statements | Lower SQL injection risk if placeholders are used correctly for values |
-| Internal-only CLI script | Keep finding, but score by who can influence input and who executes the script |
-| Legacy dead code | Mark as low or informational if unreachable and scheduled for removal |
-
-## Remediation Patterns
-
-| Risk | Safer Pattern |
-|---|---|
-| OS command execution | Use native PHP/library APIs; if unavoidable, use fixed commands and allow-listed arguments |
-| Code evaluation | Remove `eval`; use closures, explicit parsers, or safe template engines |
-| Dynamic include | Map user choices to fixed file paths; never include raw request-controlled paths |
-| File reads | Canonicalize with `realpath()`, enforce directory boundaries, and reject wrappers |
-| File writes | Generate server-side filenames, store outside web root, and set strict permissions |
-| Uploads | Allow-list extensions, validate content, rename files, scan files, and serve through controlled handlers |
-| Deserialization | Use JSON or typed DTOs; if unavoidable, restrict `allowed_classes` and authenticate data integrity |
-| SSRF | Allow-list destinations, block private IP ranges, disable unexpected schemes, and enforce egress rules |
-| SQL injection | Use prepared statements and parameterized queries |
-| Debug exposure | Disable production debug output and redact logs |
-| Privilege escalation | Remove SUID/sudo PHP paths, fix ownership, and separate web user from deployment user |
-
-## Premium Feature Ideas
-
-| Feature | Value |
-|---|---|
-| Function risk map | Fast overview of dangerous PHP function usage by severity |
-| Source-to-sink graph | Shows how input reaches sensitive operations |
-| PHP version mode | Adjusts findings for PHP 5.x, 7.x, 8.x, and deprecated/removed functions |
-| Config analyzer | Reviews `php.ini`, `.user.ini`, Apache, Nginx, and FPM pool settings |
-| Upload risk analyzer | Detects unsafe extension checks, public paths, and archive extraction issues |
-| Privilege escalation view | Highlights SUID, sudo, cron, writable scripts, and secret exposure |
-| SARIF export | Lets findings appear in GitHub code scanning or CI dashboards |
-| Report builder | Generates subscriber-ready remediation reports with evidence |
-| Framework profiles | Adds Laravel, Symfony, WordPress, Drupal, and custom MVC rules |
-| Rule tuning | Lets subscribers suppress accepted risk and add organization-specific sinks |
-
-## Implementation Notes
-
-| Layer | Recommendation |
-|---|---|
-| Parser | Use AST parsing instead of pure regex for reliable function calls, namespaces, methods, and variables |
-| Taint engine | Track assignments, concatenation, interpolation, array access, object properties, return values, and framework request helpers |
-| Rule format | Store rules in JSON/YAML with ID, title, severity, sink, source, sanitizer, confidence, and references |
-| Reporting | Include file, line, snippet, source, sink, path, confidence, impact, and fix |
-| Safety | Never execute target code; unpack archives in a sandbox; limit file count, depth, and size |
-| CI | Support JSON and SARIF output for automation |
-| Privacy | Do not store customer source by default; encrypt temporary artifacts and expire scan data |
-
-## Minimal Rule Schema
-
-```yaml
-id: PHP-CMD-001
-title: User-controlled input reaches OS command execution
-severity: critical
-language: php
-sources:
-  - $_GET
-  - $_POST
-  - $_REQUEST
-  - $_COOKIE
-  - $_FILES
-  - php://input
-sinks:
-  - system
-  - exec
-  - shell_exec
-  - passthru
-  - proc_open
-  - popen
-  - pcntl_exec
-sanitizers:
-  - strict_allow_list
-  - fixed_dispatch_map
-confidence: high
-remediation: Replace shell execution with native PHP APIs or strict allow-listed arguments.
 ```
 
 ## Scanner Checklist
 
-* Parse all `.php`, `.inc`, `.phtml`, `.module`, `.theme`, and framework-specific PHP files.
-* Detect Composer autoloaders, framework routes, controllers, console commands, jobs, and scheduled tasks.
-* Identify all request, cookie, header, upload, raw body, CLI, environment, database, and file-based input sources.
-* Identify all command execution, code execution, file, network, SQL, deserialization, upload, callback, and debug sinks.
-* Trace tainted values across assignments, function calls, object properties, arrays, helper methods, and template rendering.
-* Score findings with PHP version, configuration, web root, permissions, and privilege context.
-* Generate remediation based on the exact sink category.
-* Export a clean report for subscribers.
-
-## References
-
-{% embed url="https://www.php.net/manual/en/ref.exec.php" %}
-
-{% embed url="https://www.php.net/manual/en/function.eval.php" %}
-
-{% embed url="https://www.php.net/manual/en/function.unserialize.php" %}
-
-{% embed url="https://www.php.net/manual/en/function.assert.php" %}
-
-{% embed url="https://www.php.net/manual/en/function.create-function.php" %}
-
-{% embed url="https://www.php.net/manual/en/wrappers.php" %}
-
-{% embed url="https://www.php.net/manual/en/filesystem.configuration.php" %}
-
-{% embed url="https://cheatsheetseries.owasp.org/cheatsheets/PHP_Configuration_Cheat_Sheet.html" %}
-
-{% embed url="https://cheatsheetseries.owasp.org/cheatsheets/OS_Command_Injection_Defense_Cheat_Sheet.html" %}
-
-{% embed url="https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html" %}
-
-{% embed url="https://cheatsheetseries.owasp.org/cheatsheets/Deserialization_Cheat_Sheet.html" %}
-
-{% embed url="https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html" %}
-
-{% embed url="https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html" %}
-
-{% embed url="https://owasp.org/www-community/Source_Code_Analysis_Tools" %}
-
-{% embed url="https://owasp.org/www-community/controls/Static_Code_Analysis" %}
-
-{% embed url="https://psalm.dev/docs/security_analysis/" %}
+* Parse `.php`, `.inc`, `.phtml`, `.module`, `.theme`, framework routes, controllers, jobs, and CLI scripts.
+* Track request, cookie, upload, header, raw body, CLI, environment, database, cache, queue, and file-based input.
+* Detect command execution, code execution, include, file, network, SQL, deserialization, upload, callback, debug, and configuration sinks.
+* Score findings with reachability, sanitization, PHP version, configuration, web root, permissions, and execution context.
+* Export function name, category, severity, source, sink, file, line, impact, confidence, and fix.
