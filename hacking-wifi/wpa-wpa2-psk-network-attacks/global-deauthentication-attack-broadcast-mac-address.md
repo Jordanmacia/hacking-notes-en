@@ -1,5 +1,5 @@
 ---
-icon: broadcast-tower
+icon: tower-broadcast
 ---
 
 # Global Deauthentication Attack - Broadcast MAC Address
