@@ -2,6 +2,7 @@
 description: >-
   WiFi hacking notes for wireless fundamentals, WPA/WPA2 PSK assessment, WEP
   networks, packet analysis, wireless tooling, and defensive validation.
+noRobotsIndex: true
 icon: wifi
 layout:
   width: default
@@ -54,4 +55,4 @@ WiFi security notes for authorized labs and controlled assessments: wireless fun
 
 Use this area for tools that complement WiFi security testing with research, sensing, signal analysis, or defensive validation workflows.
 
-<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-wifi" style="color:$primary;">:wifi:</i></h3></td><td><h4>RuView WiFi Sensing</h4></td><td>WiFi CSI sensing notes for ESP32-based experiments, presence detection, movement research, room activity analysis, and privacy-aware validation.</td><td><a href="../hacking-tools/enumeration/ruview-wifi-sensing.md">ruview-wifi-sensing.md</a></td></tr></tbody></table>
+<table data-column-title-hidden data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-wifi" style="color:$primary;">:wifi:</i></h3></td><td><h4>RuView WiFi Sensing</h4></td><td>WiFi CSI sensing notes for ESP32-based experiments, presence detection, movement research, room activity analysis, and privacy-aware validation.</td><td><a href="../hacking-tools/enumeration/ruview-wifi-sensing.md">ruview-wifi-sensing.md</a></td></tr></tbody></table>
