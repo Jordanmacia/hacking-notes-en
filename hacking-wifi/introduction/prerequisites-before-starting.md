@@ -1,24 +1,49 @@
 ---
+description: >-
+  Hardware, permissions, lab boundaries, and baseline tools for authorized WiFi
+  security testing.
 icon: list-check
 ---
 
 # Prerequisites Before Starting
 
-Before working through these WiFi hacking notes, the main requirement is a compatible wireless adapter. In my case, I will be using the **Alfa Network AWUS036ACHM 802.11ac Long-Range WiFi USB Adapter**.
+Prepare your lab before working through the wireless security notes. A compatible adapter and explicit authorization are essential.
 
-The most important feature is support for **monitor mode**, because this allows the adapter to listen to raw wireless traffic instead of behaving only like a normal client connected to an access point.
+{% hint style="warning" %}
+Use your own router, test access point, or an explicitly authorized lab. Nearby wireless traffic can be affected.
+{% endhint %}
 
-## Requirements
+### Essentials
 
-| Requirement | Notes |
-| --- | --- |
-| Wireless adapter | Alfa Network AWUS036ACHM 802.11ac Long-Range WiFi USB Adapter. |
-| Monitor mode support | Required for packet capture and wireless analysis. |
-| Packet injection support | Useful for several wireless lab techniques. |
-| Operating system | Parrot OS will be used in these notes. |
-| Lab network | Use your own router, test access point, or an explicitly authorized wireless lab. |
-| Wordlists and tools | Aircrack-ng, Bettercap, hcxdumptool, John, and related tooling can be added as needed. |
+<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th></th></tr></thead><tbody><tr><td><h3><i class="fa-wifi" style="color:$primary;">:wifi:</i></h3></td><td><h4>Compatible adapter</h4></td><td>Use the Alfa Network AWUS036ACHM 802.11ac Long-Range WiFi USB Adapter.</td></tr><tr><td><h3><i class="fa-tower-broadcast" style="color:$primary;">:tower-broadcast:</i></h3></td><td><h4>Monitor mode</h4></td><td>Required to capture and analyze raw wireless traffic.</td></tr><tr><td><h3><i class="fa-shield-halved" style="color:$primary;">:shield-halved:</i></h3></td><td><h4>Authorized lab</h4></td><td>Define the target equipment, permissions, and testing boundaries.</td></tr></tbody></table>
 
-## Lab Notes
+### Lab baseline
 
-Use a dedicated lab network whenever possible. Avoid testing against third-party access points or clients, even if they are visible from your adapter, because WiFi traffic is shared over the air and can affect nearby users.
+| Requirement              | Notes                                                                                  |
+| ------------------------ | -------------------------------------------------------------------------------------- |
+| Packet injection support | Useful for several controlled lab techniques.                                          |
+| Operating system         | These notes use Parrot OS.                                                             |
+| Lab network              | Use dedicated equipment whenever possible.                                             |
+| Wordlists and tools      | Aircrack-ng, Bettercap, hcxdumptool, John, and related tooling can be added as needed. |
+
+### Before you begin
+
+{% stepper %}
+{% step %}
+#### Confirm adapter support
+
+Verify monitor mode support before configuring your lab.
+{% endstep %}
+
+{% step %}
+#### Set the test boundaries
+
+Record the approved access points, client devices, channels, and testing window.
+{% endstep %}
+
+{% step %}
+#### Isolate your environment
+
+Avoid third-party access points and clients, even when they are visible.
+{% endstep %}
+{% endstepper %}

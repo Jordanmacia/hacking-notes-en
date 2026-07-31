@@ -1,23 +1,64 @@
 ---
+description: >-
+  A guided path for authorized WiFi security labs, from wireless fundamentals to
+  WPA/WPA2 PSK and legacy WEP assessments.
 icon: wifi
 ---
 
 # WiFi Hacking Overview
 
-This category contains my notes on wireless network security and WiFi hacking in controlled, authorized environments. The focus is on understanding how WiFi networks work, how wireless clients communicate, and how common weaknesses appear in real WPA/WPA2 PSK and legacy WEP deployments.
+Start here to build a safe, practical wireless security workflow. Begin with your lab and fundamentals. Then move into controlled WPA/WPA2 PSK and legacy WEP assessments.
 
-The notes cover core WiFi concepts, wireless protocols, WPA and WPA2 PSK security, handshake capture, client disconnection techniques, Evil Twin scenarios, and older WEP networks, which are considered weak and can be broken very easily compared with modern wireless protections.
+{% hint style="warning" %}
+Wireless tests can affect nearby devices. Work only with written permission, controlled equipment, and a defined scope.
+{% endhint %}
 
-## Main Topics
+### Learning path
 
-* WiFi communication fundamentals and wireless network behavior.
-* WPA/WPA2 PSK concepts, handshake-based attacks, and password recovery workflows.
-* WEP network weaknesses and why WEP should never be used in real environments.
-* Evil Twin and social engineering scenarios where an attacker creates a fake access point and attempts to force clients away from the legitimate network so they reconnect to the rogue one.
-* Post-connection traffic analysis techniques used to understand what clients are doing inside the network.
-* Network poisoning, traffic interception, and manipulation concepts used during authorized lab assessments.
-* Defensive controls to reduce exposure to common WiFi attacks.
+<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-list-check" style="color:$primary;">:list-check:</i></h3></td><td><h4>Prepare your lab</h4></td><td>Confirm compatible hardware, required tools, permissions, and lab boundaries.</td><td><a href="prerequisites-before-starting.md">prerequisites-before-starting.md</a></td></tr><tr><td><h3><i class="fa-wifi" style="color:$primary;">:wifi:</i></h3></td><td><h4>Learn the fundamentals</h4></td><td>Understand wireless clients, access points, channels, and network behavior.</td><td><a href="../basic-concepts/">basic-concepts</a></td></tr><tr><td><h3><i class="fa-shield-halved" style="color:$primary;">:shield-halved:</i></h3></td><td><h4>Assess modern PSK networks</h4></td><td>Explore WPA/WPA2 PSK security in an authorized wireless lab.</td><td><a href="../wpa-wpa2-psk-network-attacks/">wpa-wpa2-psk-network-attacks</a></td></tr><tr><td><h3><i class="fa-triangle-exclamation" style="color:$primary;">:triangle-exclamation:</i></h3></td><td><h4>Review legacy WEP risks</h4></td><td>Understand why WEP is obsolete and unsuitable for real networks.</td><td><a href="../wep-networks/">wep-networks</a></td></tr></tbody></table>
 
-## Scope
+### What you will learn
 
-These notes are intended for lab practice, personal learning, and authorized security assessments only. Wireless testing affects nearby devices and radio environments, so every technique should be performed with clear permission, controlled equipment, and a defined test scope.
+{% columns %}
+{% column %}
+#### Wireless foundations
+
+Learn how clients, access points, channels, and wireless protocols interact.
+
+#### Security assessment concepts
+
+Review WPA/WPA2 PSK weaknesses, authentication evidence, and legacy WEP exposure.
+{% endcolumn %}
+
+{% column %}
+#### Controlled threat scenarios
+
+Explore client disconnection, Evil Twin, and traffic analysis in isolated labs.
+
+#### Defensive validation
+
+Identify controls that reduce exposure to common wireless attacks.
+{% endcolumn %}
+{% endcolumns %}
+
+### Practice responsibly
+
+{% stepper %}
+{% step %}
+#### Define the scope
+
+Document approved targets, devices, channels, and testing hours before starting.
+{% endstep %}
+
+{% step %}
+#### Isolate the lab
+
+Use your own equipment. Reduce impact on nearby networks whenever possible.
+{% endstep %}
+
+{% step %}
+#### Validate and report
+
+Preserve relevant evidence. Document findings and recommended mitigations.
+{% endstep %}
+{% endstepper %}
