@@ -2,7 +2,7 @@
 description: >-
   Linux privilege escalation notes covering sudo abuse, SUID binaries, cron
   jobs, Linux capabilities, PATH hijacking, kernel exploits, Docker escape,
-  shared libraries, file permissions, NFS shares, services, and local group
+  shared libraries, file permissions, NFS shares, serv
 icon: linux
 layout:
   width: default

@@ -2,7 +2,7 @@
 description: >-
   Windows privilege escalation notes covering local enumeration, UAC bypass,
   AlwaysInstallElevated, credential access, token privileges, vulnerable
-  services, scheduled tasks, SMB relay, kernel exploits, and binary analysis.
+  services, scheduled tasks, SMB relay, kernel exploits,
 icon: windows
 layout:
   width: default
