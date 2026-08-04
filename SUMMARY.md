@@ -1036,7 +1036,6 @@
     * [Global Deauthentication Attack - Broadcast MAC Address](hacking-wifi/wpa-wpa2-psk-network-attacks/global-deauthentication-attack-broadcast-mac-address.md)
     * [Fake Authentication Attack](hacking-wifi/wpa-wpa2-psk-network-attacks/fake-authentication-attack.md)
     * [CTS Frame Attack - Network Bandwidth Hijacking](hacking-wifi/wpa-wpa2-psk-network-attacks/cts-frame-attack-network-bandwidth-hijacking.md)
-    * [CTS Frame Attack - Network Bandwidth Hijacking 2](hacking-wifi/wpa-wpa2-psk-network-attacks/cts-frame-attack-network-bandwidth-hijacking-2.md)
     * [Beacon Flood Mode Attack](hacking-wifi/wpa-wpa2-psk-network-attacks/beacon-flood-mode-attack.md)
     * [Disassociation Amok Mode Attack](hacking-wifi/wpa-wpa2-psk-network-attacks/disassociation-amok-mode-attack.md)
     * [Michael Shutdown Exploitation - Remote Router Shutdown](hacking-wifi/wpa-wpa2-psk-network-attacks/michael-shutdown-exploitation-remote-router-shutdown.md)
