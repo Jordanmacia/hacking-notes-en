@@ -107,9 +107,9 @@ wlan.fc.type_subtype==28
 ```
 {% endcode %}
 
-The IEEE 802.11 details also show the duration value.
+The IEEE 802.11 details also show the duration value (110 microseconds)
 
-<figure><img src="../../.gitbook/assets/{E232CA12-5DF7-4C2A-9324-BCC5B5905DE3}.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/{23210DB6-6743-41F1-8332-DF822D6D9D56}.png" alt=""><figcaption></figcaption></figure>
 
 ### Export a selected CTS frame
 
@@ -129,9 +129,11 @@ ghex ctsframe.pcap > /dev/null 2>&1 &
 
 The exported file may not contain the expected frame. In that case, capture directly from the monitor-mode interface and verify the frame in Wireshark.
 
-<figure><img src="../../.gitbook/assets/{04DE729C-3B26-4206-94AF-FDCA57E40FBB}.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/{0534BE4D-5D1E-469F-970B-C27922720AEB}.png" alt=""><figcaption></figcaption></figure>
 
 ### Capture directly with Wireshark
+
+porque si no no funciona
 
 Open Wireshark, select the `wlan0mon` interface, and apply the CTS display filter:
 
@@ -142,3 +144,9 @@ wlan.fc.type_subtype==28
 {% endcode %}
 
 <figure><img src="../../.gitbook/assets/{69AE25D8-57F9-45B4-BDB6-526FF1ABED20}.png" alt=""><figcaption></figcaption></figure>
+
+y por exempl ocomos el primero y nos devuelve 106 microseugndos&#x20;
+
+<figure><img src="../../.gitbook/assets/{E566815A-9731-4E36-AFC4-15E6F43CF6DA}.png" alt=""><figcaption></figcaption></figure>
+
+klo exportamos como&#x20;

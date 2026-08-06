@@ -19,7 +19,7 @@ Capture traffic for the authorized ESSID on its channel:
 airodump-ng --channel 11 -w CAPTURE --essid WIFI wlan0mon
 ```
 
-<figure><img src="../../.gitbook/assets/{920509CB-C5F7-400E-B9C8-EDBF3048B826} (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/{920509CB-C5F7-400E-B9C8-EDBF3048B826}.png" alt=""><figcaption></figcaption></figure>
 
 ### Identify the lab client
 
