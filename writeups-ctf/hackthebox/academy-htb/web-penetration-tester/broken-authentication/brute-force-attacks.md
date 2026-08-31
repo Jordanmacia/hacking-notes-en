@@ -1,4 +1,4 @@
-﻿---
+---
 icon: key
 ---
 
@@ -265,7 +265,7 @@ By specifying the reset token in the GET parameter `token` in the `/reset_passwo
 
 <summary>Takeover another user's account on the target system to obtain the flag.</summary>
 
-<figure><img src="../../../../../.gitbook/assets/image (35).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/image (35) (1).png" alt=""><figcaption></figcaption></figure>
 
 * HTB{36da098385e641d54e1b2750721d816e}
 

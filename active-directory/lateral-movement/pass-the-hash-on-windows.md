@@ -1,6 +1,8 @@
 ---
 description: >-
-  Active Directory security notes for Pass-the-Hash on Windows, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
+  Active Directory security notes for Pass-the-Hash on Windows, covering
+  enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation
+  workflow, and validation steps.
 icon: right-left
 layout:
   width: default
@@ -46,7 +48,7 @@ Here, no new authentication is requested, because the process reuses the secrets
  dir //172.16.0.10/c$
 ```
 
-<figure><img src="../../.gitbook/assets/image (27).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (27) (1).png" alt=""><figcaption></figcaption></figure>
 
 We can then inject the NTLM hash of another account, for example `administrador`.
 
@@ -56,7 +58,7 @@ We can then inject the NTLM hash of another account, for example `administrador`
 sekurlsa::logonpasswords
 ```
 
-<figure><img src="../../.gitbook/assets/image (28).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (28) (1).png" alt=""><figcaption></figcaption></figure>
 
 With `mimikatz`, we are launching a Pass-the-Hash.
 
@@ -72,4 +74,4 @@ We can then access the domain controller's resources with this identity.
 dir //172.16.0.100/c$
 ```
 
-<figure><img src="../../.gitbook/assets/image (30).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (30) (1).png" alt=""><figcaption></figcaption></figure>

@@ -33,4 +33,4 @@ aireplay-ng -1 0 -e WIFI -a 70:4F:57:CA:D9:73 -h 00:C0:CA:BD:08:90 wlan0mon
 
 The access point can now treat the specified adapter as an associated client.
 
-<figure><img src="../../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (36).png" alt=""><figcaption></figcaption></figure>

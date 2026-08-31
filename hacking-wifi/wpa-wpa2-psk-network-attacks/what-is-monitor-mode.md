@@ -29,4 +29,4 @@ Monitor mode can reveal metadata from nearby wireless traffic:
 
 Capture depends on range, channel, and adapter support. Encrypted payloads remain unreadable without the required keys.
 
-<figure><img src="../../.gitbook/assets/image (13).png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (13) (2).png" alt="" width="375"><figcaption></figcaption></figure>

@@ -1,4 +1,5 @@
 ---
+description: Basic Bettercap workflow for WiFi reconnaissance and testing.
 icon: key
 ---
 

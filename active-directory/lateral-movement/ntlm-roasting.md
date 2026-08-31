@@ -1,6 +1,8 @@
 ---
 description: >-
-  Active Directory security notes for NTLM Roasting, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.
+  Active Directory security notes for NTLM Roasting, covering enumeration,
+  Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and
+  validation steps.
 icon: right-left
 layout:
   width: default
@@ -34,13 +36,13 @@ dir //172.16.0.10/c$
 
 If we capture traffic in Wireshark, we can filter on `NTLMSSP`.
 
-<figure><img src="../../.gitbook/assets/image (22).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (22) (1).png" alt=""><figcaption></figcaption></figure>
 
 We then retrieve the challenge sent by the server.
 
 * 9dcfb27e14194959
 
-<figure><img src="../../.gitbook/assets/image (23).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (23) (1).png" alt="" width="563"><figcaption></figcaption></figure>
 
 In the response, we also find the encrypted part sent by the client.
 
@@ -50,19 +52,19 @@ d4742b082e949c7f93311599134ffb9b01010000000000003f0436849deedc01edafeed4fed853a4
 ```
 {% endcode %}
 
-<figure><img src="../../.gitbook/assets/image (24).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (24) (1).png" alt=""><figcaption></figcaption></figure>
 
 We also note the `NTProofStr`.
 
 * d4742b082e949c7f93311599134ffb9b
 
-<figure><img src="../../.gitbook/assets/image (26).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (26) (1).png" alt=""><figcaption></figcaption></figure>
 
 Finally, you must identify the user name making the request.
 
 * Administrator
 
-<figure><img src="../../.gitbook/assets/image (25).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (25) (1).png" alt=""><figcaption></figcaption></figure>
 
 All these values ​​are then assembled into the format expected by the breaking tool.
 
