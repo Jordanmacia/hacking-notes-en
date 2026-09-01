@@ -11,7 +11,7 @@ Use `airbase-ng` to create the target access point.
 
 {% code overflow="wrap" %}
 ```bash
-airbase-ng --e jordan -c 6 -P wlan0mon
+airbase-ng -e jordan -c 6 -P wlan0mon
 ```
 {% endcode %}
 

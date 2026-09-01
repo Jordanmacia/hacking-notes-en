@@ -24,4 +24,4 @@ By controlling the access point, the attacker intercepts all traffic in a man-in
 * Use a VPN when browsing on public networks.
 * Be cautious if a familiar network suddenly requests credentials or personal data for access.
 
-<figure><img src="../../.gitbook/assets/image (477).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (476).png" alt=""><figcaption></figcaption></figure>
