@@ -36,7 +36,7 @@ tags:
 
 # Hacking WiFi
 
-WiFi security notes for authorized labs and controlled assessments: wireless fundamentals, WPA/WPA2 PSK attacks, WEP network weaknesses, traffic analysis, password recovery workflows, and defensive checks.
+WiFi security notes for scoped assessments: wireless fundamentals, WPA/WPA2 PSK attacks, WEP network weaknesses, traffic analysis, password recovery workflows, and defensive checks.
 
 ## Main Areas
 
@@ -46,7 +46,7 @@ WiFi security notes for authorized labs and controlled assessments: wireless fun
 
 * Understand basic WiFi communication elements and protocols.
 * Identify different WiFi network security mechanisms.
-* Perform basic WiFi network attacks in authorized lab environments.
+* Perform basic WiFi network attacks against approved targets.
 * Extract information from detected networks to identify weaknesses.
 * Protect networks against common WiFi-based attacks.
 * Use tools to assess and harden WiFi communication systems.

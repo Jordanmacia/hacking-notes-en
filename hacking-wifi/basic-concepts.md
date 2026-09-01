@@ -30,7 +30,7 @@ tags:
 
 # Basic Concepts
 
-These concepts cover interfaces, adapters, and network addresses. Use them before analyzing an authorized WiFi network.
+These concepts cover interfaces, adapters, and network addresses. Use them before analyzing an in-scope WiFi network.
 
 ### Network interfaces
 
@@ -78,7 +78,7 @@ curl ifconfig.me
 
 A MAC address identifies a network interface. It acts as a hardware identifier.
 
-A MAC address can be changed through spoofing. Use this only in authorized environments.
+A MAC address can be changed through spoofing. Keep spoofing activity tied to approved devices and documented tests.
 
 Check an interface's MAC address with `macchanger`:
 
