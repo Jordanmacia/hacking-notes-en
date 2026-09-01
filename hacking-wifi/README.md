@@ -2,7 +2,6 @@
 description: >-
   WiFi hacking notes for wireless fundamentals, WPA/WPA2 PSK assessment, WEP
   networks, packet analysis, wireless tooling, and defensive validation.
-noRobotsIndex: true
 icon: wifi
 layout:
   width: default
