@@ -826,6 +826,7 @@
       * [Service Enumeration with Metasploit](hacking-tools/exploitation/metasploit/metasploit-enumeration-services.md)
     * [Searchsploit](hacking-tools/exploitation/searchsploit.md)
     * [Bug Bounty and Research Resources](hacking-tools/exploitation/bug-bounty-and-research-resources.md)
+    * [CSP Bypass](hacking-tools/exploitation/csp-bypass.md)
   * [Credential and Identity Tools](hacking-tools/credentials/README.md)
     * [Phishing and Username Tools](hacking-tools/credentials/phishing-and-username-tools.md)
   * [OSINT and Research Tools](hacking-tools/osint/README.md)
