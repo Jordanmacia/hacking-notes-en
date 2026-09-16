@@ -588,7 +588,7 @@
       * [Driver HackTheBox Writeup](writeups-ctf/hackthebox/windows-easy/driver-hackthebox-writeup.md)
       * [Artic HackTheBox Writeup](writeups-ctf/hackthebox/windows-easy/artic-hackthebox-writeup.md)
       * [Return HackTheBox Writeup](writeups-ctf/hackthebox/windows-easy/return-hackthebox-writeup.md)
-      * [Optium HackTheBox Writeup](writeups-ctf/hackthebox/windows-easy/optium-hackthebox-writeup.md)
+      * [Optimum HackTheBox Writeup](writeups-ctf/hackthebox/windows-easy/optium-hackthebox-writeup.md)
       * [Toolbox HackTheBox Writeup](writeups-ctf/hackthebox/windows-easy/toolbox-hackthebox-writeup.md)
       * [Jerry HackTheBox Writeup](writeups-ctf/hackthebox/windows-easy/jerry-hackthebox-writeup.md)
       * [Devel HackTheBox Writeup](writeups-ctf/hackthebox/windows-easy/devel-hackthebox-writeup.md)
