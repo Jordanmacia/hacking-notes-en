@@ -3,7 +3,6 @@ description: >-
   Tabby HackTheBox Easy Linux machine writeup covering Local File Inclusion
   (LFI), Abusing Tomcat Virtual Host Manager, Abusing Tomcat Text-Based Manager
   - Deploy Malicious War (Curl Method), LXD Exploi
-hidden: true
 icon: linux
 layout:
   width: default
