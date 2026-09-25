@@ -1,9 +1,29 @@
 ---
 description: >-
-  Windows local privilege escalation and credential access notes for UAC
-  bypass, AlwaysInstallElevated, Mimikatz, SAM extraction, LSASS secrets, and
+  Windows local privilege escalation and credential access notes for UAC bypass,
+  AlwaysInstallElevated, Mimikatz, SAM extraction, LSASS secrets, and
   credentials stored in deployment files.
 icon: windows
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: false
+  actions:
+    visible: true
+  anchors:
+    visible: true
 tags:
   - windows-privilege-escalation
   - windows-credentials
@@ -13,12 +33,9 @@ tags:
   - sam-dump
   - lsass
   - lsa-secrets
-layout:
-  tags:
-    visible: false
 ---
 
-# Windows Local Privilege Escalation and Credentials
+# Local Privilege Escalation and Credentials
 
 These notes cover Windows checks that are useful after gaining local access: UAC configuration, elevated MSI installation, credential material in memory, registry hives, and deployment files containing reusable secrets.
 
@@ -74,4 +91,4 @@ icacls "C:\Path\To"
 
 ## Techniques
 
-<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-box-open" style="color:$primary;">:box-open:</i></h3></td><td><h4>AlwaysInstallElevated</h4></td><td>Detect and exploit AlwaysInstallElevated MSI misconfiguration for Windows local privilege escalation.</td><td><a href="alwaysinstallelevated-windows-privilege-escalation.md">alwaysinstallelevated-windows-privilege-escalation.md</a></td></tr><tr><td><h3><i class="fa-user-shield" style="color:$primary;">:user-shield:</i></h3></td><td><h4>UAC Bypass</h4></td><td>Check the Windows UAC level and validate UAC bypass behavior in an authorized lab.</td><td><a href="bypass-uac-user-account-control.md">bypass-uac-user-account-control.md</a></td></tr><tr><td><h3><i class="fa-key" style="color:$primary;">:key:</i></h3></td><td><h4>Hash Dumping with Mimikatz</h4></td><td>Extract Windows hashes and secrets with Mimikatz or Meterpreter Kiwi in an authorized lab.</td><td><a href="windows-hash-dumping-with-mimikatz.md">windows-hash-dumping-with-mimikatz.md</a></td></tr><tr><td><h3><i class="fa-file-lines" style="color:$primary;">:file-lines:</i></h3></td><td><h4>Credentials in Windows Files</h4></td><td>Search for Windows credentials stored in deployment, answer, and configuration files.</td><td><a href="windows-credentials-in-files.md">windows-credentials-in-files.md</a></td></tr></tbody></table>
+<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-box-open" style="color:$primary;">:box-open:</i></h3></td><td><h4>AlwaysInstallElevated</h4></td><td>Detect and exploit AlwaysInstallElevated MSI misconfiguration for Windows local privilege escalation.</td><td><a href="alwaysinstallelevated-windows-privilege-escalation.md">alwaysinstallelevated-windows-privilege-escalation.md</a></td></tr><tr><td><h3><i class="fa-user-shield" style="color:$primary;">:user-shield:</i></h3></td><td><h4>UAC Bypass</h4></td><td>Check the Windows UAC level and validate UAC bypass behavior in an authorized lab.</td><td><a href="bypass-uac-user-account-control.md">bypass-uac-user-account-control.md</a></td></tr><tr><td><h3><i class="fa-key" style="color:$primary;">:key:</i></h3></td><td><h4>Hash Dumping with Mimikatz</h4></td><td>Extract Windows hashes and secrets with Mimikatz or Meterpreter Kiwi in an authorized lab.</td><td><a href="windows-hash-dumping-with-mimikatz.md">windows-hash-dumping-with-mimikatz.md</a></td></tr><tr><td><h3><i class="fa-file-lines" style="color:$primary;">:file-lines:</i></h3></td><td><h4>Credentials in Windows Files</h4></td><td>Search for Windows credentials stored in deployment, answer, and configuration files.</td><td><a href="windows-credentials-in-files.md">windows-credentials-in-files.md</a></td></tr><tr><td><h3><i class="fa-key" style="color:$primary;">:key:</i></h3></td><td><h4>Stored Credentials with cmdkey</h4></td><td>Identify credentials saved in Windows Credential Manager and assess whether runas /savecred enables privileged execution.</td><td><a href="stored-credentials-with-cmdkey.md">stored-credentials-with-cmdkey.md</a></td></tr><tr><td><h3><i class="fa-key" style="color:$primary;">:key:</i></h3></td><td><h4>Cleartext Passwords with Mimikatz</h4></td><td>Extract and validate cleartext credentials from LSASS logon sessions with Mimikatz in an authorized lab.</td><td><a href="cleartext-passwords-with-mimikatz.md">cleartext-passwords-with-mimikatz.md</a></td></tr></tbody></table>

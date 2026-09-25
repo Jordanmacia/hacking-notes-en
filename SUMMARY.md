@@ -520,6 +520,8 @@
     * [UAC Bypass](windows-vulnerabilities/local-privilege-escalation-and-credentials/bypass-uac-user-account-control.md)
     * [Windows Hash Dumping with Mimikatz](windows-vulnerabilities/local-privilege-escalation-and-credentials/windows-hash-dumping-with-mimikatz.md)
     * [Credentials in Windows Files](windows-vulnerabilities/local-privilege-escalation-and-credentials/windows-credentials-in-files.md)
+    * [Stored Credentials with cmdkey](windows-vulnerabilities/local-privilege-escalation-and-credentials/stored-credentials-with-cmdkey.md)
+    * [Cleartext Passwords with Mimikatz](windows-vulnerabilities/local-privilege-escalation-and-credentials/cleartext-passwords-with-mimikatz.md)
   * [Windows Token Privileges](windows-vulnerabilities/token-privileges/README.md)
     * [SeImpersonatePrivilege](windows-vulnerabilities/token-privileges/seimpersonateprivilege-windows-privilege-escalation.md)
     * [SeBackupPrivilege](windows-vulnerabilities/token-privileges/sebackupprivilege-windows-privilege-escalation.md)
