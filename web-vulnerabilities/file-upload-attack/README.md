@@ -1,8 +1,9 @@
 ---
 description: >-
-  File Upload Attacks notes for web application penetration testing, exploitation workflow, payload validation, impact review, and remediation context.
+  File Upload Attacks notes for web application penetration testing,
+  exploitation workflow, payload validation, impact review, and remediation
+  context.
 icon: file-arrow-up
-hidden: false
 layout:
   width: default
   title:
@@ -21,6 +22,8 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # File Upload Attacks
@@ -35,3 +38,4 @@ File Upload Attacks notes for web application penetration testing, exploitation 
 * [File Upload and Reverse Shell .eps](file-upload-+-reverse-shell-.eps-pentesting-web.md)
 * [File Upload PHP](file-upload-php-pentesting-web.md)
 * [File Upload phpinfo](file-upload-phpinfo-pentesting-web.md)
+* [IIS web.config Upload Bypass](iis-web.config-upload-bypass.md)
