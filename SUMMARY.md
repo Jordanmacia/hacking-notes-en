@@ -607,6 +607,7 @@
       * [ServMon HackTheBox Writeup](writeups-ctf/hackthebox/windows-easy/servmon-hackthebox-writeup.md)
       * [Access HackTheBox Writeup](writeups-ctf/hackthebox/windows-easy/access-hackthebox-writeup.md)
       * [Bounty HackTheBox Writeup](writeups-ctf/hackthebox/windows-easy/bounty-hackthebox-writeup.md)
+      * [Heist HackTheBox Writeup](writeups-ctf/hackthebox/windows-easy/heist-hackthebox-writeup.md)
     * [HTB Linux Medium](writeups-ctf/hackthebox/linux-medium/README.md)
       * [MonitorsThree HackTheBox Writeup](writeups-ctf/hackthebox/linux-medium/monitorsthree-hackthebox-writeup.md)
       * [Devzat HackTheBox Writeup](writeups-ctf/hackthebox/linux-medium/devzat-hackthebox-writeup.md)
