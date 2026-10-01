@@ -22,6 +22,8 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # Request TGT / TGS
@@ -34,7 +36,7 @@ layout:
 
 Here, we retrieve the TGT of the account as well as its session key.
 
-<figure><img src="../../.gitbook/assets/image (2) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (2) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 We can then manually query a service ticket.
 
@@ -46,7 +48,7 @@ We can then manually query a service ticket.
 
 This command sends a TGS query to obtain a ticket usable on the targeted service.
 
-<figure><img src="../../.gitbook/assets/image (3) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (3) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 The ticket can then be injected locally.
 
@@ -56,7 +58,7 @@ The ticket can then be injected locally.
 ```
 {% endcode %}
 
-<figure><img src="../../.gitbook/assets/image (4) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (4) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 We now have a valid ticket for the `cifs` service.
 
@@ -66,7 +68,7 @@ klist
 ```
 {% endcode %}
 
-<figure><img src="../../.gitbook/assets/image (5) (1) (1).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (5) (1) (1) (1).png" alt="" width="563"><figcaption></figcaption></figure>
 
 From Linux we can do the same thing with Impacket's Kerberos tools.
 

@@ -29,7 +29,7 @@ This command will provide you with a detailed overview of the technologies used 
 
 > [BuiltWith](https://builtwith.com) is one of the most detailed tools for analyzing website technologies. This online service offers a comprehensive view of the technologies used, such as servers, frameworks, libraries, marketing and security tools, and even versions of certain technologies. Although the information provided can sometimes be excessive, this tool is still great for getting a complete view.
 
-<figure><img src="../.gitbook/assets/image (2) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (2) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Wappalyzer:
 

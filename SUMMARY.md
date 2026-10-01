@@ -874,6 +874,7 @@
   * [Linux Persistence](post-exploitation/linux-persistence.md)
   * [Windows pivoting (PowerShell)](post-exploitation/pivoting-windows-powershell.md)
   * [Pivoting Port Forwarding (5985 WinRM)](post-exploitation/pivoting-port-forwarding-5985-winrm.md)
+  * [Firefox Memory Dump Credential Recovery](post-exploitation/firefox-memory-dump-credential-recovery.md)
 * [Password Attacks](password-attacks/README.md)
   * [Hashed Password Cracking](password-attacks/brute-force-hashed-password.md)
   * [ZIP Archive Cracking](password-attacks/brute-force-.zip.md)
