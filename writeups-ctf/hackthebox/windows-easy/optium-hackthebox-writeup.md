@@ -2,7 +2,6 @@
 description: >-
   Optimum HackTheBox Easy Windows writeup covering HFS 2.3 RCE and MS16-032
   privilege escalation.
-hidden: true
 icon: windows
 layout:
   width: default
