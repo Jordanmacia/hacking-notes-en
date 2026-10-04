@@ -1,4 +1,5 @@
 ---
+title: LFI & Path Traversal
 description: >-
   LFI & Path Traversal cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: code

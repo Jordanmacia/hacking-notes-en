@@ -1,4 +1,5 @@
 ---
+title: Clickjacking
 description: >-
   Clickjacking cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: globe

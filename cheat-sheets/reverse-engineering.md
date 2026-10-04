@@ -1,4 +1,5 @@
 ---
+title: Reverse Engineering
 description: >-
   Reverse Engineering cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: microchip

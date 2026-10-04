@@ -1,4 +1,5 @@
 ---
+title: Bash One-Liners
 description: >-
   Bash One-Liners cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: microchip

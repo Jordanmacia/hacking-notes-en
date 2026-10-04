@@ -1,4 +1,5 @@
 ---
+title: WAF Bypass
 description: >-
   WAF Bypass cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: globe

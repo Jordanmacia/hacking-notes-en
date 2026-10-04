@@ -1,4 +1,5 @@
 ---
+title: DOM Clobbering
 description: >-
   DOM Clobbering cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: globe

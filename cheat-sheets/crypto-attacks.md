@@ -1,4 +1,5 @@
 ---
+title: Crypto Attacks
 description: >-
   Crypto Attacks cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: microchip

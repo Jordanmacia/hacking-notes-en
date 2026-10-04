@@ -1,4 +1,5 @@
 ---
+title: DNS Enumeration
 description: >-
   DNS Enumeration cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: magnifying-glass

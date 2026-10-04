@@ -1,4 +1,5 @@
 ---
+title: postMessage Security
 description: >-
   postMessage Security cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: globe

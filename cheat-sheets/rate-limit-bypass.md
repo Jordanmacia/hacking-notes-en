@@ -1,4 +1,5 @@
 ---
+title: Rate Limit Bypass
 description: >-
   Rate Limit Bypass cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: globe

@@ -1,4 +1,5 @@
 ---
+title: SSRF
 description: >-
   SSRF cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: code

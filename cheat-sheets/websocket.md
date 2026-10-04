@@ -1,4 +1,5 @@
 ---
+title: WebSocket
 description: >-
   WebSocket cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: globe

@@ -1,4 +1,5 @@
 ---
+title: Windows Privilege Escalation
 description: >-
   Windows Privilege Escalation cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: user-shield

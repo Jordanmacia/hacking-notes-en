@@ -1,4 +1,5 @@
 ---
+title: HTTP Header Injection
 description: >-
   HTTP Header Injection cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: code

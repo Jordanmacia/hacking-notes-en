@@ -1,4 +1,5 @@
 ---
+title: S3 Bucket Enumeration
 description: >-
   S3 Bucket Enumeration cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: magnifying-glass

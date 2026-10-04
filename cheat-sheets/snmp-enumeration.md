@@ -1,4 +1,5 @@
 ---
+title: SNMP Enumeration
 description: >-
   SNMP Enumeration cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: network-wired

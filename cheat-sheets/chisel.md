@@ -1,4 +1,5 @@
 ---
+title: Chisel
 description: >-
   Chisel cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: toolbox

@@ -1,4 +1,5 @@
 ---
+title: Dependency Confusion
 description: >-
   Dependency Confusion cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: cloud

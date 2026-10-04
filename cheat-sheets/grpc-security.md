@@ -1,4 +1,5 @@
 ---
+title: gRPC Security
 description: >-
   gRPC Security cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: magnifying-glass

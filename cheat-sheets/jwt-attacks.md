@@ -1,4 +1,5 @@
 ---
+title: JWT Attacks
 description: >-
   JWT Attacks cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: globe

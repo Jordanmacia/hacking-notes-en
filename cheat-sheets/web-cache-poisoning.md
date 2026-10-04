@@ -1,4 +1,5 @@
 ---
+title: Web Cache Poisoning
 description: >-
   Web Cache Poisoning cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: globe

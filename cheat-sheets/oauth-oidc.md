@@ -1,4 +1,5 @@
 ---
+title: OAuth / OIDC
 description: >-
   OAuth / OIDC cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: globe

@@ -1,4 +1,5 @@
 ---
+title: Subdomain Enumeration
 description: >-
   Subdomain Enumeration cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: magnifying-glass

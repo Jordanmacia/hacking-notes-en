@@ -1,4 +1,5 @@
 ---
+title: Email Spoofing
 description: >-
   Email Spoofing cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: network-wired

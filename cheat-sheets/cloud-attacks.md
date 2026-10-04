@@ -1,4 +1,5 @@
 ---
+title: Cloud Attacks
 description: >-
   Cloud Attacks cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: cloud

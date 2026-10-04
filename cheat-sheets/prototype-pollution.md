@@ -1,4 +1,5 @@
 ---
+title: Prototype Pollution
 description: >-
   Prototype Pollution cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: globe

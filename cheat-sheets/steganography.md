@@ -1,4 +1,5 @@
 ---
+title: Steganography
 description: >-
   Steganography cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: microchip

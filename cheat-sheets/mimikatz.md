@@ -1,4 +1,5 @@
 ---
+title: Mimikatz
 description: >-
   Mimikatz cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: user-shield

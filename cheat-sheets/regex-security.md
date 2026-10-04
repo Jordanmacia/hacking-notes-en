@@ -1,4 +1,5 @@
 ---
+title: Security Regex
 description: >-
   Security Regex cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: microchip

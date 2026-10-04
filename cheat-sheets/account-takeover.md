@@ -1,4 +1,5 @@
 ---
+title: Account Takeover
 description: >-
   Account Takeover cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: globe

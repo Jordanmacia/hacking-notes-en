@@ -1,4 +1,5 @@
 ---
+title: Business Logic
 description: >-
   Business Logic cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: globe

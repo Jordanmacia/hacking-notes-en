@@ -1,4 +1,5 @@
 ---
+title: EL Injection
 description: >-
   EL Injection cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: code

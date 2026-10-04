@@ -1,4 +1,5 @@
 ---
+title: iOS App Security
 description: >-
   iOS App Security cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: mobile-screen-button

@@ -1,4 +1,5 @@
 ---
+title: Reverse Shells
 description: >-
   Reverse Shells cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: network-wired

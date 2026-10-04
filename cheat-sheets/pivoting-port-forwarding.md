@@ -1,4 +1,5 @@
 ---
+title: Pivoting & Port Forwarding
 description: >-
   Pivoting & Port Forwarding cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: network-wired

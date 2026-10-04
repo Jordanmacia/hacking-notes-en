@@ -1,4 +1,5 @@
 ---
+title: API Security
 description: >-
   API Security cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: magnifying-glass

@@ -1,4 +1,5 @@
 ---
+title: ffuf
 description: >-
   ffuf cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: toolbox

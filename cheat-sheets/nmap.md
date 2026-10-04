@@ -1,4 +1,5 @@
 ---
+title: Nmap
 description: >-
   Nmap cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: toolbox

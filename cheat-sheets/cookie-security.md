@@ -1,4 +1,5 @@
 ---
+title: Cookie Security
 description: >-
   Cookie Security cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: globe

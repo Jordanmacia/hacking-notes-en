@@ -1,4 +1,5 @@
 ---
+title: Cheat Sheets
 hidden: true
 noRobotsIndex: true
 icon: book-open-lines

@@ -1,4 +1,5 @@
 ---
+title: Secrets in Code
 description: >-
   Secrets in Code cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: cloud

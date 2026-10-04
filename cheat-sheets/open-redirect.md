@@ -1,4 +1,5 @@
 ---
+title: Open Redirect
 description: >-
   Open Redirect cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: globe

@@ -1,4 +1,5 @@
 ---
+title: Cache Deception
 description: >-
   Cache Deception cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: globe

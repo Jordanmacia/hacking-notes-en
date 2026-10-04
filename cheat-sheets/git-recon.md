@@ -1,4 +1,5 @@
 ---
+title: Git Recon
 description: >-
   Git Recon cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: magnifying-glass

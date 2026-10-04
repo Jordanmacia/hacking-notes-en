@@ -1,4 +1,5 @@
 ---
+title: CSP Bypass
 description: >-
   CSP Bypass cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: globe

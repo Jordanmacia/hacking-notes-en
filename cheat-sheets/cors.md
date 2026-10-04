@@ -1,4 +1,5 @@
 ---
+title: CORS
 description: >-
   CORS cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: globe

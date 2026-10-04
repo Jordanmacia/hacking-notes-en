@@ -1,4 +1,5 @@
 ---
+title: Buffer Overflow
 description: >-
   Buffer Overflow cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: microchip

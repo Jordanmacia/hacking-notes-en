@@ -1,4 +1,5 @@
 ---
+title: Hashcat
 description: >-
   Hashcat cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: toolbox

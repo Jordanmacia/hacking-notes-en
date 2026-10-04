@@ -1,4 +1,5 @@
 ---
+title: Hydra
 description: >-
   Hydra cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: toolbox
