@@ -145,7 +145,9 @@ http.response and http.content_type contains "application/octet-stream"
 tshark -r capture.pcap --export-objects http,./out/
 ```
 {% endcode %}
-{% code title="Carve files directly from a PCAP" overflow="wrap" %}
+Raw carving may recover contiguous file signatures, but it does not reassemble TCP streams. Prefer protocol-aware object export for transferred files.
+
+{% code title="Try raw signature carving on capture bytes" overflow="wrap" %}
 ```bash
 foremost -i capture.pcap -o carved/
 ```

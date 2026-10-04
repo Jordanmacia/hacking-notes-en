@@ -1,0 +1,37 @@
+# Cheat sheet maintenance
+
+The catalog uses independently authored examples and explanations. Payload Playground is a topic reference, not a text import feed. Its full selection and prose are not mirrored. Syntax and context are checked against tool or platform documentation when available.
+
+Keep page titles, icons, slugs, README card order and SUMMARY links stable. Use an original introduction, open details groups and titled GitBook code blocks. Commands shown in pages are documentation; validation never runs them.
+
+## Repeatable rendering
+
+Author structured JSON following `example.json`, then preview:
+
+```powershell
+pwsh -File .github/scripts/render-cheat-sheet.ps1 -InputFile .github/cheat-sheets/example.json -PageFile cheat-sheets/cloud-security.md
+```
+
+The renderer preserves existing YAML metadata. Add `-Write` to replace the page body after review. The supplied example demonstrates the format and is not the complete Cloud Security page.
+
+## Catalog validation
+
+```powershell
+pwsh -File .github/scripts/check-cheat-sheets.ps1 -RequireComplete
+```
+
+Checks cover all 97 files, README/menu/catalog order, title and description consistency, unique descriptions, icon names and shortcodes, open groups, balanced code blocks, catalog counts, introduction grammar, and unsafe shell placeholder delimiters. Example commands must remain inside their groups. A structural pass does not guarantee that every example works against every product version or that the GitBook preview renders correctly.
+
+## Platform documentation used for original examples
+
+- [kubectl](https://kubernetes.io/docs/reference/kubectl/quick-reference/)
+- [AWS CLI identity](https://docs.aws.amazon.com/cli/latest/reference/sts/get-caller-identity.html)
+- [Google Cloud IAM](https://docs.cloud.google.com/sdk/gcloud/reference/projects/get-iam-policy)
+- [Azure role assignments](https://learn.microsoft.com/en-us/cli/azure/role/assignment)
+- [Docker inspection](https://docs.docker.com/reference/cli/docker/inspect/)
+- [GitHub Actions security](https://docs.github.com/en/actions/reference/security/secure-use)
+- [Android Debug Bridge](https://developer.android.com/tools/adb)
+- [JWS compact serialization and unsigned examples](https://www.rfc-editor.org/rfc/rfc7515.html)
+- [JWK symmetric-key encoding](https://www.rfc-editor.org/rfc/rfc7518.html#section-6.4.1)
+- [DOM HTML parsing](https://developer.mozilla.org/en-US/docs/Web/API/Element/innerHTML)
+- [Window name as a data property](https://developer.mozilla.org/en-US/docs/Web/API/Window/name)

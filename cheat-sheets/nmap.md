@@ -47,12 +47,12 @@ nmap -Pn 10.10.10.10
 {% endcode %}
 {% code title="Use TCP SYN probes" overflow="wrap" %}
 ```bash
-nmap -PS22,80,443 192.168.1.0/24
+nmap -sn -PS22,80,443 192.168.1.0/24
 ```
 {% endcode %}
 {% code title="Use TCP ACK probes" overflow="wrap" %}
 ```bash
-nmap -PA80,443 192.168.1.0/24
+nmap -sn -PA80,443 192.168.1.0/24
 ```
 {% endcode %}
 {% code title="Resolve through a chosen DNS server" overflow="wrap" %}

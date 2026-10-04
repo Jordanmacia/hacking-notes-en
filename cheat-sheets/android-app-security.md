@@ -3,7 +3,7 @@ title: Android App Security
 description: >-
   Android assessment commands for inspecting APKs, exposed components, deep
   links, runtime behavior, transport controls, and local application data.
-icon: apple-whole
+icon: android
 layout:
   width: default
   title:
@@ -172,9 +172,11 @@ drozer console connect  then: run app.activity.info -a com.target.app
 ```
 {% endcode %}
 
+`run-as` normally requires a debuggable package. The inner shell expands filenames after switching to the application UID.
+
 {% code title="Read application preferences through run-as" overflow="wrap" %}
 ```bash
-adb shell run-as com.target.app cat /data/data/com.target.app/shared_prefs/*.xml
+adb shell "run-as com.target.app sh -c 'cat shared_prefs/*.xml'"
 ```
 {% endcode %}
 
@@ -228,7 +230,7 @@ frida-ps -Uai   # list installed/running apps on the USB device
 
 {% code title="Spawn an app with a Frida script" overflow="wrap" %}
 ```bash
-frida -U -f com.target.app -l hook.js --no-pause
+frida -U -f com.target.app -l hook.js
 ```
 {% endcode %}
 
@@ -270,7 +272,7 @@ android keystore list   (inside objection)
 
 {% code title="Run a multi-library pinning bypass script" overflow="wrap" %}
 ```bash
-frida -U -f com.target.app -l frida-multiple-unpinning.js --no-pause
+frida -U -f com.target.app -l frida-multiple-unpinning.js
 ```
 {% endcode %}
 
@@ -280,15 +282,25 @@ objection -g com.target.app explore  then: android sslpinning disable
 ```
 {% endcode %}
 
-{% code title="Install a proxy CA certificate on a test device" overflow="wrap" %}
+These commands prepare a certificate; they do not install it. System trust-store installation needs a compatible writable/rooted image and the correct file permissions. Application trust policy and pinning are separate checks.
+
+{% code title="Prepare a proxy CA certificate and inspect its subject hash" overflow="wrap" %}
 ```bash
-openssl x509 -inform DER -in burp.der -out burp.pem  && hash=$(openssl x509 -inform PEM -subject_hash_old -in burp.pem | head -1) && adb push burp.pem /system/etc/security/cacerts/$hash.0
+openssl x509 -inform DER -in burp.der -out burp.pem
+openssl x509 -in burp.pem -subject_hash_old -noout
 ```
 {% endcode %}
 
-{% code title="Bypass OkHttp CertificatePinner checks" overflow="wrap" %}
+This hook targets the shown OkHttp overload. Inspect the loaded library version and available overloads before applying it; other pinning implementations need different hooks.
+
+{% code title="Bypass the matching OkHttp CertificatePinner overload" overflow="wrap" %}
 ```javascript
-Java.use('okhttp3.CertificatePinner').check.overload('java.lang.String','java.util.List').implementation=function(){ return; };
+Java.perform(function () {
+  const pinner = Java.use('okhttp3.CertificatePinner');
+  pinner.check.overload('java.lang.String', 'java.util.List').implementation = function () {
+    return;
+  };
+});
 ```
 {% endcode %}
 
@@ -304,15 +316,20 @@ adb shell settings put global http_proxy 192.168.1.50:8080   # or use Wi-Fi prox
 
 <summary>Local Data, Keystore & Cryptography</summary>
 
-{% code title="Dump an app SQLite database through run-as" overflow="wrap" %}
+Use a debuggable build for `run-as` and SQLite on the desktop. Stop writes or collect the matching WAL/SHM files as well when the database uses WAL mode.
+
+{% code title="Copy an app SQLite database for local inspection" overflow="wrap" %}
 ```bash
-adb shell run-as com.target.app sqlite3 databases/app.db '.tables' '.dump'
+adb exec-out run-as com.target.app cat databases/app.db > app.db
+sqlite3 -readonly app.db '.tables' '.dump'
 ```
 {% endcode %}
 
-{% code title="Create and unpack a legacy ADB backup" overflow="wrap" %}
+Legacy ADB backups depend on device support and application backup policy. Android 12+ excludes data from non-debuggable apps targeting API 31+. Encrypted backups require their password; a fixed-header unpacking trick is not a general decoder.
+
+{% code title="Request a legacy ADB backup where supported" overflow="wrap" %}
 ```bash
-adb backup -f data.ab com.target.app && dd if=data.ab bs=1 skip=24 | zlib-flate -uncompress | tar xvf -
+adb backup -f data.ab com.target.app
 ```
 {% endcode %}
 
@@ -330,7 +347,7 @@ Check KeyGenParameterSpec: setUserAuthenticationRequired / setInvalidatedByBiome
 
 {% code title="Inspect APK signing certificates" overflow="wrap" %}
 ```bash
-keytool -list -printcert -jarfile base.apk   # or: apksigner verify --print-certs base.apk
+apksigner verify --print-certs base.apk
 ```
 {% endcode %}
 

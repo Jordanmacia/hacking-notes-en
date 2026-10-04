@@ -1110,7 +1110,7 @@
     * [Fake Authentication Attack](hacking-wifi/wep-networks/fake-authentication-attack.md)
 * [Cheat Sheets](cheat-sheets/README.md)
   * [XSS](cheat-sheets/xss.md)
-  * [SQL Injection](cheat-sheets/sqli.md)
+  * [SQLi](cheat-sheets/sqli.md)
   * [Command Injection](cheat-sheets/command-injection.md)
   * [LFI & Path Traversal](cheat-sheets/lfi-path-traversal.md)
   * [SSRF](cheat-sheets/ssrf.md)

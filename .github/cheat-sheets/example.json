@@ -1,0 +1,17 @@
+{
+  "title": "Cloud Security",
+  "introduction": "Cloud security connects identity permissions, workload configuration and data access. Start by identifying the active principal before investigating its resource boundaries.",
+  "sections": [
+    {
+      "title": "Identity Context",
+      "entries": [
+        {
+          "title": "Inspect the AWS caller",
+          "context": "Use an existing CLI profile to establish the account and principal for subsequent checks.",
+          "language": "bash",
+          "code": "aws sts get-caller-identity --profile audit --output json"
+        }
+      ]
+    }
+  ]
+}
