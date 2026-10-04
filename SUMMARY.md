@@ -1108,3 +1108,6 @@
   * [WEP Networks](hacking-wifi/wep-networks/README.md)
     * [Common WEP Attacks](hacking-wifi/wep-networks/common-wep-attacks.md)
     * [Fake Authentication Attack](hacking-wifi/wep-networks/fake-authentication-attack.md)
+* [Cheat Sheets](cheat-sheets/README.md)
+  * [XSS](cheat-sheets/xss.md)
+  * [SQLi](cheat-sheets/sqli.md)
