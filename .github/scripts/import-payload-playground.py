@@ -32,15 +32,18 @@ def code_language(payload, slug="", category=""):
     lines = [line.strip() for line in text.splitlines() if line.strip() and not line.lstrip().startswith("#")]
     code = "\n".join(lines)
     first = lines[0] if lines else ""
-    if re.match(r"(?:GET|POST|PUT|PATCH|DELETE|HEAD|OPTIONS|CONNECT|TRACE)\s+\S+\s+HTTP/|HTTP/[12]", first):
+    if re.search(r"(?m)^\s*#include\s*[<\"]", text):
+        return "c"
+    if re.match(r"(?:GET|POST|PUT|PATCH|DELETE|HEAD|OPTIONS|CONNECT|TRACE)\s+(?:/|https?://|\*)|HTTP/[12]", first):
         return "http"
-    if re.match(r"(?:Host|Origin|Cookie|Set-Cookie|Content-Type|Content-Length|Transfer-Encoding|Authorization|Access-Control-[\w-]+|X-[\w-]+):", first, re.I):
+    if re.match(r"(?:Host|Origin|Referer|Forwarded|User-Agent|Accept(?:-[\w-]+)?|Connection|Upgrade|Sec-[\w-]+|Cookie|Set-Cookie|Content-[\w-]+|Transfer-Encoding|Authorization|Proxy-Authorization|Retry-After|Cache-Control|Pragma|Via|Location|Allow|Access-Control-[\w-]+|X-[\w-]+|CF-[\w-]+|True-Client-IP|Fastly-Client-IP):", first, re.I):
         return "http"
     if re.match(r"<\?php", text):
         return "php"
-    if re.match(r"<\?xml|<!DOCTYPE\s+[^>]*\[|<(?:xsl:|saml:|samlp:|ds:|soap:)", text, re.I):
+    markup = re.sub(r"\A(?:\s*<!--(?!#).*?-->\s*)+", "", text, flags=re.S)
+    if re.match(r"<\?xml|<!DOCTYPE\s+[^>]*\[|<!ENTITY\b|<[A-Za-z_][\w.-]*:[A-Za-z_]", markup, re.I):
         return "xml"
-    if text.startswith(("<", '\">', "'>")) and re.search(r"<(?:script|img|svg|iframe|form|input|html|body|a|div|object|video|audio|details|meta|link)\b|<!--#(?:exec|echo|include|printenv)", text, re.I):
+    if text.startswith(("<", '\">', "'>", "#<")) and re.search(r"<[a-z][a-z0-9]*\b|<!--#", text, re.I):
         return "html"
     if text.startswith(("{", "[")):
         try:
@@ -52,10 +55,20 @@ def code_language(payload, slug="", category=""):
         return "powershell"
     if re.match(r"(?:powershell(?:\.exe)?|pwsh|Import-Module|IEX|Invoke-[\w-]+|Get-[\w-]+|Set-[\w-]+|Test-[\w-]+|Add-[\w-]+|Remove-[\w-]+|Enable-[\w-]+|Disable-[\w-]+)\b", first, re.I):
         return "powershell"
+    if re.match(r"\$(?:ExecutionContext|env:|[A-Za-z_]\w*\s*=)|\[(?:Ref|IO\.|Text\.|Convert|System\.)", first, re.I):
+        return "powershell"
+    if re.match(r"(?:\.\\[\w.-]+\.exe|[\w.-]+\.exe|icacls|cmdkey|vaultcmd|reg\s+save)\b", first, re.I):
+        return "powershell" if first.startswith(".\\") else "batch"
     if re.match(r"(?:cmd(?:\.exe)?\s+/|reg\s+(?:query|add)|wmic\b|net\s+(?:user|localgroup|use|start)|netsh\b|sc(?:\.exe)?\s+(?:query|qc|config)|certutil\b|dir\s|whoami\s+/|Rubeus\.exe\b|SharpHound\.exe\b)", first, re.I):
         return "batch"
     shell_commands = r"(?:bash|sh|zsh|python[23]?|php|ruby|perl|node|lua|awk|gawk|busybox|nc|ncat|netcat|socat|telnet|curl|wget|nmap|ffuf|hashcat|sqlmap|gobuster|hydra|adb|frida|objection|drozer|ios|ssh|sshuttle|chisel|smbclient|rpcclient|nxc|crackmapexec|impacket-[\w-]+|kerbrute|certipy(?:-ad)?|bloodhound-python|evil-winrm|responder|dig|host|nslookup|dnsrecon|dnsenum|dnsx|amass|subfinder|puredns|massdns|feroxbuster|arjun|paramspider|katana|gau|waybackurls|httpx|wfuzz|grpcurl|grpcui|aws|gcloud|az|kubectl|docker|helm|git|grep|rg|cat|find|ls|id|sudo|echo|printf|touch|chmod|chown|cp|mv|rm|ln|tar|unzip|openssl|base64|xxd|strings|file|exiftool|binwalk|steghide|zsteg|tshark|tcpdump|wireshark|snmpwalk|snmpget|snmpbulkwalk|onesixtyone|trufflehog|gitleaks|npm|pip[3]?|pipx|apt|apt-get|msfconsole|msfvenom|msf-pattern_create|msf-pattern_offset|searchsploit|john|hashid|hash-identifier|hydra-wizard|medusa|patator|wscat|websocat|jwt_tool|jwt_tool\.py|java|javac|gcc|make|gdb|objdump|readelf|radare2|r2|aircrack-ng|airodump-ng|aireplay-ng|airmon-ng|hcxdumptool|hcxpcapngtool|reaver|bettercap|mitmproxy|swaks|dig|jq|sed|sort|head|tail|cut|xargs|tr|tee|timeout|watch|ping|ip|ifconfig|ss|netstat|ps|uname|env|export|unset|source|sleep|test|for|while)"
     if re.match(r"(?:\$\s+)?" + shell_commands + r"(?:\s|$)", first) or re.match(r"(?:\./|/usr/bin/|/bin/)[\w.-]+(?:\s|$)", first):
+        return "bash"
+    if re.match(r"(?:cd|mkdir|mount|umount|chroot|getcap|setcap|vim|nano|rclone|s3scanner|cloud_enum|nuclei|script|stty|reset|fg|nohup|setsid|crontab|systemctl|service|sftp|scp|rsync|dd|du|df|lsof|fuser|pspy|linpeas|enum4linux(?:-ng)?|smbmap|smbpasswd|ldapsearch|ldapwhoami|kinit|klist|kdestroy|kpasswd|netexec|ldapdomaindump|pypykatz|secretsdump\.py|GetUserSPNs\.py|GetNPUsers\.py|smbserver\.py|ntlmrelayx\.py|atexec\.py|psexec\.py|wmiexec\.py)\b", first):
+        return "bash"
+    if re.match(r"[A-Za-z_]\w*=\S", first) or (slug == "command-injection" and not re.search(r"%[0-9a-f]{2}", text, re.I)):
+        return "batch" if "Windows" in category else "bash"
+    if re.match(r"[;|&]+\s*(?:id|whoami|sleep|curl|ping|cat|ls|uname|env|find|wget|nslookup)\b|\$\((?:id|printf|whoami)\b", first):
         return "bash"
     if re.match(r"(?:import\s+\w|from\s+\w[\w.]*\s+import|def\s+\w+\(|async\s+def\s|class\s+\w+.*:)", first) or "#!/usr/bin/env python" in text:
         return "python"
