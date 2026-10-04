@@ -3,7 +3,7 @@ title: IDOR
 description: >-
   IDOR cheat sheet covering core concepts, assessment techniques, and reference
   notes.
-icon: globe
+icon: user-lock
 layout:
   width: default
   title:

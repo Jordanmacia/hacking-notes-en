@@ -1,8 +1,8 @@
 ---
 title: WebSocket
 description: >-
-  WebSocket cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: globe
+  WebSocket security issues in handshake validation, message handling, and session controls.
+icon: comments
 layout:
   width: default
   title:

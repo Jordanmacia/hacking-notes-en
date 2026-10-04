@@ -1,8 +1,8 @@
 ---
 title: Password Spraying
 description: >-
-  Password Spraying cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: user-shield
+  Password-spraying concepts for assessing account protection and authentication rate controls.
+icon: laptop-code
 layout:
   width: default
   title:

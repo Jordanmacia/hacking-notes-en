@@ -1,8 +1,8 @@
 ---
 title: Content Discovery
 description: >-
-  Content Discovery cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: magnifying-glass
+  Finding hidden web content, routes, files, backups, and application entry points.
+icon: sliders
 layout:
   width: default
   title:

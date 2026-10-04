@@ -1,8 +1,8 @@
 ---
 title: API Security
 description: >-
-  API Security cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: magnifying-glass
+  API security risks across authentication, authorization, inputs, and exposed endpoints.
+icon: circle-nodes
 layout:
   width: default
   title:

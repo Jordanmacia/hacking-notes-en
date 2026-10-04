@@ -1,8 +1,8 @@
 ---
 title: Cache Deception
 description: >-
-  Cache Deception cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: globe
+  Web cache deception issues that expose sensitive responses through cacheable paths.
+icon: eye-slash
 layout:
   width: default
   title:

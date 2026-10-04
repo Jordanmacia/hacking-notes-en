@@ -1,8 +1,8 @@
 ---
 title: GraphQL Injection
 description: >-
-  GraphQL Injection cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: magnifying-glass
+  GraphQL security issues around schemas, resolvers, authorization, and query complexity.
+icon: tower-broadcast
 layout:
   width: default
   title:

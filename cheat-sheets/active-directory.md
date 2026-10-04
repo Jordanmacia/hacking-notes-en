@@ -1,8 +1,8 @@
 ---
 title: Active Directory
 description: >-
-  Active Directory cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: user-shield
+  Active Directory enumeration, attack paths, and domain security concepts.
+icon: spray-can
 layout:
   width: default
   title:

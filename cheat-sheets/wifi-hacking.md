@@ -1,8 +1,8 @@
 ---
 title: Wi-Fi
 description: >-
-  Wi-Fi cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: network-wired
+  Wi-Fi security concepts covering discovery, authentication, encryption, and wireless exposure.
+icon: envelope
 layout:
   width: default
   title:

@@ -1,8 +1,8 @@
 ---
 title: ffuf
 description: >-
-  ffuf cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: toolbox
+  ffuf usage for fast web fuzzing, virtual-host discovery, and parameter enumeration.
+icon: folder-open
 layout:
   width: default
   title:

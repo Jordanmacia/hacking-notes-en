@@ -1,8 +1,8 @@
 ---
 title: Reverse Engineering
 description: >-
-  Reverse Engineering cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: microchip
+  Reverse-engineering fundamentals for understanding binaries, code flow, and program behavior.
+icon: image
 layout:
   width: default
   title:

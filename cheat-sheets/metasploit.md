@@ -1,8 +1,8 @@
 ---
 title: Metasploit
 description: >-
-  Metasploit cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: toolbox
+  Metasploit framework notes for modules, sessions, payload handling, and post-exploitation.
+icon: flask
 layout:
   width: default
   title:

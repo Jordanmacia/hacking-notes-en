@@ -1,8 +1,8 @@
 ---
 title: MFA Bypass
 description: >-
-  MFA Bypass cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: globe
+  Multi-factor authentication weaknesses in enrollment, recovery, session, and approval flows.
+icon: mobile-screen
 layout:
   width: default
   title:

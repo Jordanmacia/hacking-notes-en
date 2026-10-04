@@ -1,8 +1,8 @@
 ---
 title: Buffer Overflow
 description: >-
-  Buffer Overflow cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: microchip
+  Memory corruption fundamentals for identifying and understanding buffer overflows.
+icon: lock
 layout:
   width: default
   title:

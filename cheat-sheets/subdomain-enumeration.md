@@ -1,8 +1,8 @@
 ---
 title: Subdomain Enumeration
 description: >-
-  Subdomain Enumeration cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: magnifying-glass
+  Subdomain discovery using DNS, certificates, search data, and application clues.
+icon: server
 layout:
   width: default
   title:

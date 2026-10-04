@@ -1,8 +1,8 @@
 ---
 title: Hashcat
 description: >-
-  Hashcat cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: toolbox
+  Hashcat notes for recognizing hash formats and organizing password-recovery jobs.
+icon: lock-open
 layout:
   width: default
   title:

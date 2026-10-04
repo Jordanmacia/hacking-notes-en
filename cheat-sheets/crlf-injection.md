@@ -3,7 +3,7 @@ title: CRLF Injection
 description: >-
   CRLF Injection cheat sheet covering core concepts, assessment techniques, and
   reference notes.
-icon: code
+icon: arrows-left-right-to-line
 layout:
   width: default
   title:

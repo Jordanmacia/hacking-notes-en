@@ -1,8 +1,8 @@
 ---
 title: Web Shells
 description: >-
-  Web Shells cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: user-shield
+  Web shell concepts, server-side execution risks, and indicators of malicious persistence.
+icon: user-secret
 layout:
   width: default
   title:

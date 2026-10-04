@@ -1,8 +1,8 @@
 ---
 title: Azure Attacks
 description: >-
-  Azure Attacks cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: cloud
+  Azure attack paths involving identities, roles, resources, and cloud services.
+icon: cloud-sun
 layout:
   width: default
   title:

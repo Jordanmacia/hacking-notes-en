@@ -1,8 +1,8 @@
 ---
 title: Clickjacking
 description: >-
-  Clickjacking cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: globe
+  Clickjacking risks where hidden or framed UI captures unintended user interaction.
+icon: hand-pointer
 layout:
   width: default
   title:

@@ -3,7 +3,7 @@ title: WAF Bypass
 description: >-
   WAF Bypass cheat sheet covering core concepts, assessment techniques, and
   reference notes.
-icon: globe
+icon: shield-halved
 layout:
   width: default
   title:

@@ -1,8 +1,8 @@
 ---
 title: Steganography
 description: >-
-  Steganography cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: microchip
+  Steganography methods for detecting and analyzing hidden information in digital media.
+icon: command
 layout:
   width: default
   title:

@@ -1,8 +1,8 @@
 ---
 title: Wireshark
 description: >-
-  Wireshark cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: toolbox
+  Wireshark and PCAP analysis for inspecting network protocols, sessions, and anomalies.
+icon: microchip
 layout:
   width: default
   title:

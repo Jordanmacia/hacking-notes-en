@@ -1,8 +1,8 @@
 ---
 title: Cloud Security
 description: >-
-  Cloud Security cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: cloud
+  Cloud security principles for identity, network isolation, logging, and resource protection.
+icon: cloud-arrow-up
 layout:
   width: default
   title:

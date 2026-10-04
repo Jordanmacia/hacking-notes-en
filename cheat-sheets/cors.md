@@ -1,7 +1,7 @@
 ---
 title: CORS
 description: >-
-  CORS cheat sheet covering core concepts, assessment techniques, and reference notes.
+  Cross-Origin Resource Sharing misconfigurations that expose browser-authenticated data.
 icon: globe
 layout:
   width: default

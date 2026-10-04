@@ -1,8 +1,8 @@
 ---
 title: Account Takeover
 description: >-
-  Account Takeover cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: globe
+  Account takeover weaknesses that let an attacker gain control of another user's account.
+icon: user-shield
 layout:
   width: default
   title:

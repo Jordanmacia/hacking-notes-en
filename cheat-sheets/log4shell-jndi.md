@@ -3,7 +3,7 @@ title: Log4Shell / JNDI
 description: >-
   Log4Shell / JNDI cheat sheet covering core concepts, assessment techniques,
   and reference notes.
-icon: code
+icon: bug
 layout:
   width: default
   title:

@@ -1,8 +1,8 @@
 ---
 title: SNMP Enumeration
 description: >-
-  SNMP Enumeration cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: network-wired
+  SNMP enumeration for exposed devices, community strings, system data, and network context.
+icon: ticket
 layout:
   width: default
   title:

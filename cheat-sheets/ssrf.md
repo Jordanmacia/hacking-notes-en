@@ -3,7 +3,7 @@ title: SSRF
 description: >-
   SSRF cheat sheet covering core concepts, assessment techniques, and reference
   notes.
-icon: code
+icon: satellite-dish
 layout:
   width: default
   title:

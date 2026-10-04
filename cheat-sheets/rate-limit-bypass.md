@@ -1,8 +1,8 @@
 ---
 title: Rate Limit Bypass
 description: >-
-  Rate Limit Bypass cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: globe
+  Rate-limit weaknesses involving request identity, endpoint scope, counters, and reset logic.
+icon: gauge-high
 layout:
   width: default
   title:

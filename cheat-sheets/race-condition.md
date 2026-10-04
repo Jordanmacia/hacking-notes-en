@@ -1,8 +1,8 @@
 ---
 title: Race Condition
 description: >-
-  Race Condition cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: globe
+  Race conditions where concurrent requests exploit timing gaps and inconsistent state.
+icon: diagram-project
 layout:
   width: default
   title:

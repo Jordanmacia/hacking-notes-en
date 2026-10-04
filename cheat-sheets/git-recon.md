@@ -1,7 +1,7 @@
 ---
 title: Git Recon
 description: >-
-  Git Recon cheat sheet covering core concepts, assessment techniques, and reference notes.
+  Git reconnaissance for exposed repositories, commit history, and accidental secrets.
 icon: magnifying-glass
 layout:
   width: default

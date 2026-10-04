@@ -1,8 +1,8 @@
 ---
 title: SSRF Filter Bypass
 description: >-
-  SSRF Filter Bypass cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: globe
+  SSRF filter-bypass concepts involving URL parsing, hosts, redirects, and alternate IP forms.
+icon: filter
 layout:
   width: default
   title:

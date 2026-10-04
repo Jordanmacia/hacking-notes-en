@@ -1,8 +1,8 @@
 ---
 title: S3 Bucket Enumeration
 description: >-
-  S3 Bucket Enumeration cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: magnifying-glass
+  S3 bucket discovery and exposure checks for cloud-hosted files and object storage.
+icon: right-left
 layout:
   width: default
   title:

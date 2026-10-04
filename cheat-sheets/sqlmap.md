@@ -1,8 +1,8 @@
 ---
 title: SQLMap
 description: >-
-  SQLMap cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: toolbox
+  SQLMap usage for detecting and examining SQL injection vulnerabilities.
+icon: wand-magic-sparkles
 layout:
   width: default
   title:

@@ -1,8 +1,8 @@
 ---
 title: Secrets in Code
 description: >-
-  Secrets in Code cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: cloud
+  Finding secrets accidentally committed in source code, configuration, builds, and history.
+icon: map
 layout:
   width: default
   title:

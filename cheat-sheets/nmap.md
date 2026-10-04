@@ -1,8 +1,8 @@
 ---
 title: Nmap
 description: >-
-  Nmap cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: toolbox
+  Nmap options for host discovery, port scanning, service identification, and scripting.
+icon: syringe
 layout:
   width: default
   title:

@@ -1,8 +1,8 @@
 ---
 title: Mobile Security
 description: >-
-  Mobile Security cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: mobile-screen-button
+  Mobile security fundamentals spanning application data, interfaces, permissions, and devices.
+icon: android
 layout:
   width: default
   title:

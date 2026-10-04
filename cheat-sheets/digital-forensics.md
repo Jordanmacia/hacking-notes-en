@@ -1,8 +1,8 @@
 ---
 title: Digital Forensics
 description: >-
-  Digital Forensics cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: microchip
+  Digital forensics foundations for preserving, examining, and interpreting system evidence.
+icon: flask-vial
 layout:
   width: default
   title:

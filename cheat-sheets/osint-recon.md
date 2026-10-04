@@ -1,8 +1,8 @@
 ---
 title: OSINT
 description: >-
-  OSINT cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: magnifying-glass
+  Open-source intelligence methods for mapping people, organizations, domains, and exposure.
+icon: bucket
 layout:
   width: default
   title:

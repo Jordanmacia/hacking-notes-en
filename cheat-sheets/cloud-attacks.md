@@ -1,8 +1,8 @@
 ---
 title: Cloud Attacks
 description: >-
-  Cloud Attacks cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: cloud
+  Common cloud attack paths across identities, metadata services, storage, and permissions.
+icon: cloud-shield
 layout:
   width: default
   title:

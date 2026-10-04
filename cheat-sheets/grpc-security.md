@@ -1,8 +1,8 @@
 ---
 title: gRPC Security
 description: >-
-  gRPC Security cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: magnifying-glass
+  gRPC security considerations for service discovery, reflection, authentication, and transport.
+icon: folder-magnifying-glass
 layout:
   width: default
   title:

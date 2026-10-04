@@ -1,8 +1,8 @@
 ---
 title: OAuth / OIDC
 description: >-
-  OAuth / OIDC cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: globe
+  OAuth and OpenID Connect weaknesses across redirect URIs, tokens, clients, and sessions.
+icon: link
 layout:
   width: default
   title:

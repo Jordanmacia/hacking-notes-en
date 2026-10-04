@@ -1,8 +1,8 @@
 ---
 title: Linux Privilege Escalation
 description: >-
-  Linux Privilege Escalation cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: user-shield
+  Linux privilege-escalation paths through permissions, services, kernels, and misconfigurations.
+icon: windows
 layout:
   width: default
   title:

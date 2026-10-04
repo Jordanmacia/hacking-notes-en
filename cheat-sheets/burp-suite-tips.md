@@ -1,8 +1,8 @@
 ---
 title: Burp Suite
 description: >-
-  Burp Suite cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: toolbox
+  Burp Suite workflow notes for intercepting, modifying, and analyzing web traffic.
+icon: tunnel
 layout:
   width: default
   title:

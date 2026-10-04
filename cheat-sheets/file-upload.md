@@ -3,7 +3,7 @@ title: File Upload
 description: >-
   File Upload cheat sheet covering core concepts, assessment techniques, and
   reference notes.
-icon: globe
+icon: file-arrow-up
 layout:
   width: default
   title:

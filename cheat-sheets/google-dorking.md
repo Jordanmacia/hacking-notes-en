@@ -1,8 +1,8 @@
 ---
 title: Google Dorks
 description: >-
-  Google Dorks cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: magnifying-glass
+  Search-operator queries for locating publicly indexed assets and exposed content.
+icon: binoculars
 layout:
   width: default
   title:

@@ -3,7 +3,7 @@ title: XSLT Injection
 description: >-
   XSLT Injection cheat sheet covering core concepts, assessment techniques, and
   reference notes.
-icon: code
+icon: file-export
 layout:
   width: default
   title:

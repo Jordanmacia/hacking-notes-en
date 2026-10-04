@@ -1,8 +1,8 @@
 ---
 title: Mimikatz
 description: >-
-  Mimikatz cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: user-shield
+  Mimikatz concepts for inspecting Windows authentication material and credential artifacts.
+icon: cloud-bolt
 layout:
   width: default
   title:

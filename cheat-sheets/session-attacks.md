@@ -1,8 +1,8 @@
 ---
 title: Session Attacks
 description: >-
-  Session Attacks cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: globe
+  Session-management risks involving fixation, theft, expiry, invalidation, and token scope.
+icon: fingerprint
 layout:
   width: default
   title:

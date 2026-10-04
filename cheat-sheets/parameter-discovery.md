@@ -1,8 +1,8 @@
 ---
 title: Parameter Discovery
 description: >-
-  Parameter Discovery cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: magnifying-glass
+  Discovering hidden HTTP parameters that influence application behavior and responses.
+icon: share-nodes
 layout:
   width: default
   title:

@@ -3,7 +3,7 @@ title: HTTP Smuggling
 description: >-
   HTTP Smuggling cheat sheet covering core concepts, assessment techniques, and
   reference notes.
-icon: globe
+icon: shuffle
 layout:
   width: default
   title:

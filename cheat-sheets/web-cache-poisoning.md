@@ -1,8 +1,8 @@
 ---
 title: Web Cache Poisoning
 description: >-
-  Web Cache Poisoning cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: globe
+  Web cache poisoning caused by unkeyed inputs and inconsistent cache behavior.
+icon: poison
 layout:
   width: default
   title:

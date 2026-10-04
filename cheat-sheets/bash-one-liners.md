@@ -1,8 +1,8 @@
 ---
 title: Bash One-Liners
 description: >-
-  Bash One-Liners cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: microchip
+  Concise Bash commands for common enumeration, file handling, and network tasks.
+icon: regex
 layout:
   width: default
   title:

@@ -1,8 +1,8 @@
 ---
 title: DNS Enumeration
 description: >-
-  DNS Enumeration cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: magnifying-glass
+  DNS records, naming patterns, and infrastructure details useful during reconnaissance.
+icon: code-branch
 layout:
   width: default
   title:

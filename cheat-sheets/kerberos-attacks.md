@@ -1,8 +1,8 @@
 ---
 title: Kerberos Attacks
 description: >-
-  Kerberos Attacks cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: network-wired
+  Kerberos attack concepts involving tickets, service accounts, delegation, and domain trust.
+icon: wifi
 layout:
   width: default
   title:

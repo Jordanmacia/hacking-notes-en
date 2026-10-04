@@ -3,7 +3,7 @@ title: Open Redirect
 description: >-
   Open Redirect cheat sheet covering core concepts, assessment techniques, and
   reference notes.
-icon: globe
+icon: arrow-right-from-bracket
 layout:
   width: default
   title:

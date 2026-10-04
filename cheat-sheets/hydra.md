@@ -1,8 +1,8 @@
 ---
 title: Hydra
 description: >-
-  Hydra cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: toolbox
+  Hydra usage patterns for authenticated-service testing and credential validation.
+icon: rocket
 layout:
   width: default
   title:

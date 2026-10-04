@@ -1,8 +1,8 @@
 ---
 title: Cookie Security
 description: >-
-  Cookie Security cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: globe
+  Cookie security controls including scope, flags, lifetime, and session handling.
+icon: cookie-bite
 layout:
   width: default
   title:

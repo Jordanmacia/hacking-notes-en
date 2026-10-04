@@ -1,8 +1,8 @@
 ---
 title: postMessage Security
 description: >-
-  postMessage Security cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: globe
+  postMessage security issues caused by weak origin checks and unsafe message handling.
+icon: paper-plane
 layout:
   width: default
   title:

@@ -3,7 +3,7 @@ title: SSTI
 description: >-
   SSTI cheat sheet covering core concepts, assessment techniques, and reference
   notes.
-icon: code
+icon: file-code
 layout:
   width: default
   title:

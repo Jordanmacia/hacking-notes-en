@@ -3,7 +3,7 @@ title: NoSQL Injection
 description: >-
   NoSQL Injection cheat sheet covering core concepts, assessment techniques, and
   reference notes.
-icon: code
+icon: leaf
 layout:
   width: default
   title:

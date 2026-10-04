@@ -3,7 +3,7 @@ title: SSI Injection
 description: >-
   SSI Injection cheat sheet covering core concepts, assessment techniques, and
   reference notes.
-icon: code
+icon: file-lines
 layout:
   width: default
   title:

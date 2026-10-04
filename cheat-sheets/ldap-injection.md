@@ -3,7 +3,7 @@ title: LDAP Injection
 description: >-
   LDAP Injection cheat sheet covering core concepts, assessment techniques, and
   reference notes.
-icon: code
+icon: address-book
 layout:
   width: default
   title:

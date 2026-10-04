@@ -1,6 +1,6 @@
 ---
 title: Container Escape
-icon: cloud
+icon: gears
 layout:
   width: default
   title:

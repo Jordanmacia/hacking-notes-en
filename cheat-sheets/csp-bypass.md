@@ -1,8 +1,8 @@
 ---
 title: CSP Bypass
 description: >-
-  CSP Bypass cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: globe
+  Content Security Policy weaknesses and browser behavior that can undermine CSP protections.
+icon: ban
 layout:
   width: default
   title:

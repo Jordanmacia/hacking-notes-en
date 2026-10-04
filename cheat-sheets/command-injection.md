@@ -3,7 +3,7 @@ title: Command Injection
 description: >-
   Command Injection cheat sheet covering core concepts, assessment techniques,
   and reference notes.
-icon: code
+icon: terminal
 layout:
   width: default
   title:

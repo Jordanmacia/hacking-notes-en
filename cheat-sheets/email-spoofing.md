@@ -1,8 +1,8 @@
 ---
 title: Email Spoofing
 description: >-
-  Email Spoofing cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: network-wired
+  Email spoofing concepts involving sender identity, SMTP, and domain authentication.
+icon: linux
 layout:
   width: default
   title:

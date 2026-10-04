@@ -1,8 +1,8 @@
 ---
 title: Pivoting & Port Forwarding
 description: >-
-  Pivoting & Port Forwarding cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: network-wired
+  Pivoting and port forwarding methods for reaching segmented network services.
+icon: hard-drive
 layout:
   width: default
   title:

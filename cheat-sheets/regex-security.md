@@ -1,8 +1,8 @@
 ---
 title: Security Regex
 description: >-
-  Security Regex cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: microchip
+  Regular-expression security pitfalls, including catastrophic backtracking and unsafe validation.
+icon: mobile-screen-button
 layout:
   width: default
   title:

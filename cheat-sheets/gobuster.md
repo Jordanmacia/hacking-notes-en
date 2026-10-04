@@ -1,8 +1,8 @@
 ---
 title: Gobuster
 description: >-
-  Gobuster cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: toolbox
+  Gobuster commands for discovering directories, DNS names, and virtual hosts.
+icon: hashtag
 layout:
   width: default
   title:

@@ -3,7 +3,7 @@ title: SQLi
 description: >-
   SQL injection payloads for authentication bypass, UNION queries, error-based,
   blind, time-based, stacked-query, and WAF-bypass testing.
-icon: code
+icon: database
 layout:
   width: default
   title:

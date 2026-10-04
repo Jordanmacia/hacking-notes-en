@@ -1,8 +1,8 @@
 ---
 title: Android App Security
 description: >-
-  Android App Security cheat sheet covering core concepts, assessment techniques, and reference notes .
-icon: mobile-screen-button
+  Android application security: APK analysis, storage, components, and runtime behavior.
+icon: apple-whole
 layout:
   width: default
   title:

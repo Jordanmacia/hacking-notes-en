@@ -1,8 +1,8 @@
 ---
 title: Kubernetes
 description: >-
-  Kubernetes cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: cloud
+  Kubernetes security across clusters, workloads, RBAC, service accounts, and secrets.
+icon: box-open
 layout:
   width: default
   title:

@@ -1,8 +1,8 @@
 ---
 title: Business Logic
 description: >-
-  Business Logic cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: globe
+  Business-logic flaws caused by unintended workflows, states, or rule enforcement.
+icon: scale-balanced
 layout:
   width: default
   title:

@@ -1,8 +1,8 @@
 ---
 title: iOS App Security
 description: >-
-  iOS App Security cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: mobile-screen-button
+  iOS application security covering app bundles, entitlements, local data, and runtime checks.
+icon: atom
 layout:
   width: default
   title:

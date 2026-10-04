@@ -1,8 +1,8 @@
 ---
 title: CI/CD Security
 description: >-
-  CI/CD Security cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: cloud
+  CI/CD security concerns in pipelines, build agents, artifacts, and deployment secrets.
+icon: triangle-exclamation
 layout:
   width: default
   title:

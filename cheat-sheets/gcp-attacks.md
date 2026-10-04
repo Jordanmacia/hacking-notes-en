@@ -1,8 +1,8 @@
 ---
 title: GCP Attacks
 description: >-
-  GCP Attacks cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: cloud
+  Google Cloud attack paths through IAM, service accounts, metadata, and storage.
+icon: ship
 layout:
   width: default
   title:

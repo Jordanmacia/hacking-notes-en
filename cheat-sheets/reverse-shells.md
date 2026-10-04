@@ -1,8 +1,8 @@
 ---
 title: Reverse Shells
 description: >-
-  Reverse Shells cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: network-wired
+  Reverse shell concepts, connection models, and environment constraints across common platforms.
+icon: route
 layout:
   width: default
   title:

@@ -1,8 +1,8 @@
 ---
 title: DOM Clobbering
 description: >-
-  DOM Clobbering cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: globe
+  DOM clobbering behaviors where crafted markup alters JavaScript object resolution.
+icon: object-group
 layout:
   width: default
   title:

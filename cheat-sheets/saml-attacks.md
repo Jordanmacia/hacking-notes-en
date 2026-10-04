@@ -1,8 +1,8 @@
 ---
 title: SAML Attacks
 description: >-
-  SAML Attacks cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: globe
+  SAML implementation weaknesses around assertions, signatures, trust, and identity mapping.
+icon: id-card
 layout:
   width: default
   title:

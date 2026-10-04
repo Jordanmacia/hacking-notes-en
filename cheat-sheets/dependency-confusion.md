@@ -1,8 +1,8 @@
 ---
 title: Dependency Confusion
 description: >-
-  Dependency Confusion cheat sheet covering core concepts, assessment techniques, and reference notes.
-icon: cloud
+  Dependency confusion risks when package managers resolve public packages unexpectedly.
+icon: keyhole
 layout:
   width: default
   title:
