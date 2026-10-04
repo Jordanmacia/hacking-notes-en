@@ -1,7 +1,8 @@
 ---
 title: XXE
 description: >-
-  XXE cheat sheet covering core concepts, assessment techniques, and reference notes.
+  XXE cheat sheet covering core concepts, assessment techniques, and reference
+  notes.
 icon: code
 layout:
   width: default
@@ -27,10 +28,3 @@ layout:
 
 # XXE
 
-## XXE — Cheat Sheet
-
-{% hint style="info" %}
-**What is XXE?**
-
-XXE is a cybersecurity topic focused on identifying attack surfaces, understanding common weaknesses, and applying effective mitigations.
-{% endhint %}

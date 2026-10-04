@@ -1,7 +1,8 @@
 ---
 title: NoSQL Injection
 description: >-
-  NoSQL Injection cheat sheet covering core concepts, assessment techniques, and reference notes.
+  NoSQL Injection cheat sheet covering core concepts, assessment techniques, and
+  reference notes.
 icon: code
 layout:
   width: default
@@ -27,10 +28,3 @@ layout:
 
 # NoSQL Injection
 
-## NoSQL Injection — Cheat Sheet
-
-{% hint style="info" %}
-**What is NoSQL Injection?**
-
-NoSQL Injection is a cybersecurity topic focused on identifying attack surfaces, understanding common weaknesses, and applying effective mitigations.
-{% endhint %}

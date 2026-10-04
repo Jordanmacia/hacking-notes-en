@@ -1,7 +1,8 @@
 ---
 title: LDAP Injection
 description: >-
-  LDAP Injection cheat sheet covering core concepts, assessment techniques, and reference notes.
+  LDAP Injection cheat sheet covering core concepts, assessment techniques, and
+  reference notes.
 icon: code
 layout:
   width: default
@@ -27,10 +28,3 @@ layout:
 
 # LDAP Injection
 
-## LDAP Injection — Cheat Sheet
-
-{% hint style="info" %}
-**What is LDAP Injection?**
-
-LDAP Injection is a cybersecurity topic focused on identifying attack surfaces, understanding common weaknesses, and applying effective mitigations.
-{% endhint %}

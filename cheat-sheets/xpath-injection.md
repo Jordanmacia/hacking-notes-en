@@ -1,7 +1,8 @@
 ---
 title: XPath Injection
 description: >-
-  XPath Injection cheat sheet covering core concepts, assessment techniques, and reference notes.
+  XPath Injection cheat sheet covering core concepts, assessment techniques, and
+  reference notes.
 icon: code
 layout:
   width: default
@@ -27,10 +28,3 @@ layout:
 
 # XPath Injection
 
-## XPath Injection — Cheat Sheet
-
-{% hint style="info" %}
-**What is XPath Injection?**
-
-XPath Injection is a cybersecurity topic focused on identifying attack surfaces, understanding common weaknesses, and applying effective mitigations.
-{% endhint %}

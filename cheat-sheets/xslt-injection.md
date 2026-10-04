@@ -1,7 +1,8 @@
 ---
 title: XSLT Injection
 description: >-
-  XSLT Injection cheat sheet covering core concepts, assessment techniques, and reference notes.
+  XSLT Injection cheat sheet covering core concepts, assessment techniques, and
+  reference notes.
 icon: code
 layout:
   width: default
@@ -27,10 +28,3 @@ layout:
 
 # XSLT Injection
 
-## XSLT Injection — Cheat Sheet
-
-{% hint style="info" %}
-**What is XSLT Injection?**
-
-XSLT Injection is a cybersecurity topic focused on identifying attack surfaces, understanding common weaknesses, and applying effective mitigations.
-{% endhint %}

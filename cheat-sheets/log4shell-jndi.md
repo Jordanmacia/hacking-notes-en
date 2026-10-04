@@ -1,7 +1,8 @@
 ---
 title: Log4Shell / JNDI
 description: >-
-  Log4Shell / JNDI cheat sheet covering core concepts, assessment techniques, and reference notes.
+  Log4Shell / JNDI cheat sheet covering core concepts, assessment techniques,
+  and reference notes.
 icon: code
 layout:
   width: default
@@ -27,10 +28,3 @@ layout:
 
 # Log4Shell / JNDI
 
-## Log4Shell / JNDI — Cheat Sheet
-
-{% hint style="info" %}
-**What is Log4Shell / JNDI?**
-
-Log4Shell / JNDI is a cybersecurity topic focused on identifying attack surfaces, understanding common weaknesses, and applying effective mitigations.
-{% endhint %}

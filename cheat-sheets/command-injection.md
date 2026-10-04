@@ -1,7 +1,8 @@
 ---
 title: Command Injection
 description: >-
-  Command Injection cheat sheet covering core concepts, assessment techniques, and reference notes.
+  Command Injection cheat sheet covering core concepts, assessment techniques,
+  and reference notes.
 icon: code
 layout:
   width: default
@@ -27,10 +28,3 @@ layout:
 
 # Command Injection
 
-## Command Injection — Cheat Sheet
-
-{% hint style="info" %}
-**What is Command Injection?**
-
-Command Injection is a cybersecurity topic focused on identifying attack surfaces, understanding common weaknesses, and applying effective mitigations.
-{% endhint %}

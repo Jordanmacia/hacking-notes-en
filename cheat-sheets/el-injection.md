@@ -1,7 +1,8 @@
 ---
 title: EL Injection
 description: >-
-  EL Injection cheat sheet covering core concepts, assessment techniques, and reference notes.
+  EL Injection cheat sheet covering core concepts, assessment techniques, and
+  reference notes.
 icon: code
 layout:
   width: default
@@ -27,10 +28,3 @@ layout:
 
 # EL Injection
 
-## EL Injection — Cheat Sheet
-
-{% hint style="info" %}
-**What is EL Injection?**
-
-EL Injection is a cybersecurity topic focused on identifying attack surfaces, understanding common weaknesses, and applying effective mitigations.
-{% endhint %}

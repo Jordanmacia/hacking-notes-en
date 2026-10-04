@@ -1,7 +1,8 @@
 ---
 title: CSRF
 description: >-
-  CSRF cheat sheet covering core concepts, assessment techniques, and reference notes.
+  CSRF cheat sheet covering core concepts, assessment techniques, and reference
+  notes.
 icon: globe
 layout:
   width: default
@@ -27,10 +28,3 @@ layout:
 
 # CSRF
 
-## CSRF — Cheat Sheet
-
-{% hint style="info" %}
-**What is CSRF?**
-
-CSRF is a cybersecurity topic focused on identifying attack surfaces, understanding common weaknesses, and applying effective mitigations.
-{% endhint %}

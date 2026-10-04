@@ -1,7 +1,8 @@
 ---
 title: WAF Bypass
 description: >-
-  WAF Bypass cheat sheet covering core concepts, assessment techniques, and reference notes.
+  WAF Bypass cheat sheet covering core concepts, assessment techniques, and
+  reference notes.
 icon: globe
 layout:
   width: default
@@ -27,10 +28,3 @@ layout:
 
 # WAF Bypass
 
-## WAF Bypass — Cheat Sheet
-
-{% hint style="info" %}
-**What is WAF Bypass?**
-
-WAF Bypass is a cybersecurity topic focused on identifying attack surfaces, understanding common weaknesses, and applying effective mitigations.
-{% endhint %}

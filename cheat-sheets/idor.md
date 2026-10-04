@@ -1,7 +1,8 @@
 ---
 title: IDOR
 description: >-
-  IDOR cheat sheet covering core concepts, assessment techniques, and reference notes.
+  IDOR cheat sheet covering core concepts, assessment techniques, and reference
+  notes.
 icon: globe
 layout:
   width: default
@@ -27,10 +28,3 @@ layout:
 
 # IDOR
 
-## IDOR — Cheat Sheet
-
-{% hint style="info" %}
-**What is IDOR?**
-
-IDOR is a cybersecurity topic focused on identifying attack surfaces, understanding common weaknesses, and applying effective mitigations.
-{% endhint %}

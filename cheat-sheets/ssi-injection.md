@@ -1,7 +1,8 @@
 ---
 title: SSI Injection
 description: >-
-  SSI Injection cheat sheet covering core concepts, assessment techniques, and reference notes.
+  SSI Injection cheat sheet covering core concepts, assessment techniques, and
+  reference notes.
 icon: code
 layout:
   width: default
@@ -27,10 +28,3 @@ layout:
 
 # SSI Injection
 
-## SSI Injection — Cheat Sheet
-
-{% hint style="info" %}
-**What is SSI Injection?**
-
-SSI Injection is a cybersecurity topic focused on identifying attack surfaces, understanding common weaknesses, and applying effective mitigations.
-{% endhint %}

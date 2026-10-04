@@ -1,7 +1,8 @@
 ---
 title: CRLF Injection
 description: >-
-  CRLF Injection cheat sheet covering core concepts, assessment techniques, and reference notes.
+  CRLF Injection cheat sheet covering core concepts, assessment techniques, and
+  reference notes.
 icon: code
 layout:
   width: default
@@ -27,10 +28,3 @@ layout:
 
 # CRLF Injection
 
-## CRLF Injection — Cheat Sheet
-
-{% hint style="info" %}
-**What is CRLF Injection?**
-
-CRLF Injection is a cybersecurity topic focused on identifying attack surfaces, understanding common weaknesses, and applying effective mitigations.
-{% endhint %}

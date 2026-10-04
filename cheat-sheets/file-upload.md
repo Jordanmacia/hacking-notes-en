@@ -1,7 +1,8 @@
 ---
 title: File Upload
 description: >-
-  File Upload cheat sheet covering core concepts, assessment techniques, and reference notes.
+  File Upload cheat sheet covering core concepts, assessment techniques, and
+  reference notes.
 icon: globe
 layout:
   width: default
@@ -27,10 +28,3 @@ layout:
 
 # File Upload
 
-## File Upload — Cheat Sheet
-
-{% hint style="info" %}
-**What is File Upload?**
-
-File Upload is a cybersecurity topic focused on identifying attack surfaces, understanding common weaknesses, and applying effective mitigations.
-{% endhint %}

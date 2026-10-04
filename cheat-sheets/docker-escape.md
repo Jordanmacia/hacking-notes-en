@@ -1,7 +1,5 @@
 ---
 title: Container Escape
-description: >-
-  Container Escape cheat sheet covering core concepts, assessment techniques, and reference notes.
 icon: cloud
 layout:
   width: default
@@ -27,10 +25,4 @@ layout:
 
 # Container Escape
 
-## Container Escape — Cheat Sheet
-
-{% hint style="info" %}
-**What is Container Escape?**
-
-Container Escape is a cybersecurity topic focused on identifying attack surfaces, understanding common weaknesses, and applying effective mitigations.
-{% endhint %}
+***

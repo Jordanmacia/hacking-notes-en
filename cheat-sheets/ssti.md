@@ -1,7 +1,8 @@
 ---
 title: SSTI
 description: >-
-  SSTI cheat sheet covering core concepts, assessment techniques, and reference notes.
+  SSTI cheat sheet covering core concepts, assessment techniques, and reference
+  notes.
 icon: code
 layout:
   width: default
@@ -27,10 +28,3 @@ layout:
 
 # SSTI
 
-## SSTI — Cheat Sheet
-
-{% hint style="info" %}
-**What is SSTI?**
-
-SSTI is a cybersecurity topic focused on identifying attack surfaces, understanding common weaknesses, and applying effective mitigations.
-{% endhint %}

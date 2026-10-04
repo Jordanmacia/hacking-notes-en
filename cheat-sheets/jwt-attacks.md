@@ -1,7 +1,8 @@
 ---
 title: JWT Attacks
 description: >-
-  JWT Attacks cheat sheet covering core concepts, assessment techniques, and reference notes.
+  JWT Attacks cheat sheet covering core concepts, assessment techniques, and
+  reference notes.
 icon: globe
 layout:
   width: default
@@ -27,10 +28,3 @@ layout:
 
 # JWT Attacks
 
-## JWT Attacks — Cheat Sheet
-
-{% hint style="info" %}
-**What is JWT Attacks?**
-
-JWT Attacks is a cybersecurity topic focused on identifying attack surfaces, understanding common weaknesses, and applying effective mitigations.
-{% endhint %}

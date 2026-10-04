@@ -1,7 +1,8 @@
 ---
 title: HTTP Smuggling
 description: >-
-  HTTP Smuggling cheat sheet covering core concepts, assessment techniques, and reference notes.
+  HTTP Smuggling cheat sheet covering core concepts, assessment techniques, and
+  reference notes.
 icon: globe
 layout:
   width: default
@@ -27,10 +28,3 @@ layout:
 
 # HTTP Smuggling
 
-## HTTP Smuggling — Cheat Sheet
-
-{% hint style="info" %}
-**What is HTTP Smuggling?**
-
-HTTP Smuggling is a cybersecurity topic focused on identifying attack surfaces, understanding common weaknesses, and applying effective mitigations.
-{% endhint %}

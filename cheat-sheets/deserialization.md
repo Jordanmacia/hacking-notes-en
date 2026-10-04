@@ -1,7 +1,8 @@
 ---
 title: Deserialization
 description: >-
-  Deserialization cheat sheet covering core concepts, assessment techniques, and reference notes.
+  Deserialization cheat sheet covering core concepts, assessment techniques, and
+  reference notes.
 icon: globe
 layout:
   width: default
@@ -27,10 +28,3 @@ layout:
 
 # Deserialization
 
-## Deserialization — Cheat Sheet
-
-{% hint style="info" %}
-**What is Deserialization?**
-
-Deserialization is a cybersecurity topic focused on identifying attack surfaces, understanding common weaknesses, and applying effective mitigations.
-{% endhint %}

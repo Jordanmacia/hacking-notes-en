@@ -1,7 +1,8 @@
 ---
 title: Open Redirect
 description: >-
-  Open Redirect cheat sheet covering core concepts, assessment techniques, and reference notes.
+  Open Redirect cheat sheet covering core concepts, assessment techniques, and
+  reference notes.
 icon: globe
 layout:
   width: default
@@ -27,10 +28,3 @@ layout:
 
 # Open Redirect
 
-## Open Redirect — Cheat Sheet
-
-{% hint style="info" %}
-**What is Open Redirect?**
-
-Open Redirect is a cybersecurity topic focused on identifying attack surfaces, understanding common weaknesses, and applying effective mitigations.
-{% endhint %}
