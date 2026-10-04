@@ -1,7 +1,8 @@
 ---
 description: >-
-  Curated Cross-Site Scripting (XSS) payloads for authorized testing of reflected,
-  stored, and DOM-based injection points, grouped by execution context.
+  Cross-Site Scripting (XSS) payloads for reflected, stored, and DOM-based
+  injection points, grouped by execution context.
+icon: code
 layout:
   width: default
   title:
