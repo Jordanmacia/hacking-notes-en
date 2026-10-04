@@ -40,37 +40,37 @@ Replace domains and mailboxes with your test configuration. DKIM selectors come 
 <summary>Enumerate DNS Records (SPF/DMARC/MX/DKIM)</summary>
 
 {% code title="Apex domain — SPF must live at the organizational domain, not a subdomain" overflow="wrap" %}
-```text
+```bash
 dig +short TXT example.com
 ```
 {% endcode %}
 
 {% code title="Look for v=DMARC1; p=...; rua=..." overflow="wrap" %}
-```text
+```bash
 dig +short TXT _dmarc.example.com
 ```
 {% endcode %}
 
 {% code title="List mail exchangers to identify the mail provider (Google, Microsoft 365, Proofpoint, etc.) and inform DKIM selector guesses." overflow="wrap" %}
-```text
+```bash
 dig +short MX example.com
 ```
 {% endcode %}
 
 {% code title="selector1/selector2 = Microsoft 365; google = Workspace" overflow="wrap" %}
-```text
+```bash
 dig +short TXT selector1._domainkey.example.com
 ```
 {% endcode %}
 
 {% code title="DKIM selectors are not enumerable; harvest the real one from a received email&#x27;s DKIM-Signature s= tag" overflow="wrap" %}
-```text
+```bash
 for s in google selector1 selector2 default dkim k1 mail s1 s2 smtp; do echo "== $s =="; dig +short TXT ${s}._domainkey.example.com; done
 ```
 {% endcode %}
 
 {% code title="Query a specific public resolver to bypass stale local caches or split-horizon DNS and confirm what the world actually sees." overflow="wrap" %}
-```text
+```bash
 dig +short TXT example.com @8.8.8.8
 ```
 {% endcode %}
@@ -94,7 +94,7 @@ v=spf1 +all
 {% endcode %}
 
 {% code title="Extract every include: mechanism to map the full set of authorized third-party senders (CRM, marketing, ticketing platforms)." overflow="wrap" %}
-```text
+```bash
 dig +short TXT example.com | grep -o 'include:[^ "]*'
 ```
 {% endcode %}
@@ -106,7 +106,7 @@ v=spf1 ... include:a include:b include:c include:d include:e include:f include:g
 {% endcode %}
 
 {% code title="Recursively resolve nested SPF includes to enumerate the actual authorized IP ranges behind an include macro." overflow="wrap" %}
-```text
+```bash
 dig +short TXT _netblocks.google.com
 ```
 {% endcode %}
@@ -148,31 +148,31 @@ v=DMARC1; p=reject; adkim=r; aspf=r
 <summary>Authorized Spoof Testing (swaks)</summary>
 
 {% code title="ONLY against domains/recipients in your signed scope — coordinate with the blue team to avoid incident escalation" overflow="wrap" %}
-```text
+```bash
 swaks --to victim@target.com --from ceo@target.com --server mail.target.com --header "Subject: SPF/DMARC test" --body "Authorized spoof test"
 ```
 {% endcode %}
 
 {% code title="Deliver to a mailbox you own so you can read Authentication-Results" overflow="wrap" %}
-```text
+```bash
 swaks --to you@external.com --from spoofed@target.com --server <target-mx> --ehlo attacker.test
 ```
 {% endcode %}
 
 {% code title="Header From (RFC 5322) is what DMARC checks, not the envelope MAIL FROM" overflow="wrap" %}
-```text
+```bash
 swaks --to you@gmail.com --from "CEO <ceo@target.com>" --header "From: CEO <ceo@target.com>" --server <relay>
 ```
 {% endcode %}
 
 {% code title="Tests whether unaligned envelope+header is correctly rejected" overflow="wrap" %}
-```text
+```bash
 swaks --to you@gmail.com --from bounce@attacker.test --header "From: ceo@target.com" --server <relay>
 ```
 {% endcode %}
 
 {% code title="--quit-after RCPT probes acceptance without delivering a body" overflow="wrap" %}
-```text
+```bash
 swaks --to victim@target.com --from spoof@target.com --server mail.target.com --tls --quit-after RCPT
 ```
 {% endcode %}
@@ -184,25 +184,25 @@ swaks --to victim@target.com --from spoof@target.com --server mail.target.com --
 <summary>Header Analysis (Received / Authentication-Results)</summary>
 
 {% code title="e.g. spf=fail dkim=none dmarc=fail action=oreject" overflow="wrap" %}
-```text
+```bash
 grep -i "Authentication-Results" received-email.eml
 ```
 {% endcode %}
 
 {% code title="Trace the full hop-by-hop delivery path (bottom = origin) to identify the true sending IP versus the claimed From: domain." overflow="wrap" %}
-```text
+```bash
 grep -iE "^(Received|Received-SPF):" received-email.eml
 ```
 {% endcode %}
 
 {% code title="Then: dig TXT &lt;selector&gt;._domainkey.&lt;d= domain&gt;" overflow="wrap" %}
-```text
+```bash
 grep -i "DKIM-Signature" received-email.eml | grep -o 's=[^;]*'
 ```
 {% endcode %}
 
 {% code title="Compare envelope sender (Return-Path / MAIL FROM) against header From: — a mismatch is the core of From-spoofing and DMARC alignment checks." overflow="wrap" %}
-```text
+```bash
 grep -i "Return-Path\|^From:" received-email.eml
 ```
 {% endcode %}
@@ -214,25 +214,25 @@ grep -i "Return-Path\|^From:" received-email.eml
 <summary>Common Misconfigs &amp; Quick Audit</summary>
 
 {% code title="RFC 7208: exactly one SPF record per domain" overflow="wrap" %}
-```text
+```bash
 dig +short TXT example.com | grep -ci spf1
 ```
 {% endcode %}
 
 {% code title="Flag weak SPF enforcement: ~all/?all let unauthorized senders pass soft, and dangling includes to decommissioned vendors enable subdomain takeover spoofing." overflow="wrap" %}
-```text
+```bash
 dig +short TXT example.com; echo 'check for: ?all / +all / ~all without -all'
 ```
 {% endcode %}
 
 {% code title="No DMARC record = highest-impact, easiest finding" overflow="wrap" %}
-```text
+```bash
 dig +short TXT _dmarc.example.com || echo 'NO DMARC — domain fully spoofable'
 ```
 {% endcode %}
 
 {% code title="Subdomains inherit DMARC via sp= only if a parent DMARC exists" overflow="wrap" %}
-```text
+```bash
 nslookup -type=txt _dmarc.subdomain.example.com
 ```
 {% endcode %}

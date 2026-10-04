@@ -40,19 +40,19 @@ Subdomain enumeration collects hostnames beneath a domain and verifies their cur
 <summary>Passive Sources &amp; CT Logs</summary>
 
 {% code title="Fast, no API key, often the single best passive source" overflow="wrap" %}
-```text
+```bash
 curl -s "https://crt.sh/?q=%25.example.com&output=json" | jq -r '.[].name_value' | sed 's/\*\.//g' | sort -u
 ```
 {% endcode %}
 
 {% code title="Add API keys in ~/.config/subfinder/provider-config.yaml for more results" overflow="wrap" %}
-```text
+```bash
 subfinder -d example.com -all -recursive -o subfinder.txt
 ```
 {% endcode %}
 
 {% code title="Use -config for API keys; -passive avoids active DNS resolution" overflow="wrap" %}
-```text
+```bash
 amass enum -passive -d example.com -o amass.txt
 ```
 {% endcode %}
@@ -64,13 +64,13 @@ assetfinder --subs-only example.com | sort -u > assetfinder.txt
 {% endcode %}
 
 {% code title="Surfaces historical/forgotten subdomains absent from current DNS" overflow="wrap" %}
-```text
+```bash
 echo example.com | gau --subs | unfurl -u domains | sort -u
 ```
 {% endcode %}
 
 {% code title="Alternative CT source when crt.sh is rate-limited or down" overflow="wrap" %}
-```text
+```bash
 curl -s "https://api.certspotter.com/v1/issuances?domain=example.com&include_subdomains=true&expand=dns_names" | jq -r '.[].dns_names[]' | sort -u
 ```
 {% endcode %}
@@ -82,25 +82,25 @@ curl -s "https://api.certspotter.com/v1/issuances?domain=example.com&include_sub
 <summary>Active DNS Brute Force</summary>
 
 {% code title="Use SecLists DNS wordlists (e.g. subdomains-top1million-110000.txt)" overflow="wrap" %}
-```text
+```bash
 ffuf -w /path/to/subdomains.txt -u https://FUZZ.example.com -mc 200,301,302,403 -of csv -o ffuf.csv
 ```
 {% endcode %}
 
 {% code title="Add -i to show resolved IPs; -t tunes thread count" overflow="wrap" %}
-```text
+```bash
 gobuster dns -d example.com -w /usr/share/seclists/Discovery/DNS/subdomains-top1million-5000.txt -t 50 -o gobuster.txt
 ```
 {% endcode %}
 
 {% code title="Pair with a fresh public resolvers list to avoid false positives" overflow="wrap" %}
-```text
+```bash
 dnsx -d example.com -w /usr/share/seclists/Discovery/DNS/subdomains-top1million-110000.txt -r resolvers.txt -o dnsx-brute.txt
 ```
 {% endcode %}
 
 {% code title="all.txt = best-dns-wordlist; trusted resolvers cut wildcard/poisoned results" overflow="wrap" %}
-```text
+```bash
 puredns bruteforce all.txt example.com -r resolvers.txt --resolvers-trusted trusted.txt -w puredns-brute.txt
 ```
 {% endcode %}
@@ -112,7 +112,7 @@ shuffledns -d example.com -w wordlist.txt -r resolvers.txt -mode bruteforce -o s
 {% endcode %}
 
 {% code title="Essential validation step; -wd flag enables wildcard detection" overflow="wrap" %}
-```text
+```bash
 dnsx -l candidates.txt -r resolvers.txt -a -resp -o resolved.txt
 ```
 {% endcode %}
@@ -136,13 +136,13 @@ gotator -sub known-subs.txt -perm words.txt -depth 1 -numbers 5 -mindup -adv -md
 {% endcode %}
 
 {% code title="Permutation passes find siblings of already-discovered hosts" overflow="wrap" %}
-```text
+```bash
 echo example.com | dnsgen known-subs.txt | puredns resolve -r resolvers.txt -w dnsgen-resolved.txt
 ```
 {% endcode %}
 
 {% code title="Always validate permutations; raw lists are mostly non-existent" overflow="wrap" %}
-```text
+```bash
 puredns resolve permutations.txt -r resolvers.txt --resolvers-trusted trusted.txt -w perm-valid.txt
 ```
 {% endcode %}
@@ -154,13 +154,13 @@ puredns resolve permutations.txt -r resolvers.txt --resolvers-trusted trusted.tx
 <summary>Resolving &amp; Probing Live Hosts</summary>
 
 {% code title="Turns a raw subdomain list into actionable live web targets" overflow="wrap" %}
-```text
+```bash
 cat all-subs.txt | httpx -silent -title -status-code -tech-detect -o httpx-live.txt
 ```
 {% endcode %}
 
 {% code title="JSON output is easy to filter with jq for triage" overflow="wrap" %}
-```text
+```bash
 httpx -l resolved.txt -sc -cl -location -ip -cdn -json -o httpx.json
 ```
 {% endcode %}
@@ -172,13 +172,13 @@ naabu -list resolved.txt -top-ports 1000 -o naabu-ports.txt
 {% endcode %}
 
 {% code title="CNAME mapping is the first step toward takeover detection" overflow="wrap" %}
-```text
+```bash
 dnsx -l resolved.txt -cname -resp-only | sort -u > cnames.txt
 ```
 {% endcode %}
 
 {% code title="ProjectDiscovery pipeline pattern for quick recon" overflow="wrap" %}
-```text
+```bash
 subfinder -d example.com -all -silent | dnsx -silent | httpx -silent -title -status-code
 ```
 {% endcode %}
@@ -208,7 +208,7 @@ subjack -w resolved.txt -t 100 -timeout 30 -ssl -c fingerprints.json -v -o subja
 {% endcode %}
 
 {% code title="Cross-reference with the canirobotakeover/EdOverflow takeover guides" overflow="wrap" %}
-```text
+```bash
 for s in $(cat cnames.txt); do dig +short CNAME $s; done | grep -E 'amazonaws|github\.io|herokuapp|azurewebsites|fastly'
 ```
 {% endcode %}

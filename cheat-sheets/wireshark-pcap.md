@@ -32,7 +32,7 @@ Wireshark inspects captured network packets. Capture filters decide what is save
 <summary>Capture vs Display Filters (BPF)</summary>
 
 {% code title="Wireshark “Capture &gt; Options &gt; Capture filter” or tcpdump expression" overflow="wrap" %}
-```text
+```bash
 host 10.0.0.5
 ```
 {% endcode %}
@@ -122,7 +122,7 @@ ftp.request.command == "USER" || ftp.request.command == "PASS"
 {% endcode %}
 
 {% code title="port 23" overflow="wrap" %}
-```text
+```bash
 telnet
 ```
 {% endcode %}
@@ -164,7 +164,7 @@ http.response and http.content_type contains "application/octet-stream"
 {% endcode %}
 
 {% code title="smb / tftp / imf also supported" overflow="wrap" %}
-```text
+```bash
 tshark -r capture.pcap --export-objects http,./out/
 ```
 {% endcode %}
@@ -176,7 +176,7 @@ foremost -i capture.pcap -o carved/
 {% endcode %}
 
 {% code title="adjust field to the dissected layer" overflow="wrap" %}
-```text
+```bash
 tshark -r capture.pcap -Y "data-text-lines" -T fields -e data.text
 ```
 {% endcode %}
@@ -188,31 +188,31 @@ tshark -r capture.pcap -Y "data-text-lines" -T fields -e data.text
 <summary>tshark CLI One-Liners</summary>
 
 {% code title="-Y = display filter, -T fields -e = columns" overflow="wrap" %}
-```text
+```bash
 tshark -r capture.pcap -Y "http.request" -T fields -e ip.src -e http.host -e http.request.uri
 ```
 {% endcode %}
 
 {% code title="-z io,phs for a protocol hierarchy" overflow="wrap" %}
-```text
+```bash
 tshark -r capture.pcap -q -z conv,tcp
 ```
 {% endcode %}
 
 {% code title="pipe to grep for filtering" overflow="wrap" %}
-```text
+```bash
 tshark -r capture.pcap -Y "dns" -T fields -e dns.qry.name | sort -u
 ```
 {% endcode %}
 
 {% code title="-i for interface; needs capture privileges" overflow="wrap" %}
-```text
+```bash
 tshark -i en0 -f "tcp port 80" -Y "http.request" -T fields -e http.host
 ```
 {% endcode %}
 
 {% code title="use ,raw, for hex/binary" overflow="wrap" %}
-```text
+```bash
 tshark -r capture.pcap -z follow,tcp,ascii,5
 ```
 {% endcode %}
@@ -224,19 +224,19 @@ tshark -r capture.pcap -z follow,tcp,ascii,5
 <summary>tcpdump &amp; ngrep</summary>
 
 {% code title="-s 0 = no snaplen truncation" overflow="wrap" %}
-```text
+```bash
 tcpdump -i eth0 -w capture.pcap -s 0 'tcp port 80'
 ```
 {% endcode %}
 
 {% code title="-X for hex+ASCII" overflow="wrap" %}
-```text
+```bash
 tcpdump -nn -r capture.pcap -A 'tcp port 80'
 ```
 {% endcode %}
 
 {% code title="-C rotates by size in MB" overflow="wrap" %}
-```text
+```bash
 tcpdump -i eth0 -G 3600 -w 'cap-%Y%m%d-%H%M%S.pcap'
 ```
 {% endcode %}

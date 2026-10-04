@@ -40,7 +40,7 @@ Metasploit organizes scanners, exploits, payloads, and post-exploitation functio
 <summary>msfconsole Basics</summary>
 
 {% code title="Start without banner" overflow="wrap" %}
-```text
+```bash
 msfconsole -q
 ```
 {% endcode %}
@@ -170,7 +170,7 @@ getpid
 {% endcode %}
 
 {% code title="List running processes" overflow="wrap" %}
-```text
+```bash
 ps
 ```
 {% endcode %}

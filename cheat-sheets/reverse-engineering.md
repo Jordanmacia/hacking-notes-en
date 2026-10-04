@@ -40,13 +40,13 @@ Reverse engineering infers a program's behavior from its code and data. Start wi
 <summary>Static Triage</summary>
 
 {% code title="first command" overflow="wrap" %}
-```text
+```bash
 file ./binary
 ```
 {% endcode %}
 
 {% code title="quick wins" overflow="wrap" %}
-```text
+```bash
 strings -n 6 ./binary
 ```
 {% endcode %}
@@ -58,13 +58,13 @@ checksec --file=./binary
 {% endcode %}
 
 {% code title="no GUI needed" overflow="wrap" %}
-```text
+```bash
 objdump -d -M intel ./binary | less
 ```
 {% endcode %}
 
 {% code title="ELF internals" overflow="wrap" %}
-```text
+```bash
 readelf -a ./binary
 ```
 {% endcode %}
@@ -82,7 +82,7 @@ ghidra
 {% endcode %}
 
 {% code title="CLI RE" overflow="wrap" %}
-```text
+```bash
 r2 -A ./binary
 ```
 {% endcode %}
@@ -106,7 +106,7 @@ r2 -A ./binary
 <summary>Dynamic Analysis</summary>
 
 {% code title="runtime" overflow="wrap" %}
-```text
+```bash
 gdb -q ./binary
 ```
 {% endcode %}
@@ -142,7 +142,7 @@ strace -f ./binary
 <summary>Patching &amp; Anti-Analysis</summary>
 
 {% code title="binary patching" overflow="wrap" %}
-```text
+```bash
 r2 -w ./binary
 ```
 {% endcode %}

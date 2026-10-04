@@ -136,7 +136,7 @@ validvalue%0a<script>alert(1)</script>
 {% endcode %}
 
 {% code title="blocklist evasion" overflow="wrap" %}
-```text
+```html
 <ScRiPt>
 ```
 {% endcode %}
@@ -184,25 +184,25 @@ aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa!
 <summary>grep / ripgrep Recon Recipes</summary>
 
 {% code title="source review" overflow="wrap" %}
-```text
+```bash
 rg -i --no-heading -o '(api[_-]?key|secret|token|passwd|password)\s*[=:]\s*[\x27\"][^\x27\"]+' .
 ```
 {% endcode %}
 
 {% code title="fast triage" overflow="wrap" %}
-```text
+```bash
 rg -o 'AKIA[0-9A-Z]{16}' -g '!node_modules' .
 ```
 {% endcode %}
 
 {% code title="post-build recon" overflow="wrap" %}
-```text
+```bash
 grep -rEho 'https?://[^\"]+' dist/ | sort -u
 ```
 {% endcode %}
 
 {% code title="history is forever" overflow="wrap" %}
-```text
+```bash
 git log -p | rg -i 'BEGIN .*PRIVATE KEY|AKIA[0-9A-Z]{16}'
 ```
 {% endcode %}

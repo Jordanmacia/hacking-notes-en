@@ -60,7 +60,7 @@ frida-ios-dump -u user -p pass com.target.app
 {% endcode %}
 
 {% code title="An IPA is just a zip. embedded.mobileprovision reveals the team ID, entitlements, and provisioned device UDIDs." overflow="wrap" %}
-```text
+```bash
 unzip -q app.ipa -d app_extracted && ls app_extracted/Payload/*.app
 ```
 {% endcode %}
@@ -90,37 +90,37 @@ security cms -D -i embedded.mobileprovision
 <summary>Objection Runtime Exploration</summary>
 
 {% code title="Objection is a Frida wrapper; use -g for gadget/bundle id. Add --startup-command &#x27;ios sslpinning disable&#x27; to auto-run on launch." overflow="wrap" %}
-```text
+```bash
 objection -g com.target.app explore
 ```
 {% endcode %}
 
 {% code title="Often the juicy logic — pinning, crypto, device fingerprinting — lives in a vendored framework, not the main binary." overflow="wrap" %}
-```text
+```bash
 ios bundles list_frameworks
 ```
 {% endcode %}
 
 {% code title="Filter noise with: ios hooking search classes Login (matches class names containing &#x27;Login&#x27;)." overflow="wrap" %}
-```text
+```bash
 ios hooking list classes
 ```
 {% endcode %}
 
 {% code title="Use the resulting selector verbatim in &#x27;ios hooking set return_value&#x27; or a Frida ObjC.classes call." overflow="wrap" %}
-```text
+```bash
 ios hooking list class_methods LoginViewController
 ```
 {% endcode %}
 
 {% code title="The single most useful command for understanding flow — watch login/checkout, then read the captured plaintext credentials/tokens." overflow="wrap" %}
-```text
+```bash
 ios hooking watch class LoginViewController --dump-args --dump-return --dump-backtrace
 ```
 {% endcode %}
 
 {% code title="Works for BOOL returns. For more complex checks, fall back to a custom replace() in Frida JS." overflow="wrap" %}
-```text
+```bash
 ios hooking set return_value "-[JailbreakDetector isJailbroken]" false
 ```
 {% endcode %}
@@ -132,7 +132,7 @@ memory dump all /tmp/app_mem.bin   ;  memory search 41424344 --string
 {% endcode %}
 
 {% code title="&#x27;ios ui dump&#x27; reveals secure-text-entry flags and off-screen debug controls; bypass client-side button disabling here." overflow="wrap" %}
-```text
+```bash
 ios cookies get   ;  ios ui dump   ;  ios ui screenshot shot.png
 ```
 {% endcode %}
@@ -144,25 +144,25 @@ ios cookies get   ;  ios ui dump   ;  ios ui screenshot shot.png
 <summary>SSL/TLS Pinning Bypass</summary>
 
 {% code title="First thing to try. If traffic still doesn&#x27;t appear in Burp, the app uses a custom/native pinning layer — move to Frida or static patching." overflow="wrap" %}
-```text
+```bash
 ios sslpinning disable
 ```
 {% endcode %}
 
 {% code title="Covers SecTrustEvaluate / X509TrustManager equivalents. Codeshare scripts can change — pin a local copy for repeatable engagements." overflow="wrap" %}
-```text
+```bash
 frida -U --codeshare pcipolloni/universal-ssl-pinning-bypass-with-frida -f com.target.app
 ```
 {% endcode %}
 
 {% code title="Modern iOS networking pins inside BoringSSL (libboringssl.dylib). ssl_verify_ok = 0; many bypass scripts just force the callback to return 0." overflow="wrap" %}
-```text
+```javascript
 Interceptor.attach(Module.findExportByName('libboringssl.dylib','SSL_CTX_set_custom_verify'), { onEnter(a){ a[2]=Module.findExportByName(null,'SSL_get_psk_identity'); } })
 ```
 {% endcode %}
 
 {% code title="SecTrustEvaluate is deprecated; newer apps call SecTrustEvaluateWithError. Returning 1 (true) accepts any presented certificate." overflow="wrap" %}
-```text
+```javascript
 Interceptor.replace(Module.findExportByName('Security','SecTrustEvaluateWithError'), new NativeCallback(()=>1, 'int', ['pointer','pointer']))
 ```
 {% endcode %}
@@ -192,31 +192,31 @@ Patch __TEXT pinning check with a hex editor (e.g. flip TBNZ to NOP) and re-sign
 <summary>Keychain &amp; Local Data Storage</summary>
 
 {% code title="Check the accessibility attribute: kSecAttrAccessibleAlways / WhenUnlocked items survive reboot; AfterFirstUnlock leaks tokens to background access." overflow="wrap" %}
-```text
+```bash
 ios keychain dump
 ```
 {% endcode %}
 
 {% code title="Grep the output for &#x27;access_control&#x27; to flag items NOT protected by Face/Touch ID (kSecAccessControlUserPresence missing)." overflow="wrap" %}
-```text
+```bash
 ios keychain dump --json /tmp/keychain.json
 ```
 {% endcode %}
 
 {% code title="Stored unencrypted in Library/Preferences/&lt;bundle&gt;.plist. Anything here is recoverable from a backup, no jailbreak needed." overflow="wrap" %}
-```text
+```bash
 ios nsuserdefaults get
 ```
 {% endcode %}
 
 {% code title="&#x27;env&#x27; prints the container roots. Caches/ often holds unencrypted API responses; Documents/ holds user-generated files and SQLite DBs." overflow="wrap" %}
-```text
+```bash
 env  →  cd <Documents>  →  ls -la   (inside objection)
 ```
 {% endcode %}
 
 {% code title="Binary plists are auto-converted to readable XML. Pair with &#x27;file download&#x27; to exfil the raw plist for the report." overflow="wrap" %}
-```text
+```bash
 ios plist cat Library/Preferences/com.target.app.plist
 ```
 {% endcode %}
@@ -228,13 +228,13 @@ sqlite3 Documents/app.db '.tables'  ;  sqlite3 app.db 'SELECT * FROM users;'
 {% endcode %}
 
 {% code title="Open with Realm Studio. If encrypted, the 64-byte key is often in the Keychain — dump it first, then decrypt." overflow="wrap" %}
-```text
+```bash
 file download Documents/cache.realm /tmp/cache.realm
 ```
 {% endcode %}
 
 {% code title="An app should blur/hide sensitive views on willResignActive. If it doesn&#x27;t, plaintext screens persist in Snapshots/ until overwritten." overflow="wrap" %}
-```text
+```bash
 ls -la Library/Caches/Snapshots/   # app backgrounding screenshots
 ```
 {% endcode %}
@@ -246,7 +246,7 @@ ls -la Library/Caches/Snapshots/   # app backgrounding screenshots
 <summary>Jailbreak &amp; Anti-Tamper Detection Bypass</summary>
 
 {% code title="Run at spawn so the bypass is active before the app&#x27;s first detection routine fires. Covers the most common 80% of checks." overflow="wrap" %}
-```text
+```bash
 objection -g com.target.app explore --startup-command "ios jailbreak disable"
 ```
 {% endcode %}
@@ -258,13 +258,13 @@ Add /Applications/Cydia.app, /bin/bash, /etc/apt, /private/var/lib/apt to a path
 {% endcode %}
 
 {% code title="Returning -1 simulates the sandbox-denied behavior. Also hook system() and popen() which detectors use the same way." overflow="wrap" %}
-```text
+```javascript
 Interceptor.replace(Module.findExportByName(null,'fork'), new NativeCallback(()=>-1,'int',[]))
 ```
 {% endcode %}
 
 {% code title="Some apps bypass NSFileManager and call libc stat directly to dodge ObjC hooks — patch at the native layer." overflow="wrap" %}
-```text
+```javascript
 Interceptor.attach(Module.findExportByName(null,'stat'), { onLeave(r){ /* clear results for /Applications/Cydia.app */ } })
 ```
 {% endcode %}
@@ -306,7 +306,7 @@ class-dump -H Payload/Target.app/Target -o headers/
 {% endcode %}
 
 {% code title="AKIA… is an AWS access key id; also grep for firebaseio.com, amazonaws.com, and Google maps/API key patterns (AIza...)." overflow="wrap" %}
-```text
+```bash
 strings -a Payload/Target.app/Target | grep -iE 'http(s)?://|api[_-]?key|secret|bearer|AKIA[0-9A-Z]{16}'
 ```
 {% endcode %}
@@ -336,7 +336,7 @@ MobSF: docker run -p 8000:8000 opensecurity/mobile-security-framework-mobsf, the
 {% endcode %}
 
 {% code title="kSecAttrAccessibleAlways is deprecated/insecure (data readable when locked). ECB and hardcoded IVs are reportable crypto findings." overflow="wrap" %}
-```text
+```bash
 grep -rE 'kCCAlgorithmAES|ECB|kSecAttrAccessibleAlways' headers/ source/
 ```
 {% endcode %}

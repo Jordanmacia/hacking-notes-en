@@ -54,19 +54,19 @@ jadx -d output/ app.apk
 {% endcode %}
 
 {% code title="Find hardcoded secrets in decompiled APK" overflow="wrap" %}
-```text
+```bash
 grep -r "password\|apikey\|secret\|token" output/ --include="*.xml" --include="*.java"
 ```
 {% endcode %}
 
 {% code title="Find exported components in AndroidManifest" overflow="wrap" %}
-```text
+```bash
 cat output/AndroidManifest.xml | grep -E "android:exported|android:permission"
 ```
 {% endcode %}
 
 {% code title="API keys often stored in strings.xml" overflow="wrap" %}
-```text
+```bash
 cat output/res/values/strings.xml
 ```
 {% endcode %}
@@ -78,31 +78,31 @@ cat output/res/values/strings.xml
 <summary>Android Dynamic Analysis (ADB)</summary>
 
 {% code title="List running activities and intents" overflow="wrap" %}
-```text
+```bash
 adb shell dumpsys activity | grep -i "intent\|component"
 ```
 {% endcode %}
 
 {% code title="Filter logcat for sensitive data leaks" overflow="wrap" %}
-```text
+```bash
 adb logcat | grep -i "password\|token\|secret\|error"
 ```
 {% endcode %}
 
 {% code title="App private files (debuggable apps only)" overflow="wrap" %}
-```text
+```bash
 adb shell run-as com.target.app ls /data/data/com.target.app/
 ```
 {% endcode %}
 
 {% code title="Content provider access — may expose data without auth" overflow="wrap" %}
-```text
+```bash
 adb shell content query --uri content://com.target.app.provider/
 ```
 {% endcode %}
 
 {% code title="Launch exported activity directly via ADB" overflow="wrap" %}
-```text
+```bash
 adb shell am start -n com.target.app/.SomeInternalActivity
 ```
 {% endcode %}
@@ -114,13 +114,13 @@ adb shell am start -n com.target.app/.SomeInternalActivity
 <summary>Android Traffic Interception</summary>
 
 {% code title="Route device traffic through Burp on PC" overflow="wrap" %}
-```text
+```bash
 adb reverse tcp:8080 tcp:8080
 ```
 {% endcode %}
 
 {% code title="Bypass SSL pinning via Frida script" overflow="wrap" %}
-```text
+```bash
 frida -U -l ssl-pinning-bypass.js -f com.target.app
 ```
 {% endcode %}
@@ -144,13 +144,13 @@ class-dump -H target.app/Target -o headers/
 {% endcode %}
 
 {% code title="Find secrets in iOS binary strings" overflow="wrap" %}
-```text
+```bash
 strings target.app/Target | grep -iE "api|key|secret|token|password"
 ```
 {% endcode %}
 
 {% code title="Find sensitive data in plist files" overflow="wrap" %}
-```text
+```bash
 find . -name "*.plist" | xargs grep -l "password\|key\|token"
 ```
 {% endcode %}
@@ -162,37 +162,37 @@ find . -name "*.plist" | xargs grep -l "password\|key\|token"
 <summary>iOS Dynamic Analysis (Frida/Objection)</summary>
 
 {% code title="Start interactive Objection exploration session" overflow="wrap" %}
-```text
+```bash
 objection -g com.target.app explore
 ```
 {% endcode %}
 
 {% code title="Disable SSL pinning via Objection" overflow="wrap" %}
-```text
+```bash
 ios sslpinning disable
 ```
 {% endcode %}
 
 {% code title="Dump iOS Keychain entries via Objection" overflow="wrap" %}
-```text
+```bash
 ios keychain dump
 ```
 {% endcode %}
 
 {% code title="Dump NSUserDefaults key-value store" overflow="wrap" %}
-```text
+```bash
 ios nsuserdefaults get
 ```
 {% endcode %}
 
 {% code title="List all Objective-C classes loaded at runtime" overflow="wrap" %}
-```text
+```bash
 ios hooking list classes
 ```
 {% endcode %}
 
 {% code title="Monitor all method calls on a class" overflow="wrap" %}
-```text
+```bash
 ios hooking watch class ClassName
 ```
 {% endcode %}
@@ -204,13 +204,13 @@ ios hooking watch class ClassName
 <summary>Frida Scripts</summary>
 
 {% code title="Bypass jailbreak/root detection via Frida" overflow="wrap" %}
-```text
+```bash
 frida -U -l bypass-jailbreak.js com.target.app
 ```
 {% endcode %}
 
 {% code title="Frida: override TrustManager to disable certificate validation (Android)" overflow="wrap" %}
-```text
+```javascript
 Java.perform(function() {
   var TrustManager = Java.use('javax.net.ssl.X509TrustManager');
   // Override checkServerTrusted to bypass SSL pinning

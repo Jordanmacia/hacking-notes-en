@@ -40,13 +40,13 @@ API security depends on enforcing identity, authorization, and business rules fo
 <summary>BOLA/IDOR (API1)</summary>
 
 {% code title="Broken Object Level Authorization" overflow="wrap" %}
-```text
+```http
 GET /api/v1/users/2 HTTP/1.1
 ```
 {% endcode %}
 
 {% code title="Access admin account — ID=1 is often admin" overflow="wrap" %}
-```text
+```http
 GET /api/v1/users/1 HTTP/1.1
 ```
 {% endcode %}
@@ -146,7 +146,7 @@ Inspect all API responses for fields not rendered in the UI — filter logic may
 <summary>Rate Limiting / Resource Consumption (API4)</summary>
 
 {% code title="Send array of 1000+ queries" overflow="wrap" %}
-```text
+```json
 [{"query":"..."},{"query":"..."}]
 ```
 {% endcode %}

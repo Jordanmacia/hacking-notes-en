@@ -40,31 +40,31 @@ Steganography conceals a message inside another carrier, such as an image or aud
 <summary>Triage &amp; File Identification</summary>
 
 {% code title="Always the first command on any unknown artifact." overflow="wrap" %}
-```text
+```bash
 file suspicious.jpg
 ```
 {% endcode %}
 
 {% code title="-a shows duplicates, -u shows unknown tags." overflow="wrap" %}
-```text
+```bash
 exiftool -a -u -g1 image.jpg
 ```
 {% endcode %}
 
 {% code title="Pipe to grep -i flag or grep -E &#x27;flag\{|CTF\{&#x27; to filter." overflow="wrap" %}
-```text
+```bash
 strings -n 8 -e l file.bin
 ```
 {% endcode %}
 
 {% code title="Detects polyglots and concatenated archives without extracting yet." overflow="wrap" %}
-```text
+```bash
 binwalk file.png
 ```
 {% endcode %}
 
 {% code title="Use &#x27;binwalk -Me&#x27; for recursive (matryoshka) extraction of nested layers." overflow="wrap" %}
-```text
+```bash
 binwalk -e --dd='.*' file.png
 ```
 {% endcode %}
@@ -76,7 +76,7 @@ foremost -i file.bin -o out_dir/
 {% endcode %}
 
 {% code title="Use &#x27;xxd file | tail&#x27; to check for data appended past the file&#x27;s end marker." overflow="wrap" %}
-```text
+```bash
 xxd file.bin | head -n 40
 ```
 {% endcode %}
@@ -88,31 +88,31 @@ xxd file.bin | head -n 40
 <summary>Image Stego (LSB &amp; Embedded)</summary>
 
 {% code title="zsteg only handles PNG and BMP, not JPEG. -a = run all checks." overflow="wrap" %}
-```text
+```bash
 zsteg -a image.png
 ```
 {% endcode %}
 
 {% code title="Copy the exact spec string from zsteg -a&#x27;s interesting hits." overflow="wrap" %}
-```text
+```bash
 zsteg -E 'b1,rgb,lsb,xy' image.png > out.bin
 ```
 {% endcode %}
 
 {% code title="steghide is JPEG-capable (unlike zsteg). -p &#x27;&#x27; = empty passphrase." overflow="wrap" %}
-```text
+```bash
 steghide extract -sf image.jpg -p ''
 ```
 {% endcode %}
 
 {% code title="Prompts for a passphrase; confirms steghide is the right tool." overflow="wrap" %}
-```text
+```bash
 steghide info image.jpg
 ```
 {% endcode %}
 
 {% code title="Best for visual LSB and plane-toggling that automated tools miss." overflow="wrap" %}
-```text
+```bash
 java -jar stegsolve.jar
 ```
 {% endcode %}
@@ -148,7 +148,7 @@ sox input.wav -n spectrogram -o spectro.png
 {% endcode %}
 
 {% code title="Same workflow as image steghide, just a WAV/AU carrier." overflow="wrap" %}
-```text
+```bash
 steghide extract -sf audio.wav -p ''
 ```
 {% endcode %}
@@ -166,13 +166,13 @@ multimon-ng -t wav -a MORSE_CW -a DTMF audio.wav
 <summary>Appended Data, Archives &amp; Polyglots</summary>
 
 {% code title="Works because Zip is parsed from the end of the file." overflow="wrap" %}
-```text
+```bash
 unzip image.jpg
 ```
 {% endcode %}
 
 {% code title="Reverse with binwalk/unzip; offset shown by binwalk." overflow="wrap" %}
-```text
+```bash
 cat cover.jpg secret.zip > polyglot.jpg
 ```
 {% endcode %}
@@ -214,7 +214,7 @@ stegseek --seed image.jpg
 {% endcode %}
 
 {% code title="Slower than stegseek but dependency-free." overflow="wrap" %}
-```text
+```bash
 for p in $(cat words.txt); do steghide extract -sf img.jpg -p "$p" -xf out_$p 2>/dev/null && echo "HIT: $p"; done
 ```
 {% endcode %}

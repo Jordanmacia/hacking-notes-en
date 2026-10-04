@@ -130,7 +130,7 @@ Send 20–50 parallel /verify-otp requests with different codes in one batch
 {% endcode %}
 
 {% code title="precise race window via HTTP/2 multiplexing" overflow="wrap" %}
-```text
+```http
 HTTP/2 single-packet attack: duplicate the verify request to 20 tabs → 'Send group in parallel'
 ```
 {% endcode %}

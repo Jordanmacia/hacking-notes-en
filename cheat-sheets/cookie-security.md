@@ -40,7 +40,7 @@ Cookies carry browser state according to their domain, path, and security attrib
 <summary>Cookie Flags &amp; Attributes</summary>
 
 {% code title="the secure default" overflow="wrap" %}
-```text
+```http
 Set-Cookie: sid=...; HttpOnly; Secure; SameSite=Lax; Path=/
 ```
 {% endcode %}
@@ -64,7 +64,7 @@ SameSite=None; Secure (cross-site send enabled)
 {% endcode %}
 
 {% code title="implicit-default trap" overflow="wrap" %}
-```text
+```powershell
 Set-Cookie with no SameSite (browser default = Lax)
 ```
 {% endcode %}
@@ -88,13 +88,13 @@ SameSite=Strict on the session, separate Lax read cookie
 <summary>Cookie Prefixes &amp; Hardening</summary>
 
 {% code title="strongest cookie binding" overflow="wrap" %}
-```text
+```http
 Set-Cookie: __Host-sid=...; Secure; Path=/
 ```
 {% endcode %}
 
 {% code title="weaker prefix" overflow="wrap" %}
-```text
+```http
 Set-Cookie: __Secure-sid=...; Secure; Domain=example.com
 ```
 {% endcode %}
@@ -106,7 +106,7 @@ Strip a __Host- cookie's Secure flag and replay
 {% endcode %}
 
 {% code title="path is not a boundary" overflow="wrap" %}
-```text
+```http
 Set-Cookie: sid=...; Path=/admin (path scoping)
 ```
 {% endcode %}
@@ -130,7 +130,7 @@ Partitioned (CHIPS): Set-Cookie: id=...; Secure; SameSite=None; Partitioned
 <summary>Cookie Scoping &amp; Domain Abuse</summary>
 
 {% code title="overly broad scope" overflow="wrap" %}
-```text
+```http
 Set-Cookie: id=...; Domain=.example.com
 ```
 {% endcode %}
@@ -160,7 +160,7 @@ Shared cookie between app.example.com and login.example.com
 {% endcode %}
 
 {% code title="isolation verification" overflow="wrap" %}
-```text
+```http
 host:1.example.com vs 2.example.com cookie isolation
 ```
 {% endcode %}
@@ -184,7 +184,7 @@ https://app.example.com/?sessionid=KNOWN
 {% endcode %}
 
 {% code title="XSS-assisted fixation" overflow="wrap" %}
-```text
+```javascript
 document.cookie='sid=KNOWN' from XSS on a subdomain
 ```
 {% endcode %}
@@ -208,7 +208,7 @@ Set a second cookie that shadows the real session
 <summary>Cookie Injection &amp; Tossing</summary>
 
 {% code title="subdomain trust abuse" overflow="wrap" %}
-```text
+```javascript
 document.cookie='session=evil; domain=.example.com; path=/'
 ```
 {% endcode %}

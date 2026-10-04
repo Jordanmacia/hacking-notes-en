@@ -150,19 +150,19 @@ H = -Σ p(x) · log2 p(x)   (bits/char)
 {% endcode %}
 
 {% code title="Different charsets need different thresholds" overflow="wrap" %}
-```text
+```bash
 base64 threshold ≈ 4.5 bits/char  ·  hex ≈ 3.0 bits/char
 ```
 {% endcode %}
 
 {% code title="Quick manual entropy check on a suspect string" overflow="wrap" %}
-```text
+```bash
 python3 -c "import math,sys;s=sys.argv[1];print(round(-sum((s.count(c)/len(s))*math.log2(s.count(c)/len(s)) for c in set(s)),2))" "AKIAIOSFODNN7EXAMPLE"
 ```
 {% endcode %}
 
 {% code title="v3 prefers verified detectors; entropy is secondary" overflow="wrap" %}
-```text
+```bash
 trufflehog filesystem . --no-verification --results=verified,unknown
 ```
 {% endcode %}
@@ -186,31 +186,31 @@ Combine entropy + keyword proximity: a high-entropy value within ~20 chars of 'k
 <summary>gitleaks</summary>
 
 {% code title="Scans all commits, not just the working tree" overflow="wrap" %}
-```text
+```bash
 gitleaks detect --source . --redact -v
 ```
 {% endcode %}
 
 {% code title="--log-opts forwards any git log filter" overflow="wrap" %}
-```text
+```bash
 gitleaks detect --source . --log-opts="--all --since=2024-01-01"
 ```
 {% endcode %}
 
 {% code title="No-git mode for filesystem / non-repo scanning" overflow="wrap" %}
-```text
+```bash
 gitleaks dir . --report-format json --report-path leaks.json
 ```
 {% endcode %}
 
 {% code title="Baseline suppresses known/accepted findings" overflow="wrap" %}
-```text
+```bash
 gitleaks git --log-opts="-p" --baseline-path baseline.json
 ```
 {% endcode %}
 
 {% code title="Run as a pre-commit hook to prevent leaks" overflow="wrap" %}
-```text
+```bash
 gitleaks protect --staged -v
 ```
 {% endcode %}
@@ -228,25 +228,25 @@ gitleaks protect --staged -v
 <summary>trufflehog &amp; noseyparker</summary>
 
 {% code title="Verification = the key actually works right now" overflow="wrap" %}
-```text
+```bash
 trufflehog git https://github.com/org/repo --only-verified
 ```
 {% endcode %}
 
 {% code title="Org-wide sweep — needs a GITHUB_TOKEN env var" overflow="wrap" %}
-```text
+```bash
 trufflehog github --org=acme --only-verified --include-members
 ```
 {% endcode %}
 
 {% code title="NDJSON output integrates cleanly with jq/CI" overflow="wrap" %}
-```text
+```bash
 trufflehog filesystem /path/to/code --json | jq '.SourceMetadata'
 ```
 {% endcode %}
 
 {% code title="Container images leak more than you&#x27;d expect" overflow="wrap" %}
-```text
+```bash
 trufflehog docker --image=org/app:latest --only-verified
 ```
 {% endcode %}
@@ -270,31 +270,31 @@ noseyparker scan --enumerator git-history=full --rules-path custom.yaml ./target
 <summary>Mining Git History</summary>
 
 {% code title="git pickaxe — searches added/removed lines" overflow="wrap" %}
-```text
+```bash
 git log -p -S 'AKIA' --all
 ```
 {% endcode %}
 
 {% code title="Deleted ≠ gone — history retains the blob" overflow="wrap" %}
-```text
+```bash
 git log --all --full-history -- '*.env' '*.pem' '*id_rsa*'
 ```
 {% endcode %}
 
 {% code title="Read a secret straight out of an old commit" overflow="wrap" %}
-```text
+```bash
 git show <commit>:path/to/.env
 ```
 {% endcode %}
 
 {% code title="Exhaustive history grep when scanners miss it" overflow="wrap" %}
-```text
+```bash
 git rev-list --all | xargs -I{} git grep -I -i -e 'password' -e 'secret' {} 2>/dev/null
 ```
 {% endcode %}
 
 {% code title="Unreachable objects survive history rewrites" overflow="wrap" %}
-```text
+```bash
 git fsck --lost-found && git cat-file -p <sha>
 ```
 {% endcode %}

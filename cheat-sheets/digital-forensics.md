@@ -40,13 +40,13 @@ Digital forensics reconstructs activity from preserved data and recorded observa
 <summary>File &amp; Disk Triage</summary>
 
 {% code title="type confusion" overflow="wrap" %}
-```text
+```bash
 file suspicious.bin
 ```
 {% endcode %}
 
 {% code title="embedded data" overflow="wrap" %}
-```text
+```bash
 binwalk -e firmware.bin
 ```
 {% endcode %}
@@ -64,7 +64,7 @@ photorec image.dd
 {% endcode %}
 
 {% code title="hidden text" overflow="wrap" %}
-```text
+```bash
 strings -e l -n 8 file.bin
 ```
 {% endcode %}
@@ -118,13 +118,13 @@ vol -f mem.raw linux.bash.Bash
 <summary>Network &amp; PCAP Artifacts</summary>
 
 {% code title="see the Wireshark cheat sheet for more" overflow="wrap" %}
-```text
+```bash
 tshark -r capture.pcap -q -z conv,tcp
 ```
 {% endcode %}
 
 {% code title="payload recovery" overflow="wrap" %}
-```text
+```bash
 tshark -r capture.pcap --export-objects http,out/
 ```
 {% endcode %}

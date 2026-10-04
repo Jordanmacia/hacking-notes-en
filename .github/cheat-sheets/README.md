@@ -6,6 +6,23 @@ Run `python .github/scripts/import-payload-playground.py --verify` to compare ev
 
 Keep page titles, icons, slugs, README card order and SUMMARY links stable. Use an original introduction, open details groups and titled GitBook code blocks. Commands shown in pages are documentation; validation never runs them.
 
+## Syntax highlighting
+
+GitBook reads the language after the opening triple backticks. The source importer
+assigns conservative snippet-level language tags: command invocations such as
+`python3 -c ...` are Bash, whereas Python source is `python`. Requests are `http`,
+and URLs, encoded strings, tool-console instructions and ambiguous fragments stay
+`text`. Language selection does not mean the source example is executable as-is;
+source placeholders and negative tests remain unchanged.
+
+To update only fence language tags, preserving all existing prose and payloads:
+
+```powershell
+python .github/scripts/import-payload-playground.py --apply-languages
+```
+
+The command verifies source fidelity before/after and backs up the pages locally.
+
 ## Repeatable rendering
 
 Author structured JSON following `example.json`, then preview:

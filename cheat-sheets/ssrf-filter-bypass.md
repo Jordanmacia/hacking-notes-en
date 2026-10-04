@@ -142,7 +142,7 @@ https://allowed-host.com/redirect?url=http://169.254.169.254/latest/meta-data/
 {% endcode %}
 
 {% code title="Attacker-controlled redirect" overflow="wrap" %}
-```text
+```http
 HTTP/1.1 302 Found\nLocation: http://127.0.0.1:6379/
 ```
 {% endcode %}

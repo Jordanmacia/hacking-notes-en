@@ -58,8 +58,13 @@ $results = foreach ($card in $cards) {
     }
     if ($groupedCodes -ne $codes) { $failures.Add("Examples outside groups: $file") }
     if ($prose -match '\*\*What is .*?(Attacks|Shells|One-Liners|Dorks)\?\*\*|\*\*What is Secrets in Code\?\*\*') { $failures.Add("Plural introduction grammar: $file") }
-    foreach ($block in [regex]::Matches($text, '(?s)```bash\r?\n(.*?)\r?\n```')) {
-        if ($block.Groups[1].Value -match '<[A-Za-z_][A-Za-z0-9_]*>') { $failures.Add("Shell placeholder uses redirection delimiters: $file") }
+    # Imported source deliberately includes shell templates such as <BUCKET>.
+    # Do not change those when adding highlighting. Exact source fidelity is
+    # enforced by import-payload-playground.py --verify in the workflow.
+    if (-not $entry[0].sourcePayloadSha256) {
+        foreach ($block in [regex]::Matches($text, '(?s)```bash\r?\n(.*?)\r?\n```')) {
+            if ($block.Groups[1].Value -match '<[A-Za-z_][A-Za-z0-9_]*>') { $failures.Add("Shell placeholder uses redirection delimiters: $file") }
+        }
     }
     if ($text -match '�' -or $prose -match '(?<!`)<probe>') { $failures.Add("Encoding or unescaped XML in prose: $file") }
     # Source payloads intentionally include templates, negative tests and partial

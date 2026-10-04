@@ -46,7 +46,7 @@ Set a known session ID before login, then authenticate
 {% endcode %}
 
 {% code title="delivery of the fixed ID" overflow="wrap" %}
-```text
+```http
 Cookie: SESSIONID=attacker_known_value
 ```
 {% endcode %}
@@ -88,7 +88,7 @@ Increment/decrement a numeric session or 'remember-me' token
 <summary>Cookie Attributes &amp; Scope</summary>
 
 {% code title="the secure default" overflow="wrap" %}
-```text
+```http
 Set-Cookie: id=...; HttpOnly; Secure; SameSite=Lax
 ```
 {% endcode %}
@@ -118,7 +118,7 @@ SameSite=None — test CSRF reachability
 <summary>Cookie Injection &amp; Tossing</summary>
 
 {% code title="subdomain trust abuse" overflow="wrap" %}
-```text
+```javascript
 document.cookie='session=evil; domain=.example.com; path=/'
 ```
 {% endcode %}

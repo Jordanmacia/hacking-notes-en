@@ -10,10 +10,68 @@ import json
 from pathlib import Path
 import re
 import shutil
+from collections import Counter
+from datetime import datetime, timezone
 
 ROOT = Path(__file__).resolve().parents[2]
 SOURCE_FILE = ROOT / ".github/cheat-sheets/payload-playground-source.json"
 CATALOG_FILE = ROOT / ".github/cheat-sheets/catalog.json"
+
+
+LANGUAGES = {"text", "bash", "powershell", "batch", "python", "javascript", "json",
+             "html", "xml", "sql", "php", "ruby", "perl", "java", "c", "http", "yaml"}
+
+
+def code_language(payload, slug="", category=""):
+    """Conservative highlighting: classify the snippet, not its embedded code.
+
+    A python -c command is shell syntax; URLs, encoded strings, tool-console
+    workflows and ambiguous template fragments stay plain text.
+    """
+    text = payload.strip()
+    lines = [line.strip() for line in text.splitlines() if line.strip() and not line.lstrip().startswith("#")]
+    code = "\n".join(lines)
+    first = lines[0] if lines else ""
+    if re.match(r"(?:GET|POST|PUT|PATCH|DELETE|HEAD|OPTIONS|CONNECT|TRACE)\s+\S+\s+HTTP/|HTTP/[12]", first):
+        return "http"
+    if re.match(r"(?:Host|Origin|Cookie|Set-Cookie|Content-Type|Content-Length|Transfer-Encoding|Authorization|Access-Control-[\w-]+|X-[\w-]+):", first, re.I):
+        return "http"
+    if re.match(r"<\?php", text):
+        return "php"
+    if re.match(r"<\?xml|<!DOCTYPE\s+[^>]*\[|<(?:xsl:|saml:|samlp:|ds:|soap:)", text, re.I):
+        return "xml"
+    if text.startswith(("<", '\">', "'>")) and re.search(r"<(?:script|img|svg|iframe|form|input|html|body|a|div|object|video|audio|details|meta|link)\b|<!--#(?:exec|echo|include|printenv)", text, re.I):
+        return "html"
+    if text.startswith(("{", "[")):
+        try:
+            json.loads(text)
+            return "json"
+        except (ValueError, TypeError):
+            pass
+    if re.search(r"\b(?:New-Object|Invoke-WebRequest|Invoke-RestMethod|Get-ADUser|Get-ADComputer|Get-ChildItem|Get-Content|Set-ItemProperty|Start-Process)\b|\[System\.|\[Reflection\.", code, re.I):
+        return "powershell"
+    if re.match(r"(?:powershell(?:\.exe)?|pwsh|Import-Module|IEX|Invoke-[\w-]+|Get-[\w-]+|Set-[\w-]+|Test-[\w-]+|Add-[\w-]+|Remove-[\w-]+|Enable-[\w-]+|Disable-[\w-]+)\b", first, re.I):
+        return "powershell"
+    if re.match(r"(?:cmd(?:\.exe)?\s+/|reg\s+(?:query|add)|wmic\b|net\s+(?:user|localgroup|use|start)|netsh\b|sc(?:\.exe)?\s+(?:query|qc|config)|certutil\b|dir\s|whoami\s+/|Rubeus\.exe\b|SharpHound\.exe\b)", first, re.I):
+        return "batch"
+    shell_commands = r"(?:bash|sh|zsh|python[23]?|php|ruby|perl|node|lua|awk|gawk|busybox|nc|ncat|netcat|socat|telnet|curl|wget|nmap|ffuf|hashcat|sqlmap|gobuster|hydra|adb|frida|objection|drozer|ios|ssh|sshuttle|chisel|smbclient|rpcclient|nxc|crackmapexec|impacket-[\w-]+|kerbrute|certipy(?:-ad)?|bloodhound-python|evil-winrm|responder|dig|host|nslookup|dnsrecon|dnsenum|dnsx|amass|subfinder|puredns|massdns|feroxbuster|arjun|paramspider|katana|gau|waybackurls|httpx|wfuzz|grpcurl|grpcui|aws|gcloud|az|kubectl|docker|helm|git|grep|rg|cat|find|ls|id|sudo|echo|printf|touch|chmod|chown|cp|mv|rm|ln|tar|unzip|openssl|base64|xxd|strings|file|exiftool|binwalk|steghide|zsteg|tshark|tcpdump|wireshark|snmpwalk|snmpget|snmpbulkwalk|onesixtyone|trufflehog|gitleaks|npm|pip[3]?|pipx|apt|apt-get|msfconsole|msfvenom|msf-pattern_create|msf-pattern_offset|searchsploit|john|hashid|hash-identifier|hydra-wizard|medusa|patator|wscat|websocat|jwt_tool|jwt_tool\.py|java|javac|gcc|make|gdb|objdump|readelf|radare2|r2|aircrack-ng|airodump-ng|aireplay-ng|airmon-ng|hcxdumptool|hcxpcapngtool|reaver|bettercap|mitmproxy|swaks|dig|jq|sed|sort|head|tail|cut|xargs|tr|tee|timeout|watch|ping|ip|ifconfig|ss|netstat|ps|uname|env|export|unset|source|sleep|test|for|while)"
+    if re.match(r"(?:\$\s+)?" + shell_commands + r"(?:\s|$)", first) or re.match(r"(?:\./|/usr/bin/|/bin/)[\w.-]+(?:\s|$)", first):
+        return "bash"
+    if re.match(r"(?:import\s+\w|from\s+\w[\w.]*\s+import|def\s+\w+\(|async\s+def\s|class\s+\w+.*:)", first) or "#!/usr/bin/env python" in text:
+        return "python"
+    if re.match(r"(?:const|let|var)\s+\w|(?:async\s+)?function\s|(?:window|document|location|navigator|JSON|Object|Java|Interceptor|Process|Module|console)\.", first):
+        return "javascript"
+    if re.match(r"(?:SELECT|UNION\s+SELECT|INSERT\s+INTO|UPDATE\s+\w+\s+SET|DELETE\s+FROM|CREATE\s+TABLE)\b", first, re.I):
+        return "sql"
+    if slug == "sql-injection" and not re.search(r"%[0-9a-f]{2}", text, re.I):
+        return "sql"
+    if re.match(r"(?:#include\s*<|int\s+main\(|void\s+\w+\()", text):
+        return "c"
+    if re.match(r"(?:public\s+class|import\s+java\.|package\s+[\w.]+;)", text):
+        return "java"
+    if re.match(r"(?:apiVersion|kind|services):", first) and "\n" in text:
+        return "yaml"
+    return "text"
 
 
 def digest(value):
@@ -48,7 +106,7 @@ def render(existing, source):
             if re.search(r"(?m)^```|\{%\s*(?:endcode|endhint)", payload):
                 raise ValueError("Source payload contains a reserved block delimiter")
             body.extend(['{% code title="' + label + '" overflow="wrap" %}',
-                         "```text", payload, "```", "{% endcode %}", ""])
+                         "```" + code_language(entry["payload"], source["slug"], category["name"]), payload, "```", "{% endcode %}", ""])
         body.extend(["</details>", ""])
     return "\n".join(body)
 
@@ -94,7 +152,43 @@ def main():
     parser.add_argument("--output", type=Path)
     parser.add_argument("--write", action="store_true")
     parser.add_argument("--verify", action="store_true")
+    parser.add_argument("--apply-languages", action="store_true", help="Change only opening fence language tags, with a backup")
     args = parser.parse_args()
+    if args.apply_languages:
+        verify_installed()
+        bundle = json.loads(SOURCE_FILE.read_text(encoding="utf-8"))
+        changes = []
+        counts = Counter()
+        for source in bundle["pages"]:
+            path = ROOT / source["file"]
+            existing = path.read_bytes().decode("utf-8")
+            entries = [(category["name"], entry) for category in source["categories"] for entry in category["entries"]]
+            index = 0
+            def replace(match):
+                nonlocal index
+                category, entry = entries[index]
+                index += 1
+                language = code_language(entry["payload"], source["slug"], category)
+                assert language in LANGUAGES
+                counts[language] += 1
+                return match.group(1) + language
+            changed = re.sub(r"(\{% code\b[^\n]*%\}\r?\n```)[^\r\n]*", replace, existing)
+            if index != len(entries):
+                raise ValueError("Code block count mismatch")
+            verify_page(changed, source)
+            changes.append((path, changed))
+        stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
+        backup = ROOT / ".local" / ("payload-playground-languages-" + stamp)
+        for path, changed in changes:
+            target = backup / path.relative_to(ROOT)
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(path, target)
+        for path, changed in changes:
+            path.write_bytes(changed.encode("utf-8"))
+        verify_installed()
+        print("Languages:", dict(counts.most_common()))
+        print("Backup:", backup)
+        return
     if args.verify:
         verify_installed()
         return

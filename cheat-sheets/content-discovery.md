@@ -94,49 +94,49 @@ cewl -d 2 -m 5 -w custom.txt https://target.com
 <summary>ffuf Core Patterns</summary>
 
 {% code title="-ac removes most false positives without manually tuning -fs/-fw" overflow="wrap" %}
-```text
+```bash
 ffuf -u https://target.com/FUZZ -w raft-large-directories.txt -ac
 ```
 {% endcode %}
 
 {% code title="Choose extensions to match the stack; .bak/.old/.zip catch backups" overflow="wrap" %}
-```text
+```bash
 ffuf -u https://target.com/FUZZ -w wordlist.txt -e .php,.bak,.zip,.old,.txt,.json
 ```
 {% endcode %}
 
 {% code title="403 often means the path is real but ACL-blocked — note it for bypass attempts" overflow="wrap" %}
-```text
+```bash
 ffuf -u https://target.com/FUZZ -w wordlist.txt -mc 200,204,301,302,307,401,403,405 -fc 404
 ```
 {% endcode %}
 
 {% code title="Run once unfiltered, read the dominant size/word count, then filter it" overflow="wrap" %}
-```text
+```bash
 ffuf -u https://target.com/FUZZ -w wordlist.txt -fs 1234 -fw 56 -fl 7 -fr 'Not Found'
 ```
 {% endcode %}
 
 {% code title="Drop -t to 5-10 and add -p on fragile or production targets" overflow="wrap" %}
-```text
+```bash
 ffuf -u https://target.com/FUZZ -w list.txt -t 40 -rate 50 -p 0.1-0.5 -timeout 10
 ```
 {% endcode %}
 
 {% code title="Logged-in surface is usually much larger than anonymous" overflow="wrap" %}
-```text
+```bash
 ffuf -u https://target.com/FUZZ -w list.txt -H 'Cookie: session=...' -b 'auth=...' -x http://127.0.0.1:8080
 ```
 {% endcode %}
 
 {% code title="Use json or csv output to feed results into the next phase or a report" overflow="wrap" %}
-```text
+```bash
 ffuf -u https://target.com/FUZZ -w list.txt -o out.json -of json -or -s
 ```
 {% endcode %}
 
 {% code title="clusterbomb = every host x every path; pitchfork = line-aligned pairs" overflow="wrap" %}
-```text
+```bash
 ffuf -w hosts.txt:HOST -w paths.txt:PATH -u https://HOST/PATH -mode clusterbomb
 ```
 {% endcode %}
@@ -148,43 +148,43 @@ ffuf -w hosts.txt:HOST -w paths.txt:PATH -u https://HOST/PATH -mode clusterbomb
 <summary>feroxbuster &amp; Recursion</summary>
 
 {% code title="Rust-based, fast, multi-threaded; ideal when you want depth without scripting" overflow="wrap" %}
-```text
+```bash
 feroxbuster -u https://target.com -w raft-medium-directories.txt
 ```
 {% endcode %}
 
 {% code title="Unbounded recursion can explode — always cap depth on large sites" overflow="wrap" %}
-```text
+```bash
 feroxbuster -u https://target.com -w list.txt -d 3 --thorough
 ```
 {% endcode %}
 
 {% code title="feroxbuster also auto-extracts links/paths from response bodies with --extract-links" overflow="wrap" %}
-```text
+```bash
 feroxbuster -u https://target.com -w list.txt -x php,html,bak,zip,js,json
 ```
 {% endcode %}
 
 {% code title="Use --smart or --auto-tune to dynamically adapt filtering and rate during the scan" overflow="wrap" %}
-```text
+```bash
 feroxbuster -u https://target.com -w list.txt -C 404,400 -s 200,301,403 --filter-size 0
 ```
 {% endcode %}
 
 {% code title="feroxbuster handles recursion more gracefully; use ffuf recursion for tighter control" overflow="wrap" %}
-```text
+```bash
 ffuf -u https://target.com/FUZZ -w list.txt -recursion -recursion-depth 2 -recursion-strategy greedy
 ```
 {% endcode %}
 
 {% code title="ffuf equivalent: ffuf ... -o out.json then resume manually; ffuf has no native resume" overflow="wrap" %}
-```text
+```bash
 feroxbuster --resume-from ferox.state
 ```
 {% endcode %}
 
 {% code title="Always exclude logout/delete endpoints in authenticated scans" overflow="wrap" %}
-```text
+```bash
 feroxbuster -u https://target.com -w list.txt --dont-scan '/logout,/exit,/static'
 ```
 {% endcode %}
@@ -202,7 +202,7 @@ feroxbuster -u https://target.com -w list.txt --dont-scan '/logout,/exit,/static
 {% endcode %}
 
 {% code title="Use /usr/share/seclists/Discovery/Web-Content/web-extensions.txt" overflow="wrap" %}
-```text
+```bash
 ffuf -u https://target.com/index.FUZZ -w extensions.txt
 ```
 {% endcode %}
@@ -214,7 +214,7 @@ ffuf -u https://target.com/index.FUZZ -w extensions.txt
 {% endcode %}
 
 {% code title="Append .map to discovered .js files; use a sourcemap unpacker to rebuild the tree" overflow="wrap" %}
-```text
+```bash
 ffuf -u https://target.com/FUZZ -w list.txt -e .map
 ```
 {% endcode %}
@@ -226,7 +226,7 @@ ffuf -u https://target.com/FUZZ -w list.txt -e .map
 {% endcode %}
 
 {% code title="Parse a leaked .DS_Store with ds_store_exp to enumerate filenames without brute force" overflow="wrap" %}
-```text
+```bash
 ffuf -u https://target.com/FUZZ -w list.txt -e .DS_Store,.htaccess,.htpasswd,.git-credentials
 ```
 {% endcode %}
@@ -238,13 +238,13 @@ ffuf -u https://target.com/FUZZ -w list.txt -e .DS_Store,.htaccess,.htpasswd,.gi
 <summary>Backup, Temp &amp; Source Leaks</summary>
 
 {% code title="Vim swap files (.filename.swp) recover unsaved source via vim -r" overflow="wrap" %}
-```text
+```bash
 ffuf -u https://target.com/index.php.FUZZ -w '.bak,.old,.orig,.save,.swp,.tmp,~,.1' (as wordlist)
 ```
 {% endcode %}
 
 {% code title="Try the domain name as the archive name: target.zip, target.com.tar.gz, www.zip" overflow="wrap" %}
-```text
+```bash
 ffuf -u https://target.com/FUZZ -w files.txt -e .zip,.tar,.tar.gz,.tgz,.gz,.7z,.rar,.bak,.sql
 ```
 {% endcode %}
@@ -256,25 +256,25 @@ ffuf -u https://target.com/FUZZ -w files.txt -e .zip,.tar,.tar.gz,.tgz,.gz,.7z,.
 {% endcode %}
 
 {% code title="Check /.git/config, /.git/HEAD; GitTools/Dumper or git-dumper rebuilds the working tree" overflow="wrap" %}
-```text
+```bash
 git clone via exposed /.git/  →  git-dumper https://target.com/.git/ ./loot
 ```
 {% endcode %}
 
 {% code title=".env exposure is one of the highest-impact content-discovery findings" overflow="wrap" %}
-```text
+```bash
 curl -s https://target.com/.svn/wc.db   |   curl -s https://target.com/.env
 ```
 {% endcode %}
 
 {% code title="web.config can disclose connection strings and machine keys (.NET deserialization)" overflow="wrap" %}
-```text
+```bash
 ffuf -u https://target.com/FUZZ -w files.txt -e .config,.conf,.ini,.yml,.yaml,.properties,.xml
 ```
 {% endcode %}
 
 {% code title="Reading source reveals hardcoded creds, hidden params, and the real auth logic" overflow="wrap" %}
-```text
+```bash
 ffuf -u https://target.com/FUZZ -w files.txt -e .phps,.php~,.inc,.bak.php
 ```
 {% endcode %}
@@ -286,25 +286,25 @@ ffuf -u https://target.com/FUZZ -w files.txt -e .phps,.php~,.inc,.bak.php
 <summary>Virtual Host Enumeration</summary>
 
 {% code title="Finds internal/staging vhosts that have no public DNS record" overflow="wrap" %}
-```text
+```bash
 ffuf -u http://TARGET_IP/ -H 'Host: FUZZ.target.com' -w subdomains.txt -ac
 ```
 {% endcode %}
 
 {% code title="Note the baseline page size first, then filter exactly that value" overflow="wrap" %}
-```text
+```bash
 ffuf -u http://TARGET_IP/ -H 'Host: FUZZ.target.com' -w subs.txt -fs 4242
 ```
 {% endcode %}
 
 {% code title="Without --append-domain (newer versions) you must supply full FQDNs in the wordlist" overflow="wrap" %}
-```text
+```bash
 gobuster vhost -u http://TARGET_IP -w subs.txt --append-domain
 ```
 {% endcode %}
 
 {% code title="-mc all then filter the common content signature isolates the real vhosts" overflow="wrap" %}
-```text
+```bash
 feroxbuster -u http://TARGET_IP -H 'Host: FUZZ.target.com' -w subs.txt   (or)   ffuf ... -mc all -fw N
 ```
 {% endcode %}
@@ -316,7 +316,7 @@ feroxbuster -u http://TARGET_IP -H 'Host: FUZZ.target.com' -w subs.txt   (or)   
 {% endcode %}
 
 {% code title="Generate permutations with a tool like gotator/dnsgen, then feed the list to ffuf" overflow="wrap" %}
-```text
+```bash
 ffuf -u http://TARGET_IP/ -H 'Host: FUZZ-dev.target.com' -w subs.txt   (prefix/suffix mutations)
 ```
 {% endcode %}
@@ -346,13 +346,13 @@ Establish the soft-404 baseline: request /thisdoesnotexist-$(date) and read its 
 {% endcode %}
 
 {% code title="Start shallow, review hits, then deepen recursion only into promising branches" overflow="wrap" %}
-```text
+```bash
 ffuf -u https://target.com/FUZZ -w list.txt -ic -mc 200,403 -recursion -recursion-depth 1
 ```
 {% endcode %}
 
 {% code title="Rotate UA and source IP (proxychains/VPN) if the WAF starts returning 429/captcha" overflow="wrap" %}
-```text
+```bash
 ffuf -u https://target.com/FUZZ -w list.txt -p 0.5-1.5 -t 5 -H 'User-Agent: Mozilla/5.0 ...' -timeout 15
 ```
 {% endcode %}

@@ -46,13 +46,13 @@ whois example.com
 {% endcode %}
 
 {% code title="some resolvers limit ANY" overflow="wrap" %}
-```text
+```bash
 dig +nocmd example.com any +noall +answer
 ```
 {% endcode %}
 
 {% code title="email + infra recon" overflow="wrap" %}
-```text
+```bash
 dig +short txt example.com
 ```
 {% endcode %}
@@ -64,7 +64,7 @@ whois -h whois.cymru.com " -v 8.8.8.8"
 {% endcode %}
 
 {% code title="broad sweep" overflow="wrap" %}
-```text
+```bash
 dnsrecon -d example.com -t std
 ```
 {% endcode %}
@@ -76,19 +76,19 @@ dnsrecon -d example.com -t std
 <summary>Subdomains &amp; Certificate Transparency</summary>
 
 {% code title="no traffic to target" overflow="wrap" %}
-```text
+```bash
 curl -s 'https://crt.sh/?q=%25.example.com&output=json' | jq -r '.[].name_value' | sort -u
 ```
 {% endcode %}
 
 {% code title="ProjectDiscovery" overflow="wrap" %}
-```text
+```bash
 subfinder -d example.com -all -silent
 ```
 {% endcode %}
 
 {% code title="thorough recon" overflow="wrap" %}
-```text
+```bash
 amass enum -passive -d example.com
 ```
 {% endcode %}
@@ -118,7 +118,7 @@ holehe user@example.com
 {% endcode %}
 
 {% code title="phishing/user-enum recon" overflow="wrap" %}
-```text
+```bash
 curl -s 'https://api.hunter.io/v2/domain-search?domain=example.com&api_key=KEY'
 ```
 {% endcode %}
@@ -142,19 +142,19 @@ curl -s 'https://api.hunter.io/v2/domain-search?domain=example.com&api_key=KEY'
 {% endcode %}
 
 {% code title="verified-secret detection" overflow="wrap" %}
-```text
+```bash
 trufflehog github --org=exampleorg
 ```
 {% endcode %}
 
 {% code title="cloud-bucket recon" overflow="wrap" %}
-```text
+```bash
 aws s3 ls s3://example-bucket --no-sign-request
 ```
 {% endcode %}
 
 {% code title="GCS equivalent" overflow="wrap" %}
-```text
+```bash
 curl -s 'https://storage.googleapis.com/example-bucket/'
 ```
 {% endcode %}
@@ -166,19 +166,19 @@ curl -s 'https://storage.googleapis.com/example-bucket/'
 <summary>Metadata &amp; EXIF</summary>
 
 {% code title="internal-name + software disclosure" overflow="wrap" %}
-```text
+```bash
 exiftool document.pdf
 ```
 {% endcode %}
 
 {% code title="location intel" overflow="wrap" %}
-```text
+```bash
 exiftool -gps:all -n image.jpg
 ```
 {% endcode %}
 
 {% code title="content discovery" overflow="wrap" %}
-```text
+```bash
 curl -s https://example.com/sitemap.xml | grep -oE 'https?://[^<]+'
 ```
 {% endcode %}

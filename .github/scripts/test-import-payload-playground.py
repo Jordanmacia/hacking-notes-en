@@ -44,6 +44,26 @@ class ImportTests(unittest.TestCase):
     def test_installed_catalog(self):
         migration.verify_installed()
 
+    def test_highlighting_does_not_confuse_embedded_languages(self):
+        for code, slug, expected in [
+            ("python3 -c 'import socket'", "reverse-shells", "bash"),
+            ("php -r 'echo 1;'", "reverse-shells", "bash"),
+            ('curl -d "<script>alert(1)</script>" https://example.com', "xss", "bash"),
+            ('<?php echo 1; ?>', "web-shells", "php"),
+            ('<img src=x onerror=alert(1)>', "xss", "html"),
+            ('<?xml version="1.0"?><root/>', "xxe", "xml"),
+            ('GET / HTTP/1.1\nHost: example.com', "ssrf", "http"),
+            ('{"action":"ping"}', "websocket", "json"),
+            ('import socket\ns = socket.socket()', "reverse-shells", "python"),
+            ('$c = New-Object System.Net.Sockets.TCPClient', "reverse-shells", "powershell"),
+            ("' OR 1=1--", "sql-injection", "sql"),
+            ('%3Cscript%3Ealert(1)', "xss", "text"),
+            ('https://example.com/', "open-redirect", "text"),
+            ('Proxy > Repeater > Send', "burp-suite-tips", "text"),
+        ]:
+            with self.subTest(code=code):
+                self.assertEqual(migration.code_language(code, slug), expected)
+
 
 if __name__ == "__main__":
     unittest.main()

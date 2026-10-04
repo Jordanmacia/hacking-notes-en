@@ -190,7 +190,7 @@ POST /coupon/validate {"code":"VIP50","min_spend":0}
 <summary>Role, Privilege &amp; Trust Assumptions</summary>
 
 {% code title="Authz decisions based on client-held state" overflow="wrap" %}
-```text
+```http
 Cookie: role=user;  →  Cookie: role=admin;
 ```
 {% endcode %}

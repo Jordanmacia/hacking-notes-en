@@ -40,37 +40,37 @@ Use numeric OIDs if local MIB definitions are unavailable. SNMPv3 examples requi
 <summary>Discovery &amp; Community Strings</summary>
 
 {% code title="Always UDP-scan 161 (and 162 for traps) before assuming a host has no SNMP" overflow="wrap" %}
-```text
+```bash
 nmap -sU -p 161 --open 10.10.10.0/24
 ```
 {% endcode %}
 
 {% code title="Fastest way to find a working community string; tries hundreds/sec" overflow="wrap" %}
-```text
+```bash
 onesixtyone -c /usr/share/seclists/Discovery/SNMP/common-snmp-community-strings.txt 10.10.10.10
 ```
 {% endcode %}
 
 {% code title="Scale community guessing across a whole engagement scope" overflow="wrap" %}
-```text
+```bash
 onesixtyone -i targets.txt -c communities.txt -o found.txt
 ```
 {% endcode %}
 
 {% code title="public (read) and private (read-write) are the classic vendor defaults" overflow="wrap" %}
-```text
+```bash
 snmpwalk -v2c -c public 10.10.10.10 1.3.6.1.2.1.1.1.0
 ```
 {% endcode %}
 
 {% code title="Useful when onesixtyone is unavailable; slower but flexible" overflow="wrap" %}
-```text
+```bash
 hydra -P communities.txt -v target snmp
 ```
 {% endcode %}
 
 {% code title="snmp-brute auto-uses nselib/data/snmpcommunities.lst if no list is given" overflow="wrap" %}
-```text
+```bash
 nmap -sU -p 161 --script snmp-brute --script-args snmp-brute.communitiesdb=communities.txt 10.10.10.10
 ```
 {% endcode %}
@@ -88,43 +88,43 @@ Common defaults: public, private, manager, cisco, admin, secret, community, writ
 <summary>Walking the Tree (snmpwalk)</summary>
 
 {% code title="Pipe to a file; output can be huge on routers and switches" overflow="wrap" %}
-```text
+```bash
 snmpwalk -v2c -c public 10.10.10.10
 ```
 {% endcode %}
 
 {% code title="v1 is slower (no GETBULK) but maximally compatible with old gear" overflow="wrap" %}
-```text
+```bash
 snmpwalk -v1 -c public 10.10.10.10 .1
 ```
 {% endcode %}
 
 {% code title="Prefer bulkwalk on switches/routers to cut walk time drastically" overflow="wrap" %}
-```text
+```bash
 snmpbulkwalk -v2c -c public 10.10.10.10
 ```
 {% endcode %}
 
 {% code title="-Oa avoids the &#x27;Hex-STRING:&#x27; formatting that hides readable text" overflow="wrap" %}
-```text
+```bash
 snmpwalk -v2c -c public -Oa 10.10.10.10 1.3.6.1.2.1.25.4.2.1.2
 ```
 {% endcode %}
 
 {% code title="Extend objects can leak command output or enable RCE if writable" overflow="wrap" %}
-```text
+```bash
 snmpwalk -v2c -c public 10.10.10.10 NET-SNMP-EXTEND-MIB::nsExtendObjects
 ```
 {% endcode %}
 
 {% code title="v3 levels: noAuthNoPriv, authNoPriv, authPriv (full security)" overflow="wrap" %}
-```text
+```bash
 snmpwalk -v3 -l authPriv -u admin -a SHA -A authPass -x AES -X privPass 10.10.10.10
 ```
 {% endcode %}
 
 {% code title="Embedded devices store admin passwords in walkable config MIBs" overflow="wrap" %}
-```text
+```bash
 snmpwalk ... 2>/dev/null | grep -iE 'pass|pwd|secret|key|cred'
 ```
 {% endcode %}
@@ -190,7 +190,7 @@ snmpwalk ... 2>/dev/null | grep -iE 'pass|pwd|secret|key|cred'
 <summary>Targeted Queries &amp; Reverse Lookups</summary>
 
 {% code title="Lower noise than a full walk; ideal for confirming specific values" overflow="wrap" %}
-```text
+```bash
 snmpget -v2c -c public 10.10.10.10 1.3.6.1.2.1.1.1.0
 ```
 {% endcode %}
@@ -208,7 +208,7 @@ snmptranslate -On SNMPv2-MIB::sysDescr.0
 {% endcode %}
 
 {% code title="Requires the relevant MIB; otherwise use the numeric OID" overflow="wrap" %}
-```text
+```bash
 snmpwalk -c public -v1 10.10.10.10 hrSWInstalledName
 ```
 {% endcode %}
@@ -220,7 +220,7 @@ braa public@10.10.10.10:.1.3.6.*
 {% endcode %}
 
 {% code title="-Cc (do not check increasing OIDs) rescues partial walks" overflow="wrap" %}
-```text
+```bash
 snmpwalk -v2c -c public -Cc 10.10.10.10 .1
 ```
 {% endcode %}
@@ -250,13 +250,13 @@ snmp-check 10.10.10.10 | grep -A20 'User accounts'
 {% endcode %}
 
 {% code title="Add snmp-interfaces and snmp-win32-software for fuller coverage" overflow="wrap" %}
-```text
+```bash
 nmap -sU -p 161 --script snmp-info,snmp-sysdescr,snmp-processes,snmp-win32-users,snmp-netstat 10.10.10.10
 ```
 {% endcode %}
 
 {% code title="Shares and service names often reveal high-value targets" overflow="wrap" %}
-```text
+```bash
 nmap -sU -p 161 --script snmp-win32-services,snmp-win32-shares 10.10.10.10
 ```
 {% endcode %}
@@ -298,7 +298,7 @@ snmpset -v2c -c private 10.10.10.10 'nsExtendStatus."command"' = createAndGo nsE
 {% endcode %}
 
 {% code title="vacmAccessTable reveals exactly how far each community reaches" overflow="wrap" %}
-```text
+```bash
 snmpwalk -v2c -c private 10.10.10.10 1.3.6.1.6.3.16.1.2
 ```
 {% endcode %}

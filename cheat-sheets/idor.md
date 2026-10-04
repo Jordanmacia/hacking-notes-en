@@ -148,7 +148,7 @@ Change GET param and POST body to different IDs
 {% endcode %}
 
 {% code title="URL override header IDOR" overflow="wrap" %}
-```text
+```http
 X-Original-URL: /api/admin/users/1
 ```
 {% endcode %}
