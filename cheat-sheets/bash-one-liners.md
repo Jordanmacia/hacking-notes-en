@@ -2,7 +2,7 @@
 title: Bash One-Liners
 description: >-
   Concise Bash commands for common enumeration, file handling, and network tasks.
-icon: regex
+icon: terminal
 layout:
   width: default
   title:

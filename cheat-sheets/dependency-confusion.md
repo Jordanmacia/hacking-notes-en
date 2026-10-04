@@ -2,7 +2,7 @@
 title: Dependency Confusion
 description: >-
   Dependency confusion risks when package managers resolve public packages unexpectedly.
-icon: keyhole
+icon: link
 layout:
   width: default
   title:

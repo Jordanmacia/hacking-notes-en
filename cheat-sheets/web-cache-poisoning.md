@@ -2,7 +2,7 @@
 title: Web Cache Poisoning
 description: >-
   Web cache poisoning caused by unkeyed inputs and inconsistent cache behavior.
-icon: poison
+icon: flask
 layout:
   width: default
   title:

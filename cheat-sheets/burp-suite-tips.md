@@ -2,7 +2,7 @@
 title: Burp Suite
 description: >-
   Burp Suite workflow notes for intercepting, modifying, and analyzing web traffic.
-icon: tunnel
+icon: bug
 layout:
   width: default
   title:

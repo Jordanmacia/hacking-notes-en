@@ -2,7 +2,7 @@
 title: Cloud Attacks
 description: >-
   Common cloud attack paths across identities, metadata services, storage, and permissions.
-icon: cloud-shield
+icon: cloud
 layout:
   width: default
   title:
