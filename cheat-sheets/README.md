@@ -27,7 +27,7 @@ layout:
 
 # Cheat Sheets
 
-> Browse **97 cheat sheets** organized by attack surface, platform, and tool.
+> Quick-reference collection for web security, reconnaissance, exploitation, post-exploitation, cloud, and security tools.
 
 ## Web Injection & Client-Side
 
