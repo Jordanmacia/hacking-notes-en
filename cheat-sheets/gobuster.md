@@ -37,73 +37,41 @@ Gobuster checks candidate resource names against HTTP or DNS responses. Choose i
 
 <details open>
 
-<summary>HTTP Resource Discovery</summary>
+<summary>Directory Mode (dir)</summary>
 
-{% code title="Review mode-specific flags" overflow="wrap" %}
-```bash
-gobuster dir --help
+{% code title="Basic directory scan" overflow="wrap" %}
+```text
+gobuster dir -u http://target.com -w /usr/share/seclists/Discovery/Web-Content/common.txt
 ```
 {% endcode %}
 
-{% code title="Search a path wordlist" overflow="wrap" %}
-```bash
-gobuster dir -u 'https://app.example.test/' -w paths.txt
+{% code title="Scan with file extensions" overflow="wrap" %}
+```text
+gobuster dir -u http://target.com -w wordlist.txt -x php,html,txt,bak,zip
 ```
 {% endcode %}
 
-{% code title="Include extension variants" overflow="wrap" %}
-```bash
-gobuster dir -u 'https://app.example.test/' -w names.txt -x json,txt,bak
+{% code title="Show specific status codes only" overflow="wrap" %}
+```text
+gobuster dir -u http://target.com -w wordlist.txt -s 200,204,301,302,307,403
 ```
 {% endcode %}
 
-{% code title="Filter a wildcard response length" overflow="wrap" %}
-```bash
-gobuster dir -u 'https://app.example.test/' -w paths.txt --exclude-length 1420
+{% code title="Blacklist (hide) specific status codes" overflow="wrap" %}
+```text
+gobuster dir -u http://target.com -w wordlist.txt -b 404,500
 ```
 {% endcode %}
 
-Do not automatically treat every redirect as a distinct resource.
-
-{% code title="Retain redirect responses" overflow="wrap" %}
-```bash
-gobuster dir -u 'https://app.example.test/' -w paths.txt -b 404
+{% code title="Use 50 threads" overflow="wrap" %}
+```text
+gobuster dir -u http://target.com -w wordlist.txt -t 50
 ```
 {% endcode %}
 
-</details>
-
-<details open>
-
-<summary>Authentication and Request Control</summary>
-
-{% code title="Supply an application session" overflow="wrap" %}
-```bash
-gobuster dir -u 'https://app.example.test/' -w paths.txt -c 'session=REPLACE_SESSION'
-```
-{% endcode %}
-
-{% code title="Set a bearer header" overflow="wrap" %}
-```bash
-gobuster dir -u 'https://api.example.test/' -w paths.txt -H 'Authorization: Bearer REPLACE_TOKEN'
-```
-{% endcode %}
-
-{% code title="Route through an HTTP proxy" overflow="wrap" %}
-```bash
-gobuster dir -u 'https://app.example.test/' -w paths.txt --proxy 'http://127.0.0.1:8080'
-```
-{% endcode %}
-
-{% code title="Limit worker concurrency" overflow="wrap" %}
-```bash
-gobuster dir -u 'https://app.example.test/' -w paths.txt -t 5 --delay 200ms
-```
-{% endcode %}
-
-{% code title="Save a discovery run" overflow="wrap" %}
-```bash
-gobuster dir -u 'https://app.example.test/' -w paths.txt -o evidence/gobuster.txt
+{% code title="Save output to file" overflow="wrap" %}
+```text
+gobuster dir -u http://target.com -w wordlist.txt -o results.txt
 ```
 {% endcode %}
 
@@ -111,37 +79,149 @@ gobuster dir -u 'https://app.example.test/' -w paths.txt -o evidence/gobuster.tx
 
 <details open>
 
-<summary>DNS and Virtual Hosts</summary>
+<summary>DNS Subdomain Mode (dns)</summary>
 
-{% code title="Search subdomain candidates" overflow="wrap" %}
-```bash
-gobuster dns -d example.test -w subdomains.txt
+{% code title="Subdomain enumeration" overflow="wrap" %}
+```text
+gobuster dns -d target.com -w /usr/share/seclists/Discovery/DNS/subdomains-top1million-5000.txt
 ```
 {% endcode %}
 
-{% code title="Use an internal DNS server" overflow="wrap" %}
-```bash
-gobuster dns -d example.test -w subdomains.txt -r 192.0.2.53
+{% code title="Show CNAME records (useful for subdomain takeover)" overflow="wrap" %}
+```text
+gobuster dns -d target.com -w subdomains.txt --show-cname
 ```
 {% endcode %}
 
-{% code title="Include resolved addresses" overflow="wrap" %}
-```bash
-gobuster dns -d example.test -w subdomains.txt -i
+{% code title="Use specific DNS resolver (Google DNS)" overflow="wrap" %}
+```text
+gobuster dns -d target.com -w subdomains.txt -r 8.8.8.8
 ```
 {% endcode %}
 
-{% code title="Append the virtual-host domain" overflow="wrap" %}
-```bash
-gobuster vhost -u 'http://example.test/' -w hosts.txt --append-domain
+{% code title="Use 100 threads for faster enumeration" overflow="wrap" %}
+```text
+gobuster dns -d target.com -w subdomains.txt -t 100
 ```
 {% endcode %}
 
-Compare a candidate with a random Host header before confirming it.
+</details>
 
-{% code title="Remove default virtual-host pages" overflow="wrap" %}
-```bash
-gobuster vhost -u 'http://example.test/' -w hosts.txt --append-domain --exclude-length 1420
+<details open>
+
+<summary>VHost Mode (vhost)</summary>
+
+{% code title="Virtual host discovery via Host header" overflow="wrap" %}
+```text
+gobuster vhost -u http://target.com -w subdomains.txt
+```
+{% endcode %}
+
+{% code title="Append base domain to each word (word.target.com)" overflow="wrap" %}
+```text
+gobuster vhost -u http://target.com -w subdomains.txt --append-domain
+```
+{% endcode %}
+
+{% code title="VHost fuzzing against IP address" overflow="wrap" %}
+```text
+gobuster vhost -u http://10.10.10.10 -w subdomains.txt -H "Host: FUZZ.target.com"
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>Fuzz Mode (fuzz)</summary>
+
+{% code title="Fuzz URL parameter value" overflow="wrap" %}
+```text
+gobuster fuzz -u "http://target.com/page?id=FUZZ" -w ids.txt
+```
+{% endcode %}
+
+{% code title="Fuzz path segment" overflow="wrap" %}
+```text
+gobuster fuzz -u "http://target.com/FUZZ/page" -w wordlist.txt
+```
+{% endcode %}
+
+{% code title="Fuzz custom header value" overflow="wrap" %}
+```text
+gobuster fuzz -u http://target.com -H "X-FUZZ: test" -w headers.txt
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>Authentication &amp; Options</summary>
+
+{% code title="Add cookie for authentication" overflow="wrap" %}
+```text
+gobuster dir -u http://target.com -w wordlist.txt -c "session=abc123"
+```
+{% endcode %}
+
+{% code title="Add Authorization header" overflow="wrap" %}
+```text
+gobuster dir -u http://target.com -w wordlist.txt -H "Authorization: Bearer eyJ..."
+```
+{% endcode %}
+
+{% code title="HTTP Basic authentication" overflow="wrap" %}
+```text
+gobuster dir -u http://target.com -w wordlist.txt -U admin -P password
+```
+{% endcode %}
+
+{% code title="Skip TLS certificate verification" overflow="wrap" %}
+```text
+gobuster dir -u http://target.com -w wordlist.txt -k
+```
+{% endcode %}
+
+{% code title="Use proxy (Burp Suite)" overflow="wrap" %}
+```text
+gobuster dir -u http://target.com -w wordlist.txt -p http://127.0.0.1:8080
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>Common Wordlists</summary>
+
+{% code title="Common files and directories (~4k entries)" overflow="wrap" %}
+```text
+/usr/share/seclists/Discovery/Web-Content/common.txt
+```
+{% endcode %}
+
+{% code title="Large directory list (~62k entries)" overflow="wrap" %}
+```text
+/usr/share/seclists/Discovery/Web-Content/raft-large-directories.txt
+```
+{% endcode %}
+
+{% code title="Top 5000 subdomains" overflow="wrap" %}
+```text
+/usr/share/seclists/Discovery/DNS/subdomains-top1million-5000.txt
+```
+{% endcode %}
+
+{% code title="DirBuster medium list (~220k entries)" overflow="wrap" %}
+```text
+/usr/share/wordlists/dirbuster/directory-list-2.3-medium.txt
+```
+{% endcode %}
+
+{% code title="API endpoint wordlist" overflow="wrap" %}
+```text
+/usr/share/seclists/Discovery/Web-Content/api/objects.txt
 ```
 {% endcode %}
 

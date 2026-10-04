@@ -1,6 +1,8 @@
 # Cheat sheet maintenance
 
-The catalog uses independently authored examples and explanations. Payload Playground is a topic reference, not a text import feed. Its full selection and prose are not mirrored. Syntax and context are checked against tool or platform documentation when available.
+All 97 pages now contain the complete payload selection recovered from the owner's Payload Playground site: 3,149 entries in 553 categories. Page introductions and navigation metadata remain original to this repository. Technical block labels come from the source; no additional examples are included. Source templates, partial tokens and invalid test cases are deliberately retained, not silently repaired.
+
+Run `python .github/scripts/import-payload-playground.py --verify` to compare every code block and category with `payload-playground-source.json`. The source bundle retains exact decoded payloads and retrieval hashes. Markdown uses Unicode escapes for one lone UTF-16 surrogate and one NUL character, and logical LF line endings for four source CRLF entries; these display-only conversions are explicitly checked. This verifies source fidelity, not runtime correctness. See `source-recovery.md` for recovery and migration details.
 
 Keep page titles, icons, slugs, README card order and SUMMARY links stable. Use an original introduction, open details groups and titled GitBook code blocks. Commands shown in pages are documentation; validation never runs them.
 

@@ -37,35 +37,35 @@ OSINT reconnaissance correlates publicly available information to understand an 
 
 <details open>
 
-<summary>Domain and Infrastructure Clues</summary>
+<summary>Domain, DNS &amp; ASN</summary>
 
-{% code title="Inspect registration data with RDAP" overflow="wrap" %}
-```bash
-curl --silent --show-error 'https://rdap.org/domain/example.com'
+{% code title="start of domain recon" overflow="wrap" %}
+```text
+whois example.com
 ```
 {% endcode %}
 
-{% code title="Read published contact guidance" overflow="wrap" %}
-```bash
-curl --silent --show-error 'https://www.example.com/.well-known/security.txt'
+{% code title="some resolvers limit ANY" overflow="wrap" %}
+```text
+dig +nocmd example.com any +noall +answer
 ```
 {% endcode %}
 
-{% code title="Inspect mail-routing records" overflow="wrap" %}
-```bash
-dig example.com MX +noall +answer
+{% code title="email + infra recon" overflow="wrap" %}
+```text
+dig +short txt example.com
 ```
 {% endcode %}
 
-{% code title="Inspect sender-policy records" overflow="wrap" %}
-```bash
-dig example.com TXT +noall +answer
+{% code title="ASN pivoting" overflow="wrap" %}
+```text
+whois -h whois.cymru.com " -v 8.8.8.8"
 ```
 {% endcode %}
 
-{% code title="Inspect certificate identity fields" overflow="wrap" %}
-```bash
-openssl s_client -connect example.com:443 -servername example.com </dev/null 2>/dev/null | openssl x509 -noout -subject -issuer -dates -ext subjectAltName
+{% code title="broad sweep" overflow="wrap" %}
+```text
+dnsrecon -d example.com -t std
 ```
 {% endcode %}
 
@@ -73,41 +73,29 @@ openssl s_client -connect example.com:443 -servername example.com </dev/null 2>/
 
 <details open>
 
-<summary>Public Code and Identity Leads</summary>
+<summary>Subdomains &amp; Certificate Transparency</summary>
 
-{% code title="Search public code for domain references" overflow="wrap" %}
+{% code title="no traffic to target" overflow="wrap" %}
 ```text
-site:github.com "example.com"
+curl -s 'https://crt.sh/?q=%25.example.com&output=json' | jq -r '.[].name_value' | sort -u
 ```
 {% endcode %}
 
-{% code title="Search public documents for a named product" overflow="wrap" %}
+{% code title="ProjectDiscovery" overflow="wrap" %}
 ```text
-site:example.com filetype:pdf "Example Portal"
+subfinder -d example.com -all -silent
 ```
 {% endcode %}
 
-A positive username match does not establish the account's owner.
-
-{% code title="Investigate username reuse" overflow="wrap" %}
-```bash
-sherlock example_handle
+{% code title="thorough recon" overflow="wrap" %}
+```text
+amass enum -passive -d example.com
 ```
 {% endcode %}
 
-Metadata may describe a template author rather than the document's current author.
-
-{% code title="Extract document metadata" overflow="wrap" %}
-```bash
-exiftool -a -G1 -s public-report.pdf
-```
-{% endcode %}
-
-Commit names and email addresses can be spoofed or copied.
-
-{% code title="Inspect Git attribution in a public clone" overflow="wrap" %}
-```bash
-git log --format='%an <%ae>' | sort -u
+{% code title="quick coverage" overflow="wrap" %}
+```text
+assetfinder --subs-only example.com
 ```
 {% endcode %}
 
@@ -115,39 +103,83 @@ git log --format='%an <%ae>' | sort -u
 
 <details open>
 
-<summary>Correlation and Evidence Quality</summary>
+<summary>People, Email &amp; Breach Data</summary>
 
-{% code title="Record one asset observation" overflow="wrap" %}
+{% code title="footprinting" overflow="wrap" %}
 ```text
-Asset: portal.example.com
-Source: certificate SAN
-Observed at: YYYY-MM-DDTHH:MM:SSZ
-Direct evidence: hostname in certificate
-Inference: possible organization service
-Confidence: unconfirmed until current DNS and application checks
+theHarvester -d example.com -b all
 ```
 {% endcode %}
 
-{% code title="Compare current DNS with an older lead" overflow="wrap" %}
-```bash
-dig portal.example.com A +noall +answer
-dig portal.example.com CNAME +noall +answer
-```
-{% endcode %}
-
-{% code title="Hash downloaded source evidence" overflow="wrap" %}
-```bash
-sha256sum public-report.pdf
-```
-{% endcode %}
-
-{% code title="Keep conflicting observations visible" overflow="wrap" %}
+{% code title="requires the email" overflow="wrap" %}
 ```text
-Source A claim
-Source B claim
-Publication and collection dates
-Potential stale or copied information
-Additional evidence needed to resolve the conflict
+holehe user@example.com
+```
+{% endcode %}
+
+{% code title="phishing/user-enum recon" overflow="wrap" %}
+```text
+curl -s 'https://api.hunter.io/v2/domain-search?domain=example.com&api_key=KEY'
+```
+{% endcode %}
+
+{% code title="authorized engagements only" overflow="wrap" %}
+```text
+# HaveIBeenPwned: check breach exposure for known accounts (with API key)
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>Code &amp; Cloud Recon</summary>
+
+{% code title="GitHub code search" overflow="wrap" %}
+```text
+# GitHub dork: org:exampleorg "password" OR filename:.env
+```
+{% endcode %}
+
+{% code title="verified-secret detection" overflow="wrap" %}
+```text
+trufflehog github --org=exampleorg
+```
+{% endcode %}
+
+{% code title="cloud-bucket recon" overflow="wrap" %}
+```text
+aws s3 ls s3://example-bucket --no-sign-request
+```
+{% endcode %}
+
+{% code title="GCS equivalent" overflow="wrap" %}
+```text
+curl -s 'https://storage.googleapis.com/example-bucket/'
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>Metadata &amp; EXIF</summary>
+
+{% code title="internal-name + software disclosure" overflow="wrap" %}
+```text
+exiftool document.pdf
+```
+{% endcode %}
+
+{% code title="location intel" overflow="wrap" %}
+```text
+exiftool -gps:all -n image.jpg
+```
+{% endcode %}
+
+{% code title="content discovery" overflow="wrap" %}
+```text
+curl -s https://example.com/sitemap.xml | grep -oE 'https?://[^<]+'
 ```
 {% endcode %}
 

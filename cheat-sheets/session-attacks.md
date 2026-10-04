@@ -37,77 +37,126 @@ Session attacks exploit weaknesses in how an application creates, binds, rotates
 
 <details open>
 
-<summary>Creation and Rotation</summary>
+<summary>Session Fixation</summary>
 
-{% code title="Capture pre-login session state" overflow="wrap" %}
-```bash
-curl -i -c before-login.txt 'https://app.example/login'
-```
-{% endcode %}
-
-Record the identifier and attributes before authentication.
-
-{% code title="Compare the post-login identifier" overflow="wrap" %}
+{% code title="core fixation test" overflow="wrap" %}
 ```text
-Pre-login session ID -> authenticate test account -> post-login session ID
+Set a known session ID before login, then authenticate
 ```
 {% endcode %}
 
-Rotation prevents a known anonymous session ID from becoming a usable authenticated identifier.
-
-{% code title="Try the original identifier after login" overflow="wrap" %}
-```bash
-curl -i 'https://app.example/api/whoami' -b before-login.txt
-```
-{% endcode %}
-
-A rotation is meaningful only if the original identifier no longer grants authenticated access.
-
-{% code title="Compare independent login sessions" overflow="wrap" %}
+{% code title="delivery of the fixed ID" overflow="wrap" %}
 ```text
-Login on browser A -> login on browser B -> compare identifiers and access
+Cookie: SESSIONID=attacker_known_value
 ```
 {% endcode %}
 
-Separate logins should not unexpectedly share a predictable identifier.
+{% code title="confirmation step" overflow="wrap" %}
+```text
+Compare SESSIONID before vs after login
+```
+{% endcode %}
 
 </details>
 
 <details open>
 
-<summary>Invalidation and Binding</summary>
+<summary>Weak &amp; Predictable Session IDs</summary>
 
-{% code title="Replay after logout" overflow="wrap" %}
-```bash
-curl -i 'https://app.example/api/whoami' -H 'Cookie: session=PRE_LOGOUT_SESSION'
-```
-{% endcode %}
-
-Browser cookie removal alone is not server-side revocation.
-
-{% code title="Check password-change invalidation" overflow="wrap" %}
+{% code title="randomness analysis" overflow="wrap" %}
 ```text
-Create sessions A and B -> change password in A -> read whoami in B
+Collect 100+ tokens and analyze entropy (Burp Sequencer)
 ```
 {% endcode %}
 
-Compare behavior against the application's promised session-revocation policy.
-
-{% code title="Check idle and absolute expiry" overflow="wrap" %}
+{% code title="structure inspection" overflow="wrap" %}
 ```text
-Fresh session -> idle until configured timeout -> protected read
-Active session -> pass absolute lifetime -> protected read
+Decode the token (base64 / hex)
 ```
 {% endcode %}
 
-A refreshed cookie expiry and a server-side expiry are distinct controls.
-
-{% code title="Compare privilege transitions" overflow="wrap" %}
+{% code title="predictability test" overflow="wrap" %}
 ```text
-Ordinary login -> elevate with password/MFA -> reuse earlier session state
+Increment/decrement a numeric session or 'remember-me' token
 ```
 {% endcode %}
 
-Check that elevated privileges are not accidentally attached to an old or low-assurance session.
+</details>
+
+<details open>
+
+<summary>Cookie Attributes &amp; Scope</summary>
+
+{% code title="the secure default" overflow="wrap" %}
+```text
+Set-Cookie: id=...; HttpOnly; Secure; SameSite=Lax
+```
+{% endcode %}
+
+{% code title="XSS impact amplifier" overflow="wrap" %}
+```text
+Check for missing HttpOnly on the session cookie
+```
+{% endcode %}
+
+{% code title="scope abuse" overflow="wrap" %}
+```text
+Domain=.example.com (overly broad scope)
+```
+{% endcode %}
+
+{% code title="pairs with CSRF testing" overflow="wrap" %}
+```text
+SameSite=None — test CSRF reachability
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>Cookie Injection &amp; Tossing</summary>
+
+{% code title="subdomain trust abuse" overflow="wrap" %}
+```text
+document.cookie='session=evil; domain=.example.com; path=/'
+```
+{% endcode %}
+
+{% code title="the hardening fix" overflow="wrap" %}
+```text
+__Host-session=...; Secure; Path=/ (no Domain)
+```
+{% endcode %}
+
+{% code title="edge-case DoS/logic" overflow="wrap" %}
+```text
+Send many junk cookies to evict the real one (cookie jar overflow)
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>Logout &amp; Invalidation</summary>
+
+{% code title="broken server-side invalidation" overflow="wrap" %}
+```text
+Replay the session token after clicking logout
+```
+{% endcode %}
+
+{% code title="session-not-revoked" overflow="wrap" %}
+```text
+Use an old token after a password change
+```
+{% endcode %}
+
+{% code title="JWT-specific pitfall" overflow="wrap" %}
+```text
+Reuse a JWT after 'logout'
+```
+{% endcode %}
 
 </details>

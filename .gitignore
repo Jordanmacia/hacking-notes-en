@@ -1,0 +1,3 @@
+# Owner-site recovery evidence is local, not published GitBook content.
+/.local/payload-playground-*/
+__pycache__/

@@ -37,35 +37,35 @@ Reverse engineering infers a program's behavior from its code and data. Start wi
 
 <details open>
 
-<summary>Static Inventory</summary>
+<summary>Static Triage</summary>
 
-{% code title="Identify the file format and architecture" overflow="wrap" %}
-```bash
-file ./sample
+{% code title="first command" overflow="wrap" %}
+```text
+file ./binary
 ```
 {% endcode %}
 
-{% code title="Read ELF entry point and type" overflow="wrap" %}
-```bash
-readelf -h ./sample
+{% code title="quick wins" overflow="wrap" %}
+```text
+strings -n 6 ./binary
 ```
 {% endcode %}
 
-{% code title="Inspect linked-library requirements without running the binary" overflow="wrap" %}
-```bash
-readelf -d ./sample | grep NEEDED
+{% code title="pwn" overflow="wrap" %}
+```text
+checksec --file=./binary
 ```
 {% endcode %}
 
-{% code title="Inspect symbols and imports" overflow="wrap" %}
-```bash
-readelf -Ws ./sample
+{% code title="no GUI needed" overflow="wrap" %}
+```text
+objdump -d -M intel ./binary | less
 ```
 {% endcode %}
 
-{% code title="Extract printable strings with file offsets" overflow="wrap" %}
-```bash
-strings -a -t x ./sample
+{% code title="ELF internals" overflow="wrap" %}
+```text
+readelf -a ./binary
 ```
 {% endcode %}
 
@@ -73,39 +73,29 @@ strings -a -t x ./sample
 
 <details open>
 
-<summary>Code and Data Relationships</summary>
+<summary>Disassemblers &amp; Decompilers</summary>
 
-{% code title="Disassemble with Intel syntax" overflow="wrap" %}
-```bash
-objdump -d -M intel ./sample
-```
-{% endcode %}
-
-{% code title="Inspect one symbol when available" overflow="wrap" %}
-```bash
-objdump -d -M intel --disassemble=main ./sample
-```
-{% endcode %}
-
-{% code title="Inspect a read-only data section" overflow="wrap" %}
-```bash
-objdump -s -j .rodata ./sample
-```
-{% endcode %}
-
-{% code title="Inspect relocations" overflow="wrap" %}
-```bash
-readelf -r ./sample
-```
-{% endcode %}
-
-{% code title="Follow a static-analysis lead" overflow="wrap" %}
+{% code title="best free decompiler" overflow="wrap" %}
 ```text
-Interesting string or imported function
-Cross-reference to using instruction
-Containing function and callers
-Input source and comparison logic
-Success and failure branches
+ghidra
+```
+{% endcode %}
+
+{% code title="CLI RE" overflow="wrap" %}
+```text
+r2 -A ./binary
+```
+{% endcode %}
+
+{% code title="inside r2" overflow="wrap" %}
+```text
+[r2] s main; VV
+```
+{% endcode %}
+
+{% code title="xref hunting" overflow="wrap" %}
+```text
+[r2] axt @ sym.target
 ```
 {% endcode %}
 
@@ -113,50 +103,65 @@ Success and failure branches
 
 <details open>
 
-<summary>Debugger Confirmation</summary>
+<summary>Dynamic Analysis</summary>
 
-Run unfamiliar binaries only in the prepared analysis environment.
-
-{% code title="Open the program in GDB" overflow="wrap" %}
-```bash
-gdb -q ./sample
+{% code title="runtime" overflow="wrap" %}
+```text
+gdb -q ./binary
 ```
 {% endcode %}
 
-{% code title="Inspect instructions at the current location" overflow="wrap" %}
+{% code title="pinpoint logic" overflow="wrap" %}
 ```text
-set disassembly-flavor intel
-starti
-x/10i $pc
+[gdb] b *main+42 ; run ; info registers
 ```
 {% endcode %}
 
-{% code title="Break on a known comparison function" overflow="wrap" %}
+{% code title="memory inspection" overflow="wrap" %}
 ```text
-break strcmp
-run
-info registers
+[gdb] x/20gx $rsp
 ```
 {% endcode %}
 
-These registers assume the System V AMD64 calling convention, not Windows x64.
-
-{% code title="Inspect comparison arguments on x86-64 Linux" overflow="wrap" %}
+{% code title="often reveals the flag/key" overflow="wrap" %}
 ```text
-x/s $rdi
-x/s $rsi
+ltrace ./binary
 ```
 {% endcode %}
 
-{% code title="Record inferred behavior precisely" overflow="wrap" %}
+{% code title="behavior" overflow="wrap" %}
 ```text
-Function or address
-Observed inputs
-Relevant branch condition
-Output or side effect
-Calling convention
-What was confirmed dynamically
-What remains inferred
+strace -f ./binary
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>Patching &amp; Anti-Analysis</summary>
+
+{% code title="binary patching" overflow="wrap" %}
+```text
+r2 -w ./binary
+```
+{% endcode %}
+
+{% code title="live bypass" overflow="wrap" %}
+```text
+[gdb] set $eax = 1
+```
+{% endcode %}
+
+{% code title="common packer" overflow="wrap" %}
+```text
+upx -d ./packed_binary
+```
+{% endcode %}
+
+{% code title="anti-debug" overflow="wrap" %}
+```text
+# Defeat ptrace anti-debug: LD_PRELOAD a stub ptrace() returning 0
 ```
 {% endcode %}
 

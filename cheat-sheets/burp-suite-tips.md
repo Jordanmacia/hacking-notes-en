@@ -37,58 +37,47 @@ Burp Suite provides an intercepting proxy and tools for editing, replaying, and 
 
 <details open>
 
-<summary>Capture and Replay</summary>
+<summary>Proxy &amp; Shortcuts</summary>
 
-Export the Burp CA certificate as PEM for this client.
-
-{% code title="Send a request through the local listener" overflow="wrap" %}
-```bash
-curl --proxy 'http://127.0.0.1:8080' --cacert burp-ca.pem 'https://app.example.test/profile'
-```
-{% endcode %}
-
-{% code title="Replay a baseline request in Repeater" overflow="wrap" %}
-```http
-GET /api/items/17 HTTP/1.1
-Host: app.example.test
-Accept: application/json
-Cookie: session=REPLACE_SESSION
-
-
-```
-{% endcode %}
-
-Send baseline and variant with the same account; compare authorization and response contents.
-
-{% code title="Compare another object identifier" overflow="wrap" %}
-```http
-GET /api/items/18 HTTP/1.1
-Host: app.example.test
-Accept: application/json
-Cookie: session=REPLACE_SESSION
-
-
-```
-{% endcode %}
-
-Let Burp update Content-Length when editing the body.
-
-{% code title="Check a single JSON field" overflow="wrap" %}
-```http
-POST /api/search HTTP/1.1
-Host: app.example.test
-Content-Type: application/json
-
-{"term":"probe","limit":5}
-```
-{% endcode %}
-
-{% code title="Keep a manual replay controlled" overflow="wrap" %}
+{% code title="Send request to Repeater from any tab" overflow="wrap" %}
 ```text
-Proxy > HTTP history > Send to Repeater
-Duplicate the baseline tab
-Change one field
-Send and compare status, body, and timing
+Ctrl+R
+```
+{% endcode %}
+
+{% code title="Send request to Intruder" overflow="wrap" %}
+```text
+Ctrl+I
+```
+{% endcode %}
+
+{% code title="Toggle intercept on/off" overflow="wrap" %}
+```text
+Ctrl+Shift+R
+```
+{% endcode %}
+
+{% code title="Forward intercepted request" overflow="wrap" %}
+```text
+Ctrl+F
+```
+{% endcode %}
+
+{% code title="Forward and intercept next" overflow="wrap" %}
+```text
+Ctrl+Shift+F
+```
+{% endcode %}
+
+{% code title="Drop intercepted request" overflow="wrap" %}
+```text
+Ctrl+Z
+```
+{% endcode %}
+
+{% code title="Intercept the response for a specific request" overflow="wrap" %}
+```text
+Right-click → Do intercept → Response to this request
 ```
 {% endcode %}
 
@@ -96,50 +85,35 @@ Send and compare status, body, and timing
 
 <details open>
 
-<summary>Intruder Placement</summary>
+<summary>Repeater Techniques</summary>
 
-The section signs are Burp insertion-point markers, not literal bytes sent on the wire.
-
-{% code title="Mark one insertion point" overflow="wrap" %}
-```http
-GET /api/items/§17§ HTTP/1.1
-Host: app.example.test
-Cookie: session=REPLACE_SESSION
-
-
+{% code title="Send request (faster than clicking Send)" overflow="wrap" %}
+```text
+Ctrl+Enter
 ```
 {% endcode %}
 
-{% code title="Choose the appropriate attack type" overflow="wrap" %}
+{% code title="Navigate request history" overflow="wrap" %}
 ```text
-Sniper: one payload list; vary one position at a time
-Battering ram: reuse one value at all positions
-Pitchfork: advance multiple lists together
-Cluster bomb: try combinations across lists
+Ctrl+← / Ctrl+→
 ```
 {% endcode %}
 
-{% code title="Set response comparison fields" overflow="wrap" %}
+{% code title="Switch GET↔POST (Burp rewrites body/params)" overflow="wrap" %}
 ```text
-Intruder > Settings > Grep - Match
-Add a stable success or failure phrase
-Inspect matches alongside status and response length
+Right-click → Change request method
 ```
 {% endcode %}
 
-{% code title="Bound concurrent requests" overflow="wrap" %}
+{% code title="Paste a URL directly into Repeater" overflow="wrap" %}
 ```text
-Intruder > Resource pool
-Set maximum concurrent requests
-Set request delay
+Right-click → Paste URL as request
 ```
 {% endcode %}
 
-{% code title="Handle changing session state" overflow="wrap" %}
+{% code title="Parse and edit parameters visually" overflow="wrap" %}
 ```text
-Settings > Sessions > Session handling rules
-Define tools and URL scope
-Use a macro when a request must refresh session data
+Inspector panel → Request attributes
 ```
 {% endcode %}
 
@@ -147,41 +121,143 @@ Use a macro when a request must refresh session data
 
 <details open>
 
-<summary>Encoding and Evidence</summary>
+<summary>Intruder Attack Types</summary>
 
-Different decoding layers may interpret these values differently.
-
-{% code title="Compare raw and encoded delimiters" overflow="wrap" %}
+{% code title="One payload position, one wordlist — cycles through each position sequentially" overflow="wrap" %}
 ```text
-Raw value: probe&mode=wide
-Encoded value: probe%26mode%3Dwide
-Double-encoded value: probe%2526mode%253Dwide
+Sniper
 ```
 {% endcode %}
 
-{% code title="Compare requests in Comparer" overflow="wrap" %}
+{% code title="One wordlist, all positions use same value — brute force single password across all fields" overflow="wrap" %}
 ```text
-Send baseline response to Comparer
-Send variant response to Comparer
-Select Words or Bytes comparison
+Battering Ram
 ```
 {% endcode %}
 
-{% code title="Export a reproducible request" overflow="wrap" %}
+{% code title="Multiple wordlists, parallel — pair username[i] with password[i] (credential stuffing)" overflow="wrap" %}
 ```text
-Repeater request pane > Copy to file
-Store method, path, headers, and body together
-Redact session tokens from the shared evidence copy
+Pitchfork
 ```
 {% endcode %}
 
-{% code title="Identify a useful finding record" overflow="wrap" %}
+{% code title="Multiple wordlists, cartesian product — try all combinations (username × password brute force)" overflow="wrap" %}
 ```text
-Endpoint and HTTP method
-Account used and relevant role
-Single changed input
-Baseline and variant responses
-Expected and observed behavior
+Cluster Bomb
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>Scanner &amp; Active Scan</summary>
+
+{% code title="Active scan a single request for vulnerabilities" overflow="wrap" %}
+```text
+Right-click request → Scan
+```
+{% endcode %}
+
+{% code title="Scan entire site map" overflow="wrap" %}
+```text
+Target → Site map → Right-click domain → Scan
+```
+{% endcode %}
+
+{% code title="Automated crawl + vulnerability scan" overflow="wrap" %}
+```text
+Dashboard → New scan → Crawl and audit
+```
+{% endcode %}
+
+{% code title="Configure scan to focus on specific vuln types" overflow="wrap" %}
+```text
+Scan configuration → Audit checks → SQLi/XSS/Path traversal
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>Match &amp; Replace</summary>
+
+{% code title="Spoof User-Agent to Googlebot for all requests" overflow="wrap" %}
+```text
+Proxy → Match and replace → Add rule: Request header / User-Agent / Mozilla/5.0 → Googlebot/2.1
+```
+{% endcode %}
+
+{% code title="Remove Authorization header to test missing auth" overflow="wrap" %}
+```text
+Request header match: ^Authorization.*$ — replace with empty — bypass token validation
+```
+{% endcode %}
+
+{% code title="Remove clickjacking protection to test embedding" overflow="wrap" %}
+```text
+Response header match: X-Frame-Options → replace with empty
+```
+{% endcode %}
+
+{% code title="Mass-replace privilege flags in all requests" overflow="wrap" %}
+```text
+Request body match: admin=false → replace: admin=true
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>Essential BApp Extensions</summary>
+
+{% code title="High-speed Intruder replacement — race conditions, single-packet attacks, 10k+ req/sec" overflow="wrap" %}
+```text
+Turbo Intruder
+```
+{% endcode %}
+
+{% code title="Test authorization across multiple user roles simultaneously" overflow="wrap" %}
+```text
+AuthMatrix
+```
+{% endcode %}
+
+{% code title="Automatic IDOR/BOLA detection — replay every request as low-priv user" overflow="wrap" %}
+```text
+Autorize
+```
+{% endcode %}
+
+{% code title="Discover hidden/undocumented parameters via header/body/URL fuzzing" overflow="wrap" %}
+```text
+Param Miner
+```
+{% endcode %}
+
+{% code title="Decode/edit/resign JWTs, alg:none attacks, key confusion" overflow="wrap" %}
+```text
+JWT Editor
+```
+{% endcode %}
+
+{% code title="Tag-based encoding directly in requests — great for WAF bypass" overflow="wrap" %}
+```text
+Hackvertor
+```
+{% endcode %}
+
+{% code title="Advanced request/response logging with filtering and grep" overflow="wrap" %}
+```text
+Logger++
+```
+{% endcode %}
+
+{% code title="Detect and exploit HTTP request smuggling (CL.TE, TE.CL, TE.TE)" overflow="wrap" %}
+```text
+HTTP Request Smuggler
 ```
 {% endcode %}
 

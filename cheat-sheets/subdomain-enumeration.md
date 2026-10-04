@@ -37,107 +37,179 @@ Subdomain enumeration collects hostnames beneath a domain and verifies their cur
 
 <details open>
 
-<summary>Passive Name Collection</summary>
+<summary>Passive Sources &amp; CT Logs</summary>
 
-{% code title="Collect passive provider results" overflow="wrap" %}
-```bash
-subfinder -d example.test -silent -o passive.txt
-```
-{% endcode %}
-
-Some providers require API keys; missing credentials reduce coverage.
-
-{% code title="Include additional passive sources" overflow="wrap" %}
-```bash
-subfinder -d example.test -all -silent -o passive-all.txt
-```
-{% endcode %}
-
-{% code title="Process several roots" overflow="wrap" %}
-```bash
-subfinder -dL domains.txt -silent -o passive-multiple.txt
-```
-{% endcode %}
-
-{% code title="Extract subject alternative names" overflow="wrap" %}
-```bash
-openssl s_client -connect example.test:443 -servername example.test </dev/null 2>/dev/null | openssl x509 -noout -ext subjectAltName
-```
-{% endcode %}
-
-{% code title="Normalize an existing hostname list" overflow="wrap" %}
-```bash
-tr '[:upper:]' '[:lower:]' < names.txt | sed 's/\.$//' | sort -u > names-normalized.txt
-```
-{% endcode %}
-
-</details>
-
-<details open>
-
-<summary>DNS Validation</summary>
-
-{% code title="Resolve a candidate with an explicit server" overflow="wrap" %}
-```bash
-dig @192.0.2.53 portal.example.test A +noall +answer
-```
-{% endcode %}
-
-{% code title="Check IPv6 records separately" overflow="wrap" %}
-```bash
-dig portal.example.test AAAA +noall +answer
-```
-{% endcode %}
-
-{% code title="Inspect alias chains" overflow="wrap" %}
-```bash
-dig portal.example.test CNAME +noall +answer
-```
-{% endcode %}
-
-Repeat with more than one random label before filtering wildcard-derived hits.
-
-{% code title="Check random-name wildcard behavior" overflow="wrap" %}
-```bash
-dig probe-7f53-not-real.example.test A +noall +answer
-```
-{% endcode %}
-
-{% code title="Validate a list without hiding negative answers" overflow="wrap" %}
-```bash
-while IFS= read -r host; do printf '\n%s\n' "$host"; dig "$host" A +noall +answer; done < names-normalized.txt
-```
-{% endcode %}
-
-</details>
-
-<details open>
-
-<summary>Application Confirmation</summary>
-
-{% code title="Probe the hostname with correct TLS SNI" overflow="wrap" %}
-```bash
-curl --head --resolve 'portal.example.test:443:192.0.2.20' 'https://portal.example.test/'
-```
-{% endcode %}
-
-{% code title="Compare against the default host" overflow="wrap" %}
-```bash
-curl --include 'http://192.0.2.20/'
-curl --include -H 'Host: portal.example.test' 'http://192.0.2.20/'
-```
-{% endcode %}
-
-A dangling alias alone does not demonstrate that a service can be claimed.
-
-{% code title="Keep observations separate from ownership claims" overflow="wrap" %}
+{% code title="Fast, no API key, often the single best passive source" overflow="wrap" %}
 ```text
-Hostname
-Source and observation date
-Resolver used
-A / AAAA / CNAME answers
-HTTP status and service hints
-Organization ownership evidence
+curl -s "https://crt.sh/?q=%25.example.com&output=json" | jq -r '.[].name_value' | sed 's/\*\.//g' | sort -u
+```
+{% endcode %}
+
+{% code title="Add API keys in ~/.config/subfinder/provider-config.yaml for more results" overflow="wrap" %}
+```text
+subfinder -d example.com -all -recursive -o subfinder.txt
+```
+{% endcode %}
+
+{% code title="Use -config for API keys; -passive avoids active DNS resolution" overflow="wrap" %}
+```text
+amass enum -passive -d example.com -o amass.txt
+```
+{% endcode %}
+
+{% code title="Lightweight; good to chain into a larger pipeline" overflow="wrap" %}
+```text
+assetfinder --subs-only example.com | sort -u > assetfinder.txt
+```
+{% endcode %}
+
+{% code title="Surfaces historical/forgotten subdomains absent from current DNS" overflow="wrap" %}
+```text
+echo example.com | gau --subs | unfurl -u domains | sort -u
+```
+{% endcode %}
+
+{% code title="Alternative CT source when crt.sh is rate-limited or down" overflow="wrap" %}
+```text
+curl -s "https://api.certspotter.com/v1/issuances?domain=example.com&include_subdomains=true&expand=dns_names" | jq -r '.[].dns_names[]' | sort -u
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>Active DNS Brute Force</summary>
+
+{% code title="Use SecLists DNS wordlists (e.g. subdomains-top1million-110000.txt)" overflow="wrap" %}
+```text
+ffuf -w /path/to/subdomains.txt -u https://FUZZ.example.com -mc 200,301,302,403 -of csv -o ffuf.csv
+```
+{% endcode %}
+
+{% code title="Add -i to show resolved IPs; -t tunes thread count" overflow="wrap" %}
+```text
+gobuster dns -d example.com -w /usr/share/seclists/Discovery/DNS/subdomains-top1million-5000.txt -t 50 -o gobuster.txt
+```
+{% endcode %}
+
+{% code title="Pair with a fresh public resolvers list to avoid false positives" overflow="wrap" %}
+```text
+dnsx -d example.com -w /usr/share/seclists/Discovery/DNS/subdomains-top1million-110000.txt -r resolvers.txt -o dnsx-brute.txt
+```
+{% endcode %}
+
+{% code title="all.txt = best-dns-wordlist; trusted resolvers cut wildcard/poisoned results" overflow="wrap" %}
+```text
+puredns bruteforce all.txt example.com -r resolvers.txt --resolvers-trusted trusted.txt -w puredns-brute.txt
+```
+{% endcode %}
+
+{% code title="shuffledns -mode resolve also validates an existing candidate list" overflow="wrap" %}
+```text
+shuffledns -d example.com -w wordlist.txt -r resolvers.txt -mode bruteforce -o shuffledns.txt
+```
+{% endcode %}
+
+{% code title="Essential validation step; -wd flag enables wildcard detection" overflow="wrap" %}
+```text
+dnsx -l candidates.txt -r resolvers.txt -a -resp -o resolved.txt
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>Permutations &amp; Alterations</summary>
+
+{% code title="Effective for guessing env/region variants like api-dev, staging-api" overflow="wrap" %}
+```text
+altdns -i known-subs.txt -o permutations.txt -w words.txt -r -s altdns-resolved.txt
+```
+{% endcode %}
+
+{% code title="Feed the output into dnsx/puredns to resolve generated candidates" overflow="wrap" %}
+```text
+gotator -sub known-subs.txt -perm words.txt -depth 1 -numbers 5 -mindup -adv -md | sort -u > gotator.txt
+```
+{% endcode %}
+
+{% code title="Permutation passes find siblings of already-discovered hosts" overflow="wrap" %}
+```text
+echo example.com | dnsgen known-subs.txt | puredns resolve -r resolvers.txt -w dnsgen-resolved.txt
+```
+{% endcode %}
+
+{% code title="Always validate permutations; raw lists are mostly non-existent" overflow="wrap" %}
+```text
+puredns resolve permutations.txt -r resolvers.txt --resolvers-trusted trusted.txt -w perm-valid.txt
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>Resolving &amp; Probing Live Hosts</summary>
+
+{% code title="Turns a raw subdomain list into actionable live web targets" overflow="wrap" %}
+```text
+cat all-subs.txt | httpx -silent -title -status-code -tech-detect -o httpx-live.txt
+```
+{% endcode %}
+
+{% code title="JSON output is easy to filter with jq for triage" overflow="wrap" %}
+```text
+httpx -l resolved.txt -sc -cl -location -ip -cdn -json -o httpx.json
+```
+{% endcode %}
+
+{% code title="Chain into httpx (naabu ... | httpx) to probe discovered ports" overflow="wrap" %}
+```text
+naabu -list resolved.txt -top-ports 1000 -o naabu-ports.txt
+```
+{% endcode %}
+
+{% code title="CNAME mapping is the first step toward takeover detection" overflow="wrap" %}
+```text
+dnsx -l resolved.txt -cname -resp-only | sort -u > cnames.txt
+```
+{% endcode %}
+
+{% code title="ProjectDiscovery pipeline pattern for quick recon" overflow="wrap" %}
+```text
+subfinder -d example.com -all -silent | dnsx -silent | httpx -silent -title -status-code
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>Subdomain Takeover Checks</summary>
+
+{% code title="Detects takeovers on S3, GitHub Pages, Heroku, Azure, etc." overflow="wrap" %}
+```text
+subzy run --targets resolved.txt --hide_fails --verify_ssl
+```
+{% endcode %}
+
+{% code title="Templates updated frequently; run nuclei -update-templates first" overflow="wrap" %}
+```text
+nuclei -l httpx-live.txt -t http/takeovers/ -o takeovers.txt
+```
+{% endcode %}
+
+{% code title="Manually verify any hit before claiming the resource" overflow="wrap" %}
+```text
+subjack -w resolved.txt -t 100 -timeout 30 -ssl -c fingerprints.json -v -o subjack.txt
+```
+{% endcode %}
+
+{% code title="Cross-reference with the canirobotakeover/EdOverflow takeover guides" overflow="wrap" %}
+```text
+for s in $(cat cnames.txt); do dig +short CNAME $s; done | grep -E 'amazonaws|github\.io|herokuapp|azurewebsites|fastly'
 ```
 {% endcode %}
 

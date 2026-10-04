@@ -39,60 +39,35 @@ Replace `com.example.demo` and executable names with the application under revie
 
 <details open>
 
-<summary>Device Inventory</summary>
+<summary>Android Static Analysis</summary>
 
-{% code title="Identify connected Android devices" overflow="wrap" %}
-```bash
-adb devices -l
+{% code title="Decompile APK resources and manifest" overflow="wrap" %}
+```text
+apktool d app.apk -o output/
 ```
 {% endcode %}
 
-{% code title="Inspect Android OS and security patch versions" overflow="wrap" %}
-```bash
-adb shell getprop ro.build.version.release
-adb shell getprop ro.build.version.security_patch
+{% code title="Decompile APK to Java source code" overflow="wrap" %}
+```text
+jadx -d output/ app.apk
 ```
 {% endcode %}
 
-{% code title="Enumerate third-party Android packages" overflow="wrap" %}
-```bash
-adb shell pm list packages -3
+{% code title="Find hardcoded secrets in decompiled APK" overflow="wrap" %}
+```text
+grep -r "password\|apikey\|secret\|token" output/ --include="*.xml" --include="*.java"
 ```
 {% endcode %}
 
-{% code title="Enumerate Frida-visible applications" overflow="wrap" %}
-```bash
-frida-ps -Uai
+{% code title="Find exported components in AndroidManifest" overflow="wrap" %}
+```text
+cat output/AndroidManifest.xml | grep -E "android:exported|android:permission"
 ```
 {% endcode %}
 
-</details>
-
-<details open>
-
-<summary>Static Review</summary>
-
-{% code title="Locate APK paths for an installed package" overflow="wrap" %}
-```bash
-adb shell pm path com.example.demo
-```
-{% endcode %}
-
-{% code title="Inspect APK manifest configuration" overflow="wrap" %}
-```bash
-apkanalyzer manifest print demo.apk
-```
-{% endcode %}
-
-{% code title="Decode APK resources into a review directory" overflow="wrap" %}
-```bash
-apktool d demo.apk -o demo-decoded
-```
-{% endcode %}
-
-{% code title="Inspect an extracted iOS bundle plist on macOS" overflow="wrap" %}
-```bash
-plutil -p Payload/Demo.app/Info.plist
+{% code title="API keys often stored in strings.xml" overflow="wrap" %}
+```text
+cat output/res/values/strings.xml
 ```
 {% endcode %}
 
@@ -100,29 +75,146 @@ plutil -p Payload/Demo.app/Info.plist
 
 <details open>
 
-<summary>Runtime Observation</summary>
+<summary>Android Dynamic Analysis (ADB)</summary>
 
-{% code title="Filter Android logs to a single process" overflow="wrap" %}
-```bash
-adb logcat --pid=$(adb shell pidof -s com.example.demo)
+{% code title="List running activities and intents" overflow="wrap" %}
+```text
+adb shell dumpsys activity | grep -i "intent\|component"
 ```
 {% endcode %}
 
-{% code title="Inspect debug-build private storage through run-as" overflow="wrap" %}
-```bash
-adb shell run-as com.example.demo ls -la
+{% code title="Filter logcat for sensitive data leaks" overflow="wrap" %}
+```text
+adb logcat | grep -i "password\|token\|secret\|error"
 ```
 {% endcode %}
 
-{% code title="Forward an application service port through ADB" overflow="wrap" %}
-```bash
-adb forward tcp:9000 tcp:9000
+{% code title="App private files (debuggable apps only)" overflow="wrap" %}
+```text
+adb shell run-as com.target.app ls /data/data/com.target.app/
 ```
 {% endcode %}
 
-{% code title="Attach a prepared observation script" overflow="wrap" %}
-```bash
-frida -U -n Demo -l observe.js
+{% code title="Content provider access — may expose data without auth" overflow="wrap" %}
+```text
+adb shell content query --uri content://com.target.app.provider/
+```
+{% endcode %}
+
+{% code title="Launch exported activity directly via ADB" overflow="wrap" %}
+```text
+adb shell am start -n com.target.app/.SomeInternalActivity
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>Android Traffic Interception</summary>
+
+{% code title="Route device traffic through Burp on PC" overflow="wrap" %}
+```text
+adb reverse tcp:8080 tcp:8080
+```
+{% endcode %}
+
+{% code title="Bypass SSL pinning via Frida script" overflow="wrap" %}
+```text
+frida -U -l ssl-pinning-bypass.js -f com.target.app
+```
+{% endcode %}
+
+{% code title="Trust user certificates via network security config" overflow="wrap" %}
+```text
+Edit network_security_config.xml to add <certificates src="user"/> under <trust-anchors>
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>iOS Static Analysis</summary>
+
+{% code title="Extract Objective-C class headers from binary" overflow="wrap" %}
+```text
+class-dump -H target.app/Target -o headers/
+```
+{% endcode %}
+
+{% code title="Find secrets in iOS binary strings" overflow="wrap" %}
+```text
+strings target.app/Target | grep -iE "api|key|secret|token|password"
+```
+{% endcode %}
+
+{% code title="Find sensitive data in plist files" overflow="wrap" %}
+```text
+find . -name "*.plist" | xargs grep -l "password\|key\|token"
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>iOS Dynamic Analysis (Frida/Objection)</summary>
+
+{% code title="Start interactive Objection exploration session" overflow="wrap" %}
+```text
+objection -g com.target.app explore
+```
+{% endcode %}
+
+{% code title="Disable SSL pinning via Objection" overflow="wrap" %}
+```text
+ios sslpinning disable
+```
+{% endcode %}
+
+{% code title="Dump iOS Keychain entries via Objection" overflow="wrap" %}
+```text
+ios keychain dump
+```
+{% endcode %}
+
+{% code title="Dump NSUserDefaults key-value store" overflow="wrap" %}
+```text
+ios nsuserdefaults get
+```
+{% endcode %}
+
+{% code title="List all Objective-C classes loaded at runtime" overflow="wrap" %}
+```text
+ios hooking list classes
+```
+{% endcode %}
+
+{% code title="Monitor all method calls on a class" overflow="wrap" %}
+```text
+ios hooking watch class ClassName
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>Frida Scripts</summary>
+
+{% code title="Bypass jailbreak/root detection via Frida" overflow="wrap" %}
+```text
+frida -U -l bypass-jailbreak.js com.target.app
+```
+{% endcode %}
+
+{% code title="Frida: override TrustManager to disable certificate validation (Android)" overflow="wrap" %}
+```text
+Java.perform(function() {
+  var TrustManager = Java.use('javax.net.ssl.X509TrustManager');
+  // Override checkServerTrusted to bypass SSL pinning
+});
 ```
 {% endcode %}
 

@@ -62,12 +62,13 @@ $results = foreach ($card in $cards) {
         if ($block.Groups[1].Value -match '<[A-Za-z_][A-Za-z0-9_]*>') { $failures.Add("Shell placeholder uses redirection delimiters: $file") }
     }
     if ($text -match '�' -or $prose -match '(?<!`)<probe>') { $failures.Add("Encoding or unescaped XML in prose: $file") }
-    if ($file -eq 'jwt-attacks.md' -and $text -match 'eyJ\.\.\.|<attacker-key>') { $failures.Add('Unfinished JWT example') }
+    # Source payloads intentionally include templates, negative tests and partial
+    # tokens. Their fidelity is checked separately; do not "repair" the source.
     if ($details -ne [regex]::Matches($text, '</details>').Count -or $text -match '<details>') { $failures.Add("Closed or unbalanced details: $file") }
     if ([regex]::Matches($text, '(?m)^```').Count % 2) { $failures.Add("Unbalanced fences: $file") }
     if ($RequireComplete -and $codes -eq 0) { $failures.Add("No examples: $file") }
     if ($RequireComplete -and $text -notmatch '\{% hint style="info" %\}') { $failures.Add("Missing introduction hint: $file") }
-    if ($text -match '(?i)content coming soon|cheat sheet covering core concepts|is a cybersecurity topic focused on|authorized testing|testing note') { $failures.Add("Generic or unwanted boilerplate: $file") }
+    if ($prose -match '(?i)content coming soon|cheat sheet covering core concepts|is a cybersecurity topic focused on|authorized testing|testing note') { $failures.Add("Generic or unwanted boilerplate: $file") }
     [pscustomobject]@{File=$file; Examples=$codes; Sections=$details; Status=$(if($codes){'populated'}else{'pending'})}
 }
 $results | Format-Table -AutoSize | Out-String | Write-Output

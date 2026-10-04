@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "scope": "Independently authored cheat sheets adapted to repository format; topic references are not complete source imports.",
-  "verification": "GitBook structure and selected syntax checked; examples not executed against targets.",
+  "scope": "Complete owner-site payload import from Payload Playground; existing original page introductions and navigation preserved.",
+  "verification": "All 97 payload lists and category orders compared with verified source snapshots; no target execution.",
   "pages": [
     {
       "file": "cheat-sheets/xss.md",
@@ -9,7 +9,8 @@
       "topicReference": "https://payloadplayground.com/cheatsheets/xss",
       "status": "populated",
       "examples": 50,
-      "sections": 6
+      "sections": 6,
+      "sourcePayloadSha256": "5102fd8e709d7feb53fdbdd09fa55c2a310ecf41e3e6017f9c3604a6cbc3fcd6"
     },
     {
       "file": "cheat-sheets/sqli.md",
@@ -17,127 +18,143 @@
       "topicReference": "https://payloadplayground.com/cheatsheets/sql-injection",
       "status": "populated",
       "examples": 52,
-      "sections": 8
+      "sections": 7,
+      "sourcePayloadSha256": "47f85c7c7a5decdda2faabf1642b7211d92b79e6d68e0753589586a17eaadd9a"
     },
     {
       "file": "cheat-sheets/command-injection.md",
       "title": "Command Injection",
       "topicReference": "https://payloadplayground.com/cheatsheets/command-injection",
       "status": "populated",
-      "examples": 19,
-      "sections": 5
+      "examples": 46,
+      "sections": 5,
+      "sourcePayloadSha256": "06155e3df5222215d6490fe86aed9dc52e0cf37f16463547e67ff290d1bae522"
     },
     {
       "file": "cheat-sheets/lfi-path-traversal.md",
       "title": "LFI & Path Traversal",
       "topicReference": "https://payloadplayground.com/cheatsheets/lfi-path-traversal",
       "status": "populated",
-      "examples": 18,
-      "sections": 4
+      "examples": 51,
+      "sections": 6,
+      "sourcePayloadSha256": "2024e016ad22e03998a69d6b670634469de71c6520cf598de74a2dfde7f44162"
     },
     {
       "file": "cheat-sheets/ssrf.md",
       "title": "SSRF",
       "topicReference": "https://payloadplayground.com/cheatsheets/ssrf",
       "status": "populated",
-      "examples": 16,
-      "sections": 4
+      "examples": 46,
+      "sections": 5,
+      "sourcePayloadSha256": "581bec55bb87159100eac76b5286d31721e0907828f1db10743e6e45410bb881"
     },
     {
       "file": "cheat-sheets/ssti.md",
       "title": "SSTI",
       "topicReference": "https://payloadplayground.com/cheatsheets/ssti",
       "status": "populated",
-      "examples": 19,
-      "sections": 4
+      "examples": 29,
+      "sections": 5,
+      "sourcePayloadSha256": "e493fbc890b9a3b6b858349f01ce0e8aab17774bae4edb33017ea653ac652997"
     },
     {
       "file": "cheat-sheets/xxe.md",
       "title": "XXE",
       "topicReference": "https://payloadplayground.com/cheatsheets/xxe",
       "status": "populated",
-      "examples": 12,
-      "sections": 4
+      "examples": 17,
+      "sections": 5,
+      "sourcePayloadSha256": "fb725e749a81f4a1acb55ec89f822c6294ef9133d1cc08eed6e1c313f6b5b0f8"
     },
     {
       "file": "cheat-sheets/nosql-injection.md",
       "title": "NoSQL Injection",
       "topicReference": "https://payloadplayground.com/cheatsheets/nosql-injection",
       "status": "populated",
-      "examples": 16,
-      "sections": 4
+      "examples": 15,
+      "sections": 3,
+      "sourcePayloadSha256": "e03ef133a158abfd5f98f50b37ee148e3d4569e803488fdc6ad15d9bb945c7bf"
     },
     {
       "file": "cheat-sheets/xpath-injection.md",
       "title": "XPath Injection",
       "topicReference": "https://payloadplayground.com/cheatsheets/xpath-injection",
       "status": "populated",
-      "examples": 17,
-      "sections": 4
+      "examples": 28,
+      "sections": 5,
+      "sourcePayloadSha256": "c3578f9fe203859fb963210d6379a30c85a6615f763cda19c159e13ee2a3a9a4"
     },
     {
       "file": "cheat-sheets/ldap-injection.md",
       "title": "LDAP Injection",
       "topicReference": "https://payloadplayground.com/cheatsheets/ldap-injection",
       "status": "populated",
-      "examples": 17,
-      "sections": 4
+      "examples": 30,
+      "sections": 5,
+      "sourcePayloadSha256": "0625ed1f3253035562284c7279560b4c6e6f2997d27b1909da0b1bd2e0984a1d"
     },
     {
       "file": "cheat-sheets/el-injection.md",
       "title": "EL Injection",
       "topicReference": "https://payloadplayground.com/cheatsheets/el-injection",
       "status": "populated",
-      "examples": 15,
-      "sections": 3
+      "examples": 45,
+      "sections": 6,
+      "sourcePayloadSha256": "b47d92a3f15fb191fcf9aacee6ba173e13e2d5222cb179ddcf9fc040bb5c4975"
     },
     {
       "file": "cheat-sheets/ssi-injection.md",
       "title": "SSI Injection",
       "topicReference": "https://payloadplayground.com/cheatsheets/ssi-injection",
       "status": "populated",
-      "examples": 13,
-      "sections": 4
+      "examples": 45,
+      "sections": 6,
+      "sourcePayloadSha256": "76f04a48ff43b9558653a733b3e179c330fbc6624c8e0fb48a585975a2dd6339"
     },
     {
       "file": "cheat-sheets/xslt-injection.md",
       "title": "XSLT Injection",
       "topicReference": "https://payloadplayground.com/cheatsheets/xslt-injection",
       "status": "populated",
-      "examples": 14,
-      "sections": 4
+      "examples": 43,
+      "sections": 6,
+      "sourcePayloadSha256": "8fe70004ff89174440559f45e1ab6b8d48f6e948098621d9793f044c09c09106"
     },
     {
       "file": "cheat-sheets/crlf-injection.md",
       "title": "CRLF Injection",
       "topicReference": "https://payloadplayground.com/cheatsheets/crlf-injection",
       "status": "populated",
-      "examples": 10,
-      "sections": 3
+      "examples": 15,
+      "sections": 4,
+      "sourcePayloadSha256": "93cd579bd31687635b573c4da28e43821bc341238bc0bd0a6d73816572a3aa32"
     },
     {
       "file": "cheat-sheets/http-header-injection.md",
       "title": "HTTP Header Injection",
       "topicReference": "https://payloadplayground.com/cheatsheets/http-header-injection",
       "status": "populated",
-      "examples": 14,
-      "sections": 4
+      "examples": 37,
+      "sections": 6,
+      "sourcePayloadSha256": "ba758e14467ed7d1b83cbf052729dcee12ddea5935521d4f4d4ed2446bf8abee"
     },
     {
       "file": "cheat-sheets/log4shell-jndi.md",
       "title": "Log4Shell / JNDI",
       "topicReference": "https://payloadplayground.com/cheatsheets/log4shell-jndi",
       "status": "populated",
-      "examples": 11,
-      "sections": 3
+      "examples": 48,
+      "sections": 6,
+      "sourcePayloadSha256": "c08eb18ec1044d076fba0df15fad028140ef2d55224ccf78e46ea37c65dd0aa0"
     },
     {
       "file": "cheat-sheets/csrf.md",
       "title": "CSRF",
       "topicReference": "https://payloadplayground.com/cheatsheets/csrf",
       "status": "populated",
-      "examples": 10,
-      "sections": 3
+      "examples": 13,
+      "sections": 3,
+      "sourcePayloadSha256": "e8b3916765ec1d7185549b76219befd41d9a4a9decd1b7245dee1d75cb434983"
     },
     {
       "file": "cheat-sheets/jwt-attacks.md",
@@ -145,375 +162,422 @@
       "topicReference": "https://payloadplayground.com/cheatsheets/jwt-attacks",
       "status": "populated",
       "examples": 20,
-      "sections": 4
+      "sections": 4,
+      "sourcePayloadSha256": "75020d61ebd6e60af2aecfa9268bfd65bd96bfd1f7d5b8e9c644e339aeb017a5"
     },
     {
       "file": "cheat-sheets/file-upload.md",
       "title": "File Upload",
       "topicReference": "https://payloadplayground.com/cheatsheets/file-upload",
       "status": "populated",
-      "examples": 12,
-      "sections": 3
+      "examples": 26,
+      "sections": 4,
+      "sourcePayloadSha256": "bf65d7cd3ce7eb78136e46b7ad6a7e1e5184a9a7304c2997d577df6fef1f240e"
     },
     {
       "file": "cheat-sheets/open-redirect.md",
       "title": "Open Redirect",
       "topicReference": "https://payloadplayground.com/cheatsheets/open-redirect",
       "status": "populated",
-      "examples": 10,
-      "sections": 3
+      "examples": 19,
+      "sections": 3,
+      "sourcePayloadSha256": "f172a00aad22f4ebfbd33cb1fd889adf4e583de37dbd3d43f47b375b9e92be04"
     },
     {
       "file": "cheat-sheets/idor.md",
       "title": "IDOR",
       "topicReference": "https://payloadplayground.com/cheatsheets/idor",
       "status": "populated",
-      "examples": 11,
-      "sections": 3
+      "examples": 16,
+      "sections": 4,
+      "sourcePayloadSha256": "179fd53ae90ff47a1ea9da20a483d97bfb5b4bc1e43917b2b31759ee129d9905"
     },
     {
       "file": "cheat-sheets/prototype-pollution.md",
       "title": "Prototype Pollution",
       "topicReference": "https://payloadplayground.com/cheatsheets/prototype-pollution",
       "status": "populated",
-      "examples": 10,
-      "sections": 3
+      "examples": 14,
+      "sections": 3,
+      "sourcePayloadSha256": "9977af923bbf730576e66244a008525b0c6034b96c2cd84e1c373c9b2f1395ad"
     },
     {
       "file": "cheat-sheets/waf-bypass.md",
       "title": "WAF Bypass",
       "topicReference": "https://payloadplayground.com/cheatsheets/waf-bypass",
       "status": "populated",
-      "examples": 11,
-      "sections": 3
+      "examples": 28,
+      "sections": 4,
+      "sourcePayloadSha256": "e9d1fcf00a1bdb409f8ce5e1e1965856ac67aa54a32a26b55a8769c784fff69b"
     },
     {
       "file": "cheat-sheets/http-smuggling.md",
       "title": "HTTP Smuggling",
       "topicReference": "https://payloadplayground.com/cheatsheets/http-smuggling",
       "status": "populated",
-      "examples": 10,
-      "sections": 3
+      "examples": 13,
+      "sections": 4,
+      "sourcePayloadSha256": "9df163c6168a5dd187b6acf3c774d6142762f1c86eada6318cc7482ed5698a50"
     },
     {
       "file": "cheat-sheets/deserialization.md",
       "title": "Deserialization",
       "topicReference": "https://payloadplayground.com/cheatsheets/deserialization",
       "status": "populated",
-      "examples": 10,
-      "sections": 3
+      "examples": 20,
+      "sections": 4,
+      "sourcePayloadSha256": "9b818aa815c6ef480550825915c6720d6be1ebf5d3295aa2501270f815778760"
     },
     {
       "file": "cheat-sheets/cors.md",
       "title": "CORS",
       "topicReference": "https://payloadplayground.com/cheatsheets/cors",
       "status": "populated",
-      "examples": 10,
-      "sections": 3
+      "examples": 13,
+      "sections": 3,
+      "sourcePayloadSha256": "38f39edabaf9727ff99c7789422b8243b15da739d70c9a9eb6ce2d90fa9d8abc"
     },
     {
       "file": "cheat-sheets/web-cache-poisoning.md",
       "title": "Web Cache Poisoning",
       "topicReference": "https://payloadplayground.com/cheatsheets/web-cache-poisoning",
       "status": "populated",
-      "examples": 8,
-      "sections": 3
+      "examples": 27,
+      "sections": 5,
+      "sourcePayloadSha256": "0126cc1b160354d92cc1c6d21973740bc0817c233c77a9f741888c46cae33e8a"
     },
     {
       "file": "cheat-sheets/websocket.md",
       "title": "WebSocket",
       "topicReference": "https://payloadplayground.com/cheatsheets/websocket",
       "status": "populated",
-      "examples": 8,
-      "sections": 3
+      "examples": 28,
+      "sections": 5,
+      "sourcePayloadSha256": "ce7fb6de7dd55afb8dffd65389ae859bf05f7ca72c8873ea1196a0a12f8d828e"
     },
     {
       "file": "cheat-sheets/business-logic.md",
       "title": "Business Logic",
       "topicReference": "https://payloadplayground.com/cheatsheets/business-logic",
       "status": "populated",
-      "examples": 8,
-      "sections": 2
+      "examples": 27,
+      "sections": 6,
+      "sourcePayloadSha256": "76d264530836cc23deb414a6ef7290d42d447eed66f0746352c7fdb03d740a1e"
     },
     {
       "file": "cheat-sheets/csp-bypass.md",
       "title": "CSP Bypass",
       "topicReference": "https://payloadplayground.com/cheatsheets/csp-bypass",
       "status": "populated",
-      "examples": 8,
-      "sections": 3
+      "examples": 25,
+      "sections": 5,
+      "sourcePayloadSha256": "0be185b84d522a249880bc0a8681b36de8e39f0acc2d4deaa0cb030d48f4eb45"
     },
     {
       "file": "cheat-sheets/cache-deception.md",
       "title": "Cache Deception",
       "topicReference": "https://payloadplayground.com/cheatsheets/cache-deception",
       "status": "populated",
-      "examples": 8,
-      "sections": 2
+      "examples": 37,
+      "sections": 6,
+      "sourcePayloadSha256": "db9d0727ee9b8dd8b3d7f267c7dc6c3cf3c58738423ea67c5074359abb3528f3"
     },
     {
       "file": "cheat-sheets/clickjacking.md",
       "title": "Clickjacking",
       "topicReference": "https://payloadplayground.com/cheatsheets/clickjacking",
       "status": "populated",
-      "examples": 8,
-      "sections": 3
+      "examples": 36,
+      "sections": 6,
+      "sourcePayloadSha256": "aa053f930fdbd15c40ebe2c6bf67901f6e2b0d9fc21d4a0016af64b93f948dec"
     },
     {
       "file": "cheat-sheets/cookie-security.md",
       "title": "Cookie Security",
       "topicReference": "https://payloadplayground.com/cheatsheets/cookie-security",
       "status": "populated",
-      "examples": 8,
-      "sections": 2
+      "examples": 35,
+      "sections": 6,
+      "sourcePayloadSha256": "16458e3d9a4d06b337edb231212b9c566c5f52cd62e441456bbfa8e7dc2a7410"
     },
     {
       "file": "cheat-sheets/dom-clobbering.md",
       "title": "DOM Clobbering",
       "topicReference": "https://payloadplayground.com/cheatsheets/dom-clobbering",
       "status": "populated",
-      "examples": 8,
-      "sections": 3
+      "examples": 36,
+      "sections": 6,
+      "sourcePayloadSha256": "4566cd426519cbd91a34557ef06891a07653b8bf593674af09c8e00085921ee0"
     },
     {
       "file": "cheat-sheets/session-attacks.md",
       "title": "Session Attacks",
       "topicReference": "https://payloadplayground.com/cheatsheets/session-attacks",
       "status": "populated",
-      "examples": 8,
-      "sections": 2
+      "examples": 16,
+      "sections": 5,
+      "sourcePayloadSha256": "01a5e016a30cb952ea161b2c74bd14dabbacb307a2f73774f474f08e489b8047"
     },
     {
       "file": "cheat-sheets/account-takeover.md",
       "title": "Account Takeover",
       "topicReference": "https://payloadplayground.com/cheatsheets/account-takeover",
       "status": "populated",
-      "examples": 8,
-      "sections": 2
+      "examples": 34,
+      "sections": 6,
+      "sourcePayloadSha256": "dd5913b99012c30f30dd761058fa4f81a3ae2788565cf4b8b3c7eb6337ffd110"
     },
     {
       "file": "cheat-sheets/mfa-bypass.md",
       "title": "MFA Bypass",
       "topicReference": "https://payloadplayground.com/cheatsheets/mfa-bypass",
       "status": "populated",
-      "examples": 8,
-      "sections": 2
+      "examples": 39,
+      "sections": 7,
+      "sourcePayloadSha256": "011d08abc00206ad777c000c12631441845003bbcaafd91d348db2d7f8510b55"
     },
     {
       "file": "cheat-sheets/rate-limit-bypass.md",
       "title": "Rate Limit Bypass",
       "topicReference": "https://payloadplayground.com/cheatsheets/rate-limit-bypass",
       "status": "populated",
-      "examples": 8,
-      "sections": 3
+      "examples": 36,
+      "sections": 6,
+      "sourcePayloadSha256": "a229bef619e9df728193fca868713219f52c2e66f124906f2baa29647d707670"
     },
     {
       "file": "cheat-sheets/oauth-oidc.md",
       "title": "OAuth / OIDC",
       "topicReference": "https://payloadplayground.com/cheatsheets/oauth-oidc",
       "status": "populated",
-      "examples": 8,
-      "sections": 2
+      "examples": 19,
+      "sections": 7,
+      "sourcePayloadSha256": "21f7567d3ee59edd882760264c09ef8861676a698fa664e2f25fc21407cc0986"
     },
     {
       "file": "cheat-sheets/saml-attacks.md",
       "title": "SAML Attacks",
       "topicReference": "https://payloadplayground.com/cheatsheets/saml-attacks",
       "status": "populated",
-      "examples": 8,
-      "sections": 2
+      "examples": 41,
+      "sections": 6,
+      "sourcePayloadSha256": "05f2b5c5003626699325a8c4c0d0ffc9d3b228959184394d10e2de18ebecd7d7"
     },
     {
       "file": "cheat-sheets/postmessage-security.md",
       "title": "postMessage Security",
       "topicReference": "https://payloadplayground.com/cheatsheets/postmessage-security",
       "status": "populated",
-      "examples": 8,
-      "sections": 2
+      "examples": 41,
+      "sections": 6,
+      "sourcePayloadSha256": "64514cd01512466fca4984f6e49a337ef3f87dde1ac164ca93d02782e6f8fd6f"
     },
     {
       "file": "cheat-sheets/ssrf-filter-bypass.md",
       "title": "SSRF Filter Bypass",
       "topicReference": "https://payloadplayground.com/cheatsheets/ssrf-filter-bypass",
       "status": "populated",
-      "examples": 8,
-      "sections": 2
+      "examples": 46,
+      "sections": 7,
+      "sourcePayloadSha256": "1965b6db9b1d5d3958a89d5d0fc321cc6e6574138adaa57f977f12f1384207f5"
     },
     {
       "file": "cheat-sheets/race-condition.md",
       "title": "Race Condition",
       "topicReference": "https://payloadplayground.com/cheatsheets/race-condition",
       "status": "populated",
-      "examples": 10,
-      "sections": 3
+      "examples": 17,
+      "sections": 5,
+      "sourcePayloadSha256": "0c9c3e34e38f6b627aa9f84cefe8692ef12104fa9927ec13001a9b7bbbd24ac7"
     },
     {
       "file": "cheat-sheets/api-security.md",
       "title": "API Security",
       "topicReference": "https://payloadplayground.com/cheatsheets/api-security",
       "status": "populated",
-      "examples": 8,
-      "sections": 2
+      "examples": 25,
+      "sections": 8,
+      "sourcePayloadSha256": "0782e0ab8a9b3f287f2154ae4401b9f3973c0c0caec07cba2013db67957323a3"
     },
     {
       "file": "cheat-sheets/graphql-injection.md",
       "title": "GraphQL Injection",
       "topicReference": "https://payloadplayground.com/cheatsheets/graphql-injection",
       "status": "populated",
-      "examples": 11,
-      "sections": 3
+      "examples": 23,
+      "sections": 6,
+      "sourcePayloadSha256": "1e38a4648c22d532e321b7e761e85cc9ddfc2423824fc963db1619032dfe8c53"
     },
     {
       "file": "cheat-sheets/grpc-security.md",
       "title": "gRPC Security",
       "topicReference": "https://payloadplayground.com/cheatsheets/grpc-security",
       "status": "populated",
-      "examples": 8,
-      "sections": 2
+      "examples": 39,
+      "sections": 6,
+      "sourcePayloadSha256": "5856cc5a7af12501e1712be4d6d1bf40e683ec8bf5b67b85b4f95c653bee44fe"
     },
     {
       "file": "cheat-sheets/content-discovery.md",
       "title": "Content Discovery",
       "topicReference": "https://payloadplayground.com/cheatsheets/content-discovery",
       "status": "populated",
-      "examples": 15,
-      "sections": 3
+      "examples": 50,
+      "sections": 7,
+      "sourcePayloadSha256": "be5aac832ff52abbd941a666459323c69a879542397db04fc0c772b38deebb95"
     },
     {
       "file": "cheat-sheets/parameter-discovery.md",
       "title": "Parameter Discovery",
       "topicReference": "https://payloadplayground.com/cheatsheets/parameter-discovery",
       "status": "populated",
-      "examples": 13,
-      "sections": 3
+      "examples": 44,
+      "sections": 6,
+      "sourcePayloadSha256": "d77ba6bf3c52ef12eeeba9f5d1746df3b536c84e8a9f1ae71f698e99005ffb63"
     },
     {
       "file": "cheat-sheets/subdomain-enumeration.md",
       "title": "Subdomain Enumeration",
       "topicReference": "https://payloadplayground.com/cheatsheets/subdomain-enumeration",
       "status": "populated",
-      "examples": 13,
-      "sections": 3
+      "examples": 25,
+      "sections": 5,
+      "sourcePayloadSha256": "e939ea7fa14764afb5f301ef89cf788c38d60be1f475d11e0254257492e13704"
     },
     {
       "file": "cheat-sheets/dns-enumeration.md",
       "title": "DNS Enumeration",
       "topicReference": "https://payloadplayground.com/cheatsheets/dns-enumeration",
       "status": "populated",
-      "examples": 15,
-      "sections": 3
+      "examples": 45,
+      "sections": 7,
+      "sourcePayloadSha256": "2f7980e8c8ee655036ef1d8a728b18ab2c7630a1eb906ddda48a603c02ece9ac"
     },
     {
       "file": "cheat-sheets/git-recon.md",
       "title": "Git Recon",
       "topicReference": "https://payloadplayground.com/cheatsheets/git-recon",
       "status": "populated",
-      "examples": 16,
-      "sections": 3
+      "examples": 44,
+      "sections": 6,
+      "sourcePayloadSha256": "afa6cba4836accbb43a503027d15c5ab9cbfa6f22b9a6fdab2ee29118148276a"
     },
     {
       "file": "cheat-sheets/google-dorking.md",
       "title": "Google Dorks",
       "topicReference": "https://payloadplayground.com/cheatsheets/google-dorking",
       "status": "populated",
-      "examples": 14,
-      "sections": 3
+      "examples": 30,
+      "sections": 6,
+      "sourcePayloadSha256": "04ca6cb0e792c3e09bae8250b4bcb48bda4b195b29de673b4760054148758b22"
     },
     {
       "file": "cheat-sheets/osint-recon.md",
       "title": "OSINT",
       "topicReference": "https://payloadplayground.com/cheatsheets/osint-recon",
       "status": "populated",
-      "examples": 14,
-      "sections": 3
+      "examples": 20,
+      "sections": 5,
+      "sourcePayloadSha256": "37ff0f7793df1186d84e7d32c7b99444ee2607e4be4b64356e87a0f364ab5e74"
     },
     {
       "file": "cheat-sheets/s3-bucket-enumeration.md",
       "title": "S3 Bucket Enumeration",
       "topicReference": "https://payloadplayground.com/cheatsheets/s3-bucket-enumeration",
       "status": "populated",
-      "examples": 15,
-      "sections": 3
+      "examples": 43,
+      "sections": 7,
+      "sourcePayloadSha256": "5b99eb865bba5e57450e812f953ca7f79bbe6fc2fc8d1bd6cd0b0b84f7e3ebac"
     },
     {
       "file": "cheat-sheets/reverse-shells.md",
       "title": "Reverse Shells",
       "topicReference": "https://payloadplayground.com/cheatsheets/reverse-shells",
       "status": "populated",
-      "examples": 20,
-      "sections": 6
+      "examples": 36,
+      "sections": 9,
+      "sourcePayloadSha256": "32cf980881b827241a11ba11d65d1d21fcb419365d9d9634830989c68bb92367"
     },
     {
       "file": "cheat-sheets/pivoting-port-forwarding.md",
       "title": "Pivoting & Port Forwarding",
       "topicReference": "https://payloadplayground.com/cheatsheets/pivoting-port-forwarding",
       "status": "populated",
-      "examples": 15,
-      "sections": 3
+      "examples": 44,
+      "sections": 7,
+      "sourcePayloadSha256": "175d8a176a19db078ae82e263af16e43844077b7ea537551d4604bc0a9bd6e32"
     },
     {
       "file": "cheat-sheets/smb-enumeration.md",
       "title": "SMB Enumeration",
       "topicReference": "https://payloadplayground.com/cheatsheets/smb-enumeration",
       "status": "populated",
-      "examples": 11,
-      "sections": 3
+      "examples": 48,
+      "sections": 6,
+      "sourcePayloadSha256": "9b7cf4e117e1707e0a5df47afdbb9d3912501fb269a0502198301c4f480a774c"
     },
     {
       "file": "cheat-sheets/snmp-enumeration.md",
       "title": "SNMP Enumeration",
       "topicReference": "https://payloadplayground.com/cheatsheets/snmp-enumeration",
       "status": "populated",
-      "examples": 11,
-      "sections": 3
+      "examples": 40,
+      "sections": 6,
+      "sourcePayloadSha256": "37c17ac0c867ecbfe5bdbf4a588acaa2a00bc750f5edbf73d6eb4c037805a04e"
     },
     {
       "file": "cheat-sheets/kerberos-attacks.md",
       "title": "Kerberos Attacks",
       "topicReference": "https://payloadplayground.com/cheatsheets/kerberos-attacks",
       "status": "populated",
-      "examples": 12,
-      "sections": 3
+      "examples": 52,
+      "sections": 7,
+      "sourcePayloadSha256": "a3324a92c1fbd36cc35fa2671f270164aefc477b4bc0b240faad888541b5ea1d"
     },
     {
       "file": "cheat-sheets/wifi-hacking.md",
       "title": "Wi-Fi",
       "topicReference": "https://payloadplayground.com/cheatsheets/wifi-hacking",
       "status": "populated",
-      "examples": 12,
-      "sections": 3
+      "examples": 16,
+      "sections": 5,
+      "sourcePayloadSha256": "b0477d81d5843f7e2b8055740f41cc80e6d90f34078dac4a79ba2707cdbe6f58"
     },
     {
       "file": "cheat-sheets/email-spoofing.md",
       "title": "Email Spoofing",
       "topicReference": "https://payloadplayground.com/cheatsheets/email-spoofing",
       "status": "populated",
-      "examples": 10,
-      "sections": 3
+      "examples": 28,
+      "sections": 6,
+      "sourcePayloadSha256": "db1ded900d56bdc63d71c70e4f06479faee59cd756f1d715166701069d1735ea"
     },
     {
       "file": "cheat-sheets/linux-privilege-escalation.md",
       "title": "Linux Privilege Escalation",
       "topicReference": "https://payloadplayground.com/cheatsheets/linux-privilege-escalation",
       "status": "populated",
-      "examples": 13,
-      "sections": 3
+      "examples": 70,
+      "sections": 8,
+      "sourcePayloadSha256": "2f9026e071ba6da098bc1f4205218472a7a6875ed6d6d7ab888ee444161549f0"
     },
     {
       "file": "cheat-sheets/windows-privilege-escalation.md",
       "title": "Windows Privilege Escalation",
       "topicReference": "https://payloadplayground.com/cheatsheets/windows-privilege-escalation",
       "status": "populated",
-      "examples": 11,
-      "sections": 3
+      "examples": 46,
+      "sections": 9,
+      "sourcePayloadSha256": "a7a192a51e9b142c87106543f50174aaa9d157e0dcdb88c140dffb92c6f743f3"
     },
     {
       "file": "cheat-sheets/post-exploitation.md",
       "title": "Post-Exploitation",
       "topicReference": "https://payloadplayground.com/cheatsheets/post-exploitation",
       "status": "populated",
-      "examples": 12,
-      "sections": 3
+      "examples": 36,
+      "sections": 7,
+      "sourcePayloadSha256": "82dd5c42fc81a7a73b6bce77e9982227f10f17979b953f247d13e06cb76fcc35"
     },
     {
       "file": "cheat-sheets/active-directory.md",
@@ -521,103 +585,116 @@
       "topicReference": "https://payloadplayground.com/cheatsheets/active-directory",
       "status": "populated",
       "examples": 22,
-      "sections": 6
+      "sections": 7,
+      "sourcePayloadSha256": "b37eba99feb6f12ebbe1b4becb4a569659f43fae80ed02091cddfeb05fb785c5"
     },
     {
       "file": "cheat-sheets/password-spraying.md",
       "title": "Password Spraying",
       "topicReference": "https://payloadplayground.com/cheatsheets/password-spraying",
       "status": "populated",
-      "examples": 10,
-      "sections": 3
+      "examples": 27,
+      "sections": 6,
+      "sourcePayloadSha256": "3c49767a46d3001e2b14b8f5686551be4f58a4049213ca485292dd987916addb"
     },
     {
       "file": "cheat-sheets/web-shells.md",
       "title": "Web Shells",
       "topicReference": "https://payloadplayground.com/cheatsheets/web-shells",
       "status": "populated",
-      "examples": 11,
-      "sections": 3
+      "examples": 27,
+      "sections": 5,
+      "sourcePayloadSha256": "35d56642e729ff68ca075582de21c275d06fcc36a7cdde0c3cab3e0ebb5e4939"
     },
     {
       "file": "cheat-sheets/mimikatz.md",
       "title": "Mimikatz",
       "topicReference": "https://payloadplayground.com/cheatsheets/mimikatz",
       "status": "populated",
-      "examples": 16,
-      "sections": 4
+      "examples": 26,
+      "sections": 6,
+      "sourcePayloadSha256": "979742dab773ce667b2417dd74914e4eb4b3186c2d6ecf4e97e79cd6606f5fbf"
     },
     {
       "file": "cheat-sheets/cloud-attacks.md",
       "title": "Cloud Attacks",
       "topicReference": "https://payloadplayground.com/cheatsheets/cloud-attacks",
       "status": "populated",
-      "examples": 12,
-      "sections": 3
+      "examples": 33,
+      "sections": 6,
+      "sourcePayloadSha256": "96227785c9b767bf9bdc924f3861ddee326197dcca0bfd69fedad04d8d56a0f8"
     },
     {
       "file": "cheat-sheets/cloud-security.md",
       "title": "Cloud Security",
       "topicReference": "https://payloadplayground.com/cheatsheets/cloud-security",
       "status": "populated",
-      "examples": 15,
-      "sections": 4
+      "examples": 25,
+      "sections": 5,
+      "sourcePayloadSha256": "d84008136f0294db366e1f0b4af0891413dffb293afc4c461aa97288a6406ebf"
     },
     {
       "file": "cheat-sheets/azure-attacks.md",
       "title": "Azure Attacks",
       "topicReference": "https://payloadplayground.com/cheatsheets/azure-attacks",
       "status": "populated",
-      "examples": 14,
-      "sections": 4
+      "examples": 47,
+      "sections": 7,
+      "sourcePayloadSha256": "465be2f81c78d8d9d89d9e6e40a7ea38e1d36fa2fea095f239c9c0b6213538c3"
     },
     {
       "file": "cheat-sheets/gcp-attacks.md",
       "title": "GCP Attacks",
       "topicReference": "https://payloadplayground.com/cheatsheets/gcp-attacks",
       "status": "populated",
-      "examples": 14,
-      "sections": 4
+      "examples": 42,
+      "sections": 6,
+      "sourcePayloadSha256": "2bf8a26ce7a687fd0fdd418d42911f731ded8b171ee6c8252aa5721f3d88d558"
     },
     {
       "file": "cheat-sheets/kubernetes.md",
       "title": "Kubernetes",
       "topicReference": "https://payloadplayground.com/cheatsheets/kubernetes",
       "status": "populated",
-      "examples": 16,
-      "sections": 4
+      "examples": 15,
+      "sections": 6,
+      "sourcePayloadSha256": "97e4199c5854e98463cd3a8c69e253ce9f1cb9016afc5650d0b270d4109718ed"
     },
     {
       "file": "cheat-sheets/docker-escape.md",
       "title": "Container Escape",
       "topicReference": "https://payloadplayground.com/cheatsheets/docker-escape",
       "status": "populated",
-      "examples": 10,
-      "sections": 3
+      "examples": 21,
+      "sections": 6,
+      "sourcePayloadSha256": "78f802fb5436872122e555c808a89fd852beb1982205cd4f6e910defd132a38f"
     },
     {
       "file": "cheat-sheets/ci-cd-security.md",
       "title": "CI/CD Security",
       "topicReference": "https://payloadplayground.com/cheatsheets/ci-cd-security",
       "status": "populated",
-      "examples": 11,
-      "sections": 3
+      "examples": 36,
+      "sections": 6,
+      "sourcePayloadSha256": "7778ea56722d864ea8369846c36bbff49493dbf5d786e7a48ea990cd24ef5726"
     },
     {
       "file": "cheat-sheets/dependency-confusion.md",
       "title": "Dependency Confusion",
       "topicReference": "https://payloadplayground.com/cheatsheets/dependency-confusion",
       "status": "populated",
-      "examples": 11,
-      "sections": 3
+      "examples": 42,
+      "sections": 6,
+      "sourcePayloadSha256": "43779064b31baf7270cb64ceafd4ddb039815759f88e6c9e575bca3c0390ac99"
     },
     {
       "file": "cheat-sheets/secrets-in-code.md",
       "title": "Secrets in Code",
       "topicReference": "https://payloadplayground.com/cheatsheets/secrets-in-code",
       "status": "populated",
-      "examples": 10,
-      "sections": 3
+      "examples": 47,
+      "sections": 7,
+      "sourcePayloadSha256": "2d962be5a58f14d62aebf3bc647d28bcb2d5ff122797ef2994841a9c698a952e"
     },
     {
       "file": "cheat-sheets/nmap.md",
@@ -625,71 +702,80 @@
       "topicReference": "https://payloadplayground.com/cheatsheets/nmap",
       "status": "populated",
       "examples": 46,
-      "sections": 7
+      "sections": 7,
+      "sourcePayloadSha256": "4097c4954baf0ff2eb4548c1b1dce1aa6ed42de96808022ff8f192aec160c2e4"
     },
     {
       "file": "cheat-sheets/sqlmap.md",
       "title": "SQLMap",
       "topicReference": "https://payloadplayground.com/cheatsheets/sqlmap",
       "status": "populated",
-      "examples": 18,
-      "sections": 3
+      "examples": 36,
+      "sections": 6,
+      "sourcePayloadSha256": "37b9fa8045e7b85fd6372ffa6dd4326fb38a74535d0d43d346f9555c265a0cfa"
     },
     {
       "file": "cheat-sheets/ffuf.md",
       "title": "ffuf",
       "topicReference": "https://payloadplayground.com/cheatsheets/ffuf",
       "status": "populated",
-      "examples": 16,
-      "sections": 3
+      "examples": 27,
+      "sections": 6,
+      "sourcePayloadSha256": "bf797047fc29194acd780e13ae0bfa9fc4d9bc3dea0ec90d29194522e92d7ccf"
     },
     {
       "file": "cheat-sheets/gobuster.md",
       "title": "Gobuster",
       "topicReference": "https://payloadplayground.com/cheatsheets/gobuster",
       "status": "populated",
-      "examples": 15,
-      "sections": 3
+      "examples": 26,
+      "sections": 6,
+      "sourcePayloadSha256": "ef17633f1ca52533960b8d3ebc8e94dd8a18747068b74dec1311c1386fc7e99a"
     },
     {
       "file": "cheat-sheets/hashcat.md",
       "title": "Hashcat",
       "topicReference": "https://payloadplayground.com/cheatsheets/hashcat",
       "status": "populated",
-      "examples": 18,
-      "sections": 3
+      "examples": 39,
+      "sections": 6,
+      "sourcePayloadSha256": "23cfd251d57d65b439bcf12f3116b58d5dba05bbf6142ca831564a5b1c5bda4f"
     },
     {
       "file": "cheat-sheets/hydra.md",
       "title": "Hydra",
       "topicReference": "https://payloadplayground.com/cheatsheets/hydra",
       "status": "populated",
-      "examples": 15,
-      "sections": 3
+      "examples": 26,
+      "sections": 4,
+      "sourcePayloadSha256": "b2b4789b6d96759f9ed6b4d64a8a951b9776713c0dae0b81e4cecdb4c7d7e02c"
     },
     {
       "file": "cheat-sheets/metasploit.md",
       "title": "Metasploit",
       "topicReference": "https://payloadplayground.com/cheatsheets/metasploit",
       "status": "populated",
-      "examples": 16,
-      "sections": 3
+      "examples": 40,
+      "sections": 6,
+      "sourcePayloadSha256": "d2b89daa50a672d1346ba6dc9bc1d5443f48a34583d8a3d381e1ef46a84b470b"
     },
     {
       "file": "cheat-sheets/burp-suite-tips.md",
       "title": "Burp Suite",
       "topicReference": "https://payloadplayground.com/cheatsheets/burp-suite-tips",
       "status": "populated",
-      "examples": 14,
-      "sections": 3
+      "examples": 32,
+      "sections": 6,
+      "sourcePayloadSha256": "a04fe6252786667637c0270918c8eae8b6df6f16d01218b50aac07521928ce56"
     },
     {
       "file": "cheat-sheets/chisel.md",
       "title": "Chisel",
       "topicReference": "https://payloadplayground.com/cheatsheets/chisel",
       "status": "populated",
-      "examples": 15,
-      "sections": 3
+      "examples": 25,
+      "sections": 6,
+      "sourcePayloadSha256": "ef29a8bcef823d58058c54d0c6e456f5a0171772b6388dfa5a9d0359a9bea90d"
     },
     {
       "file": "cheat-sheets/wireshark-pcap.md",
@@ -697,87 +783,98 @@
       "topicReference": "https://payloadplayground.com/cheatsheets/wireshark-pcap",
       "status": "populated",
       "examples": 32,
-      "sections": 6
+      "sections": 6,
+      "sourcePayloadSha256": "b3a3754e530a746ac6f89a1e93a90ce78e4ad66386e89c1ca4828b5bd4b38f1a"
     },
     {
       "file": "cheat-sheets/buffer-overflow.md",
       "title": "Buffer Overflow",
       "topicReference": "https://payloadplayground.com/cheatsheets/buffer-overflow",
       "status": "populated",
-      "examples": 15,
-      "sections": 3
+      "examples": 28,
+      "sections": 6,
+      "sourcePayloadSha256": "cd2f93d2727ecefa5e5b63ee8f17e07252bbe8d98f54ce0e22668a93ccf877d7"
     },
     {
       "file": "cheat-sheets/crypto-attacks.md",
       "title": "Crypto Attacks",
       "topicReference": "https://payloadplayground.com/cheatsheets/crypto-attacks",
       "status": "populated",
-      "examples": 13,
-      "sections": 3
+      "examples": 25,
+      "sections": 5,
+      "sourcePayloadSha256": "e92306cc69d165f7624a1c946422400163a4077d30f64fb41c2bfb1c97348cd7"
     },
     {
       "file": "cheat-sheets/digital-forensics.md",
       "title": "Digital Forensics",
       "topicReference": "https://payloadplayground.com/cheatsheets/digital-forensics",
       "status": "populated",
-      "examples": 16,
-      "sections": 3
+      "examples": 20,
+      "sections": 5,
+      "sourcePayloadSha256": "c23ed47c038584455d32196044eba59eb19eeb6b5df78b573e744ec4a3dc7519"
     },
     {
       "file": "cheat-sheets/reverse-engineering.md",
       "title": "Reverse Engineering",
       "topicReference": "https://payloadplayground.com/cheatsheets/reverse-engineering",
       "status": "populated",
-      "examples": 15,
-      "sections": 3
+      "examples": 18,
+      "sections": 4,
+      "sourcePayloadSha256": "be0d075b7e2bc6cca5d83f36b014a46c23317db8b0d56ea0a0f1e56d86e6a98e"
     },
     {
       "file": "cheat-sheets/steganography.md",
       "title": "Steganography",
       "topicReference": "https://payloadplayground.com/cheatsheets/steganography",
       "status": "populated",
-      "examples": 14,
-      "sections": 3
+      "examples": 28,
+      "sections": 5,
+      "sourcePayloadSha256": "36c5c2351a05e85693679fc870d32a3d48353d4873fda37a59ba2c1a55ec1cd8"
     },
     {
       "file": "cheat-sheets/bash-one-liners.md",
       "title": "Bash One-Liners",
       "topicReference": "https://payloadplayground.com/cheatsheets/bash-one-liners",
       "status": "populated",
-      "examples": 16,
-      "sections": 3
+      "examples": 27,
+      "sections": 5,
+      "sourcePayloadSha256": "196d0a449dbd86b8a804dc67ee027a5011b069b5d08d4225585fedb66f68f889"
     },
     {
       "file": "cheat-sheets/regex-security.md",
       "title": "Security Regex",
       "topicReference": "https://payloadplayground.com/cheatsheets/regex-security",
       "status": "populated",
-      "examples": 14,
-      "sections": 3
+      "examples": 24,
+      "sections": 5,
+      "sourcePayloadSha256": "bebe8750c2092a5a51e93a2a0a6933b218ffcad68e80e25500e8bcee5c1e85d2"
     },
     {
       "file": "cheat-sheets/mobile-security.md",
       "title": "Mobile Security",
       "topicReference": "https://payloadplayground.com/cheatsheets/mobile-security",
       "status": "populated",
-      "examples": 12,
-      "sections": 3
+      "examples": 24,
+      "sections": 6,
+      "sourcePayloadSha256": "0f6d2ad53066aea980d9d81257987a2f9e1cc35b98efc3e38aa34dcdd411af68"
     },
     {
       "file": "cheat-sheets/android-app-security.md",
       "title": "Android App Security",
       "topicReference": "https://payloadplayground.com/cheatsheets/android-app-security",
       "status": "populated",
-      "examples": 45,
-      "sections": 7
+      "examples": 47,
+      "sections": 7,
+      "sourcePayloadSha256": "a8898ecebfccc2f0404a6c692568817ba20b4e1417d05eb925dcc28ac270060b"
     },
     {
       "file": "cheat-sheets/ios-app-security.md",
       "title": "iOS App Security",
       "topicReference": "https://payloadplayground.com/cheatsheets/ios-app-security",
       "status": "populated",
-      "examples": 12,
-      "sections": 3
+      "examples": 46,
+      "sections": 6,
+      "sourcePayloadSha256": "d404fcab22c7196518c105a07eafaee140d7c0a901798f546797ec894c064f05"
     }
   ]
 }

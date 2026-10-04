@@ -37,76 +37,53 @@ DNS enumeration maps a domain's records and the servers that answer for it. Reco
 
 <details open>
 
-<summary>Record Inventory</summary>
+<summary>Record Queries with dig</summary>
 
-{% code title="Inspect IPv4 and IPv6 addresses" overflow="wrap" %}
-```bash
-dig example.test A +noall +answer
-dig example.test AAAA +noall +answer
+{% code title="+short is the fastest way to grab just the IP" overflow="wrap" %}
+```text
+dig example.com A +short
 ```
 {% endcode %}
 
-{% code title="Identify authoritative nameservers" overflow="wrap" %}
-```bash
-dig example.test NS +noall +answer
+{% code title="always check v6; firewall rules often differ" overflow="wrap" %}
+```text
+dig example.com AAAA +short
 ```
 {% endcode %}
 
-{% code title="Inspect mail exchangers" overflow="wrap" %}
-```bash
-dig example.test MX +noall +answer
+{% code title="reveals Google/O365/Proofpoint and on-prem MTAs" overflow="wrap" %}
+```text
+dig example.com MX +short
 ```
 {% endcode %}
 
-{% code title="Read TXT policy records" overflow="wrap" %}
-```bash
-dig example.test TXT +noall +answer
-dig _dmarc.example.test TXT +noall +answer
+{% code title="enumerate NS before attempting AXFR" overflow="wrap" %}
+```text
+dig example.com NS +short
 ```
 {% endcode %}
 
-{% code title="Inspect the zone SOA" overflow="wrap" %}
-```bash
-dig example.test SOA +noall +answer
+{% code title="SaaS verification strings fingerprint the stack" overflow="wrap" %}
+```text
+dig example.com TXT +short
 ```
 {% endcode %}
 
-</details>
-
-<details open>
-
-<summary>Delegation and Resolver Behavior</summary>
-
-{% code title="Query an explicit DNS server" overflow="wrap" %}
-```bash
-dig @192.0.2.53 portal.example.test A
+{% code title="serial tells you when the zone last changed" overflow="wrap" %}
+```text
+dig example.com SOA +multiline
 ```
 {% endcode %}
 
-{% code title="Request a TCP response" overflow="wrap" %}
-```bash
-dig +tcp @192.0.2.53 example.test TXT
+{% code title="absence of CAA = any CA can issue" overflow="wrap" %}
+```text
+dig example.com CAA +short
 ```
 {% endcode %}
 
-Tracing contacts the delegation chain; it does not use an internal resolver's private zone.
-
-{% code title="Trace a public delegation" overflow="wrap" %}
-```bash
-dig +trace example.com NS
-```
-{% endcode %}
-
-{% code title="Compare internal and public views" overflow="wrap" %}
-```bash
-dig @192.0.2.53 portal.example.test A
-dig @198.51.100.53 portal.example.test A
-```
-{% endcode %}
-
-{% code title="Look up a reverse pointer" overflow="wrap" %}
-```bash
-dig -x 192.0.2.20 +noall +answer
+{% code title="RFC 8482: many resolvers now refuse/HINFO ANY" overflow="wrap" %}
+```text
+dig example.com ANY @8.8.8.8
 ```
 {% endcode %}
 
@@ -114,40 +91,257 @@ dig -x 192.0.2.20 +noall +answer
 
 <details open>
 
-<summary>Service Records and Zone Checks</summary>
+<summary>host &amp; nslookup Quick Lookups</summary>
 
-{% code title="Locate directory service records" overflow="wrap" %}
-```bash
-dig _ldap._tcp.dc._msdcs.example.test SRV +noall +answer
+{% code title="concise alternative to dig for a fast overview" overflow="wrap" %}
+```text
+host -a example.com
 ```
 {% endcode %}
 
-{% code title="Locate Kerberos service records" overflow="wrap" %}
-```bash
-dig _kerberos._tcp.example.test SRV +noall +answer
+{% code title="trailing arg overrides /etc/resolv.conf" overflow="wrap" %}
+```text
+host -t mx example.com 1.1.1.1
 ```
 {% endcode %}
 
-A successful transfer discloses zone contents; a refusal is the usual restricted behavior.
-
-{% code title="Request a zone transfer from an authoritative server" overflow="wrap" %}
-```bash
-dig @192.0.2.53 example.test AXFR
+{% code title="quick PTR check without crafting in-addr.arpa" overflow="wrap" %}
+```text
+host 93.184.216.34
 ```
 {% endcode %}
 
-{% code title="Check wildcard names explicitly" overflow="wrap" %}
-```bash
-dig probe-7f53.example.test A
-dig probe-9b21.example.test A
+{% code title="use when dig/host aren&#x27;t installed on the box" overflow="wrap" %}
+```text
+nslookup -type=any example.com
 ```
 {% endcode %}
 
-Inspect status and authority data; NXDOMAIN and a successful empty answer mean different things.
+{% code title="Windows pivot recon often relies on nslookup" overflow="wrap" %}
+```text
+nslookup -type=mx example.com 8.8.8.8
+```
+{% endcode %}
 
-{% code title="Observe a full negative response" overflow="wrap" %}
-```bash
-dig missing-7f53.example.test A
+{% code title="debug surfaces CNAME chains and authority NS" overflow="wrap" %}
+```text
+nslookup -debug example.com
+```
+{% endcode %}
+
+{% code title="one-liner AXFR; lists every record if allowed" overflow="wrap" %}
+```text
+host -l example.com ns1.example.com
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>Zone Transfers (AXFR / IXFR)</summary>
+
+{% code title="the classic misconfig; try every NS, not just ns1" overflow="wrap" %}
+```text
+dig AXFR example.com @ns1.example.com
+```
+{% endcode %}
+
+{% code title="secondaries frequently lag the primary&#x27;s ACLs" overflow="wrap" %}
+```text
+for ns in $(dig +short NS example.com); do dig AXFR example.com @$ns; done
+```
+{% endcode %}
+
+{% code title="use a serial below the current SOA to force diff" overflow="wrap" %}
+```text
+dig IXFR=2024010101 example.com @ns1.example.com
+```
+{% endcode %}
+
+{% code title="tries every NS and parses results for you" overflow="wrap" %}
+```text
+dnsrecon -d example.com -t axfr
+```
+{% endcode %}
+
+{% code title="good first-pass tool; AXFR then wordlist" overflow="wrap" %}
+```text
+fierce --domain example.com
+```
+{% endcode %}
+
+{% code title="internal resolvers far more often allow AXFR" overflow="wrap" %}
+```text
+dig AXFR internal.example.com @10.0.0.53
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>Subdomain Brute Force</summary>
+
+{% code title="-t brt = brute; --threads tunes concurrency" overflow="wrap" %}
+```text
+dnsrecon -d example.com -D /usr/share/seclists/Discovery/DNS/subdomains-top1million-5000.txt -t brt
+```
+{% endcode %}
+
+{% code title="fast, single-binary; -r sets a custom resolver" overflow="wrap" %}
+```text
+gobuster dns -d example.com -w /usr/share/seclists/Discovery/DNS/subdomains-top1million-5000.txt -t 50 -i
+```
+{% endcode %}
+
+{% code title="supply a fresh public-resolvers list for accuracy" overflow="wrap" %}
+```text
+dnsx -d example.com -w wordlist.txt -r resolvers.txt -a -resp -o resolved.txt
+```
+{% endcode %}
+
+{% code title="best for huge wordlists; trusted pass kills wildcards" overflow="wrap" %}
+```text
+puredns bruteforce all.txt example.com -r resolvers.txt --resolvers-trusted trusted.txt
+```
+{% endcode %}
+
+{% code title="zero-dependency check from any *nix shell" overflow="wrap" %}
+```text
+for sub in www mail dev api vpn staging admin git jenkins; do dig +short $sub.example.com; done
+```
+{% endcode %}
+
+{% code title="if this resolves, all brute hits need validation" overflow="wrap" %}
+```text
+dig +short '*.example.com'
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>Reverse DNS &amp; Netblock Sweeps</summary>
+
+{% code title="PTR names often leak naming conventions" overflow="wrap" %}
+```text
+dig -x 93.184.216.34 +short
+```
+{% endcode %}
+
+{% code title="useful when scripting reverse sweeps by hand" overflow="wrap" %}
+```text
+dig +short PTR 34.216.184.93.in-addr.arpa
+```
+{% endcode %}
+
+{% code title="maps live hosts and naming across a netblock" overflow="wrap" %}
+```text
+for ip in 93.184.216.{1..254}; do echo "$ip $(dig +short -x $ip)"; done | grep -v '^.* $'
+```
+{% endcode %}
+
+{% code title="accepts CIDR or start-end IP ranges" overflow="wrap" %}
+```text
+dnsrecon -r 93.184.216.0/24
+```
+{% endcode %}
+
+{% code title="-sL = no probes, pure rDNS; very stealthy" overflow="wrap" %}
+```text
+nmap -sL 93.184.216.0/24
+```
+{% endcode %}
+
+{% code title="fast bulk PTR resolution for large ranges" overflow="wrap" %}
+```text
+prips 93.184.216.0/24 | hakrevdns -t 50
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>Mail, SPF, DMARC &amp; DKIM</summary>
+
+{% code title="include: lines reveal mail vendors and infra" overflow="wrap" %}
+```text
+dig +short TXT example.com | grep -i spf
+```
+{% endcode %}
+
+{% code title="p=none = spoofable; rua= shows report mailbox" overflow="wrap" %}
+```text
+dig +short TXT _dmarc.example.com
+```
+{% endcode %}
+
+{% code title="guess selectors from headers of received mail" overflow="wrap" %}
+```text
+dig +short TXT selector1._domainkey.example.com
+```
+{% endcode %}
+
+{% code title="BIMI presence implies p=quarantine/reject" overflow="wrap" %}
+```text
+dig +short TXT default._bimi.example.com
+```
+{% endcode %}
+
+{% code title="also try _sip, _ldap, _kerberos for AD/VoIP" overflow="wrap" %}
+```text
+dig +short SRV _autodiscover._tcp.example.com
+```
+{% endcode %}
+
+{% code title="missing MTA-STS allows downgrade interception" overflow="wrap" %}
+```text
+dig +short TXT _mta-sts.example.com && dig +short TXT _smtp._tls.example.com
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>DNSSEC, Caching &amp; Zone Walking</summary>
+
+{% code title="no DNSKEY = unsigned zone, spoofable cache" overflow="wrap" %}
+```text
+dig example.com DNSKEY +short
+```
+{% endcode %}
+
+{% code title="ad flag in the header = validated by resolver" overflow="wrap" %}
+```text
+dig example.com +dnssec
+```
+{% endcode %}
+
+{% code title="NSEC chains enable full zone walking" overflow="wrap" %}
+```text
+dig nonexistent.example.com NSEC +short
+```
+{% endcode %}
+
+{% code title="or use ldns-walk / nsec3map for NSEC3 hashes" overflow="wrap" %}
+```text
+nsec3walker example.com
+```
+{% endcode %}
+
+{% code title="distinguishes authoritative answers from cache" overflow="wrap" %}
+```text
+dig example.com A @ns1.example.com +norecurse
+```
+{% endcode %}
+
+{% code title="also try hostname.bind / id.server CHAOS TXT" overflow="wrap" %}
+```text
+dig version.bind CHAOS TXT @ns1.example.com
 ```
 {% endcode %}
 

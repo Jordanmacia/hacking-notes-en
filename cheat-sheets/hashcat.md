@@ -37,87 +37,77 @@ Hashcat compares locally generated password candidates with stored hashes. The h
 
 <details open>
 
-<summary>Input and Hash Modes</summary>
+<summary>Common Hash Modes (-m)</summary>
 
-{% code title="Inspect detected devices" overflow="wrap" %}
-```bash
-hashcat -I
+{% code title="-m 0: MD5" overflow="wrap" %}
+```text
+hashcat -m 0 hash.txt wordlist.txt
 ```
 {% endcode %}
 
-{% code title="Review examples and accepted formats" overflow="wrap" %}
-```bash
-hashcat --example-hashes
+{% code title="-m 100: SHA-1" overflow="wrap" %}
+```text
+hashcat -m 100 hash.txt wordlist.txt
 ```
 {% endcode %}
 
-{% code title="Recover raw SHA-256 candidates" overflow="wrap" %}
-```bash
-hashcat -m 1400 -a 0 sha256.txt candidates.txt
+{% code title="-m 1400: SHA-256" overflow="wrap" %}
+```text
+hashcat -m 1400 hash.txt wordlist.txt
 ```
 {% endcode %}
 
-{% code title="Recover NTLM candidates" overflow="wrap" %}
-```bash
-hashcat -m 1000 -a 0 ntlm.txt candidates.txt
+{% code title="-m 1000: NTLM (Windows password hashes)" overflow="wrap" %}
+```text
+hashcat -m 1000 hash.txt wordlist.txt
 ```
 {% endcode %}
 
-NetNTLMv2 challenge responses are not raw NTLM password hashes.
-
-{% code title="Recover NetNTLMv2 challenge-response candidates" overflow="wrap" %}
-```bash
-hashcat -m 5600 -a 0 netntlmv2.txt candidates.txt
+{% code title="-m 5500: NetNTLMv1" overflow="wrap" %}
+```text
+hashcat -m 5500 hash.txt wordlist.txt
 ```
 {% endcode %}
 
-{% code title="Check bcrypt candidates" overflow="wrap" %}
-```bash
-hashcat -m 3200 -a 0 bcrypt.txt candidates.txt
+{% code title="-m 5600: NetNTLMv2 (Responder captures)" overflow="wrap" %}
+```text
+hashcat -m 5600 hash.txt wordlist.txt
 ```
 {% endcode %}
 
-</details>
-
-<details open>
-
-<summary>Candidate Construction</summary>
-
-{% code title="Combine two wordlists" overflow="wrap" %}
-```bash
-hashcat -m 1400 -a 1 sha256.txt prefixes.txt suffixes.txt
+{% code title="-m 13100: Kerberoast (TGS-REP)" overflow="wrap" %}
+```text
+hashcat -m 13100 hash.txt wordlist.txt
 ```
 {% endcode %}
 
-{% code title="Append four digits to words" overflow="wrap" %}
-```bash
-hashcat -m 1400 -a 6 sha256.txt candidates.txt '?d?d?d?d'
+{% code title="-m 18200: AS-REP Roast" overflow="wrap" %}
+```text
+hashcat -m 18200 hash.txt wordlist.txt
 ```
 {% endcode %}
 
-{% code title="Prepend a two-digit prefix" overflow="wrap" %}
-```bash
-hashcat -m 1400 -a 7 sha256.txt '?d?d' candidates.txt
+{% code title="-m 3200: bcrypt ($2*$)" overflow="wrap" %}
+```text
+hashcat -m 3200 hash.txt wordlist.txt
 ```
 {% endcode %}
 
-Quote masks so shell wildcard expansion cannot change them.
-
-{% code title="Use an explicit password mask" overflow="wrap" %}
-```bash
-hashcat -m 1400 -a 3 sha256.txt '?u?l?l?l?l?d?d'
+{% code title="-m 1800: sha512crypt ($6$) — Linux /etc/shadow" overflow="wrap" %}
+```text
+hashcat -m 1800 hash.txt wordlist.txt
 ```
 {% endcode %}
 
-{% code title="Define a custom character set" overflow="wrap" %}
-```bash
-hashcat -m 1400 -a 3 -1 'abcXYZ012' sha256.txt '?1?1?1?1?1'
+{% code title="-m 500: md5crypt ($1$) — old Linux/MD5 shadow" overflow="wrap" %}
+```text
+hashcat -m 500 hash.txt wordlist.txt
 ```
 {% endcode %}
 
-{% code title="Apply a local rule file" overflow="wrap" %}
-```bash
-hashcat -m 1400 -a 0 sha256.txt candidates.txt -r mutations.rule
+{% code title="-m 16500: JWT (HS256) weak secret cracking" overflow="wrap" %}
+```text
+hashcat -m 16500 jwt.txt wordlist.txt
 ```
 {% endcode %}
 
@@ -125,43 +115,191 @@ hashcat -m 1400 -a 0 sha256.txt candidates.txt -r mutations.rule
 
 <details open>
 
-<summary>Sessions and Evidence</summary>
+<summary>Attack Modes (-a)</summary>
 
-{% code title="Name a resumable session" overflow="wrap" %}
-```bash
-hashcat -m 1400 -a 0 sha256.txt candidates.txt --session=inventory --status --status-timer=15
+{% code title="-a 0: Dictionary attack — wordlist only" overflow="wrap" %}
+```text
+hashcat -m 0 -a 0 hash.txt /usr/share/wordlists/rockyou.txt
 ```
 {% endcode %}
 
-{% code title="Resume its checkpoint" overflow="wrap" %}
-```bash
-hashcat --session=inventory --restore
+{% code title="-a 1: Combination attack — concatenate every word from both lists" overflow="wrap" %}
+```text
+hashcat -m 0 -a 1 hash.txt wordlist1.txt wordlist2.txt
 ```
 {% endcode %}
 
-{% code title="Show recovered entries" overflow="wrap" %}
-```bash
-hashcat -m 1400 sha256.txt --show
+{% code title="-a 3: Brute force with mask (6 lowercase letters)" overflow="wrap" %}
+```text
+hashcat -m 0 -a 3 hash.txt "?l?l?l?l?l?l"
 ```
 {% endcode %}
 
-{% code title="List entries still unresolved" overflow="wrap" %}
-```bash
-hashcat -m 1400 sha256.txt --left
+{% code title="-a 6: Hybrid wordlist + mask (word + 3 digits)" overflow="wrap" %}
+```text
+hashcat -m 0 -a 6 hash.txt wordlist.txt "?d?d?d"
 ```
 {% endcode %}
 
-{% code title="Export matches to a dedicated file" overflow="wrap" %}
-```bash
-hashcat -m 1400 -a 0 sha256.txt candidates.txt -o recovered.txt
+{% code title="-a 7: Hybrid mask + wordlist (3 digits + word)" overflow="wrap" %}
+```text
+hashcat -m 0 -a 7 hash.txt "?d?d?d" wordlist.txt
 ```
 {% endcode %}
 
-Optimized kernels may impose mode-specific password length limits; inspect the startup output.
+{% code title="-r rules: Rule-based attack (mutations, leetspeak, capitalization)" overflow="wrap" %}
+```text
+hashcat -m 0 -a 0 hash.txt wordlist.txt -r rules/best64.rule
+```
+{% endcode %}
 
-{% code title="Benchmark one mode" overflow="wrap" %}
-```bash
-hashcat -b -m 1400
+</details>
+
+<details open>
+
+<summary>Mask Characters</summary>
+
+{% code title="Lowercase letters: abcdefghijklmnopqrstuvwxyz" overflow="wrap" %}
+```text
+?l
+```
+{% endcode %}
+
+{% code title="Uppercase letters: ABCDEFGHIJKLMNOPQRSTUVWXYZ" overflow="wrap" %}
+```text
+?u
+```
+{% endcode %}
+
+{% code title="Digits: 0123456789" overflow="wrap" %}
+```text
+?d
+```
+{% endcode %}
+
+{% code title="Special characters: !&quot;#$%&amp;&#x27;()*+,-./:;&lt;=&gt;?@[\]^_`{|}~" overflow="wrap" %}
+```text
+?s
+```
+{% endcode %}
+
+{% code title="All printable ASCII (?l + ?u + ?d + ?s)" overflow="wrap" %}
+```text
+?a
+```
+{% endcode %}
+
+{% code title="All bytes (0x00-0xFF)" overflow="wrap" %}
+```text
+?b
+```
+{% endcode %}
+
+{% code title="Example: uppercase + 3 lower + 2 digits + 1 special (7 chars)" overflow="wrap" %}
+```text
+hashcat -m 0 -a 3 hash.txt "?u?l?l?l?d?d?s"
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>Rules</summary>
+
+{% code title="Best64 — 64 most effective mutation rules" overflow="wrap" %}
+```text
+hashcat -m 0 -a 0 hash.txt wordlist.txt -r /usr/share/hashcat/rules/best64.rule
+```
+{% endcode %}
+
+{% code title="Rockyou-30000 — 30000 rules from rockyou analysis" overflow="wrap" %}
+```text
+hashcat -m 0 -a 0 hash.txt wordlist.txt -r /usr/share/hashcat/rules/rockyou-30000.rule
+```
+{% endcode %}
+
+{% code title="d3ad0ne rule set — comprehensive mutations" overflow="wrap" %}
+```text
+hashcat -m 0 -a 0 hash.txt wordlist.txt -r /usr/share/hashcat/rules/d3ad0ne.rule
+```
+{% endcode %}
+
+{% code title="Password1 style rules — common corporate password patterns" overflow="wrap" %}
+```text
+hashcat -m 0 -a 0 hash.txt wordlist.txt -r /usr/share/hashcat/rules/Passw0rd_1337.rule
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>Performance &amp; Status</summary>
+
+{% code title="-O: Optimized kernel — faster but limits max password length to ~32" overflow="wrap" %}
+```text
+hashcat -m 0 hash.txt wordlist.txt -O
+```
+{% endcode %}
+
+{% code title="-w 3: Workload profile (1-4, higher = more GPU usage)" overflow="wrap" %}
+```text
+hashcat -m 0 hash.txt wordlist.txt -w 3
+```
+{% endcode %}
+
+{% code title="Name the session for checkpointing" overflow="wrap" %}
+```text
+hashcat -m 0 hash.txt wordlist.txt --session mysession
+```
+{% endcode %}
+
+{% code title="Restore/resume a saved session" overflow="wrap" %}
+```text
+hashcat --restore --session mysession
+```
+{% endcode %}
+
+{% code title="--show: Display already-cracked hashes from potfile" overflow="wrap" %}
+```text
+hashcat --show -m 0 hash.txt
+```
+{% endcode %}
+
+{% code title="Show status every 10 seconds" overflow="wrap" %}
+```text
+hashcat -m 0 hash.txt wordlist.txt --status --status-timer=10
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>Preparing Hashes</summary>
+
+{% code title="Extract sha512crypt hashes from /etc/shadow" overflow="wrap" %}
+```text
+cat /etc/shadow | cut -d: -f2 | grep '$6$' > shadow_hashes.txt
+```
+{% endcode %}
+
+{% code title="Extract NTLM hashes from SAM/SYSTEM (offline)" overflow="wrap" %}
+```text
+impacket-secretsdump -sam SAM -system SYSTEM LOCAL
+```
+{% endcode %}
+
+{% code title="DCSync NTLM hashes from domain controller" overflow="wrap" %}
+```text
+impacket-secretsdump domain/user:pass@dc-ip
+```
+{% endcode %}
+
+{% code title="Extract Kerberoast hashes via PowerShell" overflow="wrap" %}
+```text
+Invoke-Kerberoast -OutputFormat Hashcat | Select-Object -ExpandProperty Hash
 ```
 {% endcode %}
 

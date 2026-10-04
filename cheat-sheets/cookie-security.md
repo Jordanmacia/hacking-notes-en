@@ -37,77 +37,246 @@ Cookies carry browser state according to their domain, path, and security attrib
 
 <details open>
 
-<summary>Attribute Inspection</summary>
+<summary>Cookie Flags &amp; Attributes</summary>
 
-{% code title="Capture Set-Cookie headers" overflow="wrap" %}
-```bash
-curl -sS -D - -o /dev/null 'https://app.example/login'
+{% code title="the secure default" overflow="wrap" %}
+```text
+Set-Cookie: sid=...; HttpOnly; Secure; SameSite=Lax; Path=/
 ```
 {% endcode %}
 
-Inspect every cookie set across the login redirect chain.
-
-{% code title="Compare a host-bound session cookie" overflow="wrap" %}
-```http
-Set-Cookie: __Host-session=OPAQUE_VALUE; Secure; HttpOnly; Path=/; SameSite=Lax
+{% code title="XSS impact amplifier" overflow="wrap" %}
+```text
+Missing HttpOnly on session cookie
 ```
 {% endcode %}
 
-The __Host- prefix requires Secure, Path=/, and no Domain attribute in supporting browsers.
-
-{% code title="Compare cross-site cookie requirements" overflow="wrap" %}
-```http
-Set-Cookie: session=OPAQUE_VALUE; Secure; HttpOnly; SameSite=None
+{% code title="transport exposure" overflow="wrap" %}
+```text
+Missing Secure flag
 ```
 {% endcode %}
 
-SameSite=None requires Secure in modern browsers. Browser privacy rules can still block third-party cookies.
-
-{% code title="Inspect JavaScript-visible cookies" overflow="wrap" %}
-```javascript
-console.log(document.cookie);
+{% code title="CSRF reachability" overflow="wrap" %}
+```text
+SameSite=None; Secure (cross-site send enabled)
 ```
 {% endcode %}
 
-HttpOnly cookies are absent from this view but still accompany eligible requests.
+{% code title="implicit-default trap" overflow="wrap" %}
+```text
+Set-Cookie with no SameSite (browser default = Lax)
+```
+{% endcode %}
+
+{% code title="token-lifetime review" overflow="wrap" %}
+```text
+Expires/Max-Age far in the future on auth cookie
+```
+{% endcode %}
+
+{% code title="Strict usability tradeoff" overflow="wrap" %}
+```text
+SameSite=Strict on the session, separate Lax read cookie
+```
+{% endcode %}
 
 </details>
 
 <details open>
 
-<summary>Scope and Ambiguity</summary>
+<summary>Cookie Prefixes &amp; Hardening</summary>
 
-{% code title="Compare host-only and domain scope" overflow="wrap" %}
-```http
-Set-Cookie: marker=1; Path=/
-Set-Cookie: marker=1; Domain=example.com; Path=/
-```
-{% endcode %}
-
-Domain scope can expose a cookie across subdomains; path is not a strong security boundary.
-
-{% code title="Probe duplicate cookie parsing" overflow="wrap" %}
-```http
-Cookie: session=VALUE_A; session=VALUE_B
-```
-{% endcode %}
-
-Inspect whether the server selects the first or last value. Browser storage may create duplicates with different paths.
-
-{% code title="Check transport downgrade behavior" overflow="wrap" %}
+{% code title="strongest cookie binding" overflow="wrap" %}
 ```text
-HTTPS session established -> HTTP URL -> inspect cookie transmission and redirects
+Set-Cookie: __Host-sid=...; Secure; Path=/
 ```
 {% endcode %}
 
-Secure cookies should not be sent over ordinary HTTP. HSTS can prevent the downgrade navigation.
-
-{% code title="Compare deletion attributes" overflow="wrap" %}
-```http
-Set-Cookie: session=; Max-Age=0; Path=/; Secure; HttpOnly
+{% code title="weaker prefix" overflow="wrap" %}
+```text
+Set-Cookie: __Secure-sid=...; Secure; Domain=example.com
 ```
 {% endcode %}
 
-Deletion must match the stored name, domain, and path; server-side invalidation is still required.
+{% code title="prefix enforcement check" overflow="wrap" %}
+```text
+Strip a __Host- cookie's Secure flag and replay
+```
+{% endcode %}
+
+{% code title="path is not a boundary" overflow="wrap" %}
+```text
+Set-Cookie: sid=...; Path=/admin (path scoping)
+```
+{% endcode %}
+
+{% code title="leakage audit" overflow="wrap" %}
+```text
+Compare cookie set on HTTPS vs accessible on HTTP
+```
+{% endcode %}
+
+{% code title="third-party isolation" overflow="wrap" %}
+```text
+Partitioned (CHIPS): Set-Cookie: id=...; Secure; SameSite=None; Partitioned
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>Cookie Scoping &amp; Domain Abuse</summary>
+
+{% code title="overly broad scope" overflow="wrap" %}
+```text
+Set-Cookie: id=...; Domain=.example.com
+```
+{% endcode %}
+
+{% code title="least-privilege scope" overflow="wrap" %}
+```text
+Host-only cookie (no Domain attribute)
+```
+{% endcode %}
+
+{% code title="upward scoping rule" overflow="wrap" %}
+```text
+Set cookie on example.com from sub.example.com
+```
+{% endcode %}
+
+{% code title="PSL / supercookie defense" overflow="wrap" %}
+```text
+Attempt Domain=com / Domain=co.uk (public suffix)
+```
+{% endcode %}
+
+{% code title="trust-zone mapping" overflow="wrap" %}
+```text
+Shared cookie between app.example.com and login.example.com
+```
+{% endcode %}
+
+{% code title="isolation verification" overflow="wrap" %}
+```text
+host:1.example.com vs 2.example.com cookie isolation
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>Session Fixation</summary>
+
+{% code title="core fixation test" overflow="wrap" %}
+```text
+Capture sid pre-login, authenticate, compare sid
+```
+{% endcode %}
+
+{% code title="URL-based fixation delivery" overflow="wrap" %}
+```text
+https://app.example.com/?sessionid=KNOWN
+```
+{% endcode %}
+
+{% code title="XSS-assisted fixation" overflow="wrap" %}
+```text
+document.cookie='sid=KNOWN' from XSS on a subdomain
+```
+{% endcode %}
+
+{% code title="privilege-boundary rotation" overflow="wrap" %}
+```text
+Test fixation after step-up / re-auth, not just login
+```
+{% endcode %}
+
+{% code title="fixation via tossing" overflow="wrap" %}
+```text
+Set a second cookie that shadows the real session
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>Cookie Injection &amp; Tossing</summary>
+
+{% code title="subdomain trust abuse" overflow="wrap" %}
+```text
+document.cookie='session=evil; domain=.example.com; path=/'
+```
+{% endcode %}
+
+{% code title="scope precedence trick" overflow="wrap" %}
+```text
+Set duplicate-name cookie at more specific Path to win precedence
+```
+{% endcode %}
+
+{% code title="CRLF cookie injection" overflow="wrap" %}
+```text
+Inject via header: param=val%0D%0ASet-Cookie:%20admin=1
+```
+{% endcode %}
+
+{% code title="value delimiter injection" overflow="wrap" %}
+```text
+name=val; injected=value (semicolon/comma in cookie value)
+```
+{% endcode %}
+
+{% code title="the hardening fix" overflow="wrap" %}
+```text
+__Host- prefix to block tossing
+```
+{% endcode %}
+
+{% code title="parser ambiguity probe" overflow="wrap" %}
+```text
+Compare server parsing of multiple same-name cookies
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>Cookie Jar Overflow &amp; Eviction</summary>
+
+{% code title="per-domain cap abuse" overflow="wrap" %}
+```text
+Set 180+ junk cookies for a domain to evict the real one
+```
+{% endcode %}
+
+{% code title="double-submit defeat" overflow="wrap" %}
+```text
+Evict a __Host-CSRF token, leaving a stale tossed one
+```
+{% endcode %}
+
+{% code title="size-limit DoS" overflow="wrap" %}
+```text
+Exceed the ~4KB per-cookie size limit
+```
+{% endcode %}
+
+{% code title="fallback-behavior test" overflow="wrap" %}
+```text
+Overflow then observe whether the session falls back insecurely
+```
+{% endcode %}
+
+{% code title="persistent DoS" overflow="wrap" %}
+```text
+Cookie bomb across shared subdomain to break victim's site
+```
+{% endcode %}
 
 </details>

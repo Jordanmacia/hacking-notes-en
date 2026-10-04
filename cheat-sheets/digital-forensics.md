@@ -37,125 +37,149 @@ Digital forensics reconstructs activity from preserved data and recorded observa
 
 <details open>
 
-<summary>Evidence Triage</summary>
+<summary>File &amp; Disk Triage</summary>
 
-{% code title="Hash an acquired image" overflow="wrap" %}
-```bash
-sha256sum disk.raw
-```
-{% endcode %}
-
-{% code title="Identify a file without trusting its extension" overflow="wrap" %}
-```bash
-file suspect.bin
-```
-{% endcode %}
-
-{% code title="Inspect a small byte range" overflow="wrap" %}
-```bash
-xxd -l 256 suspect.bin
-```
-{% endcode %}
-
-{% code title="Read file timestamps from the analysis copy" overflow="wrap" %}
-```bash
-stat suspect.bin
-```
-{% endcode %}
-
-{% code title="Inspect embedded metadata" overflow="wrap" %}
-```bash
-exiftool -a -G1 -s document.pdf
-```
-{% endcode %}
-
-</details>
-
-<details open>
-
-<summary>Disk and Filesystem Inspection</summary>
-
-{% code title="Inspect partition layout" overflow="wrap" %}
-```bash
-mmls disk.raw
-```
-{% endcode %}
-
-Replace 2048 with the offset reported by mmls; offsets are sectors, not bytes.
-
-{% code title="Inspect one filesystem at its sector offset" overflow="wrap" %}
-```bash
-fsstat -o 2048 disk.raw
-```
-{% endcode %}
-
-{% code title="List filesystem entries recursively" overflow="wrap" %}
-```bash
-fls -r -p -o 2048 disk.raw
-```
-{% endcode %}
-
-{% code title="Inspect one metadata entry" overflow="wrap" %}
-```bash
-istat -o 2048 disk.raw 42
-```
-{% endcode %}
-
-The metadata address must come from the same filesystem.
-
-{% code title="Extract a known file from the image" overflow="wrap" %}
-```bash
-icat -o 2048 disk.raw 42 > recovered.bin
-```
-{% endcode %}
-
-</details>
-
-<details open>
-
-<summary>Timeline and Memory Leads</summary>
-
-{% code title="Create a filesystem bodyfile" overflow="wrap" %}
-```bash
-fls -r -m / -o 2048 disk.raw > filesystem.body
-```
-{% endcode %}
-
-{% code title="Convert the bodyfile to a UTC timeline" overflow="wrap" %}
-```bash
-mactime -b filesystem.body -z UTC -d > timeline.csv
-```
-{% endcode %}
-
-Volatility 3 requires matching symbols; image support depends on OS/build.
-
-{% code title="Inspect a Windows memory image" overflow="wrap" %}
-```bash
-python3 vol.py -f memory.raw windows.info
-```
-{% endcode %}
-
-{% code title="List process records" overflow="wrap" %}
-```bash
-python3 vol.py -f memory.raw windows.pslist
-```
-{% endcode %}
-
-{% code title="Inspect network-related memory artifacts" overflow="wrap" %}
-```bash
-python3 vol.py -f memory.raw windows.netscan
-```
-{% endcode %}
-
-{% code title="Record artifact provenance" overflow="wrap" %}
+{% code title="type confusion" overflow="wrap" %}
 ```text
-Source image hash
-Tool and version
-Plugin or command
-Partition offset or process context
-Output hash
-Timestamp basis and timezone
-Interpretation and uncertainty
+file suspicious.bin
+```
+{% endcode %}
+
+{% code title="embedded data" overflow="wrap" %}
+```text
+binwalk -e firmware.bin
+```
+{% endcode %}
+
+{% code title="deleted-file recovery" overflow="wrap" %}
+```text
+foremost -i image.dd -o carved/
+```
+{% endcode %}
+
+{% code title="deep recovery" overflow="wrap" %}
+```text
+photorec image.dd
+```
+{% endcode %}
+
+{% code title="hidden text" overflow="wrap" %}
+```text
+strings -e l -n 8 file.bin
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>Memory Analysis (Volatility 3)</summary>
+
+{% code title="Volatility 3 auto-detects profiles" overflow="wrap" %}
+```text
+vol -f mem.raw windows.info
+```
+{% endcode %}
+
+{% code title="process triage" overflow="wrap" %}
+```text
+vol -f mem.raw windows.pslist
+```
+{% endcode %}
+
+{% code title="network IOCs" overflow="wrap" %}
+```text
+vol -f mem.raw windows.netscan
+```
+{% endcode %}
+
+{% code title="execution evidence" overflow="wrap" %}
+```text
+vol -f mem.raw windows.cmdline
+```
+{% endcode %}
+
+{% code title="artifact extraction" overflow="wrap" %}
+```text
+vol -f mem.raw windows.dumpfiles --pid 1337
+```
+{% endcode %}
+
+{% code title="Linux DFIR" overflow="wrap" %}
+```text
+vol -f mem.raw linux.bash.Bash
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>Network &amp; PCAP Artifacts</summary>
+
+{% code title="see the Wireshark cheat sheet for more" overflow="wrap" %}
+```text
+tshark -r capture.pcap -q -z conv,tcp
+```
+{% endcode %}
+
+{% code title="payload recovery" overflow="wrap" %}
+```text
+tshark -r capture.pcap --export-objects http,out/
+```
+{% endcode %}
+
+{% code title="large captures" overflow="wrap" %}
+```text
+zeek -r capture.pcap
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>Windows Artifacts</summary>
+
+{% code title="registry forensics" overflow="wrap" %}
+```text
+rip.pl -r NTUSER.DAT -f ntuser
+```
+{% endcode %}
+
+{% code title="execution evidence" overflow="wrap" %}
+```text
+PECmd.exe -d C:\\Windows\\Prefetch
+```
+{% endcode %}
+
+{% code title="file-system timeline" overflow="wrap" %}
+```text
+MFTECmd.exe -f $MFT --csv out
+```
+{% endcode %}
+
+{% code title="event-log analysis" overflow="wrap" %}
+```text
+EvtxECmd.exe -d C:\\Windows\\System32\\winevt\\Logs --csv out
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>Timeline &amp; Integrity</summary>
+
+{% code title="full timeline" overflow="wrap" %}
+```text
+log2timeline.py timeline.plaso image.dd && psort.py -o l2tcsv timeline.plaso
+```
+{% endcode %}
+
+{% code title="forensic soundness" overflow="wrap" %}
+```text
+sha256sum evidence.dd
 ```
 {% endcode %}
 

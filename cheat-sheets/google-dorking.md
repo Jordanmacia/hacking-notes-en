@@ -37,71 +37,47 @@ Google dorking combines search operators to locate indexed material. Search resu
 
 <details open>
 
-<summary>Scope and Document Types</summary>
+<summary>Core Google Operators</summary>
 
-{% code title="Limit results to one domain" overflow="wrap" %}
+{% code title="Combine with any other operator" overflow="wrap" %}
 ```text
 site:example.com
 ```
 {% endcode %}
 
-{% code title="Search an exact phrase inside that domain" overflow="wrap" %}
+{% code title="Subdomain discovery" overflow="wrap" %}
 ```text
-site:example.com "integration guide"
+site:*.example.com -site:www.example.com
 ```
 {% endcode %}
 
-{% code title="Locate PDF documentation" overflow="wrap" %}
+{% code title="URL/path matching" overflow="wrap" %}
 ```text
-site:example.com filetype:pdf "architecture"
+inurl:admin site:example.com
 ```
 {% endcode %}
 
-{% code title="Locate public spreadsheet files" overflow="wrap" %}
+{% code title="Directory listings" overflow="wrap" %}
 ```text
-site:example.com filetype:xlsx "inventory"
+intitle:"index of" site:example.com
 ```
 {% endcode %}
 
-{% code title="Exclude a noisy hostname" overflow="wrap" %}
+{% code title="filetype: and ext: are interchangeable" overflow="wrap" %}
 ```text
-site:example.com -site:blog.example.com
+filetype:pdf site:example.com
 ```
 {% endcode %}
 
-</details>
-
-<details open>
-
-<summary>Application and Repository Clues</summary>
-
-{% code title="Locate indexed directory-listing titles" overflow="wrap" %}
+{% code title="Body-text search" overflow="wrap" %}
 ```text
-site:example.com intitle:"index of"
+intext:"password" site:example.com
 ```
 {% endcode %}
 
-{% code title="Find API-path references" overflow="wrap" %}
+{% code title="Operator combination" overflow="wrap" %}
 ```text
-site:example.com inurl:api
-```
-{% endcode %}
-
-{% code title="Find public Swagger references" overflow="wrap" %}
-```text
-site:example.com "swagger" "openapi"
-```
-{% endcode %}
-
-{% code title="Locate public code mentioning a domain" overflow="wrap" %}
-```text
-site:github.com "example.com" "config"
-```
-{% endcode %}
-
-{% code title="Search a distinctive application error" overflow="wrap" %}
-```text
-site:example.com "Traceback"
+("confidential" OR "internal use only") site:example.com
 ```
 {% endcode %}
 
@@ -109,36 +85,167 @@ site:example.com "Traceback"
 
 <details open>
 
-<summary>Results and Verification</summary>
+<summary>Exposed Files, Configs &amp; Backups</summary>
 
-{% code title="Combine an exact product phrase with scope" overflow="wrap" %}
+{% code title="Directory listing + backups" overflow="wrap" %}
 ```text
-site:example.com "Example Portal" -"release notes"
+intitle:"index of" ("backup" OR "bak" OR "old") site:example.com
 ```
 {% endcode %}
 
-Dates describe search-engine filtering, not a reliable document creation time.
-
-{% code title="Constrain an observation date range" overflow="wrap" %}
+{% code title="Exposed database files" overflow="wrap" %}
 ```text
-site:example.com "migration" after:2024-01-01 before:2026-01-01
+site:example.com ext:sql | ext:dbf | ext:mdb
 ```
 {% endcode %}
 
-{% code title="Confirm the current URL response" overflow="wrap" %}
-```bash
-curl --location --head --max-redirs 5 'https://www.example.com/docs/integration.pdf'
+{% code title="Config exposure" overflow="wrap" %}
+```text
+site:example.com ext:env | ext:ini | ext:conf | ext:cfg | ext:yml
 ```
 {% endcode %}
 
-{% code title="Record source evidence" overflow="wrap" %}
+{% code title="Stray backup/temp artifacts" overflow="wrap" %}
 ```text
-Exact query
-Search date
-Result URL
-Current source response
-Relevant source text
-Reason it belongs to the target organization
+site:example.com ext:log | ext:bak | ext:old | ext:swp | ext:~
+```
+{% endcode %}
+
+{% code title="Document/PII leakage" overflow="wrap" %}
+```text
+site:example.com ext:xls | ext:xlsx | ext:csv intext:email
+```
+{% endcode %}
+
+{% code title="Exposed VCS metadata" overflow="wrap" %}
+```text
+intitle:"index of" ".git" site:example.com
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>Login Panels &amp; Dashboards</summary>
+
+{% code title="Auth surface mapping" overflow="wrap" %}
+```text
+site:example.com inurl:login | inurl:signin | inurl:admin | inurl:portal
+```
+{% endcode %}
+
+{% code title="DB admin panels" overflow="wrap" %}
+```text
+intitle:"phpMyAdmin" "Welcome to phpMyAdmin" site:example.com
+```
+{% endcode %}
+
+{% code title="Monitoring dashboards" overflow="wrap" %}
+```text
+intitle:"Grafana" inurl:/login site:example.com
+```
+{% endcode %}
+
+{% code title="CI/CD interfaces" overflow="wrap" %}
+```text
+intitle:"Dashboard [Jenkins]" site:example.com
+```
+{% endcode %}
+
+{% code title="CMS login discovery" overflow="wrap" %}
+```text
+inurl:"/wp-login.php" | inurl:"/wp-admin" site:example.com
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>Exposed Credentials &amp; Keys</summary>
+
+{% code title="Leaked .env secrets" overflow="wrap" %}
+```text
+site:example.com ext:env intext:DB_PASSWORD
+```
+{% endcode %}
+
+{% code title="Private key exposure" overflow="wrap" %}
+```text
+intext:"-----BEGIN RSA PRIVATE KEY-----" site:example.com
+```
+{% endcode %}
+
+{% code title="Cloud credential leakage" overflow="wrap" %}
+```text
+site:example.com intext:"AKIA" ext:txt | ext:log | ext:env
+```
+{% endcode %}
+
+{% code title="Token/secret in JSON" overflow="wrap" %}
+```text
+filetype:json intext:"api_key" | intext:"client_secret" site:example.com
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>GitHub Code Search Equivalents</summary>
+
+{% code title="GitHub code search" overflow="wrap" %}
+```text
+org:exampleorg AWS_SECRET_ACCESS_KEY
+```
+{% endcode %}
+
+{% code title="GitHub filename filter" overflow="wrap" %}
+```text
+filename:.env DB_PASSWORD
+```
+{% endcode %}
+
+{% code title="GitHub new search syntax" overflow="wrap" %}
+```text
+org:exampleorg path:**/config language:yaml "password:"
+```
+{% endcode %}
+
+{% code title="Committed private keys" overflow="wrap" %}
+```text
+org:exampleorg "-----BEGIN PRIVATE KEY-----"
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>Shodan &amp; Censys Equivalents</summary>
+
+{% code title="Shodan host/title filter" overflow="wrap" %}
+```text
+hostname:example.com http.title:"Login"
+```
+{% endcode %}
+
+{% code title="Shodan cert pivot" overflow="wrap" %}
+```text
+ssl.cert.subject.cn:example.com port:443 http.status:200
+```
+{% endcode %}
+
+{% code title="Shodan service fingerprinting" overflow="wrap" %}
+```text
+product:"Apache httpd" country:US http.title:"Index of"
+```
+{% endcode %}
+
+{% code title="Censys host query" overflow="wrap" %}
+```text
+services.tls.certificates.leaf_data.subject.common_name=example.com and services.service_name=HTTP
 ```
 {% endcode %}
 

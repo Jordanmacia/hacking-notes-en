@@ -37,85 +37,47 @@ Regular expressions describe text patterns, but syntax and performance vary betw
 
 <details open>
 
-<summary>Basic Extraction with Extended Regex</summary>
+<summary>Secret &amp; Key Detection</summary>
 
-This also matches out-of-range octets; validate parsed addresses separately.
-
-{% code title="Locate IPv4-shaped strings" overflow="wrap" %}
-```bash
-grep -En '([0-9]{1,3}\.){3}[0-9]{1,3}' events.log
+{% code title="git history, .env, JS bundles" overflow="wrap" %}
+```text
+AKIA[0-9A-Z]{16}
 ```
 {% endcode %}
 
-Trailing punctuation may be included; use a URL parser before consuming results.
-
-{% code title="Extract HTTP URL candidates" overflow="wrap" %}
-```bash
-grep -Eo 'https?://[^[:space:]<>"()]+' events.log
+{% code title="config files" overflow="wrap" %}
+```text
+(?i)aws(.{0,20})?(secret|sk)(.{0,20})?['\"][0-9a-zA-Z/+]{40}['\"]
 ```
 {% endcode %}
 
-{% code title="Find email-shaped indicators" overflow="wrap" %}
-```bash
-grep -Eo '[[:alnum:]_.%+-]+@[[:alnum:].-]+\.[[:alpha:]]{2,}' events.log
+{% code title="localStorage, Authorization headers, URLs" overflow="wrap" %}
+```text
+eyJ[A-Za-z0-9_-]+\.eyJ[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+
 ```
 {% endcode %}
 
-The boundary characters are included; a hash-shaped string does not identify its algorithm.
-
-{% code title="Find SHA-256-shaped values" overflow="wrap" %}
-```bash
-grep -Eo '(^|[^[:xdigit:]])[[:xdigit:]]{64}([^[:xdigit:]]|$)' events.log
+{% code title="repos, backups, /.ssh" overflow="wrap" %}
+```text
+-----BEGIN (?:RSA |EC |OPENSSH |DSA )?PRIVATE KEY-----
 ```
 {% endcode %}
 
-{% code title="Locate private-key headers" overflow="wrap" %}
-```bash
-rg -n -- '-----BEGIN ([A-Z0-9]+ )*PRIVATE KEY-----' ./source
+{% code title="client-side JS" overflow="wrap" %}
+```text
+AIza[0-9A-Za-z_-]{35}
 ```
 {% endcode %}
 
-</details>
-
-<details open>
-
-<summary>PCRE and Captured Values</summary>
-
-GNU grep -P uses PCRE support; it is not a portable POSIX option.
-
-{% code title="Extract bounded IPv4 candidates with lookarounds" overflow="wrap" %}
-```bash
-grep -Po '(?<![0-9.])(?:[0-9]{1,3}\.){3}[0-9]{1,3}(?![0-9.])' events.log
+{% code title="source, CI logs" overflow="wrap" %}
+```text
+xox[baprs]-[0-9A-Za-z-]{10,48}
 ```
 {% endcode %}
 
-This only handles simple unescaped strings. Use jq for general JSON.
-
-{% code title="Extract a quoted JSON string field" overflow="wrap" %}
-```bash
-grep -Po '"role"\s*:\s*"\K[^"\\]*' response.json
-```
-{% endcode %}
-
-Treat matches as review candidates, including test fixtures and placeholders.
-
-{% code title="Locate assignment-shaped secret names" overflow="wrap" %}
-```bash
-rg -ni '(api[_-]?key|access[_-]?token|password)\s*[:=]' ./source
-```
-{% endcode %}
-
-PCRE absolute anchors avoid accepting additional trailing lines.
-
-{% code title="Match a complete fixed-format identifier" overflow="wrap" %}
-```regex
-\A[A-Z]{3}-[0-9]{6}\z
-```
-{% endcode %}
-
-{% code title="Prefer literal searches for fixed markers" overflow="wrap" %}
-```bash
-grep -Fn 'probe[17]' events.log
+{% code title="commits, Actions logs" overflow="wrap" %}
+```text
+gh[pousr]_[0-9A-Za-z]{36,}
 ```
 {% endcode %}
 
@@ -123,42 +85,125 @@ grep -Fn 'probe[17]' events.log
 
 <details open>
 
-<summary>Behavior and Validation</summary>
+<summary>Extracting from JS &amp; Source</summary>
 
-{% code title="Test full-string matching in Python" overflow="wrap" %}
-```python
-import re
-pattern = re.compile(r"[A-Z]{3}-[0-9]{6}")
-for value in ("LAB-123456", "LAB-123456\n", "prefix LAB-123456"):
-    print(repr(value), bool(pattern.fullmatch(value)))
+{% code title="linkfinder-style recon" overflow="wrap" %}
+```text
+https?://[^\s\"'<>)]+
 ```
 {% endcode %}
 
-{% code title="Validate an extracted IP with a parser" overflow="wrap" %}
-```python
-import ipaddress
-for value in ("192.0.2.20", "999.1.2.3"):
-    try:
-        print(ipaddress.ip_address(value))
-    except ValueError:
-        print("invalid:", value)
+{% code title="endpoint enumeration" overflow="wrap" %}
+```text
+[\"'](\/[a-zA-Z0-9_?&=\/.-]+)[\"']
 ```
 {% endcode %}
 
-A long near-match can trigger excessive backtracking in some engines.
-
-{% code title="Avoid nested ambiguous repetition" overflow="wrap" %}
-```regex
-Risky form: ^(a+)+$
-Equivalent simple form: ^a+$
+{% code title="pages, docs, metadata" overflow="wrap" %}
+```text
+[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}
 ```
 {% endcode %}
 
-{% code title="Keep input length bounded before matching" overflow="wrap" %}
-```python
-import re
-value = "LAB-123456"
-valid = len(value) <= 32 and re.fullmatch(r"[A-Z]{3}-[0-9]{6}", value) is not None
+{% code title="cloud recon" overflow="wrap" %}
+```text
+[a-z0-9.-]+\.s3(?:[.-][a-z0-9-]+)?\.amazonaws\.com
+```
+{% endcode %}
+
+{% code title="internal-host discovery" overflow="wrap" %}
+```text
+(?:\b25[0-5]|\b2[0-4][0-9]|\b1?[0-9]?[0-9])(?:\.(?:25[0-5]|2[0-4][0-9]|1?[0-9]?[0-9])){3}
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>Validation Patterns &amp; Their Bypasses</summary>
+
+{% code title="the fix, not a bypass" overflow="wrap" %}
+```text
+^[a-zA-Z0-9_]+$
+```
+{% endcode %}
+
+{% code title="multiline anchor bypass" overflow="wrap" %}
+```text
+validvalue%0a<script>alert(1)</script>
+```
+{% endcode %}
+
+{% code title="blocklist evasion" overflow="wrap" %}
+```text
+<ScRiPt>
+```
+{% endcode %}
+
+{% code title="scheme-filter bypass" overflow="wrap" %}
+```text
+java\u0000script:
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>ReDoS — Catastrophic Backtracking</summary>
+
+{% code title="nested quantifiers" overflow="wrap" %}
+```text
+^(a+)+$
+```
+{% endcode %}
+
+{% code title="avoid (X+)* / (X*)*" overflow="wrap" %}
+```text
+^(\d+)*$
+```
+{% endcode %}
+
+{% code title="test inputs of 30-50k chars" overflow="wrap" %}
+```text
+^(.*a){25}$
+```
+{% endcode %}
+
+{% code title="send against a suspected evil regex" overflow="wrap" %}
+```text
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa!
+```
+{% endcode %}
+
+</details>
+
+<details open>
+
+<summary>grep / ripgrep Recon Recipes</summary>
+
+{% code title="source review" overflow="wrap" %}
+```text
+rg -i --no-heading -o '(api[_-]?key|secret|token|passwd|password)\s*[=:]\s*[\x27\"][^\x27\"]+' .
+```
+{% endcode %}
+
+{% code title="fast triage" overflow="wrap" %}
+```text
+rg -o 'AKIA[0-9A-Z]{16}' -g '!node_modules' .
+```
+{% endcode %}
+
+{% code title="post-build recon" overflow="wrap" %}
+```text
+grep -rEho 'https?://[^\"]+' dist/ | sort -u
+```
+{% endcode %}
+
+{% code title="history is forever" overflow="wrap" %}
+```text
+git log -p | rg -i 'BEGIN .*PRIVATE KEY|AKIA[0-9A-Z]{16}'
 ```
 {% endcode %}
 
