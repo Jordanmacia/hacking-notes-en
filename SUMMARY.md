@@ -627,7 +627,7 @@
       * [Cat HackTheBox Writeup](writeups-ctf/hackthebox/linux-medium/cat-hackthebox-writeup.md)
       * [Heal HackTheBox Writeup](writeups-ctf/hackthebox/linux-medium/heal-hackthebox-writeup.md)
       * [Cypher HackTheBox Writeup](writeups-ctf/hackthebox/linux-medium/cypher-hackthebox-writeup.md)
-      * [Magic HackTheBox Writeup](writeups-ctf/hackthebox/linux-medium/magic-hackthebox-writeup.md)
+      * [Principal HackTheBox Writeup](writeups-ctf/hackthebox/linux-medium/principal-hackthebox-writeup.md)
     * [HTB Windows Medium](writeups-ctf/hackthebox/windows-medium/README.md)
       * [Hospital HackTheBox Writeup](writeups-ctf/hackthebox/windows-medium/hospital-hackthebox-writeup.md)
       * [Sniper HackTheBox Writeup](writeups-ctf/hackthebox/windows-medium/sniper-hackthebox-writeup.md)
