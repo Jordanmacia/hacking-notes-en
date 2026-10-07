@@ -17,7 +17,7 @@ wpapcap2john Capture-01.cap > Hash
 ```
 {% endcode %}
 
-<figure><img src="../../../.gitbook/assets/image (6).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (6) (1).png" alt=""><figcaption></figcaption></figure>
 
 View the extracted hashes:
 
@@ -27,7 +27,7 @@ cat Hash
 ```
 {% endcode %}
 
-<figure><img src="../../../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Create the password list
 
@@ -51,7 +51,7 @@ john --format=wpapsk -w=passwords.txt Hash
 
 This takes about 1 minute and 40 seconds.
 
-<figure><img src="../../../.gitbook/assets/image (2) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Test with Pyrit
 
@@ -63,7 +63,7 @@ echo -n "$(cat hash.22000 | cut -d'*' -f6)" | xxd -r -p
 ```
 {% endcode %}
 
-<figure><img src="../../../.gitbook/assets/image (3) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (3) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 Pyrit uses `attack_passthrough` to calculate `PMK = PBKDF2(ESSID, password)` for every `passwords.txt` entry. It compares each result with the handshake.
 
@@ -73,7 +73,7 @@ pyrit -r Capture-01.cap -e Jordan -i passwords.txt attack_passthrough
 ```
 {% endcode %}
 
-<figure><img src="../../../.gitbook/assets/image (5) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (5) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 This takes 1 min 29 seconds.
 
@@ -95,4 +95,4 @@ hashcat -m 22000 hash.22000 passwords.txt
 
 This takes about 1 minute and 30 seconds.
 
-<figure><img src="../../../.gitbook/assets/image (4) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (4) (1) (1).png" alt=""><figcaption></figcaption></figure>

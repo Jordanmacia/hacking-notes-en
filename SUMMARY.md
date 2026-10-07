@@ -585,6 +585,7 @@
       * [Paperwork HackTheBox Writeup](writeups-ctf/hackthebox/linux-easy/paperwork-hackthebox-writeup.md)
       * [Networked HackTheBox Writeup](writeups-ctf/hackthebox/linux-easy/networked-hackthebox-writeup.md)
       * [Help HackTheBox Writeup](writeups-ctf/hackthebox/linux-easy/help-hackthebox-writeup.md)
+      * [Sau HackTheBox Writeup](writeups-ctf/hackthebox/linux-easy/sau-hackthebox-writeup.md)
     * [HTB Windows Easy](writeups-ctf/hackthebox/windows-easy/README.md)
       * [Active HackTheBox Writeup](writeups-ctf/hackthebox/windows-easy/active-hackthebox-writeup.md)
       * [TimeLapse HackTheBox Writeup](writeups-ctf/hackthebox/windows-easy/timelapse-hackthebox-writeup.md)
