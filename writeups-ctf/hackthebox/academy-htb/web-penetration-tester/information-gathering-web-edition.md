@@ -1,3 +1,7 @@
+---
+icon: cube
+---
+
 # Information Gathering - Web Edition
 
 <details>

@@ -1,3 +1,7 @@
+---
+icon: cube
+---
+
 # Introduction to Web Applications
 
 <details>

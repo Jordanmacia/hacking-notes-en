@@ -1,3 +1,7 @@
+---
+icon: cube
+---
+
 # Using Web Proxies
 
 <details>

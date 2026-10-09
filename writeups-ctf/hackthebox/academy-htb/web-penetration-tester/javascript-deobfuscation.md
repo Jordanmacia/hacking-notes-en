@@ -1,3 +1,7 @@
+---
+icon: cube
+---
+
 # JavaScript Deobfuscation
 
 <details>
