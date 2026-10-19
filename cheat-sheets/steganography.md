@@ -2,7 +2,7 @@
 title: Steganography
 description: >-
   Steganography commands for metadata, image and audio analysis, hidden files, appended archives, polyglots and passphrase recovery.
-icon: command
+icon: image
 layout:
   width: default
   title:

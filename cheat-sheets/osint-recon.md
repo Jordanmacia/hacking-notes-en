@@ -2,7 +2,7 @@
 title: OSINT
 description: >-
   OSINT commands and queries for domains, DNS, ASNs, certificate logs, people, email, breach information, public code and document metadata.
-icon: bucket
+icon: binoculars
 layout:
   width: default
   title:

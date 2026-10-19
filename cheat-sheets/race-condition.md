@@ -2,7 +2,7 @@
 title: Race Condition
 description: >-
   Race condition testing with parallel requests, Turbo Intruder and HTTP/2 techniques to check duplicate actions, limits and shared state.
-icon: diagram-project
+icon: stopwatch
 layout:
   width: default
   title:

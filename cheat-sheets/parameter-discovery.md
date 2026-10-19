@@ -2,7 +2,7 @@
 title: Parameter Discovery
 description: >-
   Hidden parameter discovery with Arjun, Param Miner, ffuf and x8, covering query fields, request bodies, wordlists and mass assignment checks.
-icon: share-nodes
+icon: sliders
 layout:
   width: default
   title:

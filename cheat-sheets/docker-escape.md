@@ -2,7 +2,7 @@
 title: Container Escape
 description: >-
   Container escape checks for privileged runtimes, Docker sockets, host mounts, cgroups, Linux capabilities and access to the underlying host.
-icon: gears
+icon: docker
 layout:
   width: default
   title:

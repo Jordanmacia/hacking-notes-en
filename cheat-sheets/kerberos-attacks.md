@@ -2,7 +2,7 @@
 title: Kerberos Attacks
 description: >-
   Kerberos attack references for SPN discovery, Kerberoasting, AS-REP roasting, pass-the-key, forged tickets, delegation and ticket handling.
-icon: wifi
+icon: ticket
 layout:
   width: default
   title:

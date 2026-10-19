@@ -2,7 +2,7 @@
 title: Buffer Overflow
 description: >-
   32-bit stack buffer overflow references for fuzzing, EIP offsets, bad characters, return addresses, shellcode, NOP sleds and DEP or ROP considerations.
-icon: lock
+icon: memory
 layout:
   width: default
   title:

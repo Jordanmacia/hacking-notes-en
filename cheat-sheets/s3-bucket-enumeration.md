@@ -2,7 +2,7 @@
 title: S3 Bucket Enumeration
 description: >-
   Amazon S3 enumeration commands for bucket discovery, object listings, anonymous access, ACLs, policies, writable storage and AWS identity checks.
-icon: right-left
+icon: bucket
 layout:
   width: default
   title:

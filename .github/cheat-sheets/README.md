@@ -42,6 +42,8 @@ Keep homepage category cards, landing-page cards and `SUMMARY.md` synchronized
 with the manifest. The sidebar has exactly one added level: Cheat Sheets →
 category → existing page. Category icons come from landing-page frontmatter;
 homepage cards use the same icon, description and category color.
+Each category must have a distinct color. All leaf cards in a category use its
+manifest color too. The palette includes GitBook's theme-neutral `$tint` color.
 
 Do not reorder imported entries in `catalog.json` or change
 `payload-playground-source.json` to match the sidebar. Their historical array

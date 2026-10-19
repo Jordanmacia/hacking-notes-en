@@ -2,7 +2,7 @@
 title: Gobuster
 description: >-
   Gobuster commands for directory, DNS, virtual-host and fuzz discovery, with wordlists, authentication options and wildcard response handling.
-icon: hashtag
+icon: folder-open
 layout:
   width: default
   title:

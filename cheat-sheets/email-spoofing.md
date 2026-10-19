@@ -2,7 +2,7 @@
 title: Email Spoofing
 description: >-
   Email spoofing assessment commands for SPF, DKIM, DMARC and MX records, sender alignment, SMTP tests with swaks and authentication header review.
-icon: linux
+icon: envelope
 layout:
   width: default
   title:

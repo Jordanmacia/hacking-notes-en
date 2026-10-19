@@ -2,7 +2,7 @@
 title: SMB Enumeration
 description: >-
   SMB enumeration commands for service discovery, guest access, shares, users, RID cycling, signing, relay conditions and authenticated file access.
-icon: radio
+icon: folder-open
 layout:
   width: default
   title:

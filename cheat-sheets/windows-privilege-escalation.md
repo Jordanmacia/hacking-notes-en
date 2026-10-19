@@ -2,7 +2,7 @@
 title: Windows Privilege Escalation
 description: >-
   Windows privilege escalation commands for service permissions, unquoted paths, DLL hijacking, tokens, UAC, installer policies and credentials.
-icon: skull
+icon: windows
 layout:
   width: default
   title:

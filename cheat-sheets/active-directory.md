@@ -2,7 +2,7 @@
 title: Active Directory
 description: >-
   Active Directory testing commands for domain enumeration, Kerberoasting, AS-REP roasting, pass-the-hash, DCSync and forged or reused tickets.
-icon: spray-can
+icon: microsoft
 layout:
   width: default
   title:

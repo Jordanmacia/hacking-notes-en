@@ -2,7 +2,7 @@
 title: XXE
 description: >-
   XML external entity payloads for local file reads, SSRF, blind callbacks, external DTDs and XML processing in different application contexts.
-icon: cubes
+icon: file-code
 layout:
   width: default
   title:

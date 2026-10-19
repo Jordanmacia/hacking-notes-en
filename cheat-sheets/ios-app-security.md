@@ -2,7 +2,7 @@
 title: iOS App Security
 description: >-
   iOS app testing commands for IPA inspection, entitlements, Objection, TLS pinning, Keychain data, jailbreak checks and embedded secrets.
-icon: apple-whole
+icon: apple
 layout:
   width: default
   title:

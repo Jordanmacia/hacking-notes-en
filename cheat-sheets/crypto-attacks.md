@@ -2,7 +2,7 @@
 title: Crypto Attacks
 description: >-
   Cryptographic attack examples for padding oracles, hash length extension, JWTs, XOR and stream ciphers, known plaintext and RSA weaknesses.
-icon: magnifying-glass-chart
+icon: key
 layout:
   width: default
   title:

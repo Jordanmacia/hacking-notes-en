@@ -2,7 +2,7 @@
 title: Reverse Engineering
 description: >-
   Reverse engineering commands for binary triage, strings, symbols, imports, disassembly, debugging, patching and anti-analysis checks.
-icon: image
+icon: microscope
 layout:
   width: default
   title:

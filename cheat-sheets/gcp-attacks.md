@@ -2,7 +2,7 @@
 title: GCP Attacks
 description: >-
   Google Cloud testing commands for metadata, service accounts, IAM, Cloud Storage, GKE, cloud functions and credential-based access paths.
-icon: ship
+icon: google
 layout:
   width: default
   title:

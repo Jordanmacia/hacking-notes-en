@@ -2,7 +2,7 @@
 title: Secrets in Code
 description: >-
   Secret discovery patterns and commands for source files, configuration, Git history, cloud keys and entropy checks with gitleaks and TruffleHog.
-icon: map
+icon: key
 layout:
   width: default
   title:

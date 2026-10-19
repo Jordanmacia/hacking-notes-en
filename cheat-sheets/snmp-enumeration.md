@@ -2,7 +2,7 @@
 title: SNMP Enumeration
 description: >-
   SNMP enumeration commands for community checks, MIB walks, targeted OIDs, process and network information, automated discovery and write access.
-icon: ticket
+icon: network-wired
 layout:
   width: default
   title:

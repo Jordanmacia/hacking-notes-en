@@ -2,7 +2,7 @@
 title: GraphQL Injection
 description: >-
   GraphQL testing queries for schema discovery, introspection restrictions, batch and alias attacks, argument injection and sensitive field exposure.
-icon: tower-broadcast
+icon: diagram-project
 layout:
   width: default
   title:

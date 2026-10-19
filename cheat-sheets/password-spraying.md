@@ -2,7 +2,7 @@
 title: Password Spraying
 description: >-
   Password spraying commands for user discovery, account policy checks, AD and cloud authentication, attempt pacing and lockout-aware validation.
-icon: laptop-code
+icon: spray-can
 layout:
   width: default
   title:

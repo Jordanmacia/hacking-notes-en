@@ -6,11 +6,11 @@ $readme = [IO.File]::ReadAllText((Join-Path $directory 'README.md'))
 $failures = [Collections.Generic.List[string]]::new()
 $catalog = (Get-Content -LiteralPath (Join-Path $root '.github/cheat-sheets/catalog.json') -Raw | ConvertFrom-Json).pages
 $expectedCount = @($catalog).Count
-$palette = @('$primary', '$info', '$success', '$warning', '$danger', 'red', 'pink', 'violet', 'purple', 'blue', 'cyan', 'green', 'yellow', 'orange')
+$palette = @('$primary', '$info', '$success', '$warning', '$danger', '$tint', 'red', 'pink', 'violet', 'purple', 'blue', 'cyan', 'green', 'yellow', 'orange')
 $manifest = Get-Content -LiteralPath (Join-Path $root '.github/cheat-sheets/categories.json') -Raw | ConvertFrom-Json
 $categories = @($manifest.categories)
 if ($manifest.version -ne 1 -or $categories.Count -ne 10) { $failures.Add('Expected category manifest version 1 with 10 categories') }
-foreach ($field in @('slug', 'title', 'icon', 'description')) {
+foreach ($field in @('slug', 'title', 'icon', 'color', 'description')) {
     if (@($categories | ForEach-Object { $_.$field } | Sort-Object -Unique).Count -ne $categories.Count) { $failures.Add("Duplicate category $field") }
 }
 function Test-CardTable([string]$markdown, [string]$label, [int]$expectedCount) {
@@ -58,6 +58,10 @@ foreach ($category in $categories) {
     $categoryCards = @([regex]::Matches($text, '(?s)<tr>(?:(?!</tr>).)*<a href="\.\./(?<file>[^"/]+\.md)">(?:(?!</tr>).)*</tr>'))
     $pageTargets = @($categoryCards | ForEach-Object { 'cheat-sheets/' + $_.Groups['file'].Value })
     if (($pageTargets -join '|') -cne ($category.pages -join '|')) { $failures.Add("Category cards/order differ from manifest: $slug") }
+    foreach ($card in $categoryCards) {
+        $cardColor = [regex]::Match($card.Value, 'style="color:([^;]+);"').Groups[1].Value
+        if ($cardColor -cne $category.color) { $failures.Add("Card color differs from category: $slug/$($card.Groups['file'].Value)") }
+    }
     foreach ($file in $category.pages) {
         if ($file -cnotmatch '^cheat-sheets/[^/]+\.md$' -or $file -eq 'cheat-sheets/README.md') { $failures.Add("Invalid category leaf path: $file"); continue }
         $leafTitle = if (Test-Path -LiteralPath (Join-Path $root $file)) { [regex]::Match([IO.File]::ReadAllText((Join-Path $root $file)), '(?m)^title:\s*([^\r\n]+)').Groups[1].Value.Trim() } else { '' }

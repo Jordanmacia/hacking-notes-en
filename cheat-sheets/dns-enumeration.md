@@ -2,7 +2,7 @@
 title: DNS Enumeration
 description: >-
   DNS enumeration commands for records, zone transfers, subdomains, reverse lookups, mail policies, DNSSEC and zone walking with dig and related tools.
-icon: code-branch
+icon: globe
 layout:
   width: default
   title:

@@ -2,7 +2,7 @@
 title: Pivoting & Port Forwarding
 description: >-
   Network pivoting commands for SSH forwards, SOCKS, Ligolo-ng, TCP relays, proxychains, sshuttle, Plink and Windows portproxy mappings.
-icon: hard-drive
+icon: network-wired
 layout:
   width: default
   title:

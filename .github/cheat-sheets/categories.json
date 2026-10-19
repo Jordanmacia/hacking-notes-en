@@ -5,7 +5,7 @@
       "slug": "web-vulnerabilities",
       "title": "Web Vulnerabilities",
       "icon": "shield",
-      "color": "$danger",
+      "color": "red",
       "description": "Web security payloads and testing techniques for injection flaws, browser vulnerabilities, access control, HTTP behavior and application logic.",
       "pages": [
         "cheat-sheets/xss.md",
@@ -48,7 +48,7 @@
       "slug": "authentication-sessions",
       "title": "Authentication & Sessions",
       "icon": "key",
-      "color": "$warning",
+      "color": "yellow",
       "description": "Authentication testing commands for JWT, OAuth, SAML, sessions, account takeover, MFA, password spraying and offline password recovery.",
       "pages": [
         "cheat-sheets/jwt-attacks.md",
@@ -66,7 +66,7 @@
       "slug": "api-security",
       "title": "API Security",
       "icon": "code",
-      "color": "$info",
+      "color": "purple",
       "description": "API security testing references for authorization, GraphQL injection, gRPC, WebSocket communication and rate-limit validation.",
       "pages": [
         "cheat-sheets/websocket.md",
@@ -99,7 +99,7 @@
       "slug": "shells-post-exploitation",
       "title": "Shells & Post Exploitation",
       "icon": "terminal",
-      "color": "$success",
+      "color": "green",
       "description": "Reverse and web shells, terminal stabilization, file transfers, persistence and network pivoting with practical Linux and Windows commands.",
       "pages": [
         "cheat-sheets/reverse-shells.md",
@@ -145,7 +145,7 @@
       "slug": "tools-command-reference",
       "title": "Tools & Command Reference",
       "icon": "toolbox",
-      "color": "$info",
+      "color": "$tint",
       "description": "Practical command references for Nmap, Burp Suite, SQLMap, Hashcat, Hydra, Metasploit and other scanning, exploitation and analysis tools.",
       "pages": [
         "cheat-sheets/nmap.md",
@@ -166,7 +166,7 @@
       "slug": "mobile-wireless",
       "title": "Mobile & Wireless",
       "icon": "wifi",
-      "color": "$success",
+      "color": "pink",
       "description": "Android, iOS and Wi-Fi security testing commands covering application inspection, instrumentation, traffic analysis and wireless authentication.",
       "pages": [
         "cheat-sheets/wifi-hacking.md",

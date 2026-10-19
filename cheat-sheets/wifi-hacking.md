@@ -2,7 +2,7 @@
 title: Wi-Fi
 description: >-
   Wi-Fi assessment commands for monitor mode, network discovery, WPA/WPA2 handshakes, PMKID capture, offline cracking and WPS testing.
-icon: envelope
+icon: wifi
 layout:
   width: default
   title:

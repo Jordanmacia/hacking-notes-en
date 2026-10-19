@@ -2,7 +2,7 @@
 title: Security Regex
 description: >-
   Security regex patterns for secrets, API keys, URLs and source files, including validation pitfalls, ReDoS checks and grep or ripgrep searches.
-icon: mobile-screen-button
+icon: asterisk
 layout:
   width: default
   title:

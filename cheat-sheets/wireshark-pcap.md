@@ -2,7 +2,7 @@
 title: Wireshark
 description: >-
   Wireshark, tshark and tcpdump references for capture filters, protocol inspection, session analysis, credential clues and transferred file extraction.
-icon: microchip
+icon: network-wired
 layout:
   width: default
   title: { visible: true }

@@ -2,7 +2,7 @@
 title: Nmap
 description: >-
   Nmap commands for host discovery, port scans, service detection, NSE scripts, timing controls, packet variations and scan result exports.
-icon: syringe
+icon: network-wired
 layout:
   width: default
   title: { visible: true }
