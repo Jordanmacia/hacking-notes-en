@@ -558,7 +558,7 @@
       "title": "Linux Privilege Escalation",
       "topicReference": "https://payloadplayground.com/cheatsheets/linux-privilege-escalation",
       "status": "populated",
-      "examples": 75,
+      "examples": 76,
       "sections": 10,
       "sourcePayloadSha256": "2f9026e071ba6da098bc1f4205218472a7a6875ed6d6d7ab888ee444161549f0",
       "edition": "post-exploitation-migration-v1"

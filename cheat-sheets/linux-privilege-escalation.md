@@ -117,6 +117,12 @@ find / -name "*.conf" -readable 2>/dev/null | xargs grep -l "password" 2>/dev/nu
 ```
 {% endcode %}
 
+{% code title="Search a directory recursively for password references" overflow="wrap" %}
+```bash
+grep -Rni "password" /var/www 2>/dev/null
+```
+{% endcode %}
+
 {% code title="Read sudoers file if accessible" overflow="wrap" %}
 ```bash
 cat /etc/sudoers 2>/dev/null && cat /etc/sudoers.d/* 2>/dev/null
