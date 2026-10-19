@@ -1,13 +1,8 @@
 ---
 description: >-
-  Prompt injection, insecure LLM tool use, excessive agency, output handling flaws, and LLM API exploitation.
+  Prompt injection, insecure LLM tool use, excessive agency, output handling
+  flaws, and LLM API exploitation.
 icon: brain
-tags:
-  - prompt-injection
-  - insecure-llm-tool-use
-  - excessive-agency
-  - output-handling-flaws
-  - and-llm-api-exploitation
 layout:
   width: default
   title:
@@ -26,18 +21,20 @@ layout:
     visible: false
   actions:
     visible: true
+  anchors:
+    visible: true
+tags:
+  - prompt-injection
+  - insecure-llm-tool-use
+  - excessive-agency
+  - output-handling-flaws
+  - and-llm-api-exploitation
 ---
+
 # LLM Web Attacks
 
 LLM Web Attacks notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 
-## Testing Workflow
-
-1. Identify the vulnerable feature and the relevant request, parameter, header, cookie, or browser-side sink.
-2. Reproduce the behavior in Burp Suite with a minimal payload before escalating the attack.
-3. Validate impact with a clear proof of concept, such as account access, data disclosure, code execution, SSRF, or state change.
-4. Keep payloads, URLs, tokens, and lab credentials unchanged while documenting the exploitation path.
-
 ## Labs
 
-<table><thead><tr><th data-type="content-ref"></th></tr></thead><tbody><tr><td><a href="exploiting-llm-apis-with-excessive-agency.md">Exploiting LLM APIs with Excessive Agency</a></td></tr><tr><td><a href="exploiting-unsafe-llm-output-handling.md">Exploiting Unsafe LLM Output Handling</a></td></tr><tr><td><a href="exploiting-vulnerabilities-in-llm-apis.md">Exploiting Vulnerabilities in LLM APIs</a></td></tr><tr><td><a href="indirect-prompt-injection.md">Indirect Prompt Injection</a></td></tr></tbody></table>
+<table data-view="cards"><thead><tr><th data-type="content-ref"></th></tr></thead><tbody><tr><td><a href="exploiting-llm-apis-with-excessive-agency.md">exploiting-llm-apis-with-excessive-agency.md</a></td></tr><tr><td><a href="exploiting-unsafe-llm-output-handling.md">exploiting-unsafe-llm-output-handling.md</a></td></tr><tr><td><a href="exploiting-vulnerabilities-in-llm-apis.md">exploiting-vulnerabilities-in-llm-apis.md</a></td></tr><tr><td><a href="indirect-prompt-injection.md">indirect-prompt-injection.md</a></td></tr></tbody></table>

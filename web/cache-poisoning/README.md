@@ -1,14 +1,8 @@
 ---
 description: >-
-  Web cache poisoning, cache key injection, unkeyed headers, unkeyed cookies, parameter cloaking, and cache-based XSS.
+  Web cache poisoning, cache key injection, unkeyed headers, unkeyed cookies,
+  parameter cloaking, and cache-based XSS.
 icon: face-woozy
-tags:
-  - web-cache-poisoning
-  - cache-key-injection
-  - unkeyed-headers
-  - unkeyed-cookies
-  - parameter-cloaking
-  - and-cache-based-xss
 layout:
   width: default
   title:
@@ -27,18 +21,21 @@ layout:
     visible: false
   actions:
     visible: true
+  anchors:
+    visible: true
+tags:
+  - web-cache-poisoning
+  - cache-key-injection
+  - unkeyed-headers
+  - unkeyed-cookies
+  - parameter-cloaking
+  - and-cache-based-xss
 ---
+
 # Web Cache Poisoning
 
 Web Cache Poisoning notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 
-## Testing Workflow
-
-1. Identify the vulnerable feature and the relevant request, parameter, header, cookie, or browser-side sink.
-2. Reproduce the behavior in Burp Suite with a minimal payload before escalating the attack.
-3. Validate impact with a clear proof of concept, such as account access, data disclosure, code execution, SSRF, or state change.
-4. Keep payloads, URLs, tokens, and lab credentials unchanged while documenting the exploitation path.
-
 ## Labs
 
-<table><thead><tr><th data-type="content-ref"></th></tr></thead><tbody><tr><td><a href="cache-poisoning-to-exploit-an-xss-dom-with-strict-cache.md">Cache Poisoning to Exploit an XSS DOM with Strict Cache</a></td></tr><tr><td><a href="cache-poisoning-to-exploit-dom-xss-with-strict-cache.md">Cache Poisoning to Exploit DOM XSS with Strict Cache</a></td></tr><tr><td><a href="cache-poisoning-via-abnormal-get-request.md">Cache Poisoning via Abnormal Get Request</a></td></tr><tr><td><a href="cache-poisoning-via-an-unindexed-query-string.md">Cache Poisoning via an Unindexed Query String</a></td></tr><tr><td><a href="cache-poisoning-via-unindexed-query-parameter.md">Cache Poisoning via Unindexed Query Parameter</a></td></tr><tr><td><a href="cache-poisoning-with-an-unindexed-header.md">Cache Poisoning with an Unindexed Header</a></td></tr><tr><td><a href="web-cache-poisoning-with-unkeyed-cookie.md">Cache Poisoning with an Unkeyed Cookie</a></td></tr><tr><td><a href="web-cache-poisoning-with-unkeyed-header.md">Cache Poisoning with an Unkeyed Header</a></td></tr><tr><td><a href="cache-poisoning-with-multiple-headers.md">Cache Poisoning with Multiple Headers</a></td></tr><tr><td><a href="combination-of-web-cache-poisoning-vulnerabilities.md">Combination of Web Cache Poisoning Vulnerabilities</a></td></tr><tr><td><a href="combination-of-web-vulnerabilities-cache-poisoning.md">Combination of Web Vulnerabilities Cache Poisoning</a></td></tr><tr><td><a href="injection-into-cache-key.md">Injection Into Cache Key</a></td></tr><tr><td><a href="cache-key-injection.md">Injection Into the Cache Key</a></td></tr><tr><td><a href="internal-cache-poisoning.md">Internal Cache Poisoning</a></td></tr><tr><td><a href="parameter-cloaking.md">Parameter Cloaking</a></td></tr><tr><td><a href="targeted-cache-poisoning-via-unknown-header.md">Targeted Cache Poisoning via an Unknown Header</a></td></tr><tr><td><a href="url-normalization.md">URL Normalization</a></td></tr><tr><td><a href="web-cache-poisoning-via-fat-get-request.md">Web Cache Poisoning via a Fat GET Request</a></td></tr><tr><td><a href="web-cache-poisoning-via-unkeyed-query-parameter.md">Web Cache Poisoning via an Unkeyed Query Parameter</a></td></tr><tr><td><a href="web-cache-poisoning-via-unkeyed-query-string.md">Web Cache Poisoning via an Unkeyed Query String</a></td></tr></tbody></table>
+<table data-view="cards"><thead><tr><th data-type="content-ref"></th></tr></thead><tbody><tr><td><a href="cache-poisoning-to-exploit-an-xss-dom-with-strict-cache.md">cache-poisoning-to-exploit-an-xss-dom-with-strict-cache.md</a></td></tr><tr><td><a href="cache-poisoning-to-exploit-dom-xss-with-strict-cache.md">cache-poisoning-to-exploit-dom-xss-with-strict-cache.md</a></td></tr><tr><td><a href="cache-poisoning-via-abnormal-get-request.md">cache-poisoning-via-abnormal-get-request.md</a></td></tr><tr><td><a href="cache-poisoning-via-an-unindexed-query-string.md">cache-poisoning-via-an-unindexed-query-string.md</a></td></tr><tr><td><a href="cache-poisoning-via-unindexed-query-parameter.md">cache-poisoning-via-unindexed-query-parameter.md</a></td></tr><tr><td><a href="cache-poisoning-with-an-unindexed-header.md">cache-poisoning-with-an-unindexed-header.md</a></td></tr><tr><td><a href="web-cache-poisoning-with-unkeyed-cookie.md">web-cache-poisoning-with-unkeyed-cookie.md</a></td></tr><tr><td><a href="web-cache-poisoning-with-unkeyed-header.md">web-cache-poisoning-with-unkeyed-header.md</a></td></tr><tr><td><a href="cache-poisoning-with-multiple-headers.md">cache-poisoning-with-multiple-headers.md</a></td></tr><tr><td><a href="combination-of-web-cache-poisoning-vulnerabilities.md">combination-of-web-cache-poisoning-vulnerabilities.md</a></td></tr><tr><td><a href="combination-of-web-vulnerabilities-cache-poisoning.md">combination-of-web-vulnerabilities-cache-poisoning.md</a></td></tr><tr><td><a href="injection-into-cache-key.md">injection-into-cache-key.md</a></td></tr><tr><td><a href="cache-key-injection.md">cache-key-injection.md</a></td></tr><tr><td><a href="internal-cache-poisoning.md">internal-cache-poisoning.md</a></td></tr><tr><td><a href="parameter-cloaking.md">parameter-cloaking.md</a></td></tr><tr><td><a href="targeted-cache-poisoning-via-unknown-header.md">targeted-cache-poisoning-via-unknown-header.md</a></td></tr><tr><td><a href="url-normalization.md">url-normalization.md</a></td></tr><tr><td><a href="web-cache-poisoning-via-fat-get-request.md">web-cache-poisoning-via-fat-get-request.md</a></td></tr><tr><td><a href="web-cache-poisoning-via-unkeyed-query-parameter.md">web-cache-poisoning-via-unkeyed-query-parameter.md</a></td></tr><tr><td><a href="web-cache-poisoning-via-unkeyed-query-string.md">web-cache-poisoning-via-unkeyed-query-string.md</a></td></tr></tbody></table>
