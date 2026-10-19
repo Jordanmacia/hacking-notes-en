@@ -1,5 +1,5 @@
 ---
-title: Hydra
+title: "Hydra Cheat Sheet: Network Logins and Web Form Password Testing"
 description: >-
   Hydra commands for network service and web form authentication tests, including credential lists, response markers, HTTPS and connection limits.
 icon: rocket
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Hydra
+# Hydra Cheat Sheet: Network Logins and Web Form Password Testing
 
 ## Hydra — Cheat Sheet
 

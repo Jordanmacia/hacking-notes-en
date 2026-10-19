@@ -1,5 +1,5 @@
 ---
-title: Cookie Security
+title: "Cookie Security Cheat Sheet: SameSite, HttpOnly and Scope"
 description: >-
   Cookie security checks for Secure, HttpOnly, SameSite, prefixes, domain and path scope, session fixation, cookie tossing and storage limits.
 icon: cookie-bite
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Cookie Security
+# Cookie Security Cheat Sheet: SameSite, HttpOnly and Scope
 
 ## Cookie Security — Cheat Sheet
 

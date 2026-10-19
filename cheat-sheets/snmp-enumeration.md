@@ -1,5 +1,5 @@
 ---
-title: SNMP Enumeration
+title: "SNMP Enumeration Cheat Sheet: Communities, MIBs and OIDs"
 description: >-
   SNMP enumeration commands for community checks, MIB walks, targeted OIDs, process and network information, automated discovery and write access.
 icon: network-wired
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# SNMP Enumeration
+# SNMP Enumeration Cheat Sheet: Communities, MIBs and OIDs
 
 {% hint style="info" %}
 **What is SNMP Enumeration?**

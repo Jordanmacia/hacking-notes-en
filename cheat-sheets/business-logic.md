@@ -1,5 +1,5 @@
 ---
-title: Business Logic
+title: "Business Logic Cheat Sheet: Workflow, Pricing and Coupon Flaws"
 description: >-
   Business logic testing examples for pricing, quantities, hidden fields, workflow steps, coupons, refunds, trust assumptions and repeated actions.
 icon: scale-balanced
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Business Logic
+# Business Logic Cheat Sheet: Workflow, Pricing and Coupon Flaws
 
 ## Business Logic — Cheat Sheet
 

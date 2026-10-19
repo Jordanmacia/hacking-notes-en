@@ -1,5 +1,5 @@
 ---
-title: Pivoting & Port Forwarding
+title: "Pivoting and Port Forwarding Cheat Sheet: SSH, SOCKS and Tunnels"
 description: >-
   Network pivoting commands for SSH forwards, SOCKS, Ligolo-ng, TCP relays, proxychains, sshuttle, Plink and Windows portproxy mappings.
 icon: network-wired
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Pivoting & Port Forwarding
+# Pivoting and Port Forwarding Cheat Sheet: SSH, SOCKS and Tunnels
 
 ## Pivoting & Port Forwarding — Cheat Sheet
 

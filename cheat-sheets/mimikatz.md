@@ -1,5 +1,5 @@
 ---
-title: Mimikatz
+title: "Mimikatz Cheat Sheet: LSASS, Pass-the-Hash and Kerberos Tickets"
 description: >-
   Mimikatz commands for Windows credential inspection, offline LSASS dumps, pass-the-hash, Kerberos tickets and golden or silver ticket workflows.
 icon: key
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Mimikatz
+# Mimikatz Cheat Sheet: LSASS, Pass-the-Hash and Kerberos Tickets
 
 ## Mimikatz — Cheat Sheet
 

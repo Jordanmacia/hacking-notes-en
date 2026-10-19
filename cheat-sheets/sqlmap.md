@@ -1,5 +1,5 @@
 ---
-title: SQLMap
+title: "SQLMap Cheat Sheet: SQL Injection Detection and Enumeration"
 description: >-
   SQLMap commands for captured requests, SQL injection detection, database enumeration, tamper scripts, file access and reproducible sessions.
 icon: wand-magic-sparkles
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# SQLMap
+# SQLMap Cheat Sheet: SQL Injection Detection and Enumeration
 
 ## SQLMap — Cheat Sheet
 

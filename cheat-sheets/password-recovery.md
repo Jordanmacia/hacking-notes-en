@@ -1,5 +1,5 @@
 ---
-title: Password Recovery
+title: "Password Recovery Cheat Sheet: Hashes, Keys and Encrypted Files"
 description: >-
   Password recovery commands for hash identification, John the Ripper, SSH and GPG keys, KeePass databases, PFX certificates and PuTTY conversion.
 icon: key
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Password Recovery
+# Password Recovery Cheat Sheet: Hashes, Keys and Encrypted Files
 
 ## Password Recovery — Cheat Sheet
 

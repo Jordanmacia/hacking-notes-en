@@ -1,5 +1,5 @@
 ---
-title: Prototype Pollution
+title: "Prototype Pollution Cheat Sheet: JavaScript Payloads and Sinks"
 description: >-
   JavaScript prototype pollution payloads for object merges, nested query parameters and client-side or server-side exploitation paths.
 icon: cubes-stacked
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Prototype Pollution
+# Prototype Pollution Cheat Sheet: JavaScript Payloads and Sinks
 
 ## Prototype Pollution — Cheat Sheet
 

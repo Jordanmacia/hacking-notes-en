@@ -1,5 +1,5 @@
 ---
-title: XXE
+title: "XXE Injection Cheat Sheet: File Reads, SSRF and Blind Payloads"
 description: >-
   XML external entity payloads for local file reads, SSRF, blind callbacks, external DTDs and XML processing in different application contexts.
 icon: file-code
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# XXE
+# XXE Injection Cheat Sheet: File Reads, SSRF and Blind Payloads
 
 ## XXE — Entity Resolution & External Resources
 

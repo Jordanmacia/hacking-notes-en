@@ -1,5 +1,5 @@
 ---
-title: MFA Bypass
+title: "MFA Bypass Cheat Sheet: OTP, Recovery and Enrollment Testing"
 description: >-
   MFA testing examples for response tampering, OTP limits, race conditions, recovery codes, remembered devices and enrollment weaknesses.
 icon: mobile-screen
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# MFA Bypass
+# MFA Bypass Cheat Sheet: OTP, Recovery and Enrollment Testing
 
 ## MFA Bypass — Cheat Sheet
 

@@ -1,5 +1,5 @@
 ---
-title: S3 Bucket Enumeration
+title: "S3 Bucket Enumeration Cheat Sheet: AWS Access and Permissions"
 description: >-
   Amazon S3 enumeration commands for bucket discovery, object listings, anonymous access, ACLs, policies, writable storage and AWS identity checks.
 icon: bucket
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# S3 Bucket Enumeration
+# S3 Bucket Enumeration Cheat Sheet: AWS Access and Permissions
 
 ## S3 Bucket Enumeration — Cheat Sheet
 

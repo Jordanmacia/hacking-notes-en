@@ -1,5 +1,5 @@
 ---
-title: Metasploit
+title: "Metasploit Cheat Sheet: Modules, Meterpreter and msfvenom"
 description: >-
   Metasploit commands for modules, payloads, Meterpreter, privilege checks, sessions, routing and msfvenom executable or script generation.
 icon: flask
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Metasploit
+# Metasploit Cheat Sheet: Modules, Meterpreter and msfvenom
 
 ## Metasploit — Cheat Sheet
 

@@ -1,5 +1,5 @@
 ---
-title: GraphQL Injection
+title: "GraphQL Security Cheat Sheet: Introspection and Query Attacks"
 description: >-
   GraphQL testing queries for schema discovery, introspection restrictions, batch and alias attacks, argument injection and sensitive field exposure.
 icon: diagram-project
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# GraphQL Injection
+# GraphQL Security Cheat Sheet: Introspection and Query Attacks
 
 ## GraphQL Injection — Cheat Sheet
 

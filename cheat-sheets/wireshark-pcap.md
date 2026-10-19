@@ -1,5 +1,5 @@
 ---
-title: Wireshark
+title: "Wireshark Cheat Sheet: Filters, PCAP Analysis and tshark"
 description: >-
   Wireshark, tshark and tcpdump references for capture filters, protocol inspection, session analysis, credential clues and transferred file extraction.
 icon: network-wired
@@ -16,7 +16,7 @@ layout:
   anchors: { visible: true }
 ---
 
-# Wireshark
+# Wireshark Cheat Sheet: Filters, PCAP Analysis and tshark
 
 ## Wireshark & PCAP Analysis — Cheat Sheet
 

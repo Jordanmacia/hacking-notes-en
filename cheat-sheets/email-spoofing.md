@@ -1,5 +1,5 @@
 ---
-title: Email Spoofing
+title: "Email Spoofing Cheat Sheet: SPF, DKIM, DMARC and SMTP Tests"
 description: >-
   Email spoofing assessment commands for SPF, DKIM, DMARC and MX records, sender alignment, SMTP tests with swaks and authentication header review.
 icon: envelope
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Email Spoofing
+# Email Spoofing Cheat Sheet: SPF, DKIM, DMARC and SMTP Tests
 
 {% hint style="info" %}
 **What is Email Spoofing?**

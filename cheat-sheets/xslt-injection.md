@@ -1,5 +1,5 @@
 ---
-title: XSLT Injection
+title: "XSLT Injection Cheat Sheet: File Reads, SSRF and Code Execution"
 description: >-
   XSLT injection probes for processor detection, file reads, SSRF and extension-based execution across Java, PHP and .NET transformation engines.
 icon: file-export
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# XSLT Injection
+# XSLT Injection Cheat Sheet: File Reads, SSRF and Code Execution
 
 ## XSLT Injection — Stylesheets & Processor Capabilities
 

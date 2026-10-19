@@ -1,5 +1,5 @@
 ---
-title: SMB Enumeration
+title: "SMB Enumeration Cheat Sheet: Shares, Users and Signing Checks"
 description: >-
   SMB enumeration commands for service discovery, guest access, shares, users, RID cycling, signing, relay conditions and authenticated file access.
 icon: folder-open
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# SMB Enumeration
+# SMB Enumeration Cheat Sheet: Shares, Users and Signing Checks
 
 {% hint style="info" %}
 **What is SMB Enumeration?**

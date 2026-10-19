@@ -1,5 +1,5 @@
 ---
-title: Account Takeover
+title: "Account Takeover Cheat Sheet: Password Reset and Token Flaws"
 description: >-
   Account takeover tests for password reset poisoning, leaked tokens, email confusion, OAuth linking, MFA changes and chained workflow flaws.
 icon: user-shield
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Account Takeover
+# Account Takeover Cheat Sheet: Password Reset and Token Flaws
 
 ## Account Takeover — Cheat Sheet
 

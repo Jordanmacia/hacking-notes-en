@@ -1,5 +1,5 @@
 ---
-title: Container Escape
+title: "Container Escape Cheat Sheet: Docker Sockets and Host Mounts"
 description: >-
   Container escape checks for privileged runtimes, Docker sockets, host mounts, cgroups, Linux capabilities and access to the underlying host.
 icon: docker
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Container Escape
+# Container Escape Cheat Sheet: Docker Sockets and Host Mounts
 
 {% hint style="info" %}
 **What is Container Escape?**

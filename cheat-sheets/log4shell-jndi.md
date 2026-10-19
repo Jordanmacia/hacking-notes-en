@@ -1,5 +1,5 @@
 ---
-title: Log4Shell / JNDI
+title: "Log4Shell Cheat Sheet: JNDI Payloads, Callbacks and Bypasses"
 description: >-
   Log4Shell and JNDI testing references for lookup payloads, obfuscation, callback servers, injection points, version checks and mitigations.
 icon: bug
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Log4Shell / JNDI
+# Log4Shell Cheat Sheet: JNDI Payloads, Callbacks and Bypasses
 
 {% hint style="info" %}
 **What is Log4Shell / JNDI?**

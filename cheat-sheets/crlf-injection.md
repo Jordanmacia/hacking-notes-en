@@ -1,5 +1,5 @@
 ---
-title: CRLF Injection
+title: "CRLF Injection Cheat Sheet: HTTP Response Splitting Payloads"
 description: >-
   CRLF injection payloads for response header manipulation, HTTP response splitting, log poisoning and encoded newline validation.
 icon: arrows-left-right-to-line
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# CRLF Injection
+# CRLF Injection Cheat Sheet: HTTP Response Splitting Payloads
 
 ## CRLF Injection — Cheat Sheet
 

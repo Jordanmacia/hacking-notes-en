@@ -1,5 +1,5 @@
 ---
-title: Command Injection
+title: "Command Injection Cheat Sheet: Linux and Windows Payloads"
 description: >-
   Command injection payloads for Linux and Windows, covering shell separators, blind execution, output handling and input-filter bypasses.
 icon: terminal
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Command Injection
+# Command Injection Cheat Sheet: Linux and Windows Payloads
 
 ## Command Injection — Shell Contexts & Blind Checks
 

@@ -1,5 +1,5 @@
 ---
-title: Wi-Fi
+title: "Wi-Fi Security Cheat Sheet: WPA Handshakes, PMKID and WPS"
 description: >-
   Wi-Fi assessment commands for monitor mode, network discovery, WPA/WPA2 handshakes, PMKID capture, offline cracking and WPS testing.
 icon: wifi
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Wi-Fi
+# Wi-Fi Security Cheat Sheet: WPA Handshakes, PMKID and WPS
 
 {% hint style="info" %}
 **What is Wi-Fi?**

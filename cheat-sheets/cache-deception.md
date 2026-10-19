@@ -1,5 +1,5 @@
 ---
-title: Cache Deception
+title: "Web Cache Deception Cheat Sheet: Paths and Cache Rule Testing"
 description: >-
   Web cache deception tests for static extensions, path delimiters and cache rules that expose personalized responses through shared caching.
 icon: eye-slash
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Cache Deception
+# Web Cache Deception Cheat Sheet: Paths and Cache Rule Testing
 
 ## Cache Deception — Cheat Sheet
 

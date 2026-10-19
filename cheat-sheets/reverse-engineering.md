@@ -1,5 +1,5 @@
 ---
-title: Reverse Engineering
+title: "Reverse Engineering Cheat Sheet: Binary Analysis and Debugging"
 description: >-
   Reverse engineering commands for binary triage, strings, symbols, imports, disassembly, debugging, patching and anti-analysis checks.
 icon: microscope
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Reverse Engineering
+# Reverse Engineering Cheat Sheet: Binary Analysis and Debugging
 
 ## Reverse Engineering — Cheat Sheet
 

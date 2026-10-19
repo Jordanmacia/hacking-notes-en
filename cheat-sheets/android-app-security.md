@@ -1,5 +1,5 @@
 ---
-title: Android App Security
+title: "Android Security Cheat Sheet: APKs, Frida and TLS Pinning"
 description: >-
   Android app testing commands for APK inspection, manifests, exported components, deep links, Frida, TLS pinning and local storage checks.
 icon: android
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Android App Security
+# Android Security Cheat Sheet: APKs, Frida and TLS Pinning
 
 ## Android App Security — Cheat Sheet
 

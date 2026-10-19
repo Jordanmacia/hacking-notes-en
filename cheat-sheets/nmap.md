@@ -1,5 +1,5 @@
 ---
-title: Nmap
+title: "Nmap Cheat Sheet: Port Scanning, Service Detection and NSE"
 description: >-
   Nmap commands for host discovery, port scans, service detection, NSE scripts, timing controls, packet variations and scan result exports.
 icon: network-wired
@@ -16,7 +16,7 @@ layout:
   anchors: { visible: true }
 ---
 
-# Nmap
+# Nmap Cheat Sheet: Port Scanning, Service Detection and NSE
 
 ## Nmap Scanning — Cheat Sheet
 

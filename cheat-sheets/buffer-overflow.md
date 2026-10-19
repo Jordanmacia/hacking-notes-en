@@ -1,5 +1,5 @@
 ---
-title: Buffer Overflow
+title: "Buffer Overflow Cheat Sheet: EIP Offsets, Bad Chars and Shellcode"
 description: >-
   32-bit stack buffer overflow references for fuzzing, EIP offsets, bad characters, return addresses, shellcode, NOP sleds and DEP or ROP considerations.
 icon: memory
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Buffer Overflow
+# Buffer Overflow Cheat Sheet: EIP Offsets, Bad Chars and Shellcode
 
 ## Buffer Overflow — Cheat Sheet
 

@@ -1,5 +1,5 @@
 ---
-title: LDAP Injection
+title: "LDAP Injection Cheat Sheet: Filters, Payloads and Auth Bypass"
 description: >-
   LDAP injection payloads for authentication filters, boolean manipulation, wildcard searches, attribute discovery and blind data extraction.
 icon: address-book
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# LDAP Injection
+# LDAP Injection Cheat Sheet: Filters, Payloads and Auth Bypass
 
 ## LDAP Injection — Filters & Search Values
 

@@ -1,5 +1,5 @@
 ---
-title: HTTP Header Injection
+title: "HTTP Header Injection Cheat Sheet: Host Headers and Payloads"
 description: >-
   HTTP header injection tests for response splitting, Host header trust, redirects, cookies, cache poisoning and detection with request tools.
 icon: heading
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# HTTP Header Injection
+# HTTP Header Injection Cheat Sheet: Host Headers and Payloads
 
 ## HTTP Header Injection — Boundaries & Trust
 

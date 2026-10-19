@@ -1,5 +1,5 @@
 ---
-title: Hashcat
+title: "Hashcat Cheat Sheet: Hash Modes, Masks and Password Rules"
 description: >-
   Hashcat commands for hash modes, dictionary and mask attacks, hybrid candidates, mutation rules, performance tuning and session recovery.
 icon: lock-open
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Hashcat
+# Hashcat Cheat Sheet: Hash Modes, Masks and Password Rules
 
 ## Hashcat — Cheat Sheet
 

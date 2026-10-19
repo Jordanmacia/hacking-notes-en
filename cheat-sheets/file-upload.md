@@ -1,5 +1,5 @@
 ---
-title: File Upload
+title: "File Upload Cheat Sheet: Extension, MIME and Content Bypasses"
 description: >-
   File upload testing payloads for extension filters, MIME types, content validation, magic bytes, web shells and post-upload execution.
 icon: file-arrow-up
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# File Upload
+# File Upload Cheat Sheet: Extension, MIME and Content Bypasses
 
 ## File Upload — Cheat Sheet
 

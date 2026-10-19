@@ -1,5 +1,5 @@
 ---
-title: CI/CD Security
+title: "CI/CD Security Cheat Sheet: GitHub Actions, Runners and Secrets"
 description: >-
   CI/CD security tests for pipeline injection, GitHub Actions, leaked secrets, self-hosted runners, OIDC trust and dependency supply-chain risks.
 icon: triangle-exclamation
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# CI/CD Security
+# CI/CD Security Cheat Sheet: GitHub Actions, Runners and Secrets
 
 ## CI/CD Security — Cheat Sheet
 

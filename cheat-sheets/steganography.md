@@ -1,5 +1,5 @@
 ---
-title: Steganography
+title: "Steganography Cheat Sheet: Hidden Files, Images and Audio"
 description: >-
   Steganography commands for metadata, image and audio analysis, hidden files, appended archives, polyglots and passphrase recovery.
 icon: image
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Steganography
+# Steganography Cheat Sheet: Hidden Files, Images and Audio
 
 ## Steganography — Cheat Sheet
 

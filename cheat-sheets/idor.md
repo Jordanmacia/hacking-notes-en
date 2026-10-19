@@ -1,5 +1,5 @@
 ---
-title: IDOR
+title: "IDOR Cheat Sheet: Object References and Access Control Testing"
 description: >-
   IDOR testing examples for sequential identifiers, UUIDs, encoded object references, nested resources and duplicate request parameters.
 icon: user-lock
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# IDOR
+# IDOR Cheat Sheet: Object References and Access Control Testing
 
 ## IDOR — Cheat Sheet
 

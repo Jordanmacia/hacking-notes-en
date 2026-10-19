@@ -1,5 +1,5 @@
 ---
-title: Deserialization
+title: "Insecure Deserialization Cheat Sheet: Java, PHP and .NET"
 description: >-
   Insecure deserialization references for Java, PHP, Python and .NET, including format recognition, gadget tools and object execution behavior.
 icon: box-archive
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Deserialization
+# Insecure Deserialization Cheat Sheet: Java, PHP and .NET
 
 ## Deserialization — Cheat Sheet
 

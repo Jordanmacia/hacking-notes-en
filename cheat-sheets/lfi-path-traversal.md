@@ -1,5 +1,5 @@
 ---
-title: LFI & Path Traversal
+title: "LFI and Path Traversal Cheat Sheet: Payloads and PHP Wrappers"
 description: >-
   Local file inclusion and path traversal payloads for Linux and Windows, including PHP wrappers, encoding tricks, file targets and log poisoning.
 icon: folder-tree
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# LFI & Path Traversal
+# LFI and Path Traversal Cheat Sheet: Payloads and PHP Wrappers
 
 ## LFI & Path Traversal — File Paths & PHP Wrappers
 

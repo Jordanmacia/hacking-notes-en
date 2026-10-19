@@ -1,5 +1,5 @@
 ---
-title: DNS Enumeration
+title: "DNS Enumeration Cheat Sheet: dig, Zone Transfers and Records"
 description: >-
   DNS enumeration commands for records, zone transfers, subdomains, reverse lookups, mail policies, DNSSEC and zone walking with dig and related tools.
 icon: globe
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# DNS Enumeration
+# DNS Enumeration Cheat Sheet: dig, Zone Transfers and Records
 
 ## DNS Enumeration — Cheat Sheet
 

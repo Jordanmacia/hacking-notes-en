@@ -1,5 +1,5 @@
 ---
-title: Web Shells
+title: "Web Shell Cheat Sheet: PHP, ASP.NET and Upload Techniques"
 description: >-
   Web shell examples for server-side execution, upload extensions, filename and content-type filters, script runtimes and post-upload usage.
 icon: user-secret
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Web Shells
+# Web Shell Cheat Sheet: PHP, ASP.NET and Upload Techniques
 
 {% hint style="info" %}
 **What are Web Shells?**

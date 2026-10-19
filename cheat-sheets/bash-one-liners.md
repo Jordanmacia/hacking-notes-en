@@ -1,5 +1,5 @@
 ---
-title: Bash One-Liners
+title: "Bash One-Liners Cheat Sheet: Recon, Files and Network Commands"
 description: >-
   Bash one-liners for manual host discovery, TCP port checks, file transfer, shells, local enumeration, encoding and selected data transfers.
 icon: terminal
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Bash One-Liners
+# Bash One-Liners Cheat Sheet: Recon, Files and Network Commands
 
 ## Bash One-Liners — Cheat Sheet
 

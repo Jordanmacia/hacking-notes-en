@@ -1,5 +1,5 @@
 ---
-title: SSRF Filter Bypass
+title: "SSRF Filter Bypass Cheat Sheet: IP Encoding and URL Parsing"
 description: >-
   SSRF filter bypass probes for IP encodings, DNS behavior, redirects, URL parser differences, alternate schemes and cloud metadata access.
 icon: filter
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# SSRF Filter Bypass
+# SSRF Filter Bypass Cheat Sheet: IP Encoding and URL Parsing
 
 ## SSRF Filter Bypass — Cheat Sheet
 

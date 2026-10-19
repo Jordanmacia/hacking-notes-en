@@ -1,5 +1,5 @@
 ---
-title: Rate Limit Bypass
+title: "Rate Limit Bypass Cheat Sheet: Headers and Concurrent Requests"
 description: >-
   Rate-limit testing probes for client identity headers, URL and method variations, concurrent requests, authentication limits and response checks.
 icon: gauge-high
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Rate Limit Bypass
+# Rate Limit Bypass Cheat Sheet: Headers and Concurrent Requests
 
 ## Rate Limit Bypass — Cheat Sheet
 

@@ -1,5 +1,5 @@
 ---
-title: CSRF
+title: "CSRF Cheat Sheet: Request Payloads and Token Validation"
 description: >-
   Cross-site request forgery examples using auto-submit forms, XHR and Fetch, with token validation, cookie behavior and content-type checks.
 icon: arrows-rotate
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# CSRF
+# CSRF Cheat Sheet: Request Payloads and Token Validation
 
 ## CSRF — Cheat Sheet
 

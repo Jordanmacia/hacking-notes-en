@@ -4,6 +4,11 @@ $root = [IO.Path]::GetFullPath((Join-Path $PSScriptRoot '../..'))
 $directory = Join-Path $root 'cheat-sheets'
 $readme = [IO.File]::ReadAllText((Join-Path $directory 'README.md'))
 $failures = [Collections.Generic.List[string]]::new()
+function Get-PageTitle([string]$markdown) {
+    $value = [regex]::Match($markdown, '(?m)^title:\s*([^\r\n]+)').Groups[1].Value.Trim()
+    if ($value.StartsWith('"')) { return ($value | ConvertFrom-Json) }
+    return $value
+}
 $catalog = (Get-Content -LiteralPath (Join-Path $root '.github/cheat-sheets/catalog.json') -Raw | ConvertFrom-Json).pages
 $expectedCount = @($catalog).Count
 $palette = @('$primary', '$info', '$success', '$warning', '$danger', '$tint', 'red', 'pink', 'violet', 'purple', 'blue', 'cyan', 'green', 'yellow', 'orange')
@@ -40,7 +45,7 @@ foreach ($category in $categories) {
     if (-not (Test-Path -LiteralPath $categoryPath)) { $failures.Add("Missing category page: $slug"); continue }
     $text = [IO.File]::ReadAllText($categoryPath)
     Test-CardTable $text $slug @($category.pages).Count
-    $title = [regex]::Match($text, '(?m)^title:\s*([^\r\n]+)').Groups[1].Value.Trim()
+    $title = Get-PageTitle $text
     $icon = [regex]::Match($text, '(?m)^icon:\s*([^\r\n]+)').Groups[1].Value.Trim()
     $description = ([regex]::Match($text, '(?s)description: >-\r?\n\s+(.*?)\r?\nicon:').Groups[1].Value -replace '\s+', ' ').Trim()
     $h1 = [regex]::Match($text, '(?m)^# ([^\r\n]+)').Groups[1].Value.Trim()
@@ -64,8 +69,10 @@ foreach ($category in $categories) {
     }
     foreach ($file in $category.pages) {
         if ($file -cnotmatch '^cheat-sheets/[^/]+\.md$' -or $file -eq 'cheat-sheets/README.md') { $failures.Add("Invalid category leaf path: $file"); continue }
-        $leafTitle = if (Test-Path -LiteralPath (Join-Path $root $file)) { [regex]::Match([IO.File]::ReadAllText((Join-Path $root $file)), '(?m)^title:\s*([^\r\n]+)').Groups[1].Value.Trim() } else { '' }
-        $expectedMenu.Add("    * [$leafTitle]($file)")
+        $leafTitle = if (Test-Path -LiteralPath (Join-Path $root $file)) { Get-PageTitle ([IO.File]::ReadAllText((Join-Path $root $file))) } else { '' }
+        $leafEntry = @($catalog | Where-Object file -CEQ $file)
+        if ($leafEntry.Count -ne 1 -or -not $leafEntry[0].linkTitle) { $failures.Add("Missing catalog link title: $file") }
+        $expectedMenu.Add('    * [' + $leafTitle + '](' + $file + ' "' + $leafEntry[0].linkTitle + '")')
     }
     $cards += $categoryCards
 }
@@ -75,7 +82,7 @@ if ($cards.Count -ne $expectedCount) { $failures.Add("Expected $expectedCount ca
 $targets = @($cards | ForEach-Object { $_.Groups['file'].Value })
 if (($targets | Sort-Object -Unique).Count -ne $targets.Count) { $failures.Add('Duplicate card targets') }
 $summary = [IO.File]::ReadAllText((Join-Path $root 'SUMMARY.md'))
-$menu = @([regex]::Matches($summary, '\(cheat-sheets/([^/\)]+\.md)\)') | ForEach-Object { $_.Groups[1].Value } | Where-Object { $_ -ne 'README.md' })
+$menu = @([regex]::Matches($summary, '\(cheat-sheets/([^/"\)]+\.md)(?: "[^"]*")?\)') | ForEach-Object { $_.Groups[1].Value } | Where-Object { $_ -ne 'README.md' })
 if (($targets -join '|') -cne ($menu -join '|')) { $failures.Add('Category cards and SUMMARY page order differs') }
 $menuLines = @($summary -split '\r?\n' | Where-Object { $_ -match '\]\(cheat-sheets/' })
 if (($menuLines -join "`n") -cne ($expectedMenu -join "`n")) { $failures.Add('SUMMARY category hierarchy, labels or ordering differ from manifest') }
@@ -97,7 +104,14 @@ if (-not (Test-Path -LiteralPath $configPath)) { $failures.Add('Missing GitBook 
     foreach ($redirect in $redirects) {
         $route = $redirect.Groups['route'].Value
         $file = $redirect.Groups['file'].Value
-        if (-not (Test-Path -LiteralPath (Join-Path $root $file)) -or $summary -cnotmatch ('\]\(' + [regex]::Escape($file) + '\)') -or ($route -cin $expectedRoutes -and $file -cne ($route + '.md'))) { $failures.Add("GitBook redirect target mismatch: $route") }
+        if (-not (Test-Path -LiteralPath (Join-Path $root $file)) -or $summary -cnotmatch ('\]\(' + [regex]::Escape($file) + '(?: "[^"]*")?\)') -or ($route -cin $expectedRoutes -and $file -cne ($route + '.md'))) { $failures.Add("GitBook redirect target mismatch: $route") }
+    }
+    foreach ($page in $catalog) {
+        if (-not $page.routeAliases -or @($page.routeAliases | Sort-Object -Unique).Count -ne @($page.routeAliases).Count) { $failures.Add("Missing or duplicate route aliases: $($page.file)") }
+        foreach ($alias in $page.routeAliases) {
+            $mapping = @($redirects | Where-Object { $_.Groups['route'].Value -ceq $alias })
+            if ($mapping.Count -ne 1 -or $mapping[0].Groups['file'].Value -cne $page.file) { $failures.Add("Missing title-change fallback: $alias") }
+        }
     }
     $migrationPath = Join-Path $root '.github/cheat-sheets/password-attacks-migration.json'
     if (Test-Path -LiteralPath $migrationPath) {
@@ -132,13 +146,13 @@ if (-not (Test-Path -LiteralPath $configPath)) { $failures.Add('Missing GitBook 
             if (Test-Path -LiteralPath (Join-Path $root $page.source)) { $failures.Add("Retired Post Exploitation source still exists: $($page.source)") }
             foreach ($retained in @($page.target) + @($page.retainedIn)) {
                 if (-not $retained -or -not (Test-Path -LiteralPath (Join-Path $root $retained)) -or
-                    $summary -cnotmatch ('\]\(' + [regex]::Escape($retained) + '\)')) { $failures.Add("Migration destination must exist in SUMMARY: $retained") }
+                    $summary -cnotmatch ('\]\(' + [regex]::Escape($retained) + '(?: "[^"]*")?\)')) { $failures.Add("Migration destination must exist in SUMMARY: $retained") }
             }
             if (@($page.coverage).Count -eq 0) { $failures.Add("Missing migrated topic coverage: $($page.source)") }
             foreach ($coverage in @($page.coverage)) {
                 if (-not $coverage.topic -or -not $coverage.target -or
                     -not (Test-Path -LiteralPath (Join-Path $root $coverage.target)) -or
-                    $summary -cnotmatch ('\]\(' + [regex]::Escape($coverage.target) + '\)')) {
+                    $summary -cnotmatch ('\]\(' + [regex]::Escape($coverage.target) + '(?: "[^"]*")?\)')) {
                     $failures.Add("Invalid topic coverage target: $($page.source)")
                     continue
                 }
@@ -162,6 +176,8 @@ if (-not (Test-Path -LiteralPath $configPath)) { $failures.Add('Missing GitBook 
     }
 }
 $descriptions = [Collections.Generic.List[string]]::new()
+$pageTitles = [Collections.Generic.List[string]]::new()
+$linkTitles = [Collections.Generic.List[string]]::new()
 $results = foreach ($card in $cards) {
     $file = $card.Groups['file'].Value
     $path = Join-Path $directory $file
@@ -170,7 +186,8 @@ $results = foreach ($card in $cards) {
         continue
     }
     $text = [IO.File]::ReadAllText($path)
-    $title = [regex]::Match($text, '(?m)^title:\s*([^\r\n]+)').Groups[1].Value.Trim()
+    $title = Get-PageTitle $text
+    $pageTitles.Add($title)
     $h1 = [regex]::Match($text, '(?m)^# ([^\r\n]+)').Groups[1].Value.Trim()
     $icon = [regex]::Match($text, '(?m)^icon:\s*([^\r\n]+)').Groups[1].Value.Trim()
     $cardIcon = [regex]::Match($card.Value, 'class="fa-([^"]+)"').Groups[1].Value
@@ -181,8 +198,11 @@ $results = foreach ($card in $cards) {
     $cells = [regex]::Matches($card.Value, '(?s)<td>(.*?)</td>')
     $cardDescription = if ($cells.Count -ge 3) { [Net.WebUtility]::HtmlDecode($cells[2].Groups[1].Value).Trim() } else { '' }
     $descriptions.Add($description)
-    $menuLabel = [regex]::Match($summary, '\[([^\]]+)\]\(cheat-sheets/' + [regex]::Escape($file) + '\)').Groups[1].Value
-    if ($title -cne $cardTitle -or $title -cne $menuLabel) { $failures.Add("Card/menu title mismatch: $file") }
+    $menuEntry = [regex]::Match($summary, '\[([^\]]+)\]\(cheat-sheets/' + [regex]::Escape($file) + ' "([^"]+)"\)')
+    $menuTitle = $menuEntry.Groups[1].Value
+    $menuLabel = $menuEntry.Groups[2].Value
+    $linkTitles.Add($menuLabel)
+    if ($title -cne $menuTitle -or -not $menuLabel -or $cardTitle -cne $menuLabel) { $failures.Add("Page/link/card title mismatch: $file") }
     if (-not $description -or $description -cne $cardDescription) { $failures.Add("Missing or mismatched description: $file") }
     if ($icon -cne $cardShortcode) { $failures.Add("Icon shortcode mismatch: $file") }
     if (-not $title -or -not $h1 -or -not $icon) { $failures.Add("Missing title, H1 or icon: $file") }
@@ -193,7 +213,7 @@ $results = foreach ($card in $cards) {
     if ($codes -ne [regex]::Matches($text, '\{% endcode %\}').Count) { $failures.Add("Unbalanced code blocks: $file") }
     $details = [regex]::Matches($text, '<details open>').Count
     $entry = @($catalog | Where-Object file -eq "cheat-sheets/$file")
-    if ($entry.Count -ne 1 -or $entry[0].title -cne $title -or $entry[0].examples -ne $codes -or $entry[0].sections -ne $details -or $entry[0].status -ne 'populated') { $failures.Add("Catalog entry mismatch: $file") }
+    if ($entry.Count -ne 1 -or $entry[0].title -cne $title -or $entry[0].linkTitle -cne $menuLabel -or $entry[0].examples -ne $codes -or $entry[0].sections -ne $details -or $entry[0].status -ne 'populated') { $failures.Add("Catalog entry mismatch: $file") }
     $prose = [regex]::Replace($text, '(?s)```.*?```', '')
     if ([regex]::Matches($prose, '(?m)^# ').Count -ne 1) { $failures.Add("Invalid page heading count: $file") }
     $groupedCodes = 0
@@ -223,6 +243,8 @@ $results = foreach ($card in $cards) {
 }
 $results | Format-Table -AutoSize | Out-String | Write-Output
 if (@($descriptions | Sort-Object -Unique).Count -ne $descriptions.Count) { $failures.Add('Duplicate page descriptions') }
+if (@($pageTitles | Sort-Object -Unique).Count -ne $pageTitles.Count) { $failures.Add('Duplicate page titles') }
+if (@($linkTitles | Sort-Object -Unique).Count -ne $linkTitles.Count) { $failures.Add('Duplicate page link titles') }
 "Cards: $($cards.Count); populated: $(($results | Where-Object Examples -gt 0).Count); pending: $(($results | Where-Object Examples -eq 0).Count)"
 if ($failures.Count) {
     $failures | ForEach-Object { Write-Output "ERROR: $_" }

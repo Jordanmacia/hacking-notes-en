@@ -1,5 +1,5 @@
 ---
-title: Web Cache Poisoning
+title: "Web Cache Poisoning Cheat Sheet: Headers and Cache Keys"
 description: >-
   Web cache poisoning probes for unkeyed headers, cache-key discovery, response splitting, parameter cloaking and clean-request verification.
 icon: flask
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Web Cache Poisoning
+# Web Cache Poisoning Cheat Sheet: Headers and Cache Keys
 
 ## Web Cache Poisoning — Cheat Sheet
 

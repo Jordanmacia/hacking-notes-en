@@ -1,5 +1,5 @@
 ---
-title: Gobuster
+title: "Gobuster Cheat Sheet: Directory, DNS and Vhost Enumeration"
 description: >-
   Gobuster commands for directory, DNS, virtual-host and fuzz discovery, with wordlists, authentication options and wildcard response handling.
 icon: folder-open
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Gobuster
+# Gobuster Cheat Sheet: Directory, DNS and Vhost Enumeration
 
 ## Gobuster — Cheat Sheet
 

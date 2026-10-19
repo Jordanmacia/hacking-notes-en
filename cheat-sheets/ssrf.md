@@ -1,5 +1,5 @@
 ---
-title: SSRF
+title: "SSRF Cheat Sheet: Cloud Metadata and Internal Service Payloads"
 description: >-
   Server-side request forgery payloads for cloud metadata, internal services, alternate protocols, IP encodings and URL parsing weaknesses.
 icon: satellite-dish
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# SSRF
+# SSRF Cheat Sheet: Cloud Metadata and Internal Service Payloads
 
 ## SSRF — Fetch Contexts & Network Reachability
 

@@ -1,5 +1,5 @@
 ---
-title: Password Spraying
+title: "Password Spraying Cheat Sheet: AD, Cloud and Lockout Checks"
 description: >-
   Password spraying commands for user discovery, account policy checks, AD and cloud authentication, attempt pacing and lockout-aware validation.
 icon: spray-can
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Password Spraying
+# Password Spraying Cheat Sheet: AD, Cloud and Lockout Checks
 
 {% hint style="info" %}
 **What is Password Spraying?**

@@ -1,5 +1,5 @@
 ---
-title: Subdomain Enumeration
+title: "Subdomain Enumeration Cheat Sheet: Passive and Active Recon"
 description: >-
   Subdomain enumeration commands for passive sources, certificate logs, DNS brute force, permutations, live-host validation and takeover checks.
 icon: server
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Subdomain Enumeration
+# Subdomain Enumeration Cheat Sheet: Passive and Active Recon
 
 ## Subdomain Enumeration — Cheat Sheet
 

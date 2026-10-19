@@ -1,5 +1,5 @@
 ---
-title: Git Recon
+title: "Git Recon Cheat Sheet: Exposed Repositories and Secret Discovery"
 description: >-
   Git reconnaissance commands for exposed repositories, source recovery, commit history, deleted files, code searches and automated secret detection.
 icon: magnifying-glass
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Git Recon
+# Git Recon Cheat Sheet: Exposed Repositories and Secret Discovery
 
 ## Git Recon — Cheat Sheet
 

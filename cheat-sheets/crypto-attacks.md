@@ -1,5 +1,5 @@
 ---
-title: Crypto Attacks
+title: "Cryptography Attacks Cheat Sheet: RSA, XOR and Padding Oracles"
 description: >-
   Cryptographic attack examples for padding oracles, hash length extension, JWTs, XOR and stream ciphers, known plaintext and RSA weaknesses.
 icon: key
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Crypto Attacks
+# Cryptography Attacks Cheat Sheet: RSA, XOR and Padding Oracles
 
 ## Crypto Attacks — Cheat Sheet
 

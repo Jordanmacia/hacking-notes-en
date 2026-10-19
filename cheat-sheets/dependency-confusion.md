@@ -1,5 +1,5 @@
 ---
-title: Dependency Confusion
+title: "Dependency Confusion Cheat Sheet: Packages and Registry Risks"
 description: >-
   Dependency confusion testing references for package discovery, npm scopes, install scripts, ecosystem behavior, auditing and registry hardening.
 icon: link
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Dependency Confusion
+# Dependency Confusion Cheat Sheet: Packages and Registry Risks
 
 ## Dependency Confusion — Cheat Sheet
 

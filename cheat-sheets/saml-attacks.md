@@ -1,5 +1,5 @@
 ---
-title: SAML Attacks
+title: "SAML Attacks Cheat Sheet: Signatures, Assertions and Replay"
 description: >-
   SAML testing references for assertion decoding, signature validation, XML signature wrapping, claim tampering, replay and identity provider trust.
 icon: id-card
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# SAML Attacks
+# SAML Attacks Cheat Sheet: Signatures, Assertions and Replay
 
 ## SAML Attacks — Cheat Sheet
 

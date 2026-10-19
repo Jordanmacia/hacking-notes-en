@@ -1,5 +1,5 @@
 ---
-title: Cloud Attacks
+title: "Cloud Attacks Cheat Sheet: AWS, Azure and GCP Access Paths"
 description: >-
   Cloud attack examples for AWS, Azure and GCP metadata services, temporary credentials, S3 and IAM enumeration, and Kubernetes access paths.
 icon: cloud
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Cloud Attacks
+# Cloud Attacks Cheat Sheet: AWS, Azure and GCP Access Paths
 
 ## Cloud Attacks — Cheat Sheet
 

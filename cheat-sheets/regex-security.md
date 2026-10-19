@@ -1,5 +1,5 @@
 ---
-title: Security Regex
+title: "Security Regex Cheat Sheet: Secret Detection and ReDoS Checks"
 description: >-
   Security regex patterns for secrets, API keys, URLs and source files, including validation pitfalls, ReDoS checks and grep or ripgrep searches.
 icon: asterisk
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Security Regex
+# Security Regex Cheat Sheet: Secret Detection and ReDoS Checks
 
 ## Security Regex — Cheat Sheet
 

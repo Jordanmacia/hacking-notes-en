@@ -1,5 +1,5 @@
 ---
-title: SQLi
+title: "SQL Injection Cheat Sheet: Detection, UNION and Blind SQLi"
 description: >-
   SQL injection payloads for login bypass, UNION queries, error-based and blind extraction, time delays, stacked queries and WAF filter testing.
 icon: database
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# SQLi
+# SQL Injection Cheat Sheet: Detection, UNION and Blind SQLi
 
 ## SQL Injection Payloads & Filter Bypass — Cheat Sheet
 

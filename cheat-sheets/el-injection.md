@@ -1,5 +1,5 @@
 ---
-title: EL Injection
+title: "Expression Language Injection Cheat Sheet: SpEL, EL and OGNL"
 description: >-
   Expression language injection probes for Spring SpEL, Jakarta EL and Struts OGNL, covering detection, file access and command execution.
 icon: bolt
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# EL Injection
+# Expression Language Injection Cheat Sheet: SpEL, EL and OGNL
 
 ## EL Injection — Jakarta EL & Spring Expressions
 

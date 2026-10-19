@@ -1,5 +1,5 @@
 ---
-title: gRPC Security
+title: "gRPC Security Cheat Sheet: Reflection, Metadata and Fuzzing"
 description: >-
   gRPC testing commands for server reflection, proto files, method calls, message tampering, authentication metadata, fuzzing and proxy inspection.
 icon: circle-nodes
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# gRPC Security
+# gRPC Security Cheat Sheet: Reflection, Metadata and Fuzzing
 
 ## gRPC Security — Cheat Sheet
 

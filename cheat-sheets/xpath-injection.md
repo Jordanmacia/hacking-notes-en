@@ -1,5 +1,5 @@
 ---
-title: XPath Injection
+title: "XPath Injection Cheat Sheet: Auth Bypass and Blind Extraction"
 description: >-
   XPath injection payloads for login bypass, blind boolean extraction, error-based testing and discovery of XML document nodes and structure.
 icon: sitemap
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# XPath Injection
+# XPath Injection Cheat Sheet: Auth Bypass and Blind Extraction
 
 ## XPath Injection — Predicates & Boolean Queries
 

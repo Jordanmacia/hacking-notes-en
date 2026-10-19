@@ -1,5 +1,5 @@
 ---
-title: Google Dorks
+title: "Google Dorks Cheat Sheet: Search Queries for Security Recon"
 description: >-
   Google dorking queries for exposed files, backups, login panels, credentials and indexed assets, with GitHub, Shodan and Censys search equivalents.
 icon: binoculars
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Google Dorks
+# Google Dorks Cheat Sheet: Search Queries for Security Recon
 
 ## Google Dorks — Cheat Sheet
 

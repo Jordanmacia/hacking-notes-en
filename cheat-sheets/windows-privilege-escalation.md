@@ -1,5 +1,5 @@
 ---
-title: Windows Privilege Escalation
+title: "Windows Privilege Escalation Cheat Sheet: Services and Tokens"
 description: >-
   Windows privilege escalation commands for service permissions, unquoted paths, DLL hijacking, tokens, UAC, installer policies and credentials.
 icon: windows
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Windows Privilege Escalation
+# Windows Privilege Escalation Cheat Sheet: Services and Tokens
 
 {% hint style="info" %}
 **What is Windows Privilege Escalation?**

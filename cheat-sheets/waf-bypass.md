@@ -1,5 +1,5 @@
 ---
-title: WAF Bypass
+title: "WAF Bypass Cheat Sheet: Encoding and Payload Variations"
 description: >-
   WAF filter testing payloads for XSS, SQL injection and command execution, using encoding chains and request normalization differences.
 icon: shield-halved
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# WAF Bypass
+# WAF Bypass Cheat Sheet: Encoding and Payload Variations
 
 ## WAF Bypass — Cheat Sheet
 

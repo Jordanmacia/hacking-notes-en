@@ -1,5 +1,5 @@
 ---
-title: Parameter Discovery
+title: "Parameter Discovery Cheat Sheet: Arjun, Param Miner and ffuf"
 description: >-
   Hidden parameter discovery with Arjun, Param Miner, ffuf and x8, covering query fields, request bodies, wordlists and mass assignment checks.
 icon: sliders
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Parameter Discovery
+# Parameter Discovery Cheat Sheet: Arjun, Param Miner and ffuf
 
 ## Parameter Discovery — Cheat Sheet
 

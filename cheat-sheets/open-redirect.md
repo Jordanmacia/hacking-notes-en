@@ -1,5 +1,5 @@
 ---
-title: Open Redirect
+title: "Open Redirect Cheat Sheet: URL Payloads and Filter Bypasses"
 description: >-
   Open redirect payloads for protocol handling, URL parser confusion, encoded destinations and hostname validation across redirect chains.
 icon: arrow-right-from-bracket
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Open Redirect
+# Open Redirect Cheat Sheet: URL Payloads and Filter Bypasses
 
 ## Open Redirect — Cheat Sheet
 

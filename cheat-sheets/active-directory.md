@@ -1,5 +1,5 @@
 ---
-title: Active Directory
+title: "Active Directory Cheat Sheet: Enumeration and Credential Attacks"
 description: >-
   Active Directory testing commands for domain enumeration, Kerberoasting, AS-REP roasting, pass-the-hash, DCSync and forged or reused tickets.
 icon: microsoft
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Active Directory
+# Active Directory Cheat Sheet: Enumeration and Credential Attacks
 
 ## Active Directory & Kerberos — Cheat Sheet
 

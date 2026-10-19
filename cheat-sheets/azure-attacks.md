@@ -1,5 +1,5 @@
 ---
-title: Azure Attacks
+title: "Azure Security Cheat Sheet: Tokens, Managed Identities and RBAC"
 description: >-
   Azure assessment commands for tenant discovery, access tokens, managed identities, RBAC, AzureHound collection, app consent and lateral movement.
 icon: cloud-sun
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Azure Attacks
+# Azure Security Cheat Sheet: Tokens, Managed Identities and RBAC
 
 ## Azure Attacks — Cheat Sheet
 

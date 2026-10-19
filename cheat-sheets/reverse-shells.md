@@ -1,5 +1,5 @@
 ---
-title: Reverse Shells
+title: "Reverse Shell Cheat Sheet: Bash, Python, PHP and PowerShell"
 description: >-
   Reverse shell commands for Bash, Python, PHP, Netcat, PowerShell, Perl, Ruby and Socat, with interactive variants and additional runtimes.
 icon: route
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Reverse Shells
+# Reverse Shell Cheat Sheet: Bash, Python, PHP and PowerShell
 
 ## Reverse Shells — Cheat Sheet
 

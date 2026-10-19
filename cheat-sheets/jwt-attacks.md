@@ -1,5 +1,5 @@
 ---
-title: JWT Attacks
+title: "JWT Attacks Cheat Sheet: Signature, Key and Algorithm Bypasses"
 description: >-
   JWT testing payloads for algorithm confusion, unsigned tokens, key injection, claim tampering and signature validation weaknesses.
 icon: key
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# JWT Attacks
+# JWT Attacks Cheat Sheet: Signature, Key and Algorithm Bypasses
 
 ## JWT Attack Payloads — Cheat Sheet
 

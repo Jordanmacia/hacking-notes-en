@@ -1,5 +1,5 @@
 ---
-title: ffuf
+title: "ffuf Cheat Sheet: Directory, Parameter and Virtual Host Fuzzing"
 description: >-
   ffuf commands for directory and file discovery, hidden parameters, virtual hosts, response filtering, authentication and structured result exports.
 icon: folder-open
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# ffuf
+# ffuf Cheat Sheet: Directory, Parameter and Virtual Host Fuzzing
 
 ## ffuf — Cheat Sheet
 

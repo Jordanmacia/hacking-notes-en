@@ -1,5 +1,5 @@
 ---
-title: XSS
+title: "XSS Cheat Sheet: Payloads, Contexts and Filter Bypasses"
 description: >-
   Cross-site scripting payloads for reflected, stored and DOM-based XSS, including event handlers, filter bypasses, polyglots and encoding.
 icon: code
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# XSS
+# XSS Cheat Sheet: Payloads, Contexts and Filter Bypasses
 
 ## XSS Payloads & Filter Bypass — Cheat Sheet
 

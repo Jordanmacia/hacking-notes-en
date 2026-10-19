@@ -1,5 +1,5 @@
 ---
-title: CORS
+title: "CORS Cheat Sheet: Origin Validation and Credential Checks"
 description: >-
   CORS testing examples for reflected origins, null origins, credentialed requests, preflight headers and browser-based exploitation proofs.
 icon: globe
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# CORS
+# CORS Cheat Sheet: Origin Validation and Credential Checks
 
 ## CORS — Cheat Sheet
 

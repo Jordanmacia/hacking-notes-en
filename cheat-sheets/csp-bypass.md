@@ -1,5 +1,5 @@
 ---
-title: CSP Bypass
+title: "CSP Bypass Cheat Sheet: Nonces, Allowlists and Script Gadgets"
 description: >-
   Content Security Policy testing references for unsafe directives, nonce weaknesses, allowlisted script gadgets, base URLs and dangling markup.
 icon: ban
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# CSP Bypass
+# CSP Bypass Cheat Sheet: Nonces, Allowlists and Script Gadgets
 
 ## CSP Bypass — Cheat Sheet
 

@@ -1,5 +1,5 @@
 ---
-title: Digital Forensics
+title: "Digital Forensics Cheat Sheet: Disk, Memory and Windows Artifacts"
 description: >-
   Digital forensics commands for disk and memory triage, Windows artifacts, ADS, browser profiles, process dumps, timelines and file integrity.
 icon: fingerprint
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Digital Forensics
+# Digital Forensics Cheat Sheet: Disk, Memory and Windows Artifacts
 
 ## Digital Forensics — Cheat Sheet
 

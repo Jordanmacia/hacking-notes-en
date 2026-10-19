@@ -1,5 +1,5 @@
 ---
-title: Race Condition
+title: "Race Condition Cheat Sheet: Parallel Requests and HTTP/2"
 description: >-
   Race condition testing with parallel requests, Turbo Intruder and HTTP/2 techniques to check duplicate actions, limits and shared state.
 icon: stopwatch
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Race Condition
+# Race Condition Cheat Sheet: Parallel Requests and HTTP/2
 
 ## Race Condition — Cheat Sheet
 

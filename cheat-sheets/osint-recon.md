@@ -1,5 +1,5 @@
 ---
-title: OSINT
+title: "OSINT Cheat Sheet: Domains, Emails and Public Data Sources"
 description: >-
   OSINT commands and queries for domains, DNS, ASNs, certificate logs, people, email, breach information, public code and document metadata.
 icon: binoculars
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# OSINT
+# OSINT Cheat Sheet: Domains, Emails and Public Data Sources
 
 ## OSINT — Cheat Sheet
 

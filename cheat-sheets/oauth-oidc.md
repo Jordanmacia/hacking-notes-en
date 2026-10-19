@@ -1,5 +1,5 @@
 ---
-title: OAuth / OIDC
+title: "OAuth and OIDC Cheat Sheet: Redirects, Tokens and PKCE Testing"
 description: >-
   OAuth and OpenID Connect tests for state validation, redirect URIs, code interception, token scopes, PKCE and identity claim enforcement.
 icon: link
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# OAuth / OIDC
+# OAuth and OIDC Cheat Sheet: Redirects, Tokens and PKCE Testing
 
 ## OAuth / OIDC — Cheat Sheet
 

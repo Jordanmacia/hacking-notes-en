@@ -1,5 +1,5 @@
 ---
-title: Kubernetes
+title: "Kubernetes Security Cheat Sheet: RBAC, Secrets and Pod Access"
 description: >-
   Kubernetes security commands for pod discovery, service accounts, secrets, RBAC, privileged workloads, kubelet endpoints and etcd inspection.
 icon: dharmachakra
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Kubernetes
+# Kubernetes Security Cheat Sheet: RBAC, Secrets and Pod Access
 
 ## Kubernetes — Cheat Sheet
 

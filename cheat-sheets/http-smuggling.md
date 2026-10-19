@@ -1,5 +1,5 @@
 ---
-title: HTTP Smuggling
+title: "HTTP Request Smuggling Cheat Sheet: CL.TE, TE.CL and HTTP/2"
 description: >-
   HTTP request smuggling examples for CL.TE, TE.CL, obfuscated Transfer-Encoding headers and HTTP/2 translation or message-boundary testing.
 icon: shuffle
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# HTTP Smuggling
+# HTTP Request Smuggling Cheat Sheet: CL.TE, TE.CL and HTTP/2
 
 ## HTTP Smuggling — Cheat Sheet
 

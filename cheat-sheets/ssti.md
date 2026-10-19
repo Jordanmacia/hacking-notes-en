@@ -1,5 +1,5 @@
 ---
-title: SSTI
+title: "SSTI Cheat Sheet: Template Engine Detection and Payloads"
 description: >-
   Server-side template injection probes for detecting template engines and testing Jinja2, Twig, FreeMarker, Velocity and ERB execution paths.
 icon: file-code
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# SSTI
+# SSTI Cheat Sheet: Template Engine Detection and Payloads
 
 ## SSTI — Engine Detection & Template Context
 

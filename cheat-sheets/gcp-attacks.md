@@ -1,5 +1,5 @@
 ---
-title: GCP Attacks
+title: "GCP Security Cheat Sheet: IAM, Service Accounts and Storage"
 description: >-
   Google Cloud testing commands for metadata, service accounts, IAM, Cloud Storage, GKE, cloud functions and credential-based access paths.
 icon: google
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# GCP Attacks
+# GCP Security Cheat Sheet: IAM, Service Accounts and Storage
 
 ## GCP Attacks — Cheat Sheet
 

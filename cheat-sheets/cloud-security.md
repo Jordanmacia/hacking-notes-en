@@ -1,5 +1,5 @@
 ---
-title: Cloud Security
+title: "Cloud Security Cheat Sheet: Permissions and Privilege Escalation"
 description: >-
   Cloud assessment commands for AWS credentials, permissions, privilege escalation and lateral movement, with Azure and GCP enumeration workflows.
 icon: cloud-arrow-up
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Cloud Security
+# Cloud Security Cheat Sheet: Permissions and Privilege Escalation
 
 ## Cloud Security — Cheat Sheet
 

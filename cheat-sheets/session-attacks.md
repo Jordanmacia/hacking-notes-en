@@ -1,5 +1,5 @@
 ---
-title: Session Attacks
+title: "Session Attacks Cheat Sheet: Fixation, Tokens and Logout Checks"
 description: >-
   Session security tests for fixation, predictable identifiers, cookie scope, token rotation, logout invalidation and session lifecycle flaws.
 icon: fingerprint
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Session Attacks
+# Session Attacks Cheat Sheet: Fixation, Tokens and Logout Checks
 
 ## Session Attacks — Cheat Sheet
 

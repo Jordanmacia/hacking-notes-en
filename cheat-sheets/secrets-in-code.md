@@ -1,5 +1,5 @@
 ---
-title: Secrets in Code
+title: "Secrets in Code Cheat Sheet: Git History and API Key Discovery"
 description: >-
   Secret discovery patterns and commands for source files, configuration, Git history, cloud keys and entropy checks with gitleaks and TruffleHog.
 icon: key
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Secrets in Code
+# Secrets in Code Cheat Sheet: Git History and API Key Discovery
 
 ## Secrets in Code — Cheat Sheet
 

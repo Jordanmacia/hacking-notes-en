@@ -1,5 +1,5 @@
 ---
-title: Linux Privilege Escalation
+title: "Linux Privilege Escalation Cheat Sheet: Sudo, SUID, Capabilities"
 description: >-
   Linux privilege escalation commands for sudo, SUID, capabilities, cron, containers and restricted shells, plus local console password recovery.
 icon: linux
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Linux Privilege Escalation
+# Linux Privilege Escalation Cheat Sheet: Sudo, SUID, Capabilities
 
 {% hint style="info" %}
 **What is Linux Privilege Escalation?**

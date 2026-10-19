@@ -1,5 +1,5 @@
 ---
-title: SSI Injection
+title: "SSI Injection Cheat Sheet: File Inclusion and Command Execution"
 description: >-
   Server-side include injection probes for command execution, file inclusion, environment disclosure, blind callbacks and input-filter testing.
 icon: file-lines
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# SSI Injection
+# SSI Injection Cheat Sheet: File Inclusion and Command Execution
 
 ## SSI Injection — Apache Directives & Includes
 

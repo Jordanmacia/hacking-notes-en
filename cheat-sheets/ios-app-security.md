@@ -1,5 +1,5 @@
 ---
-title: iOS App Security
+title: "iOS Security Cheat Sheet: IPA, Keychain and TLS Pinning"
 description: >-
   iOS app testing commands for IPA inspection, entitlements, Objection, TLS pinning, Keychain data, jailbreak checks and embedded secrets.
 icon: apple
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# iOS App Security
+# iOS Security Cheat Sheet: IPA, Keychain and TLS Pinning
 
 ## iOS App Security — Cheat Sheet
 

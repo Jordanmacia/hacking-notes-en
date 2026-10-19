@@ -1,5 +1,5 @@
 ---
-title: WebSocket
+title: "WebSocket Security Cheat Sheet: Hijacking and Message Testing"
 description: >-
   WebSocket security tests for handshake origins, cross-site hijacking, authentication, message injection and protocol checks with Burp and wscat.
 icon: comments
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# WebSocket
+# WebSocket Security Cheat Sheet: Hijacking and Message Testing
 
 ## WebSocket — Cheat Sheet
 

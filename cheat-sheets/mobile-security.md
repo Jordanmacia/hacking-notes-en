@@ -1,5 +1,5 @@
 ---
-title: Mobile Security
+title: "Mobile Security Cheat Sheet: Android, iOS, Frida and Objection"
 description: >-
   Android and iOS testing commands for static analysis, ADB, traffic interception, runtime inspection and instrumentation with Frida and Objection.
 icon: mobile-screen-button
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Mobile Security
+# Mobile Security Cheat Sheet: Android, iOS, Frida and Objection
 
 ## Mobile Security — Cheat Sheet
 

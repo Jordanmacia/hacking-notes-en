@@ -1,5 +1,5 @@
 ---
-title: Chisel
+title: "Chisel Cheat Sheet: Reverse Tunnels, SOCKS and TCP Forwarding"
 description: >-
   Chisel commands for authenticated TCP and SOCKS tunnels, forward and reverse listeners, TLS, server fingerprints and multi-hop connections.
 icon: wave-square
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Chisel
+# Chisel Cheat Sheet: Reverse Tunnels, SOCKS and TCP Forwarding
 
 ## Chisel — Cheat Sheet
 

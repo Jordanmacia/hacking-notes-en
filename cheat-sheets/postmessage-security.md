@@ -1,5 +1,5 @@
 ---
-title: postMessage Security
+title: "postMessage Security Cheat Sheet: Origins and DOM XSS Sinks"
 description: >-
   postMessage security tests for listener discovery, origin validation, sender checks, DOM XSS sinks and cross-window messaging workflows.
 icon: paper-plane
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# postMessage Security
+# postMessage Security Cheat Sheet: Origins and DOM XSS Sinks
 
 ## postMessage Security — Cheat Sheet
 

@@ -1,5 +1,5 @@
 ---
-title: Content Discovery
+title: "Content Discovery Cheat Sheet: Directories, Files and Vhosts"
 description: >-
   Web content discovery commands for directories, files, virtual hosts, backups and recursive crawling with ffuf, feroxbuster and response filters.
 icon: folder-magnifying-glass
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Content Discovery
+# Content Discovery Cheat Sheet: Directories, Files and Vhosts
 
 ## Content Discovery — Cheat Sheet
 

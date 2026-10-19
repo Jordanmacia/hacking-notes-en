@@ -1,5 +1,5 @@
 ---
-title: NoSQL Injection
+title: "NoSQL Injection Cheat Sheet: MongoDB Operators and Auth Bypass"
 description: >-
   MongoDB NoSQL injection payloads for authentication bypass, query operators, regex matching and blind extraction through application responses.
 icon: leaf
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# NoSQL Injection
+# NoSQL Injection Cheat Sheet: MongoDB Operators and Auth Bypass
 
 ## NoSQL Injection — MongoDB Query Shapes
 

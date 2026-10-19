@@ -1,5 +1,5 @@
 ---
-title: Burp Suite
+title: "Burp Suite Cheat Sheet: Proxy, Repeater, Intruder and Extensions"
 description: >-
   Burp Suite references for Proxy, Repeater, Intruder, Scanner, match-and-replace rules, keyboard shortcuts and useful testing extensions.
 icon: bug
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Burp Suite
+# Burp Suite Cheat Sheet: Proxy, Repeater, Intruder and Extensions
 
 ## Burp Suite — Cheat Sheet
 

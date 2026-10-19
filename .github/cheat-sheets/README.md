@@ -4,7 +4,29 @@ The catalog contains 98 cheat sheets: 97 pages derived from the owner's Payload 
 
 Run `python .github/scripts/import-payload-playground.py --verify` to verify the pinned archive, exact-source pages, and reviewed editions. The source bundle retains exact decoded payloads and retrieval hashes. Original display conversions use Unicode escapes for one lone UTF-16 surrogate and one NUL character, and logical LF line endings for four source CRLF entries. These checks verify provenance and reviewed content, not runtime correctness. See `source-recovery.md` for the historical recovery details; that original import predates the reviewed editions documented below.
 
-Keep existing leaf page titles, icons, file paths and slugs stable. Preserve source payloads in the 91 exact-source pages; maintain the reviewed edition manifest for approved editorial pages. Use an original introduction, open details groups and titled GitBook code blocks. Commands shown in pages are documentation; validation never runs them.
+Keep existing leaf page link titles, icons and file paths stable. Full page titles
+and H1s use the catalog's SEO titles; `linkTitle` retains the original short name
+for navigation and category cards. Preserve source payloads in the 91 exact-source
+pages; maintain the reviewed edition manifest for approved editorial pages. Use an
+original introduction, open details groups and titled GitBook code blocks.
+Commands shown in pages are documentation; validation never runs them.
+
+## Page titles and navigation labels
+
+Every catalog page has a unique full `title` and short `linkTitle`. Quote the full
+title in YAML frontmatter (colons require quoting), use the same text for its H1,
+and write its SUMMARY entry as `[Full title](page.md "Short link title")`.
+Category cards retain the short title. The structural checker verifies both names,
+the catalog, card labels and quoted navigation labels independently.
+
+`routeAliases` records fallback paths for each page: existing flat file routes,
+old short-title slugs, and paths derived from the category/file names and the
+pre-change SUMMARY parent titles. Every alias must map to the same unchanged file
+in `.gitbook.yaml`. These are compatibility aliases, not an inventory of verified
+published URLs. Git Sync does not document a frontmatter slug-pinning field.
+Before publishing a title migration, verify the live slugs in GitBook and pin them
+through **Edit title & slug**, or confirm the fallback behavior in a site preview.
+Changing a title can change a slug even when its file path is unchanged.
 
 ## Reviewed editorial editions
 

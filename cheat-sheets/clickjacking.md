@@ -1,5 +1,5 @@
 ---
-title: Clickjacking
+title: "Clickjacking Cheat Sheet: Frames, Overlays and CSP Testing"
 description: >-
   Clickjacking tests for frame protections, CSP frame-ancestors, frame-busting scripts, overlay proofs, drag-and-drop behavior and mobile targets.
 icon: hand-pointer
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Clickjacking
+# Clickjacking Cheat Sheet: Frames, Overlays and CSP Testing
 
 ## Clickjacking — Cheat Sheet
 

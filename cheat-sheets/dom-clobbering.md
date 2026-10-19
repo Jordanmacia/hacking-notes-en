@@ -1,5 +1,5 @@
 ---
-title: DOM Clobbering
+title: "DOM Clobbering Cheat Sheet: Named Elements and JavaScript Sinks"
 description: >-
   DOM clobbering probes for named elements, value coercion, nested properties, sanitizer behavior and unsafe JavaScript or URL handling.
 icon: object-group
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# DOM Clobbering
+# DOM Clobbering Cheat Sheet: Named Elements and JavaScript Sinks
 
 ## DOM Clobbering — Cheat Sheet
 

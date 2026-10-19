@@ -1,5 +1,5 @@
 ---
-title: Kerberos Attacks
+title: "Kerberos Attacks Cheat Sheet: Roasting, Tickets and Delegation"
 description: >-
   Kerberos attack references for SPN discovery, Kerberoasting, AS-REP roasting, pass-the-key, forged tickets, delegation and ticket handling.
 icon: ticket
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Kerberos Attacks
+# Kerberos Attacks Cheat Sheet: Roasting, Tickets and Delegation
 
 {% hint style="info" %}
 **What are Kerberos Attacks?**

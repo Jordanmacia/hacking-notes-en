@@ -1,5 +1,5 @@
 ---
-title: API Security
+title: "API Security Cheat Sheet: Authorization and Endpoint Testing"
 description: >-
   API security testing examples for object and function authorization, mass assignment, data exposure, resource limits, SSRF and undocumented endpoints.
 icon: circle-nodes
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# API Security
+# API Security Cheat Sheet: Authorization and Endpoint Testing
 
 ## API Security — Cheat Sheet
 
