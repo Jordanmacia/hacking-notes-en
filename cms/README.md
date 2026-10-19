@@ -3,6 +3,7 @@ description: >-
   CMS exploitation methodology for WordPress, Drupal, Tomcat, phpMyAdmin,
   Jenkins, admin panels, file upload RCE, LFI-to-RCE, authentication bypass,
   plugin vulnerabilities, and exposed web applications.
+noRobotsIndex: true
 icon: puzzle-piece
 layout:
   width: default
