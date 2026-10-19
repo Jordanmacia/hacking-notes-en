@@ -1,7 +1,7 @@
 ---
 title: SNMP Enumeration
 description: >-
-  SNMP service discovery, scoped MIB queries and SNMPv3 authentication checks.
+  SNMP enumeration commands for community checks, MIB walks, targeted OIDs, process and network information, automated discovery and write access.
 icon: ticket
 layout:
   width: default

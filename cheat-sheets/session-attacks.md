@@ -1,7 +1,7 @@
 ---
 title: Session Attacks
 description: >-
-  Session lifecycle checks for fixation, login rotation, logout revocation, expiry, and parallel devices.
+  Session security tests for fixation, predictable identifiers, cookie scope, token rotation, logout invalidation and session lifecycle flaws.
 icon: fingerprint
 layout:
   width: default

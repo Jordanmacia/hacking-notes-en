@@ -1,7 +1,7 @@
 ---
 title: EL Injection
 description: >-
-  Jakarta EL and Spring SpEL probes for expression evaluation, context variables, method access, and parser-specific delimiters.
+  Expression language injection probes for Spring SpEL, Jakarta EL and Struts OGNL, covering detection, file access and command execution.
 icon: bolt
 layout:
   width: default

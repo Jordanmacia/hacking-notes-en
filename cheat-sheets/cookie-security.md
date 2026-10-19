@@ -1,7 +1,7 @@
 ---
 title: Cookie Security
 description: >-
-  Session cookie checks for transport, script access, SameSite behavior, domain scope, and name collisions.
+  Cookie security checks for Secure, HttpOnly, SameSite, prefixes, domain and path scope, session fixation, cookie tossing and storage limits.
 icon: cookie-bite
 layout:
   width: default

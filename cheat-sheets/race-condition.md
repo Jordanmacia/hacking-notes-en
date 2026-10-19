@@ -1,7 +1,7 @@
 ---
 title: Race Condition
 description: >-
-  Concurrent-request workflows for duplicate actions, redemption limits, idempotency keys, and state verification.
+  Race condition testing with parallel requests, Turbo Intruder and HTTP/2 techniques to check duplicate actions, limits and shared state.
 icon: diagram-project
 layout:
   width: default

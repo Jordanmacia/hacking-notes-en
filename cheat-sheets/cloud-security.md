@@ -1,7 +1,7 @@
 ---
 title: Cloud Security
 description: >-
-  Cloud security principles for identity, network isolation, logging, and resource protection.
+  Cloud assessment commands for AWS credentials, permissions, privilege escalation and lateral movement, with Azure and GCP enumeration workflows.
 icon: cloud-arrow-up
 layout:
   width: default

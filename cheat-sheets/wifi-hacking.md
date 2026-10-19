@@ -1,7 +1,7 @@
 ---
 title: Wi-Fi
 description: >-
-  Wireless interface discovery, monitor capture and offline handshake validation.
+  Wi-Fi assessment commands for monitor mode, network discovery, WPA/WPA2 handshakes, PMKID capture, offline cracking and WPS testing.
 icon: envelope
 layout:
   width: default

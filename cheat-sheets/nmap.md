@@ -1,8 +1,7 @@
 ---
 title: Nmap
 description: >-
-  Nmap commands for discovering systems, mapping exposed ports, identifying
-  services, and recording network-scan results.
+  Nmap commands for host discovery, port scans, service detection, NSE scripts, timing controls, packet variations and scan result exports.
 icon: syringe
 layout:
   width: default

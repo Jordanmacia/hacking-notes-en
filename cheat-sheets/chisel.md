@@ -1,7 +1,7 @@
 ---
 title: Chisel
 description: >-
-  Chisel TCP and SOCKS tunnels with forward and reverse listeners, explicit bindings, authentication, and fingerprint pinning.
+  Chisel commands for authenticated TCP and SOCKS tunnels, forward and reverse listeners, TLS, server fingerprints and multi-hop connections.
 icon: wave-square
 layout:
   width: default

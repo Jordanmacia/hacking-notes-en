@@ -1,8 +1,7 @@
 ---
 title: JWT Attacks
 description: >-
-  JSON Web Token checks for signature validation, key selection, and claim
-  enforcement weaknesses.
+  JWT testing payloads for algorithm confusion, unsigned tokens, key injection, claim tampering and signature validation weaknesses.
 icon: key
 layout:
   width: default

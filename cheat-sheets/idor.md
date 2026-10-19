@@ -1,7 +1,7 @@
 ---
 title: IDOR
 description: >-
-  Object-authorization checks for paths, query fields, nested resources, downloads, and bulk endpoints.
+  IDOR testing examples for sequential identifiers, UUIDs, encoded object references, nested resources and duplicate request parameters.
 icon: user-lock
 layout:
   width: default

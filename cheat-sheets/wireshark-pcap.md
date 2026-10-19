@@ -1,8 +1,7 @@
 ---
 title: Wireshark
 description: >-
-  Wireshark filters and command-line workflows for narrowing packet captures,
-  reconstructing sessions, and extracting useful network evidence.
+  Wireshark, tshark and tcpdump references for capture filters, protocol inspection, session analysis, credential clues and transferred file extraction.
 icon: microchip
 layout:
   width: default

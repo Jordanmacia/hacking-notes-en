@@ -1,7 +1,7 @@
 ---
 title: Reverse Engineering
 description: >-
-  Static and debugger-assisted binary analysis for symbols, imports, control flow, strings, and calling conventions.
+  Reverse engineering commands for binary triage, strings, symbols, imports, disassembly, debugging, patching and anti-analysis checks.
 icon: image
 layout:
   width: default

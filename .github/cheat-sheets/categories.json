@@ -6,7 +6,7 @@
       "title": "Web Vulnerabilities",
       "icon": "shield",
       "color": "$danger",
-      "description": "Injection, browser security, HTTP behavior, and application exploitation references.",
+      "description": "Web security payloads and testing techniques for injection flaws, browser vulnerabilities, access control, HTTP behavior and application logic.",
       "pages": [
         "cheat-sheets/xss.md",
         "cheat-sheets/sqli.md",
@@ -49,7 +49,7 @@
       "title": "Authentication & Sessions",
       "icon": "key",
       "color": "$warning",
-      "description": "Identity flows, session handling, account recovery, and authentication checks.",
+      "description": "Authentication testing commands for JWT, OAuth, SAML, sessions, account takeover, MFA, password spraying and offline password recovery.",
       "pages": [
         "cheat-sheets/jwt-attacks.md",
         "cheat-sheets/cookie-security.md",
@@ -67,7 +67,7 @@
       "title": "API Security",
       "icon": "code",
       "color": "$info",
-      "description": "API authorization, GraphQL, gRPC, WebSocket, and rate-limit testing references.",
+      "description": "API security testing references for authorization, GraphQL injection, gRPC, WebSocket communication and rate-limit validation.",
       "pages": [
         "cheat-sheets/websocket.md",
         "cheat-sheets/rate-limit-bypass.md",
@@ -81,7 +81,7 @@
       "title": "Reconnaissance & Enumeration",
       "icon": "magnifying-glass",
       "color": "blue",
-      "description": "Public-source research, application discovery, DNS, and network service enumeration.",
+      "description": "Reconnaissance commands for discovering subdomains, directories, parameters, exposed repositories, DNS records and network services.",
       "pages": [
         "cheat-sheets/content-discovery.md",
         "cheat-sheets/parameter-discovery.md",
@@ -100,7 +100,7 @@
       "title": "Shells & Post Exploitation",
       "icon": "terminal",
       "color": "$success",
-      "description": "Reverse shells, web shells, host discovery, pivoting, and port forwarding.",
+      "description": "Reverse and web shells, terminal stabilization, file transfers, persistence and network pivoting with practical Linux and Windows commands.",
       "pages": [
         "cheat-sheets/reverse-shells.md",
         "cheat-sheets/pivoting-port-forwarding.md",
@@ -113,7 +113,7 @@
       "title": "Systems & Active Directory",
       "icon": "desktop",
       "color": "violet",
-      "description": "Linux and Windows privilege escalation, Active Directory, Kerberos, and Mimikatz.",
+      "description": "Linux and Windows privilege escalation commands, Active Directory enumeration, Kerberos attacks and credential analysis with Mimikatz.",
       "pages": [
         "cheat-sheets/kerberos-attacks.md",
         "cheat-sheets/linux-privilege-escalation.md",
@@ -127,7 +127,7 @@
       "title": "Cloud & DevOps",
       "icon": "cloud",
       "color": "cyan",
-      "description": "Cloud identities and storage, containers, Kubernetes, pipelines, and software dependencies.",
+      "description": "Cloud and DevOps security commands for AWS, Azure, GCP, Kubernetes, containers, CI/CD pipelines, exposed secrets and software dependencies.",
       "pages": [
         "cheat-sheets/s3-bucket-enumeration.md",
         "cheat-sheets/cloud-attacks.md",
@@ -146,7 +146,7 @@
       "title": "Tools & Command Reference",
       "icon": "toolbox",
       "color": "$info",
-      "description": "Command syntax and workflows for scanning, fuzzing, password tools, proxies, and shell utilities.",
+      "description": "Practical command references for Nmap, Burp Suite, SQLMap, Hashcat, Hydra, Metasploit and other scanning, exploitation and analysis tools.",
       "pages": [
         "cheat-sheets/nmap.md",
         "cheat-sheets/sqlmap.md",
@@ -167,7 +167,7 @@
       "title": "Mobile & Wireless",
       "icon": "wifi",
       "color": "$success",
-      "description": "Android and iOS application assessment alongside Wi-Fi capture and validation.",
+      "description": "Android, iOS and Wi-Fi security testing commands covering application inspection, instrumentation, traffic analysis and wireless authentication.",
       "pages": [
         "cheat-sheets/wifi-hacking.md",
         "cheat-sheets/mobile-security.md",
@@ -180,7 +180,7 @@
       "title": "Exploit Development & Forensics",
       "icon": "microscope",
       "color": "orange",
-      "description": "Binary analysis, buffer overflows, cryptographic checks, forensic triage, and hidden data.",
+      "description": "Exploit development and forensic analysis references for buffer overflows, reverse engineering, memory dumps, cryptography and steganography.",
       "pages": [
         "cheat-sheets/buffer-overflow.md",
         "cheat-sheets/crypto-attacks.md",

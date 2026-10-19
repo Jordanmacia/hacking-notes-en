@@ -1,7 +1,7 @@
 ---
 title: Container Escape
 description: >-
-  Container isolation weaknesses involving runtime sockets, host mounts, capabilities and kernel boundaries.
+  Container escape checks for privileged runtimes, Docker sockets, host mounts, cgroups, Linux capabilities and access to the underlying host.
 icon: gears
 layout:
   width: default

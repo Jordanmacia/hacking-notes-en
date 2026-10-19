@@ -1,7 +1,7 @@
 ---
 title: DNS Enumeration
 description: >-
-  DNS record inspection, authoritative queries, zone-transfer checks, reverse lookups, and split-horizon comparisons.
+  DNS enumeration commands for records, zone transfers, subdomains, reverse lookups, mail policies, DNSSEC and zone walking with dig and related tools.
 icon: code-branch
 layout:
   width: default

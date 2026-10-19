@@ -1,7 +1,7 @@
 ---
 title: Rate Limit Bypass
 description: >-
-  Small-volume rate-limit comparisons across identifiers, proxy headers, routes, sessions, and batch operations.
+  Rate-limit testing probes for client identity headers, URL and method variations, concurrent requests, authentication limits and response checks.
 icon: gauge-high
 layout:
   width: default

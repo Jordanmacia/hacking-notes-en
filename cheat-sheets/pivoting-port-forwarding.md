@@ -1,7 +1,7 @@
 ---
 title: Pivoting & Port Forwarding
 description: >-
-  SSH and SOCKS pivoting patterns with clear listener placement, remote DNS behavior, and tunnel troubleshooting.
+  Network pivoting commands for SSH forwards, SOCKS, Ligolo-ng, TCP relays, proxychains, sshuttle, Plink and Windows portproxy mappings.
 icon: hard-drive
 layout:
   width: default

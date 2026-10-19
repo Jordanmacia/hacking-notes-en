@@ -1,7 +1,7 @@
 ---
 title: Buffer Overflow
 description: >-
-  Local buffer-overflow analysis using reproducible inputs, crash evidence, debugger state, cyclic offsets, and mitigation inspection.
+  32-bit stack buffer overflow references for fuzzing, EIP offsets, bad characters, return addresses, shellcode, NOP sleds and DEP or ROP considerations.
 icon: lock
 layout:
   width: default

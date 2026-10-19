@@ -1,7 +1,7 @@
 ---
 title: MFA Bypass
 description: >-
-  Second-factor workflow checks for challenge binding, alternate routes, recovery codes, remembered devices, and step-up enforcement.
+  MFA testing examples for response tampering, OTP limits, race conditions, recovery codes, remembered devices and enrollment weaknesses.
 icon: mobile-screen
 layout:
   width: default

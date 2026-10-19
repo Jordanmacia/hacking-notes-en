@@ -1,7 +1,7 @@
 ---
 title: iOS App Security
 description: >-
-  iOS application security covering app bundles, entitlements, local data, and runtime checks.
+  iOS app testing commands for IPA inspection, entitlements, Objection, TLS pinning, Keychain data, jailbreak checks and embedded secrets.
 icon: apple-whole
 layout:
   width: default

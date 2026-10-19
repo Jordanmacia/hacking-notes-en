@@ -1,7 +1,7 @@
 ---
 title: Log4Shell / JNDI
 description: >-
-  Log4j lookup probes, callback interpretation and application dependency checks for JNDI-related exposure.
+  Log4Shell and JNDI testing references for lookup payloads, obfuscation, callback servers, injection points, version checks and mitigations.
 icon: bug
 layout:
   width: default

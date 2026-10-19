@@ -1,7 +1,7 @@
 ---
 title: Bash One-Liners
 description: >-
-  Shell patterns for reliable pipelines, null-delimited file handling, HTTP checks, inventory, and repeatable evidence collection.
+  Bash one-liners for manual host discovery, TCP port checks, file transfer, shells, local enumeration, encoding and selected data transfers.
 icon: terminal
 layout:
   width: default

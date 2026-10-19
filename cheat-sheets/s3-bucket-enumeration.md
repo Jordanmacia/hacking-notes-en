@@ -1,7 +1,7 @@
 ---
 title: S3 Bucket Enumeration
 description: >-
-  S3 bucket and object inspection with anonymous versus signed access, policy checks, prefixes, and error interpretation.
+  Amazon S3 enumeration commands for bucket discovery, object listings, anonymous access, ACLs, policies, writable storage and AWS identity checks.
 icon: right-left
 layout:
   width: default

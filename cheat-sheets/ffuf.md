@@ -1,7 +1,7 @@
 ---
 title: ffuf
 description: >-
-  HTTP fuzzing patterns for paths, parameters, virtual hosts, response filters, and JSON result exports.
+  ffuf commands for directory and file discovery, hidden parameters, virtual hosts, response filtering, authentication and structured result exports.
 icon: folder-open
 layout:
   width: default

@@ -1,7 +1,7 @@
 ---
 title: Cache Deception
 description: >-
-  Path-mapping and cache-rule comparisons for accidental storage of personalized responses.
+  Web cache deception tests for static extensions, path delimiters and cache rules that expose personalized responses through shared caching.
 icon: eye-slash
 layout:
   width: default

@@ -1,7 +1,7 @@
 ---
 title: SAML Attacks
 description: >-
-  SAML response inspection for signature references, assertion selection, audience, recipient, expiry, and replay.
+  SAML testing references for assertion decoding, signature validation, XML signature wrapping, claim tampering, replay and identity provider trust.
 icon: id-card
 layout:
   width: default

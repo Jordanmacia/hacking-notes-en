@@ -1,8 +1,7 @@
 ---
 title: XSS
 description: >-
-  Cross-Site Scripting (XSS) payloads for reflected, stored, and DOM-based
-  injection points, grouped by execution context.
+  Cross-site scripting payloads for reflected, stored and DOM-based XSS, including event handlers, filter bypasses, polyglots and encoding.
 icon: code
 layout:
   width: default

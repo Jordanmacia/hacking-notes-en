@@ -1,7 +1,7 @@
 ---
 title: CORS
 description: >-
-  Origin-policy probes, credentialed browser checks, preflight inspection, and cache variation for CORS.
+  CORS testing examples for reflected origins, null origins, credentialed requests, preflight headers and browser-based exploitation proofs.
 icon: globe
 layout:
   width: default

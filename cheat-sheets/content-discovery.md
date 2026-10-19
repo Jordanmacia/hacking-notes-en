@@ -1,7 +1,7 @@
 ---
 title: Content Discovery
 description: >-
-  HTTP resource discovery from application hints, wordlists, extension variants, and response comparison.
+  Web content discovery commands for directories, files, virtual hosts, backups and recursive crawling with ffuf, feroxbuster and response filters.
 icon: sliders
 layout:
   width: default

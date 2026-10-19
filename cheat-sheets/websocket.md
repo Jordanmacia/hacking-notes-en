@@ -1,7 +1,7 @@
 ---
 title: WebSocket
 description: >-
-  WebSocket handshake inspection, cross-site origin checks, message authorization, and session lifecycle probes.
+  WebSocket security tests for handshake origins, cross-site hijacking, authentication, message injection and protocol checks with Burp and wscat.
 icon: comments
 layout:
   width: default

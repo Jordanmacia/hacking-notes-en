@@ -40,7 +40,7 @@
         "4736a0b8077815a4a76715112b165268db65e4d1e76040732ed9b06e77a7fc58",
         "18d37f39217e29e2affc3eb82c702b023352e7c0f73fdb830aa58edb7b04616a"
       ],
-      "contentSha256": "e06a867dd1dea19897da4a22d4f8f0045c1c59b3f8b63b85cff35409d74866c6"
+      "contentSha256": "c79e93f9a07da8291f317e5d5f48f515836dcb0c7123be43ce153720550ccf2e"
     },
     {
       "file": "cheat-sheets/linux-privilege-escalation.md",
@@ -135,7 +135,7 @@
         "4c2e1d32302ce3c388c595212cf51f39e8cf9d77abb2eb4856fc402762c83f49",
         "7ccdd6a4612486362ceae02849cdce5f5a3b920b109beb426fe8d0d3976d9861"
       ],
-      "contentSha256": "f9c35fc3fa60fc1d787023d8fddd2e4e2af3815c10d5bc529ce7ba1f1e57e305"
+      "contentSha256": "830bd47663a12699a3f191cc2254564e9d9b03d9401a24a996e2431ea1d81c2b"
     },
     {
       "file": "cheat-sheets/post-exploitation.md",
@@ -189,7 +189,7 @@
         "e58157d697fc1681c297f6a739ec4a60c5ef925965c13049646b11ed61963272",
         "3e7f23ee62fa9732d8b89f0e4c7079f9a8c8d828292f025a5716ae47df38d1fe"
       ],
-      "contentSha256": "8ba382360a9ca95a1ae7ae2c24e179a2703f3a8c83f8fbff5711e61dce9bf778"
+      "contentSha256": "b477dd5614e8b1489597b7b9d7a5d27599f78504e677adbea66ec3623c41f0f4"
     },
     {
       "file": "cheat-sheets/metasploit.md",
@@ -250,7 +250,7 @@
         "f1289b967e9106c77008da1c8c7325ab1101297f9b3691ae9d5094d8cede27a1",
         "ef3fa2f5746f55c8487a738f70a103a1c2ea00b797915b6a399a28ed78e65b68"
       ],
-      "contentSha256": "e6949980e499cddae8ae8b66761094b274ce3c2acdf9b4e8ac2c9a1d19b9ab56"
+      "contentSha256": "d5675fa8c12fcfc1480ae4b1f78434d5d105ca25f41a4dd0d51299352fa1300b"
     },
     {
       "file": "cheat-sheets/chisel.md",
@@ -273,7 +273,7 @@
         "a447c52267016d6f9d48b687862460fa77187894f73f8b1d287e270e6831dc8e",
         "832418150090416832937a85bdd2a38fa510a801b07202cf7abdf7987f877b45"
       ],
-      "contentSha256": "de4006e97002b343a5fd710c13e943cbc558de068f4c304c4cc1eb54fbc7da03"
+      "contentSha256": "dfdd248d54dff6da57869ddfc27a3113dcad386c32eccf633844726178a370b7"
     },
     {
       "file": "cheat-sheets/digital-forensics.md",
@@ -320,7 +320,7 @@
         "1320479c478f62f2b5cc02fea2d37b361dec6902e1f1eb1ce262b522ba838590",
         "703859e2a1e82b5fdc3c4fb4b6638e5ec80add4bb8f7cd55bb93c8b12daaab44"
       ],
-      "contentSha256": "93eb6df77dfdfcbdb61a8655ae58ef0aa94b7f84c70960151bb39690bcd753c8"
+      "contentSha256": "1297f1d5eb2b495c7c55c6b4d57655a1ec0c51616dc9ce5c3a0f66261267780a"
     }
   ]
 }

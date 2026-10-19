@@ -1,7 +1,7 @@
 ---
 title: DOM Clobbering
 description: >-
-  Named-element probes and DOM type checks for globals, form properties, collections, and unsafe URL sinks.
+  DOM clobbering probes for named elements, value coercion, nested properties, sanitizer behavior and unsafe JavaScript or URL handling.
 icon: object-group
 layout:
   width: default

@@ -1,7 +1,7 @@
 ---
 title: Gobuster
 description: >-
-  Path, DNS, and virtual-host discovery with explicit wordlists, wildcard filtering, and saved results.
+  Gobuster commands for directory, DNS, virtual-host and fuzz discovery, with wordlists, authentication options and wildcard response handling.
 icon: hashtag
 layout:
   width: default

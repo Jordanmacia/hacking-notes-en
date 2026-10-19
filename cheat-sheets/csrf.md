@@ -1,7 +1,7 @@
 ---
 title: CSRF
 description: >-
-  Browser request examples for CSRF, token binding, cookie behavior, and content-type handling.
+  Cross-site request forgery examples using auto-submit forms, XHR and Fetch, with token validation, cookie behavior and content-type checks.
 icon: arrows-rotate
 layout:
   width: default

@@ -1,7 +1,7 @@
 ---
 title: Deserialization
 description: >-
-  Serialization fingerprints, harmless format probes, object hooks, and signature checks across common runtimes.
+  Insecure deserialization references for Java, PHP, Python and .NET, including format recognition, gadget tools and object execution behavior.
 icon: box-archive
 layout:
   width: default

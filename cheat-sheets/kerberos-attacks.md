@@ -1,7 +1,7 @@
 ---
 title: Kerberos Attacks
 description: >-
-  Kerberos ticket inspection, service principal checks and delegation relationships in Windows domains.
+  Kerberos attack references for SPN discovery, Kerberoasting, AS-REP roasting, pass-the-key, forged tickets, delegation and ticket handling.
 icon: wifi
 layout:
   width: default

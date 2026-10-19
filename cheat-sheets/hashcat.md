@@ -1,7 +1,7 @@
 ---
 title: Hashcat
 description: >-
-  Offline password recovery with hash modes, dictionaries, masks, rules, session checkpoints, and result inspection.
+  Hashcat commands for hash modes, dictionary and mask attacks, hybrid candidates, mutation rules, performance tuning and session recovery.
 icon: lock-open
 layout:
   width: default

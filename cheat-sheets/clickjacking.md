@@ -1,7 +1,7 @@
 ---
 title: Clickjacking
 description: >-
-  Framing proofs, anti-framing header checks, overlay alignment, and sensitive-action validation.
+  Clickjacking tests for frame protections, CSP frame-ancestors, frame-busting scripts, overlay proofs, drag-and-drop behavior and mobile targets.
 icon: hand-pointer
 layout:
   width: default

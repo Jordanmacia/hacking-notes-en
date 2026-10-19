@@ -1,7 +1,7 @@
 ---
 title: SSRF Filter Bypass
 description: >-
-  URL-parser, hostname, redirect, and DNS validation probes for server-side fetch restrictions.
+  SSRF filter bypass probes for IP encodings, DNS behavior, redirects, URL parser differences, alternate schemes and cloud metadata access.
 icon: filter
 layout:
   width: default

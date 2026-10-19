@@ -1,7 +1,7 @@
 ---
 title: LFI & Path Traversal
 description: >-
-  Path normalization probes, platform-specific file targets, and PHP stream wrappers for file-read and inclusion contexts.
+  Local file inclusion and path traversal payloads for Linux and Windows, including PHP wrappers, encoding tricks, file targets and log poisoning.
 icon: folder-tree
 layout:
   width: default

@@ -1,7 +1,7 @@
 ---
 title: Dependency Confusion
 description: >-
-  Dependency confusion risks when package managers resolve public packages unexpectedly.
+  Dependency confusion testing references for package discovery, npm scopes, install scripts, ecosystem behavior, auditing and registry hardening.
 icon: link
 layout:
   width: default

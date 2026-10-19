@@ -1,7 +1,7 @@
 ---
 title: Account Takeover
 description: >-
-  Account recovery and identity-binding checks for reset tokens, email changes, federated linking, and session recovery.
+  Account takeover tests for password reset poisoning, leaked tokens, email confusion, OAuth linking, MFA changes and chained workflow flaws.
 icon: user-shield
 layout:
   width: default

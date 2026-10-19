@@ -1,7 +1,7 @@
 ---
 title: CSP Bypass
 description: >-
-  CSP inspection and context-specific script probes for policy enforcement, nonces, allowed hosts, and base URLs.
+  Content Security Policy testing references for unsafe directives, nonce weaknesses, allowlisted script gadgets, base URLs and dangling markup.
 icon: ban
 layout:
   width: default

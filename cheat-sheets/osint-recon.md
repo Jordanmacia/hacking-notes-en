@@ -1,7 +1,7 @@
 ---
 title: OSINT
 description: >-
-  Public-source reconnaissance for domains, certificates, repositories, identities, and traceable evidence.
+  OSINT commands and queries for domains, DNS, ASNs, certificate logs, people, email, breach information, public code and document metadata.
 icon: bucket
 layout:
   width: default

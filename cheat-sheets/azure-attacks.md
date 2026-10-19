@@ -1,7 +1,7 @@
 ---
 title: Azure Attacks
 description: >-
-  Azure attack paths involving identities, roles, resources, and cloud services.
+  Azure assessment commands for tenant discovery, access tokens, managed identities, RBAC, AzureHound collection, app consent and lateral movement.
 icon: cloud-sun
 layout:
   width: default

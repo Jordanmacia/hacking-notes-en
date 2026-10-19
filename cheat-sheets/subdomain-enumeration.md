@@ -1,7 +1,7 @@
 ---
 title: Subdomain Enumeration
 description: >-
-  Subdomain inventory from passive sources, certificate names, DNS validation, wildcard checks, and HTTP verification.
+  Subdomain enumeration commands for passive sources, certificate logs, DNS brute force, permutations, live-host validation and takeover checks.
 icon: server
 layout:
   width: default

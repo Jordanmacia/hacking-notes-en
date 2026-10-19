@@ -1,7 +1,7 @@
 ---
 title: GCP Attacks
 description: >-
-  Google Cloud attack paths through IAM, service accounts, metadata, and storage.
+  Google Cloud testing commands for metadata, service accounts, IAM, Cloud Storage, GKE, cloud functions and credential-based access paths.
 icon: ship
 layout:
   width: default

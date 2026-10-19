@@ -1,7 +1,7 @@
 ---
 title: XXE
 description: >-
-  XML entity and external-resource probes for file access, server-side requests, external DTD loading, and XML upload contexts.
+  XML external entity payloads for local file reads, SSRF, blind callbacks, external DTDs and XML processing in different application contexts.
 icon: cubes
 layout:
   width: default

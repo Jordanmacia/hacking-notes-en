@@ -1,7 +1,7 @@
 ---
 title: File Upload
 description: >-
-  Multipart upload probes for filename validation, declared media types, content inspection, and retrieval behavior.
+  File upload testing payloads for extension filters, MIME types, content validation, magic bytes, web shells and post-upload execution.
 icon: file-arrow-up
 layout:
   width: default

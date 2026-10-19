@@ -1,7 +1,7 @@
 ---
 title: Password Spraying
 description: >-
-  Account policy discovery, candidate preparation and authentication evidence for low-volume password checks.
+  Password spraying commands for user discovery, account policy checks, AD and cloud authentication, attempt pacing and lockout-aware validation.
 icon: laptop-code
 layout:
   width: default

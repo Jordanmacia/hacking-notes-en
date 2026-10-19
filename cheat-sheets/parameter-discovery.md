@@ -1,7 +1,7 @@
 ---
 title: Parameter Discovery
 description: >-
-  Hidden query and body parameter discovery using marker reflection, differential responses, and content-type-aware probes.
+  Hidden parameter discovery with Arjun, Param Miner, ffuf and x8, covering query fields, request bodies, wordlists and mass assignment checks.
 icon: share-nodes
 layout:
   width: default

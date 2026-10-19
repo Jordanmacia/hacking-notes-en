@@ -1,7 +1,7 @@
 ---
 title: postMessage Security
 description: >-
-  Cross-window messaging probes for exact origin checks, sender binding, message types, and unsafe DOM sinks.
+  postMessage security tests for listener discovery, origin validation, sender checks, DOM XSS sinks and cross-window messaging workflows.
 icon: paper-plane
 layout:
   width: default

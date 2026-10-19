@@ -1,7 +1,7 @@
 ---
 title: Security Regex
 description: >-
-  Regex patterns for extracting indicators, locating suspicious text, and testing engine behavior without confusing matching with validation.
+  Security regex patterns for secrets, API keys, URLs and source files, including validation pitfalls, ReDoS checks and grep or ripgrep searches.
 icon: mobile-screen-button
 layout:
   width: default

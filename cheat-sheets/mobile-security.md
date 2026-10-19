@@ -1,7 +1,7 @@
 ---
 title: Mobile Security
 description: >-
-  Mobile security fundamentals spanning application data, interfaces, permissions, and devices.
+  Android and iOS testing commands for static analysis, ADB, traffic interception, runtime inspection and instrumentation with Frida and Objection.
 icon: mobile-screen-button
 layout:
   width: default

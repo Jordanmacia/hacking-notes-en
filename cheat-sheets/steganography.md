@@ -1,7 +1,7 @@
 ---
 title: Steganography
 description: >-
-  Hidden-data triage for image metadata, appended files, PNG bit planes, and password-protected steganographic containers.
+  Steganography commands for metadata, image and audio analysis, hidden files, appended archives, polyglots and passphrase recovery.
 icon: command
 layout:
   width: default

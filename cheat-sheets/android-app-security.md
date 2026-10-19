@@ -1,8 +1,7 @@
 ---
 title: Android App Security
 description: >-
-  Android assessment commands for inspecting APKs, exposed components, deep
-  links, runtime behavior, transport controls, and local application data.
+  Android app testing commands for APK inspection, manifests, exported components, deep links, Frida, TLS pinning and local storage checks.
 icon: android
 layout:
   width: default

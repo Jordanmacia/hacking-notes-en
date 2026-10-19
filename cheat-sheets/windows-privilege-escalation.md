@@ -1,7 +1,7 @@
 ---
 title: Windows Privilege Escalation
 description: >-
-  Windows privilege leads involving tokens, service paths, ACLs, scheduled tasks and installer policy.
+  Windows privilege escalation commands for service permissions, unquoted paths, DLL hijacking, tokens, UAC, installer policies and credentials.
 icon: skull
 layout:
   width: default

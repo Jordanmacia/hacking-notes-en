@@ -1,7 +1,7 @@
 ---
 title: Kubernetes
 description: >-
-  Kubernetes security across clusters, workloads, RBAC, service accounts, and secrets.
+  Kubernetes security commands for pod discovery, service accounts, secrets, RBAC, privileged workloads, kubelet endpoints and etcd inspection.
 icon: box-open
 layout:
   width: default

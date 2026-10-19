@@ -1,7 +1,7 @@
 ---
 title: XPath Injection
 description: >-
-  XPath 1.0 predicate probes, boolean decisions, node inspection, and string functions for XML-backed search or authentication.
+  XPath injection payloads for login bypass, blind boolean extraction, error-based testing and discovery of XML document nodes and structure.
 icon: sitemap
 layout:
   width: default

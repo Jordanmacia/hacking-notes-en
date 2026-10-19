@@ -1,7 +1,7 @@
 ---
 title: Linux Privilege Escalation
 description: >-
-  Linux privilege paths through sudo rules, file permissions, capabilities, services and scheduled tasks.
+  Linux privilege escalation commands for sudo, SUID, capabilities, cron, containers and restricted shells, plus local console password recovery.
 icon: windows
 layout:
   width: default

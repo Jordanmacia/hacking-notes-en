@@ -1,8 +1,7 @@
 ---
 title: Reverse Shells
 description: >-
-  Outbound shell connections with matched listeners, runtime requirements, and
-  terminal handling for Unix and Windows.
+  Reverse shell commands for Bash, Python, PHP, Netcat, PowerShell, Perl, Ruby and Socat, with interactive variants and additional runtimes.
 icon: route
 layout:
   width: default

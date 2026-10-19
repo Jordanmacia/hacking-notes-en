@@ -1,7 +1,7 @@
 ---
 title: API Security
 description: >-
-  API authorization and input checks for object access, mass assignment, token scope, versions, and bulk operations.
+  API security testing examples for object and function authorization, mass assignment, data exposure, resource limits, SSRF and undocumented endpoints.
 icon: circle-nodes
 layout:
   width: default

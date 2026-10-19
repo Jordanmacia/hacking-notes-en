@@ -1,7 +1,7 @@
 ---
 title: Email Spoofing
 description: >-
-  Sender authentication checks for SPF, DKIM and DMARC with SMTP marker delivery and header review.
+  Email spoofing assessment commands for SPF, DKIM, DMARC and MX records, sender alignment, SMTP tests with swaks and authentication header review.
 icon: linux
 layout:
   width: default

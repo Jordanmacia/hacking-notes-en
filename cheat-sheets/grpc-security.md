@@ -1,7 +1,7 @@
 ---
 title: gRPC Security
 description: >-
-  gRPC discovery and method checks using reflection, local proto files, TLS, metadata, and per-message authorization.
+  gRPC testing commands for server reflection, proto files, method calls, message tampering, authentication metadata, fuzzing and proxy inspection.
 icon: folder-magnifying-glass
 layout:
   width: default

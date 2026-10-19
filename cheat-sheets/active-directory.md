@@ -1,8 +1,7 @@
 ---
 title: Active Directory
 description: >-
-  Active Directory and Kerberos commands for mapping domains, assessing ticket
-  abuse, and validating common lateral-movement paths.
+  Active Directory testing commands for domain enumeration, Kerberoasting, AS-REP roasting, pass-the-hash, DCSync and forged or reused tickets.
 icon: spray-can
 layout:
   width: default

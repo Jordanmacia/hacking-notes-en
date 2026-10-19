@@ -1,7 +1,7 @@
 ---
 title: SSTI
 description: >-
-  Template evaluation probes and engine-specific syntax for identifying server-side expression rendering and exposed template context.
+  Server-side template injection probes for detecting template engines and testing Jinja2, Twig, FreeMarker, Velocity and ERB execution paths.
 icon: file-code
 layout:
   width: default

@@ -1,7 +1,7 @@
 ---
 title: Crypto Attacks
 description: >-
-  Cryptographic review patterns for encoding, randomness, key inspection, signature verification, and oracle detection.
+  Cryptographic attack examples for padding oracles, hash length extension, JWTs, XOR and stream ciphers, known plaintext and RSA weaknesses.
 icon: magnifying-glass-chart
 layout:
   width: default

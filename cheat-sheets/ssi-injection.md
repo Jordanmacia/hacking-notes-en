@@ -1,7 +1,7 @@
 ---
 title: SSI Injection
 description: >-
-  Apache SSI directive probes for marker rendering, environment values, file inclusion, and configuration-dependent command execution.
+  Server-side include injection probes for command execution, file inclusion, environment disclosure, blind callbacks and input-filter testing.
 icon: file-lines
 layout:
   width: default

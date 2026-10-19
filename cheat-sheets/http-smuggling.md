@@ -1,7 +1,7 @@
 ---
 title: HTTP Smuggling
 description: >-
-  HTTP message-boundary examples for CL.TE, TE.CL, duplicate lengths, and protocol translation.
+  HTTP request smuggling examples for CL.TE, TE.CL, obfuscated Transfer-Encoding headers and HTTP/2 translation or message-boundary testing.
 icon: shuffle
 layout:
   width: default

@@ -1,7 +1,7 @@
 ---
 title: Git Recon
 description: >-
-  Git repository inspection for history, deleted files, configuration, secret-shaped changes, and exposed metadata.
+  Git reconnaissance commands for exposed repositories, source recovery, commit history, deleted files, code searches and automated secret detection.
 icon: magnifying-glass
 layout:
   width: default

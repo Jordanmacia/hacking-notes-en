@@ -1,7 +1,7 @@
 ---
 title: CRLF Injection
 description: >-
-  Encoded newline probes for reflected headers, redirect responses, cookies, and log boundaries.
+  CRLF injection payloads for response header manipulation, HTTP response splitting, log poisoning and encoded newline validation.
 icon: arrows-left-right-to-line
 layout:
   width: default

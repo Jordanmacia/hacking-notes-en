@@ -1,7 +1,7 @@
 ---
 title: CI/CD Security
 description: >-
-  CI/CD security concerns in pipelines, build agents, artifacts, and deployment secrets.
+  CI/CD security tests for pipeline injection, GitHub Actions, leaked secrets, self-hosted runners, OIDC trust and dependency supply-chain risks.
 icon: triangle-exclamation
 layout:
   width: default

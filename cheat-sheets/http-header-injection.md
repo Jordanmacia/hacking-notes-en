@@ -1,7 +1,7 @@
 ---
 title: HTTP Header Injection
 description: >-
-  Header-boundary and forwarding-header probes for response splitting, redirect construction, cookies, and proxy trust decisions.
+  HTTP header injection tests for response splitting, Host header trust, redirects, cookies, cache poisoning and detection with request tools.
 icon: heading
 layout:
   width: default

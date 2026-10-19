@@ -1,7 +1,7 @@
 ---
 title: Open Redirect
 description: >-
-  Redirect destination probes covering URL parsing, encoded inputs, hostname checks, and redirect chains.
+  Open redirect payloads for protocol handling, URL parser confusion, encoded destinations and hostname validation across redirect chains.
 icon: arrow-right-from-bracket
 layout:
   width: default

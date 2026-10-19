@@ -1,7 +1,7 @@
 ---
 title: Google Dorks
 description: >-
-  Search-engine query patterns for scoped documents, public endpoints, indexed metadata, and source confirmation.
+  Google dorking queries for exposed files, backups, login panels, credentials and indexed assets, with GitHub, Shodan and Censys search equivalents.
 icon: binoculars
 layout:
   width: default

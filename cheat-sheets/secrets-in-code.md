@@ -1,7 +1,7 @@
 ---
 title: Secrets in Code
 description: >-
-  Finding secrets accidentally committed in source code, configuration, builds, and history.
+  Secret discovery patterns and commands for source files, configuration, Git history, cloud keys and entropy checks with gitleaks and TruffleHog.
 icon: map
 layout:
   width: default

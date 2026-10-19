@@ -1,7 +1,7 @@
 ---
 title: Metasploit
 description: >-
-  Metasploit console workflows for module discovery, service inventory, option checks, session handling, and repeatable resource files.
+  Metasploit commands for modules, payloads, Meterpreter, privilege checks, sessions, routing and msfvenom executable or script generation.
 icon: flask
 layout:
   width: default

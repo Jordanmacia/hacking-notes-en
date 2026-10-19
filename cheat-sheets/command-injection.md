@@ -1,7 +1,7 @@
 ---
 title: Command Injection
 description: >-
-  Shell-context probes for command separators, quoting, blind execution, and Linux or Windows command interpreters.
+  Command injection payloads for Linux and Windows, covering shell separators, blind execution, output handling and input-filter bypasses.
 icon: terminal
 layout:
   width: default

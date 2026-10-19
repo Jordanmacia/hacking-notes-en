@@ -1,7 +1,7 @@
 ---
 title: Web Cache Poisoning
 description: >-
-  Cache-key probes for unkeyed headers, reflected URLs, query variation, and clean-request verification.
+  Web cache poisoning probes for unkeyed headers, cache-key discovery, response splitting, parameter cloaking and clean-request verification.
 icon: flask
 layout:
   width: default

@@ -1,7 +1,7 @@
 ---
 title: Prototype Pollution
 description: >-
-  JavaScript prototype probes for recursive merges, parsed query paths, inherited options, and cleanup.
+  JavaScript prototype pollution payloads for object merges, nested query parameters and client-side or server-side exploitation paths.
 icon: cubes-stacked
 layout:
   width: default

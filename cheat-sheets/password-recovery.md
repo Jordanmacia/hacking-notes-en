@@ -1,7 +1,7 @@
 ---
 title: Password Recovery
 description: >-
-  Hash identification, John the Ripper, protected SSH/GPG keys, KeePass databases, and PFX certificate recovery.
+  Password recovery commands for hash identification, John the Ripper, SSH and GPG keys, KeePass databases, PFX certificates and PuTTY conversion.
 icon: key
 layout:
   width: default

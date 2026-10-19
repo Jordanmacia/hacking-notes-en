@@ -1,7 +1,7 @@
 ---
 title: Hydra
 description: >-
-  Online authentication checks with protocol modules, paired credentials, explicit response markers, and controlled parallelism.
+  Hydra commands for network service and web form authentication tests, including credential lists, response markers, HTTPS and connection limits.
 icon: rocket
 layout:
   width: default

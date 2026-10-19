@@ -1,7 +1,7 @@
 ---
 title: SMB Enumeration
 description: >-
-  SMB share, identity, signing and access checks with smbclient, rpcclient and Nmap.
+  SMB enumeration commands for service discovery, guest access, shares, users, RID cycling, signing, relay conditions and authenticated file access.
 icon: radio
 layout:
   width: default

@@ -1,7 +1,7 @@
 ---
 title: LDAP Injection
 description: >-
-  LDAP filter-shape probes, wildcard matching, boolean filters, and RFC 4515 escaping for search-value injection contexts.
+  LDAP injection payloads for authentication filters, boolean manipulation, wildcard searches, attribute discovery and blind data extraction.
 icon: address-book
 layout:
   width: default

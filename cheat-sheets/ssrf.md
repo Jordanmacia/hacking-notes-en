@@ -1,7 +1,7 @@
 ---
 title: SSRF
 description: >-
-  Server-side fetch probes covering callback confirmation, internal destinations, redirects, and cloud metadata request requirements.
+  Server-side request forgery payloads for cloud metadata, internal services, alternate protocols, IP encodings and URL parsing weaknesses.
 icon: satellite-dish
 layout:
   width: default

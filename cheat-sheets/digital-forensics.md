@@ -1,7 +1,7 @@
 ---
 title: Digital Forensics
 description: >-
-  Forensic triage for file identity, integrity, disk-image offsets, filesystem timelines, and memory artifacts.
+  Digital forensics commands for disk and memory triage, Windows artifacts, ADS, browser profiles, process dumps, timelines and file integrity.
 icon: flask-vial
 layout:
   width: default

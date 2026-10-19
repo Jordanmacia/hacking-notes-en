@@ -1,7 +1,7 @@
 ---
 title: XSLT Injection
 description: >-
-  XSLT stylesheet probes for processor identification, expression evaluation, XML document loading, and extension capabilities.
+  XSLT injection probes for processor detection, file reads, SSRF and extension-based execution across Java, PHP and .NET transformation engines.
 icon: file-export
 layout:
   width: default

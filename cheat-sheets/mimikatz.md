@@ -1,7 +1,7 @@
 ---
 title: Mimikatz
 description: >-
-  Windows credential and Kerberos inspection with Mimikatz modules, offline memory analysis, ticket handling, and prerequisites.
+  Mimikatz commands for Windows credential inspection, offline LSASS dumps, pass-the-hash, Kerberos tickets and golden or silver ticket workflows.
 icon: key
 layout:
   width: default

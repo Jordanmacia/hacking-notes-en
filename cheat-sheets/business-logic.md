@@ -1,7 +1,7 @@
 ---
 title: Business Logic
 description: >-
-  Workflow and state checks for pricing, quantity bounds, discounts, ownership, and repeated operations.
+  Business logic testing examples for pricing, quantities, hidden fields, workflow steps, coupons, refunds, trust assumptions and repeated actions.
 icon: scale-balanced
 layout:
   width: default

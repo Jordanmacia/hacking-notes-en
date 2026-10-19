@@ -1,7 +1,7 @@
 ---
 title: Burp Suite
 description: >-
-  Burp workflows for request capture, controlled replay, insertion points, encoding checks, and clean evidence exports.
+  Burp Suite references for Proxy, Repeater, Intruder, Scanner, match-and-replace rules, keyboard shortcuts and useful testing extensions.
 icon: bug
 layout:
   width: default

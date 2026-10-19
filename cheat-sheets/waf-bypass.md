@@ -1,7 +1,7 @@
 ---
 title: WAF Bypass
 description: >-
-  Controlled syntax and encoding comparisons for request normalization differences between a WAF and an application.
+  WAF filter testing payloads for XSS, SQL injection and command execution, using encoding chains and request normalization differences.
 icon: shield-halved
 layout:
   width: default

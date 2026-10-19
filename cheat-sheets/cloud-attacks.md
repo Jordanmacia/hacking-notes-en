@@ -1,7 +1,7 @@
 ---
 title: Cloud Attacks
 description: >-
-  Common cloud attack paths across identities, metadata services, storage, and permissions.
+  Cloud attack examples for AWS, Azure and GCP metadata services, temporary credentials, S3 and IAM enumeration, and Kubernetes access paths.
 icon: cloud
 layout:
   width: default

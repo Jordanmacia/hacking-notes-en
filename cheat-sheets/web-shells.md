@@ -1,7 +1,7 @@
 ---
 title: Web Shells
 description: >-
-  Server-side execution markers, interpreter boundaries and short diagnostic handlers for uploaded scripts.
+  Web shell examples for server-side execution, upload extensions, filename and content-type filters, script runtimes and post-upload usage.
 icon: user-secret
 layout:
   width: default

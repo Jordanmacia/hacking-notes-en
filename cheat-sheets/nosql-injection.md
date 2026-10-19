@@ -1,7 +1,7 @@
 ---
 title: NoSQL Injection
 description: >-
-  MongoDB-oriented query-shape probes for operator injection, boolean differences, regex matching, and JSON parser boundaries.
+  MongoDB NoSQL injection payloads for authentication bypass, query operators, regex matching and blind extraction through application responses.
 icon: leaf
 layout:
   width: default

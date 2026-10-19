@@ -1,7 +1,7 @@
 ---
 title: SQLMap
 description: >-
-  SQL injection workflows for captured requests, targeted detection, schema inspection, and reproducible SQLMap sessions.
+  SQLMap commands for captured requests, SQL injection detection, database enumeration, tamper scripts, file access and reproducible sessions.
 icon: wand-magic-sparkles
 layout:
   width: default

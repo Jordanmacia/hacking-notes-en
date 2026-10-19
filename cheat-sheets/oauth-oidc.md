@@ -1,7 +1,7 @@
 ---
 title: OAuth / OIDC
 description: >-
-  OAuth and OpenID Connect flow checks for redirect binding, state, PKCE, issuer validation, and token audience.
+  OAuth and OpenID Connect tests for state validation, redirect URIs, code interception, token scopes, PKCE and identity claim enforcement.
 icon: link
 layout:
   width: default

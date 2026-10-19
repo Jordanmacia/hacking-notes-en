@@ -1,7 +1,7 @@
 ---
 title: GraphQL Injection
 description: >-
-  GraphQL schema discovery, variable-driven requests, resolver authorization, aliases, and input-context probes.
+  GraphQL testing queries for schema discovery, introspection restrictions, batch and alias attacks, argument injection and sensitive field exposure.
 icon: tower-broadcast
 layout:
   width: default
