@@ -619,3 +619,57 @@ curl -sSk -H "Authorization: Bearer $KUBE_TOKEN" \
 {% endcode %}
 
 </details>
+
+<details open>
+
+<summary>Restricted Shells</summary>
+
+A remote command may bypass an interactive restricted-shell startup only when SSH policy permits it; it does not bypass a forced command. Replace `USER` and `HOST`.
+
+{% code title="Discover commands available in the restricted Bash environment" overflow="wrap" %}
+```bash
+compgen -c
+```
+{% endcode %}
+
+{% code title="Request Bash without its interactive startup files" overflow="wrap" %}
+```bash
+ssh -t USER@HOST 'bash --noprofile --norc'
+```
+{% endcode %}
+
+{% code title="Restore a usable PATH after leaving the restricted shell" overflow="wrap" %}
+```bash
+export PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+```
+{% endcode %}
+
+At a Python prompt, `import os; os.system('/bin/bash')` uses the same process identity. The Python example under Sudo Misconfigurations gains privileges only when sudo policy grants them. Reuse the existing tar checkpoint example under SUID / SGID Binaries when that executable is available. Sources: [Bash restricted-shell behavior](https://www.gnu.org/software/bash/manual/html_node/The-Restricted-Shell.html), [OpenSSH client](https://man.openbsd.org/ssh).
+
+</details>
+
+<details open>
+
+<summary>Local Console Password Recovery</summary>
+
+Requires console access, permission to edit the GRUB boot entry, and an accessible root filesystem. Disk encryption still requires its unlock secret. In GRUB, press `e`, retain the existing kernel/root parameters, replace `ro` with `rw`, and append `init=/bin/bash` to the `linux` line. Boot the temporary entry with Ctrl-X or F10.
+
+{% code title="Kernel parameters in the GRUB entry, not a shell command" overflow="wrap" %}
+```text
+rw init=/bin/bash
+```
+{% endcode %}
+
+{% code title="Reset a local account from the recovery root shell" overflow="wrap" %}
+```bash
+mount -o remount,rw /
+passwd USERNAME
+sync
+mount -o remount,ro /
+/sbin/reboot -f
+```
+{% endcode %}
+
+Boot normally afterward; the edited entry is temporary. Initramfs, separate filesystems, or SELinux can require the distribution's recovery procedure. Sources: [GRUB editing](https://www.gnu.org/software/grub/manual/grub/grub.html), [Linux kernel parameters](https://docs.kernel.org/admin-guide/kernel-parameters.html).
+
+</details>

@@ -120,3 +120,19 @@ redirects:
   password-attacks/brute-force-sucrack-su: writeups-ctf/hackthebox/linux-easy/delivery-hackthebox-writeup.md
   password-attacks/brute-force-.pfx: cheat-sheets/password-recovery.md
   password-attacks/brute-force-openssh-.enc: writeups-ctf/hackthebox/linux-medium/hawk-hackthebox-writeup.md
+  post-exploitation: cheat-sheets/post-exploitation.md
+  post-exploitation/alternate-data-streams-ads: cheat-sheets/digital-forensics.md
+  post-exploitation/boot-linux-without-password: cheat-sheets/linux-privilege-escalation.md
+  post-exploitation/convert-putty-key-to-openssh: cheat-sheets/password-recovery.md
+  post-exploitation/escaping-python-to-normal-bash-linux: cheat-sheets/linux-privilege-escalation.md
+  post-exploitation/escaping-rbash-to-normal-bash-linux: cheat-sheets/linux-privilege-escalation.md
+  post-exploitation/extracting-credentials-from-firefox-profile: cheat-sheets/digital-forensics.md
+  post-exploitation/file-transfer: cheat-sheets/post-exploitation.md
+  post-exploitation/firefox-memory-dump-credential-recovery: cheat-sheets/digital-forensics.md
+  post-exploitation/keepass-memory-dump-.mdp: cheat-sheets/digital-forensics.md
+  post-exploitation/linux-persistence: cheat-sheets/post-exploitation.md
+  post-exploitation/linux-upgrading-non-interactive-shells: cheat-sheets/post-exploitation.md
+  post-exploitation/pivoting-port-forwarding-5985-winrm: cheat-sheets/chisel.md
+  post-exploitation/pivoting-windows-powershell: cheat-sheets/post-exploitation.md
+  post-exploitation/port-forwarding-techniques: cheat-sheets/pivoting-port-forwarding.md
+  post-exploitation/view-history-on-powershell: cheat-sheets/digital-forensics.md

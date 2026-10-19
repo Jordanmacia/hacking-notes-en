@@ -50,7 +50,7 @@ class ImportTests(unittest.TestCase):
     def test_original_addition_preserves_imported_validation(self):
         catalog = json.loads(migration.CATALOG_FILE.read_text(encoding="utf-8"))
         catalog["pages"] = migration.imported_pages(catalog)
-        original = {"file": "cheat-sheets/test-original.md", "origin": "original"}
+        original = {"file": "cheat-sheets/password-recovery.md", "origin": "original"}
         # Inserting an original page must not shift source/catalog pairing.
         catalog["pages"].insert(1, original)
         def verify(candidate):
@@ -73,6 +73,67 @@ class ImportTests(unittest.TestCase):
                 candidate["pages"].append(copy.deepcopy(original))
             with self.subTest(change=change), self.assertRaises(ValueError):
                 verify(candidate)
+
+    def editorial_fixture(self):
+        markdown = migration.render(self.existing, self.source)
+        entries = [{"file": filename, "sourcePayloadSha256": "1" * 64,
+                    "groups": ["One & Two"],
+                    "blocksSha256": [migration.text_sha256(payload) for payload in migration.blocks(markdown)],
+                    "contentSha256": migration.text_sha256(markdown)}
+                   for filename in sorted(migration.EDITORIAL_FILES)]
+        catalog = {"pages": [{"file": entry["file"], "sourcePayloadSha256": entry["sourcePayloadSha256"],
+                               "edition": migration.EDITORIAL_EDITION} for entry in entries]}
+        return markdown, {"version": 1, "pages": entries}, catalog
+
+    def test_editorial_manifest_must_match_catalog_exactly(self):
+        _, manifest, catalog = self.editorial_fixture()
+        def load(candidate_manifest, candidate_catalog):
+            with patch.object(migration, "EDITORIAL_FILE", Mock(read_text=Mock(return_value=json.dumps(candidate_manifest)))):
+                return migration.editorial_pages(candidate_catalog)
+        self.assertEqual(set(load(manifest, catalog)), migration.EDITORIAL_FILES)
+        for change in ("missing_manifest_entry", "duplicate_manifest", "missing_edition", "wrong_edition", "source_hash"):
+            candidate_manifest, candidate_catalog = copy.deepcopy(manifest), copy.deepcopy(catalog)
+            if change == "missing_manifest_entry":
+                candidate_manifest["pages"].pop()
+            elif change == "duplicate_manifest":
+                candidate_manifest["pages"][-1] = copy.deepcopy(candidate_manifest["pages"][0])
+            elif change == "missing_edition":
+                candidate_catalog["pages"][0].pop("edition")
+            elif change == "wrong_edition":
+                candidate_catalog["pages"][0]["edition"] = "unreviewed"
+            else:
+                candidate_manifest["pages"][0]["sourcePayloadSha256"] = "2" * 64
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                load(candidate_manifest, candidate_catalog)
+        with patch.object(migration, "EDITORIAL_FILE", Mock(read_text=Mock(side_effect=FileNotFoundError))), self.assertRaisesRegex(ValueError, "Missing or invalid"):
+            migration.editorial_pages(catalog)
+
+    def test_editorial_hashes_detect_code_group_and_prose_changes(self):
+        markdown, manifest, _ = self.editorial_fixture()
+        entry = manifest["pages"][0]
+        migration.verify_editorial(markdown.replace("\n", "\r\n"), entry)
+        for changed in (markdown.replace("alert(1)", "alert(2)"),
+                        markdown.replace("One &amp; Two", "Different"),
+                        markdown.replace("Original introduction.", "Changed prose.")):
+            with self.assertRaises(ValueError):
+                migration.verify_editorial(changed, entry)
+
+    def test_regeneration_and_language_pass_preserve_editorial_pages(self):
+        markdown, manifest, catalog = self.editorial_fixture()
+        reviewed = {entry["file"]: entry for entry in manifest["pages"]}
+        page = catalog["pages"][0]
+        # The snapshot pipeline must never render source over reviewed content.
+        with patch.object(migration, "render", side_effect=AssertionError("Editorial overwrite")):
+            self.assertEqual(migration.staged_text(markdown, self.source, page, reviewed), markdown)
+        with self.assertRaises(ValueError):
+            migration.staged_text(markdown, self.source, page, {})
+        sources = [{"file": entry["file"]} for entry in manifest["pages"]] + [{"file": "cheat-sheets/unedited.md"}]
+        self.assertEqual(list(migration.language_sources({"pages": sources}, reviewed)), [{"file": "cheat-sheets/unedited.md"}])
+
+    def test_archived_source_cannot_be_silently_replaced(self):
+        archive = migration.SOURCE_FILE.read_text(encoding="utf-8")
+        with patch.object(migration, "SOURCE_FILE", Mock(read_text=Mock(return_value=archive + " "))), self.assertRaisesRegex(ValueError, "immutable"):
+            migration.read_archive()
 
     def test_highlighting_does_not_confuse_embedded_languages(self):
         for code, slug, expected in [

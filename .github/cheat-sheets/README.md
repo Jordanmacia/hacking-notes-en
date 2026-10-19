@@ -1,10 +1,33 @@
 # Cheat sheet maintenance
 
-The catalog contains 98 cheat sheets: 97 imported pages and the original Password Recovery guide. Imported pages retain the complete payload selection recovered from the owner's Payload Playground site: 3,149 entries in 553 groups. Their introductions and navigation metadata remain original to this repository. Technical block labels come from the source; no additional examples are inserted into those imported pages. Source templates, partial tokens and invalid test cases are deliberately retained, not silently repaired. Password Recovery has independent original examples and does not alter the imported source bundle.
+The catalog contains 98 cheat sheets: 97 pages derived from the owner's Payload Playground site and the original Password Recovery guide. The immutable recovered archive contains 3,149 entries in 553 groups. Of the published derived pages, 91 retain exact source payloads and group order; six contain reviewed editorial changes from the Post Exploitation migration. Password Recovery has independent original examples. Published example totals are reported separately from the archived baseline.
 
-Run `python .github/scripts/import-payload-playground.py --verify` to compare every code block and category with `payload-playground-source.json`. The source bundle retains exact decoded payloads and retrieval hashes. Markdown uses Unicode escapes for one lone UTF-16 surrogate and one NUL character, and logical LF line endings for four source CRLF entries; these display-only conversions are explicitly checked. This verifies source fidelity, not runtime correctness. See `source-recovery.md` for recovery and migration details.
+Run `python .github/scripts/import-payload-playground.py --verify` to verify the pinned archive, exact-source pages, and reviewed editions. The source bundle retains exact decoded payloads and retrieval hashes. Original display conversions use Unicode escapes for one lone UTF-16 surrogate and one NUL character, and logical LF line endings for four source CRLF entries. These checks verify provenance and reviewed content, not runtime correctness. See `source-recovery.md` for the historical recovery details; that original import predates the reviewed editions documented below.
 
-Keep existing leaf page titles, icons, file paths, slugs and payloads stable. Use an original introduction, open details groups and titled GitBook code blocks. Commands shown in pages are documentation; validation never runs them.
+Keep existing leaf page titles, icons, file paths and slugs stable. Preserve source payloads in the 91 exact-source pages; maintain the reviewed edition manifest for approved editorial pages. Use an original introduction, open details groups and titled GitBook code blocks. Commands shown in pages are documentation; validation never runs them.
+
+## Reviewed editorial editions
+
+Six catalog entries carry `edition: "post-exploitation-migration-v1"`:
+Post-Exploitation, Pivoting & Port Forwarding, Chisel, Digital Forensics,
+Linux Privilege Escalation, and Metasploit. Their original `sourcePayloadSha256`
+and `topicReference` continue to identify the archived source, not the current
+published examples. Never replace those provenance fields with editorial hashes.
+
+`editorial-pages.json` must match those six editions exactly. Each entry records
+its original source hash, decoded ordered group titles, ordered SHA-256 hashes
+of raw code payloads, and a full-content SHA-256 hash. Text and payload hashes
+normalize CRLF to LF only. Missing editions, missing/extra manifest entries,
+changed examples, changed groups and unreviewed prose changes fail validation.
+After an explicitly approved editorial revision, regenerate the manifest and
+update catalog example/group counts together. Do not add edition flags merely to
+bypass source verification.
+
+The source archive's LF-normalized SHA-256 is pinned in the verifier. All 97
+original source mappings, payload hashes and the 3,149-entry baseline remain
+verified even for reviewed pages. Snapshot regeneration reconstructs and checks
+the archive but never overwrites it; reviewed page text and published catalog
+counts are retained rather than replaced with their old source versions.
 
 ## Category navigation
 
@@ -27,18 +50,30 @@ only to the category manifest and rendered navigation. New original catalog
 entries require `origin: "original"`, title, file, status and exact example/group
 counts, with no `sourcePayloadSha256` or `topicReference`. Source verification
 selects the 97 imported entries by `sourcePayloadSha256`, preserving their order
-and checking their hashes, mappings and all 3,149 payloads. The structural checker
+and checking their archived hashes, mappings and all 3,149 archived payloads.
+Published reviewed editions are checked against their editorial manifest instead
+of being compared to the original source payloads. The structural checker
 derives total page coverage from the catalog and also checks original pages.
 
 ### Password Attacks consolidation
 
-`cheat-sheets/password-recovery.md` contains ten commands in four groups. Hydra,
+`cheat-sheets/password-recovery.md` contains the original recovery workflows. Hydra,
 Hashcat, Password Spraying and CeWL stay in their existing cheat sheets. The
 fourteen old Password Attacks technique pages and their index were removed;
 `password-attacks-migration.json` records their fifteen fallback routes and the
 existing pages that retain their useful commands and complete lab examples.
 PBKDF2, OpenSSL AES and local sucrack workflows remain in the Titanic, Hawk and
 Delivery writeups. Keep the referenced writeups and their shared assets.
+
+### Post Exploitation consolidation
+
+The 15 old technique pages and their index are replaced by the existing cheat
+sheets and complete lab writeups. `post-exploitation-migration.json` is required
+and records all 16 removed source files, destination pages, retained examples,
+and topic coverage with an existing heading anchor or a literal evidence string.
+Destinations must exist in `SUMMARY.md`; all old source files must be absent.
+Keep shared screenshots used by retained writeups. The root GitBook configuration
+also retains each previous route as a fallback to the selected destination.
 
 Nested GitBook navigation can change published routes even when repository file
 paths stay the same. The root `.gitbook.yaml` keeps the existing root and
@@ -70,7 +105,9 @@ To update only fence language tags, preserving all existing prose and payloads:
 python .github/scripts/import-payload-playground.py --apply-languages
 ```
 
-The command verifies source fidelity before/after and backs up the pages locally.
+The command verifies provenance before/after and backs up modified pages locally.
+It skips the six reviewed editorial pages, including their fence languages,
+because their reviewed full-content hashes cover the complete Markdown.
 
 ## Repeatable rendering
 
@@ -80,7 +117,7 @@ Author structured JSON following `example.json`, then preview:
 pwsh -File .github/scripts/render-cheat-sheet.ps1 -InputFile .github/cheat-sheets/example.json -PageFile cheat-sheets/cloud-security.md
 ```
 
-The renderer preserves existing YAML metadata. Add `-Write` to replace the page body after review. The supplied example demonstrates the format and is not the complete Cloud Security page.
+The renderer preserves existing YAML metadata. Add `-Write` to replace the page body after review. It is a manual authoring helper; it does not update editorial review hashes. The supplied example demonstrates the format and is not the complete Cloud Security page.
 
 ## Catalog validation
 
@@ -89,6 +126,11 @@ pwsh -File .github/scripts/check-cheat-sheets.ps1 -RequireComplete
 ```
 
 Checks cover every catalog file, category manifest coverage and uniqueness, homepage/category card order, exact sidebar parent-child relationships, category metadata, GitBook card table styles, previous-route fallback coverage, title and description consistency, unique descriptions, icon names and shortcodes, open groups, balanced code blocks, catalog counts, introduction grammar, and unsafe shell placeholder delimiters. Legacy fallback coverage remains required for the 97 imported sheets; new original pages do not need a previous-route alias. Additional fallback aliases must target existing pages linked in `SUMMARY.md`. When present, `password-attacks-migration.json` must describe all 15 retired Password Attacks pages, match their fallback mappings, and point to existing retained example files. This includes examples retained in writeups as well as Password Recovery. Catalog membership must match the navigation; imported catalog/source order remains independently enforced by the source verifier. Example commands must remain inside their groups. A structural pass does not guarantee that every example works against every product version or that the GitBook preview renders correctly.
+
+Post Exploitation validation additionally requires exact coverage of its 16 old
+pages, their fallback mappings, removal of the sources, and valid topic coverage
+in existing sidebar destinations. The Python verifier separately checks the
+immutable source archive and all six editorial content manifests.
 
 ## Platform documentation used for original examples
 

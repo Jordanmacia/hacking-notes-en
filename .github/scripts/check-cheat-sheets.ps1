@@ -108,6 +108,54 @@ if (-not (Test-Path -LiteralPath $configPath)) { $failures.Add('Missing GitBook 
             }
         }
     }
+    $postMigrationPath = Join-Path $root '.github/cheat-sheets/post-exploitation-migration.json'
+    if (-not (Test-Path -LiteralPath $postMigrationPath)) { $failures.Add('Missing Post Exploitation migration manifest') } else {
+        $postMigration = Get-Content -LiteralPath $postMigrationPath -Raw | ConvertFrom-Json
+        $oldPostPages = @('README', 'alternate-data-streams-ads', 'boot-linux-without-password',
+            'convert-putty-key-to-openssh', 'escaping-python-to-normal-bash-linux',
+            'escaping-rbash-to-normal-bash-linux', 'extracting-credentials-from-firefox-profile',
+            'file-transfer', 'firefox-memory-dump-credential-recovery', 'keepass-memory-dump-.mdp',
+            'linux-persistence', 'linux-upgrading-non-interactive-shells',
+            'pivoting-port-forwarding-5985-winrm', 'pivoting-windows-powershell',
+            'port-forwarding-techniques', 'view-history-on-powershell') | ForEach-Object { "post-exploitation/$_.md" }
+        if ($postMigration.version -ne 1 -or @($postMigration.pages).Count -ne 16 -or
+            @($postMigration.pages.source | Sort-Object -Unique).Count -ne 16 -or
+            (Compare-Object ($oldPostPages | Sort-Object) ($postMigration.pages.source | Sort-Object))) { $failures.Add('Post Exploitation migration must cover all 16 old pages exactly once') }
+        foreach ($page in $postMigration.pages) {
+            $legacyRoute = $page.source -replace '(?:/README)?\.md$', ''
+            $mapping = @($redirects | Where-Object { $_.Groups['route'].Value -ceq $legacyRoute })
+            if ($mapping.Count -ne 1 -or $mapping[0].Groups['file'].Value -cne $page.target) { $failures.Add("Missing or mismatched Post Exploitation fallback: $legacyRoute") }
+            if (Test-Path -LiteralPath (Join-Path $root $page.source)) { $failures.Add("Retired Post Exploitation source still exists: $($page.source)") }
+            foreach ($retained in @($page.target) + @($page.retainedIn)) {
+                if (-not $retained -or -not (Test-Path -LiteralPath (Join-Path $root $retained)) -or
+                    $summary -cnotmatch ('\]\(' + [regex]::Escape($retained) + '\)')) { $failures.Add("Migration destination must exist in SUMMARY: $retained") }
+            }
+            if (@($page.coverage).Count -eq 0) { $failures.Add("Missing migrated topic coverage: $($page.source)") }
+            foreach ($coverage in @($page.coverage)) {
+                if (-not $coverage.topic -or -not $coverage.target -or
+                    -not (Test-Path -LiteralPath (Join-Path $root $coverage.target)) -or
+                    $summary -cnotmatch ('\]\(' + [regex]::Escape($coverage.target) + '\)')) {
+                    $failures.Add("Invalid topic coverage target: $($page.source)")
+                    continue
+                }
+                $destination = [IO.File]::ReadAllText((Join-Path $root $coverage.target))
+                if ($coverage.evidence) {
+                    if (-not $destination.Contains([string]$coverage.evidence)) { $failures.Add("Missing migrated topic evidence: $($coverage.topic)") }
+                } elseif ($coverage.anchor) {
+                    $anchor = ([string]$coverage.anchor).TrimStart('#')
+                    $headingText = [regex]::Replace($destination, '(?s)```.*?```', '')
+                    $headings = @([regex]::Matches($headingText, '(?m)^#{1,6} ([^\r\n]+)') | ForEach-Object {
+                        $heading = [Net.WebUtility]::HtmlDecode($_.Groups[1].Value)
+                        $heading = [regex]::Replace($heading, '\[([^\]]+)\]\([^\)]+\)', '$1')
+                        $heading = [regex]::Replace($heading, '<[^>]+>|\s*\{#[^}]+\}', '')
+                        ([regex]::Replace(($heading.ToLowerInvariant() -replace '[^\p{L}\p{N}_\s-]', ''), '\s+', '-')).Trim('-')
+                    })
+                    if ($anchor -cnotin $headings -and $destination -cnotmatch ('\{#' + [regex]::Escape($anchor) + '\}')) { $failures.Add("Missing migrated topic anchor: $($coverage.target)#$anchor") }
+                } else { $failures.Add("Topic coverage requires evidence or an anchor: $($coverage.topic)") }
+            }
+        }
+        if ($summary -match '\]\(post-exploitation/') { $failures.Add('Retired Post Exploitation links remain in SUMMARY') }
+    }
 }
 $descriptions = [Collections.Generic.List[string]]::new()
 $results = foreach ($card in $cards) {

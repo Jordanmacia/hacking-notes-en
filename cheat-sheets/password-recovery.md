@@ -124,3 +124,20 @@ openssl pkcs12 -in CERTIFICATE.pfx -nokeys -out certificates.pem
 </details>
 
 References: [John](https://www.openwall.com/john/doc/OPTIONS.shtml), [hashID](https://github.com/psypanda/hashID), [crackpkcs12](https://github.com/crackpkcs12/crackpkcs12), [OpenSSL](https://docs.openssl.org/3.3/man1/openssl-pkcs12/).
+
+<details open>
+
+<summary>PuTTY Key Conversion</summary>
+
+Convert a PPK private key with the Unix PuTTYgen CLI. Enter its passphrase if requested; conversion does not recover a forgotten passphrase.
+
+{% code title="Convert PPK to OpenSSH and restrict file permissions" overflow="wrap" %}
+```bash
+puttygen PRIVATE_KEY.ppk -O private-openssh -o openssh-key
+chmod 600 openssh-key
+```
+{% endcode %}
+
+Source: [PuTTYgen manual](https://manpages.debian.org/bookworm/putty-tools/puttygen.1.en.html).
+
+</details>

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "scope": "Complete owner-site payload import from Payload Playground; existing original page introductions and navigation preserved.",
-  "verification": "All 97 payload lists and category orders compared with verified source snapshots; no target execution.",
+  "verification": "Immutable recovered source archive; exact-source pages and explicitly reviewed editorial editions validated separately. No example execution.",
   "pages": [
     {
       "file": "cheat-sheets/xss.md",
@@ -503,9 +503,10 @@
       "title": "Pivoting & Port Forwarding",
       "topicReference": "https://payloadplayground.com/cheatsheets/pivoting-port-forwarding",
       "status": "populated",
-      "examples": 44,
-      "sections": 7,
-      "sourcePayloadSha256": "175d8a176a19db078ae82e263af16e43844077b7ea537551d4604bc0a9bd6e32"
+      "examples": 26,
+      "sections": 6,
+      "sourcePayloadSha256": "175d8a176a19db078ae82e263af16e43844077b7ea537551d4604bc0a9bd6e32",
+      "edition": "post-exploitation-migration-v1"
     },
     {
       "file": "cheat-sheets/smb-enumeration.md",
@@ -557,9 +558,10 @@
       "title": "Linux Privilege Escalation",
       "topicReference": "https://payloadplayground.com/cheatsheets/linux-privilege-escalation",
       "status": "populated",
-      "examples": 70,
-      "sections": 8,
-      "sourcePayloadSha256": "2f9026e071ba6da098bc1f4205218472a7a6875ed6d6d7ab888ee444161549f0"
+      "examples": 75,
+      "sections": 10,
+      "sourcePayloadSha256": "2f9026e071ba6da098bc1f4205218472a7a6875ed6d6d7ab888ee444161549f0",
+      "edition": "post-exploitation-migration-v1"
     },
     {
       "file": "cheat-sheets/windows-privilege-escalation.md",
@@ -575,9 +577,10 @@
       "title": "Post-Exploitation",
       "topicReference": "https://payloadplayground.com/cheatsheets/post-exploitation",
       "status": "populated",
-      "examples": 36,
+      "examples": 38,
       "sections": 7,
-      "sourcePayloadSha256": "82dd5c42fc81a7a73b6bce77e9982227f10f17979b953f247d13e06cb76fcc35"
+      "sourcePayloadSha256": "82dd5c42fc81a7a73b6bce77e9982227f10f17979b953f247d13e06cb76fcc35",
+      "edition": "post-exploitation-migration-v1"
     },
     {
       "file": "cheat-sheets/active-directory.md",
@@ -755,9 +758,10 @@
       "title": "Metasploit",
       "topicReference": "https://payloadplayground.com/cheatsheets/metasploit",
       "status": "populated",
-      "examples": 40,
-      "sections": 6,
-      "sourcePayloadSha256": "d2b89daa50a672d1346ba6dc9bc1d5443f48a34583d8a3d381e1ef46a84b470b"
+      "examples": 45,
+      "sections": 7,
+      "sourcePayloadSha256": "d2b89daa50a672d1346ba6dc9bc1d5443f48a34583d8a3d381e1ef46a84b470b",
+      "edition": "post-exploitation-migration-v1"
     },
     {
       "file": "cheat-sheets/burp-suite-tips.md",
@@ -773,9 +777,10 @@
       "title": "Chisel",
       "topicReference": "https://payloadplayground.com/cheatsheets/chisel",
       "status": "populated",
-      "examples": 25,
-      "sections": 6,
-      "sourcePayloadSha256": "ef29a8bcef823d58058c54d0c6e456f5a0171772b6388dfa5a9d0359a9bea90d"
+      "examples": 10,
+      "sections": 4,
+      "sourcePayloadSha256": "ef29a8bcef823d58058c54d0c6e456f5a0171772b6388dfa5a9d0359a9bea90d",
+      "edition": "post-exploitation-migration-v1"
     },
     {
       "file": "cheat-sheets/wireshark-pcap.md",
@@ -809,9 +814,10 @@
       "title": "Digital Forensics",
       "topicReference": "https://payloadplayground.com/cheatsheets/digital-forensics",
       "status": "populated",
-      "examples": 20,
-      "sections": 5,
-      "sourcePayloadSha256": "c23ed47c038584455d32196044eba59eb19eeb6b5df78b573e744ec4a3dc7519"
+      "examples": 28,
+      "sections": 10,
+      "sourcePayloadSha256": "c23ed47c038584455d32196044eba59eb19eeb6b5df78b573e744ec4a3dc7519",
+      "edition": "post-exploitation-migration-v1"
     },
     {
       "file": "cheat-sheets/reverse-engineering.md",
@@ -881,8 +887,8 @@
       "title": "Password Recovery",
       "origin": "original",
       "status": "populated",
-      "examples": 10,
-      "sections": 4
+      "examples": 11,
+      "sections": 5
     }
   ]
 }

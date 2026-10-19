@@ -16,6 +16,12 @@ from datetime import datetime, timezone
 ROOT = Path(__file__).resolve().parents[2]
 SOURCE_FILE = ROOT / ".github/cheat-sheets/payload-playground-source.json"
 CATALOG_FILE = ROOT / ".github/cheat-sheets/catalog.json"
+EDITORIAL_FILE = ROOT / ".github/cheat-sheets/editorial-pages.json"
+EDITORIAL_EDITION = "post-exploitation-migration-v1"
+EDITORIAL_FILES = frozenset("cheat-sheets/" + slug + ".md" for slug in (
+    "post-exploitation", "pivoting-port-forwarding", "chisel", "digital-forensics",
+    "linux-privilege-escalation", "metasploit"))
+SOURCE_ARCHIVE_SHA256 = "c78483d43fc2f4904a945e5e5e722bda82e8fe775189a835a2f81df0f93a24b7"
 
 
 LANGUAGES = {"text", "bash", "powershell", "batch", "python", "javascript", "json",
@@ -154,10 +160,75 @@ def imported_pages(catalog):
     return imported
 
 
+def text_sha256(value):
+    return hashlib.sha256(value.replace("\r\n", "\n").encode("utf-8")).hexdigest()
+
+
+def read_archive():
+    text = SOURCE_FILE.read_text(encoding="utf-8")
+    if text_sha256(text) != SOURCE_ARCHIVE_SHA256:
+        raise ValueError("Archived source changed; the recovered 97-page baseline is immutable")
+    return json.loads(text)
+
+
+def editorial_pages(catalog):
+    editions = {page["file"]: page for page in catalog["pages"] if page.get("edition")}
+    if set(editions) != EDITORIAL_FILES or any(
+            page["edition"] != EDITORIAL_EDITION or not page.get("sourcePayloadSha256")
+            for page in editions.values()):
+        raise ValueError("Catalog editorial editions must match the six reviewed migration pages")
+    try:
+        manifest = json.loads(EDITORIAL_FILE.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as error:
+        raise ValueError("Missing or invalid editorial manifest") from error
+    entries = manifest.get("pages", [])
+    if manifest.get("version") != 1 or len(entries) != len(EDITORIAL_FILES) or {
+            entry["file"] for entry in entries} != EDITORIAL_FILES:
+        raise ValueError("Editorial manifest must match catalog editions exactly")
+    reviewed = {entry["file"]: entry for entry in entries}
+    for filename, entry in reviewed.items():
+        if entry.get("sourcePayloadSha256") != editions[filename]["sourcePayloadSha256"]:
+            raise ValueError("Editorial source provenance mismatch: " + filename)
+        if (not entry.get("groups") or not all(isinstance(group, str) and group for group in entry["groups"])
+                or not entry.get("blocksSha256") or not all(re.fullmatch(r"[0-9a-f]{64}", value) for value in entry["blocksSha256"])
+                or not re.fullmatch(r"[0-9a-f]{64}", entry.get("contentSha256", ""))):
+            raise ValueError("Invalid editorial hashes or groups: " + filename)
+    return reviewed
+
+
+def verify_editorial(markdown, entry):
+    markdown = markdown.replace("\r\n", "\n")
+    groups = [html.unescape(group) for group in re.findall(r"<summary>(.*?)</summary>", markdown)]
+    if groups != entry["groups"]:
+        raise ValueError("Editorial group/order mismatch: " + entry["file"])
+    if [text_sha256(payload) for payload in blocks(markdown)] != entry["blocksSha256"]:
+        raise ValueError("Editorial code mismatch: " + entry["file"])
+    if text_sha256(markdown) != entry["contentSha256"]:
+        raise ValueError("Editorial content mismatch: " + entry["file"])
+
+
+def staged_text(existing, source, page, reviewed):
+    if page.get("edition"):
+        entry = reviewed.get(page["file"])
+        if page["edition"] != EDITORIAL_EDITION or not entry:
+            raise ValueError("Cannot regenerate an unreviewed editorial page")
+        verify_editorial(existing, entry)
+        return existing
+    rendered = render(existing, source)
+    verify_page(rendered, source)
+    return rendered
+
+
+def language_sources(bundle, reviewed):
+    # Reviewed full-content hashes cover fence languages too; never rewrite them.
+    return (source for source in bundle["pages"] if source["file"] not in reviewed)
+
+
 def verify_installed():
-    bundle = json.loads(SOURCE_FILE.read_text(encoding="utf-8"))
+    bundle = read_archive()
     catalog = json.loads(CATALOG_FILE.read_text(encoding="utf-8"))
     imported = imported_pages(catalog)
+    reviewed = editorial_pages(catalog)
     if len(bundle["pages"]) != 97:
         raise ValueError("Expected 97 imported pages")
     count = 0
@@ -167,11 +238,17 @@ def verify_installed():
         payloads = [e["payload"] for c in source["categories"] for e in c["entries"]]
         if digest(payloads) != source["payloadListSha256"] or page["sourcePayloadSha256"] != source["payloadListSha256"]:
             raise ValueError("Source payload digest mismatch")
-        verify_page((ROOT / page["file"]).read_bytes().decode("utf-8"), source)
+        markdown = (ROOT / page["file"]).read_bytes().decode("utf-8")
+        if page["file"] in reviewed:
+            verify_editorial(markdown, reviewed[page["file"]])
+        else:
+            verify_page(markdown, source)
         count += len(payloads)
     if count != bundle["totalPayloads"] or count != 3149:
         raise ValueError("Source total mismatch")
-    print(f"Source fidelity passed: 97 pages, {count} payloads; no missing, extra or reordered entries.")
+    published_count = sum(len(blocks((ROOT / page["file"]).read_text(encoding="utf-8"))) for page in catalog["pages"])
+    print(f"Archived source verified: 97 pages, {count} payloads; immutable recovered baseline.")
+    print(f"Published content verified: {97 - len(reviewed)} exact-source pages, {len(reviewed)} reviewed editorial pages, {len(catalog['pages']) - 97} original pages; {len(catalog['pages'])} catalog pages / {published_count} current examples.")
     print(f"Display-only representations: {bundle['unicodeEscapes']} lone surrogate, {bundle['controlEscapes']} control character, {bundle['crlfEntries']} CRLF entries. Raw values retained in source bundle.")
 
 
@@ -185,10 +262,11 @@ def main():
     args = parser.parse_args()
     if args.apply_languages:
         verify_installed()
-        bundle = json.loads(SOURCE_FILE.read_text(encoding="utf-8"))
+        bundle = read_archive()
+        reviewed = editorial_pages(json.loads(CATALOG_FILE.read_text(encoding="utf-8")))
         changes = []
         counts = Counter()
-        for source in bundle["pages"]:
+        for source in language_sources(bundle, reviewed):
             path = ROOT / source["file"]
             existing = path.read_bytes().decode("utf-8")
             entries = [(category["name"], entry) for category in source["categories"] for entry in category["entries"]]
@@ -229,6 +307,9 @@ def main():
     if not manifest["complete"] or manifest["errors"] or len(manifest["pages"]) != 97:
         raise ValueError("Snapshot is not complete")
     catalog = json.loads(CATALOG_FILE.read_text(encoding="utf-8"))
+    verify_installed()
+    archive = read_archive()
+    reviewed = editorial_pages(catalog)
     references = {p["slug"]: p for p in manifest["pages"]}
     bundle = {"source": manifest["source"], "totalPayloads": 0, "unicodeEscapes": 0,
               "controlEscapes": 0, "crlfEntries": 0,
@@ -247,21 +328,21 @@ def main():
         source.update({"file": page["file"], "url": record["url"],
                        "payloadListSha256": record["payloadListSha256"], "fetchedAt": record["fetchedAt"]})
         existing = (ROOT / page["file"]).read_text(encoding="utf-8")
-        rendered = render(existing, source)
-        verify_page(rendered, source)
+        rendered = staged_text(existing, source, page, reviewed)
         staged.append((page["file"], rendered))
         bundle["pages"].append(source)
         bundle["totalPayloads"] += len(payloads)
         bundle["unicodeEscapes"] += sum(len(re.findall(r"[\ud800-\udfff]", p)) for p in payloads)
         bundle["controlEscapes"] += sum(len(re.findall(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", p)) for p in payloads)
         bundle["crlfEntries"] += sum("\r\n" in p for p in payloads)
-        page["examples"] = len(payloads)
-        page["sections"] = len(source["categories"])
+        if not page.get("edition"):
+            page["examples"] = len(payloads)
+            page["sections"] = len(source["categories"])
         page["sourcePayloadSha256"] = record["payloadListSha256"]
     if bundle["totalPayloads"] != 3149:
         raise ValueError("Unexpected source total")
-    catalog["scope"] = "Complete owner-site payload import from Payload Playground; existing original page introductions and navigation preserved."
-    catalog["verification"] = "All 97 payload lists and category orders compared with verified source snapshots; no target execution."
+    if digest(bundle) != digest(archive):
+        raise ValueError("Snapshot reconstruction differs from the immutable archived baseline")
     args.output.mkdir(parents=True, exist_ok=False)
     for filename, text in staged:
         target = args.output / "staged" / filename
@@ -280,10 +361,10 @@ def main():
             shutil.copy2(SOURCE_FILE, backup / SOURCE_FILE.relative_to(ROOT))
         for filename, text in staged:
             (ROOT / filename).write_text(text, encoding="utf-8", newline="\n")
-        SOURCE_FILE.write_text(json.dumps(bundle, ensure_ascii=True, indent=2) + "\n", encoding="utf-8", newline="\n")
+        # The checked-in source archive is deliberately never overwritten.
         CATALOG_FILE.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
         verify_installed()
-    print(f"{'Imported' if args.write else 'Staged'} 97 pages / {bundle['totalPayloads']} payloads. Output: {args.output}")
+    print(f"{'Updated' if args.write else 'Staged'} 97 derived pages; {len(reviewed)} reviewed editions retained. Archived baseline: {bundle['totalPayloads']} payloads. Output: {args.output}")
 
 
 if __name__ == "__main__":
