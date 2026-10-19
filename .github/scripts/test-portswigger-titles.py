@@ -90,6 +90,16 @@ class TitleChecks(unittest.TestCase):
         self.assertTrue(any('duplicate title' in error for error in titles.validate(self.root)))
         self.assertTrue(any('SUMMARY must contain exactly one' in error for error in titles.validate(self.root)))
 
+    def test_merge_markers_fail_without_duplicate_pages(self):
+        self.write(self.summary, '<<<<<<< HEAD\n' + self.summary.read_text(encoding='utf-8') + '=======\n>>>>>>> other\n')
+        self.assertIn('SUMMARY contains unresolved merge conflict markers', titles.validate(self.root))
+
+    def test_duplicate_pages_are_rejected_across_the_entire_summary(self):
+        for second in ['notes/README.md', './notes/README.md', 'notes/']:
+            summary = '* [Notes](notes/README.md)\n* [Copy](' + second + ' "Short label")\n'
+            self.assertTrue(any('more than once' in error for error in titles.validate_summary(summary)))
+        self.assertEqual(titles.validate_summary('* [One](one.md)\n* [Two](two.md "Two")\n'), [])
+
 
 if __name__ == '__main__':
     unittest.main()

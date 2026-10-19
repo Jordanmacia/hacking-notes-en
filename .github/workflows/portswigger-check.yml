@@ -2,6 +2,15 @@ name: Check PortSwigger titles
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - 'web/**'
+      - 'SUMMARY.md'
+      - '.gitbook.yaml'
+      - '.github/portswigger/**'
+      - '.github/scripts/check-portswigger-titles.py'
+      - '.github/scripts/test-portswigger-titles.py'
+      - '.github/workflows/portswigger-check.yml'
   pull_request:
     paths:
       - 'web/**'

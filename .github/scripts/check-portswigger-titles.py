@@ -8,8 +8,10 @@ Aliases are compatibility paths, not a verified inventory of published URLs.
 import hashlib
 import json
 from pathlib import Path
+import posixpath
 import re
 import sys
+from urllib.parse import unquote, urldefrag
 
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -18,6 +20,25 @@ NAV_LINK = re.compile(
     r'\((?P<file>web/[^\s"\)]+\.md)'
     r'(?: (?P<link>"(?:\\.|[^"\\])*"))?\)\s*$'
 )
+
+
+def validate_summary(summary):
+    """GitBook permits only one navigation entry per Markdown page."""
+    failures = []
+    if re.search(r'(?m)^(?:<<<<<<<(?: |$)|=======$|>>>>>>>(?: |$))', summary):
+        failures.append('SUMMARY contains unresolved merge conflict markers')
+    seen = set()
+    for match in re.finditer(r'\[[^\]]+\]\(([^\s"\)]+)(?: "(?:\\.|[^"\\])*")?\)', summary):
+        target = match[1]
+        if re.match(r'[a-zA-Z][a-zA-Z0-9+.-]*:', target) or target.startswith(('#', '//')):
+            continue
+        target = posixpath.normpath(unquote(urldefrag(target)[0]))
+        if not posixpath.splitext(target)[1]:
+            target = posixpath.join(target, 'README.md')
+        if target in seen:
+            failures.append('SUMMARY references a page more than once: ' + target)
+        seen.add(target)
+    return failures
 
 
 def normalized_content(text):
@@ -49,6 +70,7 @@ def validate(root=ROOT):
         if any(not value.strip() for value in values) or len(set(values)) != len(values):
             failures.append('Missing or duplicate ' + field)
     summary = (root / 'SUMMARY.md').read_text(encoding='utf-8')
+    failures.extend(validate_summary(summary))
     links = list(NAV_LINK.finditer(summary))
     if len(links) != len(pages) or {link['file'] for link in links} != set(files):
         failures.append('SUMMARY must contain exactly one entry per PortSwigger page')
