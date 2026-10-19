@@ -1,7 +1,10 @@
 """Offline migration/fidelity tests; never execute payloads."""
 import importlib.util
+import copy
+import json
 from pathlib import Path
 import unittest
+from unittest.mock import Mock, patch
 
 spec = importlib.util.spec_from_file_location("migration", Path(__file__).with_name("import-payload-playground.py"))
 migration = importlib.util.module_from_spec(spec)
@@ -43,6 +46,33 @@ class ImportTests(unittest.TestCase):
 
     def test_installed_catalog(self):
         migration.verify_installed()
+
+    def test_original_addition_preserves_imported_validation(self):
+        catalog = json.loads(migration.CATALOG_FILE.read_text(encoding="utf-8"))
+        catalog["pages"] = migration.imported_pages(catalog)
+        original = {"file": "cheat-sheets/test-original.md", "origin": "original"}
+        # Inserting an original page must not shift source/catalog pairing.
+        catalog["pages"].insert(1, original)
+        def verify(candidate):
+            with patch.object(migration, "CATALOG_FILE", Mock(read_text=Mock(return_value=json.dumps(candidate)))):
+                migration.verify_installed()
+        verify(catalog)
+        for change in ("missing", "reordered", "hash", "unmarked", "duplicate"):
+            candidate = copy.deepcopy(catalog)
+            if change == "missing":
+                candidate["pages"][0].pop("sourcePayloadSha256")
+                candidate["pages"][0].pop("topicReference")
+                candidate["pages"][0]["origin"] = "original"
+            elif change == "reordered":
+                candidate["pages"][0], candidate["pages"][2] = candidate["pages"][2], candidate["pages"][0]
+            elif change == "hash":
+                candidate["pages"][0]["sourcePayloadSha256"] = "0" * 64
+            elif change == "unmarked":
+                candidate["pages"][1].pop("origin")
+            else:
+                candidate["pages"].append(copy.deepcopy(original))
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                verify(candidate)
 
     def test_highlighting_does_not_confuse_embedded_languages(self):
         for code, slug, expected in [

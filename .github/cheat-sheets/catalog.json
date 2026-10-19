@@ -875,6 +875,14 @@
       "examples": 46,
       "sections": 6,
       "sourcePayloadSha256": "d404fcab22c7196518c105a07eafaee140d7c0a901798f546797ec894c064f05"
+    },
+    {
+      "file": "cheat-sheets/password-recovery.md",
+      "title": "Password Recovery",
+      "origin": "original",
+      "status": "populated",
+      "examples": 10,
+      "sections": 4
     }
   ]
 }

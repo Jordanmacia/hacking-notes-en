@@ -1,6 +1,6 @@
 # Cheat sheet maintenance
 
-All 97 pages now contain the complete payload selection recovered from the owner's Payload Playground site: 3,149 entries in 553 categories. Page introductions and navigation metadata remain original to this repository. Technical block labels come from the source; no additional examples are included. Source templates, partial tokens and invalid test cases are deliberately retained, not silently repaired.
+The catalog contains 98 cheat sheets: 97 imported pages and the original Password Recovery guide. Imported pages retain the complete payload selection recovered from the owner's Payload Playground site: 3,149 entries in 553 groups. Their introductions and navigation metadata remain original to this repository. Technical block labels come from the source; no additional examples are inserted into those imported pages. Source templates, partial tokens and invalid test cases are deliberately retained, not silently repaired. Password Recovery has independent original examples and does not alter the imported source bundle.
 
 Run `python .github/scripts/import-payload-playground.py --verify` to compare every code block and category with `payload-playground-source.json`. The source bundle retains exact decoded payloads and retrieval hashes. Markdown uses Unicode escapes for one lone UTF-16 surrogate and one NUL character, and logical LF line endings for four source CRLF entries; these display-only conversions are explicitly checked. This verifies source fidelity, not runtime correctness. See `source-recovery.md` for recovery and migration details.
 
@@ -20,9 +20,25 @@ with the manifest. The sidebar has exactly one added level: Cheat Sheets →
 category → existing page. Category icons come from landing-page frontmatter;
 homepage cards use the same icon, description and category color.
 
-Do not reorder `catalog.json` or `payload-playground-source.json` to match the
-sidebar. Their historical array order pairs each page with its verified source;
-navigation order belongs only to the category manifest and rendered navigation.
+Do not reorder imported entries in `catalog.json` or change
+`payload-playground-source.json` to match the sidebar. Their historical array
+order pairs each imported page with its verified source; navigation order belongs
+only to the category manifest and rendered navigation. New original catalog
+entries require `origin: "original"`, title, file, status and exact example/group
+counts, with no `sourcePayloadSha256` or `topicReference`. Source verification
+selects the 97 imported entries by `sourcePayloadSha256`, preserving their order
+and checking their hashes, mappings and all 3,149 payloads. The structural checker
+derives total page coverage from the catalog and also checks original pages.
+
+### Password Attacks consolidation
+
+`cheat-sheets/password-recovery.md` contains ten commands in four groups. Hydra,
+Hashcat, Password Spraying and CeWL stay in their existing cheat sheets. The
+fourteen old Password Attacks technique pages and their index were removed;
+`password-attacks-migration.json` records their fifteen fallback routes and the
+existing pages that retain their useful commands and complete lab examples.
+PBKDF2, OpenSSL AES and local sucrack workflows remain in the Titanic, Hawk and
+Delivery writeups. Keep the referenced writeups and their shared assets.
 
 Nested GitBook navigation can change published routes even when repository file
 paths stay the same. The root `.gitbook.yaml` keeps the existing root and
@@ -72,7 +88,7 @@ The renderer preserves existing YAML metadata. Add `-Write` to replace the page 
 pwsh -File .github/scripts/check-cheat-sheets.ps1 -RequireComplete
 ```
 
-Checks cover all 97 files, category manifest coverage and uniqueness, homepage/category card order, exact sidebar parent-child relationships, category metadata, GitBook card table styles, previous-route fallback coverage, title and description consistency, unique descriptions, icon names and shortcodes, open groups, balanced code blocks, catalog counts, introduction grammar, and unsafe shell placeholder delimiters. Catalog membership must match the navigation; catalog/source order remains independently enforced by the source verifier. Example commands must remain inside their groups. A structural pass does not guarantee that every example works against every product version or that the GitBook preview renders correctly.
+Checks cover every catalog file, category manifest coverage and uniqueness, homepage/category card order, exact sidebar parent-child relationships, category metadata, GitBook card table styles, previous-route fallback coverage, title and description consistency, unique descriptions, icon names and shortcodes, open groups, balanced code blocks, catalog counts, introduction grammar, and unsafe shell placeholder delimiters. Legacy fallback coverage remains required for the 97 imported sheets; new original pages do not need a previous-route alias. Additional fallback aliases must target existing pages linked in `SUMMARY.md`. When present, `password-attacks-migration.json` must describe all 15 retired Password Attacks pages, match their fallback mappings, and point to existing retained example files. This includes examples retained in writeups as well as Password Recovery. Catalog membership must match the navigation; imported catalog/source order remains independently enforced by the source verifier. Example commands must remain inside their groups. A structural pass does not guarantee that every example works against every product version or that the GitBook preview renders correctly.
 
 ## Platform documentation used for original examples
 

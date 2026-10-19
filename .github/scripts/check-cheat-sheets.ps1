@@ -4,6 +4,8 @@ $root = [IO.Path]::GetFullPath((Join-Path $PSScriptRoot '../..'))
 $directory = Join-Path $root 'cheat-sheets'
 $readme = [IO.File]::ReadAllText((Join-Path $directory 'README.md'))
 $failures = [Collections.Generic.List[string]]::new()
+$catalog = (Get-Content -LiteralPath (Join-Path $root '.github/cheat-sheets/catalog.json') -Raw | ConvertFrom-Json).pages
+$expectedCount = @($catalog).Count
 $palette = @('$primary', '$info', '$success', '$warning', '$danger', 'red', 'pink', 'violet', 'purple', 'blue', 'cyan', 'green', 'yellow', 'orange')
 $manifest = Get-Content -LiteralPath (Join-Path $root '.github/cheat-sheets/categories.json') -Raw | ConvertFrom-Json
 $categories = @($manifest.categories)
@@ -65,7 +67,7 @@ foreach ($category in $categories) {
 }
 $categoryFiles = @(Get-ChildItem -LiteralPath (Join-Path $directory 'categories') -Filter '*.md' | ForEach-Object BaseName)
 if (Compare-Object ($categories.slug | Sort-Object) ($categoryFiles | Sort-Object)) { $failures.Add('Unlinked or missing category Markdown pages') }
-if ($cards.Count -ne 97) { $failures.Add("Expected 97 cards, found $($cards.Count)") }
+if ($cards.Count -ne $expectedCount) { $failures.Add("Expected $expectedCount cards, found $($cards.Count)") }
 $targets = @($cards | ForEach-Object { $_.Groups['file'].Value })
 if (($targets | Sort-Object -Unique).Count -ne $targets.Count) { $failures.Add('Duplicate card targets') }
 $summary = [IO.File]::ReadAllText((Join-Path $root 'SUMMARY.md'))
@@ -75,9 +77,8 @@ $menuLines = @($summary -split '\r?\n' | Where-Object { $_ -match '\]\(cheat-she
 if (($menuLines -join "`n") -cne ($expectedMenu -join "`n")) { $failures.Add('SUMMARY category hierarchy, labels or ordering differ from manifest') }
 $diskPages = @(Get-ChildItem -LiteralPath $directory -Filter '*.md' | Where-Object Name -ne 'README.md' | ForEach-Object Name)
 if (Compare-Object ($targets | Sort-Object) ($diskPages | Sort-Object)) { $failures.Add('Unlinked or missing Markdown pages') }
-$catalog = (Get-Content -LiteralPath (Join-Path $root '.github/cheat-sheets/catalog.json') -Raw | ConvertFrom-Json).pages
 $catalogTargets = @($catalog | ForEach-Object { $_.file -replace '^cheat-sheets/', '' })
-if ($catalogTargets.Count -ne 97 -or ($catalogTargets | Sort-Object -Unique).Count -ne 97 -or (Compare-Object ($catalogTargets | Sort-Object) ($targets | Sort-Object))) { $failures.Add('Catalog and category page coverage differs') }
+if ($expectedCount -lt 97 -or ($catalogTargets | Sort-Object -Unique).Count -ne $expectedCount -or (Compare-Object ($catalogTargets | Sort-Object) ($targets | Sort-Object))) { $failures.Add('Catalog and category page coverage differs') }
 # Git Sync fallback routes reference the unchanged source files. This validates
 # local configuration only; public HTTP redirect behavior needs a site preview.
 $configPath = Join-Path $root '.gitbook.yaml'
@@ -85,12 +86,27 @@ if (-not (Test-Path -LiteralPath $configPath)) { $failures.Add('Missing GitBook 
     $config = [IO.File]::ReadAllText($configPath)
     if ($config -notmatch '(?m)^root: ./\r?$' -or $config -notmatch '(?m)^structure:\r?\n  readme: README\.md\r?\n  summary: SUMMARY\.md\r?$') { $failures.Add('Unexpected GitBook root or structure configuration') }
     $redirectBlock = [regex]::Match($config, '(?ms)^redirects:\r?\n(?<entries>(?:[ \t]+[^\r\n]*\r?\n?)+)').Groups['entries'].Value
-    $redirects = @([regex]::Matches($redirectBlock, '(?m)^  (?<route>cheat-sheets/[a-z0-9-]+): (?<file>cheat-sheets/[a-z0-9-]+\.md)\r?$'))
-    $expectedRoutes = @($catalogTargets | ForEach-Object { 'cheat-sheets/' + ($_ -replace '\.md$', '') })
+    $redirects = @([regex]::Matches($redirectBlock, '(?m)^  (?<route>[a-zA-Z0-9_./-]+): (?<file>[a-zA-Z0-9_./-]+\.md)\r?$'))
+    $expectedRoutes = @($catalog | Where-Object sourcePayloadSha256 | ForEach-Object { $_.file -replace '\.md$', '' })
     $routes = @($redirects | ForEach-Object { $_.Groups['route'].Value })
-    if ($redirects.Count -ne 97 -or ($routes | Sort-Object -Unique).Count -ne 97 -or (Compare-Object ($expectedRoutes | Sort-Object) ($routes | Sort-Object))) { $failures.Add('GitBook redirects must cover all 97 previous cheat-sheet routes') }
+    if ($expectedRoutes.Count -ne 97 -or ($routes | Sort-Object -Unique).Count -ne $routes.Count -or @($expectedRoutes | Where-Object { $_ -cnotin $routes }).Count) { $failures.Add('GitBook redirects must cover all 97 previous cheat-sheet routes') }
     foreach ($redirect in $redirects) {
-        if ($redirect.Groups['file'].Value -cne ($redirect.Groups['route'].Value + '.md')) { $failures.Add("GitBook redirect target mismatch: $($redirect.Groups['route'].Value)") }
+        $route = $redirect.Groups['route'].Value
+        $file = $redirect.Groups['file'].Value
+        if (-not (Test-Path -LiteralPath (Join-Path $root $file)) -or $summary -cnotmatch ('\]\(' + [regex]::Escape($file) + '\)') -or ($route -cin $expectedRoutes -and $file -cne ($route + '.md'))) { $failures.Add("GitBook redirect target mismatch: $route") }
+    }
+    $migrationPath = Join-Path $root '.github/cheat-sheets/password-attacks-migration.json'
+    if (Test-Path -LiteralPath $migrationPath) {
+        $migration = Get-Content -LiteralPath $migrationPath -Raw | ConvertFrom-Json
+        if ($migration.version -ne 1 -or @($migration.pages).Count -ne 15 -or @($migration.pages.source | Sort-Object -Unique).Count -ne 15) { $failures.Add('Password Attacks migration must cover 15 unique old pages') }
+        foreach ($page in $migration.pages) {
+            $legacyRoute = $page.source -replace '(?:/README)?\.md$', ''
+            $mapping = @($redirects | Where-Object { $_.Groups['route'].Value -ceq $legacyRoute })
+            if ($mapping.Count -ne 1 -or $mapping[0].Groups['file'].Value -cne $page.target) { $failures.Add("Missing or mismatched Password Attacks fallback: $legacyRoute") }
+            foreach ($retained in @($page.retainedIn)) {
+                if (-not (Test-Path -LiteralPath (Join-Path $root $retained))) { $failures.Add("Missing retained migration example file: $retained") }
+            }
+        }
     }
 }
 $descriptions = [Collections.Generic.List[string]]::new()

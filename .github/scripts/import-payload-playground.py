@@ -139,17 +139,33 @@ def verify_page(markdown, source):
         raise ValueError(f"Category/order mismatch: {source['slug']}")
 
 
+def imported_pages(catalog):
+    """Preserve source order while excluding explicitly original additions."""
+    pages = catalog["pages"]
+    files = [page["file"] for page in pages]
+    if len(set(files)) != len(files):
+        raise ValueError("Duplicate catalog file")
+    for page in pages:
+        if not page.get("sourcePayloadSha256") and (page.get("origin") != "original" or page.get("topicReference")):
+            raise ValueError("Non-imported catalog pages must be explicitly original")
+    imported = [page for page in pages if page.get("sourcePayloadSha256")]
+    if len(imported) != 97:
+        raise ValueError("Expected 97 imported pages")
+    return imported
+
+
 def verify_installed():
     bundle = json.loads(SOURCE_FILE.read_text(encoding="utf-8"))
     catalog = json.loads(CATALOG_FILE.read_text(encoding="utf-8"))
-    if len(bundle["pages"]) != 97 or len(catalog["pages"]) != 97:
+    imported = imported_pages(catalog)
+    if len(bundle["pages"]) != 97:
         raise ValueError("Expected 97 imported pages")
     count = 0
-    for source, page in zip(bundle["pages"], catalog["pages"], strict=True):
+    for source, page in zip(bundle["pages"], imported, strict=True):
         if source["file"] != page["file"] or source["url"] != page["topicReference"]:
             raise ValueError("Source/catalog mapping mismatch")
         payloads = [e["payload"] for c in source["categories"] for e in c["entries"]]
-        if digest(payloads) != source["payloadListSha256"]:
+        if digest(payloads) != source["payloadListSha256"] or page["sourcePayloadSha256"] != source["payloadListSha256"]:
             raise ValueError("Source payload digest mismatch")
         verify_page((ROOT / page["file"]).read_bytes().decode("utf-8"), source)
         count += len(payloads)
@@ -218,7 +234,7 @@ def main():
               "controlEscapes": 0, "crlfEntries": 0,
               "verification": "Payloads and category ordering recovered from owner site; not execution-tested.", "pages": []}
     staged = []
-    for page in catalog["pages"]:
+    for page in imported_pages(catalog):
         slug = page["topicReference"].rstrip("/").split("/")[-1]
         record = references[slug]
         raw = (args.snapshot / "html" / f"{slug}.html").read_bytes()

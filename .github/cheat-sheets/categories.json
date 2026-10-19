@@ -58,7 +58,8 @@
         "cheat-sheets/mfa-bypass.md",
         "cheat-sheets/oauth-oidc.md",
         "cheat-sheets/saml-attacks.md",
-        "cheat-sheets/password-spraying.md"
+        "cheat-sheets/password-spraying.md",
+        "cheat-sheets/password-recovery.md"
       ]
     },
     {
