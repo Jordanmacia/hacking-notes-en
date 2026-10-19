@@ -100,6 +100,20 @@ class TitleChecks(unittest.TestCase):
             self.assertTrue(any('more than once' in error for error in titles.validate_summary(summary)))
         self.assertEqual(titles.validate_summary('* [One](one.md)\n* [Two](two.md "Two")\n'), [])
 
+    def test_linux_section_keeps_the_same_content_and_navigation_checks(self):
+        page = self.root / 'privesc/example.md'
+        page.parent.mkdir()
+        self.write(page, self.page.read_text(encoding='utf-8'))
+        manifest = json.loads(json.dumps(self.manifest).replace('web/', 'privesc/'))
+        path = self.root / '.github/linux-privesc/page-titles.json'
+        path.parent.mkdir()
+        self.write(path, json.dumps(manifest))
+        self.write(self.summary, self.summary.read_text(encoding='utf-8').replace('web/', 'privesc/'))
+        self.write(self.config, self.config.read_text(encoding='utf-8').replace('web/', 'privesc/'))
+        self.assertEqual(titles.validate(self.root, section='privesc'), [])
+        self.write(page, page.read_text(encoding='utf-8').replace('original example', 'changed command'))
+        self.assertIn('Non-title content changed: privesc/example.md', titles.validate(self.root, section='privesc'))
+
 
 if __name__ == '__main__':
     unittest.main()

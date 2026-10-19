@@ -1,10 +1,11 @@
 ---
+title: "Sudo journalctl Abuse | Linux Privilege Escalation"
 description: >-
   Sudo (journalctl) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: terminal
 ---
 
-# Sudo (journalctl) - Linux Privilege Escalation
+# Sudo journalctl Abuse | Linux Privilege Escalation
 
 ## What It Is
 

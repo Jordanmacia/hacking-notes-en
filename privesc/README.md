@@ -1,4 +1,5 @@
 ---
+title: "Linux Privilege Escalation: Enumeration, Sudo, SUID and Capabilities"
 description: >-
   Linux privilege escalation techniques for enumeration, sudo abuse, SUID
   binaries, cron jobs, capabilities, PATH hijacking, kernel exploits, Docker
@@ -49,7 +50,7 @@ tags:
   - linux-exploit-suggester
 ---
 
-# Linux Privilege Escalation
+# Linux Privilege Escalation: Enumeration, Sudo, SUID and Capabilities
 
 {% hint style="info" %}
 Linux privilege escalation is the post-exploitation phase of moving from a low-privileged shell to root. Enumerate the local system, identify privilege escalation misconfigurations, and validate trusted execution paths, weak permissions, and vulnerable services.

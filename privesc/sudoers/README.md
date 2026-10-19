@@ -1,10 +1,11 @@
 ---
+title: "Sudoers Misconfigurations: Sudo Abuse and Linux Privilege Escalation"
 description: >-
   Linux sudoers privilege escalation techniques, sudo -l abuse, allowed binaries, symlink abuse, and sudo version vulnerabilities.
 icon: terminal
 ---
 
-# Sudoers Privilege Escalation
+# Sudoers Misconfigurations: Sudo Abuse and Linux Privilege Escalation
 
 Sudoers privilege escalation starts with the commands a user can run through `sudo`. Misconfigured binaries, unsafe script arguments, symlink handling, and vulnerable sudo versions can turn limited sudo rights into a root shell.
 

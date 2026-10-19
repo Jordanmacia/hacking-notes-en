@@ -1,10 +1,11 @@
 ---
+title: "tac Capabilities Abuse | Linux Privilege Escalation"
 description: >-
   Capabilities (tac) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: spinner
 ---
 
-# Capabilities (tac) - Linux Privilege Escalation
+# tac Capabilities Abuse | Linux Privilege Escalation
 
 ## What It Is
 

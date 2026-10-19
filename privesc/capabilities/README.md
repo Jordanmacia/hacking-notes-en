@@ -1,10 +1,11 @@
 ---
+title: "Linux Capabilities: Enumeration and Privilege Escalation"
 description: >-
   Linux capabilities privilege escalation notes for cap_setuid, cap_dac_read_search, GTFOBins, Python, Perl, Vim, tac, and tar abuse.
 icon: spinner
 ---
 
-# Linux Capabilities
+# Linux Capabilities: Enumeration and Privilege Escalation
 
 Linux capabilities split root privileges into granular rights that can be assigned to binaries. Dangerous capabilities such as `cap_setuid+ep`, `cap_dac_read_search+ep`, or file write capabilities can bypass normal user restrictions.
 

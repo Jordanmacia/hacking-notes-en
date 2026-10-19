@@ -1,22 +1,26 @@
-name: Check PortSwigger titles
+name: Check page titles
 
 on:
   workflow_dispatch:
   push:
     paths:
       - 'web/**'
+      - 'privesc/**'
       - 'SUMMARY.md'
       - '.gitbook.yaml'
       - '.github/portswigger/**'
+      - '.github/linux-privesc/**'
       - '.github/scripts/check-portswigger-titles.py'
       - '.github/scripts/test-portswigger-titles.py'
       - '.github/workflows/portswigger-check.yml'
   pull_request:
     paths:
       - 'web/**'
+      - 'privesc/**'
       - 'SUMMARY.md'
       - '.gitbook.yaml'
       - '.github/portswigger/**'
+      - '.github/linux-privesc/**'
       - '.github/scripts/check-portswigger-titles.py'
       - '.github/scripts/test-portswigger-titles.py'
       - '.github/workflows/portswigger-check.yml'
@@ -31,5 +35,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Verify titles, navigation, routes and unchanged content
         run: python3 .github/scripts/check-portswigger-titles.py
+      - name: Verify Linux privilege escalation titles and content
+        run: python3 .github/scripts/check-portswigger-titles.py --section privesc
       - name: Check migration safeguards
         run: python3 .github/scripts/test-portswigger-titles.py

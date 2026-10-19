@@ -1,10 +1,11 @@
 ---
+title: "SUID Binary Abuse: Enumeration and Linux Privilege Escalation"
 description: >-
   Linux SUID privilege escalation notes for vulnerable binaries, GTFOBins workflows, PwnKit, Nmap, PHP, screen, and custom SUID binaries.
 icon: id-card
 ---
 
-# SUID Binaries
+# SUID Binary Abuse: Enumeration and Linux Privilege Escalation
 
 SUID binaries execute with the privileges of their owner, often root. A vulnerable, outdated, or overly flexible SUID binary can read protected files, spawn a privileged shell, or execute attacker-controlled code.
 

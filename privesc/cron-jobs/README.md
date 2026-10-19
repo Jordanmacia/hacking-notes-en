@@ -1,10 +1,11 @@
 ---
+title: "Cron Job Abuse: Scripts and Scheduled Linux Privilege Escalation"
 description: >-
   Cron job privilege escalation notes for writable scripts, recurring root tasks, pspy64, Logstash jobs, and ImageMagick abuse.
 icon: clock
 ---
 
-# Cron Jobs
+# Cron Job Abuse: Scripts and Scheduled Linux Privilege Escalation
 
 Cron jobs create privilege escalation paths when recurring root tasks execute writable scripts, unsafe relative paths, or vulnerable processors. The key is to prove that a low-privileged user controls something that a privileged scheduled task will run.
 

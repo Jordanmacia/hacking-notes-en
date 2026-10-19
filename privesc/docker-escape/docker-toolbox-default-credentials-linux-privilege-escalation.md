@@ -1,10 +1,11 @@
 ---
+title: "Docker Toolbox Default Credentials and Container Escape"
 description: >-
   Docker Escape (Docker Toolbox Default Credentials) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: docker
 ---
 
-# Docker Toolbox Default Credentials Escape
+# Docker Toolbox Default Credentials and Container Escape
 
 ## What It Is
 

@@ -1,10 +1,11 @@
 ---
+title: "libwelcome.so Shared Library Hijacking | Linux Privilege Escalation"
 description: >-
   Shared Library Hijacking (libwelcome.so) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: link
 ---
 
-# Shared Library Hijacking (libwelcome.so) - Linux Privilege Escalation
+# libwelcome.so Shared Library Hijacking | Linux Privilege Escalation
 
 ## What It Is
 

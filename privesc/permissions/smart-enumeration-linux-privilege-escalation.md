@@ -1,10 +1,11 @@
 ---
+title: "Smart Enumeration: Linux Privilege Escalation Discovery"
 description: >-
   Smart Enumeration Tool notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: magnifying-glass
 ---
 
-# Smart Enumeration Tool - Linux Privilege Escalation
+# Smart Enumeration: Linux Privilege Escalation Discovery
 
 ## What It Is
 

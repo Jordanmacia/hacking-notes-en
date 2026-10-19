@@ -1,10 +1,11 @@
 ---
+title: "Sudo ALL:ALL Misconfiguration | Linux Privilege Escalation"
 description: >-
   Sudo (ALL:ALL) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: terminal
 ---
 
-# Sudo (ALL:ALL) - Linux Privilege Escalation
+# Sudo ALL:ALL Misconfiguration | Linux Privilege Escalation
 
 ## What It Is
 

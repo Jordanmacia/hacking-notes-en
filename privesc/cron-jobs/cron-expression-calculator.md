@@ -1,4 +1,5 @@
 ---
+title: "Cron Expression Calculator: Linux Schedule Syntax and Examples"
 description: >-
   Cron expression calculator for common schedules, field syntax, special
   strings, and privilege escalation review notes.
@@ -29,7 +30,7 @@ layout:
     visible: true
 ---
 
-# Cron Expression Calculator
+# Cron Expression Calculator: Linux Schedule Syntax and Examples
 
 Search a cron expression such as `* * * * *`, `*/5 * * * *`, `0 0 * * *`, or `@reboot` to read its schedule and pentest notes.
 

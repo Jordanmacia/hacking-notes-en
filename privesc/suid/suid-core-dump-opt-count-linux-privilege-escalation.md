@@ -1,10 +1,11 @@
 ---
+title: "SUID /opt/count Core Dump Analysis | Linux Privilege Escalation"
 description: >-
   SUID - Memory Dump (/opt/count) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: id-card
 ---
 
-# SUID - Memory Dump (/opt/count) - Linux Privilege Escalation
+# SUID /opt/count Core Dump Analysis | Linux Privilege Escalation
 
 ## What It Is
 

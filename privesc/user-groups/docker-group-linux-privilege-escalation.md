@@ -1,10 +1,11 @@
 ---
+title: "docker Group Abuse | Linux Privilege Escalation"
 description: >-
   User Group (Docker) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: users
 ---
 
-# User Group (Docker) - Linux Privilege Escalation
+# docker Group Abuse | Linux Privilege Escalation
 
 ## What It Is
 

@@ -1,10 +1,11 @@
 ﻿---
+title: "Sudo iptables Abuse | Linux Privilege Escalation"
 description: >-
   Sudo (iptables) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: terminal
 ---
 
-# Sudo (iptables) - Linux Privilege Escalation
+# Sudo iptables Abuse | Linux Privilege Escalation
 
 ## What It Is
 

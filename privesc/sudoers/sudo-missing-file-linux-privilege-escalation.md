@@ -1,10 +1,11 @@
 ---
+title: "Sudo Missing File Abuse | Linux Privilege Escalation"
 description: >-
   Sudo (file not found) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: terminal
 ---
 
-# Sudo (file not found) - Linux Privilege Escalation
+# Sudo Missing File Abuse | Linux Privilege Escalation
 
 ## What It Is
 

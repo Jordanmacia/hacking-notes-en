@@ -1,10 +1,11 @@
 ---
+title: "Python Capabilities Abuse | Linux Privilege Escalation"
 description: >-
   Python capability abuse for Linux privilege escalation through cap_setuid and GTFOBins payloads.
 icon: spinner
 ---
 
-# Python Capabilities
+# Python Capabilities Abuse | Linux Privilege Escalation
 
 Linux capabilities split root privileges into granular rights that can be assigned to binaries. Dangerous capabilities such as `cap_setuid+ep`, `cap_dac_read_search+ep`, or file write capabilities can bypass normal user restrictions.
 

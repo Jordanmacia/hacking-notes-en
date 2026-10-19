@@ -1,11 +1,12 @@
 ---
+title: "NFS Share Misconfigurations | Linux Privilege Escalation"
 description: >-
   NFS share privilege escalation notes for no_root_squash, exported writable
   shares, attacker-mounted filesystems, and SUID payload validation.
 icon: network-wired
 ---
 
-# NFS Shares
+# NFS Share Misconfigurations | Linux Privilege Escalation
 
 Misconfigured NFS exports can allow local privilege escalation when a writable share is exported with dangerous options such as `no_root_squash`. In that case, root on the attacker machine may create files on the share that keep root ownership when accessed from the target.
 

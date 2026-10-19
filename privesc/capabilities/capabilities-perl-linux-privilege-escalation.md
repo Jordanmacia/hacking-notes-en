@@ -1,10 +1,11 @@
 ---
+title: "Perl Capabilities Abuse | Linux Privilege Escalation"
 description: >-
   Capabilities (Perl) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: spinner
 ---
 
-# Capabilities (Perl) - Linux Privilege Escalation
+# Perl Capabilities Abuse | Linux Privilege Escalation
 
 ## What It Is
 

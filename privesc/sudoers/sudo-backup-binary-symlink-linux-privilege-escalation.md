@@ -1,10 +1,11 @@
 ---
+title: "Sudo Backup Binary Symlink Abuse | Linux Privilege Escalation"
 description: >-
   Sudo (backup binary / symbolic link) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: terminal
 ---
 
-# Sudo (backup binary / symbolic link) - Linux Privilege Escalation
+# Sudo Backup Binary Symlink Abuse | Linux Privilege Escalation
 
 ## What It Is
 

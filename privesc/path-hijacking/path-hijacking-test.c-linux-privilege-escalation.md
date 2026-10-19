@@ -1,10 +1,11 @@
 ﻿---
+title: "test.c PATH Hijacking | Linux Privilege Escalation"
 description: >-
   PATH Hijacking (test.c) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: route
 ---
 
-# PATH Hijacking (test.c) - Linux Privilege Escalation
+# test.c PATH Hijacking | Linux Privilege Escalation
 
 ## What It Is
 

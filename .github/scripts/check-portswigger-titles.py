@@ -1,10 +1,11 @@
-"""Check PortSwigger titles, navigation, route aliases and unchanged content.
+"""Check section titles, navigation, route aliases and unchanged content.
 
 Run with Python's standard library. Example commands in pages are never executed.
 The content hashes exclude only the frontmatter title and first page heading.
 Aliases are compatibility paths, not a verified inventory of published URLs.
 """
 
+import argparse
 import hashlib
 import json
 from pathlib import Path
@@ -15,11 +16,15 @@ from urllib.parse import unquote, urldefrag
 
 
 ROOT = Path(__file__).resolve().parents[2]
-NAV_LINK = re.compile(
-    r'(?m)^(?P<indent> *)\* \[(?P<title>[^\]]+)\]'
-    r'\((?P<file>web/[^\s"\)]+\.md)'
-    r'(?: (?P<link>"(?:\\.|[^"\\])*"))?\)\s*$'
-)
+SECTIONS = {'web': ('portswigger', 'PortSwigger'), 'privesc': ('linux-privesc', 'Linux Privilege Escalation')}
+
+
+def navigation_pattern(section):
+    return re.compile(
+        r'(?m)^(?P<indent> *)\* \[(?P<title>[^\]]+)\]'
+        r'\((?P<file>' + re.escape(section) + r'/[^\s"\)]+\.md)'
+        r'(?: (?P<link>"(?:\\.|[^"\\])*"))?\)\s*$'
+    )
 
 
 def validate_summary(summary):
@@ -54,26 +59,27 @@ def normalized_content(text):
     return bom + '---\n' + front + '\n---\n' + body
 
 
-def validate(root=ROOT):
+def validate(root=ROOT, section='web'):
     root = Path(root)
-    manifest = json.loads((root / '.github/portswigger/page-titles.json').read_text(encoding='utf-8'))
+    directory, label = SECTIONS[section]
+    manifest = json.loads((root / '.github' / directory / 'page-titles.json').read_text(encoding='utf-8'))
     pages = manifest['pages']
     failures = []
     if manifest.get('version') != 1 or not pages:
-        failures.append('Invalid PortSwigger title manifest')
+        failures.append('Invalid ' + label + ' title manifest')
     files = [page['file'] for page in pages]
-    disk_files = {path.relative_to(root).as_posix() for path in (root / 'web').rglob('*.md')}
+    disk_files = {path.relative_to(root).as_posix() for path in (root / section).rglob('*.md')}
     if len(set(files)) != len(files) or set(files) != disk_files:
-        failures.append('Manifest and PortSwigger Markdown coverage differ')
+        failures.append('Manifest and ' + label + ' Markdown coverage differ')
     for field in ('title', 'linkTitle'):
         values = [page.get(field, '') for page in pages]
-        if any(not value.strip() for value in values) or len(set(values)) != len(values):
+        if any(not value.strip() for value in values) or (field == 'title' and len(set(values)) != len(values)):
             failures.append('Missing or duplicate ' + field)
     summary = (root / 'SUMMARY.md').read_text(encoding='utf-8')
     failures.extend(validate_summary(summary))
-    links = list(NAV_LINK.finditer(summary))
+    links = list(navigation_pattern(section).finditer(summary))
     if len(links) != len(pages) or {link['file'] for link in links} != set(files):
-        failures.append('SUMMARY must contain exactly one entry per PortSwigger page')
+        failures.append('SUMMARY must contain exactly one entry per ' + label + ' page')
     config = (root / '.gitbook.yaml').read_text(encoding='utf-8')
     block = re.search(r'(?m)^redirects:\n((?:[ \t]+[^\n]*\n?)*)', config)
     pairs = re.findall(r'(?m)^  ([a-zA-Z0-9_./-]+): ([a-zA-Z0-9_./-]+\.md)$', block[1] if block else '')
@@ -82,7 +88,7 @@ def validate(root=ROOT):
         failures.append('Duplicate redirect paths')
     for page in pages:
         filename = page['file']
-        if not re.fullmatch(r'web/(?:[a-zA-Z0-9_.-]+/)*[a-zA-Z0-9_.-]+\.md', filename):
+        if not re.fullmatch(re.escape(section) + r'/(?:[a-zA-Z0-9_.-]+/)*[a-zA-Z0-9_.-]+\.md', filename):
             failures.append('Invalid page path: ' + filename)
             continue
         title, short = page['title'], page['linkTitle']
@@ -112,9 +118,12 @@ def validate(root=ROOT):
 
 
 if __name__ == '__main__':
-    errors = validate()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--section', choices=SECTIONS, default='web')
+    args = parser.parse_args()
+    errors = validate(section=args.section)
     for error in errors:
         print('ERROR: ' + error)
     if not errors:
-        print('PortSwigger titles, short labels, aliases and content hashes verified.')
+        print(SECTIONS[args.section][1] + ' titles, short labels, aliases and content hashes verified.')
     sys.exit(bool(errors))

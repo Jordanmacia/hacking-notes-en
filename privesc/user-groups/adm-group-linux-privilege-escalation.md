@@ -1,10 +1,11 @@
 ---
+title: "adm Group Log Access | Linux Privilege Escalation"
 description: >-
   User Group (adm) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: users
 ---
 
-# User Group (adm) - Linux Privilege Escalation
+# adm Group Log Access | Linux Privilege Escalation
 
 ## What It Is
 

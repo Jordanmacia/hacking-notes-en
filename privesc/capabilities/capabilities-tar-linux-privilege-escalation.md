@@ -1,10 +1,11 @@
 ---
+title: "tarS Capabilities: Reading Privileged Files on Linux"
 description: >-
   Capabilities (tarS binary) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: spinner
 ---
 
-# Capabilities (tarS Binary) - Linux Privilege Escalation
+# tarS Capabilities: Reading Privileged Files on Linux
 
 ## What It Is
 

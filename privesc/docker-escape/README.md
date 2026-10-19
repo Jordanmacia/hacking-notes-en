@@ -1,10 +1,11 @@
 ---
+title: "Docker Container Escape Techniques | Linux Privilege Escalation"
 description: >-
   Docker escape privilege escalation notes for default Docker Toolbox credentials, SUID manipulation, password reuse, and SSH key pivoting.
 icon: docker
 ---
 
-# Docker Escape
+# Docker Container Escape Techniques | Linux Privilege Escalation
 
 Docker escape paths abuse container misconfiguration, mounted host resources, default credentials, reused passwords, or excessive container privileges. The objective is to move from the container context to host-level access.
 

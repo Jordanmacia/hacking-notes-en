@@ -1,4 +1,5 @@
 ---
+title: "Linux Permissions Calculator: chmod, Octal Modes and Special Bits"
 description: >-
   Linux permissions calculator for octal and symbolic notation, SUID, SGID,
   sticky bit, common modes, and privilege escalation triage.
@@ -31,7 +32,7 @@ layout:
     visible: true
 ---
 
-# Linux Permissions Calculator
+# Linux Permissions Calculator: chmod, Octal Modes and Special Bits
 
 Search an octal mode such as `755`, `644`, `600`, `4755`, or a symbolic mode such as `rwxr-xr-x` to convert permissions and understand impact.
 

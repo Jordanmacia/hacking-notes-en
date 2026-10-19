@@ -1,10 +1,11 @@
 ---
+title: "Shared Library Hijacking | Linux Privilege Escalation"
 description: >-
   Shared library hijacking notes for abusing missing or writable shared objects loaded by privileged Linux binaries.
 icon: link
 ---
 
-# Shared Library Hijacking
+# Shared Library Hijacking | Linux Privilege Escalation
 
 Shared library hijacking abuses the dynamic loader when a privileged binary loads a missing, writable, or attacker-controlled shared object. A malicious `.so` can execute code with the privileges of the loading process.
 

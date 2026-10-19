@@ -1,11 +1,12 @@
 ---
+title: "PATH Hijacking: Command Search Paths and Linux Privilege Escalation"
 description: >-
   PATH hijacking privilege escalation notes for relative binary calls, writable
   PATH precedence, and malicious command replacement.
 icon: route
 ---
 
-# PATH Hijacking
+# PATH Hijacking: Command Search Paths and Linux Privilege Escalation
 
 PATH hijacking abuses privileged programs or scripts that call commands without absolute paths. If the attacker controls a directory earlier in `PATH`, the privileged process can execute the attacker's binary.
 

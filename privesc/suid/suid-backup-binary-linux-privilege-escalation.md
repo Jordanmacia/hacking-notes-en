@@ -1,10 +1,11 @@
 ---
+title: "SUID Backup Binary Abuse | Linux Privilege Escalation"
 description: >-
   SUID Binary (Backup) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: id-card
 ---
 
-# SUID Binary (Backup) - Linux Privilege Escalation
+# SUID Backup Binary Abuse | Linux Privilege Escalation
 
 ## What It Is
 

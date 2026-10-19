@@ -1,10 +1,11 @@
 ﻿---
+title: "Logstash Cron Job Abuse | Linux Privilege Escalation"
 description: >-
   Cron Jobs (Logstash) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: clock
 ---
 
-# Cron Jobs (Logstash) - Linux Privilege Escalation
+# Logstash Cron Job Abuse | Linux Privilege Escalation
 
 ## What It Is
 

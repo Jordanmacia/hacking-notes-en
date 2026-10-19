@@ -1,10 +1,11 @@
 ---
+title: "Sudo Vulnerabilities: CVE-2019-14287 and CVE-2025-32463"
 description: >-
   Sudo version vulnerability notes for CVE-2019-14287 and CVE-2025-32463 Linux privilege escalation.
 icon: terminal
 ---
 
-# Sudo Version Vulnerabilities
+# Sudo Vulnerabilities: CVE-2019-14287 and CVE-2025-32463
 
 Sudoers privilege escalation starts with the commands a user can run through `sudo`. Misconfigured binaries, unsafe script arguments, symlink handling, and vulnerable sudo versions can turn limited sudo rights into a root shell.
 

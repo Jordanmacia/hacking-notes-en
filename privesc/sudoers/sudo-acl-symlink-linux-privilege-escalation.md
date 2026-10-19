@@ -1,10 +1,11 @@
 ﻿---
+title: "Sudo ACL and Symlink Abuse | Linux Privilege Escalation"
 description: >-
   Sudo ACL / symbolic link notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: terminal
 ---
 
-# Sudo ACL / symbolic link - Linux Privilege Escalation
+# Sudo ACL and Symlink Abuse | Linux Privilege Escalation
 
 ## What It Is
 

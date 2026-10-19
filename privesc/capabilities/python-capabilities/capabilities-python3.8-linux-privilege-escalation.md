@@ -1,10 +1,11 @@
 ---
+title: "Python 3.8 Capabilities | Linux Privilege Escalation"
 description: >-
   Capabilities (Python3.8) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: user-lock
 ---
 
-# Capabilities (Python3.8) - Linux Privilege Escalation
+# Python 3.8 Capabilities | Linux Privilege Escalation
 
 ## What It Is
 

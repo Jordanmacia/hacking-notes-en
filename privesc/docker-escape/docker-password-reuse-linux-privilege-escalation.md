@@ -1,10 +1,11 @@
 ---
+title: "Docker Escape Through Password Reuse | Linux Privilege Escalation"
 description: >-
   Docker Escape (Password Reuse) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: docker
 ---
 
-# Docker Escape (Password Reuse) - Linux Privilege Escalation
+# Docker Escape Through Password Reuse | Linux Privilege Escalation
 
 ## What It Is
 

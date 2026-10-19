@@ -1,10 +1,11 @@
 ---
+title: "ImageMagick Cron Job Abuse | Linux Privilege Escalation"
 description: >-
   Cron Jobs - ImageMagick Exploitation notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: clock
 ---
 
-# Cron Jobs - ImageMagick Exploitation
+# ImageMagick Cron Job Abuse | Linux Privilege Escalation
 
 ## What It Is
 

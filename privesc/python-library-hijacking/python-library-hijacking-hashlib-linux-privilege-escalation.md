@@ -1,10 +1,11 @@
 ﻿---
+title: "Python hashlib Library Hijacking | Linux Privilege Escalation"
 description: >-
   Python Library Hijacking (hashlib) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: python
 ---
 
-# Python Library Hijacking (hashlib) - Linux Privilege Escalation
+# Python hashlib Library Hijacking | Linux Privilege Escalation
 
 ## What It Is
 

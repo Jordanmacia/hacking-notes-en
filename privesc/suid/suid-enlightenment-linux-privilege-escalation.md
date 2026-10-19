@@ -1,10 +1,11 @@
 ---
+title: "SUID Enlightenment Abuse | Linux Privilege Escalation"
 description: >-
   SUID (Enlightenment) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: id-card
 ---
 
-# SUID (Enlightenment) - Linux Privilege Escalation
+# SUID Enlightenment Abuse | Linux Privilege Escalation
 
 ## What It Is
 

@@ -1,10 +1,11 @@
 ---
+title: "SUID PHP Abuse | Linux Privilege Escalation"
 description: >-
   SUID (PHP) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: id-card
 ---
 
-# SUID (PHP) - Linux Privilege Escalation
+# SUID PHP Abuse | Linux Privilege Escalation
 
 ## What It Is
 

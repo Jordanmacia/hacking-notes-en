@@ -1,10 +1,11 @@
 ---
+title: "Sudo Metasploit Abuse | Linux Privilege Escalation"
 description: >-
   Sudo (Metasploit) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: terminal
 ---
 
-# Sudo (Metasploit) - Linux Privilege Escalation
+# Sudo Metasploit Abuse | Linux Privilege Escalation
 
 ## What It Is
 

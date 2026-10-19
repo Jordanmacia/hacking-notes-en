@@ -1,10 +1,11 @@
 ---
+title: "Sudo awk Abuse | Linux Privilege Escalation"
 description: >-
   Sudo (awk) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: terminal
 ---
 
-# Sudo (awk) - Linux Privilege Escalation
+# Sudo awk Abuse | Linux Privilege Escalation
 
 ## What It Is
 

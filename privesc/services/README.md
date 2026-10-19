@@ -1,4 +1,5 @@
 ---
+title: "Linux systemd Services: Enumeration and Privilege Escalation"
 description: >-
   Linux service privilege escalation notes for writable systemd unit files,
   writable service binaries, root-owned services, and unsafe service
@@ -6,7 +7,7 @@ description: >-
 icon: server
 ---
 
-# Services And Systemd
+# Linux systemd Services: Enumeration and Privilege Escalation
 
 Service misconfigurations become privilege escalation paths when a low-privileged user can edit a service file, replace a service binary, control service arguments, or write into a directory used by a root-running daemon.
 

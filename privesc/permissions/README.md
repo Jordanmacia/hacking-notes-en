@@ -1,10 +1,11 @@
 ---
+title: "Linux File Permissions: Enumeration and Privilege Escalation"
 description: >-
   Linux permission misconfiguration notes for writable files, /etc/passwd abuse, Smart Enumeration, and least privilege checks.
 icon: shield-halved
 ---
 
-# Linux Permissions
+# Linux File Permissions: Enumeration and Privilege Escalation
 
 Permission-based privilege escalation abuses writable files, weak ownership, exposed secrets, or sensitive paths that should only be controlled by root. Small permission mistakes can become direct root access when they affect authentication files or privileged execution paths.
 

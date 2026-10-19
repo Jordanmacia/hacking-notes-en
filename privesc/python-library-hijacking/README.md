@@ -1,10 +1,11 @@
 ---
+title: "Python Library Hijacking | Linux Privilege Escalation"
 description: >-
   Python library hijacking notes for abusing import resolution order and writable working directories during sudo-executed Python scripts.
 icon: python
 ---
 
-# Python Library Hijacking
+# Python Library Hijacking | Linux Privilege Escalation
 
 Python library hijacking abuses Python import resolution when a privileged script imports modules from a writable location. By placing a malicious module earlier in the import path, the attacker can execute code as the privileged user.
 

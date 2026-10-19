@@ -1,10 +1,11 @@
 ﻿---
+title: "SUID screen Abuse | Linux Privilege Escalation"
 description: >-
   SUID (screen) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: id-card
 ---
 
-# SUID (screen) - Linux Privilege Escalation
+# SUID screen Abuse | Linux Privilege Escalation
 
 ## What It Is
 

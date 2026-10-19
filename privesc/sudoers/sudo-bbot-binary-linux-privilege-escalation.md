@@ -1,10 +1,11 @@
 ﻿---
+title: "Sudo bbot Binary Abuse | Linux Privilege Escalation"
 description: >-
   Sudo (bbot Binary) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: terminal
 ---
 
-# Sudo (bbot Binary) - Linux Privilege Escalation
+# Sudo bbot Binary Abuse | Linux Privilege Escalation
 
 ## What It Is
 

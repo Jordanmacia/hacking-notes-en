@@ -1,10 +1,11 @@
 ---
+title: "Sudo GitPython Abuse | Linux Privilege Escalation"
 description: >-
   Sudo (GitPython) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: terminal
 ---
 
-# Sudo (GitPython) - Linux Privilege Escalation
+# Sudo GitPython Abuse | Linux Privilege Escalation
 
 ## What It Is
 

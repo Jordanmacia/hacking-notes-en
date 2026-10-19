@@ -1,10 +1,11 @@
 ---
+title: "Linux Group Privileges: Docker, LXD, adm and proxy Abuse"
 description: >-
   Linux local group privilege escalation notes for docker, lxd, adm, proxy, logs, host rules, and container abuse.
 icon: users
 ---
 
-# User Groups
+# Linux Group Privileges: Docker, LXD, adm and proxy Abuse
 
 Dangerous local group memberships can expose privileged resources without requiring a kernel exploit. Groups such as docker, lxd, adm, or proxy may grant host control, sensitive log access, or configuration paths useful for lateral movement and root escalation.
 
