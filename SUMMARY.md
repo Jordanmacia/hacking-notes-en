@@ -1,6 +1,6 @@
 # Table of contents
 
-* [Offensive Cybersecurity Notes | Penetration Testing & CTF](README.md)
+* [Offensive Cybersecurity Notes](README.md)
 * [Reconnaissance & Enumeration](cheat-sheets/categories/reconnaissance-enumeration.md)
 * [Web Security - PortSwigger](web/README.md)
   * [SQL Injection](web/sql-injection/README.md)
