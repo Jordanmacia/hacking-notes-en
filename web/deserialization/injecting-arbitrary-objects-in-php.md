@@ -1,4 +1,5 @@
 ﻿---
+title: "Injecting Arbitrary Objects in PHP | PortSwigger"
 description: >-
   Injecting Arbitrary Objects in PHP notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: box-open
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Injecting Arbitrary Objects in PHP
+# Injecting Arbitrary Objects in PHP | PortSwigger
 
 ### Arbitrary Object Injection in PHP
 

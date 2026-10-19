@@ -1,4 +1,5 @@
 ﻿---
+title: "Blind SQL Injection with Conditional Responses | PortSwigger"
 description: >-
   Blind SQL Injection with Conditional Responses notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Blind SQL Injection with Conditional Responses
+# Blind SQL Injection with Conditional Responses | PortSwigger
 
 ### Blind SQL Injection with Conditional Responses
 

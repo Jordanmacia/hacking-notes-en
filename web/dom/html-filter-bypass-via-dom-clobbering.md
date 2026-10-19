@@ -1,4 +1,5 @@
 ---
+title: "HTML Filter Bypass via DOM Clobbering | PortSwigger"
 description: >-
   HTML Filter Bypass via DOM Clobbering notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code-branch
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# HTML Filter Bypass via DOM Clobbering
+# HTML Filter Bypass via DOM Clobbering | PortSwigger
 
 ### Clobbering DOM Attributes to Bypass HTML Filters
 

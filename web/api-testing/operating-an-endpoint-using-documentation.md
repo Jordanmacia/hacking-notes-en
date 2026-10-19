@@ -1,4 +1,5 @@
 ---
+title: "Operating an Endpoint Using Documentation | PortSwigger"
 description: >-
   Operating an Endpoint Exploiting an Endpoint Using Documentation notes for
   PortSwigger Web Security Academy labs, including exploitation workflow,
@@ -24,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Operating an Endpoint Using Documentation
+# Operating an Endpoint Using Documentation | PortSwigger
 
 ### Exploiting an API Endpoint Using Documentation
 

@@ -1,4 +1,5 @@
 ﻿---
+title: "Forced OAuth Profile Linking | PortSwigger"
 description: >-
   Forced OAuth Profile Linking notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Forced OAuth Profile Linking
+# Forced OAuth Profile Linking | PortSwigger
 
 ### JForced OAuth Profile Linking
 

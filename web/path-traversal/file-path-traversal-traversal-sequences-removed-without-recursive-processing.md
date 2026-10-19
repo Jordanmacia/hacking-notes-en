@@ -1,4 +1,5 @@
 ---
+title: "File Path Traversal with Non-Recursive Filtering | PortSwigger"
 description: >-
   File Path Traversal Traversal Sequences Removed without Recursive Processing
   notes for PortSwigger Web Security Academy labs, including exploitation
@@ -24,7 +25,7 @@ layout:
     visible: true
 ---
 
-# File Path Traversal Traversal Sequences Removed without Recursive Processing
+# File Path Traversal with Non-Recursive Filtering | PortSwigger
 
 ### File Path Traversal, Traversal Sequences Stripped Non-recursively
 

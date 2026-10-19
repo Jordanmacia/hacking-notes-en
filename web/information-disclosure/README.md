@@ -1,4 +1,5 @@
 ---
+title: "PortSwigger Information Disclosure Labs: Errors and Exposed Data"
 description: >-
   Information disclosure, verbose errors, debug pages, backup files, exposed
   source code, and version control leaks.
@@ -32,7 +33,7 @@ tags:
   - and-version-control-leaks
 ---
 
-# Information Disclosure
+# PortSwigger Information Disclosure Labs: Errors and Exposed Data
 
 Information Disclosure notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

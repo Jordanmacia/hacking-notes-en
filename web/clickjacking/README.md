@@ -1,4 +1,5 @@
 ---
+title: "PortSwigger Clickjacking Labs: Frames and UI Redressing"
 description: >-
   Clickjacking, UI redressing, iframe abuse, CSRF-assisted attacks, prefilled
   forms, and anti-frame bypass.
@@ -32,7 +33,7 @@ tags:
   - and-anti-frame-bypass
 ---
 
-# Clickjacking
+# PortSwigger Clickjacking Labs: Frames and UI Redressing
 
 Clickjacking notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

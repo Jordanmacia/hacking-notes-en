@@ -1,4 +1,5 @@
 ---
+title: "Password Brute Force via Password Change Functionality | PortSwigger"
 description: >-
   Password Brute Force via Password Change Functionality notes for PortSwigger
   Web Security Academy labs, including exploitation workflow, payload testing,
@@ -24,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Password Brute Force via Password Change Functionality
+# Password Brute Force via Password Change Functionality | PortSwigger
 
 ### Password Brute-force via Password Change
 

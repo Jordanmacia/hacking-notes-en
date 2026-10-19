@@ -1,4 +1,5 @@
 ﻿---
+title: "Poorly Applied Business Rules | PortSwigger"
 description: >-
   Poorly Applied Business Rules notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: lightbulb
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Poorly Applied Business Rules
+# Poorly Applied Business Rules | PortSwigger
 
 ### Flawed Enforcement of Business Rules
 

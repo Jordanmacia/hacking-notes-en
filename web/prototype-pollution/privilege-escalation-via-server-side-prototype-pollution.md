@@ -1,4 +1,5 @@
 ---
+title: "Privilege Escalation via Server-Side Prototype Pollution | PortSwigger"
 description: >-
   Privilege Escalation via Server-Side Prototype Pollution notes for PortSwigger
   Web Security Academy labs, including exploitation workflow, payload testing,
@@ -24,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Privilege Escalation via Server-Side Prototype Pollution
+# Privilege Escalation via Server-Side Prototype Pollution | PortSwigger
 
 ### Privilege Escalation via Server-side Prototype Pollution
 

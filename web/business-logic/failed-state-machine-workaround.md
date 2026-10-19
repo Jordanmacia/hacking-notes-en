@@ -1,4 +1,5 @@
 ﻿---
+title: "Failed State Machine Workaround | PortSwigger"
 description: >-
   Failed State Machine Workaround notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: lightbulb
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Failed State Machine Workaround
+# Failed State Machine Workaround | PortSwigger
 
 ### Authentication Bypass via Flawed State Machine
 

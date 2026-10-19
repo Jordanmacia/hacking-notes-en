@@ -1,4 +1,5 @@
 ---
+title: "XSS Reflected with Only Custom Tags | PortSwigger"
 description: >-
   XSS Reflected with Only Custom Tags notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# XSS Reflected with Only Custom Tags
+# XSS Reflected with Only Custom Tags | PortSwigger
 
 ### Reflected XSS Into HTML Context with All Tags Blocked Except Custom Ones
 

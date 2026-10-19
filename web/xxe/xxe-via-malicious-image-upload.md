@@ -1,4 +1,5 @@
 ---
+title: "XXE via Malicious Image Upload | PortSwigger"
 description: >-
   XXE via Malicious Image Upload notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: file-code
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# XXE via Malicious Image Upload
+# XXE via Malicious Image Upload | PortSwigger
 
 ### Exploiting XXE via Image File Upload
 

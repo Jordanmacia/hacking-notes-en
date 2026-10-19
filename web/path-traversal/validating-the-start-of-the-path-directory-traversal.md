@@ -1,4 +1,5 @@
 ---
+title: "Validating the Start of the Path Directory Traversal | PortSwigger"
 description: >-
   Validating the Start of the Path Directory Traversal notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: folder-tree
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Validating the Start of the Path Directory Traversal
+# Validating the Start of the Path Directory Traversal | PortSwigger
 
 ### File Path Traversal, Validation of Start of Path
 

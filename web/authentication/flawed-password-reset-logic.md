@@ -1,4 +1,5 @@
 ﻿---
+title: "Flawed Logic in Password Reset | PortSwigger"
 description: >-
   Flawed Logic in Password Reset notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Flawed Logic in Password Reset
+# Flawed Logic in Password Reset | PortSwigger
 
 ### Password Reset Broken Logic
 

@@ -1,4 +1,5 @@
 ﻿---
+title: "Inconsistent Security Controls | PortSwigger"
 description: >-
   Inconsistent Security Controls notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: lightbulb
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Inconsistent Security Controls
+# Inconsistent Security Controls | PortSwigger
 
 ### Inconsistent Security Controls
 

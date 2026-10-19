@@ -1,4 +1,5 @@
 ---
+title: "Accidental Exposure of Private GraphQL Fields | PortSwigger"
 description: >-
   Accidental Exposure of Private GraphQL Fields notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: diagram-project
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Accidental Exposure of Private GraphQL Fields
+# Accidental Exposure of Private GraphQL Fields | PortSwigger
 
 ### Accidental Exposure of Private GraphQL Fields
 

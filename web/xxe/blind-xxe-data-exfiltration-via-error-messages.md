@@ -1,4 +1,5 @@
 ﻿---
+title: "XXE Blind Data Filtering via Error Messages | PortSwigger"
 description: >-
   XXE Blind Data Filtering via Error Messages notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: file-code
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# XXE Blind Data Filtering via Error Messages
+# XXE Blind Data Filtering via Error Messages | PortSwigger
 
 ### Exploiting Blind XXE to Retrieve Data via Error Messages
 

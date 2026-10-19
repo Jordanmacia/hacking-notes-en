@@ -1,4 +1,5 @@
 ﻿---
+title: "Unprotected Admin Functionality | PortSwigger"
 description: >-
   Unprotected Admin Functionality notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: user-lock
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Unprotected Admin Functionality
+# Unprotected Admin Functionality | PortSwigger
 
 ### Unprotected Admin Functionality
 

@@ -1,4 +1,5 @@
 ﻿---
+title: "Path Traversal Bypass via Double URL Decoding | PortSwigger"
 description: >-
   Path Traversal Bypass via Double URL Decoding notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: folder-tree
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Path Traversal Bypass via Double URL Decoding
+# Path Traversal Bypass via Double URL Decoding | PortSwigger
 
 ### File Path Traversal, Traversal Sequences Stripped with Superfluous URL-decode
 

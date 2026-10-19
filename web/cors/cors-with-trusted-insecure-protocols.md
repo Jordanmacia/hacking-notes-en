@@ -1,4 +1,5 @@
 ﻿---
+title: "CORS with Trusted Insecure Protocols | PortSwigger"
 description: >-
   CORS with Trusted Insecure Protocols notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: shuffle
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# CORS with Trusted Insecure Protocols
+# CORS with Trusted Insecure Protocols | PortSwigger
 
 ### CORS Vulnerability with Trusted Insecure Protocols
 

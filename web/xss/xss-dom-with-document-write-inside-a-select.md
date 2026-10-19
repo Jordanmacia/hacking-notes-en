@@ -1,4 +1,5 @@
 ---
+title: "XSS DOM with document.write Inside a Select | PortSwigger"
 description: >-
   XSS DOM with document.write Inside a Select notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# XSS DOM with document.write Inside a Select
+# XSS DOM with document.write Inside a Select | PortSwigger
 
 ### DOM XSS in document.write Sink Using Source location.search Inside a Select Element
 

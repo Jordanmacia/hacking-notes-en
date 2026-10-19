@@ -1,4 +1,5 @@
 ---
+title: "XSS with Blocked Events and href Attributes | PortSwigger"
 description: >-
   XSS with Blocked Events and href Attributes notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# XSS with Blocked Events and href Attributes
+# XSS with Blocked Events and href Attributes | PortSwigger
 
 ### Reflected XSS with Event Handlers and href Attributes Blocked
 

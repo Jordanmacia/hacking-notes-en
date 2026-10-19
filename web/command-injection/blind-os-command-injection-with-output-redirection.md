@@ -1,4 +1,5 @@
 ﻿---
+title: "Blind OS Command Injection with Output Redirection | PortSwigger"
 description: >-
   Blind OS Command Injection with Output Redirection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: terminal
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Blind OS Command Injection with Output Redirection
+# Blind OS Command Injection with Output Redirection | PortSwigger
 
 ### Blind OS Command Injection with Output Redirection
 

@@ -1,4 +1,5 @@
 ---
+title: "Custom String for a PHP Deserialization Gadget Chain | PortSwigger"
 description: >-
   Custom String for a PHP Deserialization Gadget Chain notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: box-open
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Custom String for a PHP Deserialization Gadget Chain
+# Custom String for a PHP Deserialization Gadget Chain | PortSwigger
 
 ### Developing a Custom Gadget Chain for PHP Deserialization
 

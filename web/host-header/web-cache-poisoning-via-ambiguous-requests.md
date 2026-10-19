@@ -1,4 +1,5 @@
 ﻿---
+title: "Web Cache Poisoning via Ambiguous Requests | PortSwigger"
 description: >-
   Web Cache Poisoning via Ambiguous Requests notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: globe
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Web Cache Poisoning via Ambiguous Requests
+# Web Cache Poisoning via Ambiguous Requests | PortSwigger
 
 ### Web Cache Poisoning via Ambiguous Requests
 

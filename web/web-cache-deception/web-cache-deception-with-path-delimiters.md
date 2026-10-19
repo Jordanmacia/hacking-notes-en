@@ -1,4 +1,5 @@
 ﻿---
+title: "Web Cache Deception with Path Delimiters | PortSwigger"
 description: >-
   Web Cache Deception with Path Delimiters notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: shield-halved
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Web Cache Deception with Path Delimiters
+# Web Cache Deception with Path Delimiters | PortSwigger
 
 ### Exploiting Path Delimiters for Web Cache Deception
 

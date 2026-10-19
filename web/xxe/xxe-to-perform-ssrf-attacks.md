@@ -1,4 +1,5 @@
 ---
+title: "XXE to Perform SSRF Attacks | PortSwigger"
 description: >-
   XXE to Perform SSRF Attacks notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: file-code
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# XXE to Perform SSRF Attacks
+# XXE to Perform SSRF Attacks | PortSwigger
 
 ### Exploiting XXE to Perform SSRF Attacks
 

@@ -1,4 +1,5 @@
 ﻿---
+title: "SSRF via OpenID Dynamic Client Registration | PortSwigger"
 description: >-
   SSRF via OpenID Dynamic Client Registration notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# SSRF via OpenID Dynamic Client Registration
+# SSRF via OpenID Dynamic Client Registration | PortSwigger
 
 ### SSRF via OpenID Dynamic Client Registration
 

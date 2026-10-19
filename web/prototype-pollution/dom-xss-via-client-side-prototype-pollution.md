@@ -1,4 +1,5 @@
 ﻿---
+title: "DOM XSS via Client-Side Prototype Pollution | PortSwigger"
 description: >-
   DOM XSS via Client-Side Prototype Pollution notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code-branch
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# DOM XSS via Client-Side Prototype Pollution
+# DOM XSS via Client-Side Prototype Pollution | PortSwigger
 
 #### DOM XSS via Client-side Prototype Pollution
 

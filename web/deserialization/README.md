@@ -1,4 +1,5 @@
 ---
+title: "PortSwigger Deserialization Labs: Objects and Gadget Chains"
 description: >-
   Insecure deserialization, serialized object tampering, gadget chains, PHAR,
   Java, PHP, Ruby, and object injection.
@@ -34,7 +35,7 @@ tags:
   - and-object-injection
 ---
 
-# Insecure Deserialization
+# PortSwigger Deserialization Labs: Objects and Gadget Chains
 
 Deserialization notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

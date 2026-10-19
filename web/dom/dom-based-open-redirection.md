@@ -1,4 +1,5 @@
 ﻿---
+title: "DOM-Based Open Redirect | PortSwigger"
 description: >-
   DOM-Based Open Redirect notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code-branch
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# DOM-Based Open Redirect
+# DOM-Based Open Redirect | PortSwigger
 
 ### DOM-based Open Redirection
 

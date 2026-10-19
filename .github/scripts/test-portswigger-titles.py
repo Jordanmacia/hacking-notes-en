@@ -1,0 +1,95 @@
+"""Regression checks for the title migration; never execute page examples."""
+
+import hashlib
+import importlib.util
+import json
+from pathlib import Path
+import tempfile
+import unittest
+
+
+spec = importlib.util.spec_from_file_location('titles', Path(__file__).with_name('check-portswigger-titles.py'))
+titles = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(titles)
+
+
+class TitleChecks(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        self.root = Path(self.temp.name)
+        self.page = self.root / 'web/example.md'
+        self.page.parent.mkdir()
+        self.original = ('---\ndescription: Example\nicon: code\n---\n'
+                         '# Example\n\n<i class="fa-code" style="color:$warning;">:code:</i>\n'
+                         '```text\noriginal example\n```\n')
+        self.full = 'Example Lab: Payload Testing | PortSwigger'
+        revised = self.original.replace('---\n', '---\ntitle: ' + json.dumps(self.full) + '\n', 1)
+        self.write(self.page, revised.replace('# Example\n', '# ' + self.full + '\n'))
+        self.manifest = {'version': 1, 'pages': [{
+            'file': 'web/example.md', 'title': self.full, 'linkTitle': 'Example',
+            'routeAliases': ['web/example'],
+            'unchangedContentSha256': hashlib.sha256(titles.normalized_content(self.original).encode()).hexdigest(),
+        }]}
+        self.manifest_path = self.root / '.github/portswigger/page-titles.json'
+        self.manifest_path.parent.mkdir(parents=True)
+        self.write(self.manifest_path, json.dumps(self.manifest))
+        self.summary = self.root / 'SUMMARY.md'
+        self.write(self.summary, '* [' + self.full + '](web/example.md "Example")\n')
+        self.config = self.root / '.gitbook.yaml'
+        self.write(self.config, 'redirects:\n  web/example: web/example.md\n')
+
+    @staticmethod
+    def write(path, text):
+        path.write_bytes(text.encode('utf-8'))
+
+    def test_valid_split_titles_and_crlf(self):
+        self.assertEqual(titles.validate(self.root), [])
+        self.write(self.page, self.page.read_text(encoding='utf-8').replace('\n', '\r\n'))
+        self.assertEqual(titles.validate(self.root), [])
+
+    def test_existing_utf8_bom_is_preserved(self):
+        self.write(self.page, '\ufeff' + self.page.read_text(encoding='utf-8'))
+        self.manifest['pages'][0]['unchangedContentSha256'] = hashlib.sha256(
+            titles.normalized_content('\ufeff' + self.original).encode()
+        ).hexdigest()
+        self.write(self.manifest_path, json.dumps(self.manifest))
+        self.assertEqual(titles.validate(self.root), [])
+        self.write(self.page, self.page.read_text(encoding='utf-8').replace('\n', '\r\n'))
+        self.assertEqual(titles.validate(self.root), [])
+
+    def test_commands_colors_and_card_text_cannot_change(self):
+        text = self.page.read_text(encoding='utf-8')
+        for old, new in [('original example', 'changed example'), ('$warning', 'blue'), (':code:', ':bug:')]:
+            self.write(self.page, text.replace(old, new))
+            with self.subTest(change=old):
+                self.assertIn('Non-title content changed: web/example.md', titles.validate(self.root))
+
+    def test_short_label_is_required_and_preserved(self):
+        original = self.summary.read_text(encoding='utf-8')
+        for changed in [original.replace(' "Example"', ''), original.replace('"Example"', '"Long navigation label"')]:
+            self.write(self.summary, changed)
+            self.assertTrue(any('Page/link title mismatch' in error for error in titles.validate(self.root)))
+
+    def test_heading_must_match_frontmatter_and_catalog(self):
+        self.write(self.page, self.page.read_text(encoding='utf-8').replace('# ' + self.full, '# Different title'))
+        self.assertTrue(any('Frontmatter/H1' in error for error in titles.validate(self.root)))
+
+    def test_lost_duplicate_and_wrong_aliases_fail(self):
+        for config in ['redirects:\n', 'redirects:\n  web/example: web/other.md\n',
+                       'redirects:\n  web/example: web/example.md\n  web/example: web/example.md\n']:
+            self.write(self.config, config)
+            self.assertTrue(titles.validate(self.root))
+
+    def test_missing_extra_and_duplicate_pages_fail(self):
+        self.write(self.root / 'web/unlisted.md', self.original)
+        self.assertIn('Manifest and PortSwigger Markdown coverage differ', titles.validate(self.root))
+        (self.root / 'web/unlisted.md').unlink()
+        self.manifest['pages'].append(dict(self.manifest['pages'][0]))
+        self.write(self.manifest_path, json.dumps(self.manifest))
+        self.assertTrue(any('duplicate title' in error for error in titles.validate(self.root)))
+        self.assertTrue(any('SUMMARY must contain exactly one' in error for error in titles.validate(self.root)))
+
+
+if __name__ == '__main__':
+    unittest.main()

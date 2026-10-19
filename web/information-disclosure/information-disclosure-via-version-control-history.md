@@ -1,4 +1,5 @@
 ---
+title: "Information Disclosure via Version Control History | PortSwigger"
 description: >-
   Information Disclosure via Version Control History notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: eye
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Information Disclosure via Version Control History
+# Information Disclosure via Version Control History | PortSwigger
 
 ### Information Disclosure in Version Control History
 

@@ -1,4 +1,5 @@
 ---
+title: "Parameter Cloaking | PortSwigger"
 description: >-
   Parameter Cloaking notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: face-woozy
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Parameter Cloaking
+# Parameter Cloaking | PortSwigger
 
 ### Parameter Cloaking
 

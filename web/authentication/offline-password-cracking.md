@@ -1,4 +1,5 @@
 ﻿---
+title: "Offline Password Cracking | PortSwigger"
 description: >-
   Offline Password Cracking notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Offline Password Cracking
+# Offline Password Cracking | PortSwigger
 
 ### Offline Password Cracking
 

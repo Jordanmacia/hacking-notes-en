@@ -1,4 +1,5 @@
 ---
+title: "Low-Level Logic Failure | PortSwigger"
 description: >-
   Low-Level Logic Failure notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: lightbulb
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Low-Level Logic Failure
+# Low-Level Logic Failure | PortSwigger
 
 ### Flawed Enforcement of Business Rules
 

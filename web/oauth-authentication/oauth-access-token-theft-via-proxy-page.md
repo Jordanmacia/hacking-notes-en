@@ -1,4 +1,5 @@
 ---
+title: "OAuth Access Token Theft via Proxy Page | PortSwigger"
 description: >-
   OAuth Access Token Theft via Proxy Page notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# OAuth Access Token Theft via Proxy Page
+# OAuth Access Token Theft via Proxy Page | PortSwigger
 
 ### Stealing OAuth Access Tokens via a Proxy Page
 

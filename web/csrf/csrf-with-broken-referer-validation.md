@@ -1,4 +1,5 @@
 ﻿---
+title: "CSRF with Broken Referer Validation | PortSwigger"
 description: >-
   CSRF with Broken Referer Validation notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: repeat
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# CSRF with Broken Referer Validation
+# CSRF with Broken Referer Validation | PortSwigger
 
 ### CSRF with Broken Referer Validation
 

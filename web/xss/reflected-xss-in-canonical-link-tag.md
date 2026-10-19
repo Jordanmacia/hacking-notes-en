@@ -1,4 +1,5 @@
 ﻿---
+title: "XSS Reflected in the Canonical Tag | PortSwigger"
 description: >-
   XSS Reflected in the Canonical Tag notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# XSS Reflected in the Canonical Tag
+# XSS Reflected in the Canonical Tag | PortSwigger
 
 ### Reflected XSS in Canonical Link Tag
 

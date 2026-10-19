@@ -1,4 +1,5 @@
 ﻿---
+title: "Web Cache Poisoning via HTTP Request Smuggling | PortSwigger"
 description: >-
   Web Cache Poisoning via HTTP Request Smuggling notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Web Cache Poisoning via HTTP Request Smuggling
+# Web Cache Poisoning via HTTP Request Smuggling | PortSwigger
 
 ### Exploiting HTTP Request Smuggling to Perform Web Cache Poisoning
 

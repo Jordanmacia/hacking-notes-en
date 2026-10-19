@@ -1,4 +1,5 @@
 ---
+title: "DOM-Based Cookie Manipulation | PortSwigger"
 description: >-
   DOM-Based Cookie Manipulation notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code-branch
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# DOM-Based Cookie Manipulation
+# DOM-Based Cookie Manipulation | PortSwigger
 
 ### DOM-based Cookie Manipulation
 

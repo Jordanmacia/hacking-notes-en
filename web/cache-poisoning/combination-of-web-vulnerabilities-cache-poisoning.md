@@ -1,4 +1,5 @@
 ---
+title: "Combination of Web Vulnerabilities Cache Poisoning | PortSwigger"
 description: >-
   Combination of Web Vulnerabilities Cache Poisoning notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: face-woozy
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Combination of Web Vulnerabilities Cache Poisoning
+# Combination of Web Vulnerabilities Cache Poisoning | PortSwigger
 
 ### Combining Web Cache Poisoning Vulnerabilities
 

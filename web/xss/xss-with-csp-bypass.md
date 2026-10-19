@@ -1,4 +1,5 @@
 ﻿---
+title: "XSS with CSP and Bypass Technique | PortSwigger"
 description: >-
   XSS with CSP and Bypass Technique notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# XSS with CSP and Bypass Technique
+# XSS with CSP and Bypass Technique | PortSwigger
 
 ### Reflected XSS Protected by CSP, with CSP Bypass
 

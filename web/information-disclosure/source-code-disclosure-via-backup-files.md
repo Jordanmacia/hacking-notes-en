@@ -1,4 +1,5 @@
 ﻿---
+title: "Source Code Disclosure via Backup Files | PortSwigger"
 description: >-
   Source Code Disclosure via Backup Files notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: eye
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Source Code Disclosure via Backup Files
+# Source Code Disclosure via Backup Files | PortSwigger
 
 ### Source Code Disclosure via Backup Files
 

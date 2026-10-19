@@ -1,4 +1,5 @@
 ---
+title: "JWT Authentication Bypass via JKU Parameter Injection | PortSwigger"
 description: >-
   JWT Authentication Bypass via JKU Parameter Injection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: id-card
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# JWT Authentication Bypass via JKU Parameter Injection
+# JWT Authentication Bypass via JKU Parameter Injection | PortSwigger
 
 ### JWT Authentication Bypass via JKU Header Injection
 

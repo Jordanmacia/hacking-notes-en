@@ -1,4 +1,5 @@
 ---
+title: "PortSwigger Essential Skills Labs: Burp Suite Testing Workflows"
 description: >-
   Burp Suite workflow, targeted scanning, non-standard data analysis, browser
   testing, and PortSwigger lab methodology.
@@ -31,7 +32,7 @@ tags:
   - and-portswigger-lab-methodology
 ---
 
-# Essential Skills
+# PortSwigger Essential Skills Labs: Burp Suite Testing Workflows
 
 Essential Skills notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

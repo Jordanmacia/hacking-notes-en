@@ -1,4 +1,5 @@
 ﻿---
+title: "DOM XSS with innerHTML and location.search | PortSwigger"
 description: >-
   DOM XSS with innerHTML and location.search notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# DOM XSS with innerHTML and location.search
+# DOM XSS with innerHTML and location.search | PortSwigger
 
 ### DOM XSS in InnerHTML Sink Using Source location.search
 

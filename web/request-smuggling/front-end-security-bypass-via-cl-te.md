@@ -1,4 +1,5 @@
 ---
+title: "Front-End Security Bypass via CL.TE | PortSwigger"
 description: >-
   Front-End Security Bypass via CL.TE notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Front-End Security Bypass via CL.TE
+# Front-End Security Bypass via CL.TE | PortSwigger
 
 ### Exploiting HTTP Request Smuggling to Bypass Front-end Security Controls, CL.TE Vulnerability
 

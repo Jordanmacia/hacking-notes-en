@@ -1,4 +1,5 @@
 ---
+title: "Client-Side Prototype Pollution via Browser APIs | PortSwigger"
 description: >-
   Client-Side Prototype Pollution via Browser APIs notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code-branch
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Client-Side Prototype Pollution via Browser APIs
+# Client-Side Prototype Pollution via Browser APIs | PortSwigger
 
 ### Client-Side Prototype Pollution Using Browser APIs
 

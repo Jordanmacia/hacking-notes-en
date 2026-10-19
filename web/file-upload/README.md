@@ -1,4 +1,5 @@
 ---
+title: "PortSwigger File Upload Labs: Web Shells and Validation Bypasses"
 description: >-
   File upload bypass, web shell upload, race conditions, validation bypass, and
   server-side execution.
@@ -31,7 +32,7 @@ tags:
   - and-server-side-execution
 ---
 
-# File Upload
+# PortSwigger File Upload Labs: Web Shells and Validation Bypasses
 
 File Upload notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

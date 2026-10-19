@@ -1,4 +1,5 @@
 ---
+title: "User ID Controlled by Unpredictable GUID Parameter | PortSwigger"
 description: >-
   User ID Controlled by Unpredictable GUID Parameter notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: user-lock
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# User ID Controlled by Unpredictable GUID Parameter
+# User ID Controlled by Unpredictable GUID Parameter | PortSwigger
 
 #### User ID Controlled by Parameter
 

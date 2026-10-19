@@ -1,4 +1,5 @@
 ﻿---
+title: "Analysis of Non-standard Data Structures | PortSwigger"
 description: >-
   Analysis of Non-standard Data Structures notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: suitcase
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Analysis of Non-standard Data Structures
+# Analysis of Non-standard Data Structures | PortSwigger
 
 ### Scanning Non-standard Data Structures
 

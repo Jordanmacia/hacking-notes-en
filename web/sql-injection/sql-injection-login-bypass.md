@@ -1,4 +1,5 @@
 ﻿---
+title: "SQL Injection Login Bypass | PortSwigger"
 description: >-
   SQL Injection Login Bypass notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# SQL Injection Login Bypass
+# SQL Injection Login Bypass | PortSwigger
 
 ### SQL Injection Vulnerability Allowing Login Bypass
 

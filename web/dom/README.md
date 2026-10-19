@@ -1,4 +1,5 @@
 ---
+title: "PortSwigger DOM Vulnerability Labs: Sources, Sinks and DOM XSS"
 description: >-
   DOM XSS, DOM clobbering, Web Messages, open redirects, cookie manipulation,
   sinks, and sources.
@@ -33,7 +34,7 @@ tags:
   - and-sources
 ---
 
-# DOM Vulnerabilities
+# PortSwigger DOM Vulnerability Labs: Sources, Sinks and DOM XSS
 
 DOM Vulnerabilities notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

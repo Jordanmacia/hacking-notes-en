@@ -1,4 +1,5 @@
 ---
+title: "SameSite Strict Bypass via Sibling Domain | PortSwigger"
 description: >-
   SameSite Strict Bypass via Sibling Domain notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: repeat
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# SameSite Strict Bypass via Sibling Domain
+# SameSite Strict Bypass via Sibling Domain | PortSwigger
 
 ### SameSite Strict Bypass via Sibling Domain
 

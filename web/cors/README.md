@@ -1,4 +1,5 @@
 ---
+title: "PortSwigger CORS Labs: Origin Validation and Credential Attacks"
 description: >-
   CORS misconfiguration, origin reflection, null origin trust, insecure
   protocols, and cross-origin credential theft.
@@ -31,7 +32,7 @@ tags:
   - and-cross-origin-credential-theft
 ---
 
-# CORS
+# PortSwigger CORS Labs: Origin Validation and Credential Attacks
 
 CORS notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

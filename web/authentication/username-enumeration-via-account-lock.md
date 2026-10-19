@@ -1,4 +1,5 @@
 ﻿---
+title: "Username Enumeration via Account Lockout | PortSwigger"
 description: >-
   Username Enumeration via Account Lockout notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Username Enumeration via Account Lockout
+# Username Enumeration via Account Lockout | PortSwigger
 
 ### Username Enumeration via Account Lock
 

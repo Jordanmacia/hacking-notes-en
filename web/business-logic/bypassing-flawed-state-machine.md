@@ -1,4 +1,5 @@
 ﻿---
+title: "Bypass via Flawed State Machine | PortSwigger"
 description: >-
   Bypass via Flawed State Machine notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: lightbulb
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Bypass via Flawed State Machine
+# Bypass via Flawed State Machine | PortSwigger
 
 ### Authentication Bypass via Flawed State Machine
 

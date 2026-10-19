@@ -1,4 +1,5 @@
 ﻿---
+title: "User Role Controlled by a Parameter | PortSwigger"
 description: >-
   User Role Controlled by a Parameter notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: user-lock
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# User Role Controlled by a Parameter
+# User Role Controlled by a Parameter | PortSwigger
 
 ### User Role Controlled by Request Parameter
 

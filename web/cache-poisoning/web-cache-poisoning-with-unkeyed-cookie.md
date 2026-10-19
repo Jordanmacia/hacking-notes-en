@@ -1,4 +1,5 @@
 ---
+title: "Cache Poisoning with an Unkeyed Cookie | PortSwigger"
 description: >-
   Cache Poisoning with an Unkeyed Cookie notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: face-woozy
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Cache Poisoning with an Unkeyed Cookie
+# Cache Poisoning with an Unkeyed Cookie | PortSwigger
 
 ### Web Cache Poisoning with an Unkeyed Cookie
 

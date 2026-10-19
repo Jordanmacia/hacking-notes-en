@@ -1,4 +1,5 @@
 ---
+title: "PortSwigger OAuth Labs: Account Linking and Authentication Flaws"
 description: >-
   OAuth misconfiguration, implicit flow bypass, redirect_uri abuse, token theft,
   account hijacking, and OpenID SSRF.
@@ -32,7 +33,7 @@ tags:
   - and-openid-ssrf
 ---
 
-# OAuth Authentication
+# PortSwigger OAuth Labs: Account Linking and Authentication Flaws
 
 OAuth Authentication notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

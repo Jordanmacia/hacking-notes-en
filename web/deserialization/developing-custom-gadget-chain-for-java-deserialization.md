@@ -1,4 +1,5 @@
 ---
+title: "Developing a Custom Gadget Chain for Java Deserialization | PortSwigger"
 description: >-
   Developing a Custom Gadget Chain for Java Deserialization notes for
   PortSwigger Web Security Academy labs, including exploitation workflow,
@@ -24,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Developing a Custom Gadget Chain for Java Deserialization
+# Developing a Custom Gadget Chain for Java Deserialization | PortSwigger
 
 ### Developing a Custom Gadget Chain for Java Deserialization
 

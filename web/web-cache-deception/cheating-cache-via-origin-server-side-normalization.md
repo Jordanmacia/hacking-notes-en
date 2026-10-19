@@ -1,4 +1,5 @@
 ---
+title: "Cheating Cache via Origin Server Side Normalization | PortSwigger"
 description: >-
   Cheating Cache via Origin Server Side Normalization notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: shield-halved
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Cheating Cache via Origin Server Side Normalization
+# Cheating Cache via Origin Server Side Normalization | PortSwigger
 
 ### Exploiting Origin Server Normalization for Web Cache Deception
 

@@ -1,4 +1,5 @@
 ---
+title: "XXE Reusing a Local DTD to Extract Data | PortSwigger"
 description: >-
   XXE Reusing a Local DTD to Extract Data notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: file-code
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# XXE Reusing a Local DTD to Extract Data
+# XXE Reusing a Local DTD to Extract Data | PortSwigger
 
 ### Exploiting XXE to Retrieve Data by Repurposing a Local DTD
 

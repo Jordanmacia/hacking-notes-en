@@ -1,4 +1,5 @@
 ---
+title: "Stored XSS in an Anchor href with Encoded Quotes | PortSwigger"
 description: >-
   Stored XSS in an Anchor href with Encoded Quotes notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Stored XSS in an Anchor href with Encoded Quotes
+# Stored XSS in an Anchor href with Encoded Quotes | PortSwigger
 
 ### Stored XSS Into Anchor href Attribute with Double Quotes HTML-encoded
 

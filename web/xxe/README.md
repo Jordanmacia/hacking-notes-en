@@ -1,4 +1,5 @@
 ---
+title: "PortSwigger XXE Labs: File Reads, SSRF and Blind Exfiltration"
 description: >-
   XML external entity injection, file read, SSRF via XXE, blind XXE, OOB
   exfiltration, local DTD reuse, and XInclude.
@@ -33,7 +34,7 @@ tags:
   - and-xinclude
 ---
 
-# XXE Injection
+# PortSwigger XXE Labs: File Reads, SSRF and Blind Exfiltration
 
 XXE notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

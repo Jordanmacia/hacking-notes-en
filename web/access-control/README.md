@@ -1,4 +1,5 @@
 ---
+title: "PortSwigger Access Control Labs: IDOR and Authorization Bypasses"
 description: >-
   Broken access control, IDOR, privilege escalation, role manipulation,
   authorization bypass, and admin panel exposure.
@@ -32,7 +33,7 @@ tags:
   - and-admin-panel-exposure
 ---
 
-# Access Control
+# PortSwigger Access Control Labs: IDOR and Authorization Bypasses
 
 Access Control notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

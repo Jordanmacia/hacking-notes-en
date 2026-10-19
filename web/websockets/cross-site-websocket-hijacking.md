@@ -1,4 +1,5 @@
 ﻿---
+title: "Cross-Site WebSocket Hijacking | PortSwigger"
 description: >-
   Cross-Site WebSocket Hijacking notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: plug
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Cross-Site WebSocket Hijacking
+# Cross-Site WebSocket Hijacking | PortSwigger
 
 ### Cross-site WebSocket Hijacking
 

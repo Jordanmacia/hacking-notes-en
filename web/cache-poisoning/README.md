@@ -1,4 +1,5 @@
 ---
+title: "PortSwigger Web Cache Poisoning Labs: Headers and Cache Keys"
 description: >-
   Web cache poisoning, cache key injection, unkeyed headers, unkeyed cookies,
   parameter cloaking, and cache-based XSS.
@@ -32,7 +33,7 @@ tags:
   - and-cache-based-xss
 ---
 
-# Web Cache Poisoning
+# PortSwigger Web Cache Poisoning Labs: Headers and Cache Keys
 
 Web Cache Poisoning notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

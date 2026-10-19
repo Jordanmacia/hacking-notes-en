@@ -1,4 +1,5 @@
 ---
+title: "Stored XSS in HTML Context without Encoding | PortSwigger"
 description: >-
   Stored XSS in HTML Context without Encoding notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Stored XSS in HTML Context without Encoding
+# Stored XSS in HTML Context without Encoding | PortSwigger
 
 ### Stored XSS Into HTML Context with Nothing Encoded
 

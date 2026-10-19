@@ -1,4 +1,5 @@
 ---
+title: "PortSwigger LLM Web Attack Labs: Prompt Injection and Data Access"
 description: >-
   Prompt injection, insecure LLM tool use, excessive agency, output handling
   flaws, and LLM API exploitation.
@@ -31,7 +32,7 @@ tags:
   - and-llm-api-exploitation
 ---
 
-# LLM Web Attacks
+# PortSwigger LLM Web Attack Labs: Prompt Injection and Data Access
 
 LLM Web Attacks notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

@@ -1,4 +1,5 @@
 ﻿---
+title: "Basic SSRF Against an Internal System | PortSwigger"
 description: >-
   Basic SSRF Against an Internal System notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: server
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Basic SSRF Against an Internal System
+# Basic SSRF Against an Internal System | PortSwigger
 
 ## Basic SSRF Against Another Back-end System
 

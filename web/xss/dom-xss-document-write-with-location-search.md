@@ -1,4 +1,5 @@
 ﻿---
+title: "XSS DOM document.write with location.search | PortSwigger"
 description: >-
   XSS DOM document.write with location.search notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# XSS DOM document.write with location.search
+# XSS DOM document.write with location.search | PortSwigger
 
 ### DOM XSS in document.write Sink Using Source location.search
 

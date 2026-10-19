@@ -1,4 +1,5 @@
 ﻿---
+title: "Cache Poisoning via Abnormal Get Request | PortSwigger"
 description: >-
   Cache Poisoning via Abnormal Get Request notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: face-woozy
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Cache Poisoning via Abnormal Get Request
+# Cache Poisoning via Abnormal Get Request | PortSwigger
 
 ### Web Cache Poisoning via a Fat GET Request
 

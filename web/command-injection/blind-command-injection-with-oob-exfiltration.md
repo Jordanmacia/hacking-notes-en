@@ -1,4 +1,5 @@
 ﻿---
+title: "Blind Command Injection with OOB Exfiltration | PortSwigger"
 description: >-
   Blind Command Injection with OOB Exfiltration notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: terminal
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Blind Command Injection with OOB Exfiltration
+# Blind Command Injection with OOB Exfiltration | PortSwigger
 
 ### Blind OS Command Injection with Out-of-band Interaction
 

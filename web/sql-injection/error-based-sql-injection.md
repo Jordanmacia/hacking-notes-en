@@ -1,4 +1,5 @@
 ---
+title: "Error-Based SQL Injection | PortSwigger"
 description: >-
   Error-Based SQL Injection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Error-Based SQL Injection
+# Error-Based SQL Injection | PortSwigger
 
 ### Visible Error-based SQL Injection
 

@@ -1,4 +1,5 @@
 ﻿---
+title: "Brute Forcing a Persistent Session Cookie | PortSwigger"
 description: >-
   Brute Forcing a Persistent Session Cookie notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Brute Forcing a Persistent Session Cookie
+# Brute Forcing a Persistent Session Cookie | PortSwigger
 
 ### Brute-forcing a Stay-logged-in Cookie
 

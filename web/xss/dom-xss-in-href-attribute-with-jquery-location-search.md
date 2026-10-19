@@ -1,4 +1,5 @@
 ---
+title: "DOM XSS in an href Attribute with jQuery and location.search | PortSwigger"
 description: >-
   DOM XSS in an href Attribute with jQuery and location.search notes for
   PortSwigger Web Security Academy labs, including exploitation workflow,
@@ -24,7 +25,7 @@ layout:
     visible: true
 ---
 
-# DOM XSS in an href Attribute with jQuery and location.search
+# DOM XSS in an href Attribute with jQuery and location.search | PortSwigger
 
 ### DOM XSS in JQuery Anchor href Attribute Sink Using location.search Source
 

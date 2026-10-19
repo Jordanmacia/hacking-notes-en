@@ -1,4 +1,5 @@
 ---
+title: "Non-Oracle Database Enumeration | PortSwigger"
 description: >-
   Non-Oracle Database Enumeration notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Non-Oracle Database Enumeration
+# Non-Oracle Database Enumeration | PortSwigger
 
 ### SQL Injection Attack, Listing the Database Contents on Non-Oracle Databases
 

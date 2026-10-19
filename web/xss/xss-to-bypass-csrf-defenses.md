@@ -1,4 +1,5 @@
 ---
+title: "XSS to Bypass CSRF Defenses | PortSwigger"
 description: >-
   XSS to Bypass CSRF Defenses notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# XSS to Bypass CSRF Defenses
+# XSS to Bypass CSRF Defenses | PortSwigger
 
 ### Exploiting XSS to Bypass CSRF Defenses
 

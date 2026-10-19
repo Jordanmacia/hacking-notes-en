@@ -1,4 +1,5 @@
 ﻿---
+title: "SSTI in a Sandbox Environment | PortSwigger"
 description: >-
   SSTI in a Sandbox Environment notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: brackets-curly
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# SSTI in a Sandbox Environment
+# SSTI in a Sandbox Environment | PortSwigger
 
 ### Server-side Template Injection in a Sandboxed Environment
 

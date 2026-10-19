@@ -1,4 +1,5 @@
 ﻿---
+title: "Bypassing Access Control Based on HTTP Method | PortSwigger"
 description: >-
   Bypassing Access Control Based on HTTP Method notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: user-lock
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Bypassing Access Control Based on HTTP Method
+# Bypassing Access Control Based on HTTP Method | PortSwigger
 
 ### Method-based Access Control Can Be Circumvented
 

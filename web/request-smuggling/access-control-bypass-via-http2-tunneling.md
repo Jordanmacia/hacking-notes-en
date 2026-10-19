@@ -1,4 +1,5 @@
 ﻿---
+title: "Access Control Bypass via HTTP/2 Tunneling | PortSwigger"
 description: >-
   Access Control Bypass via HTTP/2 Tunneling notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Access Control Bypass via HTTP/2 Tunneling
+# Access Control Bypass via HTTP/2 Tunneling | PortSwigger
 
 ### Bypassing Access Controls via HTTP/2 Request Tunnelling
 

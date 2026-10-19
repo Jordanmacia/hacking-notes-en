@@ -1,4 +1,5 @@
 ---
+title: "Queue Poisoning with H2.TE | PortSwigger"
 description: >-
   Queue Poisoning with H2.TE notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Queue Poisoning with H2.TE
+# Queue Poisoning with H2.TE | PortSwigger
 
 ### Response Queue Poisoning via H2.TE Request Smuggling
 

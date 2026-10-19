@@ -1,4 +1,5 @@
 ---
+title: "Path Traversal Bypass with Null Byte and Extension Validation | PortSwigger"
 description: >-
   Path Traversal Bypass with Null Byte and Extension Validation notes for
   PortSwigger Web Security Academy labs, including exploitation workflow,
@@ -24,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Path Traversal Bypass with Null Byte and Extension Validation
+# Path Traversal Bypass with Null Byte and Extension Validation | PortSwigger
 
 ### File Path Traversal, Validation of File Extension with Null Byte Bypass
 

@@ -1,4 +1,5 @@
 ﻿---
+title: "Web Cache Poisoning via a Fat GET Request | PortSwigger"
 description: >-
   Web Cache Poisoning via a Fat GET Request notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: face-woozy
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Web Cache Poisoning via a Fat GET Request
+# Web Cache Poisoning via a Fat GET Request | PortSwigger
 
 ### Web Cache Poisoning via a Fat GET Request
 

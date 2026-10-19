@@ -1,4 +1,5 @@
 ﻿---
+title: "Basic Path Traversal | PortSwigger"
 description: >-
   Basic Path Traversal notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: folder-tree
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Basic Path Traversal
+# Basic Path Traversal | PortSwigger
 
 ### File Path Traversal, Simple Case
 

@@ -1,4 +1,5 @@
 ---
+title: "BSCP Practice Exam 1 Writeup and Walkthrough | PortSwigger"
 description: >-
   BSCP Practice Exam 1 Writeup notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: shield
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# BSCP Practice Exam 1 Writeup
+# BSCP Practice Exam 1 Writeup and Walkthrough | PortSwigger
 
 {% embed URL="https://portswigger.net/web-security/certification/practice-exam#ready-to-take-a-practice-exam" %}
 

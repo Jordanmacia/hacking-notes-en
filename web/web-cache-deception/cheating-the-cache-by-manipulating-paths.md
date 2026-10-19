@@ -1,4 +1,5 @@
 ﻿---
+title: "Cheating the Cache by Manipulating Paths | PortSwigger"
 description: >-
   Cheating the Cache by Manipulating Paths notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: shield-halved
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Cheating the Cache by Manipulating Paths
+# Cheating the Cache by Manipulating Paths | PortSwigger
 
 ### Exploiting Path Mapping for Web Cache Deception
 

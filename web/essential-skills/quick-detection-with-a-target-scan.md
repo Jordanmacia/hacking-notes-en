@@ -1,4 +1,5 @@
 ﻿---
+title: "Quick Detection with a Target Scan | PortSwigger"
 description: >-
   Quick Detection with a Target Scan notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: suitcase
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Quick Detection with a Target Scan
+# Quick Detection with a Target Scan | PortSwigger
 
 ### Discovering Vulnerabilities Quickly with Targeted Scanning
 

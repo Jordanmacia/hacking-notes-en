@@ -1,4 +1,5 @@
 ﻿---
+title: "CL.0 Request Smuggling | PortSwigger"
 description: >-
   CL.0 Request Smuggling notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# CL.0 Request Smuggling
+# CL.0 Request Smuggling | PortSwigger
 
 ### 0.CL Request Smuggling
 

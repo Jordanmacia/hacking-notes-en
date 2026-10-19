@@ -1,4 +1,5 @@
 ---
+title: "CORS Null Origin Trusted | PortSwigger"
 description: >-
   CORS Null Origin Trusted notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: shuffle
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# CORS Null Origin Trusted
+# CORS Null Origin Trusted | PortSwigger
 
 ### CORS Vulnerability with Trusted Null Origin
 

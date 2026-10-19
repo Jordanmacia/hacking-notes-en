@@ -1,0 +1,26 @@
+name: Check PortSwigger titles
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'web/**'
+      - 'SUMMARY.md'
+      - '.gitbook.yaml'
+      - '.github/portswigger/**'
+      - '.github/scripts/check-portswigger-titles.py'
+      - '.github/scripts/test-portswigger-titles.py'
+      - '.github/workflows/portswigger-check.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify titles, navigation, routes and unchanged content
+        run: python3 .github/scripts/check-portswigger-titles.py
+      - name: Check migration safeguards
+        run: python3 .github/scripts/test-portswigger-titles.py

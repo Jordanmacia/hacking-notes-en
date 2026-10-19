@@ -1,4 +1,5 @@
 ---
+title: "PortSwigger JWT Labs: Signatures, Keys and Authentication Bypasses"
 description: >-
   JWT authentication bypass, algorithm confusion, weak keys, JWK injection, JKU
   injection, kid path traversal, and signature validation flaws.
@@ -33,7 +34,7 @@ tags:
   - and-signature-validation-flaws
 ---
 
-# JWT Attacks
+# PortSwigger JWT Labs: Signatures, Keys and Authentication Bypasses
 
 JWT Attacks notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

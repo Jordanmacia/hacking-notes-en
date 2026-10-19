@@ -1,4 +1,5 @@
 ﻿---
+title: "HTTP Request Smuggling by Hiding the TE Header | PortSwigger"
 description: >-
   HTTP Request Smuggling by Hiding the TE Header notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# HTTP Request Smuggling by Hiding the TE Header
+# HTTP Request Smuggling by Hiding the TE Header | PortSwigger
 
 ### HTTP Request Smuggling, Obfuscating the TE Header
 

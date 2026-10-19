@@ -1,4 +1,5 @@
 ﻿---
+title: "BSCP Certification Guide: PortSwigger Exam Preparation"
 description: >-
   BSCP Certification Practical Guide notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: shield
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# BSCP Certification Practical Guide
+# BSCP Certification Guide: PortSwigger Exam Preparation
 
 ### BSCP Certification - Cheat Sheet
 

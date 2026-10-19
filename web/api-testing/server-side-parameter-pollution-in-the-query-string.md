@@ -1,4 +1,5 @@
 ---
+title: "Server-side Parameter Pollution in the Query String | PortSwigger"
 description: >-
   Server-side Parameter Pollution in the Query String notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: plug
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Server-side Parameter Pollution in the Query String
+# Server-side Parameter Pollution in the Query String | PortSwigger
 
 ### Exploiting Server-side Parameter Pollution in a Query String
 

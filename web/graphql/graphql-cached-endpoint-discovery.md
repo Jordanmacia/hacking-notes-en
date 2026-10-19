@@ -1,4 +1,5 @@
 ﻿---
+title: "GraphQL Cached Endpoint Discovery | PortSwigger"
 description: >-
   GraphQL Cached Endpoint Discovery notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: diagram-project
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# GraphQL Cached Endpoint Discovery
+# GraphQL Cached Endpoint Discovery | PortSwigger
 
 ### Finding a Hidden GraphQL Endpoint
 

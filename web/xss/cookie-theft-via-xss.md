@@ -1,4 +1,5 @@
 ---
+title: "Cookie Theft via XSS | PortSwigger"
 description: >-
   Cookie Theft via XSS notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Cookie Theft via XSS
+# Cookie Theft via XSS | PortSwigger
 
 ### Exploiting Cross-site Scripting to Steal Cookies
 

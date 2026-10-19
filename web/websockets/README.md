@@ -1,4 +1,5 @@
 ---
+title: "PortSwigger WebSocket Labs: Message Injection and Hijacking"
 description: >-
   WebSocket testing, message manipulation, handshake abuse, cross-site WebSocket
   hijacking, and real-time application attacks.
@@ -31,7 +32,7 @@ tags:
   - and-real-time-application-attacks
 ---
 
-# WebSockets
+# PortSwigger WebSocket Labs: Message Injection and Hijacking
 
 WebSockets notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

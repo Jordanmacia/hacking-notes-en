@@ -1,4 +1,5 @@
 ﻿---
+title: "OAuth Login Bypass via Implicit Flow | PortSwigger"
 description: >-
   OAuth Login Bypass via Implicit Flow notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# OAuth Login Bypass via Implicit Flow
+# OAuth Login Bypass via Implicit Flow | PortSwigger
 
 ### Authentication Bypass via OAuth Implicit Flow
 

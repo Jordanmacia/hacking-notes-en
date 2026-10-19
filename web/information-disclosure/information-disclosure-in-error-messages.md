@@ -1,4 +1,5 @@
 ﻿---
+title: "Information Disclosure in Error Messages | PortSwigger"
 description: >-
   Information Disclosure in Error Messages notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: eye
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Information Disclosure in Error Messages
+# Information Disclosure in Error Messages | PortSwigger
 
 ### Information Disclosure in Error Messages
 

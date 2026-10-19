@@ -1,4 +1,5 @@
 ﻿---
+title: "SSRF with Whitelist-Based Filtering | PortSwigger"
 description: >-
   SSRF with Whitelist-Based Filtering notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: server
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# SSRF with Whitelist-Based Filtering
+# SSRF with Whitelist-Based Filtering | PortSwigger
 
 ### SSRF with Whitelist-based Input Filter
 

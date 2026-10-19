@@ -1,4 +1,5 @@
 ﻿---
+title: "Blind Command Injection with Time Delay | PortSwigger"
 description: >-
   Blind Command Injection with Time Delay notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: terminal
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Blind Command Injection with Time Delay
+# Blind Command Injection with Time Delay | PortSwigger
 
 ### Blind OS Command Injection with Output Redirection
 

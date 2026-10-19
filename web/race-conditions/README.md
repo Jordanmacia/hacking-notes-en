@@ -1,4 +1,5 @@
 ---
+title: "PortSwigger Race Condition Labs: Concurrent Request Exploitation"
 description: >-
   Race conditions, single-packet attacks, rate-limit bypass, partial
   construction races, time-sensitive flaws, and Burp Repeater workflows.
@@ -32,7 +33,7 @@ tags:
   - and-burp-repeater-workflows
 ---
 
-# Race Conditions
+# PortSwigger Race Condition Labs: Concurrent Request Exploitation
 
 Race Conditions notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

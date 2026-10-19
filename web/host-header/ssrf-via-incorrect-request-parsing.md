@@ -1,4 +1,5 @@
 ---
+title: "SSRF via Incorrect Parsing of Request | PortSwigger"
 description: >-
   SSRF via Incorrect Parsing of Request notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: globe
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# SSRF via Incorrect Parsing of Request
+# SSRF via Incorrect Parsing of Request | PortSwigger
 
 ### SSRF via Flawed Request Parsing
 

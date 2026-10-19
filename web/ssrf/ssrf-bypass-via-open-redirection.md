@@ -1,4 +1,5 @@
 ﻿---
+title: "SSRF Bypass via Open Redirect | PortSwigger"
 description: >-
   SSRF Bypass via Open Redirect notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: server
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# SSRF Bypass via Open Redirect
+# SSRF Bypass via Open Redirect | PortSwigger
 
 ### SSRF with Filter Bypass via Open Redirection Vulnerability
 

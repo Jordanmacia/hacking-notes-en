@@ -1,4 +1,5 @@
 ﻿---
+title: "AngularJS Sandbox Escape without Strings | PortSwigger"
 description: >-
   AngularJS Sandbox Escape without Strings notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# AngularJS Sandbox Escape without Strings
+# AngularJS Sandbox Escape without Strings | PortSwigger
 
 ### Reflected XSS with AngularJS Sandbox Escape without Strings
 

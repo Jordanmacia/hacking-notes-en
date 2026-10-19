@@ -1,4 +1,5 @@
 ﻿---
+title: "Fast Detection with Targeted Scanning | PortSwigger"
 description: >-
   Fast Detection with Targeted Scanning notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: suitcase
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Fast Detection with Targeted Scanning
+# Fast Detection with Targeted Scanning | PortSwigger
 
 ### Discovering Vulnerabilities Quickly with Targeted Scanning
 

@@ -1,4 +1,5 @@
 ﻿---
+title: "XSS Reflected in HTML with Blocked Tags | PortSwigger"
 description: >-
   XSS Reflected in HTML with Blocked Tags notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# XSS Reflected in HTML with Blocked Tags
+# XSS Reflected in HTML with Blocked Tags | PortSwigger
 
 ### Reflected XSS Into HTML Context with Most Tags and Attributes Blocked
 

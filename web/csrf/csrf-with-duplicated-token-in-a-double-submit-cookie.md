@@ -1,4 +1,5 @@
 ---
+title: "CSRF with Duplicated Token in a Double-Submit Cookie | PortSwigger"
 description: >-
   CSRF with Duplicated Token in a Double-Submit Cookie notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: repeat
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# CSRF with Duplicated Token in a Double-Submit Cookie
+# CSRF with Duplicated Token in a Double-Submit Cookie | PortSwigger
 
 ### CSRF Where Token Is Duplicated in Cookie
 

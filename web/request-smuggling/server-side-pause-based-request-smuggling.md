@@ -1,4 +1,5 @@
 ---
+title: "Server-Side Pause-Based Request Smuggling | PortSwigger"
 description: >-
   Server-Side Pause-Based Request Smuggling notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Server-Side Pause-Based Request Smuggling
+# Server-Side Pause-Based Request Smuggling | PortSwigger
 
 ### Server-side Pause-based Request Smuggling
 

@@ -1,4 +1,5 @@
 ---
+title: "Server-Side Prototype Pollution: Data Exfiltration | PortSwigger"
 description: >-
   Exfiltration of Sensitive Data via Server Side Prototype Pollution notes for
   PortSwigger Web Security Academy labs, including exploitation workflow,
@@ -24,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Exfiltration of Sensitive Data via Server Side Prototype Pollution
+# Server-Side Prototype Pollution: Data Exfiltration | PortSwigger
 
 ### Exfiltrating Sensitive Data via Server-side Prototype Pollution
 

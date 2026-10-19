@@ -1,4 +1,5 @@
 ﻿---
+title: "Blind XXE with Out-of-Band XML Parameter Entities | PortSwigger"
 description: >-
   Blind XXE with Out-of-Band XML Parameter Entities notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: file-code
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Blind XXE with Out-of-Band XML Parameter Entities
+# Blind XXE with Out-of-Band XML Parameter Entities | PortSwigger
 
 ### Blind XXE with Out-of-band Interaction via XML Parameter Entities
 

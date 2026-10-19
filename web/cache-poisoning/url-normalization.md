@@ -1,4 +1,5 @@
 ﻿---
+title: "URL Normalization | PortSwigger"
 description: >-
   URL Normalization notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: face-woozy
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# URL Normalization
+# URL Normalization | PortSwigger
 
 ### URL Normalization
 

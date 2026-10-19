@@ -1,4 +1,5 @@
 ﻿---
+title: "Cache Poisoning via an Unindexed Query String | PortSwigger"
 description: >-
   Cache Poisoning via an Unindexed Query String notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: face-woozy
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Cache Poisoning via an Unindexed Query String
+# Cache Poisoning via an Unindexed Query String | PortSwigger
 
 ### Web Cache Poisoning via an Unkeyed Query String
 

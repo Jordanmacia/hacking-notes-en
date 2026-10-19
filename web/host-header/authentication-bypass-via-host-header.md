@@ -1,4 +1,5 @@
 ---
+title: "Authentication Bypass via Host Header | PortSwigger"
 description: >-
   Authentication Bypass via Host Header notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: globe
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Authentication Bypass via Host Header
+# Authentication Bypass via Host Header | PortSwigger
 
 ### Host Header Authentication Bypass
 

@@ -1,4 +1,5 @@
 ---
+title: "PortSwigger Web Security Academy: Labs and BSCP Study Notes"
 description: >-
   PortSwigger Web Security Academy notes and BSCP study guide covering Burp
   Suite labs, web application vulnerabilities, exploitation techniques, payload
@@ -48,7 +49,7 @@ tags:
   - dom-vulnerabilities
 ---
 
-# Web Security - PortSwigger
+# PortSwigger Web Security Academy: Labs and BSCP Study Notes
 
 Use these PortSwigger Web Security Academy notes to study web application security testing and prepare for the Burp Suite Certified Practitioner (BSCP) exam. Explore Burp Suite workflows, vulnerability exploitation techniques, payload validation, and hands-on security labs.
 

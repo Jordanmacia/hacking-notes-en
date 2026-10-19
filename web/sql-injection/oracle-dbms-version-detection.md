@@ -1,4 +1,5 @@
 ---
+title: "Oracle DBMS Version Detection | PortSwigger"
 description: >-
   Oracle DBMS Version Detection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Oracle DBMS Version Detection
+# Oracle DBMS Version Detection | PortSwigger
 
 ### SQL Injection Attack, Querying the Database Type and Version on Oracle
 

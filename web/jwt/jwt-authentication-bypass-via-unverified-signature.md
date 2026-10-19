@@ -1,4 +1,5 @@
 ﻿---
+title: "JWT Authentication Bypass via Unverified Signature | PortSwigger"
 description: >-
   JWT Authentication Bypass via Unverified Signature notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: id-card
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# JWT Authentication Bypass via Unverified Signature
+# JWT Authentication Bypass via Unverified Signature | PortSwigger
 
 ### JWT Authentication Bypass via Unverified Signature
 

@@ -1,4 +1,5 @@
 ---
+title: "Injection Into Cache Key | PortSwigger"
 description: >-
   Injection Into Cache Key notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: face-woozy
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Injection Into Cache Key
+# Injection Into Cache Key | PortSwigger
 
 ### Cache Key Injection
 

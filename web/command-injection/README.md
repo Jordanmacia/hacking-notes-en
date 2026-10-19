@@ -1,4 +1,5 @@
 ---
+title: "PortSwigger OS Command Injection Labs: Blind and Output Attacks"
 description: >-
   OS command injection, blind command injection, time delays, output
   redirection, OOB detection, and command exfiltration.
@@ -32,7 +33,7 @@ tags:
   - and-command-exfiltration
 ---
 
-# OS Command Injection
+# PortSwigger OS Command Injection Labs: Blind and Output Attacks
 
 Command Injection notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

@@ -1,4 +1,5 @@
 ﻿---
+title: "Blind SSRF with Out-of-Band Detection | PortSwigger"
 description: >-
   Blind SSRF with Out-of-Band Detection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: server
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Blind SSRF with Out-of-Band Detection
+# Blind SSRF with Out-of-Band Detection | PortSwigger
 
 ### Blind SSRF with Out-of-band Detection
 

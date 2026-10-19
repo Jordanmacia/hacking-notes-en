@@ -1,4 +1,5 @@
 ﻿---
+title: "Overconfidence on the Client Side | PortSwigger"
 description: >-
   Overconfidence on the Client Side notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: lightbulb
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Overconfidence on the Client Side
+# Overconfidence on the Client Side | PortSwigger
 
 ### Excessive Trust in Client-side Controls
 

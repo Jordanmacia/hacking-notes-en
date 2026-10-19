@@ -1,4 +1,5 @@
 ﻿---
+title: "Inconsistent Management of Exceptional Entries | PortSwigger"
 description: >-
   Inconsistent Management of Exceptional Entries notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: lightbulb
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Inconsistent Management of Exceptional Entries
+# Inconsistent Management of Exceptional Entries | PortSwigger
 
 ### Inconsistent Handling of Exceptional Input
 

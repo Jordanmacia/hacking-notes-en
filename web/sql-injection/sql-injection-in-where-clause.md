@@ -1,4 +1,5 @@
 ﻿---
+title: "SQL Injection in the WHERE Clause | PortSwigger"
 description: >-
   SQL Injection in the WHERE Clause notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# SQL Injection in the WHERE Clause
+# SQL Injection in the WHERE Clause | PortSwigger
 
 ### SQL Injection Vulnerability in WHERE Clause Allowing Retrieval of Hidden Data
 

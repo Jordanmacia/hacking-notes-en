@@ -1,4 +1,5 @@
 ﻿---
+title: "Client-Side Desync | PortSwigger"
 description: >-
   Client-Side Desync notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Client-Side Desync
+# Client-Side Desync | PortSwigger
 
 ### Client-side Desync
 

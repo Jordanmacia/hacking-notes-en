@@ -1,4 +1,5 @@
 ---
+title: "PHAR Deserialization with Customized Chain | PortSwigger"
 description: >-
   PHAR Deserialization with Customized Chain notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: box-open
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# PHAR Deserialization with Customized Chain
+# PHAR Deserialization with Customized Chain | PortSwigger
 
 ### Using PHAR Deserialization to Deploy a Custom Gadget Chain
 

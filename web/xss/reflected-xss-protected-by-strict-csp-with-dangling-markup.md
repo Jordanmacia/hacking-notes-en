@@ -1,4 +1,5 @@
 ---
+title: "Reflected XSS: Strict CSP and Dangling Markup | PortSwigger"
 description: >-
   Reflected XSS Protected by a Very Strict CSP Attack by Dangling Markup notes
   for PortSwigger Web Security Academy labs, including exploitation workflow,
@@ -24,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Reflected XSS Protected by a Very Strict CSP Attack by Dangling Markup
+# Reflected XSS: Strict CSP and Dangling Markup | PortSwigger
 
 ### Reflected XSS Protected by Very Strict CSP, with Dangling Markup Attack
 

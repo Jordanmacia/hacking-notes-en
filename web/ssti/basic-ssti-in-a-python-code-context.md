@@ -1,4 +1,5 @@
 ---
+title: "Basic SSTI in a Python Code Context | PortSwigger"
 description: >-
   Basic SSTI in a Python Code Context notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: brackets-curly
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Basic SSTI in a Python Code Context
+# Basic SSTI in a Python Code Context | PortSwigger
 
 ### Basic Server-side Template Injection (code Context)
 

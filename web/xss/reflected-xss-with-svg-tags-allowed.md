@@ -1,4 +1,5 @@
 ---
+title: "Reflected XSS with Allowed SVG Tags | PortSwigger"
 description: >-
   Reflected XSS with Allowed SVG Tags notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Reflected XSS with Allowed SVG Tags
+# Reflected XSS with Allowed SVG Tags | PortSwigger
 
 ### Reflected XSS with Some SVG Markup Allowed
 

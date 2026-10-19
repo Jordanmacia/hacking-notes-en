@@ -1,4 +1,5 @@
 ﻿---
+title: "Bypassing URL Based Access Control | PortSwigger"
 description: >-
   Bypassing URL Based Access Control notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: user-lock
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Bypassing URL Based Access Control
+# Bypassing URL Based Access Control | PortSwigger
 
 ### URL-based Access Control Can Be Circumvented
 

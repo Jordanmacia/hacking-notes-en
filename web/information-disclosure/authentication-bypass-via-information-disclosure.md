@@ -1,4 +1,5 @@
 ---
+title: "Authentication Bypass via Information Disclosure | PortSwigger"
 description: >-
   Authentication Bypass via Information Disclosure notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: eye
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Authentication Bypass via Information Disclosure
+# Authentication Bypass via Information Disclosure | PortSwigger
 
 ### Authentication Bypass via Information Disclosure
 

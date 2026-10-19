@@ -1,4 +1,5 @@
 ---
+title: "PortSwigger Authentication Labs: Passwords, MFA and Session Flaws"
 description: >-
   Authentication bypass, user enumeration, password reset flaws, 2FA bypass,
   brute force, session cookies, and account takeover.
@@ -33,7 +34,7 @@ tags:
   - and-account-takeover
 ---
 
-# Authentication
+# PortSwigger Authentication Labs: Passwords, MFA and Session Flaws
 
 Authentication notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

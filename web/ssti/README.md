@@ -1,4 +1,5 @@
 ---
+title: "PortSwigger SSTI Labs: Template Engines and Code Execution"
 description: >-
   Server-side template injection, sandbox escape, template engine detection,
   documented exploits, custom payloads, and RCE.
@@ -32,7 +33,7 @@ tags:
   - and-rce
 ---
 
-# Server-Side Template Injection
+# PortSwigger SSTI Labs: Template Engines and Code Execution
 
 SSTI notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

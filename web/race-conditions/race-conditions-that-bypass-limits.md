@@ -1,4 +1,5 @@
 ---
+title: "Race Conditions that Bypass Limits | PortSwigger"
 description: >-
   Race Conditions that Bypass Limits notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: stopwatch
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Race Conditions that Bypass Limits
+# Race Conditions that Bypass Limits | PortSwigger
 
 ### Limit Overrun Race Conditions
 

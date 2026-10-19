@@ -1,4 +1,5 @@
 ﻿---
+title: "Excessive Trust in Client-Side Controls | PortSwigger"
 description: >-
   Excessive Trust in Client-Side Controls notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: lightbulb
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Excessive Trust in Client-Side Controls
+# Excessive Trust in Client-Side Controls | PortSwigger
 
 ### Excessive Trust in Client-side Controls
 

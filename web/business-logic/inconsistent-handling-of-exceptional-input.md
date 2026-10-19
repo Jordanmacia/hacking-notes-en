@@ -1,4 +1,5 @@
 ﻿---
+title: "Inconsistent Handling of Exceptional Input | PortSwigger"
 description: >-
   Inconsistent Handling of Exceptional Input notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: lightbulb
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Inconsistent Handling of Exceptional Input
+# Inconsistent Handling of Exceptional Input | PortSwigger
 
 ### Inconsistent Handling of Exceptional Input
 

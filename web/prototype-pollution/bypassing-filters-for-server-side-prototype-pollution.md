@@ -1,4 +1,5 @@
 ---
+title: "Bypassing Filters for Server-Side Prototype Pollution | PortSwigger"
 description: >-
   Bypassing Filters for Server-Side Prototype Pollution notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code-branch
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Bypassing Filters for Server-Side Prototype Pollution
+# Bypassing Filters for Server-Side Prototype Pollution | PortSwigger
 
 ### Bypassing Flawed Input Filters for Server-side Prototype Pollution
 

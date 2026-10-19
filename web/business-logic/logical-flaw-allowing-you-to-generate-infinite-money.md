@@ -1,4 +1,5 @@
 ﻿---
+title: "Logical Flaw Allowing You to Generate Infinite Money | PortSwigger"
 description: >-
   Logical Flaw Allowing You to Generate Infinite Money notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: lightbulb
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Logical Flaw Allowing You to Generate Infinite Money
+# Logical Flaw Allowing You to Generate Infinite Money | PortSwigger
 
 ### Infinite Money Logic Flaw
 

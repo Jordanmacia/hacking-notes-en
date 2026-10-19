@@ -1,4 +1,5 @@
 ---
+title: "File Reading with XInclude | PortSwigger"
 description: >-
   File Reading with XInclude notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: file-code
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# File Reading with XInclude
+# File Reading with XInclude | PortSwigger
 
 ### Exploiting XInclude to Retrieve Files
 

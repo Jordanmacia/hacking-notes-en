@@ -1,4 +1,5 @@
 ﻿---
+title: "CSRF with Token Validation Based on HTTP Method | PortSwigger"
 description: >-
   CSRF with Token Validation Based on HTTP Method notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: repeat
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# CSRF with Token Validation Based on HTTP Method
+# CSRF with Token Validation Based on HTTP Method | PortSwigger
 
 ### CSRF Where Token Validation Depends on Request Method
 

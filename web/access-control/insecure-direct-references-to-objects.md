@@ -1,4 +1,5 @@
 ---
+title: "Insecure Direct References to Objects | PortSwigger"
 description: >-
   Insecure Direct References to Objects notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: user-lock
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Insecure Direct References to Objects
+# Insecure Direct References to Objects | PortSwigger
 
 ### Insecure Direct Object References
 

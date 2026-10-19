@@ -1,4 +1,5 @@
 ---
+title: "Stored XSS in onclick with Full Encoding | PortSwigger"
 description: >-
   Stored XSS in onclick with Full Encoding notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Stored XSS in onclick with Full Encoding
+# Stored XSS in onclick with Full Encoding | PortSwigger
 
 ### Stored XSS Into onclick Event with Angle Brackets and Double Quotes HTML-encoded and Single Quotes and Backslash Escaped
 

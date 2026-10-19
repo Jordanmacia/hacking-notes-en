@@ -1,4 +1,5 @@
 ﻿---
+title: "Basic CL.TE Vulnerability | PortSwigger"
 description: >-
   Basic CL.TE Vulnerability notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Basic CL.TE Vulnerability
+# Basic CL.TE Vulnerability | PortSwigger
 
 ### HTTP Request Smuggling, Basic CL.TE Vulnerability
 

@@ -1,4 +1,5 @@
 ---
+title: "Cache Poisoning with Multiple Headers | PortSwigger"
 description: >-
   Cache Poisoning with Multiple Headers notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: face-woozy
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Cache Poisoning with Multiple Headers
+# Cache Poisoning with Multiple Headers | PortSwigger
 
 ### Web Cache Poisoning with Multiple Headers
 

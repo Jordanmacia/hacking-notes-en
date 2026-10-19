@@ -1,4 +1,5 @@
 ---
+title: "PortSwigger Web Cache Deception Labs: Paths and Cache Rules"
 description: >-
   Web cache deception, path mapping quirks, cacheable private responses,
   delimiter abuse, and origin normalization issues.
@@ -31,7 +32,7 @@ tags:
   - and-origin-normalization-issues
 ---
 
-# Web Cache Deception
+# PortSwigger Web Cache Deception Labs: Paths and Cache Rules
 
 Web Cache Deception notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

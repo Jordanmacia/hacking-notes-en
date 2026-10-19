@@ -1,4 +1,5 @@
 ---
+title: "Clickjacking to Trigger DOM XSS | PortSwigger"
 description: >-
   Clickjacking to Trigger DOM XSS notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-pointer
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Clickjacking to Trigger DOM XSS
+# Clickjacking to Trigger DOM XSS | PortSwigger
 
 ### Exploiting Clickjacking Vulnerability to Trigger DOM-based XSS
 

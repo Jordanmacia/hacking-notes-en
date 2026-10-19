@@ -1,4 +1,5 @@
 ﻿---
+title: "Exploiting Application Functionality | PortSwigger"
 description: >-
   Exploiting Application Functionality notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: box-open
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Exploiting Application Functionality
+# Exploiting Application Functionality | PortSwigger
 
 ### Using Application Functionality to Exploit Insecure Deserialization
 

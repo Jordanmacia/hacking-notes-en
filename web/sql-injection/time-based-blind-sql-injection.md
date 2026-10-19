@@ -1,4 +1,5 @@
 ﻿---
+title: "Time-Based Blind SQL Injection | PortSwigger"
 description: >-
   Time-Based Blind SQL Injection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Time-Based Blind SQL Injection
+# Time-Based Blind SQL Injection | PortSwigger
 
 ### Blind SQL Injection with Time Delays
 

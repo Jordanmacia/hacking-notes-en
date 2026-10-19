@@ -1,4 +1,5 @@
 ﻿---
+title: "Weak Isolation on a Dual-Use Endpoint | PortSwigger"
 description: >-
   Weak Isolation on a Dual-Use Endpoint notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: lightbulb
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Weak Isolation on a Dual-Use Endpoint
+# Weak Isolation on a Dual-Use Endpoint | PortSwigger
 
 ### Weak Isolation on Dual-use Endpoint
 

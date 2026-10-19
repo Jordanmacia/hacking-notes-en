@@ -1,4 +1,5 @@
 ﻿---
+title: "UNION Attack Column Count Detection | PortSwigger"
 description: >-
   UNION Attack Column Count Detection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# UNION Attack Column Count Detection
+# UNION Attack Column Count Detection | PortSwigger
 
 ### SQL Injection UNION Attack, Determining the Number of Columns Returned by the Query
 

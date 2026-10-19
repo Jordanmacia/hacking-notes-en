@@ -1,4 +1,5 @@
 ---
+title: "Extraction of Unknown Fields with NoSQL Operators | PortSwigger"
 description: >-
   Extraction of Unknown Fields with NoSQL Operators notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Extraction of Unknown Fields with NoSQL Operators
+# Extraction of Unknown Fields with NoSQL Operators | PortSwigger
 
 ### Exploiting NoSQL Operator Injection to Extract Unknown Fields
 

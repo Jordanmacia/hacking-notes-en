@@ -1,4 +1,5 @@
 ---
+title: "XSS in a Literal Template with Escaped Unicode Characters | PortSwigger"
 description: >-
   XSS in a Literal Template with Escaped Unicode Characters notes for
   PortSwigger Web Security Academy labs, including exploitation workflow,
@@ -24,7 +25,7 @@ layout:
     visible: true
 ---
 
-# XSS in a Literal Template with Escaped Unicode Characters
+# XSS in a Literal Template with Escaped Unicode Characters | PortSwigger
 
 ### Reflected XSS Into a Template Literal with Angle Brackets, Single, Double Quotes, Backslash and Backticks Unicode-escaped
 

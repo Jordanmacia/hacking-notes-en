@@ -1,4 +1,5 @@
 ﻿---
+title: "SSTI Using Java Template Engine Documentation | PortSwigger"
 description: >-
   SSTI Using Java Template Engine Documentation notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: brackets-curly
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# SSTI Using Java Template Engine Documentation
+# SSTI Using Java Template Engine Documentation | PortSwigger
 
 ### Server-side Template Injection Using Documentation
 

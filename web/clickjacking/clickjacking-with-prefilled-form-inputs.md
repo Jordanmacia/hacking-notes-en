@@ -1,4 +1,5 @@
 ---
+title: "Clickjacking with Prefilled Form Fields via URL Parameter | PortSwigger"
 description: >-
   Clickjacking with Prefilled Form Fields via URL Parameter notes for
   PortSwigger Web Security Academy labs, including exploitation workflow,
@@ -24,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Clickjacking with Prefilled Form Fields via URL Parameter
+# Clickjacking with Prefilled Form Fields via URL Parameter | PortSwigger
 
 ### Clickjacking with Form Input Data Prefilled from a URL Parameter
 

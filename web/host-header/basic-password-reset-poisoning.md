@@ -1,4 +1,5 @@
 ﻿---
+title: "Basic Poisoning of the Password Reset Mechanism | PortSwigger"
 description: >-
   Basic Poisoning of the Password Reset Mechanism notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: globe
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Basic Poisoning of the Password Reset Mechanism
+# Basic Poisoning of the Password Reset Mechanism | PortSwigger
 
 ### Basic Password Reset Poisoning
 

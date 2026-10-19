@@ -1,4 +1,5 @@
 ---
+title: "Username Enumeration via Different Responses | PortSwigger"
 description: >-
   Username Enumeration via Different Responses notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Username Enumeration via Different Responses
+# Username Enumeration via Different Responses | PortSwigger
 
 ### Username Enumeration via Different Responses
 

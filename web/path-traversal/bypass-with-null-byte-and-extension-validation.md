@@ -1,4 +1,5 @@
 ﻿---
+title: "Bypass with Null Byte and Extension Validation | PortSwigger"
 description: >-
   Bypass with Null Byte and Extension Validation notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: folder-tree
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Bypass with Null Byte and Extension Validation
+# Bypass with Null Byte and Extension Validation | PortSwigger
 
 ### File Path Traversal, Validation of File Extension with Null Byte Bypass
 

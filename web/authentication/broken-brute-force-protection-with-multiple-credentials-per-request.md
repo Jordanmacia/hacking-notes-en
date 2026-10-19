@@ -1,4 +1,5 @@
 ---
+title: "Brute-Force Bypass: Multiple Credentials per Request | PortSwigger"
 description: >-
   Broken Brute-Force Protection with Multiple Credentials per Request notes for
   PortSwigger Web Security Academy labs, including exploitation workflow,
@@ -24,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Broken Brute-Force Protection with Multiple Credentials per Request
+# Brute-Force Bypass: Multiple Credentials per Request | PortSwigger
 
 ### Broken Brute-force Protection, Multiple Credentials Per Request
 

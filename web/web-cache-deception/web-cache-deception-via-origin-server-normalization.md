@@ -1,4 +1,5 @@
 ---
+title: "Web Cache Deception via Origin Server-Side Normalization | PortSwigger"
 description: >-
   Web Cache Deception via Origin Server-Side Normalization notes for PortSwigger
   Web Security Academy labs, including exploitation workflow, payload testing,
@@ -24,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Web Cache Deception via Origin Server-Side Normalization
+# Web Cache Deception via Origin Server-Side Normalization | PortSwigger
 
 ### Exploiting Origin Server Normalization for Web Cache Deception
 

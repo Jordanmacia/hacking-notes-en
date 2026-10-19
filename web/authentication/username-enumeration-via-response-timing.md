@@ -1,4 +1,5 @@
 ---
+title: "Username Enumeration via Response Timing | PortSwigger"
 description: >-
   Username Enumeration via Response Timing notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Username Enumeration via Response Timing
+# Username Enumeration via Response Timing | PortSwigger
 
 ### Username Enumeration via Response Timing
 

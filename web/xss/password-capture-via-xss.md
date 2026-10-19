@@ -1,4 +1,5 @@
 ---
+title: "Password Capture via XSS | PortSwigger"
 description: >-
   Password Capture via XSS notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Password Capture via XSS
+# Password Capture via XSS | PortSwigger
 
 ### Exploiting Cross-site Scripting to Capture Passwords
 

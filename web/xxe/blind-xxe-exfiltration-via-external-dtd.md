@@ -1,4 +1,5 @@
 ﻿---
+title: "Blind XXE Exfiltration via External DTD | PortSwigger"
 description: >-
   Blind XXE Exfiltration via External DTD notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: file-code
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Blind XXE Exfiltration via External DTD
+# Blind XXE Exfiltration via External DTD | PortSwigger
 
 ### Exploiting Blind XXE to Exfiltrate Data Using a Malicious External DTD
 

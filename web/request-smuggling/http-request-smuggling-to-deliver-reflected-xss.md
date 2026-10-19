@@ -1,4 +1,5 @@
 ﻿---
+title: "HTTP Request Smuggling to Deliver Reflected XSS | PortSwigger"
 description: >-
   HTTP Request Smuggling to Deliver Reflected XSS notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# HTTP Request Smuggling to Deliver Reflected XSS
+# HTTP Request Smuggling to Deliver Reflected XSS | PortSwigger
 
 ### Exploiting HTTP Request Smuggling to Deliver Reflected XSS
 

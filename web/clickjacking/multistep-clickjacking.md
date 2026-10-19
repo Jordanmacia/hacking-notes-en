@@ -1,4 +1,5 @@
 ---
+title: "Multi-Step Clickjacking | PortSwigger"
 description: >-
   Multi-Step Clickjacking notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-pointer
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Multi-Step Clickjacking
+# Multi-Step Clickjacking | PortSwigger
 
 ### Multistep Clickjacking
 

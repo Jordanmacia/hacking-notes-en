@@ -1,4 +1,5 @@
 ---
+title: "Absolute Path Traversal with Blocked Traversal Sequences | PortSwigger"
 description: >-
   Path Traversal with Absolute Path Bypass When Sequences Are Blocked notes for
   PortSwigger Web Security Academy labs, including exploitation workflow,
@@ -24,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Path Traversal with Absolute Path Bypass When Sequences Are Blocked
+# Absolute Path Traversal with Blocked Traversal Sequences | PortSwigger
 
 ### File Path Traversal, Traversal Sequences Blocked with Absolute Path Bypass
 

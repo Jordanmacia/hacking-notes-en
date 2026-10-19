@@ -1,4 +1,5 @@
 ---
+title: "Editing Serialized Objects | PortSwigger"
 description: >-
   Editing Serialized Objects notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: box-open
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Editing Serialized Objects
+# Editing Serialized Objects | PortSwigger
 
 ### Modifying Serialized Objects
 

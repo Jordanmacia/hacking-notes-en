@@ -1,4 +1,5 @@
 ---
+title: "UNION Attack to Extract Multiple Values in One Column | PortSwigger"
 description: >-
   UNION Attack to Extract Multiple Values in One Column notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# UNION Attack to Extract Multiple Values in One Column
+# UNION Attack to Extract Multiple Values in One Column | PortSwigger
 
 ### SQL Injection UNION Attack, Retrieving Multiple Values in a Single Column
 

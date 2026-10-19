@@ -1,4 +1,5 @@
 ﻿---
+title: "Indirect Prompt Injection | PortSwigger"
 description: >-
   Indirect Prompt Injection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: brain
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Indirect Prompt Injection
+# Indirect Prompt Injection | PortSwigger
 
 ### Indirect Prompt Injection
 

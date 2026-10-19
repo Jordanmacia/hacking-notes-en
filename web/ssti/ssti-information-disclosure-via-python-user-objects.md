@@ -1,4 +1,5 @@
 ﻿---
+title: "SSTI Information Disclosure via Python User Objects | PortSwigger"
 description: >-
   SSTI Information Disclosure via Python User Objects notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: brackets-curly
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# SSTI Information Disclosure via Python User Objects
+# SSTI Information Disclosure via Python User Objects | PortSwigger
 
 ### Server-side Template Injection with Information Disclosure via User-supplied Objects
 

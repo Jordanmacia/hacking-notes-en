@@ -1,4 +1,5 @@
 ﻿---
+title: "Bypass of Connection State Validation | PortSwigger"
 description: >-
   Bypass of Connection State Validation notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: globe
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Bypass of Connection State Validation
+# Bypass of Connection State Validation | PortSwigger
 
 ### Host Validation Bypass via Connection State Attack
 

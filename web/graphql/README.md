@@ -1,4 +1,5 @@
 ---
+title: "PortSwigger GraphQL Labs: Introspection and API Vulnerabilities"
 description: >-
   GraphQL testing, introspection, private fields, CSRF, brute force bypass,
   cached endpoints, and IDOR.
@@ -33,7 +34,7 @@ tags:
   - and-idor
 ---
 
-# GraphQL
+# PortSwigger GraphQL Labs: Introspection and API Vulnerabilities
 
 GraphQL notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

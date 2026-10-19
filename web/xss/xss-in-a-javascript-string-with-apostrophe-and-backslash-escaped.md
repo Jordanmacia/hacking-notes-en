@@ -1,4 +1,5 @@
 ---
+title: "JavaScript String XSS: Escaped Quotes and Backslashes | PortSwigger"
 description: >-
   XSS in a JavaScript String with Apostrophe and Backslash Escaped notes for
   PortSwigger Web Security Academy labs, including exploitation workflow,
@@ -24,7 +25,7 @@ layout:
     visible: true
 ---
 
-# XSS in a JavaScript String with Apostrophe and Backslash Escaped
+# JavaScript String XSS: Escaped Quotes and Backslashes | PortSwigger
 
 ### Reflected XSS Into a JavaScript String with Single Quote and Backslash Escaped
 

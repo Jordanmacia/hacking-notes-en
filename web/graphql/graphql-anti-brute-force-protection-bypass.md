@@ -1,4 +1,5 @@
 ---
+title: "GraphQL Anti-Brute-Force Protection Bypass | PortSwigger"
 description: >-
   GraphQL Anti-Brute-Force Protection Bypass notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: diagram-project
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# GraphQL Anti-Brute-Force Protection Bypass
+# GraphQL Anti-Brute-Force Protection Bypass | PortSwigger
 
 ### Bypassing GraphQL Brute Force Protections
 

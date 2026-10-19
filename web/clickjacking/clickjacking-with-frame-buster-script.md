@@ -1,4 +1,5 @@
 ---
+title: "Clickjacking with Anti Frame Script | PortSwigger"
 description: >-
   Clickjacking with Anti Frame Script notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-pointer
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Clickjacking with Anti Frame Script
+# Clickjacking with Anti Frame Script | PortSwigger
 
 ### Clickjacking with a Frame Buster Script
 

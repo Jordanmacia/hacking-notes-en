@@ -1,4 +1,5 @@
 ﻿---
+title: "Changing Serialized Data Types | PortSwigger"
 description: >-
   Changing Serialized Data Types notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: box-open
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Changing Serialized Data Types
+# Changing Serialized Data Types | PortSwigger
 
 ### Modifying Serialized Data Types
 

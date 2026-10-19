@@ -1,4 +1,5 @@
 ﻿---
+title: "Java Deserialization with Apache Commons | PortSwigger"
 description: >-
   Java Deserialization with Apache Commons notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: box-open
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Java Deserialization with Apache Commons
+# Java Deserialization with Apache Commons | PortSwigger
 
 ### Exploiting Java Deserialization with Apache Commons
 

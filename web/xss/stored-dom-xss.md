@@ -1,4 +1,5 @@
 ---
+title: "XSS DOM Stored | PortSwigger"
 description: >-
   XSS DOM Stored notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# XSS DOM Stored
+# XSS DOM Stored | PortSwigger
 
 ### Stored DOM XSS
 

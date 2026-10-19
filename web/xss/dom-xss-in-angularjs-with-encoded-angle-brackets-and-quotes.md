@@ -1,4 +1,5 @@
 ---
+title: "DOM XSS in AngularJS with Encoded Angle Brackets and Quotes | PortSwigger"
 description: >-
   DOM XSS in AngularJS with Encoded Angle Brackets and Quotes notes for
   PortSwigger Web Security Academy labs, including exploitation workflow,
@@ -24,7 +25,7 @@ layout:
     visible: true
 ---
 
-# DOM XSS in AngularJS with Encoded Angle Brackets and Quotes
+# DOM XSS in AngularJS with Encoded Angle Brackets and Quotes | PortSwigger
 
 ### DOM XSS in AngularJS Expression with Angle Brackets and Double Quotes HTML-encoded
 

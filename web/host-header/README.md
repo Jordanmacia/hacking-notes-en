@@ -1,4 +1,5 @@
 ---
+title: "PortSwigger Host Header Labs: Routing and Password Reset Attacks"
 description: >-
   Host header attacks, password reset poisoning, routing-based SSRF, cache
   poisoning, and ambiguous request handling.
@@ -31,7 +32,7 @@ tags:
   - and-ambiguous-request-handling
 ---
 
-# Host Header Attacks
+# PortSwigger Host Header Labs: Routing and Password Reset Attacks
 
 Host Header Attacks notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

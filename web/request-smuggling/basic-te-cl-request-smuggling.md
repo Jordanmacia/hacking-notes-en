@@ -1,4 +1,5 @@
 ---
+title: "TE.CL HTTP Request Smuggling Vulnerability | PortSwigger"
 description: >-
   TE.CL HTTP Request Smuggling Vulnerability notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# TE.CL HTTP Request Smuggling Vulnerability
+# TE.CL HTTP Request Smuggling Vulnerability | PortSwigger
 
 ### HTTP Request Smuggling, Basic TE.CL Vulnerability
 

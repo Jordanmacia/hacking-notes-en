@@ -1,4 +1,5 @@
 ﻿---
+title: "Reflection-Free Detection of Changed Properties | PortSwigger"
 description: >-
   Reflection-Free Detection of Changed Properties notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code-branch
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Reflection-Free Detection of Changed Properties
+# Reflection-Free Detection of Changed Properties | PortSwigger
 
 ### Detecting Server-side Prototype Pollution without Polluted Property Reflection
 

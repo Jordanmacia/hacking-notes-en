@@ -1,4 +1,5 @@
 ---
+title: "SameSite Strict Bypass via Client-Side Redirect | PortSwigger"
 description: >-
   SameSite Strict Bypass via Client-Side Redirect notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: repeat
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# SameSite Strict Bypass via Client-Side Redirect
+# SameSite Strict Bypass via Client-Side Redirect | PortSwigger
 
 ### SameSite Strict Bypass via Client-side Redirect
 

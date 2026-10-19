@@ -1,4 +1,5 @@
 ﻿---
+title: "UNION Attack to Extract Data from Other Tables | PortSwigger"
 description: >-
   UNION Attack to Extract Data from Other Tables notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# UNION Attack to Extract Data from Other Tables
+# UNION Attack to Extract Data from Other Tables | PortSwigger
 
 ### SQL Injection UNION Attack, Retrieving Data from Other Tables
 

@@ -1,4 +1,5 @@
 ---
+title: "ID-Based Access Control: Data Leaks During Redirects | PortSwigger"
 description: >-
   Data Filtering During Redirection with Parameter Controlled Id notes for
   PortSwigger Web Security Academy labs, including exploitation workflow,
@@ -24,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Data Filtering During Redirection with Parameter Controlled Id
+# ID-Based Access Control: Data Leaks During Redirects | PortSwigger
 
 ### User ID Controlled by Request Parameter with Data Leakage in Redirect
 

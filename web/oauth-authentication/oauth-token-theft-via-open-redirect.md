@@ -1,4 +1,5 @@
 ﻿---
+title: "OAuth Token Theft via Open Redirect | PortSwigger"
 description: >-
   OAuth Token Theft via Open Redirect notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# OAuth Token Theft via Open Redirect
+# OAuth Token Theft via Open Redirect | PortSwigger
 
 ### Stealing OAuth Access Tokens via an Open Redirect
 

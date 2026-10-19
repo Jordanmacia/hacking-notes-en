@@ -1,4 +1,5 @@
 ---
+title: "DBMS Version Detection (MySQL, MSSQL, PostgreSQL) | PortSwigger"
 description: >-
   DBMS Version Detection (MySQL, MSSQL, PostgreSQL) notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# DBMS Version Detection (MySQL, MSSQL, PostgreSQL)
+# DBMS Version Detection (MySQL, MSSQL, PostgreSQL) | PortSwigger
 
 ### SQL Injection Attack, Querying the Database Type and Version on MySQL and Microsoft
 

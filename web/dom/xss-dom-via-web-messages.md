@@ -1,4 +1,5 @@
 ---
+title: "XSS DOM via Web Messages | PortSwigger"
 description: >-
   XSS DOM via Web Messages notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code-branch
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# XSS DOM via Web Messages
+# XSS DOM via Web Messages | PortSwigger
 
 ### DOM XSS Using Web Messages
 

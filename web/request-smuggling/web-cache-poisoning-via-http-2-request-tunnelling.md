@@ -1,4 +1,5 @@
 ﻿---
+title: "Web Cache Poisoning via HTTP/2 Request Tunnelling | PortSwigger"
 description: >-
   Web Cache Poisoning via HTTP/2 Request Tunnelling notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Web Cache Poisoning via HTTP/2 Request Tunnelling
+# Web Cache Poisoning via HTTP/2 Request Tunnelling | PortSwigger
 
 ### Web Cache Poisoning via HTTP/2 Request Tunnelling
 

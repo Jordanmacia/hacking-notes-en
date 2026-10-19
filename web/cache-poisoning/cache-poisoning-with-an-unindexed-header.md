@@ -1,4 +1,5 @@
 ﻿---
+title: "Cache Poisoning with an Unindexed Header | PortSwigger"
 description: >-
   Cache Poisoning with an Unindexed Header notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: face-woozy
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Cache Poisoning with an Unindexed Header
+# Cache Poisoning with an Unindexed Header | PortSwigger
 
 ### Web Cache Poisoning with an Unkeyed Header
 

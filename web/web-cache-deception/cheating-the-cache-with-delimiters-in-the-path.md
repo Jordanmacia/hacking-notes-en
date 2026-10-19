@@ -1,4 +1,5 @@
 ﻿---
+title: "Cheating the Cache with Delimiters in the Path | PortSwigger"
 description: >-
   Cheating the Cache with Delimiters in the Path notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: shield-halved
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Cheating the Cache with Delimiters in the Path
+# Cheating the Cache with Delimiters in the Path | PortSwigger
 
 ### Exploiting Path Delimiters for Web Cache Deception
 

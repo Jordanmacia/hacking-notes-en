@@ -1,4 +1,5 @@
 ﻿---
+title: "Bypass Authentication via Injection NoSQL Controllers | PortSwigger"
 description: >-
   Bypass Authentication via Injection NoSQL Controllers notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Bypass Authentication via Injection NoSQL Controllers
+# Bypass Authentication via Injection NoSQL Controllers | PortSwigger
 
 ### Exploiting NoSQL Operator Injection to Bypass Authentication
 

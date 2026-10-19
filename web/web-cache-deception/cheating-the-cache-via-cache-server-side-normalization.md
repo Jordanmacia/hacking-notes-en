@@ -1,4 +1,5 @@
 ---
+title: "Cheating the Cache via Cache Server Side Normalization | PortSwigger"
 description: >-
   Cheating the Cache via Cache Server Side Normalization notes for PortSwigger
   Web Security Academy labs, including exploitation workflow, payload testing,
@@ -24,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Cheating the Cache via Cache Server Side Normalization
+# Cheating the Cache via Cache Server Side Normalization | PortSwigger
 
 ### Exploiting Cache Server Normalization for Web Cache Deception
 

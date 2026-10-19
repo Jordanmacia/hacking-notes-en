@@ -1,4 +1,5 @@
 ---
+title: "JWT Authentication Bypass via Flawed Signature Verification | PortSwigger"
 description: >-
   JWT Authentication Bypass via Flawed Signature Verification notes for
   PortSwigger Web Security Academy labs, including exploitation workflow,
@@ -24,7 +25,7 @@ layout:
     visible: true
 ---
 
-# JWT Authentication Bypass via Flawed Signature Verification
+# JWT Authentication Bypass via Flawed Signature Verification | PortSwigger
 
 ### JWT Authentication Bypass via Flawed Signature Verification
 

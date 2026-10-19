@@ -1,4 +1,5 @@
 ﻿---
+title: "Partial Construction Race Condition | PortSwigger"
 description: >-
   Partial Construction Race Condition notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: stopwatch
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Partial Construction Race Condition
+# Partial Construction Race Condition | PortSwigger
 
 ### Partial Construction Race Conditions
 

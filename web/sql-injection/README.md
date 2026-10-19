@@ -1,4 +1,5 @@
 ---
+title: "PortSwigger SQL Injection Labs: UNION, Blind SQLi and Payloads"
 description: >-
   SQL injection, UNION attacks, blind SQLi, error-based SQLi, time-based SQLi,
   OOB exfiltration, and DBMS enumeration.
@@ -33,7 +34,7 @@ tags:
   - and-dbms-enumeration
 ---
 
-# SQL Injection
+# PortSwigger SQL Injection Labs: UNION, Blind SQLi and Payloads
 
 SQL Injection notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

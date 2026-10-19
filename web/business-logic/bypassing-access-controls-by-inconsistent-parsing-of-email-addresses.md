@@ -1,4 +1,5 @@
 ---
+title: "Access Control Bypass: Inconsistent Email Parsing | PortSwigger"
 description: >-
   Bypassing Access Controls by Inconsistent Parsing of Email Addresses notes for
   PortSwigger Web Security Academy labs, including exploitation workflow,
@@ -24,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Bypassing Access Controls by Inconsistent Parsing of Email Addresses
+# Access Control Bypass: Inconsistent Email Parsing | PortSwigger
 
 ### Bypassing Access Controls Using Email Address Parsing Discrepancies
 

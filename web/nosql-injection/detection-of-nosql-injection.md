@@ -1,4 +1,5 @@
 ﻿---
+title: "Detection of NoSQL Injection | PortSwigger"
 description: >-
   Detection of NoSQL Injection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Detection of NoSQL Injection
+# Detection of NoSQL Injection | PortSwigger
 
 ### Detecting NoSQL Injection
 

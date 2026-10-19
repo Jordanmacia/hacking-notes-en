@@ -1,4 +1,5 @@
 ﻿---
+title: "Single-Endpoint Race Condition | PortSwigger"
 description: >-
   Single-Endpoint Race Condition notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: stopwatch
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Single-Endpoint Race Condition
+# Single-Endpoint Race Condition | PortSwigger
 
 ### Single-endpoint Race Conditions
 

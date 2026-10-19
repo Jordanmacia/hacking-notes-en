@@ -1,4 +1,5 @@
 ---
+title: "PortSwigger API Testing Labs: Endpoints and Parameter Attacks"
 description: >-
   API testing, server-side parameter pollution, REST endpoint discovery, mass
   assignment, OpenAPI documentation abuse, and hidden API exploitation.
@@ -32,7 +33,7 @@ tags:
   - and-hidden-api-exploitation
 ---
 
-# API Testing
+# PortSwigger API Testing Labs: Endpoints and Parameter Attacks
 
 API Testing notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

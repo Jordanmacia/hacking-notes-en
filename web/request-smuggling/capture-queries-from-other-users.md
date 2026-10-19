@@ -1,4 +1,5 @@
 ﻿---
+title: "Capture Queries from Other Users | PortSwigger"
 description: >-
   Capture Queries from Other Users notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Capture Queries from Other Users
+# Capture Queries from Other Users | PortSwigger
 
 ### Exploiting HTTP Request Smuggling to Capture Other Users' Requests
 

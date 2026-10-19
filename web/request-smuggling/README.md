@@ -1,4 +1,5 @@
 ---
+title: "PortSwigger HTTP Request Smuggling Labs: CL.TE, TE.CL and HTTP/2"
 description: >-
   HTTP request smuggling, CL.TE, TE.CL, HTTP/2 desync, front-end bypass,
   tunneling, and cache poisoning.
@@ -33,7 +34,7 @@ tags:
   - and-cache-poisoning
 ---
 
-# HTTP Request Smuggling
+# PortSwigger HTTP Request Smuggling Labs: CL.TE, TE.CL and HTTP/2
 
 HTTP Request Smuggling notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

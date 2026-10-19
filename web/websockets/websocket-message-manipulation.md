@@ -1,4 +1,5 @@
 ﻿---
+title: "WebSocket Message Manipulation | PortSwigger"
 description: >-
   WebSocket Message Manipulation notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: plug
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# WebSocket Message Manipulation
+# WebSocket Message Manipulation | PortSwigger
 
 ### Manipulating WebSocket Messages to Exploit Vulnerabilities
 

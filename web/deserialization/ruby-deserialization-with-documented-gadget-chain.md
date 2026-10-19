@@ -1,4 +1,5 @@
 ﻿---
+title: "Ruby Deserialization with a Documented Gadget | PortSwigger"
 description: >-
   Ruby Deserialization with a Documented Gadget notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: box-open
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Ruby Deserialization with a Documented Gadget
+# Ruby Deserialization with a Documented Gadget | PortSwigger
 
 ### Exploiting Ruby Deserialization Using a Documented Gadget Chain
 

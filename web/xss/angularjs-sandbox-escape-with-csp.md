@@ -1,4 +1,5 @@
 ﻿---
+title: "AngularJS Sandbox Escape with CSP | PortSwigger"
 description: >-
   AngularJS Sandbox Escape with CSP notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# AngularJS Sandbox Escape with CSP
+# AngularJS Sandbox Escape with CSP | PortSwigger
 
 ### Reflected XSS with AngularJS Sandbox Escape and CSP
 

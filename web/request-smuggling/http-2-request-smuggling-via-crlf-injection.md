@@ -1,4 +1,5 @@
 ﻿---
+title: "HTTP/2 Request Smuggling via CRLF Injection | PortSwigger"
 description: >-
   HTTP/2 Request Smuggling via CRLF Injection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# HTTP/2 Request Smuggling via CRLF Injection
+# HTTP/2 Request Smuggling via CRLF Injection | PortSwigger
 
 ### HTTP/2 Request Smuggling via CRLF Injection
 

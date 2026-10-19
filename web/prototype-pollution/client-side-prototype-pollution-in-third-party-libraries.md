@@ -1,4 +1,5 @@
 ---
+title: "Client-Side Prototype Pollution in Third-Party Libraries | PortSwigger"
 description: >-
   Client-Side Prototype Pollution in Third-Party Libraries notes for PortSwigger
   Web Security Academy labs, including exploitation workflow, payload testing,
@@ -24,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Client-Side Prototype Pollution in Third-Party Libraries
+# Client-Side Prototype Pollution in Third-Party Libraries | PortSwigger
 
 ### Client-side Prototype Pollution in Third-party Libraries
 

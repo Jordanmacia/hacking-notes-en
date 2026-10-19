@@ -1,4 +1,5 @@
 ---
+title: "PortSwigger XSS Labs: Reflected, Stored and DOM-Based Attacks"
 description: >-
   Cross-site scripting, reflected XSS, stored XSS, DOM XSS, CSP bypass,
   AngularJS sandbox escape, cookie theft, and credential capture.
@@ -34,7 +35,7 @@ tags:
   - and-credential-capture
 ---
 
-# Cross-Site Scripting (XSS)
+# PortSwigger XSS Labs: Reflected, Stored and DOM-Based Attacks
 
 XSS notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

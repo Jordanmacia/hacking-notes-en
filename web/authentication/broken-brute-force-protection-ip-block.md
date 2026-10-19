@@ -1,4 +1,5 @@
 ﻿---
+title: "Broken Brute-Force Protection with IP-Based Blocking | PortSwigger"
 description: >-
   Broken Brute-Force Protection with IP-Based Blocking notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Broken Brute-Force Protection with IP-Based Blocking
+# Broken Brute-Force Protection with IP-Based Blocking | PortSwigger
 
 ### Broken Brute-force Protection, IP Block
 

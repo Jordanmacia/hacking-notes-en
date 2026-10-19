@@ -1,4 +1,5 @@
 ---
+title: "PortSwigger SSRF Labs: Internal Services and Filter Bypasses"
 description: >-
   Server-side request forgery, blind SSRF, blacklist bypass, whitelist bypass,
   internal service access, and Shellshock-based exfiltration.
@@ -32,7 +33,7 @@ tags:
   - and-shellshock-based-exfiltration
 ---
 
-# SSRF
+# PortSwigger SSRF Labs: Internal Services and Filter Bypasses
 
 SSRF notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

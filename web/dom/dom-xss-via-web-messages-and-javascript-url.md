@@ -1,4 +1,5 @@
 ---
+title: "DOM XSS via Web Messages and a JavaScript URL | PortSwigger"
 description: >-
   DOM XSS via Web Messages and a JavaScript URL notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code-branch
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# DOM XSS via Web Messages and a JavaScript URL
+# DOM XSS via Web Messages and a JavaScript URL | PortSwigger
 
 ### DOM XSS Using Web Messages and a JavaScript URL
 

@@ -1,4 +1,5 @@
 ---
+title: "WebSocket Handshake Manipulation | PortSwigger"
 description: >-
   WebSocket Handshake Manipulation notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: plug
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# WebSocket Handshake Manipulation
+# WebSocket Handshake Manipulation | PortSwigger
 
 ### Manipulating the WebSocket Handshake to Exploit Vulnerabilities
 

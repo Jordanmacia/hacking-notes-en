@@ -1,4 +1,5 @@
 ---
+title: "XXE File Read via External Entities | PortSwigger"
 description: >-
   XXE File Read via External Entities notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: file-code
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# XXE File Read via External Entities
+# XXE File Read via External Entities | PortSwigger
 
 ### Exploiting XXE Using External Entities to Retrieve Files
 

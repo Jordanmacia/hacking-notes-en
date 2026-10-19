@@ -1,4 +1,5 @@
 ﻿---
+title: "Authentication Bypass via Encryption Oracle | PortSwigger"
 description: >-
   Authentication Bypass via Encryption Oracle notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: lightbulb
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Authentication Bypass via Encryption Oracle
+# Authentication Bypass via Encryption Oracle | PortSwigger
 
 ### Authentication Bypass via Encryption Oracle
 

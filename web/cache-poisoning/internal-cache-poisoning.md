@@ -1,4 +1,5 @@
 ﻿---
+title: "Internal Cache Poisoning | PortSwigger"
 description: >-
   Internal Cache Poisoning notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: face-woozy
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Internal Cache Poisoning
+# Internal Cache Poisoning | PortSwigger
 
 ### Internal Cache Poisoning
 

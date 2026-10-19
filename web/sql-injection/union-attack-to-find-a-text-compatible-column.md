@@ -1,4 +1,5 @@
 ---
+title: "UNION Attack to Find a Text-Compatible Column | PortSwigger"
 description: >-
   UNION Attack to Find a Text-Compatible Column notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# UNION Attack to Find a Text-Compatible Column
+# UNION Attack to Find a Text-Compatible Column | PortSwigger
 
 ### SQL Injection UNION Attack, Finding a Column Containing Text
 

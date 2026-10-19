@@ -1,4 +1,5 @@
 ---
+title: "Data Extraction via NoSQL Injection | PortSwigger"
 description: >-
   Data Extraction via NoSQL Injection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Data Extraction via NoSQL Injection
+# Data Extraction via NoSQL Injection | PortSwigger
 
 ### Exploiting NoSQL Injection to Extract Data
 

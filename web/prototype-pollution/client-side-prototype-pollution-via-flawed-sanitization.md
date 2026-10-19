@@ -1,4 +1,5 @@
 ---
+title: "Client-Side Prototype Pollution via Flawed Sanitization | PortSwigger"
 description: >-
   Client-Side Prototype Pollution via Flawed Sanitization notes for PortSwigger
   Web Security Academy labs, including exploitation workflow, payload testing,
@@ -24,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Client-Side Prototype Pollution via Flawed Sanitization
+# Client-Side Prototype Pollution via Flawed Sanitization | PortSwigger
 
 ### Client-side Prototype Pollution via Flawed Sanitization
 

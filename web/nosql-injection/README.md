@@ -1,4 +1,5 @@
 ---
+title: "PortSwigger NoSQL Injection Labs: MongoDB Queries and Operators"
 description: >-
   NoSQL injection, MongoDB operator injection, authentication bypass, hidden
   field extraction, and data exfiltration.
@@ -31,7 +32,7 @@ tags:
   - and-data-exfiltration
 ---
 
-# NoSQL Injection
+# PortSwigger NoSQL Injection Labs: MongoDB Queries and Operators
 
 NoSQL Injection notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

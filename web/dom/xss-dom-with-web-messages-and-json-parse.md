@@ -1,4 +1,5 @@
 ---
+title: "XSS DOM with Web Messages and json.parse | PortSwigger"
 description: >-
   XSS DOM with Web Messages and json.parse notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code-branch
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# XSS DOM with Web Messages and json.parse
+# XSS DOM with Web Messages and json.parse | PortSwigger
 
 ### DOM XSS Using Web Messages and JSON.parse
 

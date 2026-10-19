@@ -1,4 +1,5 @@
 ﻿---
+title: "Password Filtering via Parameter Controlled Id | PortSwigger"
 description: >-
   Password Filtering via Parameter Controlled Id notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: user-lock
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Password Filtering via Parameter Controlled Id
+# Password Filtering via Parameter Controlled Id | PortSwigger
 
 ### User ID Controlled by Request Parameter with Password Disclosure
 

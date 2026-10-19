@@ -1,4 +1,5 @@
 ---
+title: "XSS Reflected in HTML without Encoding | PortSwigger"
 description: >-
   XSS Reflected in HTML without Encoding notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# XSS Reflected in HTML without Encoding
+# XSS Reflected in HTML without Encoding | PortSwigger
 
 ### Reflected XSS Into HTML Context with Nothing Encoded
 

@@ -1,4 +1,5 @@
 ---
+title: "XSS Reflected in an Attribute with Encoded Angle Brackets | PortSwigger"
 description: >-
   XSS Reflected in an Attribute with Encoded Angle Brackets notes for
   PortSwigger Web Security Academy labs, including exploitation workflow,
@@ -24,7 +25,7 @@ layout:
     visible: true
 ---
 
-# XSS Reflected in an Attribute with Encoded Angle Brackets
+# XSS Reflected in an Attribute with Encoded Angle Brackets | PortSwigger
 
 ### Reflected XSS Into Attribute with Angle Brackets HTML-encoded
 

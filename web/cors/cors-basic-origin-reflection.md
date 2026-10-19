@@ -1,4 +1,5 @@
 ---
+title: "CORS Basic Reflection of Origin | PortSwigger"
 description: >-
   CORS Basic Reflection of Origin notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: shuffle
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# CORS Basic Reflection of Origin
+# CORS Basic Reflection of Origin | PortSwigger
 
 ### CORS Vulnerability with Basic Origin Reflection
 

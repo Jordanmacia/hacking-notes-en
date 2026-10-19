@@ -1,4 +1,5 @@
 ﻿---
+title: "Routing Based SSRF | PortSwigger"
 description: >-
   Routing Based SSRF notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: globe
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Routing Based SSRF
+# Routing Based SSRF | PortSwigger
 
 ### Routing-based SSRF
 

@@ -1,4 +1,5 @@
 ---
+title: "XXE Blind with Interaction Out of Band | PortSwigger"
 description: >-
   XXE Blind with Interaction Out of Band notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: file-code
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# XXE Blind with Interaction Out of Band
+# XXE Blind with Interaction Out of Band | PortSwigger
 
 ### Blind XXE with Out-of-band Interaction
 

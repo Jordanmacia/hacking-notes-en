@@ -1,4 +1,5 @@
 ﻿---
+title: "Insufficient Workflow Validation | PortSwigger"
 description: >-
   Insufficient Workflow Validation notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: lightbulb
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Insufficient Workflow Validation
+# Insufficient Workflow Validation | PortSwigger
 
 ### Insufficient Workflow Validation
 

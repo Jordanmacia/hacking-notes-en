@@ -1,4 +1,5 @@
 ﻿---
+title: "Broken 2FA Logic | PortSwigger"
 description: >-
   Broken 2FA Logic notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: key
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Broken 2FA Logic
+# Broken 2FA Logic | PortSwigger
 
 ### 2FA Broken Logic
 

@@ -1,4 +1,5 @@
 ﻿---
+title: "Information Disclosure on a Debug Page | PortSwigger"
 description: >-
   Information Disclosure on a Debug Page notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: eye
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Information Disclosure on a Debug Page
+# Information Disclosure on a Debug Page | PortSwigger
 
 ### Information Disclosure on Debug Page
 

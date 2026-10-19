@@ -1,4 +1,5 @@
 ---
+title: "PortSwigger Path Traversal Labs: File Reads and Filter Bypasses"
 description: >-
   Path traversal, file read, traversal sequence bypass, URL decoding bypass,
   null byte tricks, and path validation weaknesses.
@@ -32,7 +33,7 @@ tags:
   - and-path-validation-weaknesses
 ---
 
-# Path Traversal
+# PortSwigger Path Traversal Labs: File Reads and Filter Bypasses
 
 Path Traversal notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

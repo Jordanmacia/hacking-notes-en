@@ -1,4 +1,5 @@
 ---
+title: "XSS in a JavaScript URL with Limited Characters | PortSwigger"
 description: >-
   XSS in a JavaScript URL with Limited Characters notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# XSS in a JavaScript URL with Limited Characters
+# XSS in a JavaScript URL with Limited Characters | PortSwigger
 
 ### Reflected XSS in a JavaScript URL with Some Characters Blocked
 

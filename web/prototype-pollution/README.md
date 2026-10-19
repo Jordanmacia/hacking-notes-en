@@ -1,4 +1,5 @@
 ---
+title: "PortSwigger Prototype Pollution Labs: Client and Server Attacks"
 description: >-
   Prototype pollution, client-side DOM XSS, server-side prototype pollution,
   filter bypass, privilege escalation, and RCE.
@@ -32,7 +33,7 @@ tags:
   - and-rce
 ---
 
-# Prototype Pollution
+# PortSwigger Prototype Pollution Labs: Client and Server Attacks
 
 Prototype Pollution notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

@@ -1,4 +1,5 @@
 ﻿---
+title: "SQL Injection Data Exfiltration via OOB String | PortSwigger"
 description: >-
   SQL Injection Data Exfiltration via OOB String notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# SQL Injection Data Exfiltration via OOB String
+# SQL Injection Data Exfiltration via OOB String | PortSwigger
 
 ### Blind SQL Injection with Out-of-band Data Exfiltration
 

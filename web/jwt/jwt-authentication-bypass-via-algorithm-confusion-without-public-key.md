@@ -1,4 +1,5 @@
 ---
+title: "JWT Algorithm Confusion Without an Exposed Public Key | PortSwigger"
 description: >-
   JWT Authentication Bypass via Algorithm Confusion without Exposed Public Key
   notes for PortSwigger Web Security Academy labs, including exploitation
@@ -24,7 +25,7 @@ layout:
     visible: true
 ---
 
-# JWT Authentication Bypass via Algorithm Confusion without Exposed Public Key
+# JWT Algorithm Confusion Without an Exposed Public Key | PortSwigger
 
 ### JWT Authentication Bypass via Algorithm Confusion with No Exposed Key
 

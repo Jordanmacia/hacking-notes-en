@@ -1,4 +1,5 @@
 ﻿---
+title: "PHP Deserialization with a Prebuilt Gadget Chain | PortSwigger"
 description: >-
   PHP Deserialization with a Prebuilt Gadget Chain notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: box-open
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# PHP Deserialization with a Prebuilt Gadget Chain
+# PHP Deserialization with a Prebuilt Gadget Chain | PortSwigger
 
 ### Exploiting PHP Deserialization with a Pre-built Gadget Chain
 

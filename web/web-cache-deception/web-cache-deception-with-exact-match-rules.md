@@ -1,4 +1,5 @@
 ---
+title: "Web Cache Deception with Exact-Match Rules | PortSwigger"
 description: >-
   Web Cache Deception with Exact-Match Rules notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: shield-halved
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Web Cache Deception with Exact-Match Rules
+# Web Cache Deception with Exact-Match Rules | PortSwigger
 
 ### Exploiting Exact-match Cache Rules for Web Cache Deception
 

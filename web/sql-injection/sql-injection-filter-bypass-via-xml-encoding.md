@@ -1,4 +1,5 @@
 ﻿---
+title: "SQL Injection Filter Bypass with XML Encoding | PortSwigger"
 description: >-
   SQL Injection Filter Bypass with XML Encoding notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: database
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# SQL Injection Filter Bypass with XML Encoding
+# SQL Injection Filter Bypass with XML Encoding | PortSwigger
 
 ### SQL Injection with Filter Bypass via XML Encoding
 

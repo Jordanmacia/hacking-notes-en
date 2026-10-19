@@ -1,4 +1,5 @@
 ---
+title: "CSRF with Token Tied to a Cookie but not to the Session | PortSwigger"
 description: >-
   CSRF with Token Tied to a Cookie but not to the Session notes for PortSwigger
   Web Security Academy labs, including exploitation workflow, payload testing,
@@ -24,7 +25,7 @@ layout:
     visible: true
 ---
 
-# CSRF with Token Tied to a Cookie but not to the Session
+# CSRF with Token Tied to a Cookie but not to the Session | PortSwigger
 
 ### CSRF Where Token Is Tied to Non-session Cookie
 

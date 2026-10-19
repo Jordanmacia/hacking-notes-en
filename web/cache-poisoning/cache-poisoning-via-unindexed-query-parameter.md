@@ -1,4 +1,5 @@
 ﻿---
+title: "Cache Poisoning via Unindexed Query Parameter | PortSwigger"
 description: >-
   Cache Poisoning via Unindexed Query Parameter notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: face-woozy
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Cache Poisoning via Unindexed Query Parameter
+# Cache Poisoning via Unindexed Query Parameter | PortSwigger
 
 ### Web Cache Poisoning via an Unkeyed Query Parameter
 

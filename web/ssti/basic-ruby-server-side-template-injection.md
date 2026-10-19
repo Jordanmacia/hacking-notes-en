@@ -1,4 +1,5 @@
 ﻿---
+title: "Basic Ruby Server-Side Template Injection | PortSwigger"
 description: >-
   Basic Ruby Server-Side Template Injection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: brackets-curly
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Basic Ruby Server-Side Template Injection
+# Basic Ruby Server-Side Template Injection | PortSwigger
 
 ### Basic Server-side Template Injection
 

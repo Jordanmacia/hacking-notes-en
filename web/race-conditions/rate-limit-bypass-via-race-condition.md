@@ -1,4 +1,5 @@
 ---
+title: "Rate Limit Bypass via Race Condition | PortSwigger"
 description: >-
   Rate Limit Bypass via Race Condition notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: stopwatch
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Rate Limit Bypass via Race Condition
+# Rate Limit Bypass via Race Condition | PortSwigger
 
 ### Bypassing Rate Limits via Race Conditions
 

@@ -1,4 +1,5 @@
 ﻿---
+title: "Discovery of Rewriting Through the Front End | PortSwigger"
 description: >-
   Discovery of Rewriting Through the Front End notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Discovery of Rewriting Through the Front End
+# Discovery of Rewriting Through the Front End | PortSwigger
 
 ### Exploiting HTTP Request Smuggling to Reveal Front-end Request Rewriting
 

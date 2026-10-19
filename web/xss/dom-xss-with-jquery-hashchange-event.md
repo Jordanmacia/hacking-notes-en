@@ -1,4 +1,5 @@
 ---
+title: "DOM XSS with jQuery and hashchange | PortSwigger"
 description: >-
   DOM XSS with jQuery and hashchange notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# DOM XSS with jQuery and hashchange
+# DOM XSS with jQuery and hashchange | PortSwigger
 
 ### DOM XSS in JQuery Selector Sink Using a Hashchange Event
 

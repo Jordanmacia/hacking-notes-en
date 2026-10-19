@@ -1,4 +1,5 @@
 ﻿---
+title: "SameSite Lax Bypass via Method Override | PortSwigger"
 description: >-
   SameSite Lax Bypass via Method Override notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: repeat
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# SameSite Lax Bypass via Method Override
+# SameSite Lax Bypass via Method Override | PortSwigger
 
 ### SameSite Lax Bypass via Method Override
 

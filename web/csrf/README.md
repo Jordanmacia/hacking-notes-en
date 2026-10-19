@@ -1,4 +1,5 @@
 ---
+title: "PortSwigger CSRF Labs: Tokens, SameSite and Request Forgery"
 description: >-
   Cross-site request forgery, SameSite bypass, token validation flaws, Referer
   validation bypass, and exploit server payloads.
@@ -31,7 +32,7 @@ tags:
   - and-exploit-server-payloads
 ---
 
-# Cross-Site Request Forgery (CSRF)
+# PortSwigger CSRF Labs: Tokens, SameSite and Request Forgery
 
 CSRF notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

@@ -1,4 +1,5 @@
 ﻿---
+title: "Basic Clickjacking with CSRF Protection | PortSwigger"
 description: >-
   Basic Clickjacking with CSRF Protection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-pointer
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Basic Clickjacking with CSRF Protection
+# Basic Clickjacking with CSRF Protection | PortSwigger
 
 ### Basic Clickjacking with CSRF Token Protection
 

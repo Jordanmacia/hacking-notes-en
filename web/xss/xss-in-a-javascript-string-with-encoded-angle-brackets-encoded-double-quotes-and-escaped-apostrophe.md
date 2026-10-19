@@ -1,4 +1,5 @@
 ---
+title: "XSS: Encoded Brackets, Quotes and Escaped Apostrophes | PortSwigger"
 description: >-
   XSS in a JavaScript String with Encoded Angle Brackets, Encoded Double Quotes,
   and Escaped Apostrophe notes for PortSwigger Web Security Academy labs,
@@ -24,7 +25,7 @@ layout:
     visible: true
 ---
 
-# XSS in a JavaScript String with Encoded Angle Brackets, Encoded Double Quotes, and Escaped Apostrophe
+# XSS: Encoded Brackets, Quotes and Escaped Apostrophes | PortSwigger
 
 ### Reflected XSS Into a JavaScript String with Angle Brackets and Double Quotes HTML-encoded and Single Quotes Escaped
 

@@ -1,4 +1,5 @@
 ---
+title: "Remote Code Execution via Server Side Prototype Pollution | PortSwigger"
 description: >-
   Remote Code Execution via Server Side Prototype Pollution notes for
   PortSwigger Web Security Academy labs, including exploitation workflow,
@@ -24,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Remote Code Execution via Server Side Prototype Pollution
+# Remote Code Execution via Server Side Prototype Pollution | PortSwigger
 
 ### Remote Code Execution via Server-side Prototype Pollution
 

@@ -1,4 +1,5 @@
 ﻿---
+title: "Multi Step Process without Access Control | PortSwigger"
 description: >-
   Multi Step Process without Access Control notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: user-lock
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Multi Step Process without Access Control
+# Multi Step Process without Access Control | PortSwigger
 
 ### Multi-step Process with No Access Control on One Step
 

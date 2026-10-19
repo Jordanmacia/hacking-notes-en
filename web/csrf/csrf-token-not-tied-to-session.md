@@ -1,4 +1,5 @@
 ---
+title: "CSRF with Token not Tied to the Session | PortSwigger"
 description: >-
   CSRF with Token not Tied to the Session notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: repeat
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# CSRF with Token not Tied to the Session
+# CSRF with Token not Tied to the Session | PortSwigger
 
 ### CSRF Where Token Is Not Tied to User Session
 

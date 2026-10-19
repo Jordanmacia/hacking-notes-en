@@ -1,4 +1,5 @@
 ﻿---
+title: "Web Shell via Race Condition | PortSwigger"
 description: >-
   Web Shell via Race Condition notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: file-arrow-up
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Web Shell via Race Condition
+# Web Shell via Race Condition | PortSwigger
 
 ### Web Shell Upload via Race Condition
 

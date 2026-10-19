@@ -1,4 +1,5 @@
 ﻿---
+title: "Basic SSRF Against the Local Server | PortSwigger"
 description: >-
   Basic SSRF Against the Local Server notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: server
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Basic SSRF Against the Local Server
+# Basic SSRF Against the Local Server | PortSwigger
 
 ### Basic SSRF Against the Local Server
 

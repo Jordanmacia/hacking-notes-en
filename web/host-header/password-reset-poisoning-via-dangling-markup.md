@@ -1,4 +1,5 @@
 ﻿---
+title: "Password Reset Poisoning via Dangling Markup | PortSwigger"
 description: >-
   Password Reset Poisoning via Dangling Markup notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: globe
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Password Reset Poisoning via Dangling Markup
+# Password Reset Poisoning via Dangling Markup | PortSwigger
 
 ### Password Reset Poisoning via Dangling Markup
 

@@ -1,4 +1,5 @@
 ---
+title: "H2.CL Request Smuggling | PortSwigger"
 description: >-
   H2.CL Request Smuggling notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: arrow-right-arrow-left
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# H2.CL Request Smuggling
+# H2.CL Request Smuggling | PortSwigger
 
 ### H2.CL Request Smuggling
 

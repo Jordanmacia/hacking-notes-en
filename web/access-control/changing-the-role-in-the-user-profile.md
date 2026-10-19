@@ -1,4 +1,5 @@
 ﻿---
+title: "Changing the Role in the User Profile | PortSwigger"
 description: >-
   Changing the Role in the User Profile notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: user-lock
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Changing the Role in the User Profile
+# Changing the Role in the User Profile | PortSwigger
 
 ### User Role Can Be Modified in User Profile
 

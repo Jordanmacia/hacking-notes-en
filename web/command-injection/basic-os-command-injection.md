@@ -1,4 +1,5 @@
 ﻿---
+title: "Basic OS Command Injection | PortSwigger"
 description: >-
   Basic OS Command Injection notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: terminal
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Basic OS Command Injection
+# Basic OS Command Injection | PortSwigger
 
 ### OS Command Injection
 

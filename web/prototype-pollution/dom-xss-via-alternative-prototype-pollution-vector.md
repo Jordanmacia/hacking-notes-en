@@ -1,4 +1,5 @@
 ---
+title: "DOM XSS via an Alternative Prototype Pollution Vector | PortSwigger"
 description: >-
   DOM XSS via an Alternative Prototype Pollution Vector notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.
 icon: code-branch
@@ -21,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# DOM XSS via an Alternative Prototype Pollution Vector
+# DOM XSS via an Alternative Prototype Pollution Vector | PortSwigger
 
 ### DOM XSS via an Alternative Prototype Pollution Vector
 

@@ -1,4 +1,5 @@
 ---
+title: "PortSwigger Business Logic Labs: Workflow and Validation Flaws"
 description: >-
   Business logic flaws, workflow bypass, client-side trust abuse, inconsistent
   controls, and application logic exploitation.
@@ -31,7 +32,7 @@ tags:
   - and-application-logic-exploitation
 ---
 
-# Business Logic
+# PortSwigger Business Logic Labs: Workflow and Validation Flaws
 
 Business Logic notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 
