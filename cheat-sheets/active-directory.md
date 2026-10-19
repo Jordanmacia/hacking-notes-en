@@ -83,6 +83,14 @@ bloodhound-python -u user -p pass -d domain.com -c All --zip
 ```
 {% endcode %}
 
+If the command above fails, specify the domain controller and DNS server explicitly. Replace `DC01.domain.com` and `<DC_IP>` with your domain controller's hostname and IP address.
+
+{% code title="BloodHound collection: explicit DC and DNS" overflow="wrap" %}
+```bash
+bloodhound-python -u 'user' -p 'password' -d domain.com -dc DC01.domain.com -ns <DC_IP> -c All --zip
+```
+{% endcode %}
+
 </details>
 
 <details open>
