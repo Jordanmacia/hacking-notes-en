@@ -22,6 +22,8 @@ layout:
     visible: false
   actions:
     visible: true
+  anchors:
+    visible: true
 tags:
   - ctf-writeup
   - hackthebox
@@ -152,7 +154,7 @@ This returns us an authentication token (`auth-token`).
 
 <figure><img src="../../../.gitbook/assets/image (1241).png" alt=""><figcaption></figcaption></figure>
 
-### Vulnerability check [JSON Web Token](../../../web-vulnerabilities/json-web-token-jwt-attack/)
+### Vulnerability check [JSON Web Token](/broken/pages/p5fXFRNhn9QYVAwv9zEL)
 
 Use a site to decode the JWT to read and manipulate its contents.
 

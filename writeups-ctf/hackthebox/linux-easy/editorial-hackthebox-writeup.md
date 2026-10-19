@@ -1,20 +1,9 @@
 ---
 description: >-
-  Editorial HackTheBox Easy Linux machine writeup covering SSRF, Git Log, Git Python, with
-  practical enumeration, exploitation, foothold, and privilege escalation notes.
+  Editorial HackTheBox Easy Linux machine writeup covering SSRF, Git Log, Git
+  Python, with practical enumeration, exploitation, foothold, and privilege
+  escalation notes.
 icon: linux
-tags:
-  - ctf-writeup
-  - hackthebox
-  - hackthebox-machine
-  - linux
-  - easy
-  - editorial
-  - ssrf
-  - git-log
-  - git-python
-  - penetration-testing
-  - privilege-escalation
 layout:
   width: default
   title:
@@ -33,9 +22,24 @@ layout:
     visible: false
   actions:
     visible: true
+  anchors:
+    visible: true
+tags:
+  - ctf-writeup
+  - hackthebox
+  - hackthebox-machine
+  - linux
+  - easy
+  - editorial
+  - ssrf
+  - git-log
+  - git-python
+  - penetration-testing
+  - privilege-escalation
 ---
 
 # Editorial HackTheBox Writeup
+
 {% embed url="https://app.hackthebox.com/machines/Editorial" %}
 
 {% hint style="warning" %}
@@ -92,7 +96,7 @@ To resolve domain names into IP addresses via DNS, insert the domain name associ
 
 <figure><img src="../../../.gitbook/assets/{5A3E0C8C-D1A1-4B9E-87F0-BFC9F3511BE6}.png" alt=""><figcaption></figcaption></figure>
 
-## Vulnerability [SSRF](../../../web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-server-side-request-forgery-ssrf.md):
+## Vulnerability [SSRF](/broken/pages/06ZUagVwd35kOATwjJO4):
 
 The "Browse" button allows us to download a file that is supposed to be an image representing the cover of a book. While the “Cover URL linked to your book” text field allows you to enter a URL so that it can be viewed by the service and an image can be uploaded.
 

@@ -3,7 +3,6 @@ title: Cheat Sheets
 description: >-
   Curated techniques, tools, and workflows for hands-on security testing and
   offensive research.
-noRobotsIndex: true
 icon: book-open-lines
 layout:
   width: default

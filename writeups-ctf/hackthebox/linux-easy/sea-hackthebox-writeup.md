@@ -22,6 +22,8 @@ layout:
     visible: false
   actions:
     visible: true
+  anchors:
+    visible: true
 tags:
   - ctf-writeup
   - hackthebox
@@ -136,7 +138,7 @@ python3 -m http.server 555
 
 <figure><img src="../../../.gitbook/assets/image (1396).png" alt=""><figcaption></figcaption></figure>
 
-## WonderCMS Vulnerability ([CSRF](../../../web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-cross-site-request-forgery-csrf/)): (XSS to RCE) <a href="#wondercms-vulnerability" id="wondercms-vulnerability"></a>
+## WonderCMS Vulnerability ([CSRF](/broken/pages/tv58qYZ8BwFe9TOKE9R0)): (XSS to RCE) <a href="#wondercms-vulnerability" id="wondercms-vulnerability"></a>
 
 **Directory search:**/ We use Gobuster to search directories on the site:
 
@@ -334,7 +336,7 @@ This file can only be opened by the user `root`.
 
 <figure><img src="../../../.gitbook/assets/image (1384).png" alt=""><figcaption></figcaption></figure>
 
-### Vulnerability [(LFI - RCE) Log Poisoning](../../../web-vulnerabilities/owasp-top-10-vulnerabilities/vulnerability-local-file-inclusion-to-remote-code-execution-lfi-to-rce/):
+### Vulnerability [(LFI - RCE) Log Poisoning](/broken/pages/VHtLYkw3LgcmbFMXxpor):
 
 If we try to list a file like `/etc/passwd`, for example:
 

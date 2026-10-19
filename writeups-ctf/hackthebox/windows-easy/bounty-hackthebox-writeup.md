@@ -90,7 +90,7 @@ Search for `All file extensions for a Windows IIS reverse shell`. HackTricks des
 
 <figure><img src="../../../.gitbook/assets/image (1515).png" alt=""><figcaption></figcaption></figure>
 
-The [iis-web.config-upload-bypass.md](../../../web-vulnerabilities/file-upload-attack/iis-web.config-upload-bypass.md "mention") allows execution through `.config` files.
+The [Broken link](/broken/pages/Jw4POVVOzrF5yieQSNE7 "mention") allows execution through `.config` files.
 
 #### Execute .config files
 
