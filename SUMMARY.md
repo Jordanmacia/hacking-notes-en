@@ -1,13 +1,7 @@
 # Table of contents
 
 * [Offensive Cybersecurity Notes](README.md)
-* [Reconnaissance](reconnaissance/README.md)
-  * [Nmap](reconnaissance/nmap.md)
-  * [Web Fuzzing](reconnaissance/web-fuzzing.md)
-  * [Subdomains](reconnaissance/subdomains.md)
-  * [Web Profiling](reconnaissance/web-profiling.md)
-  * [Google Dorking](reconnaissance/google-dorking.md)
-  * [Manual Network Scanning](reconnaissance/network-manual-scan.md)
+* [Reconnaissance](cheat-sheets/categories/reconnaissance-enumeration.md)
 * [Web Security - PortSwigger](web/README.md)
   * [SQL Injection](web/sql-injection/README.md)
     * [Blind SQL Injection with Conditional Errors](web/sql-injection/blind-sql-injection-with-conditional-errors.md)

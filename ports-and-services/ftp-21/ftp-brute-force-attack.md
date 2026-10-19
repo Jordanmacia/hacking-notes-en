@@ -1,16 +1,33 @@
 ---
-icon: folder-open
 description: >-
   FTP brute force testing notes for Hydra, Nmap service enumeration, credential
   validation, anonymous access checks, and authorized password auditing.
+icon: folder-open
 layout:
+  width: default
+  title:
+    visible: true
   description:
     visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
 ---
 
 # FTP - Brute Force Attack
 
-1. Run the following command with [Nmap](../../reconnaissance/nmap.md) to check the FTP version and look for known vulnerabilities:
+1. Run the following command with [Nmap](/broken/pages/VKgEPiVZh1ABqX1E62on) to check the FTP version and look for known vulnerabilities:
 
 ```bash
 nmap -sCV -p21 127.0.0.1
