@@ -1,8 +1,9 @@
 ---
+title: "Bug Bounty Hunting Process and Methodology | HTB Academy"
 icon: cube
 ---
 
-# Bug Bounty Hunting Process
+# Bug Bounty Hunting Process and Methodology | HTB Academy
 
 <details>
 

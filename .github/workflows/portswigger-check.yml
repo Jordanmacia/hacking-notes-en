@@ -6,10 +6,12 @@ on:
     paths:
       - 'web/**'
       - 'privesc/**'
+      - 'hackthebox/**'
       - 'SUMMARY.md'
       - '.gitbook.yaml'
       - '.github/portswigger/**'
       - '.github/linux-privesc/**'
+      - '.github/hackthebox/**'
       - '.github/scripts/check-portswigger-titles.py'
       - '.github/scripts/test-portswigger-titles.py'
       - '.github/workflows/portswigger-check.yml'
@@ -17,10 +19,12 @@ on:
     paths:
       - 'web/**'
       - 'privesc/**'
+      - 'hackthebox/**'
       - 'SUMMARY.md'
       - '.gitbook.yaml'
       - '.github/portswigger/**'
       - '.github/linux-privesc/**'
+      - '.github/hackthebox/**'
       - '.github/scripts/check-portswigger-titles.py'
       - '.github/scripts/test-portswigger-titles.py'
       - '.github/workflows/portswigger-check.yml'
@@ -37,5 +41,7 @@ jobs:
         run: python3 .github/scripts/check-portswigger-titles.py
       - name: Verify Linux privilege escalation titles and content
         run: python3 .github/scripts/check-portswigger-titles.py --section privesc
+      - name: Verify HackTheBox titles and writeup content
+        run: python3 .github/scripts/check-portswigger-titles.py --section hackthebox
       - name: Check migration safeguards
         run: python3 .github/scripts/test-portswigger-titles.py

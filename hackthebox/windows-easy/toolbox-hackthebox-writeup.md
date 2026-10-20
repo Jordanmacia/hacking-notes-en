@@ -1,4 +1,5 @@
 ---
+title: "Toolbox HackTheBox Writeup: PostgreSQL RCE and Docker Toolbox Escape"
 description: >-
   Toolbox HackTheBox Easy Windows machine writeup covering PostgreSQL Injection
   (RCE), Pivoting, Abusing boot2docker (Docker-Toolbox), with practical
@@ -36,7 +37,7 @@ tags:
   - privilege-escalation
 ---
 
-# Toolbox HackTheBox Writeup
+# Toolbox HackTheBox Writeup: PostgreSQL RCE and Docker Toolbox Escape
 
 {% embed url="https://app.hackthebox.com/machines/339" %}
 

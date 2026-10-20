@@ -1,4 +1,5 @@
 ---
+title: "Heal HackTheBox Writeup: LFI, LimeSurvey RCE and Credential Cracking"
 description: >-
   Heal HackTheBox Medium Linux machine writeup covering LFI (Local File
   Inclusion), RCE (Remote Code Execution) in LimeSurvey, Hash Cracking with
@@ -38,7 +39,7 @@ tags:
   - privilege-escalation
 ---
 
-# Heal HackTheBox Writeup
+# Heal HackTheBox Writeup: LFI, LimeSurvey RCE and Credential Cracking
 
 {% embed url="https://app.hackthebox.com/machines/640" %}
 

@@ -1,4 +1,5 @@
 ---
+title: "Driver HackTheBox Writeup: SCF Credential Capture and PrintNightmare"
 description: >-
   Driver HackTheBox Easy Windows machine writeup covering Password Guessing, SCF
   Malicious File, Print Spooler Local Privilege Escalation (PrintNightmare)
@@ -35,7 +36,7 @@ tags:
   - privilege-escalation
 ---
 
-# Driver HackTheBox Writeup
+# Driver HackTheBox Writeup: SCF Credential Capture and PrintNightmare
 
 {% embed url="https://app.hackthebox.com/machines/387" %}
 

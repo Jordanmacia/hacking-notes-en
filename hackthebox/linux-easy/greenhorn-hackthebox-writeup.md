@@ -1,4 +1,5 @@
 ---
+title: "Greenhorn HackTheBox Writeup: Git Credentials, Pluck CMS and DEPIX"
 description: >-
   Greenhorn HackTheBox Easy Linux machine writeup covering Discovering embedded
   passwords in Git repositories, Unhashed SHA-512 passwords, Pluck Exploitation,
@@ -36,7 +37,7 @@ tags:
   - privilege-escalation
 ---
 
-# Greenhorn HackTheBox Writeup
+# Greenhorn HackTheBox Writeup: Git Credentials, Pluck CMS and DEPIX
 
 {% embed url="https://app.hackthebox.com/machines/GreenHorn" %}
 

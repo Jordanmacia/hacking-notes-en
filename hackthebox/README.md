@@ -1,4 +1,5 @@
 ---
+title: "HackTheBox Writeups: Linux, Windows and HTB Academy"
 description: >-
   Hack The Box machine writeups for Linux and Windows, organized by difficulty.
   Learn enumeration, initial access, privilege escalation, Active Directory, web
@@ -41,7 +42,7 @@ tags:
   - root-flag
 ---
 
-# Hack The Box
+# HackTheBox Writeups: Linux, Windows and HTB Academy
 
 Explore Hack The Box (HTB) machine writeups for Linux and Windows targets. Each walkthrough covers reconnaissance, enumeration, initial access, privilege escalation, and capture-the-flag techniques.
 

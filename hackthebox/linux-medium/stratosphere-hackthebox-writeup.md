@@ -1,4 +1,5 @@
 ---
+title: "Stratosphere HackTheBox Writeup: Apache Struts RCE and Python Hijacking"
 description: >-
   Stratosphere HackTheBox Medium Linux machine writeup covering Apache Struts
   Exploitation (CVE-2017-5638), Python Library Hijacking (Privilege Escalation),
@@ -35,7 +36,7 @@ tags:
   - privilege-escalation
 ---
 
-# Stratosphere HackTheBox Writeup
+# Stratosphere HackTheBox Writeup: Apache Struts RCE and Python Hijacking
 
 {% embed url="https://app.hackthebox.com/machines/437" %}
 

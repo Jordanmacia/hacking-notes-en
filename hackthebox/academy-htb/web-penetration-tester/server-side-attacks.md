@@ -1,8 +1,9 @@
 ---
+title: "Server-Side Attacks and Web Exploitation | HTB Academy"
 icon: cube
 ---
 
-# Server-side Attacks
+# Server-Side Attacks and Web Exploitation | HTB Academy
 
 <details>
 

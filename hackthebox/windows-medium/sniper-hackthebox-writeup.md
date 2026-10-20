@@ -1,4 +1,5 @@
 ---
+title: "Sniper HackTheBox Writeup: LFI and Remote File Inclusion over SMB"
 description: >-
   Sniper HackTheBox Medium Windows machine writeup covering Local File Inclusion
   (LFI), Remote File Inclusion (RFI) (Failed), Remote File Inclusion through SMB
@@ -36,7 +37,7 @@ tags:
   - privilege-escalation
 ---
 
-# Sniper HackTheBox Writeup
+# Sniper HackTheBox Writeup: LFI and Remote File Inclusion over SMB
 
 {% embed url="https://app.hackthebox.com/machines/211" %}
 

@@ -1,4 +1,5 @@
 ---
+title: "Sightless HackTheBox Writeup: SQLPad RCE and Chisel Port Forwarding"
 description: >-
   Sightless HackTheBox Easy Linux machine writeup covering SQLPad Exploitation,
   LINpeas enumeration system, Cracking Hashes (John), Port Forwarding (chisel),
@@ -38,7 +39,7 @@ tags:
   - privilege-escalation
 ---
 
-# Sightless HackTheBox Writeup
+# Sightless HackTheBox Writeup: SQLPad RCE and Chisel Port Forwarding
 
 {% embed url="https://app.hackthebox.com/machines/Sightless" %}
 

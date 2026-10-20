@@ -1,4 +1,5 @@
 ---
+title: "EscapeTwo HackTheBox Writeup: SMB, MSSQL and Active Directory Enumeration"
 description: >-
   EscapeTwo HackTheBox Easy Windows machine writeup covering SMB Enumeration,
   Information Password Leakage (zip, Excel file), MSSQL (Microsoft SQL)
@@ -38,7 +39,7 @@ tags:
   - privilege-escalation
 ---
 
-# EscapeTwo HackTheBox Writeup
+# EscapeTwo HackTheBox Writeup: SMB, MSSQL and Active Directory Enumeration
 
 {% embed url="https://app.hackthebox.com/machines/642" %}
 

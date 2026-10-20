@@ -1,4 +1,5 @@
 ---
+title: "Granny HackTheBox Writeup: IIS WebDAV and ASPX Web Shell Upload"
 description: >-
   Granny HackTheBox Easy Windows machine writeup covering Abusing PUT & MOVE
   Methods - Uploading Aspx WebShell, Microsoft IIS 6.0 - WebDAV
@@ -34,7 +35,7 @@ tags:
   - privilege-escalation
 ---
 
-# Granny HackTheBox Writeup
+# Granny HackTheBox Writeup: IIS WebDAV and ASPX Web Shell Upload
 
 {% embed url="https://app.hackthebox.com/machines/14" %}
 

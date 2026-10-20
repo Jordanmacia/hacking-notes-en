@@ -1,4 +1,5 @@
 ---
+title: "Netmon HackTheBox Writeup: FTP Leaks and PRTG Command Execution"
 description: >-
   Netmon HackTheBox Easy Windows machine writeup covering FTP enumeration,
   Information leakage, PRTG Network Monitor credential disclosure, PRTG
@@ -38,7 +39,7 @@ tags:
   - privilege-escalation
 ---
 
-# Netmon HackTheBox Writeup
+# Netmon HackTheBox Writeup: FTP Leaks and PRTG Command Execution
 
 {% embed url="https://app.hackthebox.com/machines/Netmon" %}
 

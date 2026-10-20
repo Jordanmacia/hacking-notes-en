@@ -1,4 +1,5 @@
 ---
+title: "TimeLapse HackTheBox Writeup: PFX Recovery and WinRM Authentication"
 description: >-
   TimeLapse HackTheBox Easy Windows machine writeup covering SMB Enumeration,
   Cracking ZIP Password Protected File (fcrackzip), Cracking and reading .PFX
@@ -37,7 +38,7 @@ tags:
   - privilege-escalation
 ---
 
-# TimeLapse HackTheBox Writeup
+# TimeLapse HackTheBox Writeup: PFX Recovery and WinRM Authentication
 
 {% embed url="https://app.hackthebox.com/machines/452" %}
 

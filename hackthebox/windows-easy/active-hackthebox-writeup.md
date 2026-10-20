@@ -1,4 +1,5 @@
 ---
+title: "Active HackTheBox Writeup: SMB Enumeration and Credential Attacks"
 description: >-
   Active HackTheBox Easy Windows machine writeup covering SMB Enumeration,
   Cracking ZIP Password Protected File (fcrackzip), Cracking and reading .PFX
@@ -37,7 +38,7 @@ tags:
   - privilege-escalation
 ---
 
-# Active HackTheBox Writeup
+# Active HackTheBox Writeup: SMB Enumeration and Credential Attacks
 
 {% embed url="https://app.hackthebox.com/machines/148" %}
 

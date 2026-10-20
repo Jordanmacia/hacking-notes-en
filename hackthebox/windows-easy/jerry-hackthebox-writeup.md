@@ -1,4 +1,5 @@
 ---
+title: "Jerry HackTheBox Writeup: Tomcat Credentials and WAR Deployment"
 description: >-
   Jerry HackTheBox Easy Windows machine writeup covering Information Leakage,
   Abusing Tomcat (Intrusion and Privilege Escalation), with practical
@@ -34,7 +35,7 @@ tags:
   - privilege-escalation
 ---
 
-# Jerry HackTheBox Writeup
+# Jerry HackTheBox Writeup: Tomcat Credentials and WAR Deployment
 
 {% embed url="https://app.hackthebox.com/machines/Jerry" %}
 

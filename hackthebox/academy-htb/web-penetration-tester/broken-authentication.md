@@ -1,8 +1,9 @@
 ---
+title: "Broken Authentication and Login Security | HTB Academy"
 icon: cube
 ---
 
-# Broken Authentication
+# Broken Authentication and Login Security | HTB Academy
 
 <details>
 

@@ -1,4 +1,5 @@
 ---
+title: "Traverxec HackTheBox Writeup: Nostromo RCE and journalctl Escalation"
 description: >-
   Traverxec HackTheBox Easy Linux machine writeup covering Nostromo
   Exploitation, Abusing Nostromo HomeDirs Configuration, Exploiting Journalctl
@@ -36,7 +37,7 @@ tags:
   - privilege-escalation
 ---
 
-# Traverxec HackTheBox Writeup
+# Traverxec HackTheBox Writeup: Nostromo RCE and journalctl Escalation
 
 {% embed url="https://app.hackthebox.com/machines/217" %}
 

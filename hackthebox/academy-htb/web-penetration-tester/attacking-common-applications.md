@@ -1,8 +1,9 @@
 ---
+title: "Attacking Common Web Applications | HTB Academy"
 icon: cube
 ---
 
-# Attacking Common Applications
+# Attacking Common Web Applications | HTB Academy
 
 <details>
 

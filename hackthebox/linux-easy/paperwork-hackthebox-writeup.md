@@ -1,4 +1,5 @@
 ---
+title: "Paperwork HackTheBox Writeup: LPD Injection and JetDirect Traversal"
 description: >-
   Paperwork HackTheBox Linux writeup covering LPD command injection, JetDirect
   path traversal, and Unix socket file descriptor leakage.
@@ -6,7 +7,7 @@ hidden: true
 icon: linux
 ---
 
-# Paperwork HackTheBox Writeup
+# Paperwork HackTheBox Writeup: LPD Injection and JetDirect Traversal
 
 {% embed url="https://app.hackthebox.com/machines/Paperwork?" %}
 

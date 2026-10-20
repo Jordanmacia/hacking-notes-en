@@ -1,4 +1,5 @@
 ---
+title: "Waldo HackTheBox Writeup: LFI, Container Escape and rbash Bypass"
 description: >-
   Waldo HackTheBox Medium Linux machine writeup covering LFI (Local File
   Inclusion) - Filter Bypass, Obtaining a user's SSH private key through the
@@ -36,7 +37,7 @@ tags:
   - privilege-escalation
 ---
 
-# Waldo HackTheBox Writeup
+# Waldo HackTheBox Writeup: LFI, Container Escape and rbash Bypass
 
 {% embed url="https://app.hackthebox.com/machines/Waldo" %}
 

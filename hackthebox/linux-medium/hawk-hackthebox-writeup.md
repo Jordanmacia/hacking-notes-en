@@ -1,4 +1,5 @@
 ---
+title: "Hawk HackTheBox Writeup: OpenSSL Decryption, Drupal and H2 RCE"
 description: >-
   Hawk HackTheBox Medium Linux machine writeup covering OpenSSL Cipher Brute
   Force and Decryption, Drupal Enumeration/Exploitation, H2 Database
@@ -36,7 +37,7 @@ tags:
   - privilege-escalation
 ---
 
-# Hawk HackTheBox Writeup
+# Hawk HackTheBox Writeup: OpenSSL Decryption, Drupal and H2 RCE
 
 {% embed url="https://app.hackthebox.com/machines/146" %}
 

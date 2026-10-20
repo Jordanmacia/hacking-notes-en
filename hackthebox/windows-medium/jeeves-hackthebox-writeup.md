@@ -1,4 +1,5 @@
 ---
+title: "Jeeves HackTheBox Writeup: Jenkins RCE, JuicyPotato and ADS"
 description: >-
   Jeeves HackTheBox Medium Windows machine writeup covering Jenkins Script
   Console RCE, Groovy reverse shells, JuicyPotato, SeImpersonatePrivilege, and
@@ -26,7 +27,7 @@ layout:
     visible: true
 ---
 
-# Jeeves HackTheBox Writeup
+# Jeeves HackTheBox Writeup: Jenkins RCE, JuicyPotato and ADS
 
 {% embed url="https://app.hackthebox.com/machines/114" %}
 

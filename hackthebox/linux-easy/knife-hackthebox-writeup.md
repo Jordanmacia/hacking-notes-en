@@ -1,4 +1,5 @@
 ---
+title: "Knife HackTheBox Writeup: PHP Backdoor and Sudo Knife Abuse"
 description: >-
   Knife HackTheBox Easy Linux machine writeup covering PHP 8.1.0-dev -
   'User-Agent' Remote Code Execution (RCE), Abusing Sudoers Privilege (Knife
@@ -33,7 +34,7 @@ tags:
   - privilege-escalation
 ---
 
-# Knife HackTheBox Writeup
+# Knife HackTheBox Writeup: PHP Backdoor and Sudo Knife Abuse
 
 {% embed url="https://app.hackthebox.com/machines/347" %}
 

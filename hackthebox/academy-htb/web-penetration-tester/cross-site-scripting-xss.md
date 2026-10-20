@@ -1,8 +1,9 @@
 ---
+title: "Cross-Site Scripting: XSS Payloads and Testing | HTB Academy"
 icon: cube
 ---
 
-# Cross-Site Scripting (XSS)
+# Cross-Site Scripting: XSS Payloads and Testing | HTB Academy
 
 <details>
 

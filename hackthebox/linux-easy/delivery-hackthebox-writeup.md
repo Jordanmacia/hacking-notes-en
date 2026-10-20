@@ -1,4 +1,5 @@
 ---
+title: "Delivery HackTheBox Writeup: Support Tickets and Mattermost Credentials"
 description: >-
   Delivery HackTheBox Easy Linux machine writeup covering Virtual Hosting
   Enumeration, Abusing Support Ticket System, Access to MatterMost, Information
@@ -39,7 +40,7 @@ tags:
   - privilege-escalation
 ---
 
-# Delivery HackTheBox Writeup
+# Delivery HackTheBox Writeup: Support Tickets and Mattermost Credentials
 
 {% embed url="https://app.hackthebox.com/machines/Delivery" %}
 

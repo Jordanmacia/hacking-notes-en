@@ -1,4 +1,5 @@
 ---
+title: "Expressway HackTheBox Writeup: IKE Enumeration and Sudo Exploitation"
 description: >-
   Expressway HackTheBox Easy Linux machine writeup covering Knowledge about
   enumerating and exploiting the IKE service, Linux system enumeration,
@@ -35,7 +36,7 @@ tags:
   - privilege-escalation
 ---
 
-# Expressway HackTheBox Writeup
+# Expressway HackTheBox Writeup: IKE Enumeration and Sudo Exploitation
 
 {% embed url="https://app.hackthebox.com/machines/Expressway" %}
 

@@ -1,4 +1,5 @@
 ---
+title: "Nibbles HackTheBox Writeup: Nibbleblog Upload RCE and Sudo Abuse"
 description: >-
   Nibbles HackTheBox Easy Linux machine writeup covering Abusing Nibbleblog -
   Remote Code Execution via File Upload, Abusing Sudoers Privilege (Privilege
@@ -34,7 +35,7 @@ tags:
   - privilege-escalation
 ---
 
-# Nibbles HackTheBox Writeup
+# Nibbles HackTheBox Writeup: Nibbleblog Upload RCE and Sudo Abuse
 
 {% embed url="https://app.hackthebox.com/machines/121" %}
 

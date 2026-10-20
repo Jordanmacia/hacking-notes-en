@@ -1,4 +1,5 @@
 ---
+title: "HackTheBox Linux Easy Writeups: Enumeration and Privilege Escalation"
 description: >-
   Browse Hack The Box (HTB) Linux Easy machine writeups. Learn enumeration, web
   exploitation, initial access, and Linux privilege escalation techniques.
@@ -25,7 +26,7 @@ layout:
     visible: true
 ---
 
-# Hack The Box Linux Easy Writeups
+# HackTheBox Linux Easy Writeups: Enumeration and Privilege Escalation
 
 ### Hack The Box Linux Easy machines
 

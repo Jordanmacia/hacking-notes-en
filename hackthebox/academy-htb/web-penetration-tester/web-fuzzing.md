@@ -1,8 +1,9 @@
 ---
+title: "Web Fuzzing: Directories, Vhosts and Parameters | HTB Academy"
 icon: cube
 ---
 
-# Web Fuzzing
+# Web Fuzzing: Directories, Vhosts and Parameters | HTB Academy
 
 <details>
 

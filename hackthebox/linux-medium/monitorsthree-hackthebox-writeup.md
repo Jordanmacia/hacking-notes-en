@@ -1,4 +1,5 @@
 ---
+title: "MonitorsThree HackTheBox Writeup: Blind SQL Injection and Cacti RCE"
 description: >-
   MonitorsThree HackTheBox Medium Linux machine writeup covering Subdomain
   Enumeration, SQLI - Manual Time Based Blind Injection (Python Scripting),
@@ -37,7 +38,7 @@ tags:
   - privilege-escalation
 ---
 
-# MonitorsThree HackTheBox Writeup
+# MonitorsThree HackTheBox Writeup: Blind SQL Injection and Cacti RCE
 
 {% embed url="https://app.hackthebox.com/machines/622" %}
 

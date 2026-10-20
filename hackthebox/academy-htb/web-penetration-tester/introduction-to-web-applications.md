@@ -1,8 +1,9 @@
 ---
+title: "Introduction to Web Applications and Security | HTB Academy"
 icon: cube
 ---
 
-# Introduction to Web Applications
+# Introduction to Web Applications and Security | HTB Academy
 
 <details>
 

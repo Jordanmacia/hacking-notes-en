@@ -1,4 +1,5 @@
 ---
+title: "Apocalyst HackTheBox Writeup: WordPress, Steganography and RCE"
 description: >-
   Apocalyst HackTheBox Medium Linux machine writeup covering Wordpress
   Enumeration, Image Stego Challenge - Steghide, Information Leakage - User
@@ -37,7 +38,7 @@ tags:
   - privilege-escalation
 ---
 
-# Apocalyst HackTheBox Writeup
+# Apocalyst HackTheBox Writeup: WordPress, Steganography and RCE
 
 {% embed url="https://app.hackthebox.com/machines/Apocalyst" %}
 

@@ -1,4 +1,5 @@
 ---
+title: "Principal HackTheBox Writeup: pac4j JWE Bypass and SSH CA Escalation"
 description: >-
   Principal HackTheBox Medium Linux machine writeup covering a pac4j JWE
   authentication bypass, API enumeration, SSH credential reuse, and SSH CA
@@ -6,7 +7,7 @@ description: >-
 icon: linux
 ---
 
-# Principal HackTheBox Writeup
+# Principal HackTheBox Writeup: pac4j JWE Bypass and SSH CA Escalation
 
 {% embed url="https://app.hackthebox.com/machines/principal" %}
 

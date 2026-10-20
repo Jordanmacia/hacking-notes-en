@@ -1,4 +1,5 @@
 ---
+title: "Return HackTheBox Writeup: Printer Credentials and Server Operators"
 description: >-
   Return HackTheBox Easy Windows machine writeup covering Network Printer Abuse,
   Abusing Server Operators Group, Service Configuration Handling, with practical
@@ -36,7 +37,7 @@ tags:
   - privilege-escalation
 ---
 
-# Return HackTheBox Writeup
+# Return HackTheBox Writeup: Printer Credentials and Server Operators
 
 {% embed url="https://app.hackthebox.com/machines/Return" %}
 

@@ -1,4 +1,5 @@
 ---
+title: "HackTheBox Windows Easy Writeups: SMB, AD and Privilege Escalation"
 description: >-
   Hack The Box Windows Easy machine writeups and walkthroughs. Learn Windows
   enumeration, SMB, Active Directory, WinRM, credential attacks, initial access,
@@ -26,7 +27,7 @@ layout:
     visible: true
 ---
 
-# Hack The Box Windows Easy Machine Writeups
+# HackTheBox Windows Easy Writeups: SMB, AD and Privilege Escalation
 
 Explore Hack The Box Windows Easy machine writeups and walkthroughs. Each guide covers practical Windows penetration testing techniques, from service enumeration and initial access to Windows privilege escalation.
 

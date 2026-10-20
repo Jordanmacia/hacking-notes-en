@@ -1,4 +1,5 @@
 ---
+title: "Haystack HackTheBox Writeup: Elasticsearch and Kibana Exploitation"
 description: >-
   Haystack HackTheBox Easy Linux machine writeup covering ElasticSearch
   Enumeration, Information Leakage, Kibana Enumeration, Kibana Exploitation
@@ -38,7 +39,7 @@ tags:
   - privilege-escalation
 ---
 
-# Haystack HackTheBox Writeup
+# Haystack HackTheBox Writeup: Elasticsearch and Kibana Exploitation
 
 {% embed url="https://app.hackthebox.com/machines/195" %}
 

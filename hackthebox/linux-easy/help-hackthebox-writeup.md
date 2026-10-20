@@ -1,11 +1,12 @@
 ---
+title: "Help HackTheBox Writeup: HelpDeskZ Upload and Kernel Escalation"
 description: >-
   Help HackTheBox Linux writeup covering HelpDeskZ file upload, web shell
   access, and local kernel privilege escalation.
 icon: linux
 ---
 
-# Help HackTheBox Writeup
+# Help HackTheBox Writeup: HelpDeskZ Upload and Kernel Escalation
 
 {% embed url="https://app.hackthebox.com/machines/Help" %}
 

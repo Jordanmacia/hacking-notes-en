@@ -1,8 +1,9 @@
 ---
+title: "File Inclusion: LFI, RFI and PHP Wrappers | HTB Academy"
 icon: cube
 ---
 
-# File Inclusion
+# File Inclusion: LFI, RFI and PHP Wrappers | HTB Academy
 
 <details>
 

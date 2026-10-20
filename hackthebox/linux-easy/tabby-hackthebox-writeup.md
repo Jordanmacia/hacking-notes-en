@@ -1,4 +1,5 @@
 ---
+title: "Tabby HackTheBox Writeup: Tomcat WAR Upload and LXD Escalation"
 description: >-
   Tabby HackTheBox Easy Linux machine writeup covering Local File Inclusion
   (LFI), Abusing Tomcat Virtual Host Manager, Abusing Tomcat Text-Based Manager
@@ -38,7 +39,7 @@ tags:
   - privilege-escalation
 ---
 
-# Tabby HackTheBox Writeup
+# Tabby HackTheBox Writeup: Tomcat WAR Upload and LXD Escalation
 
 {% embed url="https://app.hackthebox.com/machines/259" %}
 

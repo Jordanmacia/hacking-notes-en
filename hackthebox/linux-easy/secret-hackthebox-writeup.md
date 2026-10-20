@@ -1,4 +1,5 @@
 ---
+title: "Secret HackTheBox Writeup: JWT Abuse and Core Dump Analysis"
 description: >-
   Secret HackTheBox Easy Linux machine writeup covering Code Analysis, Abusing
   an API, Json Web Tokens (JWT), Abusing/Leveraging Core Dump (Privilege
@@ -38,7 +39,7 @@ tags:
   - privilege-escalation
 ---
 
-# Secret HackTheBox Writeup
+# Secret HackTheBox Writeup: JWT Abuse and Core Dump Analysis
 
 {% embed url="https://app.hackthebox.com/machines/408" %}
 

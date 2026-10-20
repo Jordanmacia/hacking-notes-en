@@ -1,8 +1,9 @@
 ---
+title: "SQLMap Essentials: SQL Injection Automation | HTB Academy"
 icon: cube
 ---
 
-# SQLMap Essentials
+# SQLMap Essentials: SQL Injection Automation | HTB Academy
 
 <details>
 

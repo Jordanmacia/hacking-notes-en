@@ -1,8 +1,9 @@
 ---
+title: "GraphQL Attacks and API Testing | HTB Academy"
 icon: cube
 ---
 
-# Attacking GraphQL
+# GraphQL Attacks and API Testing | HTB Academy
 
 <details>
 

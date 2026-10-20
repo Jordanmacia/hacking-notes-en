@@ -1,4 +1,5 @@
 ---
+title: "Support HackTheBox Writeup: DNSpy Analysis and LDAP Credentials"
 description: >-
   Support HackTheBox Easy Windows machine writeup covering SMB Enumeration, EXE
   Binary Analysis, Debugging with DNSpy, Setting breakpoints and getting an LDAP
@@ -40,7 +41,7 @@ tags:
   - privilege-escalation
 ---
 
-# Support HackTheBox Writeup
+# Support HackTheBox Writeup: DNSpy Analysis and LDAP Credentials
 
 {% embed url="https://app.hackthebox.com/machines/484" %}
 

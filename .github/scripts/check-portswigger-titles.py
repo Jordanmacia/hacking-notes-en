@@ -16,7 +16,11 @@ from urllib.parse import unquote, urldefrag
 
 
 ROOT = Path(__file__).resolve().parents[2]
-SECTIONS = {'web': ('portswigger', 'PortSwigger'), 'privesc': ('linux-privesc', 'Linux Privilege Escalation')}
+SECTIONS = {
+    'web': ('portswigger', 'PortSwigger'),
+    'privesc': ('linux-privesc', 'Linux Privilege Escalation'),
+    'hackthebox': ('hackthebox', 'HackTheBox'),
+}
 
 
 def navigation_pattern(section):

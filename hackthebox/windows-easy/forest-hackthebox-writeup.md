@@ -1,4 +1,5 @@
 ---
+title: "Forest HackTheBox Writeup: RPC Enumeration and AS-REP Roasting"
 description: >-
   Forest HackTheBox Easy Windows machine writeup covering AXFR - Domain Zone
   Transfer Attack (Failed), RPC Enumeration - Getting valid domain users,
@@ -39,7 +40,7 @@ tags:
   - privilege-escalation
 ---
 
-# Forest HackTheBox Writeup
+# Forest HackTheBox Writeup: RPC Enumeration and AS-REP Roasting
 
 {% embed url="https://app.hackthebox.com/machines/212" %}
 

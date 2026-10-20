@@ -1,4 +1,5 @@
 ---
+title: "Dog HackTheBox Writeup: Git Leaks and Backdrop CMS RCE"
 description: >-
   Dog HackTheBox Easy Linux machine writeup covering Extracting information from
   .git folder (Information Leakage), Authenticated Remote Code Execution (CMS
@@ -35,7 +36,7 @@ tags:
   - privilege-escalation
 ---
 
-# Dog HackTheBox Writeup
+# Dog HackTheBox Writeup: Git Leaks and Backdrop CMS RCE
 
 {% embed url="https://app.hackthebox.com/machines/Dog" %}
 

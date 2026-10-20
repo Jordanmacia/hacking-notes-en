@@ -1,8 +1,9 @@
 ---
+title: "Bounty HackTheBox Writeup: IIS Upload Bypass and Juicy Potato"
 icon: windows
 ---
 
-# Bounty HackTheBox Writeup
+# Bounty HackTheBox Writeup: IIS Upload Bypass and Juicy Potato
 
 {% embed url="https://app.hackthebox.com/machines/Bounty" %}
 

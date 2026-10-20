@@ -114,6 +114,20 @@ class TitleChecks(unittest.TestCase):
         self.write(page, page.read_text(encoding='utf-8').replace('original example', 'changed command'))
         self.assertIn('Non-title content changed: privesc/example.md', titles.validate(self.root, section='privesc'))
 
+    def test_hackthebox_section_keeps_writeup_content_and_short_labels(self):
+        page = self.root / 'hackthebox/example.md'
+        page.parent.mkdir()
+        self.write(page, self.page.read_text(encoding='utf-8'))
+        manifest = json.loads(json.dumps(self.manifest).replace('web/', 'hackthebox/'))
+        path = self.root / '.github/hackthebox/page-titles.json'
+        path.parent.mkdir()
+        self.write(path, json.dumps(manifest))
+        self.write(self.summary, self.summary.read_text(encoding='utf-8').replace('web/', 'hackthebox/'))
+        self.write(self.config, self.config.read_text(encoding='utf-8').replace('web/', 'hackthebox/'))
+        self.assertEqual(titles.validate(self.root, section='hackthebox'), [])
+        self.write(page, page.read_text(encoding='utf-8').replace('$warning', 'blue'))
+        self.assertIn('Non-title content changed: hackthebox/example.md', titles.validate(self.root, section='hackthebox'))
+
 
 if __name__ == '__main__':
     unittest.main()

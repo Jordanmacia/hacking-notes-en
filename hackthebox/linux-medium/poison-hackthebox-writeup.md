@@ -1,4 +1,5 @@
 ---
+title: "Poison HackTheBox Writeup: LFI, ZIP Password Recovery and VNC"
 description: >-
   Poison HackTheBox Medium Linux machine writeup covering Local File Inclusion
   (LFI), Cracking ZIP file, Abusing VNC - vncviewer (Privilege Escalation), with
@@ -36,7 +37,7 @@ tags:
   - privilege-escalation
 ---
 
-# Poison HackTheBox Writeup
+# Poison HackTheBox Writeup: LFI, ZIP Password Recovery and VNC
 
 {% embed url="https://app.hackthebox.com/machines/Poison" %}
 

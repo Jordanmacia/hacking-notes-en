@@ -1,4 +1,5 @@
 ---
+title: "Grandpa HackTheBox Writeup: IIS WebDAV RCE and Token Impersonation"
 description: >-
   Grandpa HackTheBox Easy Windows machine writeup covering Microsoft IIS 6.0 -
   WebDAV 'ScStoragePathFromUrl' Remote Buffer Overflow (RCE), Token Kidnapping -
@@ -34,7 +35,7 @@ tags:
   - privilege-escalation
 ---
 
-# Grandpa HackTheBox Writeup
+# Grandpa HackTheBox Writeup: IIS WebDAV RCE and Token Impersonation
 
 {% embed url="https://app.hackthebox.com/machines/Grandpa" %}
 

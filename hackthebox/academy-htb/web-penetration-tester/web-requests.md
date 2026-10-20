@@ -1,8 +1,9 @@
 ---
+title: "Web Requests and HTTP Fundamentals | HTB Academy"
 icon: cube
 ---
 
-# Web Requests
+# Web Requests and HTTP Fundamentals | HTB Academy
 
 <details>
 

@@ -1,11 +1,12 @@
 ---
+title: "Heist HackTheBox Writeup: Cisco Credentials and Firefox Memory"
 description: >-
   Heist HackTheBox Easy Windows machine writeup covering Cisco password
   recovery, credential spraying, WinRM access, and Firefox memory analysis.
 icon: windows
 ---
 
-# Heist HackTheBox Writeup
+# Heist HackTheBox Writeup: Cisco Credentials and Firefox Memory
 
 {% embed url="https://app.hackthebox.com/machines/Heist?" %}
 

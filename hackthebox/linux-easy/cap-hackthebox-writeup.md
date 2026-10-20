@@ -1,4 +1,5 @@
 ---
+title: "Cap HackTheBox Writeup: PCAP IDOR and Python Capabilities"
 description: >-
   Cap HackTheBox Easy Linux machine writeup covering Insecure Directory Object
   Reference (IDOR), Information Leakage, Abusing Capabilities (Python3.8)
@@ -35,7 +36,7 @@ tags:
   - privilege-escalation
 ---
 
-# Cap HackTheBox Writeup
+# Cap HackTheBox Writeup: PCAP IDOR and Python Capabilities
 
 {% embed url="https://app.hackthebox.com/machines/Cap" %}
 

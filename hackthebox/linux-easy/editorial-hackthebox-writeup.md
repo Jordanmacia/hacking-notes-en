@@ -1,4 +1,5 @@
 ---
+title: "Editorial HackTheBox Writeup: SSRF, Git History and GitPython Abuse"
 description: >-
   Editorial HackTheBox Easy Linux machine writeup covering SSRF, Git Log, Git
   Python, with practical enumeration, exploitation, foothold, and privilege
@@ -38,7 +39,7 @@ tags:
   - privilege-escalation
 ---
 
-# Editorial HackTheBox Writeup
+# Editorial HackTheBox Writeup: SSRF, Git History and GitPython Abuse
 
 {% embed url="https://app.hackthebox.com/machines/Editorial" %}
 

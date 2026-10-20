@@ -1,4 +1,5 @@
 ---
+title: "Chaos HackTheBox Writeup: Email Credentials, AES and LaTeX Injection"
 description: >-
   Chaos HackTheBox Medium Linux machine writeup covering Password Guessing,
   Abusing e-mail service (claws-mail), Crypto Challenge (Decrypt Secret Message
@@ -38,7 +39,7 @@ tags:
   - privilege-escalation
 ---
 
-# Chaos HackTheBox Writeup
+# Chaos HackTheBox Writeup: Email Credentials, AES and LaTeX Injection
 
 {% embed url="https://app.hackthebox.com/machines/Chaos" %}
 

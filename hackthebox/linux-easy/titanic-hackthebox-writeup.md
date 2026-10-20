@@ -1,4 +1,5 @@
 ---
+title: "Titanic HackTheBox Writeup: LFI, Gitea and ImageMagick Exploitation"
 description: >-
   Titanic HackTheBox Easy Linux machine writeup covering Local File Inclusion
   (LFI), Gitea Database Extraction, ImageMagick Exploit (Privilege Escalation),
@@ -36,7 +37,7 @@ tags:
   - privilege-escalation
 ---
 
-# Titanic HackTheBox Writeup
+# Titanic HackTheBox Writeup: LFI, Gitea and ImageMagick Exploitation
 
 {% embed url="http://app.hackthebox.com/machines/648" %}
 

@@ -1,4 +1,5 @@
 ---
+title: "Solidstate HackTheBox Writeup: James Mail Abuse and rbash Escape"
 description: >-
   Solidstate HackTheBox Medium Linux machine writeup covering Abusing James
   Remote Administration Tool, Changing a user's email password, Information
@@ -38,7 +39,7 @@ tags:
   - privilege-escalation
 ---
 
-# Solidstate HackTheBox Writeup
+# Solidstate HackTheBox Writeup: James Mail Abuse and rbash Escape
 
 {% embed url="https://app.hackthebox.com/machines/85" %}
 

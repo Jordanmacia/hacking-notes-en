@@ -1,8 +1,9 @@
 ---
+title: "OS Command Injection and Filter Bypasses | HTB Academy"
 icon: cube
 ---
 
-# Command Injections
+# OS Command Injection and Filter Bypasses | HTB Academy
 
 <details>
 

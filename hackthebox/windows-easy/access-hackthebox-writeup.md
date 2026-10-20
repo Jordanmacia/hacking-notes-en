@@ -1,8 +1,9 @@
 ---
+title: "Access HackTheBox Writeup: FTP, PST Analysis and DPAPI Credentials"
 icon: windows
 ---
 
-# Access HackTheBox Writeup
+# Access HackTheBox Writeup: FTP, PST Analysis and DPAPI Credentials
 
 {% embed url="https://app.hackthebox.com/machines/Access" %}
 

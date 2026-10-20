@@ -1,4 +1,5 @@
 ---
+title: "PermX HackTheBox Writeup: Chamilo RCE and Sudo Permission Abuse"
 description: >-
   PermX HackTheBox Easy Linux machine writeup covering Subdomain Enumeration,
   Chamilo Exploitation, LINpeas enumeration system, Sudoers escalation privilege
@@ -36,7 +37,7 @@ tags:
   - privilege-escalation
 ---
 
-# PermX HackTheBox Writeup
+# PermX HackTheBox Writeup: Chamilo RCE and Sudo Permission Abuse
 
 {% embed url="https://app.hackthebox.com/machines/PermX" %}
 

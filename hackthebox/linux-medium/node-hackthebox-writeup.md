@@ -1,4 +1,5 @@
 ---
+title: "Node HackTheBox Writeup: API Enumeration and Password Cracking"
 description: >-
   Node HackTheBox Medium Linux machine writeup covering Information Leakage, API
   Enumeration, Cracking Hashes, Cracking ZIP file, with practical enumeration,
@@ -40,7 +41,7 @@ tags:
   - privilege-escalation
 ---
 
-# Node HackTheBox Writeup
+# Node HackTheBox Writeup: API Enumeration and Password Cracking
 
 {% embed url="https://app.hackthebox.com/machines/Node" %}
 

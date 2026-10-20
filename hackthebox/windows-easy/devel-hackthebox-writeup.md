@@ -1,4 +1,5 @@
 ---
+title: "Devel HackTheBox Writeup: Anonymous FTP, ASPX Shell and MS11-046"
 description: >-
   Devel HackTheBox Easy Windows machine writeup covering anonymous FTP, an ASPX
   web shell, reverse shell access, and MS11-046 privilege escalation.
@@ -37,7 +38,7 @@ tags:
   - privilege-escalation
 ---
 
-# Devel HackTheBox Writeup
+# Devel HackTheBox Writeup: Anonymous FTP, ASPX Shell and MS11-046
 
 {% embed url="https://app.hackthebox.com/machines/Devel" %}
 

@@ -1,4 +1,5 @@
 ---
+title: "Pandora HackTheBox Writeup: SNMP, SQL Injection and Session Hijacking"
 description: >-
   Pandora HackTheBox Easy Linux machine writeup covering SNMP Fast Enumeration,
   Information Leakage, Local Port Forwarding, SQL Injection - Admin Session
@@ -37,7 +38,7 @@ tags:
   - privilege-escalation
 ---
 
-# Pandora HackTheBox Writeup
+# Pandora HackTheBox Writeup: SNMP, SQL Injection and Session Hijacking
 
 {% embed url="https://app.hackthebox.com/machines/Pandora" %}
 

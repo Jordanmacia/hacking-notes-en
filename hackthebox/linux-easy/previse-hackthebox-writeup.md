@@ -1,4 +1,5 @@
 ---
+title: "Previse HackTheBox Writeup: Redirect Bypass and Command Injection"
 description: >-
   Previse HackTheBox Easy Linux machine writeup covering Web Enumeration,
   Execution After Redirect (EAR) Vulnerability - Skipping Redirects, PHP Source
@@ -39,7 +40,7 @@ tags:
   - privilege-escalation
 ---
 
-# Previse HackTheBox Writeup
+# Previse HackTheBox Writeup: Redirect Bypass and Command Injection
 
 {% embed url="https://app.hackthebox.com/machines/Previse" %}
 

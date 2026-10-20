@@ -1,4 +1,5 @@
 ---
+title: "Love HackTheBox Writeup: SQL Injection, SSRF and Upload Abuse"
 description: >-
   Love HackTheBox Easy Windows machine writeup covering SQL injection (SQLI),
   Server Side Request Forgery (SSRF), File Upload Abuse, Exploiting Voting
@@ -38,7 +39,7 @@ tags:
   - privilege-escalation
 ---
 
-# Love HackTheBox Writeup
+# Love HackTheBox Writeup: SQL Injection, SSRF and Upload Abuse
 
 {% embed url="https://app.hackthebox.com/machines/344" %}
 

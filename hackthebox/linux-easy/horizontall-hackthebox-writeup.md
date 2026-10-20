@@ -1,4 +1,5 @@
 ---
+title: "Horizontall HackTheBox Writeup: Strapi, Port Forwarding and Laravel RCE"
 description: >-
   Horizontall HackTheBox Easy Linux machine writeup covering Information
   Leakage, Port Forwarding, Strapi CMS Exploitation, Laravel Exploitation, with
@@ -37,7 +38,7 @@ tags:
   - privilege-escalation
 ---
 
-# Horizontall HackTheBox Writeup
+# Horizontall HackTheBox Writeup: Strapi, Port Forwarding and Laravel RCE
 
 {% embed url="https://app.hackthebox.com/machines/Horizontall" %}
 

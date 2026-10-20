@@ -1,8 +1,9 @@
 ---
+title: "Web Attacks and Exploitation Techniques | HTB Academy"
 icon: cube
 ---
 
-# Web Attacks
+# Web Attacks and Exploitation Techniques | HTB Academy
 
 <details>
 

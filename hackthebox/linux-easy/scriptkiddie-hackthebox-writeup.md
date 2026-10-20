@@ -1,4 +1,5 @@
 ---
+title: "Scriptkiddie HackTheBox Writeup: msfvenom RCE and Log Command Injection"
 description: >-
   Scriptkiddie HackTheBox Easy Linux machine writeup covering Msfvenom
   Exploitation (CVE-2020-7384) (RCE), Abusing Logs + Cron Job (Command Injection
@@ -34,7 +35,7 @@ tags:
   - privilege-escalation
 ---
 
-# Scriptkiddie HackTheBox Writeup
+# Scriptkiddie HackTheBox Writeup: msfvenom RCE and Log Command Injection
 
 {% embed url="https://app.hackthebox.com/machines/ScriptKiddie" %}
 

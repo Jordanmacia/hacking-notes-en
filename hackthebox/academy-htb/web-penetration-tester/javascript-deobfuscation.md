@@ -1,8 +1,9 @@
 ---
+title: "JavaScript Deobfuscation and Code Analysis | HTB Academy"
 icon: cube
 ---
 
-# JavaScript Deobfuscation
+# JavaScript Deobfuscation and Code Analysis | HTB Academy
 
 <details>
 

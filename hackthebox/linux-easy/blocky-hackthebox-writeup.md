@@ -1,4 +1,5 @@
 ---
+title: "Blocky HackTheBox Writeup: JAR Analysis and Sudo Abuse"
 description: >-
   Blocky HackTheBox Easy Linux machine writeup covering WordPress Enumeration,
   Information Leakage, Analyzing a jar file - JD-Gui + SSH Access, Abusing
@@ -37,7 +38,7 @@ tags:
   - privilege-escalation
 ---
 
-# Blocky HackTheBox Writeup
+# Blocky HackTheBox Writeup: JAR Analysis and Sudo Abuse
 
 {% embed url="https://app.hackthebox.com/machines/48" %}
 

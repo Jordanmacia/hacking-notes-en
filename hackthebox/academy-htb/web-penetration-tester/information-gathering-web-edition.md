@@ -1,8 +1,9 @@
 ---
+title: "Web Information Gathering and Reconnaissance | HTB Academy"
 icon: cube
 ---
 
-# Information Gathering - Web Edition
+# Web Information Gathering and Reconnaissance | HTB Academy
 
 <details>
 

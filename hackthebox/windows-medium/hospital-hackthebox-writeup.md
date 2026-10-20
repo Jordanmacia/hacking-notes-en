@@ -1,4 +1,5 @@
 ---
+title: "Hospital HackTheBox Writeup: File Upload RCE and EPS Command Injection"
 description: >-
   Hospital HackTheBox Medium Windows machine writeup covering Web Enumeration,
   Abusing file/ uploads p0wny-shell tool, Cracking Protected Hash Password, File
@@ -38,7 +39,7 @@ tags:
   - privilege-escalation
 ---
 
-# Hospital HackTheBox Writeup
+# Hospital HackTheBox Writeup: File Upload RCE and EPS Command Injection
 
 {% embed url="https://app.hackthebox.com/machines/Hospital" %}
 

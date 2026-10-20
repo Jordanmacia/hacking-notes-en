@@ -1,4 +1,5 @@
 ---
+title: "Cat HackTheBox Writeup: Git Source Leaks and Stored XSS"
 description: >-
   Cat HackTheBox Medium Linux machine writeup covering Directory Fuzzing (.git
   file), Source Code Analysis (Git Repository Dump), Stored XSS Exploitation &
@@ -41,7 +42,7 @@ tags:
   - privilege-escalation
 ---
 
-# Cat HackTheBox Writeup
+# Cat HackTheBox Writeup: Git Source Leaks and Stored XSS
 
 {% embed url="https://app.hackthebox.com/machines/646" %}
 

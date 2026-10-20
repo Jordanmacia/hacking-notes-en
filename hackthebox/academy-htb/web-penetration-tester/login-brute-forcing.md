@@ -1,8 +1,9 @@
 ---
+title: "Login Brute Forcing and Password Attacks | HTB Academy"
 icon: cube
 ---
 
-# Login Brute Forcing
+# Login Brute Forcing and Password Attacks | HTB Academy
 
 <details>
 

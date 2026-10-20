@@ -1,8 +1,9 @@
 ---
+title: "Sau HackTheBox Writeup: Request-Baskets SSRF and systemctl Escape"
 icon: linux
 ---
 
-# Sau HackTheBox Writeup
+# Sau HackTheBox Writeup: Request-Baskets SSRF and systemctl Escape
 
 {% embed url="https://app.hackthebox.com/machines/sau" %}
 

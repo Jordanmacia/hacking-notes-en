@@ -1,4 +1,5 @@
 ---
+title: "NodeBlog HackTheBox Writeup: NoSQL Injection, XXE and Deserialization"
 description: >-
   NodeBlog HackTheBox Easy Linux machine writeup covering NoSQL Injection
   (Authentication Bypass), XXE File Read, NodeJS Deserialization Attack (IIFE
@@ -37,7 +38,7 @@ tags:
   - privilege-escalation
 ---
 
-# NodeBlog HackTheBox Writeup
+# NodeBlog HackTheBox Writeup: NoSQL Injection, XXE and Deserialization
 
 {% embed url="https://app.hackthebox.com/machines/NodeBlog" %}
 

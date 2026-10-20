@@ -1,4 +1,5 @@
 ---
+title: "Blunder HackTheBox Writeup: Bludit Exploitation and IP Filter Bypass"
 description: >-
   Blunder HackTheBox Easy Linux machine writeup covering Bludit CMS
   Exploitation, Bypassing IP Blocking (X-Forwarded-For Header), Directory
@@ -36,7 +37,7 @@ tags:
   - privilege-escalation
 ---
 
-# Blunder HackTheBox Writeup
+# Blunder HackTheBox Writeup: Bludit Exploitation and IP Filter Bypass
 
 {% embed url="https://app.hackthebox.com/machines/Blunder" %}
 

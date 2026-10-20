@@ -1,4 +1,5 @@
 ---
+title: "GoodGames HackTheBox Writeup: SQL Injection, SSTI and Password Reuse"
 description: >-
   GoodGames HackTheBox Easy Linux machine writeup covering Exploiting
   Union-Based SQL Injections, Hash Cracking Weak Algorithms, Password Reuse,
@@ -38,7 +39,7 @@ tags:
   - privilege-escalation
 ---
 
-# GoodGames HackTheBox Writeup
+# GoodGames HackTheBox Writeup: SQL Injection, SSTI and Password Reuse
 
 {% embed url="https://www.google.com/url?q=https://app.hackthebox.com/machines/446&sa=D&source=calendar&usd=2&usg=AOvVaw2ko0ihHJ569fSXeaF46YAQ" %}
 

@@ -1,4 +1,5 @@
 ---
+title: "Shocker HackTheBox Writeup: Shellshock and Sudo Perl Abuse"
 description: >-
   Shocker HackTheBox Easy Linux machine writeup covering ShellShock Attack
   (User-Agent), Abusing Sudoers Privilege (Perl), with practical enumeration,
@@ -35,7 +36,7 @@ tags:
   - privilege-escalation
 ---
 
-# Shocker HackTheBox Writeup
+# Shocker HackTheBox Writeup: Shellshock and Sudo Perl Abuse
 
 {% embed url="https://app.hackthebox.com/machines/Shocker" %}
 

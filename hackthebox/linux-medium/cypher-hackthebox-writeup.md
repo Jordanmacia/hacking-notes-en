@@ -1,4 +1,5 @@
 ---
+title: "Cypher HackTheBox Writeup: Neo4j Injection and Java Code Analysis"
 description: >-
   Cypher HackTheBox Medium Linux machine writeup covering Java .jar file reverse
   engineering with JD-GUI, Vulnerability analysis of custom Java code, Cypher
@@ -37,7 +38,7 @@ tags:
   - privilege-escalation
 ---
 
-# Cypher HackTheBox Writeup
+# Cypher HackTheBox Writeup: Neo4j Injection and Java Code Analysis
 
 {% embed url="https://app.hackthebox.com/machines/650" %}
 

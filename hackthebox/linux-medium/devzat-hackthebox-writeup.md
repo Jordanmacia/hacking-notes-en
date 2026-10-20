@@ -1,4 +1,5 @@
 ---
+title: "Devzat HackTheBox Writeup: InfluxDB Exploitation and Chat File Access"
 description: >-
   Devzat HackTheBox Medium Linux machine writeup covering Fuzzing Directory, Web
   Injection (RCE), Abusing InfluxDB (CVE-2019-20933), Abusing Devzat Chat /file
@@ -36,7 +37,7 @@ tags:
   - privilege-escalation
 ---
 
-# Devzat HackTheBox Writeup
+# Devzat HackTheBox Writeup: InfluxDB Exploitation and Chat File Access
 
 {% embed url="https://app.hackthebox.com/machines/398" %}
 

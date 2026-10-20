@@ -1,4 +1,5 @@
 ---
+title: "Nunchucks HackTheBox Writeup: Node.js SSTI and AppArmor Bypass"
 description: >-
   Nunchucks HackTheBox Easy Linux machine writeup covering NodeJS SSTI (Server
   Side Template Injection), AppArmor Profile Bypass (Privilege Escalation), with
@@ -35,7 +36,7 @@ tags:
   - privilege-escalation
 ---
 
-# Nunchucks HackTheBox Writeup
+# Nunchucks HackTheBox Writeup: Node.js SSTI and AppArmor Bypass
 
 {% hint style="warning" %}
 **Skills:**

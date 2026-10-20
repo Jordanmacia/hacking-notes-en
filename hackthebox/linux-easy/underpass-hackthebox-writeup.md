@@ -1,4 +1,5 @@
 ---
+title: "Underpass HackTheBox Writeup: DaloRADIUS Credentials and Sudo Mosh"
 description: >-
   Underpass HackTheBox Easy Linux machine writeup covering UDP Enumeration,
   Default Credentials (DaloRADIUS), Password Cracking, Privilege Escalation via
@@ -37,7 +38,7 @@ tags:
   - privilege-escalation
 ---
 
-# Underpass HackTheBox Writeup
+# Underpass HackTheBox Writeup: DaloRADIUS Credentials and Sudo Mosh
 
 {% embed url="https://app.hackthebox.com/machines/641" %}
 

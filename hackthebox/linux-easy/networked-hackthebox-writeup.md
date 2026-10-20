@@ -1,11 +1,12 @@
 ---
+title: "Networked HackTheBox Writeup: Upload Bypass and Command Injection"
 description: >-
   Networked HackTheBox Linux writeup covering web enumeration, upload bypass,
   command injection, and sudo escalation.
 icon: linux
 ---
 
-# Networked HackTheBox Writeup
+# Networked HackTheBox Writeup: Upload Bypass and Command Injection
 
 {% embed url="https://app.hackthebox.com/machines/Networked" %}
 

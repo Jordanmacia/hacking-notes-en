@@ -1,4 +1,5 @@
 ---
+title: "Optimum HackTheBox Writeup: HFS 2.3 RCE and MS16-032 Escalation"
 description: >-
   Optimum HackTheBox Easy Windows writeup covering HFS 2.3 RCE and MS16-032
   privilege escalation.
@@ -37,7 +38,7 @@ tags:
   - privilege-escalation
 ---
 
-# Optimum HackTheBox Writeup
+# Optimum HackTheBox Writeup: HFS 2.3 RCE and MS16-032 Escalation
 
 {% embed url="https://app.hackthebox.com/machines/6" %}
 

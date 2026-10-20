@@ -1,4 +1,5 @@
 ---
+title: "Sauna HackTheBox Writeup: LDAP Enumeration and AS-REP Roasting"
 description: >-
   Sauna HackTheBox Easy Windows machine writeup covering Information Leakage,
   LDAP Enumeration, Kerberos User Enumeration - Kerbrute, AS-REP Roasting Attack
@@ -41,7 +42,7 @@ tags:
   - privilege-escalation
 ---
 
-# Sauna HackTheBox Writeup
+# Sauna HackTheBox Writeup: LDAP Enumeration and AS-REP Roasting
 
 {% embed url="https://app.hackthebox.com/machines/229" %}
 

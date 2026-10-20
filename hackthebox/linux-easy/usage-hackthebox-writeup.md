@@ -1,4 +1,5 @@
 ---
+title: "Usage HackTheBox Writeup: Blind SQL Injection and Hash Cracking"
 description: >-
   Usage HackTheBox Easy Linux machine writeup covering Subdomain Enumeration,
   SQLI - Boolean-Based Blind Injection (MANUAL) + BurpSuite Tips, Python
@@ -37,7 +38,7 @@ tags:
   - privilege-escalation
 ---
 
-# Usage HackTheBox Writeup
+# Usage HackTheBox Writeup: Blind SQL Injection and Hash Cracking
 
 {% embed url="https://app.hackthebox.com/machines/597" %}
 

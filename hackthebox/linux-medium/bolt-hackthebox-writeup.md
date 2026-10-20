@@ -1,4 +1,5 @@
 ---
+title: "Bolt HackTheBox Writeup: SSTI and Passbolt Credential Recovery"
 description: >-
   Bolt HackTheBox Medium Linux machine writeup covering Information Leakage,
   Subdomain Enumeration, SSTI (Server Side Template Injection), Abusing
@@ -38,7 +39,7 @@ tags:
   - privilege-escalation
 ---
 
-# Bolt HackTheBox Writeup
+# Bolt HackTheBox Writeup: SSTI and Passbolt Credential Recovery
 
 {% embed url="https://app.hackthebox.com/machines/384" %}
 

@@ -1,4 +1,5 @@
 ---
+title: "Remote HackTheBox Writeup: NFS Credentials and Umbraco Exploitation"
 description: >-
   Remote HackTheBox Easy Windows machine writeup covering Web Enumeration, NFS
   Enumeration - Showmount, Information Leakage, Abusing Umbraco Admin Panel,
@@ -37,7 +38,7 @@ tags:
   - privilege-escalation
 ---
 
-# Remote HackTheBox Writeup
+# Remote HackTheBox Writeup: NFS Credentials and Umbraco Exploitation
 
 {% embed url="https://app.hackthebox.com/machines/234" %}
 

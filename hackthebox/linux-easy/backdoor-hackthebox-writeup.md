@@ -1,4 +1,5 @@
 ---
+title: "Backdoor HackTheBox Writeup: WordPress LFI and gdbserver RCE"
 description: >-
   Backdoor HackTheBox Easy Linux machine writeup covering WordPress Local File
   Inclusion Vulnerability (LFI), LFI to RCE (Abusing /proc/PID/cmdline),
@@ -36,7 +37,7 @@ tags:
   - privilege-escalation
 ---
 
-# Backdoor HackTheBox Writeup
+# Backdoor HackTheBox Writeup: WordPress LFI and gdbserver RCE
 
 {% hint style="warning" %}
 **Skills:**

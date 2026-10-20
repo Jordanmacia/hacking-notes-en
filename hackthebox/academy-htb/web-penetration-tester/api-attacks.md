@@ -1,8 +1,9 @@
 ---
+title: "API Attacks and Endpoint Testing | HTB Academy"
 icon: cube
 ---
 
-# API Attacks
+# API Attacks and Endpoint Testing | HTB Academy
 
 <details>
 

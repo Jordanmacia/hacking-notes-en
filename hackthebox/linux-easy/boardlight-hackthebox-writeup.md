@@ -1,4 +1,5 @@
 ---
+title: "BoardLight HackTheBox Writeup: Dolibarr RCE and SUID Abuse"
 description: >-
   BoardLight HackTheBox Easy Linux machine writeup covering Subdomain
   Enumeration, Dolibarr 17.0.0 Exploitation - CVE-2023-30253, Information
@@ -36,7 +37,7 @@ tags:
   - privilege-escalation
 ---
 
-# BoardLight HackTheBox Writeup
+# BoardLight HackTheBox Writeup: Dolibarr RCE and SUID Abuse
 
 {% embed url="https://app.hackthebox.com/machines/BoardLight" %}
 

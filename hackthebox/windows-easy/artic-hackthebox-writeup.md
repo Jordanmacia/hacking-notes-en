@@ -1,4 +1,5 @@
 ---
+title: "Artic HackTheBox Writeup: ColdFusion Exploitation and Windows Escalation"
 description: >-
   Artic HackTheBox Easy Windows machine writeup covering Adobe ColdFusion 8
   Exploitation, Directory Traversal Vulnerability, Cracking Hashes, Abusing
@@ -36,7 +37,7 @@ tags:
   - privilege-escalation
 ---
 
-# Artic HackTheBox Writeup
+# Artic HackTheBox Writeup: ColdFusion Exploitation and Windows Escalation
 
 {% hint style="warning" %}
 **Skills:**

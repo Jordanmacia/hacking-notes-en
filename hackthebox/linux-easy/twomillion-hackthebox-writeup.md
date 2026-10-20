@@ -1,4 +1,5 @@
 ---
+title: "TwoMillion HackTheBox Writeup: API Abuse and Command Injection"
 description: >-
   TwoMillion HackTheBox Easy Linux machine writeup covering Abusing the API to
   generate a valid invite code, Abusing the API to elevate our privilege to
@@ -35,7 +36,7 @@ tags:
   - privilege-escalation
 ---
 
-# TwoMillion HackTheBox Writeup
+# TwoMillion HackTheBox Writeup: API Abuse and Command Injection
 
 {% embed url="https://app.hackthebox.com/machines/TwoMillion" %}
 

@@ -1,4 +1,5 @@
 ---
+title: "Keeper HackTheBox Writeup: Request Tracker and KeePass Memory Dumps"
 description: >-
   Keeper HackTheBox Easy Linux machine writeup covering Abusing Request Tracker,
   Information Leakage, Obtaining KeePass password through memory dump (Privilege
@@ -35,7 +36,7 @@ tags:
   - privilege-escalation
 ---
 
-# Keeper HackTheBox Writeup
+# Keeper HackTheBox Writeup: Request Tracker and KeePass Memory Dumps
 
 {% embed url="https://app.hackthebox.com/machines/Keeper" %}
 

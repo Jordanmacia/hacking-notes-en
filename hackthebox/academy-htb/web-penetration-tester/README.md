@@ -1,5 +1,6 @@
 ---
+title: "Web Penetration Testing Modules and Notes | HTB Academy"
 icon: cube
 ---
 
-# Web Penetration Testing
+# Web Penetration Testing Modules and Notes | HTB Academy

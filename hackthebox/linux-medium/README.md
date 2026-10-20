@@ -1,4 +1,5 @@
 ---
+title: "HackTheBox Linux Medium Writeups: Web Exploitation and Pivoting"
 description: >-
   Hack The Box (HTB) Linux Medium machine writeups covering enumeration, web
   exploitation, SQL injection, SSRF, RCE, pivoting, and Linux privilege
@@ -26,7 +27,7 @@ layout:
     visible: true
 ---
 
-# Hack The Box Linux Medium Writeups
+# HackTheBox Linux Medium Writeups: Web Exploitation and Pivoting
 
 Explore Hack The Box (HTB) Linux Medium machine writeups. Each walkthrough covers reconnaissance and enumeration, initial access, exploitation, user pivoting, and Linux privilege escalation.
 

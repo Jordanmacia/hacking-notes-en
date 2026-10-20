@@ -1,4 +1,5 @@
 ---
+title: "LinkVortex HackTheBox Writeup: Git Leaks and Ghost File Disclosure"
 description: >-
   LinkVortex HackTheBox Easy Linux machine writeup covering Subdomain
   Enumeration, Extracting Information from .git Directory (Git-Dumper),
@@ -36,7 +37,7 @@ tags:
   - privilege-escalation
 ---
 
-# LinkVortex HackTheBox Writeup
+# LinkVortex HackTheBox Writeup: Git Leaks and Ghost File Disclosure
 
 {% embed url="https://app.hackthebox.com/machines/638" %}
 

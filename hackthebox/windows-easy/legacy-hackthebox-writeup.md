@@ -1,4 +1,5 @@
 ---
+title: "Legacy HackTheBox Writeup: SMB Enumeration and MS17-010 Exploitation"
 description: >-
   Legacy HackTheBox Easy Windows machine writeup covering SMB enumeration and
   MS17-010 EternalBlue exploitation.
@@ -33,7 +34,7 @@ tags:
   - privilege-escalation
 ---
 
-# Legacy HackTheBox Writeup
+# Legacy HackTheBox Writeup: SMB Enumeration and MS17-010 Exploitation
 
 {% embed url="https://app.hackthebox.com/machines/Legacy" %}
 

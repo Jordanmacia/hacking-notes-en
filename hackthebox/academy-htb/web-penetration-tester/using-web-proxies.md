@@ -1,8 +1,9 @@
 ---
+title: "Using Web Proxies for Web Security Testing | HTB Academy"
 icon: cube
 ---
 
-# Using Web Proxies
+# Using Web Proxies for Web Security Testing | HTB Academy
 
 <details>
 

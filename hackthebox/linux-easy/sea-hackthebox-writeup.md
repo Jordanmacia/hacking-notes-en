@@ -1,4 +1,5 @@
 ---
+title: "Sea HackTheBox Writeup: WonderCMS XSS and Port Forwarding"
 description: >-
   Sea HackTheBox Easy Linux machine writeup covering Wonder CMS Exploitation,
   CSRF Vulnerability, (XSS to RCE), Port Forwarding, with practical enumeration,
@@ -40,7 +41,7 @@ tags:
   - privilege-escalation
 ---
 
-# Sea HackTheBox Writeup
+# Sea HackTheBox Writeup: WonderCMS XSS and Port Forwarding
 
 {% embed url="https://app.hackthebox.com/machines/Sea" %}
 

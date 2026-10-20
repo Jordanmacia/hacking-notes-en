@@ -1,4 +1,5 @@
 ---
+title: "Antique HackTheBox Writeup: SNMP, Printer Abuse and CUPS"
 description: >-
   Antique HackTheBox Easy Linux machine writeup covering SNMP Enumeration,
   Network Printer Abuse, CUPS Administration Exploitation (ErrorLog), EXTRA ->
@@ -37,7 +38,7 @@ tags:
   - privilege-escalation
 ---
 
-# Antique HackTheBox Writeup
+# Antique HackTheBox Writeup: SNMP, Printer Abuse and CUPS
 
 {% embed url="https://app.hackthebox.com/machines/400" %}
 

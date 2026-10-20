@@ -1,4 +1,5 @@
 ---
+title: "Code HackTheBox Writeup: Python Code Execution and Backup Abuse"
 description: >-
   Code HackTheBox Easy Linux machine writeup covering SSTI Exploit – Python Code
   Editor, SQLite Database Extraction & Hash Cracking, backy.sh Bypass via Path
@@ -36,7 +37,7 @@ tags:
   - privilege-escalation
 ---
 
-# Code HackTheBox Writeup
+# Code HackTheBox Writeup: Python Code Execution and Backup Abuse
 
 {% embed url="https://app.hackthebox.com/machines/653" %}
 

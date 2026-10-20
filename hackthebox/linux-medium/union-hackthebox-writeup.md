@@ -1,4 +1,5 @@
 ---
+title: "Union HackTheBox Writeup: UNION SQL Injection and Header RCE"
 description: >-
   Union HackTheBox Medium Linux machine writeup covering SQLI (SQL Injection) -
   UNION Injection, SQLI - Read Files, HTTP Header Command Injection -
@@ -36,7 +37,7 @@ tags:
   - privilege-escalation
 ---
 
-# Union HackTheBox Writeup
+# Union HackTheBox Writeup: UNION SQL Injection and Header RCE
 
 {% embed url="https://app.hackthebox.com/machines/Union" %}
 

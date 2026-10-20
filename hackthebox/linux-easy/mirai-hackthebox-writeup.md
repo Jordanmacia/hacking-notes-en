@@ -1,4 +1,5 @@
 ---
+title: "Mirai HackTheBox Writeup: IoT Enumeration and Forensic File Recovery"
 description: >-
   Mirai HackTheBox Easy Linux machine writeup covering Identifying an IoT device, Forensic
   file recovery, with practical enumeration, exploitation, foothold, and privilege escalation
@@ -35,7 +36,7 @@ layout:
     visible: true
 ---
 
-# Mirai HackTheBox Writeup
+# Mirai HackTheBox Writeup: IoT Enumeration and Forensic File Recovery
 {% embed url="https://app.hackthebox.com/machines/64" %}
 
 {% hint style="warning" %}

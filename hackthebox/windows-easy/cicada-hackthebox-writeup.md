@@ -1,4 +1,5 @@
 ---
+title: "Cicada HackTheBox Writeup: SMB Enumeration and SeBackupPrivilege"
 description: >-
   Cicada HackTheBox Easy Windows machine writeup covering SMB Enumeration
   (RID-Brute), Information Leakage (User Description) (netexec), Privilege
@@ -38,7 +39,7 @@ tags:
   - privilege-escalation
 ---
 
-# Cicada HackTheBox Writeup
+# Cicada HackTheBox Writeup: SMB Enumeration and SeBackupPrivilege
 
 {% embed url="https://app.hackthebox.com/machines/Cicada" %}
 
