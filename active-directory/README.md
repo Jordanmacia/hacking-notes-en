@@ -53,8 +53,8 @@ Practical Active Directory notes for offensive security labs and internal penetr
 
 ### Recommended Tools
 
-* [BloodHound](enumeration/bloodhound-analysis.md) and SharpHound for relationship mapping and attack path analysis.
-* [PowerView](enumeration/powerview.md) for PowerShell-based domain enumeration.
-* [Impacket and rpcclient](enumeration/impacket-and-rpcclient.md) for Linux-based domain enumeration and abuse.
-* [Rubeus](kerberos/rubeus-installation.md) for Kerberos ticket operations from Windows.
-* [ldapsearch](enumeration/ldapsearch.md), Pywerview, and JXplorer for LDAP object discovery.
+* [BloodHound](enumeration/README.md#bloodhound-analysis) and SharpHound for relationship mapping and attack path analysis.
+* [PowerView](enumeration/README.md#powerview) for PowerShell-based domain enumeration.
+* [Impacket and rpcclient](enumeration/README.md#impacket-and-rpcclient) for Linux-based domain enumeration and abuse.
+* [Rubeus](kerberos/README.md#rubeus-installation) for Kerberos ticket operations from Windows.
+* [ldapsearch](enumeration/README.md#ldapsearch), Pywerview, and JXplorer for LDAP object discovery.
