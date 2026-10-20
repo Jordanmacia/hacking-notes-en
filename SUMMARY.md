@@ -529,8 +529,6 @@
   * [Shared Library Hijacking | Linux Privilege Escalation](privesc/shared-library-hijacking/README.md "Shared Library Hijacking")
     * [libwelcome.so Shared Library Hijacking | Linux Privilege Escalation](privesc/shared-library-hijacking/libwelcome-shared-library-hijacking-linux-privilege-escalation.md "libwelcome.so Hijacking")
 * [Active Directory](active-directory/README.md)
-  * [Active Directory Fundamentals](active-directory/fundamentals.md)
-  * [Active Directory Lab](active-directory/lab-setup.md)
   * [Active Directory Enumeration](active-directory/enumeration/README.md)
   * [ACL and Permission Abuse](active-directory/acl-security-descriptors-and-permissions/README.md)
   * [Kerberos Attacks](active-directory/kerberos/README.md)
