@@ -6,7 +6,7 @@ icon: user-lock
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Change Role in User Profile | PortSwigger
+# Change Role in User Profile
 
 ### User Role Can Be Modified in User Profile
 

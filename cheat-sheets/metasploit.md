@@ -6,7 +6,7 @@ icon: flask
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Metasploit Cheat Sheet: Modules, Meterpreter and msfvenom
+# Metasploit
 
 ## Metasploit — Cheat Sheet
 

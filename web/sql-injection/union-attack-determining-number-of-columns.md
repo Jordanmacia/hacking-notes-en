@@ -6,7 +6,7 @@ icon: database
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# UNION Attack Column Count Detection | PortSwigger
+# UNION Attack Column Count Detection
 
 ### SQL Injection UNION Attack, Determining the Number of Columns Returned by the Query
 

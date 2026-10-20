@@ -6,7 +6,7 @@ icon: user-lock
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Admin Functionality with Unpredictable URL | PortSwigger
+# Admin Functionality with Unpredictable URL
 
 ### Unprotected Admin Functionality with Unpredictable URL
 

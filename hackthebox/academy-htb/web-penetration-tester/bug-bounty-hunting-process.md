@@ -1,9 +1,14 @@
 ---
 title: "Bug Bounty Hunting Process and Methodology | HTB Academy"
+description: >-
+  HTB Academy bug bounty notes introducing program workflows, vulnerability research and the process of reporting security findings.
 icon: cube
+layout:
+  title:
+    visible: false
 ---
 
-# Bug Bounty Hunting Process and Methodology | HTB Academy
+# Bug Bounty Hunting Process
 
 <details>
 

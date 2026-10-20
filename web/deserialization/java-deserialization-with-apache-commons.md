@@ -6,7 +6,7 @@ icon: box-open
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Java Deserialization with Apache Commons | PortSwigger
+# Java Deserialization with Apache Commons
 
 ### Exploiting Java Deserialization with Apache Commons
 

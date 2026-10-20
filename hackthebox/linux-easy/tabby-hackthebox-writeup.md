@@ -8,7 +8,7 @@ icon: linux
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -39,7 +39,7 @@ tags:
   - privilege-escalation
 ---
 
-# Tabby HackTheBox Writeup: Tomcat WAR Upload and LXD Escalation
+# Tabby
 
 {% embed url="https://app.hackthebox.com/machines/259" %}
 

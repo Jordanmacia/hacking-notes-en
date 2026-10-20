@@ -7,7 +7,7 @@ icon: terminal
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -33,7 +33,7 @@ tags:
   - and-command-exfiltration
 ---
 
-# PortSwigger OS Command Injection Labs: Blind and Output Attacks
+# Command Injection
 
 Command Injection notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

@@ -6,7 +6,7 @@ icon: code
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# XSS in a JavaScript URL with Limited Characters | PortSwigger
+# XSS in a JavaScript URL with Limited Characters
 
 ### Reflected XSS in a JavaScript URL with Some Characters Blocked
 

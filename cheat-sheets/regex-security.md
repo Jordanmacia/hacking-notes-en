@@ -6,7 +6,7 @@ icon: asterisk
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Security Regex Cheat Sheet: Secret Detection and ReDoS Checks
+# Security Regex
 
 ## Security Regex — Cheat Sheet
 

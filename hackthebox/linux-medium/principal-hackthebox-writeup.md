@@ -5,9 +5,12 @@ description: >-
   authentication bypass, API enumeration, SSH credential reuse, and SSH CA
   privilege escalation.
 icon: linux
+layout:
+  title:
+    visible: false
 ---
 
-# Principal HackTheBox Writeup: pac4j JWE Bypass and SSH CA Escalation
+# Principal
 
 {% embed url="https://app.hackthebox.com/machines/principal" %}
 

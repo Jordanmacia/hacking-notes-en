@@ -6,7 +6,7 @@ icon: diagram-project
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Accidental Exposure of Private GraphQL Fields | PortSwigger
+# Accidental Exposure of Private GraphQL Fields
 
 ### Accidental Exposure of Private GraphQL Fields
 

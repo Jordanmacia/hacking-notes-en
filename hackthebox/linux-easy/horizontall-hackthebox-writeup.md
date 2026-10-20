@@ -8,7 +8,7 @@ icon: linux
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -38,7 +38,7 @@ tags:
   - privilege-escalation
 ---
 
-# Horizontall HackTheBox Writeup: Strapi, Port Forwarding and Laravel RCE
+# Horizontall
 
 {% embed url="https://app.hackthebox.com/machines/Horizontall" %}
 

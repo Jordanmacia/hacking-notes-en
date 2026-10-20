@@ -6,7 +6,7 @@ icon: filter
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# SSRF Filter Bypass Cheat Sheet: IP Encoding and URL Parsing
+# SSRF Filter Bypass
 
 ## SSRF Filter Bypass — Cheat Sheet
 

@@ -6,7 +6,7 @@ icon: globe
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# CORS Cheat Sheet: Origin Validation and Credential Checks
+# CORS
 
 ## CORS — Cheat Sheet
 

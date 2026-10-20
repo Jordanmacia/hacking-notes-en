@@ -3,9 +3,12 @@ title: "Sudo bee Binary Abuse | Linux Privilege Escalation"
 description: >-
   Sudo (bee Binary) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: terminal
+layout:
+  title:
+    visible: false
 ---
 
-# Sudo bee Binary Abuse | Linux Privilege Escalation
+# Sudo bee
 
 ## What It Is
 

@@ -8,7 +8,7 @@ icon: repeat
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# CSRF with Token Tied to a Cookie but not to the Session | PortSwigger
+# CSRF with Token Tied to a Cookie but not to the Session
 
 ### CSRF Where Token Is Tied to Non-session Cookie
 

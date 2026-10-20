@@ -3,9 +3,12 @@ title: "tar PATH Hijacking | Linux Privilege Escalation"
 description: >-
   PATH Hijacking (tar) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: route
+layout:
+  title:
+    visible: false
 ---
 
-# tar PATH Hijacking | Linux Privilege Escalation
+# tar PATH Hijacking
 
 ## What It Is
 

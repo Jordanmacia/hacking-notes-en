@@ -6,7 +6,7 @@ icon: key
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Brute Forcing a Persistent Session Cookie | PortSwigger
+# Brute Forcing a Persistent Session Cookie
 
 ### Brute-forcing a Stay-logged-in Cookie
 

@@ -6,7 +6,7 @@ icon: circle-nodes
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# API Security Cheat Sheet: Authorization and Endpoint Testing
+# API Security
 
 ## API Security — Cheat Sheet
 

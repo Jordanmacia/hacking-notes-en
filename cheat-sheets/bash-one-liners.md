@@ -6,7 +6,7 @@ icon: terminal
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Bash One-Liners Cheat Sheet: Recon, Files and Network Commands
+# Bash One-Liners
 
 ## Bash One-Liners — Cheat Sheet
 

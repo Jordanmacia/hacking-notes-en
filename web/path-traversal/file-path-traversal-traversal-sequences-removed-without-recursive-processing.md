@@ -8,7 +8,7 @@ icon: folder-tree
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# File Path Traversal with Non-Recursive Filtering | PortSwigger
+# File Path Traversal Traversal Sequences Removed without Recursive Processing
 
 ### File Path Traversal, Traversal Sequences Stripped Non-recursively
 

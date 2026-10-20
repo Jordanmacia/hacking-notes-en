@@ -6,7 +6,7 @@ icon: key
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Simple 2FA Bypass | PortSwigger
+# Simple 2FA Bypass
 
 ### 2FA Simple Bypass
 

@@ -6,7 +6,7 @@ icon: code-branch
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# HTML Filter Bypass via DOM Clobbering | PortSwigger
+# HTML Filter Bypass via DOM Clobbering
 
 ### Clobbering DOM Attributes to Bypass HTML Filters
 

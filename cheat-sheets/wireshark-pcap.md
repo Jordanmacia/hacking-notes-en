@@ -5,7 +5,8 @@ description: >-
 icon: network-wired
 layout:
   width: default
-  title: { visible: true }
+  title:
+    visible: false
   description: { visible: true }
   tableOfContents: { visible: true }
   outline: { visible: true }
@@ -16,7 +17,7 @@ layout:
   anchors: { visible: true }
 ---
 
-# Wireshark Cheat Sheet: Filters, PCAP Analysis and tshark
+# Wireshark
 
 ## Wireshark & PCAP Analysis — Cheat Sheet
 

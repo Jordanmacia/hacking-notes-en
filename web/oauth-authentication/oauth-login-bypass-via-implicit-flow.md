@@ -6,7 +6,7 @@ icon: key
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# OAuth Login Bypass via Implicit Flow | PortSwigger
+# OAuth Login Bypass via Implicit Flow
 
 ### Authentication Bypass via OAuth Implicit Flow
 

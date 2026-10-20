@@ -8,7 +8,7 @@ icon: linux
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -37,7 +37,7 @@ tags:
   - privilege-escalation
 ---
 
-# BoardLight HackTheBox Writeup: Dolibarr RCE and SUID Abuse
+# BoardLight
 
 {% embed url="https://app.hackthebox.com/machines/BoardLight" %}
 

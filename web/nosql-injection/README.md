@@ -7,7 +7,7 @@ icon: database
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -32,7 +32,7 @@ tags:
   - and-data-exfiltration
 ---
 
-# PortSwigger NoSQL Injection Labs: MongoDB Queries and Operators
+# NoSQL Injection
 
 NoSQL Injection notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

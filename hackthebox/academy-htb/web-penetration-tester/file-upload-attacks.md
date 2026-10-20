@@ -1,9 +1,14 @@
 ---
 title: "File Upload Attacks and Filter Bypasses | HTB Academy"
+description: >-
+  HTB Academy file upload notes covering extension and content filters, upload validation bypasses, web shells and server-side execution.
 icon: cube
+layout:
+  title:
+    visible: false
 ---
 
-# File Upload Attacks and Filter Bypasses | HTB Academy
+# File Upload Attacks
 
 <details>
 

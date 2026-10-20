@@ -3,9 +3,12 @@ title: "Writable /etc/passwd Abuse | Linux Privilege Escalation"
 description: >-
   Permission Management (/etc/passwd) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: shield-halved
+layout:
+  title:
+    visible: false
 ---
 
-# Writable /etc/passwd Abuse | Linux Privilege Escalation
+# Writable /etc/passwd
 
 ## What It Is
 

@@ -7,7 +7,7 @@ icon: arrow-right-arrow-left
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -34,7 +34,7 @@ tags:
   - and-cache-poisoning
 ---
 
-# PortSwigger HTTP Request Smuggling Labs: CL.TE, TE.CL and HTTP/2
+# HTTP Request Smuggling
 
 HTTP Request Smuggling notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

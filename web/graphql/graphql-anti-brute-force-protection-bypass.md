@@ -6,7 +6,7 @@ icon: diagram-project
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# GraphQL Anti-Brute-Force Protection Bypass | PortSwigger
+# GraphQL Anti-Brute-Force Protection Bypass
 
 ### Bypassing GraphQL Brute Force Protections
 

@@ -6,7 +6,7 @@ icon: fingerprint
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Digital Forensics Cheat Sheet: Disk, Memory and Windows Artifacts
+# Digital Forensics
 
 ## Digital Forensics — Cheat Sheet
 

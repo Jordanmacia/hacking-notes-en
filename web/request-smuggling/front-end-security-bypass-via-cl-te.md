@@ -6,7 +6,7 @@ icon: arrow-right-arrow-left
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Front-End Security Bypass via CL.TE | PortSwigger
+# Front-End Security Bypass via CL.TE
 
 ### Exploiting HTTP Request Smuggling to Bypass Front-end Security Controls, CL.TE Vulnerability
 

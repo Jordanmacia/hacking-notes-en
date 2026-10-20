@@ -7,7 +7,7 @@ icon: windows
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -38,7 +38,7 @@ tags:
   - privilege-escalation
 ---
 
-# Devel HackTheBox Writeup: Anonymous FTP, ASPX Shell and MS11-046
+# Devel
 
 {% embed url="https://app.hackthebox.com/machines/Devel" %}
 

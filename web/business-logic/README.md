@@ -7,7 +7,7 @@ icon: lightbulb
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -32,7 +32,7 @@ tags:
   - and-application-logic-exploitation
 ---
 
-# PortSwigger Business Logic Labs: Workflow and Validation Flaws
+# Business Logic
 
 Business Logic notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

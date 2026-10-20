@@ -8,7 +8,7 @@ icon: linux
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -37,7 +37,7 @@ tags:
   - privilege-escalation
 ---
 
-# Titanic HackTheBox Writeup: LFI, Gitea and ImageMagick Exploitation
+# Titanic
 
 {% embed url="http://app.hackthebox.com/machines/648" %}
 

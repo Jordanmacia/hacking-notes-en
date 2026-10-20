@@ -1,9 +1,14 @@
 ---
 title: "Web Requests and HTTP Fundamentals | HTB Academy"
+description: >-
+  HTB Academy HTTP notes covering requests, responses, headers, methods, status codes and API interaction with cURL and browser DevTools.
 icon: cube
+layout:
+  title:
+    visible: false
 ---
 
-# Web Requests and HTTP Fundamentals | HTB Academy
+# Web Requests
 
 <details>
 

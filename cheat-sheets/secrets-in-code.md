@@ -6,7 +6,7 @@ icon: key
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Secrets in Code Cheat Sheet: Git History and API Key Discovery
+# Secrets in Code
 
 ## Secrets in Code — Cheat Sheet
 

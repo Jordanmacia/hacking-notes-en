@@ -6,7 +6,7 @@ icon: user-lock
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Password Filtering via Parameter Controlled Id | PortSwigger
+# Password Filtering via Parameter Controlled Id
 
 ### User ID Controlled by Request Parameter with Password Disclosure
 

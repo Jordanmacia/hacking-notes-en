@@ -6,7 +6,7 @@ icon: cubes-stacked
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Prototype Pollution Cheat Sheet: JavaScript Payloads and Sinks
+# Prototype Pollution
 
 ## Prototype Pollution — Cheat Sheet
 

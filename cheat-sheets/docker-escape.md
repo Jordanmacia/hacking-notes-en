@@ -6,7 +6,7 @@ icon: docker
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Container Escape Cheat Sheet: Docker Sockets and Host Mounts
+# Container Escape
 
 {% hint style="info" %}
 **What is Container Escape?**

@@ -6,7 +6,7 @@ icon: file-code
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# SSTI Cheat Sheet: Template Engine Detection and Payloads
+# SSTI
 
 ## SSTI — Engine Detection & Template Context
 

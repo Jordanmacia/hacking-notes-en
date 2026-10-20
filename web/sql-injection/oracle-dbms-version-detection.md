@@ -6,7 +6,7 @@ icon: database
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Oracle DBMS Version Detection | PortSwigger
+# Oracle DBMS Version Detection
 
 ### SQL Injection Attack, Querying the Database Type and Version on Oracle
 

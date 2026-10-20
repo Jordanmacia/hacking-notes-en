@@ -6,7 +6,7 @@ icon: id-card
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# SAML Attacks Cheat Sheet: Signatures, Assertions and Replay
+# SAML Attacks
 
 ## SAML Attacks — Cheat Sheet
 

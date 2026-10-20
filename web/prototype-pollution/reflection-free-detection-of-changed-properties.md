@@ -6,7 +6,7 @@ icon: code-branch
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Reflection-Free Detection of Changed Properties | PortSwigger
+# Reflection-Free Detection of Changed Properties
 
 ### Detecting Server-side Prototype Pollution without Polluted Property Reflection
 

@@ -7,7 +7,7 @@ icon: key
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -34,7 +34,7 @@ tags:
   - and-account-takeover
 ---
 
-# PortSwigger Authentication Labs: Passwords, MFA and Session Flaws
+# Authentication
 
 Authentication notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

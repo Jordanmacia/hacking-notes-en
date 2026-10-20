@@ -8,7 +8,7 @@ icon: windows
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -40,7 +40,7 @@ tags:
   - privilege-escalation
 ---
 
-# Forest HackTheBox Writeup: RPC Enumeration and AS-REP Roasting
+# Forest
 
 {% embed url="https://app.hackthebox.com/machines/212" %}
 

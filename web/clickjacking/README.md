@@ -7,7 +7,7 @@ icon: arrow-pointer
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -33,7 +33,7 @@ tags:
   - and-anti-frame-bypass
 ---
 
-# PortSwigger Clickjacking Labs: Frames and UI Redressing
+# Clickjacking
 
 Clickjacking notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

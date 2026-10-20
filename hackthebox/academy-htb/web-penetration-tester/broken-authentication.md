@@ -1,9 +1,14 @@
 ---
 title: "Broken Authentication and Login Security | HTB Academy"
+description: >-
+  HTB Academy authentication notes covering password attacks, login bypasses, brute-force weaknesses and improper session handling.
 icon: cube
+layout:
+  title:
+    visible: false
 ---
 
-# Broken Authentication and Login Security | HTB Academy
+# Broken Authentication
 
 <details>
 

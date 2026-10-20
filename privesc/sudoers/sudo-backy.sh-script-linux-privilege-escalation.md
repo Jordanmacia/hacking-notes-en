@@ -3,9 +3,12 @@ title: "Sudo backy.sh Script Abuse | Linux Privilege Escalation"
 description: >-
   Sudo - backy.sh (script) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: terminal
+layout:
+  title:
+    visible: false
 ---
 
-# Sudo backy.sh Script Abuse | Linux Privilege Escalation
+# Sudo backy.sh
 
 ## What It Is
 

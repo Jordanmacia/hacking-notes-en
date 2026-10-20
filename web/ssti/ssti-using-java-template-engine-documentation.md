@@ -6,7 +6,7 @@ icon: brackets-curly
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# SSTI Using Java Template Engine Documentation | PortSwigger
+# SSTI Using Java Template Engine Documentation
 
 ### Server-side Template Injection Using Documentation
 

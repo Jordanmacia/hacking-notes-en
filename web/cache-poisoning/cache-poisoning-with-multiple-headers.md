@@ -6,7 +6,7 @@ icon: face-woozy
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Cache Poisoning with Multiple Headers | PortSwigger
+# Cache Poisoning with Multiple Headers
 
 ### Web Cache Poisoning with Multiple Headers
 

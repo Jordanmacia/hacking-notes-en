@@ -6,7 +6,7 @@ icon: satellite-dish
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# SSRF Cheat Sheet: Cloud Metadata and Internal Service Payloads
+# SSRF
 
 ## SSRF — Fetch Contexts & Network Reachability
 

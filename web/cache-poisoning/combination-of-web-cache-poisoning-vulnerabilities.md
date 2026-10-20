@@ -6,7 +6,7 @@ icon: face-woozy
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Combination of Web Cache Poisoning Vulnerabilities | PortSwigger
+# Combination of Web Cache Poisoning Vulnerabilities
 
 ### Combining Web Cache Poisoning Vulnerabilities
 

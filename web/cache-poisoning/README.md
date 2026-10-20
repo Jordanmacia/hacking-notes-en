@@ -7,7 +7,7 @@ icon: face-woozy
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -33,7 +33,7 @@ tags:
   - and-cache-based-xss
 ---
 
-# PortSwigger Web Cache Poisoning Labs: Headers and Cache Keys
+# Web Cache Poisoning
 
 Web Cache Poisoning notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

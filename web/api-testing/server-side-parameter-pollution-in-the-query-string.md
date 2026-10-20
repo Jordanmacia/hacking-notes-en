@@ -6,7 +6,7 @@ icon: plug
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Server-side Parameter Pollution in the Query String | PortSwigger
+# Server-side Parameter Pollution in the Query String
 
 ### Exploiting Server-side Parameter Pollution in a Query String
 

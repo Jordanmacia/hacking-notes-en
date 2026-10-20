@@ -8,7 +8,7 @@ icon: windows
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -39,7 +39,7 @@ tags:
   - privilege-escalation
 ---
 
-# EscapeTwo HackTheBox Writeup: SMB, MSSQL and Active Directory Enumeration
+# EscapeTwo
 
 {% embed url="https://app.hackthebox.com/machines/642" %}
 

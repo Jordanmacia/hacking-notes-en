@@ -6,7 +6,7 @@ icon: user-lock
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Multi Step Process without Access Control | PortSwigger
+# Multi Step Process without Access Control
 
 ### Multi-step Process with No Access Control on One Step
 

@@ -6,7 +6,7 @@ icon: arrow-right-arrow-left
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# CL.0 Request Smuggling | PortSwigger
+# CL.0 Request Smuggling
 
 ### 0.CL Request Smuggling
 

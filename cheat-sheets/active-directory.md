@@ -6,7 +6,7 @@ icon: microsoft
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Active Directory Cheat Sheet: Enumeration and Credential Attacks
+# Active Directory
 
 ## Active Directory & Kerberos — Cheat Sheet
 

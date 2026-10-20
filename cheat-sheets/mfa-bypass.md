@@ -6,7 +6,7 @@ icon: mobile-screen
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# MFA Bypass Cheat Sheet: OTP, Recovery and Enrollment Testing
+# MFA Bypass
 
 ## MFA Bypass — Cheat Sheet
 

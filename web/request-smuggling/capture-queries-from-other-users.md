@@ -6,7 +6,7 @@ icon: arrow-right-arrow-left
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Capture Queries from Other Users | PortSwigger
+# Capture Queries from Other Users
 
 ### Exploiting HTTP Request Smuggling to Capture Other Users' Requests
 

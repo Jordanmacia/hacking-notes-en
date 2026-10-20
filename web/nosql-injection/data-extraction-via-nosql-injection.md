@@ -6,7 +6,7 @@ icon: database
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Data Extraction via NoSQL Injection | PortSwigger
+# Data Extraction via NoSQL Injection
 
 ### Exploiting NoSQL Injection to Extract Data
 

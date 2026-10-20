@@ -3,9 +3,12 @@ title: "Vim Capabilities Abuse | Linux Privilege Escalation"
 description: >-
   Capabilities (Vim) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: spinner
+layout:
+  title:
+    visible: false
 ---
 
-# Vim Capabilities Abuse | Linux Privilege Escalation
+# Vim Capabilities
 
 ## What It Is
 

@@ -5,7 +5,8 @@ description: >-
 icon: network-wired
 layout:
   width: default
-  title: { visible: true }
+  title:
+    visible: false
   description: { visible: true }
   tableOfContents: { visible: true }
   outline: { visible: true }
@@ -16,7 +17,7 @@ layout:
   anchors: { visible: true }
 ---
 
-# Nmap Cheat Sheet: Port Scanning, Service Detection and NSE
+# Nmap
 
 ## Nmap Scanning — Cheat Sheet
 

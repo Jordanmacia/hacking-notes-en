@@ -3,9 +3,12 @@ title: "Sudo Perl Abuse | Linux Privilege Escalation"
 description: >-
   Sudo (Perl) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: terminal
+layout:
+  title:
+    visible: false
 ---
 
-# Sudo Perl Abuse | Linux Privilege Escalation
+# Sudo perl
 
 ## What It Is
 

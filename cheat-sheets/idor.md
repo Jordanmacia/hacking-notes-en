@@ -6,7 +6,7 @@ icon: user-lock
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# IDOR Cheat Sheet: Object References and Access Control Testing
+# IDOR
 
 ## IDOR — Cheat Sheet
 

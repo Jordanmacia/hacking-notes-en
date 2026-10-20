@@ -8,7 +8,7 @@ icon: code-branch
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Privilege Escalation via Server-Side Prototype Pollution | PortSwigger
+# Privilege Escalation via Server-Side Prototype Pollution
 
 ### Privilege Escalation via Server-side Prototype Pollution
 

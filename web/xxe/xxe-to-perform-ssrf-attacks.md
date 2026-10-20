@@ -6,7 +6,7 @@ icon: file-code
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# XXE to Perform SSRF Attacks | PortSwigger
+# XXE to Perform SSRF Attacks
 
 ### Exploiting XXE to Perform SSRF Attacks
 

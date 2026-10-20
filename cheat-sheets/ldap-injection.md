@@ -6,7 +6,7 @@ icon: address-book
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# LDAP Injection Cheat Sheet: Filters, Payloads and Auth Bypass
+# LDAP Injection
 
 ## LDAP Injection — Filters & Search Values
 

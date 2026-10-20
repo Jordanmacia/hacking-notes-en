@@ -6,7 +6,7 @@ icon: code-branch
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# DOM XSS via Web Messages and a JavaScript URL | PortSwigger
+# DOM XSS via Web Messages and a JavaScript URL
 
 ### DOM XSS Using Web Messages and a JavaScript URL
 

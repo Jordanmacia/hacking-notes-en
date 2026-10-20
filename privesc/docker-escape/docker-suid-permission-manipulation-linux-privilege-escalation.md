@@ -3,9 +3,12 @@ title: "Docker SUID Permission Manipulation | Linux Privilege Escalation"
 description: >-
   Docker Escape (SUID Permission Manipulation) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: docker
+layout:
+  title:
+    visible: false
 ---
 
-# Docker SUID Permission Manipulation | Linux Privilege Escalation
+# Docker SUID Permissions
 
 ## What It Is
 

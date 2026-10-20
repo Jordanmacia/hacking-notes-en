@@ -6,7 +6,7 @@ icon: stopwatch
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Partial Construction Race Condition | PortSwigger
+# Partial Construction Race Condition
 
 ### Partial Construction Race Conditions
 

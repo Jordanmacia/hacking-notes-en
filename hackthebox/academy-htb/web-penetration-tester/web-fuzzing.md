@@ -1,9 +1,14 @@
 ---
 title: "Web Fuzzing: Directories, Vhosts and Parameters | HTB Academy"
+description: >-
+  HTB Academy web fuzzing notes covering hidden directories, files, virtual hosts and parameters used during web application discovery.
 icon: cube
+layout:
+  title:
+    visible: false
 ---
 
-# Web Fuzzing: Directories, Vhosts and Parameters | HTB Academy
+# Web Fuzzing
 
 <details>
 

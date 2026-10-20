@@ -6,7 +6,7 @@ icon: folder-tree
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Basic Path Traversal | PortSwigger
+# Basic Path Traversal
 
 ### File Path Traversal, Simple Case
 

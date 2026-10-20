@@ -2,9 +2,12 @@
 title: "ServMon HackTheBox Writeup: NVMS Traversal and NSClient++ Escalation"
 description: Exploiting ServMon through NVMS-1000 and NSClient++.
 icon: windows
+layout:
+  title:
+    visible: false
 ---
 
-# ServMon HackTheBox Writeup: NVMS Traversal and NSClient++ Escalation
+# ServMon
 
 {% embed url="https://app.hackthebox.com/machines/ServMon" %}
 

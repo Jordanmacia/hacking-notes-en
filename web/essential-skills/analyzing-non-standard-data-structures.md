@@ -6,7 +6,7 @@ icon: suitcase
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Analysis of Non-standard Data Structures | PortSwigger
+# Analysis of Non-standard Data Structures
 
 ### Scanning Non-standard Data Structures
 

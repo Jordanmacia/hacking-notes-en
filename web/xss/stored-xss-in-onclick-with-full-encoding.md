@@ -6,7 +6,7 @@ icon: code
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Stored XSS in onclick with Full Encoding | PortSwigger
+# Stored XSS in onclick with Full Encoding
 
 ### Stored XSS Into onclick Event with Angle Brackets and Double Quotes HTML-encoded and Single Quotes and Backslash Escaped
 

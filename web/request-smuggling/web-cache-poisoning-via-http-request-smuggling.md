@@ -6,7 +6,7 @@ icon: arrow-right-arrow-left
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Web Cache Poisoning via HTTP Request Smuggling | PortSwigger
+# Web Cache Poisoning via HTTP Request Smuggling
 
 ### Exploiting HTTP Request Smuggling to Perform Web Cache Poisoning
 

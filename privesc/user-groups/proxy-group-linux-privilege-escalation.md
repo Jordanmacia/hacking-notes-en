@@ -3,9 +3,12 @@ title: "proxy Group Abuse | Linux Privilege Escalation"
 description: >-
   User Group (proxy) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: users
+layout:
+  title:
+    visible: false
 ---
 
-# proxy Group Abuse | Linux Privilege Escalation
+# proxy Group
 
 ## What It Is
 

@@ -6,7 +6,7 @@ icon: file-code
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Blind XXE Exfiltration via External DTD | PortSwigger
+# Blind XXE Exfiltration via External DTD
 
 ### Exploiting Blind XXE to Exfiltrate Data Using a Malicious External DTD
 

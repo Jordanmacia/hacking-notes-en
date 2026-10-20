@@ -6,7 +6,7 @@ icon: id-card
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# JWT Authentication Bypass via kid Path Traversal | PortSwigger
+# JWT Authentication Bypass via kid Path Traversal
 
 ### JWT Authentication Bypass via kid Header Path Traversal
 

@@ -8,7 +8,7 @@ icon: code
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# JavaScript String XSS with Encoded Angle Brackets | PortSwigger
+# Reflected XSS in a JavaScript String with HTML-Encoded Angle Brackets
 
 ### Reflected XSS Into a JavaScript String with Angle Brackets HTML Encoded
 

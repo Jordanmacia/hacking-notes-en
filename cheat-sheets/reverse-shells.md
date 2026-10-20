@@ -6,7 +6,7 @@ icon: route
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Reverse Shell Cheat Sheet: Bash, Python, PHP and PowerShell
+# Reverse Shells
 
 ## Reverse Shells — Cheat Sheet
 

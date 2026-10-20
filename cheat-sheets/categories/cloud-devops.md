@@ -8,7 +8,7 @@ icon: cloud
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -27,7 +27,7 @@ layout:
     visible: true
 ---
 
-# Cloud & DevOps Security Cheat Sheets
+# Cloud & DevOps
 
 Explore cloud security and DevOps security cheat sheets for authorized penetration testing. Find practical commands, payloads, and workflows for AWS, Azure, Google Cloud, Kubernetes, Docker, CI/CD pipelines, secrets exposure, and software supply-chain security.
 

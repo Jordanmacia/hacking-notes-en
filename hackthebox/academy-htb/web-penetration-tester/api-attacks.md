@@ -1,9 +1,14 @@
 ---
 title: "API Attacks and Endpoint Testing | HTB Academy"
+description: >-
+  HTB Academy API security notes covering REST endpoints, object-level authorization, authentication flaws and common API attack vectors.
 icon: cube
+layout:
+  title:
+    visible: false
 ---
 
-# API Attacks and Endpoint Testing | HTB Academy
+# API Attacks
 
 <details>
 

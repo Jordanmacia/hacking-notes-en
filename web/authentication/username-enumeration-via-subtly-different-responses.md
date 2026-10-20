@@ -6,7 +6,7 @@ icon: key
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Username Enumeration via Subtly Different Responses | PortSwigger
+# Username Enumeration via Subtly Different Responses
 
 ### Username Enumeration via Subtly Different Respons
 

@@ -6,7 +6,7 @@ icon: repeat
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# CSRF with Referer Validation Only When Present | PortSwigger
+# CSRF with Referer Validation Only When Present
 
 ### CSRF Where Referer Validation Depends on Header Being Present
 

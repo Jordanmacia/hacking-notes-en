@@ -6,7 +6,7 @@ icon: key
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# OAuth Token Theft via Open Redirect | PortSwigger
+# OAuth Token Theft via Open Redirect
 
 ### Stealing OAuth Access Tokens via an Open Redirect
 

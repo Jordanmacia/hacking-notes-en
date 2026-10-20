@@ -6,7 +6,7 @@ icon: lightbulb
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Weak Isolation on a Dual-Use Endpoint | PortSwigger
+# Weak Isolation on a Dual-Use Endpoint
 
 ### Weak Isolation on Dual-use Endpoint
 

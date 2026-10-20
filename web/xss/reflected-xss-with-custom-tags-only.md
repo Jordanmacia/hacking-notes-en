@@ -6,7 +6,7 @@ icon: code
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# XSS Reflected with Only Custom Tags | PortSwigger
+# XSS Reflected with Only Custom Tags
 
 ### Reflected XSS Into HTML Context with All Tags Blocked Except Custom Ones
 

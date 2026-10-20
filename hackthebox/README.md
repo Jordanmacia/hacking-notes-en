@@ -8,7 +8,7 @@ icon: cube
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -42,7 +42,7 @@ tags:
   - root-flag
 ---
 
-# HackTheBox Writeups: Linux, Windows and HTB Academy
+# Hack The Box
 
 Explore Hack The Box (HTB) machine writeups for Linux and Windows targets. Each walkthrough covers reconnaissance, enumeration, initial access, privilege escalation, and capture-the-flag techniques.
 

@@ -6,7 +6,7 @@ icon: bug
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Burp Suite Cheat Sheet: Proxy, Repeater, Intruder and Extensions
+# Burp Suite
 
 ## Burp Suite — Cheat Sheet
 

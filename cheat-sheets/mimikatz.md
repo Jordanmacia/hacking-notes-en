@@ -6,7 +6,7 @@ icon: key
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Mimikatz Cheat Sheet: LSASS, Pass-the-Hash and Kerberos Tickets
+# Mimikatz
 
 ## Mimikatz — Cheat Sheet
 

@@ -8,7 +8,7 @@ icon: code
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# JavaScript String XSS: Escaped Quotes and Backslashes | PortSwigger
+# XSS in a JavaScript String with Apostrophe and Backslash Escaped
 
 ### Reflected XSS Into a JavaScript String with Single Quote and Backslash Escaped
 

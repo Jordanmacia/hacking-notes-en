@@ -1,9 +1,14 @@
 ---
 title: "Web Attacks and Exploitation Techniques | HTB Academy"
+description: >-
+  HTB Academy web attack notes covering HTTP verb tampering, insecure direct object references and related access control weaknesses.
 icon: cube
+layout:
+  title:
+    visible: false
 ---
 
-# Web Attacks and Exploitation Techniques | HTB Academy
+# Web Attacks
 
 <details>
 

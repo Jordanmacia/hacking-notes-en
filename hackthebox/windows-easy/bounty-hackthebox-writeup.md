@@ -1,9 +1,14 @@
 ---
 title: "Bounty HackTheBox Writeup: IIS Upload Bypass and Juicy Potato"
+description: >-
+  Bounty HackTheBox writeup covering IIS enumeration, web.config upload bypass, web shell execution and Juicy Potato privilege escalation.
 icon: windows
+layout:
+  title:
+    visible: false
 ---
 
-# Bounty HackTheBox Writeup: IIS Upload Bypass and Juicy Potato
+# Bounty
 
 {% embed url="https://app.hackthebox.com/machines/Bounty" %}
 

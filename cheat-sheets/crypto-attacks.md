@@ -6,7 +6,7 @@ icon: key
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Cryptography Attacks Cheat Sheet: RSA, XOR and Padding Oracles
+# Crypto Attacks
 
 ## Crypto Attacks — Cheat Sheet
 

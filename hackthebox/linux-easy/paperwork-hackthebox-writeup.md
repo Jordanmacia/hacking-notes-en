@@ -5,9 +5,12 @@ description: >-
   path traversal, and Unix socket file descriptor leakage.
 hidden: true
 icon: linux
+layout:
+  title:
+    visible: false
 ---
 
-# Paperwork HackTheBox Writeup: LPD Injection and JetDirect Traversal
+# Paperwork
 
 {% embed url="https://app.hackthebox.com/machines/Paperwork?" %}
 

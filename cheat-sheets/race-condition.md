@@ -6,7 +6,7 @@ icon: stopwatch
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Race Condition Cheat Sheet: Parallel Requests and HTTP/2
+# Race Condition
 
 ## Race Condition — Cheat Sheet
 

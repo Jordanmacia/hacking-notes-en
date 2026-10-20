@@ -6,7 +6,7 @@ icon: code
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Reflected XSS with Allowed SVG Tags | PortSwigger
+# Reflected XSS with Allowed SVG Tags
 
 ### Reflected XSS with Some SVG Markup Allowed
 

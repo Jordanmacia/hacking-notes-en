@@ -6,7 +6,7 @@ icon: key
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# SSRF via OpenID Dynamic Client Registration | PortSwigger
+# SSRF via OpenID Dynamic Client Registration
 
 ### SSRF via OpenID Dynamic Client Registration
 

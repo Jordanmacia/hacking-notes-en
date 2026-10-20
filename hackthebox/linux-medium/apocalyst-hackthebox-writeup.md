@@ -8,7 +8,7 @@ icon: linux
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -38,7 +38,7 @@ tags:
   - privilege-escalation
 ---
 
-# Apocalyst HackTheBox Writeup: WordPress, Steganography and RCE
+# Apocalyst
 
 {% embed url="https://app.hackthebox.com/machines/Apocalyst" %}
 

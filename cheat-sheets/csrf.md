@@ -6,7 +6,7 @@ icon: arrows-rotate
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# CSRF Cheat Sheet: Request Payloads and Token Validation
+# CSRF
 
 ## CSRF — Cheat Sheet
 

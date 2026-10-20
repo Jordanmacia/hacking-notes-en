@@ -7,7 +7,7 @@ icon: eye
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -33,7 +33,7 @@ tags:
   - and-version-control-leaks
 ---
 
-# PortSwigger Information Disclosure Labs: Errors and Exposed Data
+# Information Disclosure
 
 Information Disclosure notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

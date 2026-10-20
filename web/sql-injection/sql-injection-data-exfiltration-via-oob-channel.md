@@ -6,7 +6,7 @@ icon: database
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# SQL Injection Data Exfiltration via OOB String | PortSwigger
+# SQL Injection Data Exfiltration via OOB String
 
 ### Blind SQL Injection with Out-of-band Data Exfiltration
 

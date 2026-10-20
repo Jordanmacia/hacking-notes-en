@@ -6,7 +6,7 @@ icon: arrow-right-arrow-left
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# HTTP Request Smuggling to Deliver Reflected XSS | PortSwigger
+# HTTP Request Smuggling to Deliver Reflected XSS
 
 ### Exploiting HTTP Request Smuggling to Deliver Reflected XSS
 

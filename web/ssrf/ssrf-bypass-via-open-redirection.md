@@ -6,7 +6,7 @@ icon: server
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# SSRF Bypass via Open Redirect | PortSwigger
+# SSRF Bypass via Open Redirect
 
 ### SSRF with Filter Bypass via Open Redirection Vulnerability
 

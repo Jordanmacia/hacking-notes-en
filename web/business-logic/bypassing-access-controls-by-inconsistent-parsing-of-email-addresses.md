@@ -8,7 +8,7 @@ icon: lightbulb
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Access Control Bypass: Inconsistent Email Parsing | PortSwigger
+# Bypassing Access Controls by Inconsistent Parsing of Email Addresses
 
 ### Bypassing Access Controls Using Email Address Parsing Discrepancies
 

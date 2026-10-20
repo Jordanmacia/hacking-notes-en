@@ -6,7 +6,7 @@ icon: spray-can
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Password Spraying Cheat Sheet: AD, Cloud and Lockout Checks
+# Password Spraying
 
 {% hint style="info" %}
 **What is Password Spraying?**

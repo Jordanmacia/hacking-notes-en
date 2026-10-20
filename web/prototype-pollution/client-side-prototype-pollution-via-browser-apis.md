@@ -6,7 +6,7 @@ icon: code-branch
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Client-Side Prototype Pollution via Browser APIs | PortSwigger
+# Client-Side Prototype Pollution via Browser APIs
 
 ### Client-Side Prototype Pollution Using Browser APIs
 

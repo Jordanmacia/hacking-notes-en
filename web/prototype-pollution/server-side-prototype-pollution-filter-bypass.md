@@ -6,7 +6,7 @@ icon: code-branch
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Server-Side Prototype Pollution Filter Bypass | PortSwigger
+# Server-Side Prototype Pollution Filter Bypass
 
 ### Bypassing Flawed Input Filters for Server-side Prototype Pollution
 

@@ -8,7 +8,7 @@ icon: code
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# DOM XSS in an href Attribute with jQuery and location.search | PortSwigger
+# DOM XSS in an href Attribute with jQuery and location.search
 
 ### DOM XSS in JQuery Anchor href Attribute Sink Using location.search Source
 

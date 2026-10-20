@@ -3,9 +3,12 @@ title: "Docker Escape Through SSH Keys | Linux Privilege Escalation"
 description: >-
   Docker Escape (SSH Keys) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: docker
+layout:
+  title:
+    visible: false
 ---
 
-# Docker Escape Through SSH Keys | Linux Privilege Escalation
+# Docker SSH Keys
 
 ## What It Is
 

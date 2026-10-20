@@ -6,7 +6,7 @@ icon: folder-open
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# ffuf Cheat Sheet: Directory, Parameter and Virtual Host Fuzzing
+# ffuf
 
 ## ffuf — Cheat Sheet
 

@@ -6,7 +6,7 @@ icon: database
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Blind SQL Injection with Conditional Responses | PortSwigger
+# Blind SQL Injection with Conditional Responses
 
 ### Blind SQL Injection with Conditional Responses
 

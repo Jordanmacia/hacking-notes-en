@@ -8,7 +8,7 @@ icon: shield
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -49,7 +49,7 @@ tags:
   - dom-vulnerabilities
 ---
 
-# PortSwigger Web Security Academy: Labs and BSCP Study Notes
+# Web Security - PortSwigger
 
 Use these PortSwigger Web Security Academy notes to study web application security testing and prepare for the Burp Suite Certified Practitioner (BSCP) exam. Explore Burp Suite workflows, vulnerability exploitation techniques, payload validation, and hands-on security labs.
 
@@ -59,6 +59,6 @@ Use these PortSwigger Web Security Academy notes to study web application securi
 
 ### Certification and Exam Preparation
 
-<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-shield" style="color:$warning;">:shield:</i></h3></td><td><h4>BSCP Certification Guide</h4></td><td>BSCP Certification Practical Guide notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.</td><td><a href="bscp-certification-practical-guide.md">bscp-certification-practical-guide.md</a></td></tr><tr><td><h3><i class="fa-shield" style="color:$warning;">:shield:</i></h3></td><td><h4>BSCP Practice Exam 1</h4></td><td>BSCP Practice Exam 1 Writeup notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.</td><td><a href="writeup-practice-exam-1-bscp.md">writeup-practice-exam-1-bscp.md</a></td></tr><tr><td><h3><i class="fa-shield" style="color:$warning;">:shield:</i></h3></td><td><h4>BSCP Practice Exam 2</h4></td><td>BSCP Practice Exam 2 Writeup notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.</td><td><a href="writeup-practice-exam-2-bscp.md">writeup-practice-exam-2-bscp.md</a></td></tr><tr><td><h3><i class="fa-question" style="color:$warning;">:question:</i></h3></td><td><h4>PortSwigger Study Notes</h4></td><td>Community BSCP study notes and exam preparation references.</td><td><a href="https://github.com/botesjuan/Burp-Suite-Certified-Practitioner-Exam-Study">https://github.com/botesjuan/Burp-Suite-Certified-Practitioner-Exam-Study</a></td></tr><tr><td><h3><i class="fa-question" style="color:$warning;">:question:</i></h3></td><td><h4>BSCP Reference Repository</h4></td><td>Additional BSCP study references and practice material.</td><td><a href="https://github.com/DingyShark/BurpSuiteCertifiedPractitioner">https://github.com/DingyShark/BurpSuiteCertifiedPractitioner</a></td></tr></tbody></table>
+<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-shield" style="color:$warning;">:shield:</i></h3></td><td><h4>BSCP and Practice Exams</h4></td><td>BSCP Certification Practical Guide notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.</td><td><a href="bscp-certification-practical-guide.md">bscp-certification-practical-guide.md</a></td></tr><tr><td><h3><i class="fa-shield" style="color:$warning;">:shield:</i></h3></td><td><h4>BSCP Practice Exam 1 Writeup</h4></td><td>BSCP Practice Exam 1 Writeup notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.</td><td><a href="writeup-practice-exam-1-bscp.md">writeup-practice-exam-1-bscp.md</a></td></tr><tr><td><h3><i class="fa-shield" style="color:$warning;">:shield:</i></h3></td><td><h4>BSCP Practice Exam 2 Writeup</h4></td><td>BSCP Practice Exam 2 Writeup notes for PortSwigger Web Security Academy labs, including exploitation workflow, payload testing, Burp Suite validation, and remediation context.</td><td><a href="writeup-practice-exam-2-bscp.md">writeup-practice-exam-2-bscp.md</a></td></tr><tr><td><h3><i class="fa-question" style="color:$warning;">:question:</i></h3></td><td><h4>PortSwigger Study Notes</h4></td><td>Community BSCP study notes and exam preparation references.</td><td><a href="https://github.com/botesjuan/Burp-Suite-Certified-Practitioner-Exam-Study">https://github.com/botesjuan/Burp-Suite-Certified-Practitioner-Exam-Study</a></td></tr><tr><td><h3><i class="fa-question" style="color:$warning;">:question:</i></h3></td><td><h4>BSCP Reference Repository</h4></td><td>Additional BSCP study references and practice material.</td><td><a href="https://github.com/DingyShark/BurpSuiteCertifiedPractitioner">https://github.com/DingyShark/BurpSuiteCertifiedPractitioner</a></td></tr></tbody></table>
 
 <figure><img src="../.gitbook/assets/image (71).png" alt="PortSwigger Web Security Academy and BSCP study reference"><figcaption></figcaption></figure>

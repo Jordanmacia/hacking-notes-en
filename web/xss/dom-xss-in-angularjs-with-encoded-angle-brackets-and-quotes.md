@@ -8,7 +8,7 @@ icon: code
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# DOM XSS in AngularJS with Encoded Angle Brackets and Quotes | PortSwigger
+# DOM XSS in AngularJS with Encoded Angle Brackets and Quotes
 
 ### DOM XSS in AngularJS Expression with Angle Brackets and Double Quotes HTML-encoded
 

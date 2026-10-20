@@ -6,7 +6,7 @@ icon: globe
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Authentication Bypass via Host Header | PortSwigger
+# Authentication Bypass via Host Header
 
 ### Host Header Authentication Bypass
 

@@ -8,7 +8,7 @@ icon: code-branch
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Client-Side Prototype Pollution via Flawed Sanitization | PortSwigger
+# Client-Side Prototype Pollution via Flawed Sanitization
 
 ### Client-side Prototype Pollution via Flawed Sanitization
 

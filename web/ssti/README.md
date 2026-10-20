@@ -7,7 +7,7 @@ icon: brackets-curly
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -33,7 +33,7 @@ tags:
   - and-rce
 ---
 
-# PortSwigger SSTI Labs: Template Engines and Code Execution
+# SSTI
 
 SSTI notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

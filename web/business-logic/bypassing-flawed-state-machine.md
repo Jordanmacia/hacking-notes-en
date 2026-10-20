@@ -6,7 +6,7 @@ icon: lightbulb
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Bypass via Flawed State Machine | PortSwigger
+# Bypass via Flawed State Machine
 
 ### Authentication Bypass via Flawed State Machine
 

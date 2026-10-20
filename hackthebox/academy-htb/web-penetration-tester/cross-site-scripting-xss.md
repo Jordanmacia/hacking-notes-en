@@ -1,9 +1,14 @@
 ---
 title: "Cross-Site Scripting: XSS Payloads and Testing | HTB Academy"
+description: >-
+  HTB Academy XSS notes covering cross-site scripting detection, JavaScript payloads and the impact of browser-side code execution.
 icon: cube
+layout:
+  title:
+    visible: false
 ---
 
-# Cross-Site Scripting: XSS Payloads and Testing | HTB Academy
+# Cross-Site Scripting (XSS)
 
 <details>
 

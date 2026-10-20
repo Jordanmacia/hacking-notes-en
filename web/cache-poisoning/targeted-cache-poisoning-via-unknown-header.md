@@ -6,7 +6,7 @@ icon: face-woozy
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Targeted Cache Poisoning via an Unknown Header | PortSwigger
+# Targeted Cache Poisoning via an Unknown Header
 
 ### Targeted Web Cache Poisoning Using an Unknown Header
 

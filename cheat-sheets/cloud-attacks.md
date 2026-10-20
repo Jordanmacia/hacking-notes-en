@@ -6,7 +6,7 @@ icon: cloud
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Cloud Attacks Cheat Sheet: AWS, Azure and GCP Access Paths
+# Cloud Attacks
 
 ## Cloud Attacks — Cheat Sheet
 

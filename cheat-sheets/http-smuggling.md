@@ -6,7 +6,7 @@ icon: shuffle
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# HTTP Request Smuggling Cheat Sheet: CL.TE, TE.CL and HTTP/2
+# HTTP Smuggling
 
 ## HTTP Smuggling — Cheat Sheet
 

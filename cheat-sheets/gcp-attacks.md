@@ -6,7 +6,7 @@ icon: google
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# GCP Security Cheat Sheet: IAM, Service Accounts and Storage
+# GCP Attacks
 
 ## GCP Attacks — Cheat Sheet
 

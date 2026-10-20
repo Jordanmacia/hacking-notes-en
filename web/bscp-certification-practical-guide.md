@@ -6,7 +6,7 @@ icon: shield
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# BSCP Certification Guide: PortSwigger Exam Preparation
+# BSCP and Practice Exams
 
 ### BSCP Certification - Cheat Sheet
 

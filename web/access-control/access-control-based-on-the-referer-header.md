@@ -6,7 +6,7 @@ icon: user-lock
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Access Control Based on the Referer Header | PortSwigger
+# Access Control Based on the Referer Header
 
 ### Referer-based Access Control
 

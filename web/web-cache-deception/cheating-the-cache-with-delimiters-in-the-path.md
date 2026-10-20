@@ -6,7 +6,7 @@ icon: shield-halved
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Cheating the Cache with Delimiters in the Path | PortSwigger
+# Cheating the Cache with Delimiters in the Path
 
 ### Exploiting Path Delimiters for Web Cache Deception
 

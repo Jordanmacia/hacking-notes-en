@@ -3,9 +3,12 @@ title: "Sudo su Permissions | Linux Privilege Escalation"
 description: >-
   Sudo (su) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: terminal
+layout:
+  title:
+    visible: false
 ---
 
-# Sudo su Permissions | Linux Privilege Escalation
+# Sudo su
 
 ## What It Is
 

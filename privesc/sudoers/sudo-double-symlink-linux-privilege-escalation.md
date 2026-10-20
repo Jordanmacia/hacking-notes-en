@@ -3,9 +3,12 @@ title: "Sudo Double Symlink Abuse | Linux Privilege Escalation"
 description: >-
   Sudo (double symbolic link) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: terminal
+layout:
+  title:
+    visible: false
 ---
 
-# Sudo Double Symlink Abuse | Linux Privilege Escalation
+# Sudo Double Symlink
 
 ## What It Is
 

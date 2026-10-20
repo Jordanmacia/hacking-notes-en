@@ -7,7 +7,7 @@ icon: diagram-project
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -34,7 +34,7 @@ tags:
   - and-idor
 ---
 
-# PortSwigger GraphQL Labs: Introspection and API Vulnerabilities
+# GraphQL
 
 GraphQL notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

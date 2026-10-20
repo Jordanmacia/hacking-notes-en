@@ -3,9 +3,12 @@ title: "pspy64 Process and Cron Enumeration | Linux Privilege Escalation"
 description: >-
   pspy64 Tool notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: clock
+layout:
+  title:
+    visible: false
 ---
 
-# pspy64 Process and Cron Enumeration | Linux Privilege Escalation
+# pspy64
 
 ## What It Is
 

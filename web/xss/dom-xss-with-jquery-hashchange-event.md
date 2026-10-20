@@ -6,7 +6,7 @@ icon: code
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# DOM XSS with jQuery and hashchange | PortSwigger
+# DOM XSS with jQuery and hashchange
 
 ### DOM XSS in JQuery Selector Sink Using a Hashchange Event
 

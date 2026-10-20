@@ -6,7 +6,7 @@ icon: code
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Stored XSS in HTML Context without Encoding | PortSwigger
+# Stored XSS in HTML Context without Encoding
 
 ### Stored XSS Into HTML Context with Nothing Encoded
 

@@ -6,7 +6,7 @@ icon: code
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# AngularJS Sandbox Escape with CSP | PortSwigger
+# AngularJS Sandbox Escape with CSP
 
 ### Reflected XSS with AngularJS Sandbox Escape and CSP
 

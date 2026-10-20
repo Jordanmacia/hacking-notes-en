@@ -5,9 +5,12 @@ description: >-
   writable service binaries, root-owned services, and unsafe service
   configuration.
 icon: server
+layout:
+  title:
+    visible: false
 ---
 
-# Linux systemd Services: Enumeration and Privilege Escalation
+# Services and Systemd
 
 Service misconfigurations become privilege escalation paths when a low-privileged user can edit a service file, replace a service binary, control service arguments, or write into a directory used by a root-running daemon.
 

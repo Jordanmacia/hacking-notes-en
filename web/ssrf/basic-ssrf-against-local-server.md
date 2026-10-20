@@ -6,7 +6,7 @@ icon: server
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Basic SSRF Against the Local Server | PortSwigger
+# Basic SSRF Against the Local Server
 
 ### Basic SSRF Against the Local Server
 

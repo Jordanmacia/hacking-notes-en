@@ -6,7 +6,7 @@ icon: terminal
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Basic OS Command Injection | PortSwigger
+# Basic OS Command Injection
 
 ### OS Command Injection
 

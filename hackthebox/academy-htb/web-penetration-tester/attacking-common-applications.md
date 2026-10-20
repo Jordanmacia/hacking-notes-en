@@ -1,9 +1,14 @@
 ---
 title: "Attacking Common Web Applications | HTB Academy"
+description: >-
+  HTB Academy notes on discovering and testing common applications, including WordPress, Drupal, Tomcat, Jenkins, Splunk and GitLab.
 icon: cube
+layout:
+  title:
+    visible: false
 ---
 
-# Attacking Common Web Applications | HTB Academy
+# Attacking Common Applications
 
 <details>
 

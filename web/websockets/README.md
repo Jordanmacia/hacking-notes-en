@@ -7,7 +7,7 @@ icon: plug
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -32,7 +32,7 @@ tags:
   - and-real-time-application-attacks
 ---
 
-# PortSwigger WebSocket Labs: Message Injection and Hijacking
+# WebSockets
 
 WebSockets notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

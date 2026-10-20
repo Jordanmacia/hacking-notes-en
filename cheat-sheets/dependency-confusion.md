@@ -6,7 +6,7 @@ icon: link
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Dependency Confusion Cheat Sheet: Packages and Registry Risks
+# Dependency Confusion
 
 ## Dependency Confusion — Cheat Sheet
 

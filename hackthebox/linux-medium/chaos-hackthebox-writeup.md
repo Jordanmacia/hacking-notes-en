@@ -8,7 +8,7 @@ icon: linux
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -39,7 +39,7 @@ tags:
   - privilege-escalation
 ---
 
-# Chaos HackTheBox Writeup: Email Credentials, AES and LaTeX Injection
+# Chaos
 
 {% embed url="https://app.hackthebox.com/machines/Chaos" %}
 

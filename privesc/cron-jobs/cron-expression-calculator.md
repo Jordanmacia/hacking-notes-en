@@ -13,7 +13,7 @@ tags:
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -30,7 +30,7 @@ layout:
     visible: true
 ---
 
-# Cron Expression Calculator: Linux Schedule Syntax and Examples
+# Cron Expression Calculator
 
 Search a cron expression such as `* * * * *`, `*/5 * * * *`, `0 0 * * *`, or `@reboot` to read its schedule and pentest notes.
 

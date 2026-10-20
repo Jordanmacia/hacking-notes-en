@@ -6,7 +6,7 @@ icon: shield
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# BSCP Practice Exam 1 Writeup and Walkthrough | PortSwigger
+# BSCP Practice Exam 1 Writeup
 
 {% embed URL="https://portswigger.net/web-security/certification/practice-exam#ready-to-take-a-practice-exam" %}
 

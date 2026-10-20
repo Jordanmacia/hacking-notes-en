@@ -7,7 +7,7 @@ icon: box-open
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -35,7 +35,7 @@ tags:
   - and-object-injection
 ---
 
-# PortSwigger Deserialization Labs: Objects and Gadget Chains
+# Deserialization
 
 Deserialization notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

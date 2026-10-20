@@ -6,7 +6,7 @@ icon: box-open
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Exploiting Application Functionality | PortSwigger
+# Exploiting Application Functionality
 
 ### Using Application Functionality to Exploit Insecure Deserialization
 

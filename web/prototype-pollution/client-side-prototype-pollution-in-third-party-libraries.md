@@ -8,7 +8,7 @@ icon: code-branch
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Client-Side Prototype Pollution in Third-Party Libraries | PortSwigger
+# Client-Side Prototype Pollution in Third-Party Libraries
 
 ### Client-side Prototype Pollution in Third-party Libraries
 

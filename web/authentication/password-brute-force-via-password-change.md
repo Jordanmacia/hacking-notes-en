@@ -8,7 +8,7 @@ icon: key
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Password Brute Force via Password Change Functionality | PortSwigger
+# Password Brute Force via Password Change Functionality
 
 ### Password Brute-force via Password Change
 

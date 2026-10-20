@@ -8,7 +8,7 @@ icon: linux
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -37,7 +37,7 @@ tags:
   - privilege-escalation
 ---
 
-# PermX HackTheBox Writeup: Chamilo RCE and Sudo Permission Abuse
+# PermX
 
 {% embed url="https://app.hackthebox.com/machines/PermX" %}
 

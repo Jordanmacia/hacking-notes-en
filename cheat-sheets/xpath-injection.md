@@ -6,7 +6,7 @@ icon: sitemap
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# XPath Injection Cheat Sheet: Auth Bypass and Blind Extraction
+# XPath Injection
 
 ## XPath Injection — Predicates & Boolean Queries
 

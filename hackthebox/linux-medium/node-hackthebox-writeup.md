@@ -8,7 +8,7 @@ icon: linux
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -41,7 +41,7 @@ tags:
   - privilege-escalation
 ---
 
-# Node HackTheBox Writeup: API Enumeration and Password Cracking
+# Node
 
 {% embed url="https://app.hackthebox.com/machines/Node" %}
 

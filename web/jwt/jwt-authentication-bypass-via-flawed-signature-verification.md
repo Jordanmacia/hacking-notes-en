@@ -8,7 +8,7 @@ icon: id-card
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# JWT Authentication Bypass via Flawed Signature Verification | PortSwigger
+# JWT Authentication Bypass via Flawed Signature Verification
 
 ### JWT Authentication Bypass via Flawed Signature Verification
 

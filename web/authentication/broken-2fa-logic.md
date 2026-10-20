@@ -6,7 +6,7 @@ icon: key
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Broken 2FA Logic | PortSwigger
+# Broken 2FA Logic
 
 ### 2FA Broken Logic
 

@@ -8,7 +8,7 @@ icon: desktop
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -27,7 +27,7 @@ layout:
     visible: true
 ---
 
-# Systems & Active Directory Cheat Sheets
+# Systems & Active Directory
 
 ## Systems & Active Directory Cheat Sheets
 

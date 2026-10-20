@@ -3,9 +3,12 @@ title: "Writable Bash Cron Scripts | Linux Privilege Escalation"
 description: >-
   Cron Jobs - Modified Script (Bash) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: clock
+layout:
+  title:
+    visible: false
 ---
 
-# Writable Bash Cron Scripts | Linux Privilege Escalation
+# Bash Cron Script
 
 ## What It Is
 

@@ -8,7 +8,7 @@ icon: windows
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -35,7 +35,7 @@ tags:
   - privilege-escalation
 ---
 
-# Grandpa HackTheBox Writeup: IIS WebDAV RCE and Token Impersonation
+# Grandpa
 
 {% embed url="https://app.hackthebox.com/machines/Grandpa" %}
 

@@ -6,7 +6,7 @@ icon: eye
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Information Disclosure via Version Control History | PortSwigger
+# Information Disclosure via Version Control History
 
 ### Information Disclosure in Version Control History
 

@@ -8,7 +8,7 @@ icon: code
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# XSS in a Literal Template with Escaped Unicode Characters | PortSwigger
+# XSS in a Literal Template with Escaped Unicode Characters
 
 ### Reflected XSS Into a Template Literal with Angle Brackets, Single, Double Quotes, Backslash and Backticks Unicode-escaped
 

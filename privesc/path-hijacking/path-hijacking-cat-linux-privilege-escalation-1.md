@@ -2,9 +2,12 @@
 title: "SUID sysinfo and cat PATH Hijacking | Linux Privilege Escalation"
 description: Exploit privileged binaries that invoke cat without an absolute path.
 icon: route
+layout:
+  title:
+    visible: false
 ---
 
-# SUID sysinfo and cat PATH Hijacking | Linux Privilege Escalation
+# sysinfo PATH Hijacking
 
 ## What It Is
 

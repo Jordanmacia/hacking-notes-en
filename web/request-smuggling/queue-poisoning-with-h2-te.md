@@ -6,7 +6,7 @@ icon: arrow-right-arrow-left
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Queue Poisoning with H2.TE | PortSwigger
+# Queue Poisoning with H2.TE
 
 ### Response Queue Poisoning via H2.TE Request Smuggling
 

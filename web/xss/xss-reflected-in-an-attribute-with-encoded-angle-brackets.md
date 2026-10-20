@@ -8,7 +8,7 @@ icon: code
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# XSS Reflected in an Attribute with Encoded Angle Brackets | PortSwigger
+# XSS Reflected in an Attribute with Encoded Angle Brackets
 
 ### Reflected XSS Into Attribute with Angle Brackets HTML-encoded
 

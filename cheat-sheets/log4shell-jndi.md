@@ -6,7 +6,7 @@ icon: bug
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Log4Shell Cheat Sheet: JNDI Payloads, Callbacks and Bypasses
+# Log4Shell / JNDI
 
 {% hint style="info" %}
 **What is Log4Shell / JNDI?**

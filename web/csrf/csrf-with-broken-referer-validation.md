@@ -6,7 +6,7 @@ icon: repeat
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# CSRF with Broken Referer Validation | PortSwigger
+# CSRF with Broken Referer Validation
 
 ### CSRF with Broken Referer Validation
 

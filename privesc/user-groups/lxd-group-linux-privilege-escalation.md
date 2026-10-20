@@ -3,9 +3,12 @@ title: "lxd Group Abuse | Linux Privilege Escalation"
 description: >-
   User Group (lxd) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: users
+layout:
+  title:
+    visible: false
 ---
 
-# lxd Group Abuse | Linux Privilege Escalation
+# lxd Group
 
 ## What It Is
 

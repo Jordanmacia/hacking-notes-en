@@ -7,7 +7,7 @@ icon: file-code
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -34,7 +34,7 @@ tags:
   - and-xinclude
 ---
 
-# PortSwigger XXE Labs: File Reads, SSRF and Blind Exfiltration
+# XXE
 
 XXE notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

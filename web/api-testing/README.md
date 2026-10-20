@@ -7,7 +7,7 @@ icon: plug
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -33,7 +33,7 @@ tags:
   - and-hidden-api-exploitation
 ---
 
-# PortSwigger API Testing Labs: Endpoints and Parameter Attacks
+# API Testing
 
 API Testing notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

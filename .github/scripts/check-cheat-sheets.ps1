@@ -41,7 +41,11 @@ foreach ($category in $categories) {
         continue
     }
     $categoryPath = Join-Path $directory "categories/$slug.md"
-    $expectedMenu.Add("  * [$($category.title)](cheat-sheets/categories/$slug.md)")
+    $categoryDisplayTitle = if ($category.displayTitle) { $category.displayTitle } else { $category.title }
+    $categorySeoTitle = if ($category.seoTitle) { $category.seoTitle } else { $category.title }
+    if ($category.navigationTitle) {
+        $expectedMenu.Add('  * [' + $category.navigationTitle + '](cheat-sheets/categories/' + $slug + '.md "' + $category.linkTitle + '")')
+    } else { $expectedMenu.Add("  * [$($category.title)](cheat-sheets/categories/$slug.md)") }
     if (-not (Test-Path -LiteralPath $categoryPath)) { $failures.Add("Missing category page: $slug"); continue }
     $text = [IO.File]::ReadAllText($categoryPath)
     Test-CardTable $text $slug @($category.pages).Count
@@ -49,12 +53,12 @@ foreach ($category in $categories) {
     $icon = [regex]::Match($text, '(?m)^icon:\s*([^\r\n]+)').Groups[1].Value.Trim()
     $description = ([regex]::Match($text, '(?s)description: >-\r?\n\s+(.*?)\r?\nicon:').Groups[1].Value -replace '\s+', ' ').Trim()
     $h1 = [regex]::Match($text, '(?m)^# ([^\r\n]+)').Groups[1].Value.Trim()
-    if ($title -cne $category.title -or $h1 -cne $title -or $icon -cne $category.icon -or $description -cne $category.description -or [regex]::Matches($text, '(?m)^# ').Count -ne 1) { $failures.Add("Category metadata mismatch: $slug") }
+    if ($title -cne $categorySeoTitle -or $h1 -cne $categoryDisplayTitle -or $icon -cne $category.icon -or $description -cne $category.description -or [regex]::Matches($text, '(?m)^# ').Count -ne 1) { $failures.Add("Category metadata mismatch: $slug") }
     $homeCard = @($homeCards | Where-Object { $_.Groups['slug'].Value -ceq $slug })
     if ($homeCard.Count -ne 1) { $failures.Add("Missing or duplicate homepage category card: $slug") } else {
         $row = $homeCard[0].Value
         $cells = [regex]::Matches($row, '(?s)<td>(.*?)</td>')
-        if ($cells.Count -ne 4 -or [Net.WebUtility]::HtmlDecode([regex]::Match($row, '<h4>(.*?)</h4>').Groups[1].Value) -cne $title -or
+        if ($cells.Count -ne 4 -or [Net.WebUtility]::HtmlDecode([regex]::Match($row, '<h4>(.*?)</h4>').Groups[1].Value) -cne $categoryDisplayTitle -or
             [Net.WebUtility]::HtmlDecode($cells[2].Groups[1].Value).Trim() -cne $description -or
             [regex]::Match($row, 'class="fa-([^"]+)"').Groups[1].Value -cne $icon -or
             [regex]::Match($row, '>:([^:]+):</i>').Groups[1].Value -cne $icon -or
@@ -187,6 +191,8 @@ $results = foreach ($card in $cards) {
     }
     $text = [IO.File]::ReadAllText($path)
     $title = Get-PageTitle $text
+    $displayEntry = @($catalog | Where-Object file -eq "cheat-sheets/$file")
+    $displayTitle = if ($displayEntry.Count -eq 1 -and $displayEntry[0].displayTitle) { $displayEntry[0].displayTitle } else { $title }
     $pageTitles.Add($title)
     $h1 = [regex]::Match($text, '(?m)^# ([^\r\n]+)').Groups[1].Value.Trim()
     $icon = [regex]::Match($text, '(?m)^icon:\s*([^\r\n]+)').Groups[1].Value.Trim()
@@ -207,7 +213,8 @@ $results = foreach ($card in $cards) {
     if ($icon -cne $cardShortcode) { $failures.Add("Icon shortcode mismatch: $file") }
     if (-not $title -or -not $h1 -or -not $icon) { $failures.Add("Missing title, H1 or icon: $file") }
     if ($cardColor -notin $palette) { $failures.Add("Invalid card color: $file ($cardColor)") }
-    if ($title -ne $h1) { $failures.Add("Title/H1 mismatch: $file") }
+    if ($displayTitle -cne $h1 -or $displayTitle -cne $menuLabel) { $failures.Add("Display/H1/link title mismatch: $file") }
+    if ($displayEntry[0].displayTitle -and $text -cnotmatch '(?m)^  title:\r?\n    visible: false\r?$') { $failures.Add("SEO page header must be hidden: $file") }
     if ($icon -ne $cardIcon) { $failures.Add("Page/card icon mismatch: $file") }
     $codes = [regex]::Matches($text, '\{% code\b').Count
     if ($codes -ne [regex]::Matches($text, '\{% endcode %\}').Count) { $failures.Add("Unbalanced code blocks: $file") }

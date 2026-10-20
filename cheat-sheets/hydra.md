@@ -6,7 +6,7 @@ icon: rocket
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Hydra Cheat Sheet: Network Logins and Web Form Password Testing
+# Hydra
 
 ## Hydra — Cheat Sheet
 

@@ -6,7 +6,7 @@ icon: cookie-bite
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Cookie Security Cheat Sheet: SameSite, HttpOnly and Scope
+# Cookie Security
 
 ## Cookie Security — Cheat Sheet
 

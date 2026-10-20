@@ -8,7 +8,7 @@ icon: key
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Brute-Force Bypass: Multiple Credentials per Request | PortSwigger
+# Broken Brute-Force Protection with Multiple Credentials per Request
 
 ### Broken Brute-force Protection, Multiple Credentials Per Request
 

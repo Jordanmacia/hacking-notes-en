@@ -6,7 +6,7 @@ icon: box-open
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Ruby Deserialization with Documented Gadget | PortSwigger
+# Ruby Deserialization with Documented Gadget
 
 ### Exploiting Ruby Deserialization Using a Documented Gadget Chain
 

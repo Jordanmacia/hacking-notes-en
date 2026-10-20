@@ -6,7 +6,7 @@ icon: lightbulb
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Excessive Trust in Client-Side Controls | PortSwigger
+# Excessive Trust in Client-Side Controls
 
 ### Excessive Trust in Client-side Controls
 

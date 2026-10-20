@@ -6,7 +6,7 @@ icon: dharmachakra
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Kubernetes Security Cheat Sheet: RBAC, Secrets and Pod Access
+# Kubernetes
 
 ## Kubernetes — Cheat Sheet
 

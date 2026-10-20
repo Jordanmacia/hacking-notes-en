@@ -7,7 +7,7 @@ icon: file-arrow-up
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -32,7 +32,7 @@ tags:
   - and-server-side-execution
 ---
 
-# PortSwigger File Upload Labs: Web Shells and Validation Bypasses
+# File Upload
 
 File Upload notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

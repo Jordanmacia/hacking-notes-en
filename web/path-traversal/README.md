@@ -7,7 +7,7 @@ icon: folder-tree
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -33,7 +33,7 @@ tags:
   - and-path-validation-weaknesses
 ---
 
-# PortSwigger Path Traversal Labs: File Reads and Filter Bypasses
+# Path Traversal
 
 Path Traversal notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

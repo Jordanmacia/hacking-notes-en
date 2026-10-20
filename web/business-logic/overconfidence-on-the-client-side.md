@@ -6,7 +6,7 @@ icon: lightbulb
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Overconfidence on the Client Side | PortSwigger
+# Overconfidence on the Client Side
 
 ### Excessive Trust in Client-side Controls
 

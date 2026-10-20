@@ -6,7 +6,7 @@ icon: id-card
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# JWT Authentication Bypass via JKU Parameter Injection | PortSwigger
+# JWT Authentication Bypass via JKU Parameter Injection
 
 ### JWT Authentication Bypass via JKU Header Injection
 

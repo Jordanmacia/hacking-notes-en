@@ -42,7 +42,11 @@
         "cheat-sheets/postmessage-security.md",
         "cheat-sheets/ssrf-filter-bypass.md",
         "cheat-sheets/race-condition.md"
-      ]
+      ],
+      "seoTitle": "Web Vulnerabilities",
+      "displayTitle": "Web Vulnerabilities",
+      "linkTitle": "Web Vulnerabilities",
+      "navigationTitle": "Web Application Vulnerability Cheat Sheets"
     },
     {
       "slug": "authentication-sessions",
@@ -60,7 +64,11 @@
         "cheat-sheets/saml-attacks.md",
         "cheat-sheets/password-spraying.md",
         "cheat-sheets/password-recovery.md"
-      ]
+      ],
+      "seoTitle": "Authentication & Sessions",
+      "displayTitle": "Authentication & Sessions",
+      "linkTitle": "Authentication & Sessions",
+      "navigationTitle": "Authentication & Session Security Cheat Sheets"
     },
     {
       "slug": "api-security",
@@ -74,7 +82,11 @@
         "cheat-sheets/api-security.md",
         "cheat-sheets/graphql-injection.md",
         "cheat-sheets/grpc-security.md"
-      ]
+      ],
+      "seoTitle": "API Security",
+      "displayTitle": "API Security",
+      "linkTitle": "API Security",
+      "navigationTitle": "API Security Testing Cheat Sheets"
     },
     {
       "slug": "reconnaissance-enumeration",
@@ -93,7 +105,11 @@
         "cheat-sheets/smb-enumeration.md",
         "cheat-sheets/snmp-enumeration.md",
         "cheat-sheets/email-spoofing.md"
-      ]
+      ],
+      "seoTitle": "Reconnaissance & Enumeration",
+      "displayTitle": "Reconnaissance & Enumeration",
+      "linkTitle": "Reconnaissance & Enumeration",
+      "navigationTitle": "Reconnaissance & Enumeration Cheat Sheets"
     },
     {
       "slug": "shells-post-exploitation",
@@ -106,7 +122,11 @@
         "cheat-sheets/pivoting-port-forwarding.md",
         "cheat-sheets/post-exploitation.md",
         "cheat-sheets/web-shells.md"
-      ]
+      ],
+      "seoTitle": "Shells & Post Exploitation",
+      "displayTitle": "Shells & Post Exploitation",
+      "linkTitle": "Shells & Post Exploitation",
+      "navigationTitle": "Shells & Post Exploitation"
     },
     {
       "slug": "systems-active-directory",
@@ -120,7 +140,11 @@
         "cheat-sheets/windows-privilege-escalation.md",
         "cheat-sheets/active-directory.md",
         "cheat-sheets/mimikatz.md"
-      ]
+      ],
+      "seoTitle": "Systems & Active Directory",
+      "displayTitle": "Systems & Active Directory",
+      "linkTitle": "Systems & Active Directory",
+      "navigationTitle": "Systems & Active Directory Cheat Sheets"
     },
     {
       "slug": "cloud-devops",
@@ -139,7 +163,11 @@
         "cheat-sheets/ci-cd-security.md",
         "cheat-sheets/dependency-confusion.md",
         "cheat-sheets/secrets-in-code.md"
-      ]
+      ],
+      "seoTitle": "Cloud & DevOps",
+      "displayTitle": "Cloud & DevOps",
+      "linkTitle": "Cloud & DevOps",
+      "navigationTitle": "Cloud & DevOps Security Cheat Sheets"
     },
     {
       "slug": "tools-command-reference",
@@ -160,7 +188,11 @@
         "cheat-sheets/wireshark-pcap.md",
         "cheat-sheets/bash-one-liners.md",
         "cheat-sheets/regex-security.md"
-      ]
+      ],
+      "seoTitle": "Tools & Command Reference",
+      "displayTitle": "Tools & Command Reference",
+      "linkTitle": "Tools & Command Reference",
+      "navigationTitle": "Penetration Testing Tools & Command Reference"
     },
     {
       "slug": "mobile-wireless",
@@ -173,7 +205,11 @@
         "cheat-sheets/mobile-security.md",
         "cheat-sheets/android-app-security.md",
         "cheat-sheets/ios-app-security.md"
-      ]
+      ],
+      "seoTitle": "Mobile & Wireless",
+      "displayTitle": "Mobile & Wireless",
+      "linkTitle": "Mobile & Wireless",
+      "navigationTitle": "Mobile & Wireless Security Cheat Sheets"
     },
     {
       "slug": "exploit-development-forensics",
@@ -187,7 +223,11 @@
         "cheat-sheets/digital-forensics.md",
         "cheat-sheets/reverse-engineering.md",
         "cheat-sheets/steganography.md"
-      ]
+      ],
+      "seoTitle": "Exploit Development & Forensics",
+      "displayTitle": "Exploit Development & Forensics",
+      "linkTitle": "Exploit Development & Forensics",
+      "navigationTitle": "Exploit Development and Digital Forensics Cheat Sheets"
     }
   ]
 }

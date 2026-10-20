@@ -6,7 +6,7 @@ icon: user-shield
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Account Takeover Cheat Sheet: Password Reset and Token Flaws
+# Account Takeover
 
 ## Account Takeover — Cheat Sheet
 

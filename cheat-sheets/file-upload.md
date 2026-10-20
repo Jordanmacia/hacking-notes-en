@@ -6,7 +6,7 @@ icon: file-arrow-up
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# File Upload Cheat Sheet: Extension, MIME and Content Bypasses
+# File Upload
 
 ## File Upload — Cheat Sheet
 

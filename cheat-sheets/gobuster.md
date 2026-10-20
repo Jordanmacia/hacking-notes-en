@@ -6,7 +6,7 @@ icon: folder-open
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Gobuster Cheat Sheet: Directory, DNS and Vhost Enumeration
+# Gobuster
 
 ## Gobuster — Cheat Sheet
 

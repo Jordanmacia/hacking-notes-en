@@ -6,7 +6,7 @@ icon: code
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Stored XSS in an Anchor href with Encoded Quotes | PortSwigger
+# Stored XSS in an Anchor href with Encoded Quotes
 
 ### Stored XSS Into Anchor href Attribute with Double Quotes HTML-encoded
 

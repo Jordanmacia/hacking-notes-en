@@ -6,7 +6,7 @@ icon: terminal
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Blind Command Injection with Time Delay | PortSwigger
+# Blind Command Injection with Time Delay
 
 ### Blind OS Command Injection with Output Redirection
 

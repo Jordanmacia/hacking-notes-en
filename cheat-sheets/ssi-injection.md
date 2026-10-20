@@ -6,7 +6,7 @@ icon: file-lines
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# SSI Injection Cheat Sheet: File Inclusion and Command Execution
+# SSI Injection
 
 ## SSI Injection — Apache Directives & Includes
 

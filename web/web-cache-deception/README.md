@@ -7,7 +7,7 @@ icon: shield-halved
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -32,7 +32,7 @@ tags:
   - and-origin-normalization-issues
 ---
 
-# PortSwigger Web Cache Deception Labs: Paths and Cache Rules
+# Web Cache Deception
 
 Web Cache Deception notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

@@ -6,7 +6,7 @@ icon: terminal
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Command Injection Cheat Sheet: Linux and Windows Payloads
+# Command Injection
 
 ## Command Injection — Shell Contexts & Blind Checks
 

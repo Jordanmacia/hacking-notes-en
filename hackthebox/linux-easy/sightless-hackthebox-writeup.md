@@ -8,7 +8,7 @@ icon: linux
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -39,7 +39,7 @@ tags:
   - privilege-escalation
 ---
 
-# Sightless HackTheBox Writeup: SQLPad RCE and Chisel Port Forwarding
+# Sightless
 
 {% embed url="https://app.hackthebox.com/machines/Sightless" %}
 

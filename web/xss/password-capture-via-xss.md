@@ -6,7 +6,7 @@ icon: code
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Password Capture via XSS | PortSwigger
+# Password Capture via XSS
 
 ### Exploiting Cross-site Scripting to Capture Passwords
 

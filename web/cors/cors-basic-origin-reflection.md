@@ -6,7 +6,7 @@ icon: shuffle
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# CORS Basic Reflection of Origin | PortSwigger
+# CORS Basic Reflection of Origin
 
 ### CORS Vulnerability with Basic Origin Reflection
 

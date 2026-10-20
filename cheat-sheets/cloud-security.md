@@ -6,7 +6,7 @@ icon: cloud-arrow-up
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Cloud Security Cheat Sheet: Permissions and Privilege Escalation
+# Cloud Security
 
 ## Cloud Security — Cheat Sheet
 

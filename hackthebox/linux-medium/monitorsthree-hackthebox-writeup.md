@@ -8,7 +8,7 @@ icon: linux
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -38,7 +38,7 @@ tags:
   - privilege-escalation
 ---
 
-# MonitorsThree HackTheBox Writeup: Blind SQL Injection and Cacti RCE
+# MonitorsThree
 
 {% embed url="https://app.hackthebox.com/machines/622" %}
 

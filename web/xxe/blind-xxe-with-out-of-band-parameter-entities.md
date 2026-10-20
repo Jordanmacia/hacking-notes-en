@@ -6,7 +6,7 @@ icon: file-code
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Blind XXE with Out-of-Band XML Parameter Entities | PortSwigger
+# Blind XXE with Out-of-Band XML Parameter Entities
 
 ### Blind XXE with Out-of-band Interaction via XML Parameter Entities
 

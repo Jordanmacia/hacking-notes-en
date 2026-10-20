@@ -6,7 +6,7 @@ icon: database
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# UNION Attack to Find a Text-Compatible Column | PortSwigger
+# UNION Attack to Find a Text-Compatible Column
 
 ### SQL Injection UNION Attack, Finding a Column Containing Text
 

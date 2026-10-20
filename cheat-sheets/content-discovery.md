@@ -6,7 +6,7 @@ icon: folder-magnifying-glass
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Content Discovery Cheat Sheet: Directories, Files and Vhosts
+# Content Discovery
 
 ## Content Discovery — Cheat Sheet
 

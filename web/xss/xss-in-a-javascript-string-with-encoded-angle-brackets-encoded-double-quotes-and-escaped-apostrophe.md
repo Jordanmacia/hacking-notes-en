@@ -8,7 +8,7 @@ icon: code
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# XSS: Encoded Brackets, Quotes and Escaped Apostrophes | PortSwigger
+# XSS in a JavaScript String with Encoded Angle Brackets, Encoded Double Quotes, and Escaped Apostroph
 
 ### Reflected XSS Into a JavaScript String with Angle Brackets and Double Quotes HTML-encoded and Single Quotes Escaped
 

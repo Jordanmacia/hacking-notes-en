@@ -6,7 +6,7 @@ icon: database
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# SQL Injection Login Bypass | PortSwigger
+# SQL Injection Login Bypass
 
 ### SQL Injection Vulnerability Allowing Login Bypass
 

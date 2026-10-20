@@ -7,7 +7,7 @@ icon: database
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -34,7 +34,7 @@ tags:
   - and-dbms-enumeration
 ---
 
-# PortSwigger SQL Injection Labs: UNION, Blind SQLi and Payloads
+# SQL Injection
 
 SQL Injection notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

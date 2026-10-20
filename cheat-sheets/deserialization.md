@@ -6,7 +6,7 @@ icon: box-archive
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Insecure Deserialization Cheat Sheet: Java, PHP and .NET
+# Deserialization
 
 ## Deserialization — Cheat Sheet
 

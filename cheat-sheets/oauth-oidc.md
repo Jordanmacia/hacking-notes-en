@@ -6,7 +6,7 @@ icon: link
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# OAuth and OIDC Cheat Sheet: Redirects, Tokens and PKCE Testing
+# OAuth / OIDC
 
 ## OAuth / OIDC — Cheat Sheet
 

@@ -8,7 +8,7 @@ icon: windows
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -38,7 +38,7 @@ tags:
   - privilege-escalation
 ---
 
-# Active HackTheBox Writeup: SMB Enumeration and Credential Attacks
+# Active
 
 {% embed url="https://app.hackthebox.com/machines/148" %}
 

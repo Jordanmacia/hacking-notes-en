@@ -6,7 +6,7 @@ icon: scale-balanced
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Business Logic Cheat Sheet: Workflow, Pricing and Coupon Flaws
+# Business Logic
 
 ## Business Logic — Cheat Sheet
 

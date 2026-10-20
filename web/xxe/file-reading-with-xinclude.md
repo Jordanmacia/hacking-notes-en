@@ -6,7 +6,7 @@ icon: file-code
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# File Reading with XInclude | PortSwigger
+# File Reading with XInclude
 
 ### Exploiting XInclude to Retrieve Files
 

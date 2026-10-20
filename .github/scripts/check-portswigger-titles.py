@@ -96,6 +96,9 @@ def validate(root=ROOT, section='web'):
             failures.append('Invalid page path: ' + filename)
             continue
         title, short = page['title'], page['linkTitle']
+        display = page.get('displayTitle', title)
+        if 'displayTitle' in page and (not display.strip() or display != short):
+            failures.append('Display/link title mismatch: ' + filename)
         matches = [link for link in links if link['file'] == filename]
         if len(matches) != 1 or matches[0]['title'] != title or not matches[0]['link'] or json.loads(matches[0]['link']) != short:
             failures.append('Page/link title mismatch: ' + filename)
@@ -111,8 +114,10 @@ def validate(root=ROOT, section='web'):
             front, body = text.removeprefix('\ufeff')[4:].split('\n---\n', 1)
             titles = re.findall(r'(?m)^title: (.+)$', front)
             heading = re.search(r'(?m)^# ([^\n]+)', body)
-            if len(titles) != 1 or json.loads(titles[0]) != title or not heading or heading[1] != title:
+            if len(titles) != 1 or json.loads(titles[0]) != title or not heading or heading[1] != display:
                 failures.append('Frontmatter/H1 title mismatch: ' + filename)
+            if 'displayTitle' in page and not re.search(r'(?m)^  title:\n    visible: false$', front):
+                failures.append('SEO page header must be hidden: ' + filename)
             digest = hashlib.sha256(normalized_content(text).encode('utf-8')).hexdigest()
             if digest != page['unchangedContentSha256']:
                 failures.append('Non-title content changed: ' + filename)

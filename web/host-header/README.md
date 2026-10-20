@@ -7,7 +7,7 @@ icon: globe
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -32,7 +32,7 @@ tags:
   - and-ambiguous-request-handling
 ---
 
-# PortSwigger Host Header Labs: Routing and Password Reset Attacks
+# Host Header Attacks
 
 Host Header Attacks notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

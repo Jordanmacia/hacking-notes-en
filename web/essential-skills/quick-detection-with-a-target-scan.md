@@ -6,7 +6,7 @@ icon: suitcase
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Quick Detection with a Target Scan | PortSwigger
+# Quick Detection with a Target Scan
 
 ### Discovering Vulnerabilities Quickly with Targeted Scanning
 

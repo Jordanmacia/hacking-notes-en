@@ -6,7 +6,7 @@ icon: shield-halved
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Cheating the Cache by Manipulating Paths | PortSwigger
+# Cheating the Cache by Manipulating Paths
 
 ### Exploiting Path Mapping for Web Cache Deception
 

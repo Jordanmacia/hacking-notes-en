@@ -6,7 +6,7 @@ icon: apple
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# iOS Security Cheat Sheet: IPA, Keychain and TLS Pinning
+# iOS App Security
 
 ## iOS App Security — Cheat Sheet
 

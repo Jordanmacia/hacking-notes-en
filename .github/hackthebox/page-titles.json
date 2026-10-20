@@ -1,1250 +1,1364 @@
 {
   "version": 1,
-  "scope": "All 113 HackTheBox machine, Academy and index pages. Original labels, cards, colors and non-title content preserved.",
+  "scope": "SEO page titles preserved; short display headings, navigation labels and card titles. Examples, prose, links, images and icon colors preserved.",
   "routing": "Aliases derived from original file paths and navigation labels, not a verified inventory of published URLs. Check actual slugs in a GitBook preview.",
   "pages": [
     {
       "file": "hackthebox/README.md",
       "title": "HackTheBox Writeups: Linux, Windows and HTB Academy",
       "linkTitle": "Hack The Box",
-      "unchangedContentSha256": "c2af1d70e7bf721f3e156837761883d543b59cc0e56059c1aa3af93f194bc3a9",
+      "unchangedContentSha256": "1b934c8bb7c1f67b0a9f42e1672b7e78b3d9dd5bf8fb67d9cce28f51f877b61a",
       "routeAliases": [
         "hack-the-box",
         "hackthebox",
         "hackthebox/"
-      ]
+      ],
+      "displayTitle": "Hack The Box"
     },
     {
       "file": "hackthebox/academy-htb/README.md",
       "title": "HTB Academy: Penetration Testing and Web Security Modules",
       "linkTitle": "HTB Academy",
-      "unchangedContentSha256": "c7fb650648388de21071102ceee1f455e7a7225a86d02a108c9e01230b823cfb",
+      "unchangedContentSha256": "93f41ef97d1732e44a59b1631ddf75d79fbbfe2f77fab61acf0ddb409c58e3dc",
       "routeAliases": [
         "hack-the-box/htb-academy",
         "hackthebox/academy-htb",
         "hackthebox/htb-academy"
-      ]
+      ],
+      "displayTitle": "HTB Academy"
     },
     {
       "file": "hackthebox/academy-htb/penetration-tester.md",
       "title": "Penetration Tester Learning Path | HTB Academy",
       "linkTitle": "Penetration Tester",
-      "unchangedContentSha256": "4ef65822d6d7541f5db9ef8ccc404a888053f0ba70df4a5ddcf92e2263869cfb",
+      "unchangedContentSha256": "232901a111a7e3ed8189d7fdbb50944fe3e5b2c03c15b54495d790f278f36415",
       "routeAliases": [
         "hack-the-box/htb-academy/penetration-tester",
         "hackthebox/academy-htb/penetration-tester",
         "hackthebox/htb-academy/penetration-tester"
-      ]
+      ],
+      "displayTitle": "Penetration Tester"
     },
     {
       "file": "hackthebox/academy-htb/web-penetration-tester/README.md",
       "title": "Web Penetration Testing Modules and Notes | HTB Academy",
       "linkTitle": "Web Penetration Testing",
-      "unchangedContentSha256": "98be40a9d99ecbc7bfb26164effb55c3ef07d509564fdd76c7d6c2750ff534f5",
+      "unchangedContentSha256": "cc2e89923b0b4ea2bfe77f9bf6fe575ae1b55a7f85f1edd85e3af4a8c1e6eab3",
       "routeAliases": [
         "hack-the-box/htb-academy/web-penetration-testing",
         "hackthebox/academy-htb/web-penetration-tester",
         "hackthebox/htb-academy/web-penetration-testing"
-      ]
+      ],
+      "displayTitle": "Web Penetration Testing"
     },
     {
       "file": "hackthebox/academy-htb/web-penetration-tester/api-attacks.md",
       "title": "API Attacks and Endpoint Testing | HTB Academy",
       "linkTitle": "API Attacks",
-      "unchangedContentSha256": "af1d7193548c31246c6201bfb3de5fee8e94b87bf249841d80e2b99fab1e58b8",
+      "unchangedContentSha256": "a3f2af87b039f37069db10aa2bc8b071b481c16c6571bd0575b2b42a6f248f82",
       "routeAliases": [
         "hack-the-box/htb-academy/web-penetration-testing/api-attacks",
         "hackthebox/academy-htb/web-penetration-tester/api-attacks",
         "hackthebox/htb-academy/web-penetration-testing/api-attacks"
-      ]
+      ],
+      "displayTitle": "API Attacks"
     },
     {
       "file": "hackthebox/academy-htb/web-penetration-tester/attacking-common-applications.md",
       "title": "Attacking Common Web Applications | HTB Academy",
       "linkTitle": "Attacking Common Applications",
-      "unchangedContentSha256": "c1110bb406f82ee8cc6b3ebb0afcc0ec0824a6320ba0654eb1d35a6dedb7a4d7",
+      "unchangedContentSha256": "bdf6b83af99ddb16a5a3b7f5379afe2163460e13b269b874ec073c3f2f78fbde",
       "routeAliases": [
         "hack-the-box/htb-academy/web-penetration-testing/attacking-common-applications",
         "hackthebox/academy-htb/web-penetration-tester/attacking-common-applications",
         "hackthebox/htb-academy/web-penetration-testing/attacking-common-applications"
-      ]
+      ],
+      "displayTitle": "Attacking Common Applications"
     },
     {
       "file": "hackthebox/academy-htb/web-penetration-tester/attacking-graphql.md",
       "title": "GraphQL Attacks and API Testing | HTB Academy",
       "linkTitle": "Attacking GraphQL",
-      "unchangedContentSha256": "eb873b28f9a329a8c948748b1751728534051e4836c5499ea838abc436cdbdb5",
+      "unchangedContentSha256": "fb37c1314868f7ceeeba4b6543f61f867d99927c11635982d012e1da9944f12d",
       "routeAliases": [
         "hack-the-box/htb-academy/web-penetration-testing/attacking-graphql",
         "hackthebox/academy-htb/web-penetration-tester/attacking-graphql",
         "hackthebox/htb-academy/web-penetration-testing/attacking-graphql"
-      ]
+      ],
+      "displayTitle": "Attacking GraphQL"
     },
     {
       "file": "hackthebox/academy-htb/web-penetration-tester/broken-authentication.md",
       "title": "Broken Authentication and Login Security | HTB Academy",
       "linkTitle": "Broken Authentication",
-      "unchangedContentSha256": "147b603264506de4549a073bf024af0acec01ad61232af8602fc2c5a80df57d3",
+      "unchangedContentSha256": "6e214bdc571a0ff15b2f552685c8063f6ba901b518bca1ece4690ad6c956ffad",
       "routeAliases": [
         "hack-the-box/htb-academy/web-penetration-testing/broken-authentication",
         "hackthebox/academy-htb/web-penetration-tester/broken-authentication",
         "hackthebox/htb-academy/web-penetration-testing/broken-authentication"
-      ]
+      ],
+      "displayTitle": "Broken Authentication"
     },
     {
       "file": "hackthebox/academy-htb/web-penetration-tester/bug-bounty-hunting-process.md",
       "title": "Bug Bounty Hunting Process and Methodology | HTB Academy",
       "linkTitle": "Bug Bounty Hunting Process",
-      "unchangedContentSha256": "6d62da510876eeae97d278bbae5c43bd5a64d884dd625ef0a9358aafa55ff94f",
+      "unchangedContentSha256": "1fd9b32a878b27c1cbd83fc87c1ab4205a797a764a0cf1ad196d6f87f4da9512",
       "routeAliases": [
         "hack-the-box/htb-academy/web-penetration-testing/bug-bounty-hunting-process",
         "hackthebox/academy-htb/web-penetration-tester/bug-bounty-hunting-process",
         "hackthebox/htb-academy/web-penetration-testing/bug-bounty-hunting-process"
-      ]
+      ],
+      "displayTitle": "Bug Bounty Hunting Process"
     },
     {
       "file": "hackthebox/academy-htb/web-penetration-tester/command-injections.md",
       "title": "OS Command Injection and Filter Bypasses | HTB Academy",
       "linkTitle": "Command Injections",
-      "unchangedContentSha256": "4c04a3c1f0bb4c7f8637638cd249b203d8ab0aabda0aae395904b20b562ac712",
+      "unchangedContentSha256": "7d1569c1978091913abad2d7877f29e87af4969f33ac70becdc57a296a85ef8f",
       "routeAliases": [
         "hack-the-box/htb-academy/web-penetration-testing/command-injections",
         "hackthebox/academy-htb/web-penetration-tester/command-injections",
         "hackthebox/htb-academy/web-penetration-testing/command-injections"
-      ]
+      ],
+      "displayTitle": "Command Injections"
     },
     {
       "file": "hackthebox/academy-htb/web-penetration-tester/cross-site-scripting-xss.md",
       "title": "Cross-Site Scripting: XSS Payloads and Testing | HTB Academy",
       "linkTitle": "Cross-Site Scripting (XSS)",
-      "unchangedContentSha256": "3954fd8b38cee19d41bc993cf5246c6aa62a4c1ab3bed5eb2ffc6aae83d124aa",
+      "unchangedContentSha256": "6d87e73d492e5b9e8efd651b862005cea8ece0e93b868ab8bba99766fbc74389",
       "routeAliases": [
         "hack-the-box/htb-academy/web-penetration-testing/cross-site-scripting-xss",
         "hackthebox/academy-htb/web-penetration-tester/cross-site-scripting-xss",
         "hackthebox/htb-academy/web-penetration-testing/cross-site-scripting-xss"
-      ]
+      ],
+      "displayTitle": "Cross-Site Scripting (XSS)"
     },
     {
       "file": "hackthebox/academy-htb/web-penetration-tester/file-inclusion.md",
       "title": "File Inclusion: LFI, RFI and PHP Wrappers | HTB Academy",
       "linkTitle": "File Inclusion",
-      "unchangedContentSha256": "de009d99e64dea54fa6dac3863c6d0189bf3b6c6823ee39ae3af93965a2835d2",
+      "unchangedContentSha256": "2b45b6520cf16c2a9ade237c98f54f1081b748b703984892381c038401488662",
       "routeAliases": [
         "hack-the-box/htb-academy/web-penetration-testing/file-inclusion",
         "hackthebox/academy-htb/web-penetration-tester/file-inclusion",
         "hackthebox/htb-academy/web-penetration-testing/file-inclusion"
-      ]
+      ],
+      "displayTitle": "File Inclusion"
     },
     {
       "file": "hackthebox/academy-htb/web-penetration-tester/file-upload-attacks.md",
       "title": "File Upload Attacks and Filter Bypasses | HTB Academy",
       "linkTitle": "File Upload Attacks",
-      "unchangedContentSha256": "944eaf5615387c091797d7b15865f7de3995c33a35d11fc7ec005d6bac4914bb",
+      "unchangedContentSha256": "455ef302f2d21b6e8bbd16a4f231a7fbc4933a9a7014da93e0e75ad63fa02886",
       "routeAliases": [
         "hack-the-box/htb-academy/web-penetration-testing/file-upload-attacks",
         "hackthebox/academy-htb/web-penetration-tester/file-upload-attacks",
         "hackthebox/htb-academy/web-penetration-testing/file-upload-attacks"
-      ]
+      ],
+      "displayTitle": "File Upload Attacks"
     },
     {
       "file": "hackthebox/academy-htb/web-penetration-tester/information-gathering-web-edition.md",
       "title": "Web Information Gathering and Reconnaissance | HTB Academy",
       "linkTitle": "Information Gathering - Web Edition",
-      "unchangedContentSha256": "867ff732130ded90569e4c99bd00040372a825465006edc07485c3a1635e2d3a",
+      "unchangedContentSha256": "d9a21f8c1a3a98597a922eca91ca3a3c136bfe7f78c744afd6c374bb636cac5f",
       "routeAliases": [
         "hack-the-box/htb-academy/web-penetration-testing/information-gathering---web-edition",
         "hackthebox/academy-htb/web-penetration-tester/information-gathering-web-edition",
         "hackthebox/htb-academy/web-penetration-testing/information-gathering---web-edition"
-      ]
+      ],
+      "displayTitle": "Information Gathering - Web Edition"
     },
     {
       "file": "hackthebox/academy-htb/web-penetration-tester/introduction-to-web-applications.md",
       "title": "Introduction to Web Applications and Security | HTB Academy",
       "linkTitle": "Introduction to Web Applications",
-      "unchangedContentSha256": "f101e125efad6861ee3a2357075b515c4372e14adb9c1a4e325edc85d81a5dfa",
+      "unchangedContentSha256": "e00cce88a199eb111a628c6f403bab64befb9c45470a081b4ec28e3736bfb591",
       "routeAliases": [
         "hack-the-box/htb-academy/web-penetration-testing/introduction-to-web-applications",
         "hackthebox/academy-htb/web-penetration-tester/introduction-to-web-applications",
         "hackthebox/htb-academy/web-penetration-testing/introduction-to-web-applications"
-      ]
+      ],
+      "displayTitle": "Introduction to Web Applications"
     },
     {
       "file": "hackthebox/academy-htb/web-penetration-tester/javascript-deobfuscation.md",
       "title": "JavaScript Deobfuscation and Code Analysis | HTB Academy",
       "linkTitle": "JavaScript Deobfuscation",
-      "unchangedContentSha256": "377cb0328982b17fb4afc05c45dd6889e4569b919971001d82b05f36285a833e",
+      "unchangedContentSha256": "20bc30b485ddc410dfd3f76ac5ad9441bf6e7834ad2ec15e1ec34c0c12b68554",
       "routeAliases": [
         "hack-the-box/htb-academy/web-penetration-testing/javascript-deobfuscation",
         "hackthebox/academy-htb/web-penetration-tester/javascript-deobfuscation",
         "hackthebox/htb-academy/web-penetration-testing/javascript-deobfuscation"
-      ]
+      ],
+      "displayTitle": "JavaScript Deobfuscation"
     },
     {
       "file": "hackthebox/academy-htb/web-penetration-tester/login-brute-forcing.md",
       "title": "Login Brute Forcing and Password Attacks | HTB Academy",
       "linkTitle": "Login Brute Forcing",
-      "unchangedContentSha256": "273692625906b25fed80039fac68f16f5dd91adf9b12e1a0fb591c880fb3d40b",
+      "unchangedContentSha256": "4c19ade2f17b726cde5789a69f196e467844bebc2c8e4739085b4061222898e1",
       "routeAliases": [
         "hack-the-box/htb-academy/web-penetration-testing/login-brute-forcing",
         "hackthebox/academy-htb/web-penetration-tester/login-brute-forcing",
         "hackthebox/htb-academy/web-penetration-testing/login-brute-forcing"
-      ]
+      ],
+      "displayTitle": "Login Brute Forcing"
     },
     {
       "file": "hackthebox/academy-htb/web-penetration-tester/server-side-attacks.md",
       "title": "Server-Side Attacks and Web Exploitation | HTB Academy",
       "linkTitle": "Server-side Attacks",
-      "unchangedContentSha256": "ac1e25491f64c5f23dbeb69c070f1de654b85c47d41f4863603922e797212cf1",
+      "unchangedContentSha256": "d9bfb265390009dd87a0299d669a6e2d66e49f417caad3b57c5fd00774a214b6",
       "routeAliases": [
         "hack-the-box/htb-academy/web-penetration-testing/server-side-attacks",
         "hackthebox/academy-htb/web-penetration-tester/server-side-attacks",
         "hackthebox/htb-academy/web-penetration-testing/server-side-attacks"
-      ]
+      ],
+      "displayTitle": "Server-side Attacks"
     },
     {
       "file": "hackthebox/academy-htb/web-penetration-tester/sql-injection-fundamentals.md",
       "title": "SQL Injection Fundamentals and Query Payloads | HTB Academy",
       "linkTitle": "SQL Injection Fundamentals",
-      "unchangedContentSha256": "4ef65822d6d7541f5db9ef8ccc404a888053f0ba70df4a5ddcf92e2263869cfb",
+      "unchangedContentSha256": "791ec8f42d5e07460da2abb657aba2082e74b56844a1cd84786205871fe337db",
       "routeAliases": [
         "hack-the-box/htb-academy/web-penetration-testing/sql-injection-fundamentals",
         "hackthebox/academy-htb/web-penetration-tester/sql-injection-fundamentals",
         "hackthebox/htb-academy/web-penetration-testing/sql-injection-fundamentals"
-      ]
+      ],
+      "displayTitle": "SQL Injection Fundamentals"
     },
     {
       "file": "hackthebox/academy-htb/web-penetration-tester/sqlmap-essentials.md",
       "title": "SQLMap Essentials: SQL Injection Automation | HTB Academy",
       "linkTitle": "SQLMap Essentials",
-      "unchangedContentSha256": "12a9863a4fdca58073599bd9686e4f4df63d85f0cf9ad6cc9d2581a92b043b71",
+      "unchangedContentSha256": "accf0a255778bbc425f3768bf18dec246ffd746538701d050f96111ca776fbd5",
       "routeAliases": [
         "hack-the-box/htb-academy/web-penetration-testing/sqlmap-essentials",
         "hackthebox/academy-htb/web-penetration-tester/sqlmap-essentials",
         "hackthebox/htb-academy/web-penetration-testing/sqlmap-essentials"
-      ]
+      ],
+      "displayTitle": "SQLMap Essentials"
     },
     {
       "file": "hackthebox/academy-htb/web-penetration-tester/using-web-proxies.md",
       "title": "Using Web Proxies for Web Security Testing | HTB Academy",
       "linkTitle": "Using Web Proxies",
-      "unchangedContentSha256": "377ad26d2e07a83d7329217f5c25e29f53dbebe52f8bc3f9e6ac9ac080232558",
+      "unchangedContentSha256": "99a36e925046fa663d80e1624a56c08e630288950eae23d92850dcad3cb32f5f",
       "routeAliases": [
         "hack-the-box/htb-academy/web-penetration-testing/using-web-proxies",
         "hackthebox/academy-htb/web-penetration-tester/using-web-proxies",
         "hackthebox/htb-academy/web-penetration-testing/using-web-proxies"
-      ]
+      ],
+      "displayTitle": "Using Web Proxies"
     },
     {
       "file": "hackthebox/academy-htb/web-penetration-tester/web-attacks.md",
       "title": "Web Attacks and Exploitation Techniques | HTB Academy",
       "linkTitle": "Web Attacks",
-      "unchangedContentSha256": "7cd539e623c00c5cce5306a3fc7ab00cf90fb11bebd355e574157544cb56250b",
+      "unchangedContentSha256": "4620277d9cb2371a01046e20a692130820dbe9848a7cd4f252ce8a77f62927c6",
       "routeAliases": [
         "hack-the-box/htb-academy/web-penetration-testing/web-attacks",
         "hackthebox/academy-htb/web-penetration-tester/web-attacks",
         "hackthebox/htb-academy/web-penetration-testing/web-attacks"
-      ]
+      ],
+      "displayTitle": "Web Attacks"
     },
     {
       "file": "hackthebox/academy-htb/web-penetration-tester/web-fuzzing.md",
       "title": "Web Fuzzing: Directories, Vhosts and Parameters | HTB Academy",
       "linkTitle": "Web Fuzzing",
-      "unchangedContentSha256": "35f8cf41fb04b413ec2509383e49f2631e5c892ed95eee84d580aa81688263fb",
+      "unchangedContentSha256": "2f76a96521483ca4b4f78e9609d78aaefdab07b358eb3cafcb80a61167d2bf0d",
       "routeAliases": [
         "hack-the-box/htb-academy/web-penetration-testing/web-fuzzing",
         "hackthebox/academy-htb/web-penetration-tester/web-fuzzing",
         "hackthebox/htb-academy/web-penetration-testing/web-fuzzing"
-      ]
+      ],
+      "displayTitle": "Web Fuzzing"
     },
     {
       "file": "hackthebox/academy-htb/web-penetration-tester/web-requests.md",
       "title": "Web Requests and HTTP Fundamentals | HTB Academy",
       "linkTitle": "Web Requests",
-      "unchangedContentSha256": "4ae0a538e806b65fe7a78021296d40b7cdfebec9985964ef48b806953fb8cc09",
+      "unchangedContentSha256": "a9b9627cfe2d2d1a410c08c96234a6a1782ae0c5558b503b669b6ca7ee9b70e2",
       "routeAliases": [
         "hack-the-box/htb-academy/web-penetration-testing/web-requests",
         "hackthebox/academy-htb/web-penetration-tester/web-requests",
         "hackthebox/htb-academy/web-penetration-testing/web-requests"
-      ]
+      ],
+      "displayTitle": "Web Requests"
     },
     {
       "file": "hackthebox/linux-easy/README.md",
       "title": "HackTheBox Linux Easy Writeups: Enumeration and Privilege Escalation",
-      "linkTitle": "Hack The Box Linux Easy Writeups",
-      "unchangedContentSha256": "d3b7f4515df3f32b445cb2d4017b1c9c41f95084bf2ef3180bfec2a9c3821027",
+      "linkTitle": "Linux Easy",
+      "unchangedContentSha256": "b45d33e0dbdb17891e492d5d9bd596256e3c6c95f976bd8990396490445e7881",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups",
         "hackthebox/hack-the-box-linux-easy-writeups",
         "hackthebox/linux-easy"
-      ]
+      ],
+      "displayTitle": "Linux Easy"
     },
     {
       "file": "hackthebox/linux-easy/antique-hackthebox-writeup.md",
       "title": "Antique HackTheBox Writeup: SNMP, Printer Abuse and CUPS",
-      "linkTitle": "Antique HackTheBox Writeup",
-      "unchangedContentSha256": "42661ffc2ef4ad278267a6d889c47aaecbb9b94839c17c89fe0c7aa91beffff2",
+      "linkTitle": "Antique",
+      "unchangedContentSha256": "dea425696bb3e0999502ce37e656ec8613bc083bbaf669bec4bc816f68775fbc",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/antique-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/antique-hackthebox-writeup",
         "hackthebox/linux-easy/antique-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Antique"
     },
     {
       "file": "hackthebox/linux-easy/backdoor-hackthebox-writeup.md",
       "title": "Backdoor HackTheBox Writeup: WordPress LFI and gdbserver RCE",
-      "linkTitle": "Backdoor HackTheBox Writeup",
-      "unchangedContentSha256": "6ba95777d2191865fa7c4cc6f23b75ead6c799708489f410b275315003e579ef",
+      "linkTitle": "Backdoor",
+      "unchangedContentSha256": "ee7d8eced45096d20fcd635aa02eeb0a157ce2ec96d0321281bc8f64281ed455",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/backdoor-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/backdoor-hackthebox-writeup",
         "hackthebox/linux-easy/backdoor-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Backdoor"
     },
     {
       "file": "hackthebox/linux-easy/blocky-hackthebox-writeup.md",
       "title": "Blocky HackTheBox Writeup: JAR Analysis and Sudo Abuse",
-      "linkTitle": "Blocky HackTheBox Writeup",
-      "unchangedContentSha256": "dda53e6b47b9018e001d968b94634eabd6d1b4327d9e13ee10256002f9f5dafc",
+      "linkTitle": "Blocky",
+      "unchangedContentSha256": "c49d7b636cd3f5a862b1757c27501b2d1b159992b707d70322ad9d862f227fc9",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/blocky-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/blocky-hackthebox-writeup",
         "hackthebox/linux-easy/blocky-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Blocky"
     },
     {
       "file": "hackthebox/linux-easy/blunder-hackthebox-writeup.md",
       "title": "Blunder HackTheBox Writeup: Bludit Exploitation and IP Filter Bypass",
-      "linkTitle": "Blunder HackTheBox Writeup",
-      "unchangedContentSha256": "fa23c0c2378cd288877c44c07be7b7887f42f4bc4d4a9d52490e89f4fd41d338",
+      "linkTitle": "Blunder",
+      "unchangedContentSha256": "932c12366e92d16e46f426f5e9a4ca49c00c4342bb30291e8f49ecfbcbd3c898",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/blunder-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/blunder-hackthebox-writeup",
         "hackthebox/linux-easy/blunder-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Blunder"
     },
     {
       "file": "hackthebox/linux-easy/boardlight-hackthebox-writeup.md",
       "title": "BoardLight HackTheBox Writeup: Dolibarr RCE and SUID Abuse",
-      "linkTitle": "BoardLight HackTheBox Writeup",
-      "unchangedContentSha256": "a04b8b681ea3feb59f850989cd46a7e09c64fcd2b14085fa3c9f7eed887dd960",
+      "linkTitle": "BoardLight",
+      "unchangedContentSha256": "c62e4f15ebb6083303d1b5248eda2c238590ab15e60e96f8e87829a4bacc5a8a",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/boardlight-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/boardlight-hackthebox-writeup",
         "hackthebox/linux-easy/boardlight-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "BoardLight"
     },
     {
       "file": "hackthebox/linux-easy/cap-hackthebox-writeup.md",
       "title": "Cap HackTheBox Writeup: PCAP IDOR and Python Capabilities",
-      "linkTitle": "Cap HackTheBox Writeup",
-      "unchangedContentSha256": "779c85d3f00a0b4f827702c7b244c98ede1d90f2e93b774d9dda87434d96e57b",
+      "linkTitle": "Cap",
+      "unchangedContentSha256": "588f98b3187b2e4a261a6b3340ae48a9953fbfd5f790b205848a0b30388d4c7c",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/cap-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/cap-hackthebox-writeup",
         "hackthebox/linux-easy/cap-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Cap"
     },
     {
       "file": "hackthebox/linux-easy/code-hackthebox-writeup.md",
       "title": "Code HackTheBox Writeup: Python Code Execution and Backup Abuse",
-      "linkTitle": "Code HackTheBox Writeup",
-      "unchangedContentSha256": "da79acf6c0a7fcce9702cbf5e850c2e6ed738e536bd9947e2a4fc52e6ac2db51",
+      "linkTitle": "Code",
+      "unchangedContentSha256": "3016bfe9408808ce5dd73f3d9e408d59956f1a38e4c17d54fe7d9d3c136b45cf",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/code-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/code-hackthebox-writeup",
         "hackthebox/linux-easy/code-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Code"
     },
     {
       "file": "hackthebox/linux-easy/delivery-hackthebox-writeup.md",
       "title": "Delivery HackTheBox Writeup: Support Tickets and Mattermost Credentials",
-      "linkTitle": "Delivery HackTheBox Writeup",
-      "unchangedContentSha256": "1ff057a4211b92b2270926e5ade4f0a408bc696d3747280547ebe4fd6fdaa64f",
+      "linkTitle": "Delivery",
+      "unchangedContentSha256": "3a45ac464dddf215422884f67bfa1467c1c3781e0a01cd8bcc836072999bd7ae",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/delivery-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/delivery-hackthebox-writeup",
         "hackthebox/linux-easy/delivery-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Delivery"
     },
     {
       "file": "hackthebox/linux-easy/dog-hackthebox-writeup.md",
       "title": "Dog HackTheBox Writeup: Git Leaks and Backdrop CMS RCE",
-      "linkTitle": "Dog HackTheBox Writeup",
-      "unchangedContentSha256": "eb80aa8a7fc35d805303c9f8e020ae192dc5ae2afc053fccc32177ff936d4520",
+      "linkTitle": "Dog",
+      "unchangedContentSha256": "b502dae537f41bf40985838431bb7a0a2c46a9837a324f5badd7f5cc7cab46f7",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/dog-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/dog-hackthebox-writeup",
         "hackthebox/linux-easy/dog-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Dog"
     },
     {
       "file": "hackthebox/linux-easy/editorial-hackthebox-writeup.md",
       "title": "Editorial HackTheBox Writeup: SSRF, Git History and GitPython Abuse",
-      "linkTitle": "Editorial HackTheBox Writeup",
-      "unchangedContentSha256": "3c0e77812814f5b480d346e3369f3b02111599537944f6b48d3624021301e2a6",
+      "linkTitle": "Editorial",
+      "unchangedContentSha256": "85a113e048f69b5cd5631f567b94f8cf1e014e70c3a0c4943c23d208b7735f5e",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/editorial-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/editorial-hackthebox-writeup",
         "hackthebox/linux-easy/editorial-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Editorial"
     },
     {
       "file": "hackthebox/linux-easy/expressway-hackthebox-writeup.md",
       "title": "Expressway HackTheBox Writeup: IKE Enumeration and Sudo Exploitation",
-      "linkTitle": "Expressway HackTheBox Writeup",
-      "unchangedContentSha256": "5a044af0aa334dfcc9b2b6b0d3c625c9902df6d770cd9fbefa5ec3ddb036a607",
+      "linkTitle": "Expressway",
+      "unchangedContentSha256": "e316aaef3efcc46fb4494c1b5c1db7c8d1dfa39e69634de83724dbffa5712847",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/expressway-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/expressway-hackthebox-writeup",
         "hackthebox/linux-easy/expressway-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Expressway"
     },
     {
       "file": "hackthebox/linux-easy/goodgames-hackthebox-writeup.md",
       "title": "GoodGames HackTheBox Writeup: SQL Injection, SSTI and Password Reuse",
-      "linkTitle": "GoodGames HackTheBox Writeup",
-      "unchangedContentSha256": "77d1a2d79efdce0f24a1f28dff69b19f4f1ebfe4c7f776a37182b0ac9b9c9889",
+      "linkTitle": "GoodGames",
+      "unchangedContentSha256": "251ca9352ba6eee9a9d302a58b98a55fedca97b90c6026a9e9cf01d9089dad39",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/goodgames-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/goodgames-hackthebox-writeup",
         "hackthebox/linux-easy/goodgames-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "GoodGames"
     },
     {
       "file": "hackthebox/linux-easy/greenhorn-hackthebox-writeup.md",
       "title": "Greenhorn HackTheBox Writeup: Git Credentials, Pluck CMS and DEPIX",
-      "linkTitle": "Greenhorn HackTheBox Writeup",
-      "unchangedContentSha256": "b20b6c2362bda33206f090cdc4a75515efa8d19cad6326b769e32c858c982302",
+      "linkTitle": "Greenhorn",
+      "unchangedContentSha256": "3f6837ba60cf103d2f4e6e19fec4749559100c1acb24a5461446b5b8ff06c4fd",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/greenhorn-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/greenhorn-hackthebox-writeup",
         "hackthebox/linux-easy/greenhorn-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Greenhorn"
     },
     {
       "file": "hackthebox/linux-easy/haystack-hackthebox-writeup.md",
       "title": "Haystack HackTheBox Writeup: Elasticsearch and Kibana Exploitation",
-      "linkTitle": "Haystack HackTheBox Writeup",
-      "unchangedContentSha256": "278c92624b86e45362555a6095d7f18143636d8ee737fa4deff873fd1e8cc2b4",
+      "linkTitle": "Haystack",
+      "unchangedContentSha256": "621cdec209a0da0dcb7dd779258a158f65d8bfbee58bcc060d31625d3cd05f3f",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/haystack-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/haystack-hackthebox-writeup",
         "hackthebox/linux-easy/haystack-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Haystack"
     },
     {
       "file": "hackthebox/linux-easy/help-hackthebox-writeup.md",
       "title": "Help HackTheBox Writeup: HelpDeskZ Upload and Kernel Escalation",
-      "linkTitle": "Help HackTheBox Writeup",
-      "unchangedContentSha256": "4ca6591d2d320667181947280637867779fb32b28942bd48d35c9e0bb182e4e2",
+      "linkTitle": "Help",
+      "unchangedContentSha256": "8ab6190d484c0553530b6b39e77828563acae26839f887feeac506cf8ceda19c",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/help-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/help-hackthebox-writeup",
         "hackthebox/linux-easy/help-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Help"
     },
     {
       "file": "hackthebox/linux-easy/horizontall-hackthebox-writeup.md",
       "title": "Horizontall HackTheBox Writeup: Strapi, Port Forwarding and Laravel RCE",
-      "linkTitle": "Horizontall HackTheBox Writeup",
-      "unchangedContentSha256": "a147f1fbd2727819fd9dcf4992f6bf48c04c121a16ddaca5822af71a27ad717b",
+      "linkTitle": "Horizontall",
+      "unchangedContentSha256": "835ab21b9c721406c53309ce3155e6170c1f2e06df290af5d76620998cd996b1",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/horizontall-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/horizontall-hackthebox-writeup",
         "hackthebox/linux-easy/horizontall-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Horizontall"
     },
     {
       "file": "hackthebox/linux-easy/keeper-hackthebox-writeup.md",
       "title": "Keeper HackTheBox Writeup: Request Tracker and KeePass Memory Dumps",
-      "linkTitle": "Keeper HackTheBox Writeup",
-      "unchangedContentSha256": "1729a8584c95d84eec97e091ccec19fde4897a4eced8d9a287aa43b652d7655a",
+      "linkTitle": "Keeper",
+      "unchangedContentSha256": "c94046e1cd51c8198580492ad96a7c3e95edfcf2278a01b84914a33893f0cae4",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/keeper-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/keeper-hackthebox-writeup",
         "hackthebox/linux-easy/keeper-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Keeper"
     },
     {
       "file": "hackthebox/linux-easy/knife-hackthebox-writeup.md",
       "title": "Knife HackTheBox Writeup: PHP Backdoor and Sudo Knife Abuse",
-      "linkTitle": "Knife HackTheBox Writeup",
-      "unchangedContentSha256": "356661ebaa6871632dbbb51a0dbcbd61e3371ddd1441662e353b7c4f077355fd",
+      "linkTitle": "Knife",
+      "unchangedContentSha256": "7aa609bbad9a1714144e7d7e215e6997bcf2c11a122a0a6fd3ea78ebff52d6b2",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/knife-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/knife-hackthebox-writeup",
         "hackthebox/linux-easy/knife-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Knife"
     },
     {
       "file": "hackthebox/linux-easy/lame-hackthebox-writeup.md",
       "title": "Lame HackTheBox Writeup: distcc Exploitation and SUID Nmap",
-      "linkTitle": "Lame HackTheBox Writeup",
-      "unchangedContentSha256": "dc8acf62e5e7d1bf23a13e8ea60ddc67efa54f4c7354af7d7eb9a0b8d4cb117e",
+      "linkTitle": "Lame",
+      "unchangedContentSha256": "9c3f93ae1c45ff4d3218d45ff94f13557ddd4fe1e47ce067ef6fdeb2472c4b9d",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/lame-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/lame-hackthebox-writeup",
         "hackthebox/linux-easy/lame-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Lame"
     },
     {
       "file": "hackthebox/linux-easy/linkvortex-hackthebox-writeup.md",
       "title": "LinkVortex HackTheBox Writeup: Git Leaks and Ghost File Disclosure",
-      "linkTitle": "LinkVortex HackTheBox Writeup",
-      "unchangedContentSha256": "fb9d28ac6733f00a83dafd24d84612093e843283ca84634356c43280f3e05eaa",
+      "linkTitle": "LinkVortex",
+      "unchangedContentSha256": "7c70974ba118c6a782550b983e171f65fcd79fc47d30036f022bd5015111e6d0",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/linkvortex-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/linkvortex-hackthebox-writeup",
         "hackthebox/linux-easy/linkvortex-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "LinkVortex"
     },
     {
       "file": "hackthebox/linux-easy/mirai-hackthebox-writeup.md",
       "title": "Mirai HackTheBox Writeup: IoT Enumeration and Forensic File Recovery",
-      "linkTitle": "Mirai HackTheBox Writeup",
-      "unchangedContentSha256": "aec22f40bbe66c945bf48b90c05239d606b3af28592f1e3116332042c71efdb3",
+      "linkTitle": "Mirai",
+      "unchangedContentSha256": "6ecc679ec8b11978f4dcc63c25cba179a17638b6426b5f887aa256dda199c605",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/mirai-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/mirai-hackthebox-writeup",
         "hackthebox/linux-easy/mirai-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Mirai"
     },
     {
       "file": "hackthebox/linux-easy/networked-hackthebox-writeup.md",
       "title": "Networked HackTheBox Writeup: Upload Bypass and Command Injection",
-      "linkTitle": "Networked HackTheBox Writeup",
-      "unchangedContentSha256": "135d0c31f3633e584fc81b42c4b6d4359f7647e1cd068a4a9d2fbd404ab3b364",
+      "linkTitle": "Networked",
+      "unchangedContentSha256": "2a67a89670471600b13de53bb17e1a4ab07ff269f86190a384bd8f4ba57bf8ac",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/networked-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/networked-hackthebox-writeup",
         "hackthebox/linux-easy/networked-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Networked"
     },
     {
       "file": "hackthebox/linux-easy/nibbles-hackthebox-writeup.md",
       "title": "Nibbles HackTheBox Writeup: Nibbleblog Upload RCE and Sudo Abuse",
-      "linkTitle": "Nibbles HackTheBox Writeup",
-      "unchangedContentSha256": "ad65289c71bc8597814151b2b5cb11f51fcb4b3962382d82a41be3995b41c57a",
+      "linkTitle": "Nibbles",
+      "unchangedContentSha256": "b2e98934efd8445c6091f539c17e74fd68c3bbbd7eab80a9ba0f4d096eed8168",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/nibbles-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/nibbles-hackthebox-writeup",
         "hackthebox/linux-easy/nibbles-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Nibbles"
     },
     {
       "file": "hackthebox/linux-easy/nodeblog-hackthebox-writeup.md",
       "title": "NodeBlog HackTheBox Writeup: NoSQL Injection, XXE and Deserialization",
-      "linkTitle": "NodeBlog HackTheBox Writeup",
-      "unchangedContentSha256": "75389dcc1811787ecd837ef27bb283e83e07b31564ab495bcfd7faa62cf65b21",
+      "linkTitle": "NodeBlog",
+      "unchangedContentSha256": "13f867ffd52aebff92290fd07140aa13a1d72e50c813778925f48362502f6941",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/nodeblog-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/nodeblog-hackthebox-writeup",
         "hackthebox/linux-easy/nodeblog-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "NodeBlog"
     },
     {
       "file": "hackthebox/linux-easy/nunchucks-hackthebox-writeup.md",
       "title": "Nunchucks HackTheBox Writeup: Node.js SSTI and AppArmor Bypass",
-      "linkTitle": "Nunchucks HackTheBox Writeup",
-      "unchangedContentSha256": "8477f3e907b1764289291fd46dd3610ddb335f82e484a59d905cb5c8f08c63be",
+      "linkTitle": "Nunchucks",
+      "unchangedContentSha256": "378ff303a8955ab6846420b11336dda33a4e0ae336e7e23a5520b441d6f4baaf",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/nunchucks-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/nunchucks-hackthebox-writeup",
         "hackthebox/linux-easy/nunchucks-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Nunchucks"
     },
     {
       "file": "hackthebox/linux-easy/pandora-hackthebox-writeup.md",
       "title": "Pandora HackTheBox Writeup: SNMP, SQL Injection and Session Hijacking",
-      "linkTitle": "Pandora HackTheBox Writeup",
-      "unchangedContentSha256": "2bf8c6ea7bc84b00f89b73f0af0b55a71d55ab4b5a79906fbc965323d0787e5c",
+      "linkTitle": "Pandora",
+      "unchangedContentSha256": "8b59c6373c455d899971579de9ae30469fc03cd1154168d6af777d24bfe42a18",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/pandora-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/pandora-hackthebox-writeup",
         "hackthebox/linux-easy/pandora-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Pandora"
     },
     {
       "file": "hackthebox/linux-easy/paperwork-hackthebox-writeup.md",
       "title": "Paperwork HackTheBox Writeup: LPD Injection and JetDirect Traversal",
-      "linkTitle": "Paperwork HackTheBox Writeup",
-      "unchangedContentSha256": "c8ac3dcd3c899cd5dab4c2625a3ffcdfa6400e791034f894292e65f577570d15",
+      "linkTitle": "Paperwork",
+      "unchangedContentSha256": "3ddfe00f27aab10040c9a6057dc21cf70cb2606dd18240ca3030b162058bbfb4",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/paperwork-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/paperwork-hackthebox-writeup",
         "hackthebox/linux-easy/paperwork-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Paperwork"
     },
     {
       "file": "hackthebox/linux-easy/permx-hackthebox-writeup.md",
       "title": "PermX HackTheBox Writeup: Chamilo RCE and Sudo Permission Abuse",
-      "linkTitle": "PermX HackTheBox Writeup",
-      "unchangedContentSha256": "b3d077b1885af216e138aca87026f16c8f5584ed11010bfe5ad446290cc2304a",
+      "linkTitle": "PermX",
+      "unchangedContentSha256": "e71efd4a273abae81c971b3412f8525edeac64e0768555ecc0faea57ba85d4b8",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/permx-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/permx-hackthebox-writeup",
         "hackthebox/linux-easy/permx-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "PermX"
     },
     {
       "file": "hackthebox/linux-easy/previse-hackthebox-writeup.md",
       "title": "Previse HackTheBox Writeup: Redirect Bypass and Command Injection",
-      "linkTitle": "Previse HackTheBox Writeup",
-      "unchangedContentSha256": "5b678dec64a7f2436f698a2972ff9abc33a34cbf5ab7f1f2646e4b81cf729d1e",
+      "linkTitle": "Previse",
+      "unchangedContentSha256": "9d0d046c41bb8a8145f69fa0101f3ad4ef166ad63d9d0b8b2e5a2e7cae7ebd3e",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/previse-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/previse-hackthebox-writeup",
         "hackthebox/linux-easy/previse-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Previse"
     },
     {
       "file": "hackthebox/linux-easy/sau-hackthebox-writeup.md",
       "title": "Sau HackTheBox Writeup: Request-Baskets SSRF and systemctl Escape",
-      "linkTitle": "Sau HackTheBox Writeup",
-      "unchangedContentSha256": "e9fc92b194b93e297c0604e8b838c473f91ec3aca3fe1bba1de1ab84225952ec",
+      "linkTitle": "Sau",
+      "unchangedContentSha256": "b027fe2e20c623b7f632d01b1f77824286423454dd7d22349987ed1e946197d3",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/sau-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/sau-hackthebox-writeup",
         "hackthebox/linux-easy/sau-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Sau"
     },
     {
       "file": "hackthebox/linux-easy/scriptkiddie-hackthebox-writeup.md",
       "title": "Scriptkiddie HackTheBox Writeup: msfvenom RCE and Log Command Injection",
-      "linkTitle": "Scriptkiddie HackTheBox Writeup",
-      "unchangedContentSha256": "5106d075cfa8a1dd4e83b76a1a336856a3cf15a96d15c316b11a2b2ab9bce99d",
+      "linkTitle": "Scriptkiddie",
+      "unchangedContentSha256": "0988ce438c0d39cf608beac6f3e2b646056b6185c27ff42944b815a89d6e92b6",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/scriptkiddie-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/scriptkiddie-hackthebox-writeup",
         "hackthebox/linux-easy/scriptkiddie-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Scriptkiddie"
     },
     {
       "file": "hackthebox/linux-easy/sea-hackthebox-writeup.md",
       "title": "Sea HackTheBox Writeup: WonderCMS XSS and Port Forwarding",
-      "linkTitle": "Sea HackTheBox Writeup",
-      "unchangedContentSha256": "9e09d7ebf7773e9c0a5a55b1994cbf2edaf659d69fa51de5b7694c5d2e8d5fe0",
+      "linkTitle": "Sea",
+      "unchangedContentSha256": "a51a2e13c91bd6af96ee9354effd5709926cfd303d9b4f32254d8f6b52eba9c9",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/sea-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/sea-hackthebox-writeup",
         "hackthebox/linux-easy/sea-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Sea"
     },
     {
       "file": "hackthebox/linux-easy/secret-hackthebox-writeup.md",
       "title": "Secret HackTheBox Writeup: JWT Abuse and Core Dump Analysis",
-      "linkTitle": "Secret HackTheBox Writeup",
-      "unchangedContentSha256": "ec91c811ba60b5d5a7446e84a9fbfc221068f078c9a24da7bcc461c3ac7ac8a4",
+      "linkTitle": "Secret",
+      "unchangedContentSha256": "8a22a4bb990619e8a1d09839b15102869c133c52e2e000a4d920189c5d1dc914",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/secret-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/secret-hackthebox-writeup",
         "hackthebox/linux-easy/secret-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Secret"
     },
     {
       "file": "hackthebox/linux-easy/shocker-hackthebox-writeup.md",
       "title": "Shocker HackTheBox Writeup: Shellshock and Sudo Perl Abuse",
-      "linkTitle": "Shocker HackTheBox Writeup",
-      "unchangedContentSha256": "fdf3a6c4f2dcfc262c78d3b9f484a0d4d47ba7ed27e6b54b9ee234634e512293",
+      "linkTitle": "Shocker",
+      "unchangedContentSha256": "4033e5b89aaca773438fb1348bd8d5d66641b8af894960110a73f9996581fea9",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/shocker-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/shocker-hackthebox-writeup",
         "hackthebox/linux-easy/shocker-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Shocker"
     },
     {
       "file": "hackthebox/linux-easy/sightless-hackthebox-writeup.md",
       "title": "Sightless HackTheBox Writeup: SQLPad RCE and Chisel Port Forwarding",
-      "linkTitle": "Sightless HackTheBox Writeup",
-      "unchangedContentSha256": "af23204de19ebe2c7b92ce1c1ac600f4f17eb7ec84020f5cc465c1ceb2880db3",
+      "linkTitle": "Sightless",
+      "unchangedContentSha256": "39d8b4107e932182833685a3b847d6ab85c40deab0cd3893ddf66d67440bfdd9",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/sightless-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/sightless-hackthebox-writeup",
         "hackthebox/linux-easy/sightless-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Sightless"
     },
     {
       "file": "hackthebox/linux-easy/tabby-hackthebox-writeup.md",
       "title": "Tabby HackTheBox Writeup: Tomcat WAR Upload and LXD Escalation",
-      "linkTitle": "Tabby HackTheBox Writeup",
-      "unchangedContentSha256": "57e516b7184b9fe42072d3c284e16bedbad0ac53c0403fc9eaa4b1c5cd9b0d85",
+      "linkTitle": "Tabby",
+      "unchangedContentSha256": "1e680fe7378985c2a3abf82e5991e5851287930e59b01924ffabf03dafee920a",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/tabby-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/tabby-hackthebox-writeup",
         "hackthebox/linux-easy/tabby-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Tabby"
     },
     {
       "file": "hackthebox/linux-easy/titanic-hackthebox-writeup.md",
       "title": "Titanic HackTheBox Writeup: LFI, Gitea and ImageMagick Exploitation",
-      "linkTitle": "Titanic HackTheBox Writeup",
-      "unchangedContentSha256": "a59f04e0d2e85ad5ecbd9f937511b5c053656a73827751208f717bb6cddd418e",
+      "linkTitle": "Titanic",
+      "unchangedContentSha256": "2bc3838f49a74740bbf6c60e6fb145acc75959ee5dc22d77e2d4182e0d479d0c",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/titanic-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/titanic-hackthebox-writeup",
         "hackthebox/linux-easy/titanic-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Titanic"
     },
     {
       "file": "hackthebox/linux-easy/traverxec-hackthebox-writeup.md",
       "title": "Traverxec HackTheBox Writeup: Nostromo RCE and journalctl Escalation",
-      "linkTitle": "Traverxec HackTheBox Writeup",
-      "unchangedContentSha256": "e31fcd4274e6c77703aaab0cc71fbbb19af86487519b4094b4633804967031c9",
+      "linkTitle": "Traverxec",
+      "unchangedContentSha256": "e5f60794bdc454d3180ed87276eadd4f64ab5b20e3be93fc18ee25bb4d1edc2a",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/traverxec-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/traverxec-hackthebox-writeup",
         "hackthebox/linux-easy/traverxec-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Traverxec"
     },
     {
       "file": "hackthebox/linux-easy/twomillion-hackthebox-writeup.md",
       "title": "TwoMillion HackTheBox Writeup: API Abuse and Command Injection",
-      "linkTitle": "TwoMillion HackTheBox Writeup",
-      "unchangedContentSha256": "e925a3652d3253f89e45eb0afda948cc43755504de3f048b01492e315dfbb7b8",
+      "linkTitle": "TwoMillion",
+      "unchangedContentSha256": "bb020550862f6714b742760558d5336163e3877fe2be67b884da8314ad603376",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/twomillion-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/twomillion-hackthebox-writeup",
         "hackthebox/linux-easy/twomillion-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "TwoMillion"
     },
     {
       "file": "hackthebox/linux-easy/underpass-hackthebox-writeup.md",
       "title": "Underpass HackTheBox Writeup: DaloRADIUS Credentials and Sudo Mosh",
-      "linkTitle": "Underpass HackTheBox Writeup",
-      "unchangedContentSha256": "0c010470f9da6ba40e9a4278efa79073c1136ed8e580fc77c4d7bf5d0f5f63f3",
+      "linkTitle": "Underpass",
+      "unchangedContentSha256": "aa96b846698d21303e88f34a126320e182161a0261f5e11430ab4b19ae8c568a",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/underpass-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/underpass-hackthebox-writeup",
         "hackthebox/linux-easy/underpass-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Underpass"
     },
     {
       "file": "hackthebox/linux-easy/usage-hackthebox-writeup.md",
       "title": "Usage HackTheBox Writeup: Blind SQL Injection and Hash Cracking",
-      "linkTitle": "Usage HackTheBox Writeup",
-      "unchangedContentSha256": "1b8babf358f25e543f89c84964bf5555d602b3b4c51a7def465a05cfd19825bc",
+      "linkTitle": "Usage",
+      "unchangedContentSha256": "a388fc229e9d5e4b03f498e158114e59b26af65ad9ac2d085430cf025a65221e",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/usage-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/usage-hackthebox-writeup",
         "hackthebox/linux-easy/usage-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Usage"
     },
     {
       "file": "hackthebox/linux-medium/README.md",
       "title": "HackTheBox Linux Medium Writeups: Web Exploitation and Pivoting",
-      "linkTitle": "Hack The Box Linux Medium Writeups",
-      "unchangedContentSha256": "e1aa4610b14f35eff0dc9fea8ea8b5a1e33a7d6ba66001d0010fc64239c65869",
+      "linkTitle": "Linux Medium",
+      "unchangedContentSha256": "035a5f6fb524d067f2751d1173430fa4cc5d3fbb293b637b1abcfd4c4258dff1",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-medium-writeups",
         "hackthebox/hack-the-box-linux-medium-writeups",
         "hackthebox/linux-medium"
-      ]
+      ],
+      "displayTitle": "Linux Medium"
     },
     {
       "file": "hackthebox/linux-medium/apocalyst-hackthebox-writeup.md",
       "title": "Apocalyst HackTheBox Writeup: WordPress, Steganography and RCE",
-      "linkTitle": "Apocalyst HackTheBox Writeup",
-      "unchangedContentSha256": "e942ae2ffcf6570f6c765b8f2e19468c6f17da733a0abe1b766cb15ca0d1e336",
+      "linkTitle": "Apocalyst",
+      "unchangedContentSha256": "457d6959f2e124c8911ebac035fabde453628948a250e132301b3d60baaa8e1c",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-medium-writeups/apocalyst-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-medium-writeups/apocalyst-hackthebox-writeup",
         "hackthebox/linux-medium/apocalyst-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Apocalyst"
     },
     {
       "file": "hackthebox/linux-medium/backfire-hackthebox-writeup.md",
       "title": "Backfire HackTheBox Writeup: Havoc C2 Exploitation and SSH Pivoting",
-      "linkTitle": "Backfire HackTheBox Writeup",
-      "unchangedContentSha256": "a5a463c6bcc94a135ae201cc15a12f0ec4f3f5ca64f34a8836f78a70088d0b90",
+      "linkTitle": "Backfire",
+      "unchangedContentSha256": "648372e55501d6a82f6665734b06788dcb49813bf35a3099611a5f73b9574acb",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-medium-writeups/backfire-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-medium-writeups/backfire-hackthebox-writeup",
         "hackthebox/linux-medium/backfire-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Backfire"
     },
     {
       "file": "hackthebox/linux-medium/bolt-hackthebox-writeup.md",
       "title": "Bolt HackTheBox Writeup: SSTI and Passbolt Credential Recovery",
-      "linkTitle": "Bolt HackTheBox Writeup",
-      "unchangedContentSha256": "36f23bf2b8f56e46ca79e4ee5e87a5019bdeda4e9e703dc3d063f57e6519d963",
+      "linkTitle": "Bolt",
+      "unchangedContentSha256": "80b87f97ed74a8e815dc432a01b151761d7f0c3631c7995946b93730d9a82f38",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-medium-writeups/bolt-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-medium-writeups/bolt-hackthebox-writeup",
         "hackthebox/linux-medium/bolt-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Bolt"
     },
     {
       "file": "hackthebox/linux-medium/cat-hackthebox-writeup.md",
       "title": "Cat HackTheBox Writeup: Git Source Leaks and Stored XSS",
-      "linkTitle": "Cat HackTheBox Writeup",
-      "unchangedContentSha256": "c1a29b43086da7e8ddddec56c78e386634795d01b94cabc5276cd472fcc30702",
+      "linkTitle": "Cat",
+      "unchangedContentSha256": "6628b5295dc235465d9c76c378195e182f13e9cccb23ececdb804707e6f4cabe",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-medium-writeups/cat-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-medium-writeups/cat-hackthebox-writeup",
         "hackthebox/linux-medium/cat-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Cat"
     },
     {
       "file": "hackthebox/linux-medium/chaos-hackthebox-writeup.md",
       "title": "Chaos HackTheBox Writeup: Email Credentials, AES and LaTeX Injection",
-      "linkTitle": "Chaos HackTheBox Writeup",
-      "unchangedContentSha256": "a2550e53df8690bbb35e1b483651c3d9871c9189b26a5c7aebfe76e3a1a2b22c",
+      "linkTitle": "Chaos",
+      "unchangedContentSha256": "245cf1c916a6e1b3172856ed12e24a458e7d2d55377db000468462d5e968913b",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-medium-writeups/chaos-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-medium-writeups/chaos-hackthebox-writeup",
         "hackthebox/linux-medium/chaos-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Chaos"
     },
     {
       "file": "hackthebox/linux-medium/cypher-hackthebox-writeup.md",
       "title": "Cypher HackTheBox Writeup: Neo4j Injection and Java Code Analysis",
-      "linkTitle": "Cypher HackTheBox Writeup",
-      "unchangedContentSha256": "3b2544f16597c24a5d8bbd7a7fa5294102891cd1a109fe361c044b91de49d2c7",
+      "linkTitle": "Cypher",
+      "unchangedContentSha256": "611b4a1a39468fec598995b4659fa0bb8f2840ff014c76d48f7cab809cc1573c",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-medium-writeups/cypher-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-medium-writeups/cypher-hackthebox-writeup",
         "hackthebox/linux-medium/cypher-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Cypher"
     },
     {
       "file": "hackthebox/linux-medium/devzat-hackthebox-writeup.md",
       "title": "Devzat HackTheBox Writeup: InfluxDB Exploitation and Chat File Access",
-      "linkTitle": "Devzat HackTheBox Writeup",
-      "unchangedContentSha256": "6870d03e4152fe5af60a0309f2b7b6e33073dfe29a57153da4015514567fe54c",
+      "linkTitle": "Devzat",
+      "unchangedContentSha256": "639949922399376e09354c0e5a268f49b8180ef6b06ddfc1876bfb9d38e81430",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-medium-writeups/devzat-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-medium-writeups/devzat-hackthebox-writeup",
         "hackthebox/linux-medium/devzat-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Devzat"
     },
     {
       "file": "hackthebox/linux-medium/hawk-hackthebox-writeup.md",
       "title": "Hawk HackTheBox Writeup: OpenSSL Decryption, Drupal and H2 RCE",
-      "linkTitle": "Hawk HackTheBox Writeup",
-      "unchangedContentSha256": "8b2de0abce6d885c7419f1e80e409b5eef392b4606323defef9dd846fa4b3aa2",
+      "linkTitle": "Hawk",
+      "unchangedContentSha256": "e97d7a6e2a5cbf764234dfe66f8dc991012c775fa2391d4cd567650d59136f0f",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-medium-writeups/hawk-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-medium-writeups/hawk-hackthebox-writeup",
         "hackthebox/linux-medium/hawk-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Hawk"
     },
     {
       "file": "hackthebox/linux-medium/heal-hackthebox-writeup.md",
       "title": "Heal HackTheBox Writeup: LFI, LimeSurvey RCE and Credential Cracking",
-      "linkTitle": "Heal HackTheBox Writeup",
-      "unchangedContentSha256": "b4306fbd5e19fd619f3fc6650d3ff516de4655a8d50d5bcdd74e81017348054d",
+      "linkTitle": "Heal",
+      "unchangedContentSha256": "fcb63bec2badf92700aa52a8f8c71ad6ea735992580cc1ff2ba02f2a977976d4",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-medium-writeups/heal-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-medium-writeups/heal-hackthebox-writeup",
         "hackthebox/linux-medium/heal-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Heal"
     },
     {
       "file": "hackthebox/linux-medium/monitorsthree-hackthebox-writeup.md",
       "title": "MonitorsThree HackTheBox Writeup: Blind SQL Injection and Cacti RCE",
-      "linkTitle": "MonitorsThree HackTheBox Writeup",
-      "unchangedContentSha256": "115dacc09d08751cd25c3db9a799f0a53c19f6bd3313468760d2d11603535ad2",
+      "linkTitle": "MonitorsThree",
+      "unchangedContentSha256": "01672f6014b36f76c3b24209cad8a77320a2e7b20b4559af22f10981b11de99a",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-medium-writeups/monitorsthree-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-medium-writeups/monitorsthree-hackthebox-writeup",
         "hackthebox/linux-medium/monitorsthree-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "MonitorsThree"
     },
     {
       "file": "hackthebox/linux-medium/node-hackthebox-writeup.md",
       "title": "Node HackTheBox Writeup: API Enumeration and Password Cracking",
-      "linkTitle": "Node HackTheBox Writeup",
-      "unchangedContentSha256": "a0fb3879fa6312b21bef87a950f2e9716f55f96b30db87ddb16fca3290a6e02b",
+      "linkTitle": "Node",
+      "unchangedContentSha256": "3771684e0899dff40ba8ba2071ab9e361a62a027e2ff36f7142a9b633fb990cc",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-medium-writeups/node-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-medium-writeups/node-hackthebox-writeup",
         "hackthebox/linux-medium/node-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Node"
     },
     {
       "file": "hackthebox/linux-medium/poison-hackthebox-writeup.md",
       "title": "Poison HackTheBox Writeup: LFI, ZIP Password Recovery and VNC",
-      "linkTitle": "Poison HackTheBox Writeup",
-      "unchangedContentSha256": "527863c3cab5a5b154463a28c109d865b6f7ec524fe0bdaac19ea921f8e40b4a",
+      "linkTitle": "Poison",
+      "unchangedContentSha256": "9e109e75fd60e360f9e135712554b4997985c7bdf46a5aae3955ff8bb4540ddc",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-medium-writeups/poison-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-medium-writeups/poison-hackthebox-writeup",
         "hackthebox/linux-medium/poison-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Poison"
     },
     {
       "file": "hackthebox/linux-medium/principal-hackthebox-writeup.md",
       "title": "Principal HackTheBox Writeup: pac4j JWE Bypass and SSH CA Escalation",
-      "linkTitle": "Principal HackTheBox Writeup",
-      "unchangedContentSha256": "978f954bcced0e8bfeb59cec3487e6be9ea88999a7762eba55e5a042f9e181b3",
+      "linkTitle": "Principal",
+      "unchangedContentSha256": "4cf0f542009a6830b055f52d9730194296054ead453d24338d5b243a427e9dc6",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-medium-writeups/principal-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-medium-writeups/principal-hackthebox-writeup",
         "hackthebox/linux-medium/principal-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Principal"
     },
     {
       "file": "hackthebox/linux-medium/solidstate-hackthebox-writeup.md",
       "title": "Solidstate HackTheBox Writeup: James Mail Abuse and rbash Escape",
-      "linkTitle": "Solidstate HackTheBox Writeup",
-      "unchangedContentSha256": "1fe16ca62d01d4d7329cf20a6ce4a6d782ecc16747568b5230b5147cd326a350",
+      "linkTitle": "Solidstate",
+      "unchangedContentSha256": "eb734705b257ca8067557e6ca8e48ea17b6cde8bb671e1e06a8e8db78ee597c6",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-medium-writeups/solidstate-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-medium-writeups/solidstate-hackthebox-writeup",
         "hackthebox/linux-medium/solidstate-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Solidstate"
     },
     {
       "file": "hackthebox/linux-medium/stratosphere-hackthebox-writeup.md",
       "title": "Stratosphere HackTheBox Writeup: Apache Struts RCE and Python Hijacking",
-      "linkTitle": "Stratosphere HackTheBox Writeup",
-      "unchangedContentSha256": "6f43b42ba8c8c628d15aefacef23d7e2c5ae789891136a9b6481716076785854",
+      "linkTitle": "Stratosphere",
+      "unchangedContentSha256": "c81fa36f66088fab2dca8952c215de783bc508a23ccf6f86b35ce9e9fe510b34",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-medium-writeups/stratosphere-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-medium-writeups/stratosphere-hackthebox-writeup",
         "hackthebox/linux-medium/stratosphere-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Stratosphere"
     },
     {
       "file": "hackthebox/linux-medium/union-hackthebox-writeup.md",
       "title": "Union HackTheBox Writeup: UNION SQL Injection and Header RCE",
-      "linkTitle": "Union HackTheBox Writeup",
-      "unchangedContentSha256": "85269c0764d7d75f6f7bb9dcb073049f69f8c083df0eee5bc68eba15dacea685",
+      "linkTitle": "Union",
+      "unchangedContentSha256": "4cde015493020f9a4dc15c477ee349685f1463679a996fc3b37de181baaa291d",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-medium-writeups/union-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-medium-writeups/union-hackthebox-writeup",
         "hackthebox/linux-medium/union-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Union"
     },
     {
       "file": "hackthebox/linux-medium/waldo-hackthebox-writeup.md",
       "title": "Waldo HackTheBox Writeup: LFI, Container Escape and rbash Bypass",
-      "linkTitle": "Waldo HackTheBox Writeup",
-      "unchangedContentSha256": "ab39e8031b7591fe217d49f07502fd28bb1a26336f267aebef1fe7ccb4d18aab",
+      "linkTitle": "Waldo",
+      "unchangedContentSha256": "740257dc9fd3fdfa28fea8121a8971a57410a24a22a5e738d456df4075671bf6",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-medium-writeups/waldo-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-medium-writeups/waldo-hackthebox-writeup",
         "hackthebox/linux-medium/waldo-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Waldo"
     },
     {
       "file": "hackthebox/windows-easy/README.md",
       "title": "HackTheBox Windows Easy Writeups: SMB, AD and Privilege Escalation",
-      "linkTitle": "Hack The Box Windows Easy Machine Writeups",
-      "unchangedContentSha256": "b3959fb6fde6cf63e215e6a6140a2c528cbe8bfa665109642cd0b6fe64155183",
+      "linkTitle": "Windows Easy",
+      "unchangedContentSha256": "f2b78353b279b5bc14e728f932a65b39318a90e9589272d07229cd55b52a8ff8",
       "routeAliases": [
         "hack-the-box/hack-the-box-windows-easy-machine-writeups",
         "hackthebox/hack-the-box-windows-easy-machine-writeups",
         "hackthebox/windows-easy"
-      ]
+      ],
+      "displayTitle": "Windows Easy"
     },
     {
       "file": "hackthebox/windows-easy/access-hackthebox-writeup.md",
       "title": "Access HackTheBox Writeup: FTP, PST Analysis and DPAPI Credentials",
-      "linkTitle": "Access HackTheBox Writeup",
-      "unchangedContentSha256": "794805d0d2298e68eb7929c9b33d42d4d7cd083b026dc00a9e62e616c8120fde",
+      "linkTitle": "Access",
+      "unchangedContentSha256": "e643cb8c1ecc85e41f07f141e83e0a70d1d80ccbe03ccb549805ee76c6582d2c",
       "routeAliases": [
         "hack-the-box/hack-the-box-windows-easy-machine-writeups/access-hackthebox-writeup",
         "hackthebox/hack-the-box-windows-easy-machine-writeups/access-hackthebox-writeup",
         "hackthebox/windows-easy/access-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Access"
     },
     {
       "file": "hackthebox/windows-easy/active-hackthebox-writeup.md",
       "title": "Active HackTheBox Writeup: SMB Enumeration and Credential Attacks",
-      "linkTitle": "Active HackTheBox Writeup",
-      "unchangedContentSha256": "13ec33558d435d3fbd038e5f184dda3e878f43688be64948cf2e383398fe1645",
+      "linkTitle": "Active",
+      "unchangedContentSha256": "243976c3b7d539146613f66e58163f242af4dcce15fc249a4ef6f05e173fa44c",
       "routeAliases": [
         "hack-the-box/hack-the-box-windows-easy-machine-writeups/active-hackthebox-writeup",
         "hackthebox/hack-the-box-windows-easy-machine-writeups/active-hackthebox-writeup",
         "hackthebox/windows-easy/active-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Active"
     },
     {
       "file": "hackthebox/windows-easy/artic-hackthebox-writeup.md",
       "title": "Artic HackTheBox Writeup: ColdFusion Exploitation and Windows Escalation",
-      "linkTitle": "Artic HackTheBox Writeup",
-      "unchangedContentSha256": "5c97498bffab8a3c94e18aae78de14030274b810317a3bdbf9eaa8565b1f2f15",
+      "linkTitle": "Artic",
+      "unchangedContentSha256": "6ff25c72f8b68f4224a09bae7aac9e8ba3191166f062a5030e97286bb3f28675",
       "routeAliases": [
         "hack-the-box/hack-the-box-windows-easy-machine-writeups/artic-hackthebox-writeup",
         "hackthebox/hack-the-box-windows-easy-machine-writeups/artic-hackthebox-writeup",
         "hackthebox/windows-easy/artic-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Artic"
     },
     {
       "file": "hackthebox/windows-easy/bounty-hackthebox-writeup.md",
       "title": "Bounty HackTheBox Writeup: IIS Upload Bypass and Juicy Potato",
-      "linkTitle": "Bounty HackTheBox Writeup",
-      "unchangedContentSha256": "dc384b183645d619ed60309e4f204a612b318f3bc22923d9edd29fe7b29d2706",
+      "linkTitle": "Bounty",
+      "unchangedContentSha256": "6b2237a4a844644222a7bc08034666766dde8faeb06a7e99b86c26a3f96858c8",
       "routeAliases": [
         "hack-the-box/hack-the-box-windows-easy-machine-writeups/bounty-hackthebox-writeup",
         "hackthebox/hack-the-box-windows-easy-machine-writeups/bounty-hackthebox-writeup",
         "hackthebox/windows-easy/bounty-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Bounty"
     },
     {
       "file": "hackthebox/windows-easy/cicada-hackthebox-writeup.md",
       "title": "Cicada HackTheBox Writeup: SMB Enumeration and SeBackupPrivilege",
-      "linkTitle": "Cicada HackTheBox Writeup",
-      "unchangedContentSha256": "48cd156fe27d8989f58a055773a0c87cab07d6196be959afe23c4ae257557af4",
+      "linkTitle": "Cicada",
+      "unchangedContentSha256": "81c1f77227d43f83cf2e83e0c2e4be89536ce26f0cacd86e6dbfd659cbd0ec1f",
       "routeAliases": [
         "hack-the-box/hack-the-box-windows-easy-machine-writeups/cicada-hackthebox-writeup",
         "hackthebox/hack-the-box-windows-easy-machine-writeups/cicada-hackthebox-writeup",
         "hackthebox/windows-easy/cicada-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Cicada"
     },
     {
       "file": "hackthebox/windows-easy/devel-hackthebox-writeup.md",
       "title": "Devel HackTheBox Writeup: Anonymous FTP, ASPX Shell and MS11-046",
-      "linkTitle": "Devel HackTheBox Writeup",
-      "unchangedContentSha256": "426a508134c645e1c822215744465ad419e45072e570c1135bacb3256033da76",
+      "linkTitle": "Devel",
+      "unchangedContentSha256": "7f618dde058b9dafbd4e57f3d74f5959ade4c14fc95bc3bb0521aa0bce20ed25",
       "routeAliases": [
         "hack-the-box/hack-the-box-windows-easy-machine-writeups/devel-hackthebox-writeup",
         "hackthebox/hack-the-box-windows-easy-machine-writeups/devel-hackthebox-writeup",
         "hackthebox/windows-easy/devel-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Devel"
     },
     {
       "file": "hackthebox/windows-easy/driver-hackthebox-writeup.md",
       "title": "Driver HackTheBox Writeup: SCF Credential Capture and PrintNightmare",
-      "linkTitle": "Driver HackTheBox Writeup",
-      "unchangedContentSha256": "179ec2d97c19c23ec95a9f5e233f26b4872566ca5c1325dd242a83b52aadf253",
+      "linkTitle": "Driver",
+      "unchangedContentSha256": "4e318811aa42d9a3b8df45732be110c573130dd5d20099d3a52a07b0f9f981db",
       "routeAliases": [
         "hack-the-box/hack-the-box-windows-easy-machine-writeups/driver-hackthebox-writeup",
         "hackthebox/hack-the-box-windows-easy-machine-writeups/driver-hackthebox-writeup",
         "hackthebox/windows-easy/driver-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Driver"
     },
     {
       "file": "hackthebox/windows-easy/escapetwo-hackthebox-writeup.md",
       "title": "EscapeTwo HackTheBox Writeup: SMB, MSSQL and Active Directory Enumeration",
-      "linkTitle": "EscapeTwo HackTheBox Writeup",
-      "unchangedContentSha256": "a88711923b6d9f29d37472ddef0796b5fb7ab89f04dc92b1b5e0aba1e6a25aa6",
+      "linkTitle": "EscapeTwo",
+      "unchangedContentSha256": "376364c132ed54f3087a918102dacf6a15c48b0ddf55a71170fe496726b4a213",
       "routeAliases": [
         "hack-the-box/hack-the-box-windows-easy-machine-writeups/escapetwo-hackthebox-writeup",
         "hackthebox/hack-the-box-windows-easy-machine-writeups/escapetwo-hackthebox-writeup",
         "hackthebox/windows-easy/escapetwo-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "EscapeTwo"
     },
     {
       "file": "hackthebox/windows-easy/forest-hackthebox-writeup.md",
       "title": "Forest HackTheBox Writeup: RPC Enumeration and AS-REP Roasting",
-      "linkTitle": "Forest HackTheBox Writeup",
-      "unchangedContentSha256": "7ceea263995f904a70e009803361e3668ea051b4838a69037b42857ba79e1cdc",
+      "linkTitle": "Forest",
+      "unchangedContentSha256": "4739f2ef3c940fe4c6fb19567ce1465f2c4e1f08c0d70d94227786545bb03ce9",
       "routeAliases": [
         "hack-the-box/hack-the-box-windows-easy-machine-writeups/forest-hackthebox-writeup",
         "hackthebox/hack-the-box-windows-easy-machine-writeups/forest-hackthebox-writeup",
         "hackthebox/windows-easy/forest-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Forest"
     },
     {
       "file": "hackthebox/windows-easy/grandpa-hackthebox-writeup.md",
       "title": "Grandpa HackTheBox Writeup: IIS WebDAV RCE and Token Impersonation",
-      "linkTitle": "Grandpa HackTheBox Writeup",
-      "unchangedContentSha256": "9ee4f2701286bc30271b4fab3d046fbc85df83155fb55b5f70d70d3749fdf3ee",
+      "linkTitle": "Grandpa",
+      "unchangedContentSha256": "44c909b6724f19ae18ed255cd29785c139a946ff252cb462c4d2225e415b110f",
       "routeAliases": [
         "hack-the-box/hack-the-box-windows-easy-machine-writeups/grandpa-hackthebox-writeup",
         "hackthebox/hack-the-box-windows-easy-machine-writeups/grandpa-hackthebox-writeup",
         "hackthebox/windows-easy/grandpa-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Grandpa"
     },
     {
       "file": "hackthebox/windows-easy/granny-hackthebox-writeup.md",
       "title": "Granny HackTheBox Writeup: IIS WebDAV and ASPX Web Shell Upload",
-      "linkTitle": "Granny HackTheBox Writeup",
-      "unchangedContentSha256": "7fb145f4e531b21042916bc60c91254fd584cd99ed8d15c08d1deabf9b07ba2a",
+      "linkTitle": "Granny",
+      "unchangedContentSha256": "9500f4c50b9cc977f5be84d95f00bbf92513302df59de7ea9828907f2d35dbe4",
       "routeAliases": [
         "hack-the-box/hack-the-box-windows-easy-machine-writeups/granny-hackthebox-writeup",
         "hackthebox/hack-the-box-windows-easy-machine-writeups/granny-hackthebox-writeup",
         "hackthebox/windows-easy/granny-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Granny"
     },
     {
       "file": "hackthebox/windows-easy/heist-hackthebox-writeup.md",
       "title": "Heist HackTheBox Writeup: Cisco Credentials and Firefox Memory",
-      "linkTitle": "Heist HackTheBox Writeup",
-      "unchangedContentSha256": "84217641de849b0ab9493835ed4859d30c229e3a48792f6eaaa7b7b2cce8a7bb",
+      "linkTitle": "Heist",
+      "unchangedContentSha256": "9245f18d55f0cff4ca2bc7be4ad76f671ee664b1eabafb66d7e7ff638cbaabfa",
       "routeAliases": [
         "hack-the-box/hack-the-box-windows-easy-machine-writeups/heist-hackthebox-writeup",
         "hackthebox/hack-the-box-windows-easy-machine-writeups/heist-hackthebox-writeup",
         "hackthebox/windows-easy/heist-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Heist"
     },
     {
       "file": "hackthebox/windows-easy/jerry-hackthebox-writeup.md",
       "title": "Jerry HackTheBox Writeup: Tomcat Credentials and WAR Deployment",
-      "linkTitle": "Jerry HackTheBox Writeup",
-      "unchangedContentSha256": "42b41838f6195b12b75e342a29686f51555f54442b6d32ebc235842b6394ca6b",
+      "linkTitle": "Jerry",
+      "unchangedContentSha256": "81bc753aa74eda0c4a3f455174e9ef5aa1b910b7e10657ed5d7f673634d29287",
       "routeAliases": [
         "hack-the-box/hack-the-box-windows-easy-machine-writeups/jerry-hackthebox-writeup",
         "hackthebox/hack-the-box-windows-easy-machine-writeups/jerry-hackthebox-writeup",
         "hackthebox/windows-easy/jerry-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Jerry"
     },
     {
       "file": "hackthebox/windows-easy/legacy-hackthebox-writeup.md",
       "title": "Legacy HackTheBox Writeup: SMB Enumeration and MS17-010 Exploitation",
-      "linkTitle": "Legacy HackTheBox Writeup",
-      "unchangedContentSha256": "e2181425595a6dd6169894740bcdff7ee4ff63a9ae8fcd1468e211f0c23af50e",
+      "linkTitle": "Legacy",
+      "unchangedContentSha256": "980a89528b169c5a848f48789df5a7b84777008a27d6484a3c82bb69588e1f14",
       "routeAliases": [
         "hack-the-box/hack-the-box-windows-easy-machine-writeups/legacy-hackthebox-writeup",
         "hackthebox/hack-the-box-windows-easy-machine-writeups/legacy-hackthebox-writeup",
         "hackthebox/windows-easy/legacy-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Legacy"
     },
     {
       "file": "hackthebox/windows-easy/love-hackthebox-writeup.md",
       "title": "Love HackTheBox Writeup: SQL Injection, SSRF and Upload Abuse",
-      "linkTitle": "Love HackTheBox Writeup",
-      "unchangedContentSha256": "6a41e2be33fe0ce499dfcb30e963040c47326cc7e06c27e55fca2a47e14a0b5f",
+      "linkTitle": "Love",
+      "unchangedContentSha256": "f6bd8fcd12194f190a9f53f3d63b9d77ff6814cc8d005521fa179408686ab703",
       "routeAliases": [
         "hack-the-box/hack-the-box-windows-easy-machine-writeups/love-hackthebox-writeup",
         "hackthebox/hack-the-box-windows-easy-machine-writeups/love-hackthebox-writeup",
         "hackthebox/windows-easy/love-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Love"
     },
     {
       "file": "hackthebox/windows-easy/netmon-hackthebox-writeup.md",
       "title": "Netmon HackTheBox Writeup: FTP Leaks and PRTG Command Execution",
-      "linkTitle": "Netmon HackTheBox Writeup",
-      "unchangedContentSha256": "e8dbcca7d1f12456806842b9ba80be12b845eb742e7a38085adb3f0187ea2639",
+      "linkTitle": "Netmon",
+      "unchangedContentSha256": "2bfa63f26b72e37f679e31102fac2467846adda9e28d878b5fa55d1e4baaa14e",
       "routeAliases": [
         "hack-the-box/hack-the-box-windows-easy-machine-writeups/netmon-hackthebox-writeup",
         "hackthebox/hack-the-box-windows-easy-machine-writeups/netmon-hackthebox-writeup",
         "hackthebox/windows-easy/netmon-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Netmon"
     },
     {
       "file": "hackthebox/windows-easy/optium-hackthebox-writeup.md",
       "title": "Optimum HackTheBox Writeup: HFS 2.3 RCE and MS16-032 Escalation",
-      "linkTitle": "Optimum HackTheBox Writeup",
-      "unchangedContentSha256": "1f138424e60d5c54eda96720af807765418e917787d96e2df93cd496f44576da",
+      "linkTitle": "Optimum",
+      "unchangedContentSha256": "eb51182bc718e2be2f7ee50b99f673785a3caedf822b2704c57466876d6338a6",
       "routeAliases": [
         "hack-the-box/hack-the-box-windows-easy-machine-writeups/optimum-hackthebox-writeup",
         "hackthebox/hack-the-box-windows-easy-machine-writeups/optimum-hackthebox-writeup",
         "hackthebox/windows-easy/optium-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Optimum"
     },
     {
       "file": "hackthebox/windows-easy/remote-hackthebox-writeup.md",
       "title": "Remote HackTheBox Writeup: NFS Credentials and Umbraco Exploitation",
-      "linkTitle": "Remote HackTheBox Writeup",
-      "unchangedContentSha256": "4854e2fe11bac03127658ae8b63dbb9efd1e98be30baaf3d5e70fee6c29d0533",
+      "linkTitle": "Remote",
+      "unchangedContentSha256": "3e69a6dc8c778eb64b0ca04f994cc88ec65d97c2fe53d7f373d036d6e829f8b1",
       "routeAliases": [
         "hack-the-box/hack-the-box-windows-easy-machine-writeups/remote-hackthebox-writeup",
         "hackthebox/hack-the-box-windows-easy-machine-writeups/remote-hackthebox-writeup",
         "hackthebox/windows-easy/remote-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Remote"
     },
     {
       "file": "hackthebox/windows-easy/return-hackthebox-writeup.md",
       "title": "Return HackTheBox Writeup: Printer Credentials and Server Operators",
-      "linkTitle": "Return HackTheBox Writeup",
-      "unchangedContentSha256": "32c85199bea5cc4db05a71e8bcdfe6827b39a94cfbe5f43eabbf160ea3340309",
+      "linkTitle": "Return",
+      "unchangedContentSha256": "da48ce56e225c1bb01ab17cb701b6599e2211a71759f3db514a859c17a446b91",
       "routeAliases": [
         "hack-the-box/hack-the-box-windows-easy-machine-writeups/return-hackthebox-writeup",
         "hackthebox/hack-the-box-windows-easy-machine-writeups/return-hackthebox-writeup",
         "hackthebox/windows-easy/return-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Return"
     },
     {
       "file": "hackthebox/windows-easy/sauna-hackthebox-writeup.md",
       "title": "Sauna HackTheBox Writeup: LDAP Enumeration and AS-REP Roasting",
-      "linkTitle": "Sauna HackTheBox Writeup",
-      "unchangedContentSha256": "a58dc3a795b4b9ffa0a6b97d42228cbf1c0b104e95c120968c71d19ffdf7c213",
+      "linkTitle": "Sauna",
+      "unchangedContentSha256": "e5c0914a33e95a837f87216a5d7e41bc1dba13470b24f741d634a7770ba54c8d",
       "routeAliases": [
         "hack-the-box/hack-the-box-windows-easy-machine-writeups/sauna-hackthebox-writeup",
         "hackthebox/hack-the-box-windows-easy-machine-writeups/sauna-hackthebox-writeup",
         "hackthebox/windows-easy/sauna-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Sauna"
     },
     {
       "file": "hackthebox/windows-easy/servmon-hackthebox-writeup.md",
       "title": "ServMon HackTheBox Writeup: NVMS Traversal and NSClient++ Escalation",
-      "linkTitle": "ServMon HackTheBox Writeup",
-      "unchangedContentSha256": "17a6630a475da11a4ddc736f8fb1d8124a182a1a970abac22541aff8d689653b",
+      "linkTitle": "ServMon",
+      "unchangedContentSha256": "5ef60f0c89b4282c26fad21f6fe90b7923e4ea4ac6d09836df0cf7856be19eea",
       "routeAliases": [
         "hack-the-box/hack-the-box-windows-easy-machine-writeups/servmon-hackthebox-writeup",
         "hackthebox/hack-the-box-windows-easy-machine-writeups/servmon-hackthebox-writeup",
         "hackthebox/windows-easy/servmon-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "ServMon"
     },
     {
       "file": "hackthebox/windows-easy/support-hackthebox-writeup.md",
       "title": "Support HackTheBox Writeup: DNSpy Analysis and LDAP Credentials",
-      "linkTitle": "Support HackTheBox Writeup",
-      "unchangedContentSha256": "cce593daaa55da15bd291703e28584cd3251b5aef4ff53741be5c2cba5365e91",
+      "linkTitle": "Support",
+      "unchangedContentSha256": "107e551fe75c268649f1059851db1aa9b7e531972bf8f444894155984bc8cc03",
       "routeAliases": [
         "hack-the-box/hack-the-box-windows-easy-machine-writeups/support-hackthebox-writeup",
         "hackthebox/hack-the-box-windows-easy-machine-writeups/support-hackthebox-writeup",
         "hackthebox/windows-easy/support-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Support"
     },
     {
       "file": "hackthebox/windows-easy/timelapse-hackthebox-writeup.md",
       "title": "TimeLapse HackTheBox Writeup: PFX Recovery and WinRM Authentication",
-      "linkTitle": "TimeLapse HackTheBox Writeup",
-      "unchangedContentSha256": "661eed13517569ce4d76074baad8e7487c81d8bf315aa74851d5c84343d650ec",
+      "linkTitle": "TimeLapse",
+      "unchangedContentSha256": "9b2891b7fd77635c1f544918507735fca01b44c37e88738e4d351274c0a14799",
       "routeAliases": [
         "hack-the-box/hack-the-box-windows-easy-machine-writeups/timelapse-hackthebox-writeup",
         "hackthebox/hack-the-box-windows-easy-machine-writeups/timelapse-hackthebox-writeup",
         "hackthebox/windows-easy/timelapse-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "TimeLapse"
     },
     {
       "file": "hackthebox/windows-easy/toolbox-hackthebox-writeup.md",
       "title": "Toolbox HackTheBox Writeup: PostgreSQL RCE and Docker Toolbox Escape",
-      "linkTitle": "Toolbox HackTheBox Writeup",
-      "unchangedContentSha256": "578fdba13126c763b24afc7b4e72f7a556c4846209bdcf7207fcb9c32eca3f76",
+      "linkTitle": "Toolbox",
+      "unchangedContentSha256": "662130f8d330b5a10eddbd8cd664de83c6880f06a021f6ecadac5472c7d86567",
       "routeAliases": [
         "hack-the-box/hack-the-box-windows-easy-machine-writeups/toolbox-hackthebox-writeup",
         "hackthebox/hack-the-box-windows-easy-machine-writeups/toolbox-hackthebox-writeup",
         "hackthebox/windows-easy/toolbox-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Toolbox"
     },
     {
       "file": "hackthebox/windows-medium/README.md",
       "title": "HackTheBox Windows Medium Writeups: AD and Privilege Escalation",
-      "linkTitle": "Hack The Box Windows Medium Writeups",
-      "unchangedContentSha256": "8cb65adc393c0f2c8c540e8b83d30b86b860bd855b8ca2281dcf120daaa02044",
+      "linkTitle": "Windows Medium",
+      "unchangedContentSha256": "fd414c185afa00cc1f312d3fa9dd244b0319099294ba627f1c9b91553cb27fae",
       "routeAliases": [
         "hack-the-box/hack-the-box-windows-medium-writeups",
         "hackthebox/hack-the-box-windows-medium-writeups",
         "hackthebox/windows-medium"
-      ]
+      ],
+      "displayTitle": "Windows Medium"
     },
     {
       "file": "hackthebox/windows-medium/hospital-hackthebox-writeup.md",
       "title": "Hospital HackTheBox Writeup: File Upload RCE and EPS Command Injection",
-      "linkTitle": "Hospital HackTheBox Writeup",
-      "unchangedContentSha256": "132668679b6a472108729caea32b810d8e262a9edb147e7d146b6b517b661168",
+      "linkTitle": "Hospital",
+      "unchangedContentSha256": "f60354ceaccaf621533928b67d42c6ee6ab3295d371062ce2a807dd8ae41c34b",
       "routeAliases": [
         "hack-the-box/hack-the-box-windows-medium-writeups/hospital-hackthebox-writeup",
         "hackthebox/hack-the-box-windows-medium-writeups/hospital-hackthebox-writeup",
         "hackthebox/windows-medium/hospital-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Hospital"
     },
     {
       "file": "hackthebox/windows-medium/jeeves-hackthebox-writeup.md",
       "title": "Jeeves HackTheBox Writeup: Jenkins RCE, JuicyPotato and ADS",
-      "linkTitle": "Jeeves HackTheBox Writeup",
-      "unchangedContentSha256": "ad1ce04cf5f0666c09add02a3d85aeafbaa3c0e8ac5767a907e4e96db21f3b7c",
+      "linkTitle": "Jeeves",
+      "unchangedContentSha256": "e359dafd1f4c9002e004bdefa86f3d1eae3fc06e8730546cef0a44a8007b8870",
       "routeAliases": [
         "hack-the-box/hack-the-box-windows-medium-writeups/jeeves-hackthebox-writeup",
         "hackthebox/hack-the-box-windows-medium-writeups/jeeves-hackthebox-writeup",
         "hackthebox/windows-medium/jeeves-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Jeeves"
     },
     {
       "file": "hackthebox/windows-medium/sniper-hackthebox-writeup.md",
       "title": "Sniper HackTheBox Writeup: LFI and Remote File Inclusion over SMB",
-      "linkTitle": "Sniper HackTheBox Writeup",
-      "unchangedContentSha256": "e7720ed6a9dba48e9bc301b933635c538b91cbc8227bc7e94fcb991998565a4c",
+      "linkTitle": "Sniper",
+      "unchangedContentSha256": "b0bde53dff92a993fdc9a33de2d3c5a5eec9a4ec2e47ca626fd38dfa9419af6e",
       "routeAliases": [
         "hack-the-box/hack-the-box-windows-medium-writeups/sniper-hackthebox-writeup",
         "hackthebox/hack-the-box-windows-medium-writeups/sniper-hackthebox-writeup",
         "hackthebox/windows-medium/sniper-hackthebox-writeup"
-      ]
+      ],
+      "displayTitle": "Sniper"
     }
-  ]
+  ],
+  "presentation": "SEO titles remain in metadata; displayTitle is used for the H1, navigation and cards. The generated page header is hidden."
 }

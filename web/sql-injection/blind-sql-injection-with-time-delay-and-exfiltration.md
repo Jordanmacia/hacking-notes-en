@@ -6,7 +6,7 @@ icon: database
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Time-Based Blind SQL Injection Data Exfiltration | PortSwigger
+# Time-Based Blind SQL Injection Data Exfiltration
 
 ### Blind SQL Injection with Time Delays and Information Retrieval
 

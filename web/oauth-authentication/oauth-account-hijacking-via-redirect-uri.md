@@ -6,7 +6,7 @@ icon: key
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# OAuth Account Hijacking via redirect\_uri | PortSwigger
+# OAuth Account Hijacking via redirect\_uri
 
 ### OAuth Account Hijacking via Redirect/_uri
 

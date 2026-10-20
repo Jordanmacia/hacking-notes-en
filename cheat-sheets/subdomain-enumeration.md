@@ -6,7 +6,7 @@ icon: server
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Subdomain Enumeration Cheat Sheet: Passive and Active Recon
+# Subdomain Enumeration
 
 ## Subdomain Enumeration — Cheat Sheet
 

@@ -6,7 +6,7 @@ icon: paper-plane
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# postMessage Security Cheat Sheet: Origins and DOM XSS Sinks
+# postMessage Security
 
 ## postMessage Security — Cheat Sheet
 

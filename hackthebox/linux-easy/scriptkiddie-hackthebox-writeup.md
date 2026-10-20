@@ -8,7 +8,7 @@ icon: linux
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -35,7 +35,7 @@ tags:
   - privilege-escalation
 ---
 
-# Scriptkiddie HackTheBox Writeup: msfvenom RCE and Log Command Injection
+# Scriptkiddie
 
 {% embed url="https://app.hackthebox.com/machines/ScriptKiddie" %}
 

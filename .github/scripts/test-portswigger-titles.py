@@ -65,6 +65,24 @@ class TitleChecks(unittest.TestCase):
             with self.subTest(change=old):
                 self.assertIn('Non-title content changed: web/example.md', titles.validate(self.root))
 
+    def test_short_display_heading_retains_seo_title(self):
+        text = self.page.read_text(encoding='utf-8')
+        layout = 'layout:\n  title:\n    visible: false\n'
+        text = text.replace('icon: code\n', 'icon: code\n' + layout)
+        text = text.replace('# ' + self.full + '\n', '# Example\n')
+        self.write(self.page, text)
+        page = self.manifest['pages'][0]
+        page['displayTitle'] = 'Example'
+        original = self.original.replace('icon: code\n', 'icon: code\n' + layout)
+        page['unchangedContentSha256'] = hashlib.sha256(titles.normalized_content(original).encode()).hexdigest()
+        self.write(self.manifest_path, json.dumps(self.manifest))
+        self.assertEqual(titles.validate(self.root), [])
+        self.assertIn('title: ' + json.dumps(self.full), text)
+        self.write(self.page, text.replace('visible: false', 'visible: true'))
+        self.assertIn('SEO page header must be hidden: web/example.md', titles.validate(self.root))
+        self.write(self.page, text.replace('# Example\n', '# ' + self.full + '\n'))
+        self.assertIn('Frontmatter/H1 title mismatch: web/example.md', titles.validate(self.root))
+
     def test_short_label_is_required_and_preserved(self):
         original = self.summary.read_text(encoding='utf-8')
         for changed in [original.replace(' "Example"', ''), original.replace('"Example"', '"Long navigation label"')]:

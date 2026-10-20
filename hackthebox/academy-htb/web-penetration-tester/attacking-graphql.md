@@ -1,9 +1,14 @@
 ---
 title: "GraphQL Attacks and API Testing | HTB Academy"
+description: >-
+  HTB Academy GraphQL notes covering API enumeration, information disclosure, IDOR, injection and common security misconfigurations.
 icon: cube
+layout:
+  title:
+    visible: false
 ---
 
-# GraphQL Attacks and API Testing | HTB Academy
+# Attacking GraphQL
 
 <details>
 

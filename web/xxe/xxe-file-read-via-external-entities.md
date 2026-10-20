@@ -6,7 +6,7 @@ icon: file-code
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# XXE File Read via External Entities | PortSwigger
+# XXE File Read via External Entities
 
 ### Exploiting XXE Using External Entities to Retrieve Files
 

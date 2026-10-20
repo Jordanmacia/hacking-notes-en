@@ -6,7 +6,7 @@ icon: folder-tree
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# LFI and Path Traversal Cheat Sheet: Payloads and PHP Wrappers
+# LFI & Path Traversal
 
 ## LFI & Path Traversal — File Paths & PHP Wrappers
 

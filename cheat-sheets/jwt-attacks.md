@@ -6,7 +6,7 @@ icon: key
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# JWT Attacks Cheat Sheet: Signature, Key and Algorithm Bypasses
+# JWT Attacks
 
 ## JWT Attack Payloads — Cheat Sheet
 

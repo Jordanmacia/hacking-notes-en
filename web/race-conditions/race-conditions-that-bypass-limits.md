@@ -6,7 +6,7 @@ icon: stopwatch
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Race Conditions that Bypass Limits | PortSwigger
+# Race Conditions that Bypass Limits
 
 ### Limit Overrun Race Conditions
 

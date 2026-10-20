@@ -6,7 +6,7 @@ icon: box-open
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# PHAR Deserialization with Customized Chain | PortSwigger
+# PHAR Deserialization with Customized Chain
 
 ### Using PHAR Deserialization to Deploy a Custom Gadget Chain
 

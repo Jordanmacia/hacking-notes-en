@@ -6,7 +6,7 @@ icon: key
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# 2FA Bypass via Brute Force | PortSwigger
+# 2FA Bypass via Brute Force
 
 ### 2FA Bypass Using a Brute-force Attack
 

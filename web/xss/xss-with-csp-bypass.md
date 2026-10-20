@@ -6,7 +6,7 @@ icon: code
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# XSS with CSP and Bypass Technique | PortSwigger
+# XSS with CSP and Bypass Technique
 
 ### Reflected XSS Protected by CSP, with CSP Bypass
 

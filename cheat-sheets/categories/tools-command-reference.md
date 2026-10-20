@@ -8,7 +8,7 @@ icon: toolbox
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -27,7 +27,7 @@ layout:
     visible: true
 ---
 
-# Penetration Testing Tools & Command Reference
+# Tools & Command Reference
 
 Find practical penetration testing and ethical hacking command cheat sheets. Browse commands for network reconnaissance, web application testing, vulnerability scanning, password auditing, exploitation and traffic analysis.
 

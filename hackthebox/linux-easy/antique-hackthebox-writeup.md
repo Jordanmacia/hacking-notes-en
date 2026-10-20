@@ -8,7 +8,7 @@ icon: linux
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -38,7 +38,7 @@ tags:
   - privilege-escalation
 ---
 
-# Antique HackTheBox Writeup: SNMP, Printer Abuse and CUPS
+# Antique
 
 {% embed url="https://app.hackthebox.com/machines/400" %}
 

@@ -8,7 +8,7 @@ icon: linux
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -39,7 +39,7 @@ tags:
   - privilege-escalation
 ---
 
-# Haystack HackTheBox Writeup: Elasticsearch and Kibana Exploitation
+# Haystack
 
 {% embed url="https://app.hackthebox.com/machines/195" %}
 

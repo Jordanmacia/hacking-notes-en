@@ -6,7 +6,7 @@ icon: code
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# XSS Cheat Sheet: Payloads, Contexts and Filter Bypasses
+# XSS
 
 ## XSS Payloads & Filter Bypass — Cheat Sheet
 

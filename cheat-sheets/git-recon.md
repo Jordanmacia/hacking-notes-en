@@ -6,7 +6,7 @@ icon: magnifying-glass
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Git Recon Cheat Sheet: Exposed Repositories and Secret Discovery
+# Git Recon
 
 ## Git Recon — Cheat Sheet
 

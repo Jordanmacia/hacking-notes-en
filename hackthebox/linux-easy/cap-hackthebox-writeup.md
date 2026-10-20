@@ -8,7 +8,7 @@ icon: linux
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -36,7 +36,7 @@ tags:
   - privilege-escalation
 ---
 
-# Cap HackTheBox Writeup: PCAP IDOR and Python Capabilities
+# Cap
 
 {% embed url="https://app.hackthebox.com/machines/Cap" %}
 

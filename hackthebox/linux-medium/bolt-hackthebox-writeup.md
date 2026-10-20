@@ -8,7 +8,7 @@ icon: linux
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -39,7 +39,7 @@ tags:
   - privilege-escalation
 ---
 
-# Bolt HackTheBox Writeup: SSTI and Passbolt Credential Recovery
+# Bolt
 
 {% embed url="https://app.hackthebox.com/machines/384" %}
 

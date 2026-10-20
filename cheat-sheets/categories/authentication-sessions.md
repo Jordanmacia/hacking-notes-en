@@ -8,7 +8,7 @@ icon: key
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -27,7 +27,7 @@ layout:
     visible: true
 ---
 
-# Authentication & Session Security Cheat Sheets
+# Authentication & Sessions
 
 ### Authentication and session security testing cheat sheets
 

@@ -7,7 +7,7 @@ icon: repeat
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -32,7 +32,7 @@ tags:
   - and-exploit-server-payloads
 ---
 
-# PortSwigger CSRF Labs: Tokens, SameSite and Request Forgery
+# CSRF
 
 CSRF notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

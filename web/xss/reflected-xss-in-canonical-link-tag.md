@@ -6,7 +6,7 @@ icon: code
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# XSS Reflected in the Canonical Tag | PortSwigger
+# XSS Reflected in the Canonical Tag
 
 ### Reflected XSS in Canonical Link Tag
 

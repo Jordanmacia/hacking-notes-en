@@ -6,7 +6,7 @@ icon: box-open
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Custom String for PHP Deserialization Gadget Chain | PortSwigger
+# Custom String for PHP Deserialization Gadget Chain
 
 ### Developing a Custom Gadget Chain for PHP Deserialization
 

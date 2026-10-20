@@ -6,7 +6,7 @@ icon: arrow-right-arrow-left
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Server-Side Pause-Based Request Smuggling | PortSwigger
+# Server-Side Pause-Based Request Smuggling
 
 ### Server-side Pause-based Request Smuggling
 

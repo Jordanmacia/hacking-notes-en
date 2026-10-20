@@ -6,7 +6,7 @@ icon: file-code
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# XXE via Malicious Image Upload | PortSwigger
+# XXE via Malicious Image Upload
 
 ### Exploiting XXE via Image File Upload
 

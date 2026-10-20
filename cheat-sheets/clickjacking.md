@@ -6,7 +6,7 @@ icon: hand-pointer
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Clickjacking Cheat Sheet: Frames, Overlays and CSP Testing
+# Clickjacking
 
 ## Clickjacking — Cheat Sheet
 

@@ -7,7 +7,7 @@ icon: suitcase
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -32,7 +32,7 @@ tags:
   - and-portswigger-lab-methodology
 ---
 
-# PortSwigger Essential Skills Labs: Burp Suite Testing Workflows
+# Essential Skills
 
 Essential Skills notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

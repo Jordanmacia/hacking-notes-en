@@ -6,7 +6,7 @@ icon: binoculars
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# OSINT Cheat Sheet: Domains, Emails and Public Data Sources
+# OSINT
 
 ## OSINT — Cheat Sheet
 

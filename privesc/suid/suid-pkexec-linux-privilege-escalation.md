@@ -3,9 +3,12 @@ title: "SUID pkexec Abuse | Linux Privilege Escalation"
 description: >-
   SUID (Pkexec) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: id-card
+layout:
+  title:
+    visible: false
 ---
 
-# SUID pkexec Abuse | Linux Privilege Escalation
+# SUID pkexec
 
 ## What It Is
 

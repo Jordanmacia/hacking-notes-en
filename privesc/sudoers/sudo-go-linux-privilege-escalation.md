@@ -3,9 +3,12 @@ title: "Sudo Go Abuse | Linux Privilege Escalation"
 description: >-
   Sudo (Go) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: terminal
+layout:
+  title:
+    visible: false
 ---
 
-# Sudo Go Abuse | Linux Privilege Escalation
+# Sudo Go
 
 ## What It Is
 

@@ -6,7 +6,7 @@ icon: database
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# UNION Attack to Extract Multiple Values in One Column | PortSwigger
+# UNION Attack to Extract Multiple Values in One Column
 
 ### SQL Injection UNION Attack, Retrieving Multiple Values in a Single Column
 

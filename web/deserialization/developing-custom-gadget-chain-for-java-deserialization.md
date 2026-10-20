@@ -8,7 +8,7 @@ icon: box-open
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Developing a Custom Gadget Chain for Java Deserialization | PortSwigger
+# Developing a Custom Gadget Chain for Java Deserialization
 
 ### Developing a Custom Gadget Chain for Java Deserialization
 

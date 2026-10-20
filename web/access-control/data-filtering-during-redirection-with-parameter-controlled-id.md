@@ -8,7 +8,7 @@ icon: user-lock
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# ID-Based Access Control: Data Leaks During Redirects | PortSwigger
+# Data Filtering During Redirection with Parameter Controlled Id
 
 ### User ID Controlled by Request Parameter with Data Leakage in Redirect
 

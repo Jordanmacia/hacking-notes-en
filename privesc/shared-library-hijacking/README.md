@@ -3,9 +3,12 @@ title: "Shared Library Hijacking | Linux Privilege Escalation"
 description: >-
   Shared library hijacking notes for abusing missing or writable shared objects loaded by privileged Linux binaries.
 icon: link
+layout:
+  title:
+    visible: false
 ---
 
-# Shared Library Hijacking | Linux Privilege Escalation
+# Shared Library Hijacking
 
 Shared library hijacking abuses the dynamic loader when a privileged binary loads a missing, writable, or attacker-controlled shared object. A malicious `.so` can execute code with the privileges of the loading process.
 
@@ -95,4 +98,4 @@ export BASH_ENV=/tmp/script.sh
 /path/to/suid_binary
 ```
 
-<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-link" style="color:$primary;">:link:</i></h3></td><td><h4>libwelcome.so Shared Library Hijacking</h4></td><td>Shared Library Hijacking (libwelcome.so) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.</td><td><a href="libwelcome-shared-library-hijacking-linux-privilege-escalation.md">libwelcome-shared-library-hijacking-linux-privilege-escalation.md</a></td></tr></tbody></table>
+<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-link" style="color:$primary;">:link:</i></h3></td><td><h4>libwelcome.so Hijacking</h4></td><td>Shared Library Hijacking (libwelcome.so) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.</td><td><a href="libwelcome-shared-library-hijacking-linux-privilege-escalation.md">libwelcome-shared-library-hijacking-linux-privilege-escalation.md</a></td></tr></tbody></table>

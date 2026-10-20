@@ -6,7 +6,7 @@ icon: triangle-exclamation
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# CI/CD Security Cheat Sheet: GitHub Actions, Runners and Secrets
+# CI/CD Security
 
 ## CI/CD Security — Cheat Sheet
 

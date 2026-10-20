@@ -6,7 +6,7 @@ icon: arrow-right-arrow-left
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Access Control Bypass via HTTP/2 Tunneling | PortSwigger
+# Access Control Bypass via HTTP/2 Tunneling
 
 ### Bypassing Access Controls via HTTP/2 Request Tunnelling
 

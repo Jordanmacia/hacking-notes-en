@@ -3,9 +3,12 @@ title: "SUID Base64 File Reads | Linux Privilege Escalation"
 description: >-
   SUID (Base64) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: id-card
+layout:
+  title:
+    visible: false
 ---
 
-# SUID Base64 File Reads | Linux Privilege Escalation
+# SUID Base64
 
 ## What It Is
 

@@ -6,7 +6,7 @@ icon: linux
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Linux Privilege Escalation Cheat Sheet: Sudo, SUID, Capabilities
+# Linux Privilege Escalation
 
 {% hint style="info" %}
 **What is Linux Privilege Escalation?**

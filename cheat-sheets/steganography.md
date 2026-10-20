@@ -6,7 +6,7 @@ icon: image
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Steganography Cheat Sheet: Hidden Files, Images and Audio
+# Steganography
 
 ## Steganography — Cheat Sheet
 

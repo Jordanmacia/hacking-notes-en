@@ -3,9 +3,12 @@ title: "Sudo Nmap Abuse | Linux Privilege Escalation"
 description: >-
   Sudo (Nmap) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: terminal
+layout:
+  title:
+    visible: false
 ---
 
-# Sudo Nmap Abuse | Linux Privilege Escalation
+# Sudo nmap
 
 ## What It Is
 

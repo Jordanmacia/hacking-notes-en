@@ -7,7 +7,7 @@ icon: windows
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -38,7 +38,7 @@ tags:
   - privilege-escalation
 ---
 
-# Optimum HackTheBox Writeup: HFS 2.3 RCE and MS16-032 Escalation
+# Optimum
 
 {% embed url="https://app.hackthebox.com/machines/6" %}
 

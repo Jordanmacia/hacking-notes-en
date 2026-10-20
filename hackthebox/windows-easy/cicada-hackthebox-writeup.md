@@ -8,7 +8,7 @@ icon: windows
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -39,7 +39,7 @@ tags:
   - privilege-escalation
 ---
 
-# Cicada HackTheBox Writeup: SMB Enumeration and SeBackupPrivilege
+# Cicada
 
 {% embed url="https://app.hackthebox.com/machines/Cicada" %}
 

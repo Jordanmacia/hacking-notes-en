@@ -6,7 +6,7 @@ icon: wave-square
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Chisel Cheat Sheet: Reverse Tunnels, SOCKS and TCP Forwarding
+# Chisel
 
 ## Chisel — Cheat Sheet
 

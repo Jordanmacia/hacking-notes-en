@@ -6,7 +6,7 @@ icon: arrow-right-arrow-left
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Discovery of Rewriting by the Front End | PortSwigger
+# Discovery of Rewriting by the Front End
 
 ### Exploiting HTTP Request Smuggling to Reveal Front-end Request Rewriting
 

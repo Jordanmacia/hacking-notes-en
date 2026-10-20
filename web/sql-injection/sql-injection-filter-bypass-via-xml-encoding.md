@@ -6,7 +6,7 @@ icon: database
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# SQL Injection Filter Bypass with XML Encoding | PortSwigger
+# SQL Injection Filter Bypass with XML Encoding
 
 ### SQL Injection with Filter Bypass via XML Encoding
 

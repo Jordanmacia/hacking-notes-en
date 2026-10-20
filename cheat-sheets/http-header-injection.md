@@ -6,7 +6,7 @@ icon: heading
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# HTTP Header Injection Cheat Sheet: Host Headers and Payloads
+# HTTP Header Injection
 
 ## HTTP Header Injection — Boundaries & Trust
 

@@ -6,7 +6,7 @@ icon: diagram-project
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# GraphQL Security Cheat Sheet: Introspection and Query Attacks
+# GraphQL Injection
 
 ## GraphQL Injection — Cheat Sheet
 

@@ -8,7 +8,7 @@ icon: windows
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -27,7 +27,7 @@ layout:
     visible: true
 ---
 
-# Jeeves HackTheBox Writeup: Jenkins RCE, JuicyPotato and ADS
+# Jeeves
 
 {% embed url="https://app.hackthebox.com/machines/114" %}
 

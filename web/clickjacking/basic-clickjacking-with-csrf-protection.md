@@ -6,7 +6,7 @@ icon: arrow-pointer
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Basic Clickjacking with CSRF Protection | PortSwigger
+# Basic Clickjacking with CSRF Protection
 
 ### Basic Clickjacking with CSRF Token Protection
 

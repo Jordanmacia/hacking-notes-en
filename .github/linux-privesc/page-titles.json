@@ -1,889 +1,972 @@
 {
   "version": 1,
-  "scope": "All 82 Linux privilege escalation pages; existing labels, cards, colors and non-title content preserved.",
+  "scope": "SEO page titles preserved; short display headings, navigation labels and card titles. Examples, prose, links, images and icon colors preserved.",
   "routing": "Compatibility aliases derived from original navigation and file paths. Ambiguous inferred aliases are omitted; published routes still need GitBook preview verification.",
   "pages": [
     {
       "file": "privesc/capabilities/capabilities-perl-linux-privilege-escalation.md",
       "title": "Perl Capabilities Abuse | Linux Privilege Escalation",
-      "linkTitle": "Capabilities (Perl) - Linux Privilege Escalation",
-      "unchangedContentSha256": "38fb928b0b01e8eb334b7936d6ec60aa7a336c5ab47f666f1ec044478742c9ae",
+      "linkTitle": "Perl Capabilities",
+      "unchangedContentSha256": "e7461789e1ce9843a1f617dc4f52df519450b4248c3cc39f3a94e5180ce21d31",
       "routeAliases": [
         "linux-privilege-escalation/capabilities/capabilities-perl---linux-privilege-escalation",
         "privesc/capabilities/capabilities-perl---linux-privilege-escalation",
         "privesc/capabilities/capabilities-perl-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "Perl Capabilities"
     },
     {
       "file": "privesc/capabilities/capabilities-tac-linux-privilege-escalation.md",
       "title": "tac Capabilities Abuse | Linux Privilege Escalation",
-      "linkTitle": "Capabilities (tac) - Linux Privilege Escalation",
-      "unchangedContentSha256": "4d37a473952ef443df29386967d7d654781671b36e293481540ee398b8f7e22f",
+      "linkTitle": "tac Capabilities",
+      "unchangedContentSha256": "19eb45f5c1eeb8b377520df00e944744e9cb478c67b7fc3d1dfcc43ae1cd50bd",
       "routeAliases": [
         "linux-privilege-escalation/capabilities/capabilities-tac---linux-privilege-escalation",
         "privesc/capabilities/capabilities-tac---linux-privilege-escalation",
         "privesc/capabilities/capabilities-tac-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "tac Capabilities"
     },
     {
       "file": "privesc/capabilities/capabilities-tar-linux-privilege-escalation.md",
       "title": "tarS Capabilities: Reading Privileged Files on Linux",
-      "linkTitle": "Capabilities (tarS) - Linux Privilege Escalation",
-      "unchangedContentSha256": "9357cf8759c4d5d07c1a153704389ad152aae032a91b605222c92dd53982fb76",
+      "linkTitle": "tarS Capabilities",
+      "unchangedContentSha256": "c6b480da882a391390bb2eae1927905605895855d42a672fce0c05604466ae0f",
       "routeAliases": [
         "linux-privilege-escalation/capabilities/capabilities-tars---linux-privilege-escalation",
         "privesc/capabilities/capabilities-tar-linux-privilege-escalation",
         "privesc/capabilities/capabilities-tars---linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "tarS Capabilities"
     },
     {
       "file": "privesc/capabilities/capabilities-vim-linux-privilege-escalation.md",
       "title": "Vim Capabilities Abuse | Linux Privilege Escalation",
-      "linkTitle": "Capabilities (Vim) - Linux Privilege Escalation",
-      "unchangedContentSha256": "36633a83aef956f3ae495e65908ad8bc1f27401307a4b3ad6b98712c794ae8f3",
+      "linkTitle": "Vim Capabilities",
+      "unchangedContentSha256": "c92102d0dd436baddb382769f6a084743517ba3a9ff0d89913abef687fb13d67",
       "routeAliases": [
         "linux-privilege-escalation/capabilities/capabilities-vim---linux-privilege-escalation",
         "privesc/capabilities/capabilities-vim---linux-privilege-escalation",
         "privesc/capabilities/capabilities-vim-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "Vim Capabilities"
     },
     {
       "file": "privesc/capabilities/python-capabilities/capabilities-python3.10-linux-privilege-escalation.md",
       "title": "Python 3.10 Capabilities | Linux Privilege Escalation",
-      "linkTitle": "Capabilities (Python3.10) - Linux Privilege Escalation",
-      "unchangedContentSha256": "cd4b55812401274160000a5a0c4e0636893ae838d8053499822b4929745702e2",
+      "linkTitle": "Python 3.10 Capabilities",
+      "unchangedContentSha256": "5895eec487228ec0990e6007a06e45e3464c2d9cc201ec6163c7a917695c38e6",
       "routeAliases": [
         "linux-privilege-escalation/capabilities/python-capabilities/capabilities-python310---linux-privilege-escalation",
         "privesc/capabilities/python-capabilities/capabilities-python3.10-linux-privilege-escalation",
         "privesc/capabilities/python-capabilities/capabilities-python310---linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "Python 3.10 Capabilities"
     },
     {
       "file": "privesc/capabilities/python-capabilities/capabilities-python3.8-linux-privilege-escalation.md",
       "title": "Python 3.8 Capabilities | Linux Privilege Escalation",
-      "linkTitle": "Capabilities (Python3.8) - Linux Privilege Escalation",
-      "unchangedContentSha256": "b15f3eae95e622bfcfd6969b773f60718a9eaa77fa8d22d423ef76cb49f37847",
+      "linkTitle": "Python 3.8 Capabilities",
+      "unchangedContentSha256": "63e74f15d8a5c4547ff1f8e749548e4f7c6a60c458012165dcbf9c6f097ab975",
       "routeAliases": [
         "linux-privilege-escalation/capabilities/python-capabilities/capabilities-python38---linux-privilege-escalation",
         "privesc/capabilities/python-capabilities/capabilities-python3.8-linux-privilege-escalation",
         "privesc/capabilities/python-capabilities/capabilities-python38---linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "Python 3.8 Capabilities"
     },
     {
       "file": "privesc/capabilities/python-capabilities/README.md",
       "title": "Python Capabilities Abuse | Linux Privilege Escalation",
       "linkTitle": "Python Capabilities",
-      "unchangedContentSha256": "eaa4589a43a5045e0bc2c3e6622867e34ed9d7ea59cde7bda4194207ceeb2e68",
+      "unchangedContentSha256": "79796c4c3abf7699ef6f624078e8946bec2f28ec35d32cecad1048c36d2116d9",
       "routeAliases": [
         "linux-privilege-escalation/capabilities/python-capabilities",
         "privesc/capabilities/python-capabilities"
-      ]
+      ],
+      "displayTitle": "Python Capabilities"
     },
     {
       "file": "privesc/capabilities/README.md",
       "title": "Linux Capabilities: Enumeration and Privilege Escalation",
       "linkTitle": "Capabilities",
-      "unchangedContentSha256": "d7b068e66b03906d41518ccb87fd5748a779a789161369902665f5bb5a7511dd",
+      "unchangedContentSha256": "77741a0c6f16c7b3fbf034cebc28f6006df7c10428e12c99926e74059b6acb3b",
       "routeAliases": [
         "linux-privilege-escalation/capabilities",
         "privesc/capabilities"
-      ]
+      ],
+      "displayTitle": "Capabilities"
     },
     {
       "file": "privesc/cron-jobs/cron-expression-calculator.md",
       "title": "Cron Expression Calculator: Linux Schedule Syntax and Examples",
       "linkTitle": "Cron Expression Calculator",
-      "unchangedContentSha256": "5b934f2a01a7edd9d383b3f468d9ad3863529dfbeef61784f903e818eb4de020",
+      "unchangedContentSha256": "f6cad6452c57ec13c9a433ef1d96900933ea7cf249eb36d7b391a217cd559966",
       "routeAliases": [
         "linux-privilege-escalation/cron-jobs/cron-expression-calculator",
         "privesc/cron-jobs/cron-expression-calculator"
-      ]
+      ],
+      "displayTitle": "Cron Expression Calculator"
     },
     {
       "file": "privesc/cron-jobs/imagemagick-cron-abuse-linux-privilege-escalation.md",
       "title": "ImageMagick Cron Job Abuse | Linux Privilege Escalation",
-      "linkTitle": "ImageMagick Cron Abuse - Linux Privilege Escalation",
-      "unchangedContentSha256": "dbace09a0f128f9652c995bd3756510dd6b9aea8978b59d4edbdc463c53a7c16",
+      "linkTitle": "ImageMagick Cron Job",
+      "unchangedContentSha256": "c60dc309628091c7a96a9e79786eee8df917d68736e8cd7adda078b47f41e4f0",
       "routeAliases": [
         "linux-privilege-escalation/cron-jobs/imagemagick-cron-abuse---linux-privilege-escalation",
         "privesc/cron-jobs/imagemagick-cron-abuse---linux-privilege-escalation",
         "privesc/cron-jobs/imagemagick-cron-abuse-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "ImageMagick Cron Job"
     },
     {
       "file": "privesc/cron-jobs/logstash-cron-abuse-linux-privilege-escalation.md",
       "title": "Logstash Cron Job Abuse | Linux Privilege Escalation",
-      "linkTitle": "Logstash Cron Abuse - Linux Privilege Escalation",
-      "unchangedContentSha256": "66f4cd1d8cc768a95f047946e5ba11e78832d445727f07c2eaba8458119aaa1a",
+      "linkTitle": "Logstash Cron Job",
+      "unchangedContentSha256": "012fabca89e9bc39b65db766cba06097607131a8ad9da8f4e2c99386e4830415",
       "routeAliases": [
         "linux-privilege-escalation/cron-jobs/logstash-cron-abuse---linux-privilege-escalation",
         "privesc/cron-jobs/logstash-cron-abuse---linux-privilege-escalation",
         "privesc/cron-jobs/logstash-cron-abuse-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "Logstash Cron Job"
     },
     {
       "file": "privesc/cron-jobs/modified-bash-script-cron-job-linux-privilege-escalation.md",
       "title": "Writable Bash Cron Scripts | Linux Privilege Escalation",
-      "linkTitle": "Modified Bash Script Cron Job - Linux Privilege Escalation",
-      "unchangedContentSha256": "42ea18e065b51fe6c665b8eb0ec02dfbbfab1dd102c6e708a9ad3074a618b850",
+      "linkTitle": "Bash Cron Script",
+      "unchangedContentSha256": "769947700c013a15d57f1bb1595f7a9b8de7ffadc875e5d1c0aaa3414afbba6a",
       "routeAliases": [
         "linux-privilege-escalation/cron-jobs/modified-bash-script-cron-job---linux-privilege-escalation",
         "privesc/cron-jobs/modified-bash-script-cron-job---linux-privilege-escalation",
         "privesc/cron-jobs/modified-bash-script-cron-job-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "Bash Cron Script"
     },
     {
       "file": "privesc/cron-jobs/modified-python-script-cron-job-linux-privilege-escalation.md",
       "title": "Writable Python Cron Scripts | Linux Privilege Escalation",
-      "linkTitle": "Modified Python Script Cron Job - Linux Privilege Escalation",
-      "unchangedContentSha256": "2006ffc74a857b98732028fb30842b75701359080926c70ad6b2a60dde211411",
+      "linkTitle": "Python Cron Script",
+      "unchangedContentSha256": "531dc9968b1a9714dbfb005f16bd9c7a9f3a85db7d7477d10fa97bd6a7f30fb2",
       "routeAliases": [
         "linux-privilege-escalation/cron-jobs/modified-python-script-cron-job---linux-privilege-escalation",
         "privesc/cron-jobs/modified-python-script-cron-job---linux-privilege-escalation",
         "privesc/cron-jobs/modified-python-script-cron-job-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "Python Cron Script"
     },
     {
       "file": "privesc/cron-jobs/pspy64-cron-enumeration-linux-privilege-escalation.md",
       "title": "pspy64 Process and Cron Enumeration | Linux Privilege Escalation",
-      "linkTitle": "pspy64 Tool - Linux Privilege Escalation",
-      "unchangedContentSha256": "a6a04b7d4450cb1183bd5fbe16b742feff1e56a3f5d8128a856230fe7b27f2e6",
+      "linkTitle": "pspy64",
+      "unchangedContentSha256": "38d80865f9540fe02cd6dec2963265c10c2c2a234c9b4d91551dd639849b5dbe",
       "routeAliases": [
         "linux-privilege-escalation/cron-jobs/pspy64-tool---linux-privilege-escalation",
         "privesc/cron-jobs/pspy64-cron-enumeration-linux-privilege-escalation",
         "privesc/cron-jobs/pspy64-tool---linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "pspy64"
     },
     {
       "file": "privesc/cron-jobs/README.md",
       "title": "Cron Job Abuse: Scripts and Scheduled Linux Privilege Escalation",
       "linkTitle": "Cron Jobs",
-      "unchangedContentSha256": "15c59db8ca81935e91707d864483a9a321154960756e9a79bdfc7e4ae02e3f81",
+      "unchangedContentSha256": "b7e0617436ed6b2e108f56833223149dc277f57183f959da1440d73952eb5e28",
       "routeAliases": [
         "linux-privilege-escalation/cron-jobs",
         "privesc/cron-jobs"
-      ]
+      ],
+      "displayTitle": "Cron Jobs"
     },
     {
       "file": "privesc/dirty-pipe-linux-privilege-escalation.md",
       "title": "Dirty Pipe Kernel Vulnerability | Linux Privilege Escalation",
       "linkTitle": "Dirty Pipe",
-      "unchangedContentSha256": "68df5db980a8174ffa95652905fcde51ccb53c4e536950817e76b1006a51bef8",
+      "unchangedContentSha256": "a16805c895eb5da450fca9bfcb7dee8764bb2c8de46af6a6ff41f5bad1af28a2",
       "routeAliases": [
         "linux-privilege-escalation/dirty-pipe",
         "privesc/dirty-pipe",
         "privesc/dirty-pipe-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "Dirty Pipe"
     },
     {
       "file": "privesc/docker-escape/docker-password-reuse-linux-privilege-escalation.md",
       "title": "Docker Escape Through Password Reuse | Linux Privilege Escalation",
-      "linkTitle": "Docker Password Reuse - Linux Privilege Escalation",
-      "unchangedContentSha256": "1ecfea53ced28b4da2dccf0e429b7088b2c07eef9efe107f6bee5b19a82d10d5",
+      "linkTitle": "Docker Password Reuse",
+      "unchangedContentSha256": "5c598ac8d5b9d4a0502773a9b0b57c36a6a29ad2200cb4d7b67d4b1b0dbef34f",
       "routeAliases": [
         "linux-privilege-escalation/docker-escape/docker-password-reuse---linux-privilege-escalation",
         "privesc/docker-escape/docker-password-reuse---linux-privilege-escalation",
         "privesc/docker-escape/docker-password-reuse-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "Docker Password Reuse"
     },
     {
       "file": "privesc/docker-escape/docker-ssh-keys-linux-privilege-escalation.md",
       "title": "Docker Escape Through SSH Keys | Linux Privilege Escalation",
-      "linkTitle": "Docker Escape (SSH Keys) - Linux Privilege Escalation",
-      "unchangedContentSha256": "9b6132ae2ea5433a1144eb8700fd969fb344e6f4dd2f897b7910256fb9a7e316",
+      "linkTitle": "Docker SSH Keys",
+      "unchangedContentSha256": "f812598572d073bcd799f1b1e6a8c82687e94ee8f4249458c97897641d1ba682",
       "routeAliases": [
         "linux-privilege-escalation/docker-escape/docker-escape-ssh-keys---linux-privilege-escalation",
         "privesc/docker-escape/docker-escape-ssh-keys---linux-privilege-escalation",
         "privesc/docker-escape/docker-ssh-keys-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "Docker SSH Keys"
     },
     {
       "file": "privesc/docker-escape/docker-suid-permission-manipulation-linux-privilege-escalation.md",
       "title": "Docker SUID Permission Manipulation | Linux Privilege Escalation",
-      "linkTitle": "Docker SUID Permission Manipulation - Linux Privilege Escalation",
-      "unchangedContentSha256": "375dbf30f7eeca94f4fcc12a318aab8e1a7c8923cf5335de6087e0996521dc43",
+      "linkTitle": "Docker SUID Permissions",
+      "unchangedContentSha256": "69a9ec2f9f06eae02fe506bad76c2338b6fd65e84b3c72e201e35da8918fbd8b",
       "routeAliases": [
         "linux-privilege-escalation/docker-escape/docker-suid-permission-manipulation---linux-privilege-escalation",
         "privesc/docker-escape/docker-suid-permission-manipulation---linux-privilege-escalation",
         "privesc/docker-escape/docker-suid-permission-manipulation-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "Docker SUID Permissions"
     },
     {
       "file": "privesc/docker-escape/docker-toolbox-default-credentials-linux-privilege-escalation.md",
       "title": "Docker Toolbox Default Credentials and Container Escape",
-      "linkTitle": "Docker Escape (Docker Toolbox Default Credentials) - Linux Privilege Escalation",
-      "unchangedContentSha256": "3458786f64e809830d00b6ef5aa8ece063ad4201bb96ea2463631f2427041ebc",
+      "linkTitle": "Docker Toolbox Credentials",
+      "unchangedContentSha256": "a5eb546b072daee4e57cae9ff294354b44c50be6701fbff3f1d3945fef5480fd",
       "routeAliases": [
         "linux-privilege-escalation/docker-escape/docker-escape-docker-toolbox-default-credentials---linux-privilege-escalation",
         "privesc/docker-escape/docker-escape-docker-toolbox-default-credentials---linux-privilege-escalation",
         "privesc/docker-escape/docker-toolbox-default-credentials-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "Docker Toolbox Credentials"
     },
     {
       "file": "privesc/docker-escape/README.md",
       "title": "Docker Container Escape Techniques | Linux Privilege Escalation",
       "linkTitle": "Docker Escape",
-      "unchangedContentSha256": "3a72bf296448d6a7a68084f98284c22a257ad41c0de06aaeb2f756068e567366",
+      "unchangedContentSha256": "e5eb13bf3179937d6376adab0d8b7e636d793474077551e1242aa1f00ebfdb00",
       "routeAliases": [
         "linux-privilege-escalation/docker-escape",
         "privesc/docker-escape"
-      ]
+      ],
+      "displayTitle": "Docker Escape"
     },
     {
       "file": "privesc/kernel-exploitation/dirty-cow-kernel-exploit-linux-privilege-escalation.md",
       "title": "Dirty COW Kernel Exploitation | Linux Privilege Escalation",
-      "linkTitle": "Kernel Exploitation (Dirty COW) - Linux Privilege Escalation",
-      "unchangedContentSha256": "2c044ac4b991dec97c0a28596f99f6fe2983a5c5e91f52d5d2140520c5f8db66",
+      "linkTitle": "Dirty COW",
+      "unchangedContentSha256": "765afbbfb6ad5ddeba653accc3549f9dd0d3f932836144b96a87c81a52e145f9",
       "routeAliases": [
         "linux-privilege-escalation/kernel-exploitation/kernel-exploitation-dirty-cow---linux-privilege-escalation",
         "privesc/kernel-exploitation/dirty-cow-kernel-exploit-linux-privilege-escalation",
         "privesc/kernel-exploitation/kernel-exploitation-dirty-cow---linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "Dirty COW"
     },
     {
       "file": "privesc/kernel-exploitation/linux-exploit-suggester-linux-privilege-escalation.md",
       "title": "Linux Exploit Suggester: Kernel Enumeration and Exploit Candidates",
-      "linkTitle": "Linux Exploit Suggester - Privilege Escalation",
-      "unchangedContentSha256": "35443b27b7440c3b0314eee690cf3821f85505f3188ec2608cc3bd62d3575ebc",
+      "linkTitle": "Linux Exploit Suggester",
+      "unchangedContentSha256": "e908bf062b5cb68e7d3aef5ff7b3bab2be7c29b52a29f753855c15573d36bcc7",
       "routeAliases": [
         "linux-privilege-escalation/kernel-exploitation/linux-exploit-suggester---privilege-escalation",
         "privesc/kernel-exploitation/linux-exploit-suggester---privilege-escalation",
         "privesc/kernel-exploitation/linux-exploit-suggester-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "Linux Exploit Suggester"
     },
     {
       "file": "privesc/kernel-exploitation/overlayfs-kernel-exploit-linux-privilege-escalation.md",
       "title": "OverlayFS Kernel Exploitation | Linux Privilege Escalation",
-      "linkTitle": "Kernel Exploitation (OverlayFS) - Linux Privilege Escalation",
-      "unchangedContentSha256": "3c31963e233eea069e1e5071c30bdaf6efaeac89de7459a33bae3f3cdaf803eb",
+      "linkTitle": "OverlayFS",
+      "unchangedContentSha256": "3d2adc0aeacf9f44279daae11083c59df6dbf2814b1137cdce6531245318d56a",
       "routeAliases": [
         "linux-privilege-escalation/kernel-exploitation/kernel-exploitation-overlayfs---linux-privilege-escalation",
         "privesc/kernel-exploitation/kernel-exploitation-overlayfs---linux-privilege-escalation",
         "privesc/kernel-exploitation/overlayfs-kernel-exploit-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "OverlayFS"
     },
     {
       "file": "privesc/kernel-exploitation/README.md",
       "title": "Linux Kernel Exploitation: Enumeration and Privilege Escalation",
       "linkTitle": "Kernel Exploitation",
-      "unchangedContentSha256": "a952a3f420080c8793e1202501487ca23507557cb438eed2faed35746389fa02",
+      "unchangedContentSha256": "28313ee0296b8668ce508176f29f429339a3eaaf43943b83e1ffbaa344e79a59",
       "routeAliases": [
         "linux-privilege-escalation/kernel-exploitation",
         "privesc/kernel-exploitation"
-      ]
+      ],
+      "displayTitle": "Kernel Exploitation"
     },
     {
       "file": "privesc/kernel-exploitation/ubuntu-16.04-kernel-4.4.0-116.md",
       "title": "Ubuntu 16.04 Kernel 4.4.0-116 | Linux Privilege Escalation",
       "linkTitle": "Ubuntu 16.04 Kernel 4.4.0-116",
-      "unchangedContentSha256": "26947ac77c0ba4501ad517ec445bcd81b84f6ab04daa59ae4c5ae89acd85f174",
+      "unchangedContentSha256": "6869c2dfe4eefa6cad916ddd8ca5d59499408c7b326a905027cee8873953cae7",
       "routeAliases": [
         "linux-privilege-escalation/kernel-exploitation/ubuntu-1604-kernel-440-116",
         "privesc/kernel-exploitation/ubuntu-16.04-kernel-4.4.0-116",
         "privesc/kernel-exploitation/ubuntu-1604-kernel-440-116"
-      ]
+      ],
+      "displayTitle": "Ubuntu 16.04 Kernel 4.4.0-116"
     },
     {
       "file": "privesc/kernel-exploitation/ubuntu-23.04-kernel-exploit-linux-privilege-escalation.md",
       "title": "Ubuntu 23.04 Kernel Exploitation | Linux Privilege Escalation",
-      "linkTitle": "Kernel Exploitation (Ubuntu 23.04) - Linux Privilege Escalation",
-      "unchangedContentSha256": "237a2ae71c7c75bb141512449f39a66d50f7873e8af963234799128ad8df3e05",
+      "linkTitle": "Ubuntu 23.04 Kernel",
+      "unchangedContentSha256": "445bcced31e99323ec3b0f7c85317af54fa33429ef03d0ea848934196cf45665",
       "routeAliases": [
         "linux-privilege-escalation/kernel-exploitation/kernel-exploitation-ubuntu-2304---linux-privilege-escalation",
         "privesc/kernel-exploitation/kernel-exploitation-ubuntu-2304---linux-privilege-escalation",
         "privesc/kernel-exploitation/ubuntu-23.04-kernel-exploit-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "Ubuntu 23.04 Kernel"
     },
     {
       "file": "privesc/nfs-shares/README.md",
       "title": "NFS Share Misconfigurations | Linux Privilege Escalation",
       "linkTitle": "NFS Shares",
-      "unchangedContentSha256": "2aca90cd056f3a2b2e0be9be1c683a555fc00fc863147190a1ee81110afdc15d",
+      "unchangedContentSha256": "a48a9b0aaab2c50e9a13787577ca8813dfb3322b54a8ce5fdc49cbc50959a178",
       "routeAliases": [
         "linux-privilege-escalation/nfs-shares",
         "privesc/nfs-shares"
-      ]
+      ],
+      "displayTitle": "NFS Shares"
     },
     {
       "file": "privesc/path-hijacking/path-hijacking-cat-linux-privilege-escalation-1.md",
       "title": "SUID sysinfo and cat PATH Hijacking | Linux Privilege Escalation",
-      "linkTitle": "PATH Hijacking (cat) - Linux Privilege Escalation",
-      "unchangedContentSha256": "437e7df34513b8a781e6dc25096416683eb5716cd76f377f26d247d8eb2c88df",
+      "linkTitle": "sysinfo PATH Hijacking",
+      "unchangedContentSha256": "3e073b81bf13883e76e461d1a06487e66de755bd687a37b4873c56d6938b8734",
       "routeAliases": [
         "privesc/path-hijacking/path-hijacking-cat-linux-privilege-escalation-1"
-      ]
+      ],
+      "displayTitle": "sysinfo PATH Hijacking"
     },
     {
       "file": "privesc/path-hijacking/path-hijacking-cat-linux-privilege-escalation.md",
       "title": "cat PATH Hijacking Notes | Linux Privilege Escalation",
-      "linkTitle": "PATH Hijacking (cat) - Linux Privilege Escalation",
-      "unchangedContentSha256": "fd8c4faf45cd0befbc5c8709b9c5c6b72f9d173139623f9916189eafbb82311f",
+      "linkTitle": "cat PATH Hijacking",
+      "unchangedContentSha256": "025afd16f3473ab9fbf94876f6e907918232d38f3c1067d8970c8db71356c14b",
       "routeAliases": [
         "privesc/path-hijacking/path-hijacking-cat-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "cat PATH Hijacking"
     },
     {
       "file": "privesc/path-hijacking/path-hijacking-gzip-linux-privilege-escalation.md",
       "title": "gzip PATH Hijacking | Linux Privilege Escalation",
-      "linkTitle": "PATH Hijacking (gzip) - Linux Privilege Escalation",
-      "unchangedContentSha256": "d69cb4dbfab69eb3d7924aa3880a5c7ba238f673d65a4348f65660ba6a37c6e7",
+      "linkTitle": "gzip PATH Hijacking",
+      "unchangedContentSha256": "143d564349f5b22c61c6f7ba84b7ce6e381b8a71ffdb22cd06a9f439493b17b0",
       "routeAliases": [
         "linux-privilege-escalation/path-hijacking/path-hijacking-gzip---linux-privilege-escalation",
         "privesc/path-hijacking/path-hijacking-gzip---linux-privilege-escalation",
         "privesc/path-hijacking/path-hijacking-gzip-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "gzip PATH Hijacking"
     },
     {
       "file": "privesc/path-hijacking/path-hijacking-tar-linux-privilege-escalation.md",
       "title": "tar PATH Hijacking | Linux Privilege Escalation",
-      "linkTitle": "PATH (tar) Hijacking - Linux Privilege Escalation",
-      "unchangedContentSha256": "e394c8c6566d2da0745adac09039a0f404e873c7a083abd7fc9c6011b562836e",
+      "linkTitle": "tar PATH Hijacking",
+      "unchangedContentSha256": "f872c016483b3240015598cf9f62aea635db80a9e35bbf673b4fa3dbaf6d47b6",
       "routeAliases": [
         "linux-privilege-escalation/path-hijacking/path-tar-hijacking---linux-privilege-escalation",
         "privesc/path-hijacking/path-hijacking-tar-linux-privilege-escalation",
         "privesc/path-hijacking/path-tar-hijacking---linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "tar PATH Hijacking"
     },
     {
       "file": "privesc/path-hijacking/path-hijacking-test.c-linux-privilege-escalation.md",
       "title": "test.c PATH Hijacking | Linux Privilege Escalation",
-      "linkTitle": "PATH Hijacking (test.c) - Linux Privilege Escalation",
-      "unchangedContentSha256": "b5a46bab224e72647fc6fbd166163eddfc7761887e9dba3baf847ee87f51592e",
+      "linkTitle": "test.c PATH Hijacking",
+      "unchangedContentSha256": "685687a81a11382ec02447266e018a400db33ec0396de75171607f6089904d10",
       "routeAliases": [
         "linux-privilege-escalation/path-hijacking/path-hijacking-testc---linux-privilege-escalation",
         "privesc/path-hijacking/path-hijacking-test.c-linux-privilege-escalation",
         "privesc/path-hijacking/path-hijacking-testc---linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "test.c PATH Hijacking"
     },
     {
       "file": "privesc/path-hijacking/README.md",
       "title": "PATH Hijacking: Command Search Paths and Linux Privilege Escalation",
       "linkTitle": "PATH Hijacking",
-      "unchangedContentSha256": "efb44e7878747ab5629249dd9e10c04f4ee2ac495bdc9ae6bac80535cdf6c9b8",
+      "unchangedContentSha256": "f58278117d4cab04903d20ba648a510bb2affe9ca6d8f2fcbf265b4345d9396f",
       "routeAliases": [
         "linux-privilege-escalation/path-hijacking",
         "privesc/path-hijacking"
-      ]
+      ],
+      "displayTitle": "PATH Hijacking"
     },
     {
       "file": "privesc/permissions/etc-passwd-write-abuse-linux-privilege-escalation.md",
       "title": "Writable /etc/passwd Abuse | Linux Privilege Escalation",
-      "linkTitle": "/etc/passwd Write Abuse - Linux Privilege Escalation",
-      "unchangedContentSha256": "8f962d2274c1c66b3ded6a924995feb6b967089e313f47a96a785f949ee343eb",
+      "linkTitle": "Writable /etc/passwd",
+      "unchangedContentSha256": "9fb1ba784b1b89eb419ad4dc3402876cebf5894d4e018b19c5dc2b84fb6d5356",
       "routeAliases": [
         "linux-privilege-escalation/permissions/etcpasswd-write-abuse---linux-privilege-escalation",
         "privesc/permissions/etc-passwd-write-abuse-linux-privilege-escalation",
         "privesc/permissions/etcpasswd-write-abuse---linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "Writable /etc/passwd"
     },
     {
       "file": "privesc/permissions/linux-permissions-calculator.md",
       "title": "Linux Permissions Calculator: chmod, Octal Modes and Special Bits",
       "linkTitle": "Linux Permissions Calculator",
-      "unchangedContentSha256": "a5135f1934d108a6dd9675e778a4acbb82e93f0cba3d2d615de069ac67958d13",
+      "unchangedContentSha256": "732b1179caab907e33b6b3a548fa086948066ef13aae04b1224f15eda6581ef1",
       "routeAliases": [
         "linux-privilege-escalation/permissions/linux-permissions-calculator",
         "privesc/permissions/linux-permissions-calculator"
-      ]
+      ],
+      "displayTitle": "Linux Permissions Calculator"
     },
     {
       "file": "privesc/permissions/README.md",
       "title": "Linux File Permissions: Enumeration and Privilege Escalation",
       "linkTitle": "Permissions",
-      "unchangedContentSha256": "c21db461bd2b827e522447822e4a2179046191181a20c0ac1cd3aaea3e5b339f",
+      "unchangedContentSha256": "5d6df6f8c2f3ab7401d7bd97a7997f84800abdeaf6d4a9c362f2c1d22d278a51",
       "routeAliases": [
         "linux-privilege-escalation/permissions",
         "privesc/permissions"
-      ]
+      ],
+      "displayTitle": "Permissions"
     },
     {
       "file": "privesc/permissions/smart-enumeration-linux-privilege-escalation.md",
       "title": "Smart Enumeration: Linux Privilege Escalation Discovery",
-      "linkTitle": "Smart Enumeration - Linux Privilege Escalation",
-      "unchangedContentSha256": "dc85e59ec2fcf1107bdc720a069ba61811156d6eafb464fece34f711a889c6ff",
+      "linkTitle": "Smart Enumeration",
+      "unchangedContentSha256": "e88affdceaaeec77ecdd10aedc19c420c8f440e7d17dc57a78874f42026b63ae",
       "routeAliases": [
         "linux-privilege-escalation/permissions/smart-enumeration---linux-privilege-escalation",
         "privesc/permissions/smart-enumeration---linux-privilege-escalation",
         "privesc/permissions/smart-enumeration-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "Smart Enumeration"
     },
     {
       "file": "privesc/python-library-hijacking/python-library-hijacking-hashlib-linux-privilege-escalation.md",
       "title": "Python hashlib Library Hijacking | Linux Privilege Escalation",
-      "linkTitle": "Python Library Hijacking (hashlib) - Linux Privilege Escalation",
-      "unchangedContentSha256": "6c28a901d1a83c731fcbf0fb97b73c5f34d91cd72664255b981da117c80a7509",
+      "linkTitle": "Python hashlib Hijacking",
+      "unchangedContentSha256": "4aa24056bd54d12195a2f5a15f4abdad8378f178f0a65cc9f2dc0a771bd25ad4",
       "routeAliases": [
         "linux-privilege-escalation/python-library-hijacking/python-library-hijacking-hashlib---linux-privilege-escalation",
         "privesc/python-library-hijacking/python-library-hijacking-hashlib---linux-privilege-escalation",
         "privesc/python-library-hijacking/python-library-hijacking-hashlib-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "Python hashlib Hijacking"
     },
     {
       "file": "privesc/python-library-hijacking/README.md",
       "title": "Python Library Hijacking | Linux Privilege Escalation",
       "linkTitle": "Python Library Hijacking",
-      "unchangedContentSha256": "c85c61bd3f4d7c6fb6ec3d30ff1548ce88ce3630280704b5a73f2e77a9f6f8c0",
+      "unchangedContentSha256": "6d6bfd206233979684956d64f7a4a98245693c79dfe4e9a8d7d9675a3e2c266a",
       "routeAliases": [
         "linux-privilege-escalation/python-library-hijacking",
         "privesc/python-library-hijacking"
-      ]
+      ],
+      "displayTitle": "Python Library Hijacking"
     },
     {
       "file": "privesc/README.md",
       "title": "Linux Privilege Escalation: Enumeration, Sudo, SUID and Capabilities",
       "linkTitle": "Linux Privilege Escalation",
-      "unchangedContentSha256": "1b540276c70117b9245259ec772a09e552c33a9aa5f281a9e6f408a46af0df2f",
+      "unchangedContentSha256": "4cb315ac51121afc9f0b0ec572a1dba186ca99ac886e4bc3425330124b1f7de0",
       "routeAliases": [
         "linux-privilege-escalation",
         "privesc",
         "privesc/"
-      ]
+      ],
+      "displayTitle": "Linux Privilege Escalation"
     },
     {
       "file": "privesc/services/README.md",
       "title": "Linux systemd Services: Enumeration and Privilege Escalation",
       "linkTitle": "Services and Systemd",
-      "unchangedContentSha256": "6300d63ecb4b20c373d566796b66878b22aa5421762c7c5108d4328348ba7d8e",
+      "unchangedContentSha256": "19b1c526e77f6755c54040e670dbd3edf9c1801a44b5b2fa60a99eb552fabf31",
       "routeAliases": [
         "linux-privilege-escalation/services-and-systemd",
         "privesc/services",
         "privesc/services-and-systemd"
-      ]
+      ],
+      "displayTitle": "Services and Systemd"
     },
     {
       "file": "privesc/shared-library-hijacking/libwelcome-shared-library-hijacking-linux-privilege-escalation.md",
       "title": "libwelcome.so Shared Library Hijacking | Linux Privilege Escalation",
-      "linkTitle": "libwelcome.so Shared Library Hijacking - Linux Privilege Escalation",
-      "unchangedContentSha256": "e229ff4d3786a58f4ee8e96804a9542294f581122bb5cdca8ffc8bf8eb94a93c",
+      "linkTitle": "libwelcome.so Hijacking",
+      "unchangedContentSha256": "4a660e831c31d385e0bc3c8f53073b6cfb412b7c3fe12b504d583645c4a10f0a",
       "routeAliases": [
         "linux-privilege-escalation/shared-library-hijacking/libwelcomeso-shared-library-hijacking---linux-privilege-escalation",
         "privesc/shared-library-hijacking/libwelcome-shared-library-hijacking-linux-privilege-escalation",
         "privesc/shared-library-hijacking/libwelcomeso-shared-library-hijacking---linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "libwelcome.so Hijacking"
     },
     {
       "file": "privesc/shared-library-hijacking/README.md",
       "title": "Shared Library Hijacking | Linux Privilege Escalation",
       "linkTitle": "Shared Library Hijacking",
-      "unchangedContentSha256": "22db2c2352117b24612f12dcc71c317c5b63dca0dbced448e681584be7d95beb",
+      "unchangedContentSha256": "26fc84e31eae59fce86704fd6c205f91c54915753d714bb2e845ad7a10a7c0fa",
       "routeAliases": [
         "linux-privilege-escalation/shared-library-hijacking",
         "privesc/shared-library-hijacking"
-      ]
+      ],
+      "displayTitle": "Shared Library Hijacking"
     },
     {
       "file": "privesc/sudoers/README.md",
       "title": "Sudoers Misconfigurations: Sudo Abuse and Linux Privilege Escalation",
       "linkTitle": "Sudoers",
-      "unchangedContentSha256": "b4347d316834f91c3d4cac2f6fc111d74ac10472a89603256245d94b56f4930c",
+      "unchangedContentSha256": "527a69b5561547d9773a447c31d6fb1aa5d101a44bc7176ed1ddb55bdc359e2f",
       "routeAliases": [
         "linux-privilege-escalation/sudoers",
         "privesc/sudoers"
-      ]
+      ],
+      "displayTitle": "Sudoers"
     },
     {
       "file": "privesc/sudoers/sudo-acl-symlink-linux-privilege-escalation.md",
       "title": "Sudo ACL and Symlink Abuse | Linux Privilege Escalation",
-      "linkTitle": "Sudo ACL/symlink - Linux Privilege Escalation",
-      "unchangedContentSha256": "80952f8101da0551103db5d89b10063b7e6b858aca41b12ac6ca78ba2382d2d1",
+      "linkTitle": "Sudo ACL / Symlink",
+      "unchangedContentSha256": "befd8a7b9933ffb68e2bad369d9ba4531da10b4c2d5526629423d95fa8e4853e",
       "routeAliases": [
         "linux-privilege-escalation/sudoers/sudo-aclsymlink---linux-privilege-escalation",
         "privesc/sudoers/sudo-acl-symlink-linux-privilege-escalation",
         "privesc/sudoers/sudo-aclsymlink---linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "Sudo ACL / Symlink"
     },
     {
       "file": "privesc/sudoers/sudo-all-all-linux-privilege-escalation.md",
       "title": "Sudo ALL:ALL Misconfiguration | Linux Privilege Escalation",
-      "linkTitle": "Sudo ALL:ALL - Linux Privilege Escalation",
-      "unchangedContentSha256": "c5f7b1299c222aa6206a605f64f388e34c25150be53c1b1879e38c782c294440",
+      "linkTitle": "Sudo ALL:ALL",
+      "unchangedContentSha256": "e318f3382b1b6c37ea4c69c1c8f4725bae91f54292349cf9170e20becf6d377e",
       "routeAliases": [
         "linux-privilege-escalation/sudoers/sudo-allall---linux-privilege-escalation",
         "privesc/sudoers/sudo-all-all-linux-privilege-escalation",
         "privesc/sudoers/sudo-allall---linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "Sudo ALL:ALL"
     },
     {
       "file": "privesc/sudoers/sudo-awk-linux-privilege-escalation.md",
       "title": "Sudo awk Abuse | Linux Privilege Escalation",
-      "linkTitle": "Sudo awk - Linux Privilege Escalation",
-      "unchangedContentSha256": "f15a28aa64823edf26ad1e08b063d4661f1bfc06352fb97593ff1bb9e11419db",
+      "linkTitle": "Sudo awk",
+      "unchangedContentSha256": "a9a3438548a9339ce3e8475e0acbe90f6a9237426a88883f576f21a5c47422ce",
       "routeAliases": [
         "linux-privilege-escalation/sudoers/sudo-awk---linux-privilege-escalation",
         "privesc/sudoers/sudo-awk---linux-privilege-escalation",
         "privesc/sudoers/sudo-awk-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "Sudo awk"
     },
     {
       "file": "privesc/sudoers/sudo-backup-binary-symlink-linux-privilege-escalation.md",
       "title": "Sudo Backup Binary Symlink Abuse | Linux Privilege Escalation",
-      "linkTitle": "Sudo Backup Binary Symlink - Linux Privilege Escalation",
-      "unchangedContentSha256": "c10a6801380fa41175aab972979e12b6f717fde5a773ab2713389a6f7ae07473",
+      "linkTitle": "Sudo Backup Symlink",
+      "unchangedContentSha256": "719726de9c0f967be95ba99f07b0a5379b4eb1c258d8e5177400c127e82ef2d5",
       "routeAliases": [
         "linux-privilege-escalation/sudoers/sudo-backup-binary-symlink---linux-privilege-escalation",
         "privesc/sudoers/sudo-backup-binary-symlink---linux-privilege-escalation",
         "privesc/sudoers/sudo-backup-binary-symlink-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "Sudo Backup Symlink"
     },
     {
       "file": "privesc/sudoers/sudo-backy.sh-script-linux-privilege-escalation.md",
       "title": "Sudo backy.sh Script Abuse | Linux Privilege Escalation",
-      "linkTitle": "Sudo backy.sh Script - Linux Privilege Escalation",
-      "unchangedContentSha256": "4228017d57a7c7ed36b9b82c51b1d4d8d29fbd12724644b8c1bde3b128b905e3",
+      "linkTitle": "Sudo backy.sh",
+      "unchangedContentSha256": "240d7aa2d9dedf4137cd28fab47a39f62df60a82f26f249d15c4b96b752470a0",
       "routeAliases": [
         "linux-privilege-escalation/sudoers/sudo-backysh-script---linux-privilege-escalation",
         "privesc/sudoers/sudo-backy.sh-script-linux-privilege-escalation",
         "privesc/sudoers/sudo-backysh-script---linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "Sudo backy.sh"
     },
     {
       "file": "privesc/sudoers/sudo-bbot-binary-linux-privilege-escalation.md",
       "title": "Sudo bbot Binary Abuse | Linux Privilege Escalation",
-      "linkTitle": "Sudo bbot Binary - Linux Privilege Escalation",
-      "unchangedContentSha256": "69ebe392ac10288fada3e139309217c0a41b5059977119fbcfa53aa261641244",
+      "linkTitle": "Sudo bbot",
+      "unchangedContentSha256": "3bbf4bce470ae6e4499ef787ae6ed45ad7a6b1d1c9494d4716a7b4a95f22f2ad",
       "routeAliases": [
         "linux-privilege-escalation/sudoers/sudo-bbot-binary---linux-privilege-escalation",
         "privesc/sudoers/sudo-bbot-binary---linux-privilege-escalation",
         "privesc/sudoers/sudo-bbot-binary-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "Sudo bbot"
     },
     {
       "file": "privesc/sudoers/sudo-bee-binary-linux-privilege-escalation.md",
       "title": "Sudo bee Binary Abuse | Linux Privilege Escalation",
-      "linkTitle": "Sudo bee Binary - Linux Privilege Escalation",
-      "unchangedContentSha256": "4293bae83f7a95cbff733aa792e6a7e9658c48bd2b43414d4fae37adb070d2d9",
+      "linkTitle": "Sudo bee",
+      "unchangedContentSha256": "70d0030c5a4ab742f7dd371952605109120100a3d53ebaa45a35c68278fdd57f",
       "routeAliases": [
         "linux-privilege-escalation/sudoers/sudo-bee-binary---linux-privilege-escalation",
         "privesc/sudoers/sudo-bee-binary---linux-privilege-escalation",
         "privesc/sudoers/sudo-bee-binary-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "Sudo bee"
     },
     {
       "file": "privesc/sudoers/sudo-double-symlink-linux-privilege-escalation.md",
       "title": "Sudo Double Symlink Abuse | Linux Privilege Escalation",
-      "linkTitle": "Sudo Double Symlink - Linux Privilege Escalation",
-      "unchangedContentSha256": "719e731eb2bee5ff377140fc45b9a3e9f6cebf420f07b8fe3560968554330379",
+      "linkTitle": "Sudo Double Symlink",
+      "unchangedContentSha256": "a95fbcef6894412a5944ab1351160f8f5190f7fb6f48f77452e216af04ea3509",
       "routeAliases": [
         "linux-privilege-escalation/sudoers/sudo-double-symlink---linux-privilege-escalation",
         "privesc/sudoers/sudo-double-symlink---linux-privilege-escalation",
         "privesc/sudoers/sudo-double-symlink-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "Sudo Double Symlink"
     },
     {
       "file": "privesc/sudoers/sudo-gitpython-linux-privilege-escalation.md",
       "title": "Sudo GitPython Abuse | Linux Privilege Escalation",
-      "linkTitle": "Sudo GitPython - Linux Privilege Escalation",
-      "unchangedContentSha256": "c2582c205e7bcaa8e950900fe4bb2633f642e445f2f260c8aa5e92d0abe2ffa8",
+      "linkTitle": "Sudo GitPython",
+      "unchangedContentSha256": "9c641663846a959dd9a0a7abfdd6474bd4ad4da66160bd247a58f365f613e4bb",
       "routeAliases": [
         "linux-privilege-escalation/sudoers/sudo-gitpython---linux-privilege-escalation",
         "privesc/sudoers/sudo-gitpython---linux-privilege-escalation",
         "privesc/sudoers/sudo-gitpython-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "Sudo GitPython"
     },
     {
       "file": "privesc/sudoers/sudo-go-linux-privilege-escalation.md",
       "title": "Sudo Go Abuse | Linux Privilege Escalation",
-      "linkTitle": "Sudo (Go) - Linux Privilege Escalation",
-      "unchangedContentSha256": "d22a72ba7833348db96059858e5b5b7f47ca26c026ce710f60c906a6d5d08f01",
+      "linkTitle": "Sudo Go",
+      "unchangedContentSha256": "6c68c0226048f3448e58251314ece300abff6c503e0fcf407a062f7658422987",
       "routeAliases": [
         "linux-privilege-escalation/sudoers/sudo-go---linux-privilege-escalation",
         "privesc/sudoers/sudo-go---linux-privilege-escalation",
         "privesc/sudoers/sudo-go-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "Sudo Go"
     },
     {
       "file": "privesc/sudoers/sudo-iptables-linux-privilege-escalation.md",
       "title": "Sudo iptables Abuse | Linux Privilege Escalation",
-      "linkTitle": "Sudo iptables - Linux Privilege Escalation",
-      "unchangedContentSha256": "982ac3aadd04e91488bf10638a21f3f756016594c8921df4001355b2dc6e6ace",
+      "linkTitle": "Sudo iptables",
+      "unchangedContentSha256": "ef0c418b53f820a92fb820981356376553b325982faa883a1333ddfef629030d",
       "routeAliases": [
         "linux-privilege-escalation/sudoers/sudo-iptables---linux-privilege-escalation",
         "privesc/sudoers/sudo-iptables---linux-privilege-escalation",
         "privesc/sudoers/sudo-iptables-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "Sudo iptables"
     },
     {
       "file": "privesc/sudoers/sudo-journalctl-linux-privilege-escalation.md",
       "title": "Sudo journalctl Abuse | Linux Privilege Escalation",
-      "linkTitle": "Sudo journalctl - Linux Privilege Escalation",
-      "unchangedContentSha256": "25a759bbb1a5d6b9c8ccfeb56e696a0d3cdbd438f9442d454c5e4236a811eb62",
+      "linkTitle": "Sudo journalctl",
+      "unchangedContentSha256": "442da66dbe58999ee287749e8c2f7f488d9078b74caa9e0b839690a9c92d78cd",
       "routeAliases": [
         "linux-privilege-escalation/sudoers/sudo-journalctl---linux-privilege-escalation",
         "privesc/sudoers/sudo-journalctl---linux-privilege-escalation",
         "privesc/sudoers/sudo-journalctl-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "Sudo journalctl"
     },
     {
       "file": "privesc/sudoers/sudo-knife-linux-privilege-escalation.md",
       "title": "Sudo Knife Abuse | Linux Privilege Escalation",
-      "linkTitle": "Sudo (Knife) - Linux Privilege Escalation",
-      "unchangedContentSha256": "d9bd29f757ed31f4746d69ec2fe64dd476b3c8c9311d65ff5a2985103f6af41f",
+      "linkTitle": "Sudo knife",
+      "unchangedContentSha256": "7130e19a9fe92880764e244af7f5bad09a0a09c64eced5a1c3476f9a09e58fb0",
       "routeAliases": [
         "linux-privilege-escalation/sudoers/sudo-knife---linux-privilege-escalation",
         "privesc/sudoers/sudo-knife---linux-privilege-escalation",
         "privesc/sudoers/sudo-knife-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "Sudo knife"
     },
     {
       "file": "privesc/sudoers/sudo-metasploit-linux-privilege-escalation.md",
       "title": "Sudo Metasploit Abuse | Linux Privilege Escalation",
-      "linkTitle": "Sudo (Metasploit) - Linux Privilege Escalation",
-      "unchangedContentSha256": "cb231857d67ca4b5a9f72daa28e10edaf9deefa394db8f97d2a25d85b2875d33",
+      "linkTitle": "Sudo Metasploit",
+      "unchangedContentSha256": "d4714f5db2d358d8f735be19cbbf01709a1ddd01d305f78f1d19d3e5cab32bf5",
       "routeAliases": [
         "linux-privilege-escalation/sudoers/sudo-metasploit---linux-privilege-escalation",
         "privesc/sudoers/sudo-metasploit---linux-privilege-escalation",
         "privesc/sudoers/sudo-metasploit-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "Sudo Metasploit"
     },
     {
       "file": "privesc/sudoers/sudo-missing-file-linux-privilege-escalation.md",
       "title": "Sudo Missing File Abuse | Linux Privilege Escalation",
-      "linkTitle": "Sudo Missing File - Linux Privilege Escalation",
-      "unchangedContentSha256": "bd47d0b025422d16e5938b5172212ab34aa876b0208224649322f65085ff23d7",
+      "linkTitle": "Sudo Missing File",
+      "unchangedContentSha256": "2c1471caa69dd569fb8d4f4d0007a2b95f8c229aae140ceb43cc3ad4b2882ef8",
       "routeAliases": [
         "linux-privilege-escalation/sudoers/sudo-missing-file---linux-privilege-escalation",
         "privesc/sudoers/sudo-missing-file---linux-privilege-escalation",
         "privesc/sudoers/sudo-missing-file-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "Sudo Missing File"
     },
     {
       "file": "privesc/sudoers/sudo-mosh-server-linux-privilege-escalation.md",
       "title": "Sudo mosh-server Abuse | Linux Privilege Escalation",
-      "linkTitle": "Sudo (Mosh-Server) - Linux Privilege Escalation",
-      "unchangedContentSha256": "6aef118289f3eb51d7c70b2d5649fc6184be7f9a868841d2d93ee44bb1a5348c",
+      "linkTitle": "Sudo mosh-server",
+      "unchangedContentSha256": "967189df51913c9bc0bc92ac4147cd832437de995dcff59165b5bb4f93b5457e",
       "routeAliases": [
         "linux-privilege-escalation/sudoers/sudo-mosh-server---linux-privilege-escalation",
         "privesc/sudoers/sudo-mosh-server---linux-privilege-escalation",
         "privesc/sudoers/sudo-mosh-server-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "Sudo mosh-server"
     },
     {
       "file": "privesc/sudoers/sudo-nmap-linux-privilege-escalation.md",
       "title": "Sudo Nmap Abuse | Linux Privilege Escalation",
-      "linkTitle": "Sudo (Nmap) - Linux Privilege Escalation",
-      "unchangedContentSha256": "8aa4469fb280861f90934a07f4b087ccebd7209d46fc019ef17c5bb4d66debf3",
+      "linkTitle": "Sudo nmap",
+      "unchangedContentSha256": "ff1bb7b8dde5e3e9efcdc021aa90d3714379469602f752b0e6941841e59eac45",
       "routeAliases": [
         "linux-privilege-escalation/sudoers/sudo-nmap---linux-privilege-escalation",
         "privesc/sudoers/sudo-nmap---linux-privilege-escalation",
         "privesc/sudoers/sudo-nmap-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "Sudo nmap"
     },
     {
       "file": "privesc/sudoers/sudo-perl-linux-privilege-escalation.md",
       "title": "Sudo Perl Abuse | Linux Privilege Escalation",
-      "linkTitle": "Sudo (Perl) - Linux Privilege Escalation",
-      "unchangedContentSha256": "423fc696f6ece9343f0596a503f063ff10ff6a91a9e48864b49df3f418165234",
+      "linkTitle": "Sudo perl",
+      "unchangedContentSha256": "14a9eaad9a3fc63be615e1ad97aa7d962a3e1646b216f4fba248e17f69ec0c9a",
       "routeAliases": [
         "linux-privilege-escalation/sudoers/sudo-perl---linux-privilege-escalation",
         "privesc/sudoers/sudo-perl---linux-privilege-escalation",
         "privesc/sudoers/sudo-perl-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "Sudo perl"
     },
     {
       "file": "privesc/sudoers/sudo-su-linux-privilege-escalation.md",
       "title": "Sudo su Permissions | Linux Privilege Escalation",
-      "linkTitle": "Sudo su - Linux Privilege Escalation",
-      "unchangedContentSha256": "95224054977284e7dff3444abc36fe1d228bc55885c6052e27d36c82ea707c5e",
+      "linkTitle": "Sudo su",
+      "unchangedContentSha256": "50310e6b4bbfa08af8ceb2b34b70764bd8a69af983fc75ebe2ba237095ff0abc",
       "routeAliases": [
         "linux-privilege-escalation/sudoers/sudo-su---linux-privilege-escalation",
         "privesc/sudoers/sudo-su---linux-privilege-escalation",
         "privesc/sudoers/sudo-su-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "Sudo su"
     },
     {
       "file": "privesc/sudoers/sudo-version-vulnerabilities-linux-privilege-escalation/README.md",
       "title": "Sudo Vulnerabilities: CVE-2019-14287 and CVE-2025-32463",
       "linkTitle": "Sudo Version Vulnerabilities - Linux Privilege Escalation",
-      "unchangedContentSha256": "7a74d814f9b71b8ff4b0f145f0f96f0dce0ba53733db5eca298dce6f293a75a8",
+      "unchangedContentSha256": "84244dd5df32b0b0163d89b15163b7c317b841ff551e2c6c242b8f1daf6642b8",
       "routeAliases": [
         "linux-privilege-escalation/sudoers/sudo-version-vulnerabilities---linux-privilege-escalation",
         "privesc/sudoers/sudo-version-vulnerabilities---linux-privilege-escalation",
         "privesc/sudoers/sudo-version-vulnerabilities-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "Sudo Version Vulnerabilities - Linux Privilege Escalation"
     },
     {
       "file": "privesc/sudoers/sudo-version-vulnerabilities-linux-privilege-escalation/sudo-version-1.8.27-cve-2019-14287.md",
       "title": "sudo 1.8.27 CVE-2019-14287 | Linux Privilege Escalation",
       "linkTitle": "sudo 1.8.27 CVE-2019-14287",
-      "unchangedContentSha256": "64649c0b0090a1f520e20be2e46c1a2cd6eb3caa4cc1f98f725e453e2f46fb35",
+      "unchangedContentSha256": "31a214e77114c755da59d7ae07bc6651f3eea38807935fba1844659af3cf7960",
       "routeAliases": [
         "linux-privilege-escalation/sudoers/sudo-version-vulnerabilities---linux-privilege-escalation/sudo-1827-cve-2019-14287",
         "privesc/sudoers/sudo-version-vulnerabilities---linux-privilege-escalation/sudo-1827-cve-2019-14287",
         "privesc/sudoers/sudo-version-vulnerabilities-linux-privilege-escalation/sudo-version-1.8.27-cve-2019-14287"
-      ]
+      ],
+      "displayTitle": "sudo 1.8.27 CVE-2019-14287"
     },
     {
       "file": "privesc/sudoers/sudo-version-vulnerabilities-linux-privilege-escalation/sudo-version-1.9.17-cve-2025-32463.md",
       "title": "sudo 1.9.17 CVE-2025-32463 | Linux Privilege Escalation",
       "linkTitle": "sudo 1.9.17 CVE-2025-32463",
-      "unchangedContentSha256": "afaaef7c004a549cc5779ddb079d87ef55fc55f96608b40b4ccf31ff602d7a96",
+      "unchangedContentSha256": "ca5f9cbd22fd0013cd3f637f472109731016fb814f23cf99377d9ac642ce4802",
       "routeAliases": [
         "linux-privilege-escalation/sudoers/sudo-version-vulnerabilities---linux-privilege-escalation/sudo-1917-cve-2025-32463",
         "privesc/sudoers/sudo-version-vulnerabilities---linux-privilege-escalation/sudo-1917-cve-2025-32463",
         "privesc/sudoers/sudo-version-vulnerabilities-linux-privilege-escalation/sudo-version-1.9.17-cve-2025-32463"
-      ]
+      ],
+      "displayTitle": "sudo 1.9.17 CVE-2025-32463"
     },
     {
       "file": "privesc/suid/README.md",
       "title": "SUID Binary Abuse: Enumeration and Linux Privilege Escalation",
       "linkTitle": "SUID",
-      "unchangedContentSha256": "9f56d921881c2458b136e85f5c09f18c770a7ba4297e394ec20816e5b7289492",
+      "unchangedContentSha256": "52c53bcd9ece035403e625b0353af85df280da75e10e3e39c6ce866c3941868c",
       "routeAliases": [
         "linux-privilege-escalation/suid",
         "privesc/suid"
-      ]
+      ],
+      "displayTitle": "SUID"
     },
     {
       "file": "privesc/suid/suid-backup-binary-linux-privilege-escalation.md",
       "title": "SUID Backup Binary Abuse | Linux Privilege Escalation",
-      "linkTitle": "SUID Binary (Backup) - Linux Privilege Escalation",
-      "unchangedContentSha256": "4bdb5f5f555dcc14dcd50df4f936aba59bf79e1e9cf52cb7599a20e4dfaf521f",
+      "linkTitle": "SUID Backup",
+      "unchangedContentSha256": "3f6a5af45911f467b8af9e0766d7cf9a0a6edd1e42523a581c6521c1e18fe9d1",
       "routeAliases": [
         "linux-privilege-escalation/suid/suid-binary-backup---linux-privilege-escalation",
         "privesc/suid/suid-backup-binary-linux-privilege-escalation",
         "privesc/suid/suid-binary-backup---linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "SUID Backup"
     },
     {
       "file": "privesc/suid/suid-base64-linux-privilege-escalation.md",
       "title": "SUID Base64 File Reads | Linux Privilege Escalation",
-      "linkTitle": "SUID (Base64) - Linux Privilege Escalation",
-      "unchangedContentSha256": "b3ccad226f8d545f0e47765cf9d05b3c97771120b80797fbbe879b0bc5c35960",
+      "linkTitle": "SUID Base64",
+      "unchangedContentSha256": "cda1e81297ce698c1de1a118d8f551fa2b0f5d218b12aa627d733925f1798451",
       "routeAliases": [
         "linux-privilege-escalation/suid/suid-base64---linux-privilege-escalation",
         "privesc/suid/suid-base64---linux-privilege-escalation",
         "privesc/suid/suid-base64-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "SUID Base64"
     },
     {
       "file": "privesc/suid/suid-core-dump-opt-count-linux-privilege-escalation.md",
       "title": "SUID /opt/count Core Dump Analysis | Linux Privilege Escalation",
-      "linkTitle": "SUID Core Dump /opt/count - Linux Privilege Escalation",
-      "unchangedContentSha256": "6b22163cc27d89b1b2cc608c9f446c7143bbdfe654da159201ceac5e7a41866e",
+      "linkTitle": "SUID Core Dump",
+      "unchangedContentSha256": "05658bc12d2c3e85030bda1a655f60856a5e82359040315e43210cbfe6c95a04",
       "routeAliases": [
         "linux-privilege-escalation/suid/suid-core-dump-optcount---linux-privilege-escalation",
         "privesc/suid/suid-core-dump-opt-count-linux-privilege-escalation",
         "privesc/suid/suid-core-dump-optcount---linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "SUID Core Dump"
     },
     {
       "file": "privesc/suid/suid-enlightenment-linux-privilege-escalation.md",
       "title": "SUID Enlightenment Abuse | Linux Privilege Escalation",
-      "linkTitle": "SUID (Enlightenment) – Linux Privilege Escalation",
-      "unchangedContentSha256": "c0bf0649f95c9884ca3ec44802f731091d68fa7546063399fb0a9f78321bd7cf",
+      "linkTitle": "SUID Enlightenment",
+      "unchangedContentSha256": "f19b9c460353aff834311434094cb75fe237e65caed3cd55aa3f2a222563df2d",
       "routeAliases": [
         "linux-privilege-escalation/suid/suid-enlightenment-linux-privilege-escalation",
         "privesc/suid/suid-enlightenment-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "SUID Enlightenment"
     },
     {
       "file": "privesc/suid/suid-missing-file-linux-privilege-escalation.md",
       "title": "SUID Missing File Abuse | Linux Privilege Escalation",
-      "linkTitle": "SUID Missing File - Linux Privilege Escalation",
-      "unchangedContentSha256": "fc5dd81af4b9d0d38512a07695f7673d489ea37edd9dca5598345beb316a48cf",
+      "linkTitle": "SUID Missing File",
+      "unchangedContentSha256": "b3cf5ed1234dd81f76708a5ad65fa5648c7b674e8a74e7d439d4c410281bee02",
       "routeAliases": [
         "linux-privilege-escalation/suid/suid-missing-file---linux-privilege-escalation",
         "privesc/suid/suid-missing-file---linux-privilege-escalation",
         "privesc/suid/suid-missing-file-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "SUID Missing File"
     },
     {
       "file": "privesc/suid/suid-nmap-linux-privilege-escalation.md",
       "title": "SUID Nmap Abuse | Linux Privilege Escalation",
-      "linkTitle": "SUID (Nmap) - Linux Privilege Escalation",
-      "unchangedContentSha256": "77210c72adde9d5a9211f8fa7efc989d166f9e6d9ab9219f2025bdd9cde9d631",
+      "linkTitle": "SUID nmap",
+      "unchangedContentSha256": "f68e3231af54d0e9d8520ea16e268e721cbcc22051a8a73a2e819ca6af702be4",
       "routeAliases": [
         "linux-privilege-escalation/suid/suid-nmap---linux-privilege-escalation",
         "privesc/suid/suid-nmap---linux-privilege-escalation",
         "privesc/suid/suid-nmap-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "SUID nmap"
     },
     {
       "file": "privesc/suid/suid-php-linux-privilege-escalation.md",
       "title": "SUID PHP Abuse | Linux Privilege Escalation",
-      "linkTitle": "SUID (PHP) - Linux Privilege Escalation",
-      "unchangedContentSha256": "416642fb15741044ee50d0f179ef13c6ced7292b519a85951b91280c26eb6bb8",
+      "linkTitle": "SUID PHP",
+      "unchangedContentSha256": "a954fa24736077858509127d1bb5ca02c2d5c4250bd547d1d03b279cfe3b0f83",
       "routeAliases": [
         "linux-privilege-escalation/suid/suid-php---linux-privilege-escalation",
         "privesc/suid/suid-php---linux-privilege-escalation",
         "privesc/suid/suid-php-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "SUID PHP"
     },
     {
       "file": "privesc/suid/suid-pkexec-linux-privilege-escalation.md",
       "title": "SUID pkexec Abuse | Linux Privilege Escalation",
-      "linkTitle": "SUID (Pkexec) - Linux Privilege Escalation",
-      "unchangedContentSha256": "51cd6eea90659dc09a5cb61a2d11e62a915bdd2078af14e1f96a2a20d6091d8d",
+      "linkTitle": "SUID pkexec",
+      "unchangedContentSha256": "6199b357732705fe780521f792bcdf98399d9dd4e097f97f04958f5fc0733be9",
       "routeAliases": [
         "linux-privilege-escalation/suid/suid-pkexec---linux-privilege-escalation",
         "privesc/suid/suid-pkexec---linux-privilege-escalation",
         "privesc/suid/suid-pkexec-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "SUID pkexec"
     },
     {
       "file": "privesc/suid/suid-screen-linux-privilege-escalation.md",
       "title": "SUID screen Abuse | Linux Privilege Escalation",
-      "linkTitle": "SUID screen - Linux Privilege Escalation",
-      "unchangedContentSha256": "5ae3401e59fca797c1c8e4b9971846106e3c0d245c802511c3141dc63f7a1f78",
+      "linkTitle": "SUID screen",
+      "unchangedContentSha256": "9f3dbea1032de224be6f2117579ab0f640af46453b21043a46e2d027826b81a8",
       "routeAliases": [
         "linux-privilege-escalation/suid/suid-screen---linux-privilege-escalation",
         "privesc/suid/suid-screen---linux-privilege-escalation",
         "privesc/suid/suid-screen-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "SUID screen"
     },
     {
       "file": "privesc/user-groups/adm-group-linux-privilege-escalation.md",
       "title": "adm Group Log Access | Linux Privilege Escalation",
-      "linkTitle": "adm Group Log Access - Linux Privilege Escalation",
-      "unchangedContentSha256": "a7ca46842e67ebfbe870b555b51905868a49e9c937ab3d5e17f0cb0b5104859a",
+      "linkTitle": "adm Group",
+      "unchangedContentSha256": "777a979861f84eeb8d7d3ba6783872e0275efc79c05decc7bf1991914836f14e",
       "routeAliases": [
         "linux-privilege-escalation/user-groups/adm-group-log-access---linux-privilege-escalation",
         "privesc/user-groups/adm-group-linux-privilege-escalation",
         "privesc/user-groups/adm-group-log-access---linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "adm Group"
     },
     {
       "file": "privesc/user-groups/docker-group-linux-privilege-escalation.md",
       "title": "docker Group Abuse | Linux Privilege Escalation",
-      "linkTitle": "docker Group Abuse - Linux Privilege Escalation",
-      "unchangedContentSha256": "4e63919361b1a4033be124aaa3516879e32cd33f35be5aa8238472144e32de57",
+      "linkTitle": "docker Group",
+      "unchangedContentSha256": "594dea4c327ec9ffd80e728e98dd0e35b1a1a2bb08ce02315df7baefb1069192",
       "routeAliases": [
         "linux-privilege-escalation/user-groups/docker-group-abuse---linux-privilege-escalation",
         "privesc/user-groups/docker-group-abuse---linux-privilege-escalation",
         "privesc/user-groups/docker-group-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "docker Group"
     },
     {
       "file": "privesc/user-groups/lxd-group-linux-privilege-escalation.md",
       "title": "lxd Group Abuse | Linux Privilege Escalation",
-      "linkTitle": "lxd Group Abuse - Linux Privilege Escalation",
-      "unchangedContentSha256": "b22b6cf7d56f067a3b6e40ffcd1da00fe69f9801506753f6e6ba299fcaee3d24",
+      "linkTitle": "lxd Group",
+      "unchangedContentSha256": "a4251f7d4615d4235b858dc023d27adda93937b81e30dd03f5613aa8f1980a7f",
       "routeAliases": [
         "linux-privilege-escalation/user-groups/lxd-group-abuse---linux-privilege-escalation",
         "privesc/user-groups/lxd-group-abuse---linux-privilege-escalation",
         "privesc/user-groups/lxd-group-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "lxd Group"
     },
     {
       "file": "privesc/user-groups/proxy-group-linux-privilege-escalation.md",
       "title": "proxy Group Abuse | Linux Privilege Escalation",
-      "linkTitle": "proxy Group Abuse - Linux Privilege Escalation",
-      "unchangedContentSha256": "96145c49d09f5b82224ff447ce0b9a5f045afa0a6d4316a7680f0c7232955ce5",
+      "linkTitle": "proxy Group",
+      "unchangedContentSha256": "eb2e5049c2fda13838650969aa8ec1bfffdd9a61b893ac2dff61abddb66ef237",
       "routeAliases": [
         "linux-privilege-escalation/user-groups/proxy-group-abuse---linux-privilege-escalation",
         "privesc/user-groups/proxy-group-abuse---linux-privilege-escalation",
         "privesc/user-groups/proxy-group-linux-privilege-escalation"
-      ]
+      ],
+      "displayTitle": "proxy Group"
     },
     {
       "file": "privesc/user-groups/README.md",
       "title": "Linux Group Privileges: Docker, LXD, adm and proxy Abuse",
       "linkTitle": "User Groups",
-      "unchangedContentSha256": "d70978957291df1e61a7579d5cb6896247abb94da05e42a1fff9bcfa6c0bde50",
+      "unchangedContentSha256": "f2d198306c70c1b4ba5d0d35c21e5acd0e4c1bad6320b9e11126aaacd640ef18",
       "routeAliases": [
         "linux-privilege-escalation/user-groups",
         "privesc/user-groups"
-      ]
+      ],
+      "displayTitle": "User Groups"
     }
-  ]
+  ],
+  "presentation": "SEO titles remain in metadata; displayTitle is used for the H1, navigation and cards. The generated page header is hidden."
 }

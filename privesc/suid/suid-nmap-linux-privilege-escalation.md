@@ -3,9 +3,12 @@ title: "SUID Nmap Abuse | Linux Privilege Escalation"
 description: >-
   SUID (Nmap) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: id-card
+layout:
+  title:
+    visible: false
 ---
 
-# SUID Nmap Abuse | Linux Privilege Escalation
+# SUID nmap
 
 ## What It Is
 

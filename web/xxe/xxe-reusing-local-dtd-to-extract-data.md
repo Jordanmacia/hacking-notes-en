@@ -6,7 +6,7 @@ icon: file-code
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# XXE Reusing a Local DTD to Extract Data | PortSwigger
+# XXE Reusing a Local DTD to Extract Data
 
 ### Exploiting XXE to Retrieve Data by Repurposing a Local DTD
 

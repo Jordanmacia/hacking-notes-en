@@ -6,7 +6,7 @@ icon: brackets-curly
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# SSTI Information Disclosure via Python User Objects | PortSwigger
+# SSTI Information Disclosure via Python User Objects
 
 ### Server-side Template Injection with Information Disclosure via User-supplied Objects
 

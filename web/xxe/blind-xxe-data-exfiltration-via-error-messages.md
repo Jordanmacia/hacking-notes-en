@@ -6,7 +6,7 @@ icon: file-code
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# XXE Blind Data Filtering via Error Messages | PortSwigger
+# XXE Blind Data Filtering via Error Messages
 
 ### Exploiting Blind XXE to Retrieve Data via Error Messages
 

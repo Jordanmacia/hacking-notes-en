@@ -8,7 +8,7 @@ icon: id-card
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# JWT Algorithm Confusion Without an Exposed Public Key | PortSwigger
+# JWT Authentication Bypass via Algorithm Confusion without Exposed Public Key
 
 ### JWT Authentication Bypass via Algorithm Confusion with No Exposed Key
 

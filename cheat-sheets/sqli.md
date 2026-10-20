@@ -6,7 +6,7 @@ icon: database
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# SQL Injection Cheat Sheet: Detection, UNION and Blind SQLi
+# SQLi
 
 ## SQL Injection Payloads & Filter Bypass — Cheat Sheet
 

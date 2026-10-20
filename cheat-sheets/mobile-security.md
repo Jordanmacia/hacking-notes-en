@@ -6,7 +6,7 @@ icon: mobile-screen-button
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Mobile Security Cheat Sheet: Android, iOS, Frida and Objection
+# Mobile Security
 
 ## Mobile Security — Cheat Sheet
 

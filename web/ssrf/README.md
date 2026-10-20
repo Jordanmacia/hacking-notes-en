@@ -7,7 +7,7 @@ icon: server
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -33,7 +33,7 @@ tags:
   - and-shellshock-based-exfiltration
 ---
 
-# PortSwigger SSRF Labs: Internal Services and Filter Bypasses
+# SSRF
 
 SSRF notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

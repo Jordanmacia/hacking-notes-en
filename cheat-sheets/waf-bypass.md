@@ -6,7 +6,7 @@ icon: shield-halved
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# WAF Bypass Cheat Sheet: Encoding and Payload Variations
+# WAF Bypass
 
 ## WAF Bypass — Cheat Sheet
 

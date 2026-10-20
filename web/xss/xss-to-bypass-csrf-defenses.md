@@ -6,7 +6,7 @@ icon: code
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# XSS to Bypass CSRF Defenses | PortSwigger
+# XSS to Bypass CSRF Defenses
 
 ### Exploiting XSS to Bypass CSRF Defenses
 

@@ -1,9 +1,14 @@
 ---
 title: "Server-Side Attacks and Web Exploitation | HTB Academy"
+description: >-
+  HTB Academy server-side attack notes covering SSRF, template injection, server-side includes and XSLT injection vulnerabilities.
 icon: cube
+layout:
+  title:
+    visible: false
 ---
 
-# Server-Side Attacks and Web Exploitation | HTB Academy
+# Server-side Attacks
 
 <details>
 

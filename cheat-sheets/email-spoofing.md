@@ -6,7 +6,7 @@ icon: envelope
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Email Spoofing Cheat Sheet: SPF, DKIM, DMARC and SMTP Tests
+# Email Spoofing
 
 {% hint style="info" %}
 **What is Email Spoofing?**

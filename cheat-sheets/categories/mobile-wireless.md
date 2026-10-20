@@ -8,7 +8,7 @@ icon: wifi
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -27,7 +27,7 @@ layout:
     visible: true
 ---
 
-# Mobile & Wireless Security Cheat Sheets
+# Mobile & Wireless
 
 Browse mobile application and wireless security testing cheat sheets. Find practical commands, payloads and workflows for Android, iOS and Wi-Fi penetration testing, including app analysis, traffic interception, runtime instrumentation and WPA/WPA2 authentication assessment.
 

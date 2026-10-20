@@ -6,7 +6,7 @@ icon: wifi
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Wi-Fi Security Cheat Sheet: WPA Handshakes, PMKID and WPS
+# Wi-Fi
 
 {% hint style="info" %}
 **What is Wi-Fi?**

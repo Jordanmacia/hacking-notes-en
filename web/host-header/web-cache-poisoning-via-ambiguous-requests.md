@@ -6,7 +6,7 @@ icon: globe
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Web Cache Poisoning via Ambiguous Requests | PortSwigger
+# Web Cache Poisoning via Ambiguous Requests
 
 ### Web Cache Poisoning via Ambiguous Requests
 

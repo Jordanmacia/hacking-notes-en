@@ -7,7 +7,7 @@ icon: magnifying-glass
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -26,7 +26,7 @@ layout:
     visible: true
 ---
 
-# Reconnaissance & Enumeration Cheat Sheets
+# Reconnaissance & Enumeration
 
 Use these cybersecurity reconnaissance and enumeration cheat sheets to map an authorized target's attack surface. Find practical commands and workflows for subdomain discovery, DNS enumeration, web content discovery, parameter testing, OSINT and network-service enumeration.
 

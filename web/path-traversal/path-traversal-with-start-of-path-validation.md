@@ -6,7 +6,7 @@ icon: folder-tree
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Path Traversal with Start-of-Path Validation | PortSwigger
+# Path Traversal with Start-of-Path Validation
 
 ### File Path Traversal, Validation of Start of Path
 

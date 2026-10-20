@@ -1,9 +1,14 @@
 ---
 title: "Access HackTheBox Writeup: FTP, PST Analysis and DPAPI Credentials"
+description: >-
+  Access HackTheBox writeup covering FTP enumeration, Microsoft Access and PST extraction, Windows stored credentials and DPAPI recovery.
 icon: windows
+layout:
+  title:
+    visible: false
 ---
 
-# Access HackTheBox Writeup: FTP, PST Analysis and DPAPI Credentials
+# Access
 
 {% embed url="https://app.hackthebox.com/machines/Access" %}
 

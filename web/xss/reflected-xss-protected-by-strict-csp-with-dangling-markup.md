@@ -8,7 +8,7 @@ icon: code
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Reflected XSS: Strict CSP and Dangling Markup | PortSwigger
+# Reflected XSS Protected by a Very Strict CSP Attack by Dangling Markup
 
 ### Reflected XSS Protected by Very Strict CSP, with Dangling Markup Attack
 

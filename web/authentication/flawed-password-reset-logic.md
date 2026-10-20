@@ -6,7 +6,7 @@ icon: key
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Flawed Logic in Password Reset | PortSwigger
+# Flawed Logic in Password Reset
 
 ### Password Reset Broken Logic
 

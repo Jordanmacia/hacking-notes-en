@@ -15,7 +15,7 @@ tags:
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -32,7 +32,7 @@ layout:
     visible: true
 ---
 
-# Linux Permissions Calculator: chmod, Octal Modes and Special Bits
+# Linux Permissions Calculator
 
 Search an octal mode such as `755`, `644`, `600`, `4755`, or a symbolic mode such as `rwxr-xr-x` to convert permissions and understand impact.
 

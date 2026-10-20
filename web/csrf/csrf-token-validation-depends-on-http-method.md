@@ -6,7 +6,7 @@ icon: repeat
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# CSRF with Token Validation Based on HTTP Method | PortSwigger
+# CSRF with Token Validation Based on HTTP Method
 
 ### CSRF Where Token Validation Depends on Request Method
 

@@ -6,7 +6,7 @@ icon: circle-nodes
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# gRPC Security Cheat Sheet: Reflection, Metadata and Fuzzing
+# gRPC Security
 
 ## gRPC Security — Cheat Sheet
 

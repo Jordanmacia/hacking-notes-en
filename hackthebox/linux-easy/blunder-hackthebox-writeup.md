@@ -8,7 +8,7 @@ icon: linux
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -37,7 +37,7 @@ tags:
   - privilege-escalation
 ---
 
-# Blunder HackTheBox Writeup: Bludit Exploitation and IP Filter Bypass
+# Blunder
 
 {% embed url="https://app.hackthebox.com/machines/Blunder" %}
 

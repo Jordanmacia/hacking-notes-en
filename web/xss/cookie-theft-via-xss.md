@@ -6,7 +6,7 @@ icon: code
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Cookie Theft via XSS | PortSwigger
+# Cookie Theft via XSS
 
 ### Exploiting Cross-site Scripting to Steal Cookies
 

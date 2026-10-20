@@ -7,7 +7,7 @@ icon: id-card
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -34,7 +34,7 @@ tags:
   - and-signature-validation-flaws
 ---
 
-# PortSwigger JWT Labs: Signatures, Keys and Authentication Bypasses
+# JWT Attacks
 
 JWT Attacks notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

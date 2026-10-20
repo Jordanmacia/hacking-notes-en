@@ -6,7 +6,7 @@ icon: key
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Password Recovery Cheat Sheet: Hashes, Keys and Encrypted Files
+# Password Recovery
 
 ## Password Recovery — Cheat Sheet
 

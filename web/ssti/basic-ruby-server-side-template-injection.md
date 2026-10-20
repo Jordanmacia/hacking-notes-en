@@ -6,7 +6,7 @@ icon: brackets-curly
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Basic Ruby Server-Side Template Injection | PortSwigger
+# Basic Ruby Server-Side Template Injection
 
 ### Basic Server-side Template Injection
 

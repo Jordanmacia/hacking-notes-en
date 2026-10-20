@@ -6,7 +6,7 @@ icon: database
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Error-Based SQL Injection | PortSwigger
+# Error-Based SQL Injection
 
 ### Visible Error-based SQL Injection
 

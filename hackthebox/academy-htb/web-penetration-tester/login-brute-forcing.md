@@ -1,9 +1,14 @@
 ---
 title: "Login Brute Forcing and Password Attacks | HTB Academy"
+description: >-
+  HTB Academy login testing notes covering HTTP authentication, web forms, SSH and FTP password attacks with Hydra and Medusa.
 icon: cube
+layout:
+  title:
+    visible: false
 ---
 
-# Login Brute Forcing and Password Attacks | HTB Academy
+# Login Brute Forcing
 
 <details>
 

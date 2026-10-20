@@ -3,9 +3,12 @@ title: "Writable Python Cron Scripts | Linux Privilege Escalation"
 description: >-
   Cron Jobs - Modified Script (Python) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: clock
+layout:
+  title:
+    visible: false
 ---
 
-# Writable Python Cron Scripts | Linux Privilege Escalation
+# Python Cron Script
 
 ## What It Is
 

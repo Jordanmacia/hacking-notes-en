@@ -8,7 +8,7 @@ icon: linux
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -41,7 +41,7 @@ tags:
   - privilege-escalation
 ---
 
-# Sea HackTheBox Writeup: WonderCMS XSS and Port Forwarding
+# Sea
 
 {% embed url="https://app.hackthebox.com/machines/Sea" %}
 

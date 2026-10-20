@@ -6,7 +6,7 @@ icon: code
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# XSS with Blocked Events and href Attributes | PortSwigger
+# XSS with Blocked Events and href Attributes
 
 ### Reflected XSS with Event Handlers and href Attributes Blocked
 

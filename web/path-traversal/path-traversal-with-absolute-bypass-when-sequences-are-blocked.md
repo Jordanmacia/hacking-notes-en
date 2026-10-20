@@ -8,7 +8,7 @@ icon: folder-tree
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Path Traversal: Absolute Paths Bypass Blocked Sequences | PortSwigger
+# Path Traversal with Absolute Bypass When Sequences Are Blocked
 
 ### File Path Traversal, Traversal Sequences Blocked with Absolute Path Bypass
 

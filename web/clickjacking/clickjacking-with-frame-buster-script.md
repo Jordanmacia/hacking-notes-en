@@ -6,7 +6,7 @@ icon: arrow-pointer
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Clickjacking with Anti Frame Script | PortSwigger
+# Clickjacking with Anti Frame Script
 
 ### Clickjacking with a Frame Buster Script
 

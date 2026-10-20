@@ -6,7 +6,7 @@ icon: server
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Blind SSRF with Out-of-Band Detection | PortSwigger
+# Blind SSRF with Out-of-Band Detection
 
 ### Blind SSRF with Out-of-band Detection
 

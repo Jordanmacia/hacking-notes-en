@@ -3,9 +3,12 @@ title: "gzip PATH Hijacking | Linux Privilege Escalation"
 description: >-
   PATH Hijacking (gzip) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: route
+layout:
+  title:
+    visible: false
 ---
 
-# gzip PATH Hijacking | Linux Privilege Escalation
+# gzip PATH Hijacking
 
 ## What It Is
 

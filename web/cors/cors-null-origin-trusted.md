@@ -6,7 +6,7 @@ icon: shuffle
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# CORS Null Origin Trusted | PortSwigger
+# CORS Null Origin Trusted
 
 ### CORS Vulnerability with Trusted Null Origin
 

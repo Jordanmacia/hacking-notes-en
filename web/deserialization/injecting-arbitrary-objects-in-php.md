@@ -6,7 +6,7 @@ icon: box-open
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Injecting Arbitrary Objects in PHP | PortSwigger
+# Injecting Arbitrary Objects in PHP
 
 ### Arbitrary Object Injection in PHP
 

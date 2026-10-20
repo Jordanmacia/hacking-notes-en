@@ -6,7 +6,7 @@ icon: ban
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# CSP Bypass Cheat Sheet: Nonces, Allowlists and Script Gadgets
+# CSP Bypass
 
 ## CSP Bypass — Cheat Sheet
 

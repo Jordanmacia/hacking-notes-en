@@ -8,7 +8,7 @@ icon: shield-halved
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Web Cache Deception via Origin Server-Side Normalization | PortSwigger
+# Web Cache Deception via Origin Server-Side Normalization
 
 ### Exploiting Origin Server Normalization for Web Cache Deception
 

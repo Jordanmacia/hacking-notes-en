@@ -6,7 +6,7 @@ icon: diagram-project
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# GraphQL Cached Endpoint Discovery | PortSwigger
+# GraphQL Cached Endpoint Discovery
 
 ### Finding a Hidden GraphQL Endpoint
 

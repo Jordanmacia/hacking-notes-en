@@ -8,7 +8,7 @@ icon: windows
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -36,7 +36,7 @@ tags:
   - privilege-escalation
 ---
 
-# Driver HackTheBox Writeup: SCF Credential Capture and PrintNightmare
+# Driver
 
 {% embed url="https://app.hackthebox.com/machines/387" %}
 

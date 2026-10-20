@@ -6,7 +6,7 @@ icon: database
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Bypass Authentication via Injection NoSQL Controllers | PortSwigger
+# Bypass Authentication via Injection NoSQL Controllers
 
 ### Exploiting NoSQL Operator Injection to Bypass Authentication
 

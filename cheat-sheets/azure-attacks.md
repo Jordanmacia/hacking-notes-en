@@ -6,7 +6,7 @@ icon: cloud-sun
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Azure Security Cheat Sheet: Tokens, Managed Identities and RBAC
+# Azure Attacks
 
 ## Azure Attacks — Cheat Sheet
 

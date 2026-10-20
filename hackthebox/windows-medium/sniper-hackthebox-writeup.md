@@ -8,7 +8,7 @@ icon: windows
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -37,7 +37,7 @@ tags:
   - privilege-escalation
 ---
 
-# Sniper HackTheBox Writeup: LFI and Remote File Inclusion over SMB
+# Sniper
 
 {% embed url="https://app.hackthebox.com/machines/211" %}
 

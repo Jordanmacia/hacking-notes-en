@@ -1,9 +1,14 @@
 ---
 title: "Introduction to Web Applications and Security | HTB Academy"
+description: >-
+  HTB Academy introduction to web architectures, front-end and back-end components, HTTP services, databases and common security flaws.
 icon: cube
+layout:
+  title:
+    visible: false
 ---
 
-# Introduction to Web Applications and Security | HTB Academy
+# Introduction to Web Applications
 
 <details>
 

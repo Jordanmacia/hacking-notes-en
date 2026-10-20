@@ -6,7 +6,7 @@ icon: ticket
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Kerberos Attacks Cheat Sheet: Roasting, Tickets and Delegation
+# Kerberos Attacks
 
 {% hint style="info" %}
 **What are Kerberos Attacks?**

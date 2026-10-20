@@ -8,7 +8,7 @@ icon: folder-tree
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Path Traversal Bypass with Null Byte and Extension Validation | PortSwigger
+# Path Traversal Bypass with Null Byte and Extension Validation
 
 ### File Path Traversal, Validation of File Extension with Null Byte Bypass
 

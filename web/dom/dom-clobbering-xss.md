@@ -6,7 +6,7 @@ icon: code-branch
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# DOM Clobbering XSS | PortSwigger
+# DOM Clobbering XSS
 
 ### Exploiting DOM Clobbering to Enable XSS
 

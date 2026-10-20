@@ -6,7 +6,7 @@ icon: fingerprint
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Session Attacks Cheat Sheet: Fixation, Tokens and Logout Checks
+# Session Attacks
 
 ## Session Attacks — Cheat Sheet
 

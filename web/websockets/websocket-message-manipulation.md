@@ -6,7 +6,7 @@ icon: plug
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# WebSocket Message Manipulation | PortSwigger
+# WebSocket Message Manipulation
 
 ### Manipulating WebSocket Messages to Exploit Vulnerabilities
 

@@ -8,7 +8,7 @@ icon: windows
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -37,7 +37,7 @@ tags:
   - privilege-escalation
 ---
 
-# Artic HackTheBox Writeup: ColdFusion Exploitation and Windows Escalation
+# Artic
 
 {% hint style="warning" %}
 **Skills:**

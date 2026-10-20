@@ -6,7 +6,7 @@ icon: arrow-right-arrow-left
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Basic CL.TE Vulnerability | PortSwigger
+# Basic CL.TE Vulnerability
 
 ### HTTP Request Smuggling, Basic CL.TE Vulnerability
 

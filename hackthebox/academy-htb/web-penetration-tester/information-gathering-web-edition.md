@@ -1,9 +1,14 @@
 ---
 title: "Web Information Gathering and Reconnaissance | HTB Academy"
+description: >-
+  HTB Academy web reconnaissance notes covering WHOIS, DNS, subdomain discovery and gathering information about web applications.
 icon: cube
+layout:
+  title:
+    visible: false
 ---
 
-# Web Information Gathering and Reconnaissance | HTB Academy
+# Information Gathering - Web Edition
 
 <details>
 

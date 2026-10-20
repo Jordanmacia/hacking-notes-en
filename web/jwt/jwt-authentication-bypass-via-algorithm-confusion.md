@@ -6,7 +6,7 @@ icon: id-card
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# JWT Authentication Bypass via Algorithm Confusion | PortSwigger
+# JWT Authentication Bypass via Algorithm Confusion
 
 ### JWT Authentication Bypass via Algorithm Confusion
 

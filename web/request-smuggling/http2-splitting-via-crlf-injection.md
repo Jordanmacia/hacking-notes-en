@@ -6,7 +6,7 @@ icon: arrow-right-arrow-left
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# HTTP/2 Request Splitting via CRLF Injection | PortSwigger
+# HTTP/2 Request Splitting via CRLF Injection
 
 ### HTTP/2 Request Splitting via CRLF Injection
 

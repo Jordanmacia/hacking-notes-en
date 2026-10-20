@@ -6,7 +6,7 @@ icon: user-lock
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# User Role Controlled by a Parameter | PortSwigger
+# User Role Controlled by a Parameter
 
 ### User Role Controlled by Request Parameter
 

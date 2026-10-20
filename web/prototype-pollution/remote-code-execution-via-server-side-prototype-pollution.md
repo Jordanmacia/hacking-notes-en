@@ -8,7 +8,7 @@ icon: code-branch
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Remote Code Execution via Server Side Prototype Pollution | PortSwigger
+# Remote Code Execution via Server Side Prototype Pollution
 
 ### Remote Code Execution via Server-side Prototype Pollution
 

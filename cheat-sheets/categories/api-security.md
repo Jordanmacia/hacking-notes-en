@@ -7,7 +7,7 @@ icon: code
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -26,7 +26,7 @@ layout:
     visible: true
 ---
 
-# API Security Testing Cheat Sheets
+# API Security
 
 Use these API security testing cheat sheets for practical penetration-testing commands, payloads, and validation workflows. Cover API authorization, GraphQL, gRPC, WebSocket security, rate-limit bypasses, SSRF, and sensitive-data exposure.
 

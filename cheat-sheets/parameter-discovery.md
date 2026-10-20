@@ -6,7 +6,7 @@ icon: sliders
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Parameter Discovery Cheat Sheet: Arjun, Param Miner and ffuf
+# Parameter Discovery
 
 ## Parameter Discovery — Cheat Sheet
 

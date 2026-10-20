@@ -1,9 +1,14 @@
 ---
 title: "JavaScript Deobfuscation and Code Analysis | HTB Academy"
+description: >-
+  HTB Academy JavaScript analysis notes covering obfuscated code, decoding techniques and identifying sensitive information in scripts.
 icon: cube
+layout:
+  title:
+    visible: false
 ---
 
-# JavaScript Deobfuscation and Code Analysis | HTB Academy
+# JavaScript Deobfuscation
 
 <details>
 

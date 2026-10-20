@@ -6,7 +6,7 @@ icon: gauge-high
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Rate Limit Bypass Cheat Sheet: Headers and Concurrent Requests
+# Rate Limit Bypass
 
 ## Rate Limit Bypass — Cheat Sheet
 

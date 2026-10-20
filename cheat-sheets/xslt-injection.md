@@ -6,7 +6,7 @@ icon: file-export
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# XSLT Injection Cheat Sheet: File Reads, SSRF and Code Execution
+# XSLT Injection
 
 ## XSLT Injection — Stylesheets & Processor Capabilities
 

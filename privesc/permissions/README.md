@@ -3,9 +3,12 @@ title: "Linux File Permissions: Enumeration and Privilege Escalation"
 description: >-
   Linux permission misconfiguration notes for writable files, /etc/passwd abuse, Smart Enumeration, and least privilege checks.
 icon: shield-halved
+layout:
+  title:
+    visible: false
 ---
 
-# Linux File Permissions: Enumeration and Privilege Escalation
+# Permissions
 
 Permission-based privilege escalation abuses writable files, weak ownership, exposed secrets, or sensitive paths that should only be controlled by root. Small permission mistakes can become direct root access when they affect authentication files or privileged execution paths.
 
@@ -48,4 +51,4 @@ echo 'malicious:$1$xyz$SomeHashedPasswordHere:0:0::/root:/bin/bash' >> /etc/pass
 su malicious
 ```
 
-<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-key" style="color:$primary;">:key:</i></h3></td><td><h4>Linux Permissions Calculator</h4></td><td>Search octal and symbolic permissions, convert modes, review SUID/SGID/sticky bits, and triage privilege escalation risk.</td><td><a href="linux-permissions-calculator.md">linux-permissions-calculator.md</a></td></tr><tr><td><h3><i class="fa-magnifying-glass" style="color:$primary;">:magnifying-glass:</i></h3></td><td><h4>Smart Enumeration</h4></td><td>Smart Enumeration Tool notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.</td><td><a href="smart-enumeration-linux-privilege-escalation.md">smart-enumeration-linux-privilege-escalation.md</a></td></tr><tr><td><h3><i class="fa-shield-halved" style="color:$primary;">:shield-halved:</i></h3></td><td><h4>/etc/passwd Write Abuse</h4></td><td>Permission Management (/etc/passwd) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.</td><td><a href="etc-passwd-write-abuse-linux-privilege-escalation.md">etc-passwd-write-abuse-linux-privilege-escalation.md</a></td></tr></tbody></table>
+<table data-view="cards" data-full-width="false" data-search="false"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-key" style="color:$primary;">:key:</i></h3></td><td><h4>Linux Permissions Calculator</h4></td><td>Search octal and symbolic permissions, convert modes, review SUID/SGID/sticky bits, and triage privilege escalation risk.</td><td><a href="linux-permissions-calculator.md">linux-permissions-calculator.md</a></td></tr><tr><td><h3><i class="fa-magnifying-glass" style="color:$primary;">:magnifying-glass:</i></h3></td><td><h4>Smart Enumeration</h4></td><td>Smart Enumeration Tool notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.</td><td><a href="smart-enumeration-linux-privilege-escalation.md">smart-enumeration-linux-privilege-escalation.md</a></td></tr><tr><td><h3><i class="fa-shield-halved" style="color:$primary;">:shield-halved:</i></h3></td><td><h4>Writable /etc/passwd</h4></td><td>Permission Management (/etc/passwd) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.</td><td><a href="etc-passwd-write-abuse-linux-privilege-escalation.md">etc-passwd-write-abuse-linux-privilege-escalation.md</a></td></tr></tbody></table>

@@ -6,7 +6,7 @@ icon: leaf
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# NoSQL Injection Cheat Sheet: MongoDB Operators and Auth Bypass
+# NoSQL Injection
 
 ## NoSQL Injection — MongoDB Query Shapes
 

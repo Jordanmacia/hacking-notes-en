@@ -6,7 +6,7 @@ icon: object-group
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# DOM Clobbering Cheat Sheet: Named Elements and JavaScript Sinks
+# DOM Clobbering
 
 ## DOM Clobbering — Cheat Sheet
 

@@ -8,7 +8,7 @@ icon: linux
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -34,7 +34,7 @@ tags:
   - privilege-escalation
 ---
 
-# Knife HackTheBox Writeup: PHP Backdoor and Sudo Knife Abuse
+# Knife
 
 {% embed url="https://app.hackthebox.com/machines/347" %}
 

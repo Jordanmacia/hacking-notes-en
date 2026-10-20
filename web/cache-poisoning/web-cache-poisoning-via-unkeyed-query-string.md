@@ -6,7 +6,7 @@ icon: face-woozy
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Web Cache Poisoning via an Unkeyed Query String | PortSwigger
+# Web Cache Poisoning via an Unkeyed Query String
 
 ### Web Cache Poisoning via an Unkeyed Query String
 

@@ -6,7 +6,7 @@ icon: brackets-curly
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Basic SSTI in a Python Code Context | PortSwigger
+# Basic SSTI in a Python Code Context
 
 ### Basic Server-side Template Injection (code Context)
 

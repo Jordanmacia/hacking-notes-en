@@ -6,7 +6,7 @@ icon: bolt
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Expression Language Injection Cheat Sheet: SpEL, EL and OGNL
+# EL Injection
 
 ## EL Injection — Jakarta EL & Spring Expressions
 

@@ -6,7 +6,7 @@ icon: code
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# XSS DOM document.write with location.search | PortSwigger
+# XSS DOM document.write with location.search
 
 ### DOM XSS in document.write Sink Using Source location.search
 

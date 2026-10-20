@@ -8,7 +8,7 @@ icon: code-branch
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Server-Side Prototype Pollution: Data Exfiltration | PortSwigger
+# Exfiltration of Sensitive Data via Server Side Prototype Pollution
 
 ### Exfiltrating Sensitive Data via Server-side Prototype Pollution
 

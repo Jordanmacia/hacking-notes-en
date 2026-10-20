@@ -6,7 +6,7 @@ icon: comments
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# WebSocket Security Cheat Sheet: Hijacking and Message Testing
+# WebSocket
 
 ## WebSocket — Cheat Sheet
 

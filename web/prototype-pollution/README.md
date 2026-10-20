@@ -7,7 +7,7 @@ icon: code-branch
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -33,7 +33,7 @@ tags:
   - and-rce
 ---
 
-# PortSwigger Prototype Pollution Labs: Client and Server Attacks
+# Prototype Pollution
 
 Prototype Pollution notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

@@ -1,9 +1,14 @@
 ---
 title: "SQLMap Essentials: SQL Injection Automation | HTB Academy"
+description: >-
+  HTB Academy SQLMap notes covering automated SQL injection discovery, exploitation and database testing through HTTP requests.
 icon: cube
+layout:
+  title:
+    visible: false
 ---
 
-# SQLMap Essentials: SQL Injection Automation | HTB Academy
+# SQLMap Essentials
 
 <details>
 

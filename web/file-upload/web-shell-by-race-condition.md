@@ -6,7 +6,7 @@ icon: file-arrow-up
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Web Shell by Race Condition | PortSwigger
+# Web Shell by Race Condition
 
 ### Web Shell Upload via Race Condition
 

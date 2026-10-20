@@ -6,7 +6,7 @@ icon: eye
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Source Code Disclosure via Backup Files | PortSwigger
+# Source Code Disclosure via Backup Files
 
 ### Source Code Disclosure via Backup Files
 

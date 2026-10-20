@@ -6,7 +6,7 @@ icon: android
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Android Security Cheat Sheet: APKs, Frida and TLS Pinning
+# Android App Security
 
 ## Android App Security — Cheat Sheet
 

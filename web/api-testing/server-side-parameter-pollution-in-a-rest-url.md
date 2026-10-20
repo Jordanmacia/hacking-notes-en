@@ -6,7 +6,7 @@ icon: plug
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Server-Side Parameter Pollution in a REST URL | PortSwigger
+# Server-Side Parameter Pollution in a REST URL
 
 ### Exploiting Server-side Parameter Pollution in a REST URL
 

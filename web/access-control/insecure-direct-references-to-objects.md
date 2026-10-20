@@ -6,7 +6,7 @@ icon: user-lock
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Insecure Direct References to Objects | PortSwigger
+# Insecure Direct References to Objects
 
 ### Insecure Direct Object References
 

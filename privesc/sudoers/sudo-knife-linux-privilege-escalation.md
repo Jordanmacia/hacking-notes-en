@@ -3,9 +3,12 @@ title: "Sudo Knife Abuse | Linux Privilege Escalation"
 description: >-
   Sudo (Knife) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: terminal
+layout:
+  title:
+    visible: false
 ---
 
-# Sudo Knife Abuse | Linux Privilege Escalation
+# Sudo knife
 
 ## What It Is
 

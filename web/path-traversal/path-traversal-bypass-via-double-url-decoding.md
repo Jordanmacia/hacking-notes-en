@@ -6,7 +6,7 @@ icon: folder-tree
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Path Traversal Bypass via Double URL Decoding | PortSwigger
+# Path Traversal Bypass via Double URL Decoding
 
 ### File Path Traversal, Traversal Sequences Stripped with Superfluous URL-decode
 

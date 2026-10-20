@@ -6,7 +6,7 @@ icon: wand-magic-sparkles
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# SQLMap Cheat Sheet: SQL Injection Detection and Enumeration
+# SQLMap
 
 ## SQLMap — Cheat Sheet
 

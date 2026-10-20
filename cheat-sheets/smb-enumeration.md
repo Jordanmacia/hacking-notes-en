@@ -6,7 +6,7 @@ icon: folder-open
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# SMB Enumeration Cheat Sheet: Shares, Users and Signing Checks
+# SMB Enumeration
 
 {% hint style="info" %}
 **What is SMB Enumeration?**

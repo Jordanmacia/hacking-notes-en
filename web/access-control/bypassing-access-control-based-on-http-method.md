@@ -6,7 +6,7 @@ icon: user-lock
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Bypassing Access Control Based on HTTP Method | PortSwigger
+# Bypassing Access Control Based on HTTP Method
 
 ### Method-based Access Control Can Be Circumvented
 

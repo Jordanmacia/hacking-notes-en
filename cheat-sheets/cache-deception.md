@@ -6,7 +6,7 @@ icon: eye-slash
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Web Cache Deception Cheat Sheet: Paths and Cache Rule Testing
+# Cache Deception
 
 ## Cache Deception — Cheat Sheet
 

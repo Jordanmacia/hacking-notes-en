@@ -7,7 +7,7 @@ icon: user-lock
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -33,7 +33,7 @@ tags:
   - and-admin-panel-exposure
 ---
 
-# PortSwigger Access Control Labs: IDOR and Authorization Bypasses
+# Access Control
 
 Access Control notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

@@ -8,7 +8,7 @@ icon: plug
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Operating an Endpoint Using Documentation | PortSwigger
+# Operating an Endpoint Using Documentation
 
 ### Exploiting an API Endpoint Using Documentation
 

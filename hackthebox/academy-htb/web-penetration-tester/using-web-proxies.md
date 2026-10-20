@@ -1,9 +1,14 @@
 ---
 title: "Using Web Proxies for Web Security Testing | HTB Academy"
+description: >-
+  HTB Academy web proxy notes covering Burp Suite, OWASP ZAP and intercepting requests to analyze and test web application behavior.
 icon: cube
+layout:
+  title:
+    visible: false
 ---
 
-# Using Web Proxies for Web Security Testing | HTB Academy
+# Using Web Proxies
 
 <details>
 

@@ -6,7 +6,7 @@ icon: server
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# SSRF with Whitelist-Based Filtering | PortSwigger
+# SSRF with Whitelist-Based Filtering
 
 ### SSRF with Whitelist-based Input Filter
 

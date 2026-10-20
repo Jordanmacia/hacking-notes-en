@@ -8,7 +8,7 @@ icon: linux
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -37,7 +37,7 @@ tags:
   - privilege-escalation
 ---
 
-# Devzat HackTheBox Writeup: InfluxDB Exploitation and Chat File Access
+# Devzat
 
 {% embed url="https://app.hackthebox.com/machines/398" %}
 

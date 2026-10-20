@@ -6,7 +6,7 @@ icon: globe
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Bypassing Validation by Connection State | PortSwigger
+# Bypassing Validation by Connection State
 
 ### Host Validation Bypass via Connection State Attack
 

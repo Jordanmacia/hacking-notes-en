@@ -1,9 +1,14 @@
 ---
 title: "OS Command Injection and Filter Bypasses | HTB Academy"
+description: >-
+  HTB Academy command injection notes covering detection, Linux and Windows execution techniques, input filters and mitigation bypasses.
 icon: cube
+layout:
+  title:
+    visible: false
 ---
 
-# OS Command Injection and Filter Bypasses | HTB Academy
+# Command Injections
 
 <details>
 

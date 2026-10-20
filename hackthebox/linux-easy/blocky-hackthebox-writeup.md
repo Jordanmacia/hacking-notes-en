@@ -8,7 +8,7 @@ icon: linux
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -38,7 +38,7 @@ tags:
   - privilege-escalation
 ---
 
-# Blocky HackTheBox Writeup: JAR Analysis and Sudo Abuse
+# Blocky
 
 {% embed url="https://app.hackthebox.com/machines/48" %}
 

@@ -6,7 +6,7 @@ icon: memory
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Buffer Overflow Cheat Sheet: EIP Offsets, Bad Chars and Shellcode
+# Buffer Overflow
 
 ## Buffer Overflow — Cheat Sheet
 

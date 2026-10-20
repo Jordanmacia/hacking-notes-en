@@ -6,7 +6,7 @@ icon: database
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Oracle Database Enumeration | PortSwigger
+# Oracle Database Enumeration
 
 ### SQL Injection Attack, Listing the Database Contents on Oracle
 

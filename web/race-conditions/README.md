@@ -7,7 +7,7 @@ icon: stopwatch
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -33,7 +33,7 @@ tags:
   - and-burp-repeater-workflows
 ---
 
-# PortSwigger Race Condition Labs: Concurrent Request Exploitation
+# Race Conditions
 
 Race Conditions notes for PortSwigger Web Security Academy labs, focused on practical testing steps, Burp Suite validation, payload behavior, and exploitation workflow.
 

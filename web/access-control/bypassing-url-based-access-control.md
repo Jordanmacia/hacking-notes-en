@@ -6,7 +6,7 @@ icon: user-lock
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Bypassing URL Based Access Control | PortSwigger
+# Bypassing URL Based Access Control
 
 ### URL-based Access Control Can Be Circumvented
 

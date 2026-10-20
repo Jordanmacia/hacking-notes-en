@@ -8,7 +8,7 @@ icon: linux
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -36,7 +36,7 @@ tags:
   - privilege-escalation
 ---
 
-# Keeper HackTheBox Writeup: Request Tracker and KeePass Memory Dumps
+# Keeper
 
 {% embed url="https://app.hackthebox.com/machines/Keeper" %}
 

@@ -8,7 +8,7 @@ icon: linux
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -37,7 +37,7 @@ tags:
   - privilege-escalation
 ---
 
-# Greenhorn HackTheBox Writeup: Git Credentials, Pluck CMS and DEPIX
+# Greenhorn
 
 {% embed url="https://app.hackthebox.com/machines/GreenHorn" %}
 

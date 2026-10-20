@@ -3,9 +3,12 @@ title: "Dirty Pipe Kernel Vulnerability | Linux Privilege Escalation"
 description: >-
   Linux privilege escalation technique notes with practical enumeration, exploitation examples, and validation.
 icon: linux
+layout:
+  title:
+    visible: false
 ---
 
-# Dirty Pipe Kernel Vulnerability | Linux Privilege Escalation
+# Dirty Pipe
 
 ## What It Is
 

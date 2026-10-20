@@ -19,7 +19,7 @@ tags:
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -36,7 +36,7 @@ layout:
     visible: true
 ---
 
-# Mirai HackTheBox Writeup: IoT Enumeration and Forensic File Recovery
+# Mirai
 {% embed url="https://app.hackthebox.com/machines/64" %}
 
 {% hint style="warning" %}

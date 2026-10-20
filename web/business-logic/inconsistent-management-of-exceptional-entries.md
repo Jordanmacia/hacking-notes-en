@@ -6,7 +6,7 @@ icon: lightbulb
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Inconsistent Management of Exceptional Entries | PortSwigger
+# Inconsistent Management of Exceptional Entries
 
 ### Inconsistent Handling of Exceptional Input
 

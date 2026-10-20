@@ -6,7 +6,7 @@ icon: arrow-right-from-bracket
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Open Redirect Cheat Sheet: URL Payloads and Filter Bypasses
+# Open Redirect
 
 ## Open Redirect — Cheat Sheet
 

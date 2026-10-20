@@ -6,7 +6,7 @@ icon: code
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# DOM XSS with innerHTML and location.search | PortSwigger
+# DOM XSS with innerHTML and location.search
 
 ### DOM XSS in InnerHTML Sink Using Source location.search
 

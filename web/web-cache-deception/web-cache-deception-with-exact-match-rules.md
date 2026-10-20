@@ -6,7 +6,7 @@ icon: shield-halved
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Web Cache Deception with Exact-Match Rules | PortSwigger
+# Web Cache Deception with Exact-Match Rules
 
 ### Exploiting Exact-match Cache Rules for Web Cache Deception
 

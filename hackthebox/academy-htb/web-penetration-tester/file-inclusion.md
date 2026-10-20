@@ -1,9 +1,14 @@
 ---
 title: "File Inclusion: LFI, RFI and PHP Wrappers | HTB Academy"
+description: >-
+  HTB Academy file inclusion notes covering LFI, path traversal, filter bypasses, sensitive file disclosure and paths to code execution.
 icon: cube
+layout:
+  title:
+    visible: false
 ---
 
-# File Inclusion: LFI, RFI and PHP Wrappers | HTB Academy
+# File Inclusion
 
 <details>
 

@@ -6,7 +6,7 @@ icon: user-lock
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# User ID Controlled by Unpredictable GUID Parameter | PortSwigger
+# User ID Controlled by Unpredictable GUID Parameter
 
 #### User ID Controlled by Parameter
 

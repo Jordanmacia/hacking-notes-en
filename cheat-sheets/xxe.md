@@ -6,7 +6,7 @@ icon: file-code
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# XXE Injection Cheat Sheet: File Reads, SSRF and Blind Payloads
+# XXE
 
 ## XXE — Entity Resolution & External Resources
 

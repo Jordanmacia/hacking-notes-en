@@ -3,9 +3,12 @@ title: "Sudo mosh-server Abuse | Linux Privilege Escalation"
 description: >-
   Sudo (Mosh-Server) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
 icon: terminal
+layout:
+  title:
+    visible: false
 ---
 
-# Sudo mosh-server Abuse | Linux Privilege Escalation
+# Sudo mosh-server
 
 ## What It Is
 

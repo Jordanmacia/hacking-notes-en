@@ -6,7 +6,7 @@ icon: code-branch
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# DOM-Based Cookie Manipulation | PortSwigger
+# DOM-Based Cookie Manipulation
 
 ### DOM-based Cookie Manipulation
 

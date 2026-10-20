@@ -6,7 +6,7 @@ icon: microscope
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Reverse Engineering Cheat Sheet: Binary Analysis and Debugging
+# Reverse Engineering
 
 ## Reverse Engineering — Cheat Sheet
 

@@ -6,7 +6,7 @@ icon: network-wired
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: true
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Pivoting and Port Forwarding Cheat Sheet: SSH, SOCKS and Tunnels
+# Pivoting & Port Forwarding
 
 ## Pivoting & Port Forwarding — Cheat Sheet
 

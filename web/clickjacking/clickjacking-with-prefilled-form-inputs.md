@@ -8,7 +8,7 @@ icon: arrow-pointer
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Clickjacking with Prefilled Form Fields via URL Parameter | PortSwigger
+# Clickjacking with Prefilled Form Fields via URL Parameter
 
 ### Clickjacking with Form Input Data Prefilled from a URL Parameter
 

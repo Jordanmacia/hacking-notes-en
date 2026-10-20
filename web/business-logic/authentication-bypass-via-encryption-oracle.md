@@ -6,7 +6,7 @@ icon: lightbulb
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# Authentication Bypass via Encryption Oracle | PortSwigger
+# Authentication Bypass via Encryption Oracle
 
 ### Authentication Bypass via Encryption Oracle
 

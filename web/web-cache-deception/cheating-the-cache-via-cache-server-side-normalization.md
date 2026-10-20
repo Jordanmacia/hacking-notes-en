@@ -8,7 +8,7 @@ icon: shield-halved
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Cheating the Cache via Cache Server Side Normalization | PortSwigger
+# Cheating the Cache via Cache Server Side Normalization
 
 ### Exploiting Cache Server Normalization for Web Cache Deception
 

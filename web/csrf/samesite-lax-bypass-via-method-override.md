@@ -6,7 +6,7 @@ icon: repeat
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -22,7 +22,7 @@ layout:
   actions:
     visible: true
 ---
-# SameSite Lax Bypass via Method Override | PortSwigger
+# SameSite Lax Bypass via Method Override
 
 ### SameSite Lax Bypass via Method Override
 

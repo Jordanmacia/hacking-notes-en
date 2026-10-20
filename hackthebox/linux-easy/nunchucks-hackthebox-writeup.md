@@ -8,7 +8,7 @@ icon: linux
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -36,7 +36,7 @@ tags:
   - privilege-escalation
 ---
 
-# Nunchucks HackTheBox Writeup: Node.js SSTI and AppArmor Bypass
+# Nunchucks
 
 {% hint style="warning" %}
 **Skills:**

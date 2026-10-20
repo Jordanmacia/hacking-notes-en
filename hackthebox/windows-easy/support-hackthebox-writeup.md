@@ -8,7 +8,7 @@ icon: windows
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -41,7 +41,7 @@ tags:
   - privilege-escalation
 ---
 
-# Support HackTheBox Writeup: DNSpy Analysis and LDAP Credentials
+# Support
 
 {% embed url="https://app.hackthebox.com/machines/484" %}
 

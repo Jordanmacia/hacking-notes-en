@@ -8,7 +8,7 @@ icon: linux
 layout:
   width: default
   title:
-    visible: true
+    visible: false
   description:
     visible: false
   tableOfContents:
@@ -35,7 +35,7 @@ tags:
   - privilege-escalation
 ---
 
-# Nibbles HackTheBox Writeup: Nibbleblog Upload RCE and Sudo Abuse
+# Nibbles
 
 {% embed url="https://app.hackthebox.com/machines/121" %}
 
