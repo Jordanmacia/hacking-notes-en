@@ -67,7 +67,7 @@ class TitleChecks(unittest.TestCase):
 
     def test_short_display_heading_retains_seo_title(self):
         text = self.page.read_text(encoding='utf-8')
-        layout = 'layout:\n  title:\n    visible: false\n'
+        layout = 'layout:\n  title:\n    visible: true\n'
         text = text.replace('icon: code\n', 'icon: code\n' + layout)
         text = text.replace('# ' + self.full + '\n', '# Example\n')
         self.write(self.page, text)
@@ -78,8 +78,8 @@ class TitleChecks(unittest.TestCase):
         self.write(self.manifest_path, json.dumps(self.manifest))
         self.assertEqual(titles.validate(self.root), [])
         self.assertIn('title: ' + json.dumps(self.full), text)
-        self.write(self.page, text.replace('visible: false', 'visible: true'))
-        self.assertIn('SEO page header must be hidden: web/example.md', titles.validate(self.root))
+        self.write(self.page, text.replace('visible: true', 'visible: false'))
+        self.assertIn('GitBook page title must be visible: web/example.md', titles.validate(self.root))
         self.write(self.page, text.replace('# Example\n', '# ' + self.full + '\n'))
         self.assertIn('Frontmatter/H1 title mismatch: web/example.md', titles.validate(self.root))
 

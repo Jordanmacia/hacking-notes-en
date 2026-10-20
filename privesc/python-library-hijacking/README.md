@@ -5,7 +5,7 @@ description: >-
 icon: python
 layout:
   title:
-    visible: false
+    visible: true
 ---
 
 # Python Library Hijacking

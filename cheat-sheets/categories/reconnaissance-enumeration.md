@@ -7,7 +7,7 @@ icon: magnifying-glass
 layout:
   width: default
   title:
-    visible: false
+    visible: true
   description:
     visible: true
   tableOfContents:

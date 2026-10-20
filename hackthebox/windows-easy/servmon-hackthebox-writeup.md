@@ -4,7 +4,7 @@ description: Exploiting ServMon through NVMS-1000 and NSClient++.
 icon: windows
 layout:
   title:
-    visible: false
+    visible: true
 ---
 
 # ServMon

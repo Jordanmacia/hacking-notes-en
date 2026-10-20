@@ -5,7 +5,7 @@ description: >-
 icon: users
 layout:
   title:
-    visible: false
+    visible: true
 ---
 
 # proxy Group

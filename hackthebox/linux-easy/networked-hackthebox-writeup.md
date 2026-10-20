@@ -6,7 +6,7 @@ description: >-
 icon: linux
 layout:
   title:
-    visible: false
+    visible: true
 ---
 
 # Networked

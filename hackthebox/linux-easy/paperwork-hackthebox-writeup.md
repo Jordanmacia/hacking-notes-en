@@ -7,7 +7,7 @@ hidden: true
 icon: linux
 layout:
   title:
-    visible: false
+    visible: true
 ---
 
 # Paperwork

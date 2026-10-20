@@ -6,7 +6,7 @@ icon: arrow-right-from-bracket
 layout:
   width: default
   title:
-    visible: false
+    visible: true
   description:
     visible: true
   tableOfContents:

@@ -5,7 +5,7 @@ description: >-
 icon: shield-halved
 layout:
   title:
-    visible: false
+    visible: true
 ---
 
 # Writable /etc/passwd

@@ -214,7 +214,7 @@ $results = foreach ($card in $cards) {
     if (-not $title -or -not $h1 -or -not $icon) { $failures.Add("Missing title, H1 or icon: $file") }
     if ($cardColor -notin $palette) { $failures.Add("Invalid card color: $file ($cardColor)") }
     if ($displayTitle -cne $h1 -or $displayTitle -cne $menuLabel) { $failures.Add("Display/H1/link title mismatch: $file") }
-    if ($displayEntry[0].displayTitle -and $text -cnotmatch '(?m)^  title:\r?\n    visible: false\r?$') { $failures.Add("SEO page header must be hidden: $file") }
+    if ($displayEntry[0].displayTitle -and $text -cnotmatch '(?m)^  title:\r?\n    visible: true\r?$') { $failures.Add("GitBook page title must be visible: $file") }
     if ($icon -ne $cardIcon) { $failures.Add("Page/card icon mismatch: $file") }
     $codes = [regex]::Matches($text, '\{% code\b').Count
     if ($codes -ne [regex]::Matches($text, '\{% endcode %\}').Count) { $failures.Add("Unbalanced code blocks: $file") }

@@ -5,7 +5,7 @@ description: >-
 icon: clock
 layout:
   title:
-    visible: false
+    visible: true
 ---
 
 # Python Cron Script

@@ -5,7 +5,7 @@ description: >-
 icon: terminal
 layout:
   title:
-    visible: false
+    visible: true
 ---
 
 # Sudo Double Symlink

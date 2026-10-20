@@ -116,8 +116,8 @@ def validate(root=ROOT, section='web'):
             heading = re.search(r'(?m)^# ([^\n]+)', body)
             if len(titles) != 1 or json.loads(titles[0]) != title or not heading or heading[1] != display:
                 failures.append('Frontmatter/H1 title mismatch: ' + filename)
-            if 'displayTitle' in page and not re.search(r'(?m)^  title:\n    visible: false$', front):
-                failures.append('SEO page header must be hidden: ' + filename)
+            if 'displayTitle' in page and not re.search(r'(?m)^  title:\n    visible: true$', front):
+                failures.append('GitBook page title must be visible: ' + filename)
             digest = hashlib.sha256(normalized_content(text).encode('utf-8')).hexdigest()
             if digest != page['unchangedContentSha256']:
                 failures.append('Non-title content changed: ' + filename)

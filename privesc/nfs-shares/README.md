@@ -6,7 +6,7 @@ description: >-
 icon: network-wired
 layout:
   title:
-    visible: false
+    visible: true
 ---
 
 # NFS Shares

@@ -6,7 +6,7 @@ noRobotsIndex: true
 icon: cube
 layout:
   title:
-    visible: false
+    visible: true
 ---
 
 # HTB Academy

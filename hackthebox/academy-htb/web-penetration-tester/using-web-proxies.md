@@ -5,7 +5,7 @@ description: >-
 icon: cube
 layout:
   title:
-    visible: false
+    visible: true
 ---
 
 # Using Web Proxies

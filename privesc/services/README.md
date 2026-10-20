@@ -7,7 +7,7 @@ description: >-
 icon: server
 layout:
   title:
-    visible: false
+    visible: true
 ---
 
 # Services and Systemd

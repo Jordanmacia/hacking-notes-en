@@ -5,7 +5,7 @@ description: >-
 icon: route
 layout:
   title:
-    visible: false
+    visible: true
 ---
 
 # tar PATH Hijacking

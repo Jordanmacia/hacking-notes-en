@@ -5,7 +5,7 @@ description: >-
 icon: spinner
 layout:
   title:
-    visible: false
+    visible: true
 ---
 
 # tarS Capabilities

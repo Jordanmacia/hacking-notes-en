@@ -5,7 +5,7 @@ description: >-
 icon: user-lock
 layout:
   title:
-    visible: false
+    visible: true
 ---
 
 # Python 3.10 Capabilities

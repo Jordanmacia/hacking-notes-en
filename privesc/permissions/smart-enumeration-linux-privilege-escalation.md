@@ -5,7 +5,7 @@ description: >-
 icon: magnifying-glass
 layout:
   title:
-    visible: false
+    visible: true
 ---
 
 # Smart Enumeration

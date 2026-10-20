@@ -5,7 +5,7 @@ description: >-
 icon: docker
 layout:
   title:
-    visible: false
+    visible: true
 ---
 
 # Docker SUID Permissions

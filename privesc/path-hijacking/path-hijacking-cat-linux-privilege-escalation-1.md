@@ -4,7 +4,7 @@ description: Exploit privileged binaries that invoke cat without an absolute pat
 icon: route
 layout:
   title:
-    visible: false
+    visible: true
 ---
 
 # sysinfo PATH Hijacking

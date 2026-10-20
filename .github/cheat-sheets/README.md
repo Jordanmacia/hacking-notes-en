@@ -16,10 +16,11 @@ Commands shown in pages are documentation; validation never runs them.
 Every catalog page has a unique full `title`, short `displayTitle` and matching
 `linkTitle`. Quote the full title in YAML frontmatter (colons require quoting),
 use `displayTitle` for the H1, and write its SUMMARY entry as
-`[Full title](page.md "Short link title")`. Set `layout.title.visible: false` so
-GitBook's generated SEO page header does not duplicate the short body heading.
+`[Full title](page.md "Short link title")`. Set `layout.title.visible: true` so
+GitBook displays the page title. The first H1 becomes the page title during import;
+it is not an independent body heading when the page title is hidden.
 Category cards use the short title. The structural checker verifies all names,
-the hidden generated title, card labels and quoted navigation labels independently.
+the visible page title, card labels and quoted navigation labels independently.
 
 `routeAliases` records fallback paths for each page: existing flat file routes,
 old short-title slugs, and paths derived from the category/file names and the

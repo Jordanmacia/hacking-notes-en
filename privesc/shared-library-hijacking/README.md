@@ -5,7 +5,7 @@ description: >-
 icon: link
 layout:
   title:
-    visible: false
+    visible: true
 ---
 
 # Shared Library Hijacking

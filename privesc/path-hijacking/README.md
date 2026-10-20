@@ -6,7 +6,7 @@ description: >-
 icon: route
 layout:
   title:
-    visible: false
+    visible: true
 ---
 
 # PATH Hijacking

@@ -5,7 +5,7 @@ description: >-
 icon: id-card
 layout:
   title:
-    visible: false
+    visible: true
 ---
 
 # SUID nmap

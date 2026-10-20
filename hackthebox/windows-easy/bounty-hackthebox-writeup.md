@@ -5,7 +5,7 @@ description: >-
 icon: windows
 layout:
   title:
-    visible: false
+    visible: true
 ---
 
 # Bounty
