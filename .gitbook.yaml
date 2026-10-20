@@ -1872,3 +1872,57 @@ redirects:
   active-directory/lateral-movement/ntlm-roasting: active-directory/lateral-movement/README.md
   active-directory/lateral-movement/llmnr-nbt-ns-poisoning: active-directory/lateral-movement/README.md
   active-directory/lateral-movement/token-impersonation: active-directory/lateral-movement/README.md
+
+  # WPA/WPA2 PSK subpages are consolidated into their existing section pages.
+  hacking-wifi/wpa-wpa2-psk-network-attacks/client-disruption-tests/targeted-deauthentication-attack: hacking-wifi/wpa-wpa2-psk-network-attacks/client-disruption-tests/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/client-disruption-tests/global-deauthentication-attack-broadcast-mac-address: hacking-wifi/wpa-wpa2-psk-network-attacks/client-disruption-tests/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/client-disruption-tests/cts-frame-attack-network-bandwidth-hijacking: hacking-wifi/wpa-wpa2-psk-network-attacks/client-disruption-tests/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/client-disruption-tests/beacon-flood-mode-attack: hacking-wifi/wpa-wpa2-psk-network-attacks/client-disruption-tests/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/client-disruption-tests/disassociation-amok-mode-attack: hacking-wifi/wpa-wpa2-psk-network-attacks/client-disruption-tests/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/client-disruption-tests/michael-shutdown-exploitation-remote-router-shutdown: hacking-wifi/wpa-wpa2-psk-network-attacks/client-disruption-tests/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/evil-twin/evil-twin-attack: hacking-wifi/wpa-wpa2-psk-network-attacks/evil-twin/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/evil-twin/eviltwin-configuring-dhcpd: hacking-wifi/wpa-wpa2-psk-network-attacks/evil-twin/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/evil-twin/eviltwin-template-download-and-usage: hacking-wifi/wpa-wpa2-psk-network-attacks/evil-twin/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/evil-twin/eviltwin-creating-a-mysql-database: hacking-wifi/wpa-wpa2-psk-network-attacks/evil-twin/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/evil-twin/eviltwin-mounting-the-access-point-with-airbase: hacking-wifi/wpa-wpa2-psk-network-attacks/evil-twin/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/evil-twin/eviltwin-iptables-rules-and-network-interfaces: hacking-wifi/wpa-wpa2-psk-network-attacks/evil-twin/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/evil-twin/eviltwin-deploying-the-attack: hacking-wifi/wpa-wpa2-psk-network-attacks/evil-twin/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/evil-twin/eviltrust-social-network-credential-capture: hacking-wifi/wpa-wpa2-psk-network-attacks/evil-twin/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/fundamentals/what-is-monitor-mode: hacking-wifi/wpa-wpa2-psk-network-attacks/fundamentals/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/fundamentals/configuring-the-wireless-card-in-monitor-mode: hacking-wifi/wpa-wpa2-psk-network-attacks/fundamentals/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/fundamentals/mac-address-spoofing-and-tips: hacking-wifi/wpa-wpa2-psk-network-attacks/fundamentals/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/fundamentals/what-is-a-handshake: hacking-wifi/wpa-wpa2-psk-network-attacks/fundamentals/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/packet-analysis/probe-request-packet-analysis: hacking-wifi/wpa-wpa2-psk-network-attacks/packet-analysis/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/packet-analysis/probe-response-packet-analysis: hacking-wifi/wpa-wpa2-psk-network-attacks/packet-analysis/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/packet-analysis/association-request-packet-analysis: hacking-wifi/wpa-wpa2-psk-network-attacks/packet-analysis/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/packet-analysis/association-response-packet-analysis: hacking-wifi/wpa-wpa2-psk-network-attacks/packet-analysis/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/packet-analysis/beacon-packet-analysis: hacking-wifi/wpa-wpa2-psk-network-attacks/packet-analysis/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/packet-analysis/authentication-packet-analysis: hacking-wifi/wpa-wpa2-psk-network-attacks/packet-analysis/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/packet-analysis/deauthentication-packet-analysis: hacking-wifi/wpa-wpa2-psk-network-attacks/packet-analysis/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/packet-analysis/disassociation-packet-analysis: hacking-wifi/wpa-wpa2-psk-network-attacks/packet-analysis/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/password-auditing/extracting-the-handshake-hash-with-aircrack: hacking-wifi/wpa-wpa2-psk-network-attacks/password-auditing/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/password-auditing/john-brute-force-network-password-recovery: hacking-wifi/wpa-wpa2-psk-network-attacks/password-auditing/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/password-auditing/aircrack-brute-force-network-password-recovery: hacking-wifi/wpa-wpa2-psk-network-attacks/password-auditing/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/password-auditing/attacking-with-hcxdumptool: hacking-wifi/wpa-wpa2-psk-network-attacks/password-auditing/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/password-auditing/using-hcxpcaptool-and-recovering-the-password: hacking-wifi/wpa-wpa2-psk-network-attacks/password-auditing/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/precomputed-attacks/computation-speed-techniques-rainbow-tables: hacking-wifi/wpa-wpa2-psk-network-attacks/precomputed-attacks/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/precomputed-attacks/cracking-with-pyrit: hacking-wifi/wpa-wpa2-psk-network-attacks/precomputed-attacks/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/precomputed-attacks/cracking-with-cowpatty: hacking-wifi/wpa-wpa2-psk-network-attacks/precomputed-attacks/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/precomputed-attacks/cracking-with-airolib: hacking-wifi/wpa-wpa2-psk-network-attacks/precomputed-attacks/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/precomputed-attacks/creating-a-rainbow-table-with-genpmk: hacking-wifi/wpa-wpa2-psk-network-attacks/precomputed-attacks/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/precomputed-attacks/cowpatty-cracking-against-a-rainbow-table: hacking-wifi/wpa-wpa2-psk-network-attacks/precomputed-attacks/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/precomputed-attacks/pyrit-cracking-against-a-rainbow-table: hacking-wifi/wpa-wpa2-psk-network-attacks/precomputed-attacks/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/precomputed-attacks/pyrit-database-attack-cracking: hacking-wifi/wpa-wpa2-psk-network-attacks/precomputed-attacks/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/precomputed-attacks/pyrit-installation-compilation-and-handshake-validation: hacking-wifi/wpa-wpa2-psk-network-attacks/precomputed-attacks/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/reconnaissance-and-capture/airodump-environment-analysis-pt-1: hacking-wifi/wpa-wpa2-psk-network-attacks/reconnaissance-and-capture/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/reconnaissance-and-capture/airodump-filter-modes: hacking-wifi/wpa-wpa2-psk-network-attacks/reconnaissance-and-capture/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/reconnaissance-and-capture/exporting-evidence-with-airodump: hacking-wifi/wpa-wpa2-psk-network-attacks/reconnaissance-and-capture/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/reconnaissance-and-capture/passive-exploitation-techniques: hacking-wifi/wpa-wpa2-psk-network-attacks/reconnaissance-and-capture/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/reconnaissance-and-capture/wireless-sniffing-techniques: hacking-wifi/wpa-wpa2-psk-network-attacks/reconnaissance-and-capture/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/reconnaissance-and-capture/hidden-network-attacks: hacking-wifi/wpa-wpa2-psk-network-attacks/reconnaissance-and-capture/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/reconnaissance-and-capture/bettercap-attack-process: hacking-wifi/wpa-wpa2-psk-network-attacks/reconnaissance-and-capture/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/reconnaissance-and-capture/attacking-from-bettercap: hacking-wifi/wpa-wpa2-psk-network-attacks/reconnaissance-and-capture/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/traffic-manipulation/airdecap-packet-decryption: hacking-wifi/wpa-wpa2-psk-network-attacks/traffic-manipulation/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/traffic-manipulation/fun-wireless-attacks: hacking-wifi/wpa-wpa2-psk-network-attacks/traffic-manipulation/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/traffic-manipulation/replacing-web-images-with-xerosploit: hacking-wifi/wpa-wpa2-psk-network-attacks/traffic-manipulation/README.md
+  hacking-wifi/wpa-wpa2-psk-network-attacks/wps/wps-attacks: hacking-wifi/wpa-wpa2-psk-network-attacks/wps/README.md
