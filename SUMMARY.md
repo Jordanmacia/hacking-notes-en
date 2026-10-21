@@ -626,7 +626,7 @@
     * [Hospital HackTheBox Writeup: File Upload RCE and EPS Command Injection](hackthebox/windows-medium/hospital-hackthebox-writeup.md "Hospital")
     * [Sniper HackTheBox Writeup: LFI and Remote File Inclusion over SMB](hackthebox/windows-medium/sniper-hackthebox-writeup.md "Sniper")
     * [Jeeves HackTheBox Writeup: Jenkins RCE, JuicyPotato and ADS](hackthebox/windows-medium/jeeves-hackthebox-writeup.md "Jeeves")
-    * [Cascade](hackthebox/windows-medium/cascade.md)
+    * [Cascade HackTheBox Writeup: Active Directory Enumeration and Credential Recovery](hackthebox/windows-medium/cascade.md "Cascade")
   * [HTB Academy: Penetration Testing and Web Security Modules](hackthebox/academy-htb/README.md "HTB Academy")
     * [Web Penetration Testing Modules and Notes | HTB Academy](hackthebox/academy-htb/web-penetration-tester/README.md "Web Penetration Testing")
       * [Web Requests and HTTP Fundamentals | HTB Academy](hackthebox/academy-htb/web-penetration-tester/web-requests.md "Web Requests")

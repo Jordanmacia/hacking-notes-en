@@ -1,36 +1,43 @@
 ---
+description: >-
+  Cascade HackTheBox Medium writeup covering anonymous LDAP enumeration, VNC
+  credential recovery, WinRM access, and Active Directory Recycle Bin
+  investigation.
 hidden: true
 icon: microsoft
 ---
 
-# Cascade
+# Cascade HackTheBox Writeup: Active Directory Enumeration and Credential Recovery
 
 {% embed url="https://app.hackthebox.com/machines/Cascade" %}
 
 {% hint style="warning" %}
-**Skills:**
+**Skills**
 
-*
+* Anonymous RPC and LDAP enumeration in Active Directory.
+* SMB share analysis and VNC password recovery.
+* WinRM access and SQLite database investigation.
+* Active Directory Recycle Bin artifact analysis.
 {% endhint %}
 
-## Reconnaissance&#x20;
+Cascade is a Windows Active Directory target. The compromise path starts with anonymous domain enumeration. It then chains exposed credentials through SMB, WinRM, and audit records.
 
-creation espace de travail&#x20;
+### Reconnaissance
+
+#### Prepare the workspace
 
 {% code overflow="wrap" %}
 ```bash
 ping -c 1 10.129.8.2
 
-mkdir {nmap,content,scripts,exploit}
-settarget Cascade 10.129.8.2
+mkdir -p {nmap,content,scripts,exploit}
+export target=10.129.8.2
 ```
 {% endcode %}
 
 <figure><img src="../../.gitbook/assets/image (1789).png" alt=""><figcaption></figcaption></figure>
 
-nmap scan
-
-ports
+#### Scan for open ports
 
 {% code overflow="wrap" %}
 ```bash
@@ -38,13 +45,11 @@ nmap -p- --open -sS -n -Pn -vvv --min-rate 5000 10.129.8.2 -oG allPorts
 ```
 {% endcode %}
 
-vemos los puertos estos abiertos&#x20;
-
-53,88,135,139,389,445,636,3268,3269,5985,49154,49155,49157,49158,49165
+The scan identifies `53`, `88`, `135`, `139`, `389`, `445`, `636`, `3268`, `3269`, `5985`, `49154`, `49155`, `49157`, `49158`, and `49165`.
 
 <figure><img src="../../.gitbook/assets/image (1790).png" alt=""><figcaption></figcaption></figure>
 
-scan versiones de puertos
+Run targeted service and version detection:
 
 {% code overflow="wrap" %}
 ```bash
@@ -54,15 +59,17 @@ nmap -sCV -p53,88,135,139,389,445,636,3268,3269,5985,49154,49155,49157,49158,491
 
 <figure><img src="../../.gitbook/assets/image (1791).png" alt=""><figcaption></figcaption></figure>
 
-vamos el dominio cascade.local que ponemos en el etc hosts&#x20;
+The services identify the `cascade.local` domain. Add the domain to the local hosts file:
 
 {% code overflow="wrap" %}
 ```bash
-echo '10.129.8.2 cascade.local' >> /etc/hosts
+echo '10.129.8.2 cascade.local' | sudo tee -a /etc/hosts
 ```
 {% endcode %}
 
-nos podemos conectar con rpc client y enumerar usuarios&#x20;
+#### Enumerate the domain anonymously
+
+Anonymous RPC access permits domain user enumeration:
 
 {% code overflow="wrap" %}
 ```bash
@@ -74,7 +81,7 @@ enumdomusers
 
 <figure><img src="../../.gitbook/assets/image (1793).png" alt=""><figcaption></figcaption></figure>
 
-y recueprarmos todos estos
+The enumeration returns the following users:
 
 {% code overflow="wrap" %}
 ```bash
@@ -96,7 +103,7 @@ i.croft
 ```
 {% endcode %}
 
-y los grupso son estos
+Enumerate groups as well:
 
 {% code overflow="wrap" %}
 ```bash
@@ -117,7 +124,7 @@ group:[DnsUpdateProxy] rid:[0x44f]
 
 <figure><img src="../../.gitbook/assets/image (1794).png" alt=""><figcaption></figcaption></figure>
 
-vamos a enumerar el nombre del host del dc&#x20;
+Query the domain controller name:
 
 {% code overflow="wrap" %}
 ```bash
@@ -125,11 +132,15 @@ dsr_getdcname cascade.local
 ```
 {% endcode %}
 
-y vemos que es CASC-DC1.cascade.local lo ponemos en el etc hosts&#x20;
+The domain controller is `CASC-DC1.cascade.local`. Add it to the hosts file:
+
+```bash
+echo '10.129.8.2 CASC-DC1.cascade.local' | sudo tee -a /etc/hosts
+```
 
 <figure><img src="../../.gitbook/assets/image (1792).png" alt=""><figcaption></figcaption></figure>
 
-vamos a enumerar con ldap search ya que nos podemos conectar con anonymous y lo exportamos todo a un ficherito txt y a que como podemos ver contiede mas de 6343 linias&#x20;
+Anonymous LDAP access exposes additional directory attributes. Save the output for review:
 
 {% code overflow="wrap" %}
 ```bash
@@ -139,11 +150,11 @@ ldapsearch -x -H ldap://cascade.local -b "dc=cascade,dc=local" > ldapinfo.txt
 
 <figure><img src="../../.gitbook/assets/image (1795).png" alt=""><figcaption></figcaption></figure>
 
-y aqui vamos a filtrar con nano por informacion de los usuarios Usando la palabra "userPrincipalName" para ver si podemos ver un pelin mas de informacion de los usuarios&#x20;
+Search the output for user attributes and non-standard fields:
 
 <figure><img src="../../.gitbook/assets/image (1796).png" alt=""><figcaption></figcaption></figure>
 
-y vemos que el usuario ryan tiene una info mas que pone&#x20;
+The `r.thompson` object contains an additional attribute:
 
 {% code overflow="wrap" %}
 ```bash
@@ -151,7 +162,7 @@ cascadeLegacyPwd: clk0bjVldmE=
 ```
 {% endcode %}
 
-esta cadena en base64 pone lo siguiente es una contraseña&#x20;
+The Base64 value decodes to a password:
 
 {% code overflow="wrap" %}
 ```bash
@@ -161,16 +172,16 @@ rY4n5eva
 ```
 {% endcode %}
 
-tenemos el usuario ryan
+This produces valid credentials for `r.thompson`:
 
 {% code overflow="wrap" %}
 ```bash
-ryan
-rY4n5evay
+r.thompson
+rY4n5eva
 ```
 {% endcode %}
 
-y vemos que por smb la contraseña es valida
+Confirm the credentials against SMB:
 
 {% code overflow="wrap" %}
 ```bash
@@ -180,9 +191,9 @@ nxc smb 10.129.8.2 -u 'r.thompson' -p 'rY4n5eva'
 
 <figure><img src="../../.gitbook/assets/image (1797).png" alt=""><figcaption></figcaption></figure>
 
-pero no pertene al grupo winrm
+`r.thompson` cannot access WinRM. Enumerate accessible SMB shares instead.
 
-y vamos a enumerar a smbmap
+#### Inspect the Data share
 
 {% code overflow="wrap" %}
 ```bash
@@ -190,7 +201,7 @@ smbmap -H 10.129.8.2 -u 'r.thompson' -p 'rY4n5eva'
 ```
 {% endcode %}
 
-y vemos que tneemos acceosible los disk&#x20;
+The account can access these shares:
 
 * Data
 * NETLOGON
@@ -199,7 +210,7 @@ y vemos que tneemos acceosible los disk&#x20;
 
 <figure><img src="../../.gitbook/assets/image (1799).png" alt=""><figcaption></figcaption></figure>
 
-nos conectamos scon smbclient y dentro de data tenemos varias carpetas&#x20;
+Connect to the `Data` share:
 
 {% code overflow="wrap" %}
 ```bash
@@ -209,7 +220,7 @@ smbclient //10.129.8.2/Data/ -U 'r.thompson%rY4n5eva'
 
 <figure><img src="../../.gitbook/assets/image (1800).png" alt=""><figcaption></figcaption></figure>
 
-y dentr de estas solo tenemos eacceos a la carpeta IT que dentro hay otras carpteas con estos archivos&#x20;
+The `IT` directory contains the following files:
 
 {% code overflow="wrap" %}
 ```bash
@@ -224,7 +235,7 @@ y dentr de estas solo tenemos eacceos a la carpeta IT que dentro hay otras carpt
 ```
 {% endcode %}
 
-el archvi HTML dice lo siguiente
+The meeting notes contain an important account reference:
 
 > From: Steve Smith
 >
@@ -244,11 +255,11 @@ el archvi HTML dice lo siguiente
 >
 > Steve
 
-y nos esta diciendo que hay un usuario tempadmin y que la contrasñea es la misma que la normll admin&#x20;
+`TempAdmin` was created for the migration and shares the standard administrator password.
 
 <figure><img src="../../.gitbook/assets/image (1803).png" alt=""><figcaption></figcaption></figure>
 
-y vemos que en el archivo VNC\ Install.reg hay una password en hexadecimal
+The `VNC Install.reg` file contains an encrypted VNC password:
 
 {% code overflow="wrap" %}
 ```
@@ -258,17 +269,17 @@ y vemos que en el archivo VNC\ Install.reg hay una password en hexadecimal
 
 <figure><img src="../../.gitbook/assets/image (1811).png" alt=""><figcaption></figcaption></figure>
 
-para descryptar esta contraseña usaremos de tipoo vnc usaremos
+VNC stores this value with its known fixed-key encryption. Decrypt the hexadecimal value with a VNC password decoder:
 
 {% embed url="https://keydecryptor.com/decryption-tools/vnc" %}
 
-y nos sacada esta contraseña
+The decrypted password is:
 
 * sT333ve2
 
 <figure><img src="../../.gitbook/assets/image (1818).png" alt=""><figcaption></figcaption></figure>
 
-y entonces vamos a ver si esta contraseña pertenece a alguien de los users
+Test the password against the enumerated users:
 
 {% code overflow="wrap" %}
 ```bash
@@ -276,11 +287,11 @@ nxc smb 10.129.8.2 -u users -p 'sT333ve2' --continue-on-success
 ```
 {% endcode %}
 
-y corresponde a s.smith
+The password belongs to `s.smith`.
 
 <figure><img src="../../.gitbook/assets/image (1826).png" alt=""><figcaption></figcaption></figure>
 
-y vemos queesta al grupo remote management users y nos conectamos&#x20;
+`s.smith` belongs to **Remote Management Users**, so it can access WinRM:
 
 {% code overflow="wrap" %}
 ```bash
@@ -290,13 +301,15 @@ evil-winrm -i 10.129.8.2 -u 's.smith' -p 'sT333ve2'
 ```
 {% endcode %}
 
-flag users
+#### Capture the user flag
 
 <figure><img src="../../.gitbook/assets/image (1827).png" alt=""><figcaption></figcaption></figure>
 
 ### Privilege escalation
 
-vemos que ahora con este usuario pro smb tenemos el acceso de leer audit&#x20;
+#### Access the Audit share
+
+The `s.smith` account can read the `Audit$` SMB share:
 
 {% code overflow="wrap" %}
 ```bash
@@ -306,7 +319,7 @@ smbmap -H 10.129.8.2 -u 's.smith' -p 'sT333ve2'
 
 <figure><img src="../../.gitbook/assets/image (1829).png" alt=""><figcaption></figcaption></figure>
 
-nos conectamos&#x20;
+Connect to the share:
 
 {% code overflow="wrap" %}
 ```bash
@@ -314,11 +327,13 @@ smbclient //10.129.8.2/Audit$ -U 's.smith%sT333ve2'
 ```
 {% endcode %}
 
-y hay todo estos archivos&#x20;
+The share contains the audit application and its supporting files.
 
 <figure><img src="../../.gitbook/assets/image (1832).png" alt=""><figcaption></figcaption></figure>
 
-dentro de db hay un arcgivos Audit.db que vamos a abrir con slqi3
+#### Review the audit database
+
+The `DB` directory contains `Audit.db`. Open it with SQLite:
 
 {% code overflow="wrap" %}
 ```bash
@@ -326,7 +341,7 @@ sqlite3 Audit.db
 ```
 {% endcode %}
 
-vamos a listar las tablas&#x20;
+List the available tables:
 
 {% code overflow="wrap" %}
 ```bash
@@ -334,7 +349,7 @@ vamos a listar las tablas&#x20;
 ```
 {% endcode %}
 
-y vemos&#x20;
+The database contains `DeletedUserAudit`, `Ldap`, and `Misc`.
 
 {% code overflow="wrap" %}
 ```bash
@@ -346,7 +361,7 @@ Misc
 
 <figure><img src="../../.gitbook/assets/image (1833).png" alt=""><figcaption></figcaption></figure>
 
-si listamos el esquema
+Review the schema to understand the stored data:
 
 {% code overflow="wrap" %}
 ```bash
@@ -373,7 +388,13 @@ CREATE TABLE IF NOT EXISTS "DeletedUserAudit" (
 ```
 {% endcode %}
 
-en DeletedUserAudit hay lo siguiente
+Query the deleted-user audit records:
+
+```sql
+SELECT * FROM DeletedUserAudit;
+```
+
+The table records several deleted objects, including `TempAdmin`:
 
 {% code overflow="wrap" %}
 ```bash
@@ -388,7 +409,13 @@ DEL:5ea231a1-5bb4-4917-b07a-75a57f4c188a|CN=TempAdmin\0ADEL:5ea231a1-5bb4-4917-b
 
 <figure><img src="../../.gitbook/assets/image (1834).png" alt=""><figcaption></figcaption></figure>
 
-y vemos que en la tabla ldap hay un usuario arksvc con una password
+Query the LDAP credential records:
+
+```sql
+SELECT * FROM Ldap;
+```
+
+The `Ldap` table contains an encrypted password for `ArkSvc`:
 
 {% code overflow="wrap" %}
 ```
