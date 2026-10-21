@@ -1,6 +1,8 @@
 ---
 description: >-
-  Active Directory lateral movement notes covering Pass-the-Hash, Pass-the-Ticket, Overpass-the-Hash, token impersonation, NTLM roasting, LLMNR poisoning, and Kerberos tickets.
+  Active Directory lateral movement notes covering Pass-the-Hash,
+  Pass-the-Ticket, Overpass-the-Hash, token impersonation, NTLM roasting, LLMNR
+  poisoning, and Kerberos tickets.
 icon: right-left
 layout:
   width: default
@@ -20,6 +22,8 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # Lateral Movement
@@ -28,17 +32,17 @@ Lateral movement playbook for Active Directory labs: reuse hashes, request ticke
 
 ## Contents
 
-| Topic | Scope |
-| --- | --- |
-| [Pass-the-Hash on Windows](#pass-the-hash-on-windows) | Active Directory security notes for Pass-the-Hash on Windows, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps. |
-| [Pass-the-Hash on Linux](#pass-the-hash-on-linux) | Active Directory security notes for Pass-the-Hash on Linux, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps. |
-| [Overpass-the-Hash / Pass-the-Key](#over-pass-the-hash-pass-the-key) | Active Directory security notes for Over Pass-the-Hash / Pass-the-Key, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps. |
-| [Pass-the-Ticket](#pass-the-ticket) | Active Directory security notes for Pass-the-Ticket, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps. |
-| [Request TGT / TGS](#ask-tgt-tgs) | Active Directory security notes for Request TGT / TGS, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps. |
-| [Golden and Silver Tickets](#kerberos-golden-ticket-and-silver-ticket) | Active Directory security notes for Kerberos Golden Ticket and Silver Ticket, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps. |
-| [NTLM Roasting](#ntlm-roasting) | Active Directory security notes for NTLM Roasting, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps. |
-| [LLMNR / NBT-NS Poisoning](#llmnr-nbt-ns-poisoning) | Active Directory security notes for LLMNR / NBT-NS Poisoning, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps. |
-| [Token Impersonation](#token-impersonation) | Active Directory security notes for Token Impersonation, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps. |
+| Topic                                                                    | Scope                                                                                                                                                                                                |
+| ------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Pass-the-Hash on Windows](./#pass-the-hash-on-windows)                  | Active Directory security notes for Pass-the-Hash on Windows, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.                 |
+| [Pass-the-Hash on Linux](./#pass-the-hash-on-linux)                      | Active Directory security notes for Pass-the-Hash on Linux, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.                   |
+| [Overpass-the-Hash / Pass-the-Key](./#over-pass-the-hash-pass-the-key)   | Active Directory security notes for Over Pass-the-Hash / Pass-the-Key, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.        |
+| [Pass-the-Ticket](./#pass-the-ticket)                                    | Active Directory security notes for Pass-the-Ticket, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.                          |
+| [Request TGT / TGS](./#ask-tgt-tgs)                                      | Active Directory security notes for Request TGT / TGS, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.                        |
+| [Golden and Silver Tickets](./#kerberos-golden-ticket-and-silver-ticket) | Active Directory security notes for Kerberos Golden Ticket and Silver Ticket, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps. |
+| [NTLM Roasting](./#ntlm-roasting)                                        | Active Directory security notes for NTLM Roasting, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.                            |
+| [LLMNR / NBT-NS Poisoning](./#llmnr-nbt-ns-poisoning)                    | Active Directory security notes for LLMNR / NBT-NS Poisoning, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.                 |
+| [Token Impersonation](./#token-impersonation)                            | Active Directory security notes for Token Impersonation, covering enumeration, Kerberos, credentials, ACL abuse, lateral movement, exploitation workflow, and validation steps.                      |
 
 ## Pass-the-Hash on Windows <a href="#pass-the-hash-on-windows" id="pass-the-hash-on-windows"></a>
 
@@ -92,7 +96,7 @@ dir //172.16.0.100/c$
 
 <figure><img src="../../.gitbook/assets/image (30) (1).png" alt=""><figcaption></figcaption></figure>
 
----
+***
 
 ## Pass-the-Hash on Linux <a href="#pass-the-hash-on-linux" id="pass-the-hash-on-linux"></a>
 
@@ -136,7 +140,7 @@ rpcdump.py -hashes 000000000000000000000000:a87f3a337d73085c45f9416be5787d86 -po
 
 <figure><img src="../../.gitbook/assets/{30E314D3-D03E-49BC-A7CE-2E5C62F6A894}.png" alt=""><figcaption></figcaption></figure>
 
----
+***
 
 ## Over Pass-the-Hash / Pass-the-Key <a href="#over-pass-the-hash-pass-the-key" id="over-pass-the-hash-pass-the-key"></a>
 
@@ -188,7 +192,7 @@ getTGT.py whoami.local/administrador -hashes :a87f3a337d73085c45f9416be5787d86
 
 <figure><img src="../../.gitbook/assets/{1157132A-AF5A-44C1-957C-0B5C7D660AE6}.png" alt=""><figcaption></figcaption></figure>
 
----
+***
 
 ## Pass-the-Ticket <a href="#pass-the-ticket" id="pass-the-ticket"></a>
 
@@ -262,7 +266,7 @@ Enter-PSSession -ComputerName DC01
 
 <figure><img src="../../.gitbook/assets/{A0087919-CF00-4332-B603-C001702FD907}.png" alt=""><figcaption></figcaption></figure>
 
----
+***
 
 ## Request TGT / TGS <a href="#ask-tgt-tgs" id="ask-tgt-tgs"></a>
 
@@ -274,7 +278,7 @@ Enter-PSSession -ComputerName DC01
 
 Here, we retrieve the TGT of the account as well as its session key.
 
-<figure><img src="../../.gitbook/assets/image (2) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (2) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 We can then manually query a service ticket.
 
@@ -372,7 +376,7 @@ We then obtain a reusable service ticket.
 
 <figure><img src="../../.gitbook/assets/image (12) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
----
+***
 
 ## Kerberos Golden Ticket and Silver Ticket <a href="#kerberos-golden-ticket-and-silver-ticket" id="kerberos-golden-ticket-and-silver-ticket"></a>
 
@@ -444,7 +448,7 @@ ticketer.py -nthash 2ebd06648a79ae82327c33648b68aa82 -domain-sid S-1-5-21-358767
 
 <figure><img src="../../.gitbook/assets/image (20) (1).png" alt=""><figcaption></figcaption></figure>
 
----
+***
 
 ## NTLM Roasting <a href="#ntlm-roasting" id="ntlm-roasting"></a>
 
@@ -512,7 +516,7 @@ john admin.ntlmv2
 
 <figure><img src="../../.gitbook/assets/image (3313).png" alt=""><figcaption></figcaption></figure>
 
----
+***
 
 ## LLMNR / NBT-NS Poisoning <a href="#llmnr-nbt-ns-poisoning" id="llmnr-nbt-ns-poisoning"></a>
 
@@ -556,7 +560,7 @@ We then retrieve the NTLM hash of the account attempting the connection.
 
 <figure><img src="../../.gitbook/assets/image (3328).png" alt=""><figcaption></figcaption></figure>
 
----
+***
 
 ## Token Impersonation <a href="#token-impersonation" id="token-impersonation"></a>
 

@@ -19,6 +19,8 @@ layout:
     visible: false
   actions:
     visible: true
+  anchors:
+    visible: true
 tags:
   - wifi
   - wpa
@@ -33,17 +35,17 @@ These pages cover precomputed key workflows and legacy acceleration tools for WP
 
 ## Contents
 
-| Topic | Scope |
-| --- | --- |
-| [Computation Speed Techniques - Rainbow Tables](#computation-speed-techniques-rainbow-tables) | Understand precomputed key databases and their tradeoffs. |
-| [Cracking with Pyrit](#cracking-with-pyrit) | Compare Pyrit and Hashcat performance for WPA/WPA2 recovery. |
-| [Cracking with Cowpatty](#cracking-with-cowpatty) | Check password candidates against captured WPA/WPA2 handshakes. |
-| [Cracking with Airolib](#cracking-with-airolib) | Build Airolib databases and test captured handshakes. |
-| [Creating a Rainbow Table with GenPMK](#creating-a-rainbow-table-with-genpmk) | Generate precomputed WPA/WPA2 keys for known ESSIDs. |
-| [Cowpatty Cracking Against a Rainbow Table](#cowpatty-cracking-against-a-rainbow-table) | Use Cowpatty with GenPMK databases and capture files. |
-| [Pyrit Cracking Against a Rainbow Table](#pyrit-cracking-against-a-rainbow-table) | Use Pyrit with precomputed keys to check WPA/WPA2 handshakes. |
-| [Pyrit Database Attack Cracking](#pyrit-database-attack-cracking) | Precompute keys in Pyrit and attack a captured handshake. |
-| [Pyrit Installation, Compilation, and Handshake Validation](#pyrit-installation-compilation-and-handshake-validation) | Build legacy Pyrit and validate WPA/WPA2 capture quality. |
+| Topic                                                                                                                   | Scope                                                           |
+| ----------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------- |
+| [Computation Speed Techniques - Rainbow Tables](./#computation-speed-techniques-rainbow-tables)                         | Understand precomputed key databases and their tradeoffs.       |
+| [Cracking with Pyrit](./#cracking-with-pyrit)                                                                           | Compare Pyrit and Hashcat performance for WPA/WPA2 recovery.    |
+| [Cracking with Cowpatty](./#cracking-with-cowpatty)                                                                     | Check password candidates against captured WPA/WPA2 handshakes. |
+| [Cracking with Airolib](./#cracking-with-airolib)                                                                       | Build Airolib databases and test captured handshakes.           |
+| [Creating a Rainbow Table with GenPMK](./#creating-a-rainbow-table-with-genpmk)                                         | Generate precomputed WPA/WPA2 keys for known ESSIDs.            |
+| [Cowpatty Cracking Against a Rainbow Table](./#cowpatty-cracking-against-a-rainbow-table)                               | Use Cowpatty with GenPMK databases and capture files.           |
+| [Pyrit Cracking Against a Rainbow Table](./#pyrit-cracking-against-a-rainbow-table)                                     | Use Pyrit with precomputed keys to check WPA/WPA2 handshakes.   |
+| [Pyrit Database Attack Cracking](./#pyrit-database-attack-cracking)                                                     | Precompute keys in Pyrit and attack a captured handshake.       |
+| [Pyrit Installation, Compilation, and Handshake Validation](./#pyrit-installation-compilation-and-handshake-validation) | Build legacy Pyrit and validate WPA/WPA2 capture quality.       |
 
 ## Computation Speed Techniques - Rainbow Tables <a href="#computation-speed-techniques-rainbow-tables" id="computation-speed-techniques-rainbow-tables"></a>
 
@@ -67,7 +69,7 @@ The trade-off is storage space. Faster lookups require a larger precomputed tabl
 
 <figure><img src="../../../.gitbook/assets/image (455).png" alt=""><figcaption></figcaption></figure>
 
----
+***
 
 ## Cracking with Pyrit <a href="#cracking-with-pyrit" id="cracking-with-pyrit"></a>
 
@@ -93,7 +95,7 @@ cat Hash
 ```
 {% endcode %}
 
-<figure><img src="../../../.gitbook/assets/image (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Create the password list <a href="#cracking-with-pyrit-create-the-password-list" id="cracking-with-pyrit-create-the-password-list"></a>
 
@@ -117,7 +119,7 @@ john --format=wpapsk -w=passwords.txt Hash
 
 This takes about 1 minute and 40 seconds.
 
-<figure><img src="../../../.gitbook/assets/image (2) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Test with Pyrit <a href="#cracking-with-pyrit-test-with-pyrit" id="cracking-with-pyrit-test-with-pyrit"></a>
 
@@ -163,7 +165,7 @@ This takes about 1 minute and 30 seconds.
 
 <figure><img src="../../../.gitbook/assets/image (4) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
----
+***
 
 ## Cracking with Cowpatty <a href="#cracking-with-cowpatty" id="cracking-with-cowpatty"></a>
 
@@ -193,7 +195,7 @@ Cowpatty tests about 10,000 passwords per second in this run.
 
 <figure><img src="../../../.gitbook/assets/image (7).png" alt=""><figcaption></figcaption></figure>
 
----
+***
 
 ## Cracking with Airolib <a href="#cracking-with-airolib" id="cracking-with-airolib"></a>
 
@@ -279,7 +281,7 @@ This takes less than 1.5 seconds.
 
 <figure><img src="../../../.gitbook/assets/image (13).png" alt=""><figcaption></figcaption></figure>
 
----
+***
 
 ## Creating a Rainbow Table with GenPMK <a href="#creating-a-rainbow-table-with-genpmk" id="creating-a-rainbow-table-with-genpmk"></a>
 
@@ -317,7 +319,7 @@ The generated database can be reused for the same ESSID. It avoids calculating t
 
 <figure><img src="../../../.gitbook/assets/image (15).png" alt=""><figcaption></figcaption></figure>
 
----
+***
 
 ## Cowpatty Cracking Against a Rainbow Table <a href="#cowpatty-cracking-against-a-rainbow-table" id="cowpatty-cracking-against-a-rainbow-table"></a>
 
@@ -347,7 +349,7 @@ Precomputed values make the lookup much faster. They avoid recalculating every c
 
 <figure><img src="../../../.gitbook/assets/image (16).png" alt=""><figcaption></figcaption></figure>
 
----
+***
 
 ## Pyrit Cracking Against a Rainbow Table <a href="#pyrit-cracking-against-a-rainbow-table" id="pyrit-cracking-against-a-rainbow-table"></a>
 
@@ -379,7 +381,7 @@ The precomputed database avoids recalculating each candidate during the lookup.
 
 <figure><img src="../../../.gitbook/assets/image (18).png" alt=""><figcaption></figcaption></figure>
 
----
+***
 
 ## Pyrit Database Attack Cracking <a href="#pyrit-database-attack-cracking" id="pyrit-database-attack-cracking"></a>
 
@@ -439,7 +441,7 @@ The precomputed database avoids calculating each password during the final looku
 
 <figure><img src="../../../.gitbook/assets/image (23).png" alt=""><figcaption></figcaption></figure>
 
----
+***
 
 ## Pyrit Installation, Compilation, and Handshake Validation <a href="#pyrit-installation-compilation-and-handshake-validation" id="pyrit-installation-compilation-and-handshake-validation"></a>
 

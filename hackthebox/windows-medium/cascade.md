@@ -424,3 +424,69 @@ The `Ldap` table contains an encrypted password for `ArkSvc`:
 {% endcode %}
 
 <figure><img src="../../.gitbook/assets/image (1835).png" alt=""><figcaption></figcaption></figure>
+
+***
+
+luego vamos a analizar los ficheros .exe y dll
+
+vamos a usar el tool ilspy paraextracer el c#
+
+{% embed url="https://github.com/icsharpcode/ilspy" %}
+
+{% code overflow="wrap" %}
+```bash
+ilspy /workspace/exploit/Audit/CascCrypto.dll
+```
+{% endcode %}
+
+y si lo desocmpilamos vemos una funcion decrypt con una key ASES IV &#x20;
+
+* 1tdyjCbY1Ix49842
+
+<figure><img src="../../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+
+y si analizamos con strings vemos la secret key&#x20;
+
+{% code overflow="wrap" %}
+```bash
+strings CascAudit.exe -e l 
+```
+{% endcode %}
+
+* c4scadek3y654321
+
+<figure><img src="../../.gitbook/assets/image (1836).png" alt=""><figcaption></figcaption></figure>
+
+ahora on todos estos elemnos podemos desencriptar la password
+
+|                                | Value                    |
+| ------------------------------ | ------------------------ |
+| AES Encrypted Text             | BQO5l5Kj9MdErXx6Q6AGOw== |
+| IV Used During Encryption      | 1tdyjCbY1Ix49842         |
+| Secret Key used for Encryption | c4scadek3y654321         |
+
+if we put all of these elemetns in a online tool like this to decryt aes&#x20;
+
+{% embed url="https://www.devglan.com/online-tools/aes-encryption-decryption" %}
+
+<figure><img src="../../.gitbook/assets/image (1837).png" alt=""><figcaption></figcaption></figure>
+
+we have the final password : w3lc0meFr31nd
+
+and we see is the valid password from&#x20;
+
+{% code overflow="wrap" %}
+```bash
+nxc smb 10.129.8.2 -u 'ArkSvc' -p 'w3lc0meFr31nd'
+```
+{% endcode %}
+
+nos conectamos&#x20;
+
+{% code overflow="wrap" %}
+```bash
+nxc winrm 10.129.8.2 -u 'ArkSvc' -p 'w3lc0meFr31nd'
+```
+{% endcode %}
+
+<figure><img src="../../.gitbook/assets/image (1838).png" alt=""><figcaption></figcaption></figure>
