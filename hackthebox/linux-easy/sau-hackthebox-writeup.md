@@ -62,7 +62,7 @@ Identify the exposed service versions.
 nmap -sCV -p22,55555 10.129.229.26 -oN targeted
 ```
 
-<figure><img src="../../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 The HTTP service is Request-Baskets `1.2.1`.
 

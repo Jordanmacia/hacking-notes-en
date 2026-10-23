@@ -275,7 +275,7 @@ wget https://download.sysinternals.com/files/Procdump.zip
 
 {% embed url="https://download.sysinternals.com/files/Procdump.zip" %}
 
-<figure><img src="../../.gitbook/assets/image (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 Upload `procdump64.exe` to the target.
 

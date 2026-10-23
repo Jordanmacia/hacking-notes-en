@@ -95,7 +95,7 @@ cat Hash
 ```
 {% endcode %}
 
-<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Create the password list <a href="#cracking-with-pyrit-create-the-password-list" id="cracking-with-pyrit-create-the-password-list"></a>
 
