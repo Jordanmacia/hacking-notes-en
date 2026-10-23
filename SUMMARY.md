@@ -628,6 +628,7 @@
     * [Jeeves HackTheBox Writeup: Jenkins RCE, JuicyPotato and ADS](hackthebox/windows-medium/jeeves-hackthebox-writeup.md "Jeeves")
     * [Cascade HackTheBox Writeup: Active Directory Enumeration and Credential Recovery](hackthebox/windows-medium/cascade.md "Cascade")
     * [Monteverde HackTheBox Writeup: Azure AD Connect Credential Extraction](hackthebox/windows-medium/monteverde-hackthebox-writeup-azure-ad-connect-credential-extraction.md "Monteverde")
+    * [Intelligence](hackthebox/windows-medium/intelligence.md)
   * [HTB Academy: Penetration Testing and Web Security Modules](hackthebox/academy-htb/README.md "HTB Academy")
     * [Web Penetration Testing Modules and Notes | HTB Academy](hackthebox/academy-htb/web-penetration-tester/README.md "Web Penetration Testing")
       * [Web Requests and HTTP Fundamentals | HTB Academy](hackthebox/academy-htb/web-penetration-tester/web-requests.md "Web Requests")
