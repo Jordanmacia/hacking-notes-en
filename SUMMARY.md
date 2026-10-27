@@ -629,6 +629,7 @@
     * [Cascade HackTheBox Writeup: Active Directory Enumeration and Credential Recovery](hackthebox/windows-medium/cascade.md "Cascade")
     * [Monteverde HackTheBox Writeup: Azure AD Connect Credential Extraction](hackthebox/windows-medium/monteverde-hackthebox-writeup-azure-ad-connect-credential-extraction.md "Monteverde")
     * [Intelligence HackTheBox Writeup: Active Directory Delegation](hackthebox/windows-medium/intelligence.md "Intelligence")
+    * [Escape HackTheBox Writeup: MSSQL Coercion and AD CS ESC1](hackthebox/windows-medium/escape-hackthebox-writeup-mssql-coercion-and-ad-cs-esc1.md "Escape")
   * [HTB Academy: Penetration Testing and Web Security Modules](hackthebox/academy-htb/README.md "HTB Academy")
     * [Web Penetration Testing Modules and Notes | HTB Academy](hackthebox/academy-htb/web-penetration-tester/README.md "Web Penetration Testing")
       * [Web Requests and HTTP Fundamentals | HTB Academy](hackthebox/academy-htb/web-penetration-tester/web-requests.md "Web Requests")
