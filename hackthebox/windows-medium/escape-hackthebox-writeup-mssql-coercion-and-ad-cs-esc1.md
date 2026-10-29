@@ -11,7 +11,13 @@ icon: microsoft
 {% embed url="https://app.hackthebox.com/machines/escape" %}
 
 {% hint style="warning" %}
-**Skills:** Active Directory enumeration, MSSQL, NTLM coercion, credential recovery, and AD CS ESC1.
+**Skills:**&#x20;
+
+* Active Directory enumeration
+* MSSQL
+* NTLM coercion
+* credential recovery
+* AD CS ESC1.
 {% endhint %}
 
 ## Reconnaissance
