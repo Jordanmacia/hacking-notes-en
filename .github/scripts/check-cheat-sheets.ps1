@@ -9,7 +9,9 @@ function Get-PageTitle([string]$markdown) {
     if ($value.StartsWith('"')) { return ($value | ConvertFrom-Json) }
     return $value
 }
-$catalog = (Get-Content -LiteralPath (Join-Path $root '.github/cheat-sheets/catalog.json') -Raw | ConvertFrom-Json).pages
+$catalogAll = (Get-Content -LiteralPath (Join-Path $root '.github/cheat-sheets/catalog.json') -Raw | ConvertFrom-Json).pages
+$catalog = @($catalogAll | Where-Object { -not $_.publishedFile })
+$migratedCatalog = @($catalogAll | Where-Object publishedFile)
 $expectedCount = @($catalog).Count
 $palette = @('$primary', '$info', '$success', '$warning', '$danger', '$tint', 'red', 'pink', 'violet', 'purple', 'blue', 'cyan', 'green', 'yellow', 'orange')
 $manifest = Get-Content -LiteralPath (Join-Path $root '.github/cheat-sheets/categories.json') -Raw | ConvertFrom-Json
@@ -48,7 +50,7 @@ foreach ($category in $categories) {
     } else { $expectedMenu.Add("  * [$($category.title)](cheat-sheets/categories/$slug.md)") }
     if (-not (Test-Path -LiteralPath $categoryPath)) { $failures.Add("Missing category page: $slug"); continue }
     $text = [IO.File]::ReadAllText($categoryPath)
-    Test-CardTable $text $slug @($category.pages).Count
+    Test-CardTable $text $slug (@($category.pages).Count + @($category.linkedServices | Where-Object { $_ }).Count)
     $title = Get-PageTitle $text
     $icon = [regex]::Match($text, '(?m)^icon:\s*([^\r\n]+)').Groups[1].Value.Trim()
     $description = ([regex]::Match($text, '(?s)description: >-\r?\n\s+(.*?)\r?\nicon:').Groups[1].Value -replace '\s+', ' ').Trim()
@@ -59,7 +61,7 @@ foreach ($category in $categories) {
         $row = $homeCard[0].Value
         $cells = [regex]::Matches($row, '(?s)<td>(.*?)</td>')
         if ($cells.Count -ne 4 -or [Net.WebUtility]::HtmlDecode([regex]::Match($row, '<h4>(.*?)</h4>').Groups[1].Value) -cne $categoryDisplayTitle -or
-            [Net.WebUtility]::HtmlDecode($cells[2].Groups[1].Value).Trim() -cne $description -or
+            [Net.WebUtility]::HtmlDecode($cells[2].Groups[1].Value).Trim() -cne $(if ($category.cardDescription) { $category.cardDescription } else { $description }) -or
             [regex]::Match($row, 'class="fa-([^"]+)"').Groups[1].Value -cne $icon -or
             [regex]::Match($row, '>:([^:]+):</i>').Groups[1].Value -cne $icon -or
             [regex]::Match($row, 'style="color:([^;]+);"').Groups[1].Value -cne $category.color) { $failures.Add("Homepage category card mismatch: $slug") }
@@ -93,28 +95,31 @@ if (($menuLines -join "`n") -cne ($expectedMenu -join "`n")) { $failures.Add('SU
 $diskPages = @(Get-ChildItem -LiteralPath $directory -Filter '*.md' | Where-Object Name -ne 'README.md' | ForEach-Object Name)
 if (Compare-Object ($targets | Sort-Object) ($diskPages | Sort-Object)) { $failures.Add('Unlinked or missing Markdown pages') }
 $catalogTargets = @($catalog | ForEach-Object { $_.file -replace '^cheat-sheets/', '' })
-if ($expectedCount -lt 97 -or ($catalogTargets | Sort-Object -Unique).Count -ne $expectedCount -or (Compare-Object ($catalogTargets | Sort-Object) ($targets | Sort-Object))) { $failures.Add('Catalog and category page coverage differs') }
+if (@($catalogAll).Count -lt 97 -or ($catalogTargets | Sort-Object -Unique).Count -ne $expectedCount -or (Compare-Object ($catalogTargets | Sort-Object) ($targets | Sort-Object))) { $failures.Add('Catalog and category page coverage differs') }
 # Git Sync fallback routes reference the unchanged source files. This validates
 # local configuration only; public HTTP redirect behavior needs a site preview.
 $configPath = Join-Path $root '.gitbook.yaml'
 if (-not (Test-Path -LiteralPath $configPath)) { $failures.Add('Missing GitBook redirect configuration') } else {
     $config = [IO.File]::ReadAllText($configPath)
     if ($config -notmatch '(?m)^root: ./\r?$' -or $config -notmatch '(?m)^structure:\r?\n  readme: README\.md\r?\n  summary: SUMMARY\.md\r?$') { $failures.Add('Unexpected GitBook root or structure configuration') }
-    $redirectBlock = [regex]::Match($config, '(?ms)^redirects:\r?\n(?<entries>(?:[ \t]+[^\r\n]*\r?\n?)+)').Groups['entries'].Value
+    $redirectBlock = [regex]::Match($config, '(?m)^redirects:\r?\n(?<entries>(?:[ \t]+[^\r\n]*(?:\r?\n|$)|\r?\n)*)').Groups['entries'].Value
     $redirects = @([regex]::Matches($redirectBlock, '(?m)^  (?<route>[a-zA-Z0-9_./-]+): (?<file>[a-zA-Z0-9_./-]+\.md)\r?$'))
-    $expectedRoutes = @($catalog | Where-Object sourcePayloadSha256 | ForEach-Object { $_.file -replace '\.md$', '' })
+    $expectedRoutes = @($catalogAll | Where-Object sourcePayloadSha256 | ForEach-Object { $_.file -replace '\.md$', '' })
     $routes = @($redirects | ForEach-Object { $_.Groups['route'].Value })
     if ($expectedRoutes.Count -ne 97 -or ($routes | Sort-Object -Unique).Count -ne $routes.Count -or @($expectedRoutes | Where-Object { $_ -cnotin $routes }).Count) { $failures.Add('GitBook redirects must cover all 97 previous cheat-sheet routes') }
     foreach ($redirect in $redirects) {
         $route = $redirect.Groups['route'].Value
         $file = $redirect.Groups['file'].Value
-        if (-not (Test-Path -LiteralPath (Join-Path $root $file)) -or $summary -cnotmatch ('\]\(' + [regex]::Escape($file) + '(?: "[^"]*")?\)') -or ($route -cin $expectedRoutes -and $file -cne ($route + '.md'))) { $failures.Add("GitBook redirect target mismatch: $route") }
+        $moved = @($migratedCatalog | Where-Object file -CEQ ($route + '.md'))
+        $expectedTarget = if ($moved.Count -eq 1) { $moved[0].publishedFile } else { $route + '.md' }
+        if (-not (Test-Path -LiteralPath (Join-Path $root $file)) -or $summary -cnotmatch ('\]\(' + [regex]::Escape($file) + '(?: "[^"]*")?\)') -or ($route -cin $expectedRoutes -and $file -cne $expectedTarget)) { $failures.Add("GitBook redirect target mismatch: $route") }
     }
-    foreach ($page in $catalog) {
+    foreach ($page in $catalogAll) {
         if (-not $page.routeAliases -or @($page.routeAliases | Sort-Object -Unique).Count -ne @($page.routeAliases).Count) { $failures.Add("Missing or duplicate route aliases: $($page.file)") }
         foreach ($alias in $page.routeAliases) {
             $mapping = @($redirects | Where-Object { $_.Groups['route'].Value -ceq $alias })
-            if ($mapping.Count -ne 1 -or $mapping[0].Groups['file'].Value -cne $page.file) { $failures.Add("Missing title-change fallback: $alias") }
+            $destination = if ($page.publishedFile) { $page.publishedFile } else { $page.file }
+            if ($mapping.Count -ne 1 -or $mapping[0].Groups['file'].Value -cne $destination) { $failures.Add("Missing title-change fallback: $alias") }
         }
     }
     $migrationPath = Join-Path $root '.github/cheat-sheets/password-attacks-migration.json'

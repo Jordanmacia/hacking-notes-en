@@ -135,6 +135,14 @@ class ImportTests(unittest.TestCase):
         with patch.object(migration, "SOURCE_FILE", Mock(read_text=Mock(return_value=archive + " "))), self.assertRaisesRegex(ValueError, "immutable"):
             migration.read_archive()
 
+    def test_retired_service_pages_cannot_be_regenerated(self):
+        page = {'file': 'cheat-sheets/snmp-enumeration.md', 'publishedFile': 'ports-and-services/snmp.md'}
+        with self.assertRaisesRegex(ValueError, 'Cannot recreate'):
+            migration.staged_text(self.existing, self.source, page, {})
+        sources = [{'file': filename} for filename in migration.SERVICE_FILES]
+        sources.append({'file': 'cheat-sheets/unchanged.md'})
+        self.assertEqual(list(migration.language_sources({'pages': sources}, {})), [{'file': 'cheat-sheets/unchanged.md'}])
+
     def test_highlighting_does_not_confuse_embedded_languages(self):
         for code, slug, expected in [
             ("python3 -c 'import socket'", "reverse-shells", "bash"),

@@ -1,6 +1,6 @@
 ---
-title: "RDP Cheat Sheet: Enumeration, Access and Attack Paths"
-description: "Inspect the RDP endpoint, validate a known account and open a desktop with the correct domain and certificate expectations."
+title: "RDP Cheat Sheet: Enumeration, Login and Pass-the-Hash"
+description: "RDP security checks, domain or local login, desktop access and Restricted Admin authentication."
 icon: desktop
 layout:
   width: default
@@ -19,25 +19,20 @@ layout:
 ---
 # RDP
 
-**Default ports:** 3389/TCP and UDP; initial connection typically uses TCP
+<p><i class="fa-desktop" style="color:blue;">:desktop:</i> <strong>3389/TCP &amp; UDP</strong></p>
 
-Inspect the RDP endpoint, validate a known account and open a desktop with the correct domain and certificate expectations.
+**Port details:** 3389/TCP and UDP; initial connection typically uses TCP
 
 ## Quick start
 
-{% code title="Bash variables" overflow="wrap" %}
+{% code title="Inspect NTLM metadata and supported security layers" overflow="wrap" %}
 ```bash
 TARGET=192.0.2.10
 PORT=3389
 DOMAIN=LAB
 USER=analyst
 read -rsp 'Password: ' PASS; printf '\n'
-```
-{% endcode %}
 
-
-{% code title="Inspect NTLM metadata and supported security layers" overflow="wrap" %}
-```bash
 nmap -sV -p "$PORT" --script rdp-ntlm-info,rdp-enum-encryption "$TARGET"
 ```
 {% endcode %}
@@ -47,12 +42,13 @@ nmap -sV -p "$PORT" --script rdp-ntlm-info,rdp-enum-encryption "$TARGET"
 
 <summary>Known credentials and desktop access</summary>
 
+Some packages use `xfreerdp3`. For local accounts, use the computer name as domain. Verify the certificate. Authentication success does not establish remote-interactive logon rights.
+
 {% code title="Validate one account without starting a desktop" overflow="wrap" %}
 ```bash
 xfreerdp /v:"$TARGET:$PORT" /u:"$USER" /d:"$DOMAIN" /p:"$PASS" +auth-only
 ```
 {% endcode %}
-
 
 {% code title="Open an RDP desktop; enter the password when prompted" overflow="wrap" %}
 ```bash
@@ -60,25 +56,19 @@ xfreerdp /v:"$TARGET:$PORT" /u:"$USER" /d:"$DOMAIN" /dynamic-resolution
 ```
 {% endcode %}
 
-
-FreeRDP 3 packages may name the binary `xfreerdp3`. For a local account use the target computer name as the domain. Inspect the certificate prompt and verify its identity. Successful authentication does not guarantee the account has remote-interactive logon rights.
-
 </details>
 
 <details open>
 
 <summary>Pass-the-Hash and legacy findings</summary>
 
+Pass-the-Hash needs compatible Restricted Admin behavior and permitted administrative access. Research BlueKeep only for matching builds and patch levels; preauthentication metadata alone proves neither path.
+
 {% code title="Use an NT hash when Restricted Admin and server policy allow it" overflow="wrap" %}
 ```bash
 xfreerdp /v:"$TARGET:$PORT" /u:"$USER" /d:"$DOMAIN" /pth:NT_HASH
 ```
 {% endcode %}
-
-
-FreeRDP Pass-the-Hash uses Restricted Admin behavior and needs a compatible, permitted administrative context. Do not interpret a normal RDP listener as evidence that this works.
-
-BlueKeep research belongs only to matching legacy builds and patch levels. OS metadata from a preauthentication probe is a lead, not proof of a vulnerability. Keep exploit-specific procedures in their case studies.
 
 </details>
 

@@ -1,6 +1,7 @@
 """Validate the service handbook and its retired routes without executing examples."""
 
 from html.parser import HTMLParser
+import html
 import importlib.util
 import json
 from pathlib import Path
@@ -68,6 +69,8 @@ def validate(root=ROOT):
     cards = re.findall(r'<a href="([a-z-]+\.md)">', home)
     if cards != [Path(page['file']).name for page in pages]:
         failures.append('Landing-page cards must match the service catalog exactly')
+    card_rows = re.findall(r'<tr>(?:(?!</tr>).)*<a href="[a-z-]+\.md">(?:(?!</tr>).)*</tr>', home, re.S)
+    palette = {'red', 'orange', 'yellow', 'green', 'cyan', 'blue', 'purple', 'violet'}
 
     for page in pages:
         filename = page['file']
@@ -85,6 +88,26 @@ def validate(root=ROOT):
             title = None
         if title != page['title'] or re.findall(r'(?m)^# (.+)$', prose(body)) != [page['label']]:
             failures.append('Page title or H1 differs from catalog: ' + filename)
+        try:
+            description = json.loads(re.search(r'(?m)^description: (.+)$', front)[1])
+        except (TypeError, ValueError):
+            description = None
+        icon = re.search(r'(?m)^icon: (.+)$', front)
+        color = page.get('color')
+        if description != page['description'] or not icon or icon[1] != page['icon']:
+            failures.append('Page description or icon differs from catalog: ' + filename)
+        if color not in palette or not page.get('cardPorts'):
+            failures.append('Missing service color or compact port label: ' + filename)
+        else:
+            badge = '<i class="fa-' + page['icon'] + '" style="color:' + color + ';">:' + page['icon'] + ':</i>'
+            if badge not in body or '<strong>' + html.escape(page['cardPorts']) + '</strong>' not in body:
+                failures.append('Page icon/color/port badge differs from catalog: ' + filename)
+            rows = [row for row in card_rows if '<a href="' + Path(filename).name + '">' in row]
+            if (len(rows) != 1 or badge not in rows[0]
+                    or '<h4>' + html.escape(page['label']) + '</h4>' not in rows[0]
+                    or '<strong>' + html.escape(page['cardPorts']) + '</strong>' not in rows[0]
+                    or html.escape(page['description']) not in rows[0]):
+                failures.append('Landing card title, description, icon, color or ports differ from page: ' + filename)
         if re.search(r'<img\b|<figure\b|!\[', body):
             failures.append('Screenshots are not part of a service cheat sheet: ' + filename)
         if not all(section in body for section in ('## Quick start', '## Troubleshooting', '## References and next steps')):
@@ -96,7 +119,7 @@ def validate(root=ROOT):
         wrappers = re.findall(r'\{% code title="[^"]+" overflow="wrap" %\}', body)
         if not blocks or len(blocks) != len(wrappers) or len(blocks) != body.count('{% endcode %}'):
             failures.append('Every example needs a titled code wrapper: ' + filename)
-        if any(language not in {'bash', 'text', 'sql', 'powershell'} or not payload.strip() for language, payload in blocks):
+        if any(language not in {'bash', 'text', 'sql', 'powershell', 'batch'} or not payload.strip() for language, payload in blocks):
             failures.append('Invalid or empty command block: ' + filename)
         if not page['sources'] or not all(url.startswith('https://') and url in body for url in page['sources']):
             failures.append('Missing upstream references: ' + filename)
@@ -133,6 +156,15 @@ def validate(root=ROOT):
     for alias, target in pairs:
         if target in retired or (alias.startswith('ports-and-services/') and not (root / target).is_file()):
             failures.append('Stale service redirect target: ' + alias)
+
+    spec = importlib.util.spec_from_file_location('service_migration', root / '.github/scripts/check-service-migration.py')
+    service_migration = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(service_migration)
+    try:
+        service_migration.verify(root)
+    except (OSError, ValueError, KeyError) as error:
+        failures.append('Cheat Sheets service migration: ' + str(error))
+    retired.update(service_migration.EXPECTED)
 
     # Cross-references must be updated as well as sidebar entries. Exclude private
     # maintenance manifests and ignored backups, and never interpret fenced code.

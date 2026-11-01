@@ -1,6 +1,6 @@
 ---
-title: "LDAP Cheat Sheet: Enumeration, Access and Attack Paths"
-description: "Discover directory naming contexts, bind with the correct identity, and retrieve useful attributes without confusing anonymous RootDSE access with unrestricted directory access."
+title: "LDAP Cheat Sheet: Bind, Users, Groups and Directory Queries"
+description: "LDAP naming contexts, anonymous and authenticated queries, user attributes, groups and Global Catalog access."
 icon: address-book
 layout:
   width: default
@@ -19,25 +19,20 @@ layout:
 ---
 # LDAP
 
-**Default ports:** 389/TCP LDAP or STARTTLS; 636/TCP LDAPS; 3268/3269 TCP Global Catalog
+<p><i class="fa-address-book" style="color:purple;">:address-book:</i> <strong>389 / 636 / 3268 / 3269 TCP</strong></p>
 
-Discover directory naming contexts, bind with the correct identity, and retrieve useful attributes without confusing anonymous RootDSE access with unrestricted directory access.
+**Port details:** 389/TCP LDAP or STARTTLS; 636/TCP LDAPS; 3268/3269 TCP Global Catalog
 
 ## Quick start
 
-{% code title="Bash variables" overflow="wrap" %}
+{% code title="Read RootDSE without credentials" overflow="wrap" %}
 ```bash
 TARGET=192.0.2.10
 DC=dc01.lab.example
 DOMAIN=lab.example
 USER=analyst
 BASE_DN=DC=lab,DC=example
-```
-{% endcode %}
 
-
-{% code title="Read RootDSE without credentials" overflow="wrap" %}
-```bash
 ldapsearch -LLL -x -H "ldap://$TARGET" -s base -b "" namingContexts defaultNamingContext dnsHostName
 ```
 {% endcode %}
@@ -47,14 +42,13 @@ ldapsearch -LLL -x -H "ldap://$TARGET" -s base -b "" namingContexts defaultNamin
 
 <summary>Bind and enumerate directory objects</summary>
 
+RootDSE access does not imply subtree access. `-x` means simple authentication; `-D`/`-W` supply the identity/password. Resolve `$DC`, trust its certificate and inspect user descriptions, notes, memberships and SPNs.
+
 {% code title="Test anonymous access to the directory" overflow="wrap" %}
 ```bash
 ldapsearch -LLL -x -H "ldap://$TARGET" -b "$BASE_DN" -z 20 '(objectClass=*)' dn
 ```
 {% endcode %}
-
-
-RootDSE can be public even when subtree searches require authentication. `-x` selects simple authentication; `-D` and a password turn it into an authenticated simple bind.
 
 {% code title="Query users through LDAPS; password is prompted" overflow="wrap" %}
 ```bash
@@ -62,15 +56,11 @@ LDAPTLS_CACERT=./lab-ca.pem ldapsearch -LLL -x -H "ldaps://$DC" -D "$USER@$DOMAI
 ```
 {% endcode %}
 
-
-Resolve `$DC` to the target and use a CA file that trusts its certificate. Review notes and descriptions for exposed secrets; group membership is a starting point for access analysis.
-
 {% code title="Inspect groups and membership" overflow="wrap" %}
 ```bash
 LDAPTLS_CACERT=./lab-ca.pem ldapsearch -LLL -x -H "ldaps://$DC" -D "$USER@$DOMAIN" -W -b "$BASE_DN" '(objectClass=group)' cn member
 ```
 {% endcode %}
-
 
 {% code title="Locate computers and service principals" overflow="wrap" %}
 ```bash
@@ -78,21 +68,19 @@ LDAPTLS_CACERT=./lab-ca.pem ldapsearch -LLL -x -H "ldaps://$DC" -D "$USER@$DOMAI
 ```
 {% endcode %}
 
-
 </details>
 
 <details open>
 
 <summary>STARTTLS and Global Catalog</summary>
 
+Global Catalog uses 3268 or TLS on 3269 and exposes a partial attribute set. Query the owning DC for missing attributes. Signing, TLS and channel binding are distinct controls.
+
 {% code title="Require STARTTLS on port 389" overflow="wrap" %}
 ```bash
 LDAPTLS_CACERT=./lab-ca.pem ldapsearch -LLL -x -ZZ -H "ldap://$DC" -D "$USER@$DOMAIN" -W -b "$BASE_DN" -s base distinguishedName
 ```
 {% endcode %}
-
-
-For Global Catalog searches, use `ldap://$DC:3268` with the appropriate protection or `ldaps://$DC:3269`. The catalog contains a partial attribute set; missing fields may require a query to the owning domain controller. LDAP signing, TLS and channel binding are separate controls.
 
 </details>
 

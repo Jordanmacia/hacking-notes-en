@@ -1,6 +1,6 @@
 ---
-title: "FTP Cheat Sheet: Enumeration, Access and Attack Paths"
-description: "Identify FTP access, inspect exposed files, and distinguish writable storage from a web-executable directory."
+title: "FTP Cheat Sheet: Anonymous Access, Files and Uploads"
+description: "FTP enumeration, anonymous access, file transfers, upload permissions and FTPS checks."
 icon: folder-open
 layout:
   width: default
@@ -19,23 +19,18 @@ layout:
 ---
 # FTP
 
-**Default ports:** 21/TCP; explicit FTPS on 21, implicit FTPS commonly 990/TCP
+<p><i class="fa-folder-open" style="color:green;">:folder-open:</i> <strong>21/TCP</strong></p>
 
-Identify FTP access, inspect exposed files, and distinguish writable storage from a web-executable directory.
+**Port details:** 21/TCP; explicit FTPS on 21, implicit FTPS commonly 990/TCP
 
 ## Quick start
 
-{% code title="Bash variables" overflow="wrap" %}
+{% code title="Identify FTP and check anonymous access" overflow="wrap" %}
 ```bash
 TARGET=192.0.2.10
 PORT=21
 USER=analyst
-```
-{% endcode %}
 
-
-{% code title="Identify FTP and check anonymous access" overflow="wrap" %}
-```bash
 nmap -sV -p "$PORT" --script ftp-anon,ftp-syst "$TARGET"
 ```
 {% endcode %}
@@ -46,12 +41,13 @@ A successful anonymous login exposes only the permissions assigned to that sessi
 
 <summary>List and retrieve files</summary>
 
+Inspect readable backups and configuration files; check credential scope before reuse.
+
 {% code title="List anonymous files" overflow="wrap" %}
 ```bash
 curl --user "anonymous:anonymous@" "ftp://$TARGET:$PORT/"
 ```
 {% endcode %}
-
 
 {% code title="Retrieve one file with a known account; curl prompts for its password" overflow="wrap" %}
 ```bash
@@ -59,16 +55,13 @@ curl --user "$USER" "ftp://$TARGET:$PORT/backup.zip" --output backup.zip
 ```
 {% endcode %}
 
-
-Inspect backups and configuration files locally. FTP credentials may also be useful on another service, but verify the account scope.
-
 </details>
 
 <details open>
 
 <summary>Check upload permissions and web exposure</summary>
 
-Use a uniquely named marker in an approved writable directory. Replace `/uploads/` with the directory actually discovered.
+Replace `/uploads/` with a discovered writable directory. Request the marker over HTTP to confirm path mapping. Execution additionally requires an executable extension and matching handler. Delete the marker afterward.
 
 {% code title="Upload a text marker" overflow="wrap" %}
 ```bash
@@ -77,14 +70,13 @@ curl --user "$USER" --upload-file service-check.txt "ftp://$TARGET:$PORT/uploads
 ```
 {% endcode %}
 
-
-If the same directory is served over HTTP, request the marker there. A visible text file confirms path mapping; server-side code execution additionally requires a supported executable extension and handler. Remove the marker with the FTP client after the check.
-
 </details>
 
 <details open>
 
 <summary>TLS and credential testing</summary>
+
+For explicit FTPS transfers, add `--ssl-reqd --cacert lab-ca.pem` and use a certificate-matching hostname. SFTP uses SSH. Check the lockout policy and attempt budget before Hydra.
 
 {% code title="Inspect explicit FTPS negotiation" overflow="wrap" %}
 ```bash
@@ -92,17 +84,11 @@ openssl s_client -starttls ftp -connect "$TARGET:$PORT" -servername ftp.lab.exam
 ```
 {% endcode %}
 
-
-Use `curl --ssl-reqd --cacert lab-ca.pem` for explicit FTPS transfers. SFTP is an SSH subsystem and belongs to the SSH workflow.
-
 {% code title="Test one account against a short, approved password list" overflow="wrap" %}
 ```bash
 hydra -l "$USER" -P passwords.txt -s "$PORT" -t 2 -f "$TARGET" ftp
 ```
 {% endcode %}
-
-
-Run credential-list tests only with a known attempt budget and stop at the first valid credential. Confirm the lockout policy beforehand.
 
 </details>
 

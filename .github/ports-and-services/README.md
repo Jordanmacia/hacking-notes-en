@@ -39,3 +39,9 @@ pivoting page. It never runs the documented examples or connects to a service.
 The dedicated GitHub workflow runs the same check. Shell examples were also
 parsed with Git Bash `bash -n`; SQL and protocol behavior need matching labs to
 validate execution and permissions.
+
+## Consolidated Cheat Sheets
+
+DNS, SMB, SNMP and Kerberos also include the 185 examples from their retired Cheat Sheets pages, grouped into the existing service workflows and complementary in-page task groups. The prior service commands, visual metadata and short startup examples are retained. Incomplete templates are explicitly labeled and use text fences; Windows command examples may use batch fences.
+
+The four canonical pages remain discoverable through cards in Cheat Sheets. Their provenance records and redirect aliases live in `.github/cheat-sheets/service-migration.json`. The service check also verifies this migration and rejects incoming links to the four retired files. No filesystem symlinks or duplicate sidebar entries are used.

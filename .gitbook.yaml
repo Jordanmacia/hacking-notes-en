@@ -58,18 +58,18 @@ redirects:
   cheat-sheets/content-discovery: cheat-sheets/content-discovery.md
   cheat-sheets/parameter-discovery: cheat-sheets/parameter-discovery.md
   cheat-sheets/subdomain-enumeration: cheat-sheets/subdomain-enumeration.md
-  cheat-sheets/dns-enumeration: cheat-sheets/dns-enumeration.md
+  cheat-sheets/dns-enumeration: ports-and-services/dns.md
   cheat-sheets/git-recon: cheat-sheets/git-recon.md
   cheat-sheets/google-dorking: cheat-sheets/google-dorking.md
   cheat-sheets/osint-recon: cheat-sheets/osint-recon.md
-  cheat-sheets/smb-enumeration: cheat-sheets/smb-enumeration.md
-  cheat-sheets/snmp-enumeration: cheat-sheets/snmp-enumeration.md
+  cheat-sheets/smb-enumeration: ports-and-services/smb-rpc.md
+  cheat-sheets/snmp-enumeration: ports-and-services/snmp.md
   cheat-sheets/email-spoofing: cheat-sheets/email-spoofing.md
   cheat-sheets/reverse-shells: cheat-sheets/reverse-shells.md
   cheat-sheets/pivoting-port-forwarding: cheat-sheets/pivoting-port-forwarding.md
   cheat-sheets/post-exploitation: cheat-sheets/post-exploitation.md
   cheat-sheets/web-shells: cheat-sheets/web-shells.md
-  cheat-sheets/kerberos-attacks: cheat-sheets/kerberos-attacks.md
+  cheat-sheets/kerberos-attacks: ports-and-services/kerberos.md
   cheat-sheets/linux-privilege-escalation: cheat-sheets/linux-privilege-escalation.md
   cheat-sheets/windows-privilege-escalation: cheat-sheets/windows-privilege-escalation.md
   cheat-sheets/active-directory: cheat-sheets/active-directory.md
@@ -230,7 +230,7 @@ redirects:
   cheat-sheets/penetration-testing-tools-command-reference/wireshark: cheat-sheets/wireshark-pcap.md
   cheat-sheets/penetration-testing-tools-command-reference/wireshark-pcap: cheat-sheets/wireshark-pcap.md
   cheat-sheets/reconnaissance-enumeration-cheat-sheets/content-discovery: cheat-sheets/content-discovery.md
-  cheat-sheets/reconnaissance-enumeration-cheat-sheets/dns-enumeration: cheat-sheets/dns-enumeration.md
+  cheat-sheets/reconnaissance-enumeration-cheat-sheets/dns-enumeration: ports-and-services/dns.md
   cheat-sheets/reconnaissance-enumeration-cheat-sheets/email-spoofing: cheat-sheets/email-spoofing.md
   cheat-sheets/reconnaissance-enumeration-cheat-sheets/git-recon: cheat-sheets/git-recon.md
   cheat-sheets/reconnaissance-enumeration-cheat-sheets/google-dorking: cheat-sheets/google-dorking.md
@@ -238,11 +238,11 @@ redirects:
   cheat-sheets/reconnaissance-enumeration-cheat-sheets/osint: cheat-sheets/osint-recon.md
   cheat-sheets/reconnaissance-enumeration-cheat-sheets/osint-recon: cheat-sheets/osint-recon.md
   cheat-sheets/reconnaissance-enumeration-cheat-sheets/parameter-discovery: cheat-sheets/parameter-discovery.md
-  cheat-sheets/reconnaissance-enumeration-cheat-sheets/smb-enumeration: cheat-sheets/smb-enumeration.md
-  cheat-sheets/reconnaissance-enumeration-cheat-sheets/snmp-enumeration: cheat-sheets/snmp-enumeration.md
+  cheat-sheets/reconnaissance-enumeration-cheat-sheets/smb-enumeration: ports-and-services/smb-rpc.md
+  cheat-sheets/reconnaissance-enumeration-cheat-sheets/snmp-enumeration: ports-and-services/snmp.md
   cheat-sheets/reconnaissance-enumeration-cheat-sheets/subdomain-enumeration: cheat-sheets/subdomain-enumeration.md
   cheat-sheets/reconnaissance-enumeration/content-discovery: cheat-sheets/content-discovery.md
-  cheat-sheets/reconnaissance-enumeration/dns-enumeration: cheat-sheets/dns-enumeration.md
+  cheat-sheets/reconnaissance-enumeration/dns-enumeration: ports-and-services/dns.md
   cheat-sheets/reconnaissance-enumeration/email-spoofing: cheat-sheets/email-spoofing.md
   cheat-sheets/reconnaissance-enumeration/git-recon: cheat-sheets/git-recon.md
   cheat-sheets/reconnaissance-enumeration/google-dorking: cheat-sheets/google-dorking.md
@@ -250,8 +250,8 @@ redirects:
   cheat-sheets/reconnaissance-enumeration/osint: cheat-sheets/osint-recon.md
   cheat-sheets/reconnaissance-enumeration/osint-recon: cheat-sheets/osint-recon.md
   cheat-sheets/reconnaissance-enumeration/parameter-discovery: cheat-sheets/parameter-discovery.md
-  cheat-sheets/reconnaissance-enumeration/smb-enumeration: cheat-sheets/smb-enumeration.md
-  cheat-sheets/reconnaissance-enumeration/snmp-enumeration: cheat-sheets/snmp-enumeration.md
+  cheat-sheets/reconnaissance-enumeration/smb-enumeration: ports-and-services/smb-rpc.md
+  cheat-sheets/reconnaissance-enumeration/snmp-enumeration: ports-and-services/snmp.md
   cheat-sheets/reconnaissance-enumeration/subdomain-enumeration: cheat-sheets/subdomain-enumeration.md
   cheat-sheets/security-regex: cheat-sheets/regex-security.md
   cheat-sheets/shells-post-exploitation/pivoting-port-forwarding: cheat-sheets/pivoting-port-forwarding.md
@@ -259,12 +259,12 @@ redirects:
   cheat-sheets/shells-post-exploitation/reverse-shells: cheat-sheets/reverse-shells.md
   cheat-sheets/shells-post-exploitation/web-shells: cheat-sheets/web-shells.md
   cheat-sheets/systems-active-directory-cheat-sheets/active-directory: cheat-sheets/active-directory.md
-  cheat-sheets/systems-active-directory-cheat-sheets/kerberos-attacks: cheat-sheets/kerberos-attacks.md
+  cheat-sheets/systems-active-directory-cheat-sheets/kerberos-attacks: ports-and-services/kerberos.md
   cheat-sheets/systems-active-directory-cheat-sheets/linux-privilege-escalation: cheat-sheets/linux-privilege-escalation.md
   cheat-sheets/systems-active-directory-cheat-sheets/mimikatz: cheat-sheets/mimikatz.md
   cheat-sheets/systems-active-directory-cheat-sheets/windows-privilege-escalation: cheat-sheets/windows-privilege-escalation.md
   cheat-sheets/systems-active-directory/active-directory: cheat-sheets/active-directory.md
-  cheat-sheets/systems-active-directory/kerberos-attacks: cheat-sheets/kerberos-attacks.md
+  cheat-sheets/systems-active-directory/kerberos-attacks: ports-and-services/kerberos.md
   cheat-sheets/systems-active-directory/linux-privilege-escalation: cheat-sheets/linux-privilege-escalation.md
   cheat-sheets/systems-active-directory/mimikatz: cheat-sheets/mimikatz.md
   cheat-sheets/systems-active-directory/windows-privilege-escalation: cheat-sheets/windows-privilege-escalation.md

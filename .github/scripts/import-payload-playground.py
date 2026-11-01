@@ -6,6 +6,7 @@ Never executes examples or downloads new data.
 import argparse
 import hashlib
 import html
+import importlib.util
 import json
 from pathlib import Path
 import re
@@ -22,6 +23,8 @@ EDITORIAL_FILES = frozenset("cheat-sheets/" + slug + ".md" for slug in (
     "post-exploitation", "pivoting-port-forwarding", "chisel", "digital-forensics",
     "linux-privilege-escalation", "metasploit"))
 SOURCE_ARCHIVE_SHA256 = "c78483d43fc2f4904a945e5e5e722bda82e8fe775189a835a2f81df0f93a24b7"
+SERVICE_FILES = frozenset('cheat-sheets/' + slug + '.md' for slug in (
+    'dns-enumeration', 'smb-enumeration', 'snmp-enumeration', 'kerberos-attacks'))
 
 
 LANGUAGES = {"text", "bash", "powershell", "batch", "python", "javascript", "json",
@@ -208,6 +211,8 @@ def verify_editorial(markdown, entry):
 
 
 def staged_text(existing, source, page, reviewed):
+    if page.get('publishedFile'):
+        raise ValueError('Cannot recreate a retired service page: ' + page['file'])
     if page.get("edition"):
         entry = reviewed.get(page["file"])
         if page["edition"] != EDITORIAL_EDITION or not entry:
@@ -221,7 +226,7 @@ def staged_text(existing, source, page, reviewed):
 
 def language_sources(bundle, reviewed):
     # Reviewed full-content hashes cover fence languages too; never rewrite them.
-    return (source for source in bundle["pages"] if source["file"] not in reviewed)
+    return (source for source in bundle["pages"] if source["file"] not in reviewed and source["file"] not in SERVICE_FILES)
 
 
 def verify_installed():
@@ -229,6 +234,10 @@ def verify_installed():
     catalog = json.loads(CATALOG_FILE.read_text(encoding="utf-8"))
     imported = imported_pages(catalog)
     reviewed = editorial_pages(catalog)
+    spec = importlib.util.spec_from_file_location('service_migration', ROOT / '.github/scripts/check-service-migration.py')
+    service_migration = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(service_migration)
+    migrated_count = service_migration.verify(ROOT, bundle, catalog)
     if len(bundle["pages"]) != 97:
         raise ValueError("Expected 97 imported pages")
     count = 0
@@ -238,17 +247,23 @@ def verify_installed():
         payloads = [e["payload"] for c in source["categories"] for e in c["entries"]]
         if digest(payloads) != source["payloadListSha256"] or page["sourcePayloadSha256"] != source["payloadListSha256"]:
             raise ValueError("Source payload digest mismatch")
-        markdown = (ROOT / page["file"]).read_bytes().decode("utf-8")
-        if page["file"] in reviewed:
-            verify_editorial(markdown, reviewed[page["file"]])
+        if page.get('publishedFile'):
+            # The source record stays in the immutable 97-page mapping. Its
+            # reviewed published destination is verified by the migration check.
+            if page['file'] not in SERVICE_FILES:
+                raise ValueError('Unreviewed service destination: ' + page['file'])
         else:
-            verify_page(markdown, source)
+            markdown = (ROOT / page["file"]).read_bytes().decode("utf-8")
+            if page["file"] in reviewed:
+                verify_editorial(markdown, reviewed[page["file"]])
+            else:
+                verify_page(markdown, source)
         count += len(payloads)
     if count != bundle["totalPayloads"] or count != 3149:
         raise ValueError("Source total mismatch")
-    published_count = sum(len(blocks((ROOT / page["file"]).read_text(encoding="utf-8"))) for page in catalog["pages"])
+    published_count = sum(len(blocks((ROOT / page.get('publishedFile', page['file'])).read_text(encoding="utf-8"))) for page in catalog["pages"])
     print(f"Archived source verified: 97 pages, {count} payloads; immutable recovered baseline.")
-    print(f"Published content verified: {97 - len(reviewed)} exact-source pages, {len(reviewed)} reviewed editorial pages, {len(catalog['pages']) - 97} original pages; {len(catalog['pages'])} catalog pages / {published_count} current examples.")
+    print(f"Published content verified: {97 - len(reviewed) - len(SERVICE_FILES)} exact-source pages, {len(reviewed)} reviewed editorial pages, four consolidated services ({migrated_count} migrated examples), {len(catalog['pages']) - 97} original pages; {published_count} current examples.")
     print(f"Display-only representations: {bundle['unicodeEscapes']} lone surrogate, {bundle['controlEscapes']} control character, {bundle['crlfEntries']} CRLF entries. Raw values retained in source bundle.")
 
 
@@ -327,15 +342,16 @@ def main():
             raise ValueError(f"Source data mismatch: {slug}")
         source.update({"file": page["file"], "url": record["url"],
                        "payloadListSha256": record["payloadListSha256"], "fetchedAt": record["fetchedAt"]})
-        existing = (ROOT / page["file"]).read_text(encoding="utf-8")
-        rendered = staged_text(existing, source, page, reviewed)
-        staged.append((page["file"], rendered))
+        if not page.get('publishedFile'):
+            existing = (ROOT / page["file"]).read_text(encoding="utf-8")
+            rendered = staged_text(existing, source, page, reviewed)
+            staged.append((page["file"], rendered))
         bundle["pages"].append(source)
         bundle["totalPayloads"] += len(payloads)
         bundle["unicodeEscapes"] += sum(len(re.findall(r"[\ud800-\udfff]", p)) for p in payloads)
         bundle["controlEscapes"] += sum(len(re.findall(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", p)) for p in payloads)
         bundle["crlfEntries"] += sum("\r\n" in p for p in payloads)
-        if not page.get("edition"):
+        if not page.get("edition") and not page.get('publishedFile'):
             page["examples"] = len(payloads)
             page["sections"] = len(source["categories"])
         page["sourcePayloadSha256"] = record["payloadListSha256"]
@@ -364,7 +380,7 @@ def main():
         # The checked-in source archive is deliberately never overwritten.
         CATALOG_FILE.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
         verify_installed()
-    print(f"{'Updated' if args.write else 'Staged'} 97 derived pages; {len(reviewed)} reviewed editions retained. Archived baseline: {bundle['totalPayloads']} payloads. Output: {args.output}")
+    print(f"{'Updated' if args.write else 'Staged'} {len(staged)} derived pages; {len(reviewed)} reviewed editions retained; four retired service pages not recreated. Archived baseline: {bundle['totalPayloads']} payloads. Output: {args.output}")
 
 
 if __name__ == "__main__":

@@ -2,11 +2,37 @@
   "version": 1,
   "categories": [
     {
+      "slug": "reconnaissance-enumeration",
+      "title": "Reconnaissance & Enumeration",
+      "icon": "magnifying-glass",
+      "color": "blue",
+      "description": "Cybersecurity reconnaissance and enumeration cheat sheets for subdomains, DNS, web content, parameters, exposed Git repositories and network services.",
+      "pages": [
+        "cheat-sheets/content-discovery.md",
+        "cheat-sheets/parameter-discovery.md",
+        "cheat-sheets/subdomain-enumeration.md",
+        "cheat-sheets/git-recon.md",
+        "cheat-sheets/google-dorking.md",
+        "cheat-sheets/osint-recon.md",
+        "cheat-sheets/email-spoofing.md"
+      ],
+      "seoTitle": "Reconnaissance & Enumeration",
+      "displayTitle": "Reconnaissance & Enumeration",
+      "linkTitle": "Reconnaissance & Enumeration",
+      "navigationTitle": "Reconnaissance & Enumeration Cheat Sheets",
+      "linkedServices": [
+        "ports-and-services/dns.md",
+        "ports-and-services/smb-rpc.md",
+        "ports-and-services/snmp.md"
+      ],
+      "cardDescription": "Reconnaissance commands for discovering subdomains, directories, parameters, exposed repositories, DNS records and network services."
+    },
+    {
       "slug": "web-vulnerabilities",
       "title": "Web Vulnerabilities",
       "icon": "shield",
       "color": "red",
-      "description": "Web security payloads and testing techniques for injection flaws, browser vulnerabilities, access control, HTTP behavior and application logic.",
+      "description": "Web application security cheat sheets with payloads and testing techniques for XSS, SQL injection, SSRF, authentication, access control, HTTP and business logic vulnerabilities.",
       "pages": [
         "cheat-sheets/xss.md",
         "cheat-sheets/sqli.md",
@@ -46,14 +72,15 @@
       "seoTitle": "Web Vulnerabilities",
       "displayTitle": "Web Vulnerabilities",
       "linkTitle": "Web Vulnerabilities",
-      "navigationTitle": "Web Application Vulnerability Cheat Sheets"
+      "navigationTitle": "Web Application Vulnerability Cheat Sheets",
+      "cardDescription": "Web security payloads and testing techniques for injection flaws, browser vulnerabilities, access control, HTTP behavior and application logic."
     },
     {
       "slug": "authentication-sessions",
       "title": "Authentication & Sessions",
       "icon": "key",
       "color": "yellow",
-      "description": "Authentication testing commands for JWT, OAuth, SAML, sessions, account takeover, MFA, password spraying and offline password recovery.",
+      "description": "Authentication and session security cheat sheets for testing JWT, OAuth, OIDC, SAML, cookies, MFA, account takeover, password spraying, and password recovery.",
       "pages": [
         "cheat-sheets/jwt-attacks.md",
         "cheat-sheets/cookie-security.md",
@@ -68,14 +95,15 @@
       "seoTitle": "Authentication & Sessions",
       "displayTitle": "Authentication & Sessions",
       "linkTitle": "Authentication & Sessions",
-      "navigationTitle": "Authentication & Session Security Cheat Sheets"
+      "navigationTitle": "Authentication & Session Security Cheat Sheets",
+      "cardDescription": "Authentication testing commands for JWT, OAuth, SAML, sessions, account takeover, MFA, password spraying and offline password recovery."
     },
     {
       "slug": "api-security",
       "title": "API Security",
       "icon": "code",
       "color": "purple",
-      "description": "API security testing references for authorization, GraphQL injection, gRPC, WebSocket communication and rate-limit validation.",
+      "description": "API security testing cheat sheets for authorization, GraphQL, gRPC, WebSocket, rate limiting, SSRF, and API penetration testing.",
       "pages": [
         "cheat-sheets/websocket.md",
         "cheat-sheets/rate-limit-bypass.md",
@@ -86,37 +114,15 @@
       "seoTitle": "API Security",
       "displayTitle": "API Security",
       "linkTitle": "API Security",
-      "navigationTitle": "API Security Testing Cheat Sheets"
-    },
-    {
-      "slug": "reconnaissance-enumeration",
-      "title": "Reconnaissance & Enumeration",
-      "icon": "magnifying-glass",
-      "color": "blue",
-      "description": "Reconnaissance commands for discovering subdomains, directories, parameters, exposed repositories, DNS records and network services.",
-      "pages": [
-        "cheat-sheets/content-discovery.md",
-        "cheat-sheets/parameter-discovery.md",
-        "cheat-sheets/subdomain-enumeration.md",
-        "cheat-sheets/dns-enumeration.md",
-        "cheat-sheets/git-recon.md",
-        "cheat-sheets/google-dorking.md",
-        "cheat-sheets/osint-recon.md",
-        "cheat-sheets/smb-enumeration.md",
-        "cheat-sheets/snmp-enumeration.md",
-        "cheat-sheets/email-spoofing.md"
-      ],
-      "seoTitle": "Reconnaissance & Enumeration",
-      "displayTitle": "Reconnaissance & Enumeration",
-      "linkTitle": "Reconnaissance & Enumeration",
-      "navigationTitle": "Reconnaissance & Enumeration Cheat Sheets"
+      "navigationTitle": "API Security Testing Cheat Sheets",
+      "cardDescription": "API security testing references for authorization, GraphQL injection, gRPC, WebSocket communication and rate-limit validation."
     },
     {
       "slug": "shells-post-exploitation",
       "title": "Shells & Post Exploitation",
       "icon": "terminal",
       "color": "green",
-      "description": "Reverse and web shells, terminal stabilization, file transfers, persistence and network pivoting with practical Linux and Windows commands.",
+      "description": "Reverse shells, web shells, post-exploitation, file transfers, persistence and network pivoting commands for authorized Linux and Windows security testing.",
       "pages": [
         "cheat-sheets/reverse-shells.md",
         "cheat-sheets/pivoting-port-forwarding.md",
@@ -126,16 +132,16 @@
       "seoTitle": "Shells & Post Exploitation",
       "displayTitle": "Shells & Post Exploitation",
       "linkTitle": "Shells & Post Exploitation",
-      "navigationTitle": "Shells & Post Exploitation"
+      "navigationTitle": "Shells & Post Exploitation",
+      "cardDescription": "Reverse and web shells, terminal stabilization, file transfers, persistence and network pivoting with practical Linux and Windows commands."
     },
     {
       "slug": "systems-active-directory",
       "title": "Systems & Active Directory",
       "icon": "desktop",
       "color": "violet",
-      "description": "Linux and Windows privilege escalation commands, Active Directory enumeration, Kerberos attacks and credential analysis with Mimikatz.",
+      "description": "Systems and Active Directory cheat sheets for authorized security testing, including Linux and Windows privilege escalation, Kerberos, domain enumeration, and Mimikatz.",
       "pages": [
-        "cheat-sheets/kerberos-attacks.md",
         "cheat-sheets/linux-privilege-escalation.md",
         "cheat-sheets/windows-privilege-escalation.md",
         "cheat-sheets/active-directory.md",
@@ -144,14 +150,18 @@
       "seoTitle": "Systems & Active Directory",
       "displayTitle": "Systems & Active Directory",
       "linkTitle": "Systems & Active Directory",
-      "navigationTitle": "Systems & Active Directory Cheat Sheets"
+      "navigationTitle": "Systems & Active Directory Cheat Sheets",
+      "linkedServices": [
+        "ports-and-services/kerberos.md"
+      ],
+      "cardDescription": "Linux and Windows privilege escalation commands, Active Directory enumeration, Kerberos attacks and credential analysis with Mimikatz."
     },
     {
       "slug": "cloud-devops",
       "title": "Cloud & DevOps",
       "icon": "cloud",
       "color": "cyan",
-      "description": "Cloud and DevOps security commands for AWS, Azure, GCP, Kubernetes, containers, CI/CD pipelines, exposed secrets and software dependencies.",
+      "description": "Cloud and DevOps security cheat sheets for AWS, Azure, GCP, Kubernetes, Docker containers, CI/CD pipelines, exposed secrets and software supply-chain testing.",
       "pages": [
         "cheat-sheets/s3-bucket-enumeration.md",
         "cheat-sheets/cloud-attacks.md",
@@ -167,14 +177,15 @@
       "seoTitle": "Cloud & DevOps",
       "displayTitle": "Cloud & DevOps",
       "linkTitle": "Cloud & DevOps",
-      "navigationTitle": "Cloud & DevOps Security Cheat Sheets"
+      "navigationTitle": "Cloud & DevOps Security Cheat Sheets",
+      "cardDescription": "Cloud and DevOps security commands for AWS, Azure, GCP, Kubernetes, containers, CI/CD pipelines, exposed secrets and software dependencies."
     },
     {
       "slug": "tools-command-reference",
       "title": "Tools & Command Reference",
       "icon": "toolbox",
       "color": "$tint",
-      "description": "Practical command references for Nmap, Burp Suite, SQLMap, Hashcat, Hydra, Metasploit and other scanning, exploitation and analysis tools.",
+      "description": "Penetration testing and ethical hacking command references for Nmap, Burp Suite, SQLMap, Hashcat, Hydra, Metasploit, network scanning and security analysis.",
       "pages": [
         "cheat-sheets/nmap.md",
         "cheat-sheets/sqlmap.md",
@@ -192,14 +203,15 @@
       "seoTitle": "Tools & Command Reference",
       "displayTitle": "Tools & Command Reference",
       "linkTitle": "Tools & Command Reference",
-      "navigationTitle": "Penetration Testing Tools & Command Reference"
+      "navigationTitle": "Penetration Testing Tools & Command Reference",
+      "cardDescription": "Practical command references for Nmap, Burp Suite, SQLMap, Hashcat, Hydra, Metasploit and other scanning, exploitation and analysis tools."
     },
     {
       "slug": "mobile-wireless",
       "title": "Mobile & Wireless",
       "icon": "wifi",
       "color": "pink",
-      "description": "Android, iOS and Wi-Fi security testing commands covering application inspection, instrumentation, traffic analysis and wireless authentication.",
+      "description": "Mobile and wireless security testing cheat sheets for Android, iOS and Wi-Fi assessments, including app analysis, traffic interception and WPA/WPA2 authentication testing.",
       "pages": [
         "cheat-sheets/wifi-hacking.md",
         "cheat-sheets/mobile-security.md",
@@ -209,14 +221,15 @@
       "seoTitle": "Mobile & Wireless",
       "displayTitle": "Mobile & Wireless",
       "linkTitle": "Mobile & Wireless",
-      "navigationTitle": "Mobile & Wireless Security Cheat Sheets"
+      "navigationTitle": "Mobile & Wireless Security Cheat Sheets",
+      "cardDescription": "Android, iOS and Wi-Fi security testing commands covering application inspection, instrumentation, traffic analysis and wireless authentication."
     },
     {
       "slug": "exploit-development-forensics",
       "title": "Exploit Development & Forensics",
       "icon": "microscope",
       "color": "orange",
-      "description": "Exploit development and forensic analysis references for buffer overflows, reverse engineering, memory dumps, cryptography and steganography.",
+      "description": "Practical exploit development and digital forensics cheat sheets for buffer overflows, reverse engineering, memory analysis, cryptography, and steganography.",
       "pages": [
         "cheat-sheets/buffer-overflow.md",
         "cheat-sheets/crypto-attacks.md",
@@ -227,7 +240,8 @@
       "seoTitle": "Exploit Development & Forensics",
       "displayTitle": "Exploit Development & Forensics",
       "linkTitle": "Exploit Development & Forensics",
-      "navigationTitle": "Exploit Development and Digital Forensics Cheat Sheets"
+      "navigationTitle": "Exploit Development and Digital Forensics Cheat Sheets",
+      "cardDescription": "Exploit development and forensic analysis references for buffer overflows, reverse engineering, memory dumps, cryptography and steganography."
     }
   ]
 }

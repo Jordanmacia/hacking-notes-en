@@ -801,7 +801,8 @@
         "cheat-sheets/reconnaissance-enumeration-cheat-sheets/dns-enumeration",
         "cheat-sheets/reconnaissance-enumeration/dns-enumeration"
       ],
-      "displayTitle": "DNS Enumeration"
+      "displayTitle": "DNS Enumeration",
+      "publishedFile": "ports-and-services/dns.md"
     },
     {
       "file": "cheat-sheets/git-recon.md",
@@ -918,7 +919,8 @@
         "cheat-sheets/reconnaissance-enumeration/smb-enumeration",
         "cheat-sheets/smb-enumeration"
       ],
-      "displayTitle": "SMB Enumeration"
+      "displayTitle": "SMB Enumeration",
+      "publishedFile": "ports-and-services/smb-rpc.md"
     },
     {
       "file": "cheat-sheets/snmp-enumeration.md",
@@ -934,7 +936,8 @@
         "cheat-sheets/reconnaissance-enumeration/snmp-enumeration",
         "cheat-sheets/snmp-enumeration"
       ],
-      "displayTitle": "SNMP Enumeration"
+      "displayTitle": "SNMP Enumeration",
+      "publishedFile": "ports-and-services/snmp.md"
     },
     {
       "file": "cheat-sheets/kerberos-attacks.md",
@@ -950,7 +953,8 @@
         "cheat-sheets/systems-active-directory-cheat-sheets/kerberos-attacks",
         "cheat-sheets/systems-active-directory/kerberos-attacks"
       ],
-      "displayTitle": "Kerberos Attacks"
+      "displayTitle": "Kerberos Attacks",
+      "publishedFile": "ports-and-services/kerberos.md"
     },
     {
       "file": "cheat-sheets/wifi-hacking.md",
@@ -1041,7 +1045,7 @@
       "title": "Active Directory Cheat Sheet: Enumeration and Credential Attacks",
       "topicReference": "https://payloadplayground.com/cheatsheets/active-directory",
       "status": "populated",
-      "examples": 22,
+      "examples": 23,
       "sections": 7,
       "sourcePayloadSha256": "b37eba99feb6f12ebbe1b4becb4a569659f43fae80ed02091cddfeb05fb785c5",
       "linkTitle": "Active Directory",

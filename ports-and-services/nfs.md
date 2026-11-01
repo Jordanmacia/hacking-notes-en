@@ -1,6 +1,6 @@
 ---
-title: "NFS Cheat Sheet: Enumeration, Access and Attack Paths"
-description: "Discover exported paths, mount only the required export, and inspect file permissions and UID mapping before considering privilege escalation."
+title: "NFS Cheat Sheet: Exports, Mounts and Root Squashing"
+description: "NFS export discovery, read-only mounts, UID mapping, write permissions and root-squash checks."
 icon: folder-tree
 layout:
   width: default
@@ -19,23 +19,18 @@ layout:
 ---
 # NFS
 
-**Default ports:** 2049/TCP; NFSv3 often also needs 111/TCP/UDP and mountd ports; NFSv4 can use 2049 directly
+<p><i class="fa-folder-tree" style="color:green;">:folder-tree:</i> <strong>2049/TCP</strong></p>
 
-Discover exported paths, mount only the required export, and inspect file permissions and UID mapping before considering privilege escalation.
+**Port details:** 2049/TCP; NFSv3 often also needs 111/TCP/UDP and mountd ports; NFSv4 can use 2049 directly
 
 ## Quick start
 
-{% code title="Bash variables" overflow="wrap" %}
+{% code title="Identify RPC/NFS and list advertised exports" overflow="wrap" %}
 ```bash
 TARGET=192.0.2.10
 EXPORT=/backups
 MOUNT=/mnt/nfs-audit
-```
-{% endcode %}
 
-
-{% code title="Identify RPC/NFS and list advertised exports" overflow="wrap" %}
-```bash
 nmap -sV -p 111,2049 --script nfs-showmount "$TARGET"
 showmount -e "$TARGET"
 ```
@@ -46,6 +41,8 @@ showmount -e "$TARGET"
 
 <summary>Mount and inspect an export</summary>
 
+Inspect relevant backups and configuration files. NFSv4-only deployments can reject showmount. The v4 pseudoroot mount is an alternative: unmount the previous mount first; exported paths may differ.
+
 {% code title="Mount a discovered export read-only" overflow="wrap" %}
 ```bash
 sudo mkdir -p "$MOUNT"
@@ -55,17 +52,11 @@ find "$MOUNT" -maxdepth 2 -type f -readable -print
 ```
 {% endcode %}
 
-
-Inspect a small set of relevant backups and configuration files. `showmount` queries the older mount service; failure does not rule out an NFSv4-only server.
-
 {% code title="Mount the NFSv4 pseudoroot when the server supports it" overflow="wrap" %}
 ```bash
 sudo mount -t nfs -o vers=4,ro,nosuid,nodev,noexec "$TARGET:/" "$MOUNT"
 ```
 {% endcode %}
-
-
-Use this as an alternative to the previous mount, after unmounting it. Paths visible under the v4 pseudoroot may differ from advertised v3 export paths.
 
 </details>
 
@@ -73,7 +64,7 @@ Use this as an alternative to the previous mount, after unmounting it. Paths vis
 
 <summary>UID mapping, writes and root squashing</summary>
 
-For AUTH_SYS exports, access often depends on numeric UID/GID. Matching a local username is insufficient; Kerberos-secured exports use a different authentication model. A readable export is not automatically writable.
+AUTH_SYS commonly uses numeric UID/GID, not username spelling. Kerberos-secured exports differ. Run the write marker only in a permitted directory. UID 0 ownership suggests unsquashed root for that export; root_squash maps it to an anonymous identity. Escalation also depends on remote privileged file use or executable/SUID compatibility.
 
 {% code title="Test root ownership in an approved writable directory" overflow="wrap" %}
 ```bash
@@ -84,23 +75,19 @@ sudo rm "$MOUNT/.nfs-audit-marker"
 ```
 {% endcode %}
 
-
-Use the marker check only where a write is permitted. Root-owned output suggests unsquashed UID 0 for that export and security flavor. `root_squash` commonly maps it to an anonymous identity. A writable unsquashed export can let local root modify files trusted by remote privileged processes; SUID escalation additionally depends on target mount options and executable compatibility.
-
 </details>
 
 <details open>
 
 <summary>Finish the session</summary>
 
+Remove test files and unmount. Local nosuid/noexec settings protect this mount; the target host may use different settings.
+
 {% code title="Unmount after inspection" overflow="wrap" %}
 ```bash
 sudo umount "$MOUNT"
 ```
 {% endcode %}
-
-
-Do not leave privileged or test files on the export. Local `nosuid` and `noexec` protect the assessment mount; they do not describe the target host's own mount policy.
 
 </details>
 

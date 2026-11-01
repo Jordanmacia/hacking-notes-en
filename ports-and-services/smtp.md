@@ -1,6 +1,6 @@
 ---
-title: "SMTP Cheat Sheet: Enumeration, Access and Attack Paths"
-description: "Identify mail capabilities, distinguish mailbox enumeration from relay behavior, and validate authentication without sending unnecessary messages."
+title: "SMTP Cheat Sheet: TLS, Authentication and Relay Checks"
+description: "SMTP capabilities, TLS, mailbox enumeration, authenticated access and relay checks."
 icon: envelope
 layout:
   width: default
@@ -19,23 +19,18 @@ layout:
 ---
 # SMTP
 
-**Default ports:** 25/TCP server delivery; 587/TCP submission/STARTTLS; 465/TCP implicit TLS
+<p><i class="fa-envelope" style="color:orange;">:envelope:</i> <strong>25 / 465 / 587 TCP</strong></p>
 
-Identify mail capabilities, distinguish mailbox enumeration from relay behavior, and validate authentication without sending unnecessary messages.
+**Port details:** 25/TCP server delivery; 587/TCP submission/STARTTLS; 465/TCP implicit TLS
 
 ## Quick start
 
-{% code title="Bash variables" overflow="wrap" %}
+{% code title="Identify SMTP capabilities and NTLM metadata where supported" overflow="wrap" %}
 ```bash
 TARGET=192.0.2.10
 HOST=mail.lab.example
 USER=analyst
-```
-{% endcode %}
 
-
-{% code title="Identify SMTP capabilities and NTLM metadata where supported" overflow="wrap" %}
-```bash
 nmap -sV -p 25,465,587 --script smtp-commands,smtp-ntlm-info "$TARGET"
 ```
 {% endcode %}
@@ -45,12 +40,13 @@ nmap -sV -p 25,465,587 --script smtp-commands,smtp-ntlm-info "$TARGET"
 
 <summary>TLS and authentication</summary>
 
+Resolve `$HOST` first. Swaks prompts for an omitted password. Advertised AUTH mechanisms do not establish account permission to submit mail.
+
 {% code title="Inspect STARTTLS on submission" overflow="wrap" %}
 ```bash
 openssl s_client -starttls smtp -connect "$TARGET:587" -servername "$HOST" </dev/null
 ```
 {% endcode %}
-
 
 {% code title="Inspect implicit TLS on port 465" overflow="wrap" %}
 ```bash
@@ -58,15 +54,11 @@ openssl s_client -connect "$TARGET:465" -servername "$HOST" </dev/null
 ```
 {% endcode %}
 
-
 {% code title="Authenticate over STARTTLS and quit before submitting mail" overflow="wrap" %}
 ```bash
 swaks --server "$HOST" --port 587 --tls --auth LOGIN --auth-user "$USER" --quit-after AUTH
 ```
 {% endcode %}
-
-
-Resolve `$HOST` to the target first. Swaks prompts for an unspecified password. Advertised AUTH mechanisms do not prove that a specific account is allowed to submit mail.
 
 </details>
 
@@ -74,23 +66,19 @@ Resolve `$HOST` to the target first. Swaks prompts for an unspecified password. 
 
 <summary>Mailbox enumeration and relay checks</summary>
 
+Compare known and impossible mailbox names; 252 is inconclusive. Replace relay-test addresses with approved external domains. RCPT acceptance is a lead; final DATA acceptance and controlled delivery determine delivery behavior. POP3/IMAP access is separate.
+
 {% code title="Check one known mailbox name with VRFY" overflow="wrap" %}
 ```bash
 printf 'EHLO audit.lab.example\r\nVRFY analyst\r\nQUIT\r\n' | nc -nv "$TARGET" 25
 ```
 {% endcode %}
 
-
-A 252 response is inconclusive; a server may deliberately hide mailbox validity. Compare a known name with one impossible name rather than treating every response as a user.
-
 {% code title="Check acceptance of an external recipient without sending DATA" overflow="wrap" %}
 ```bash
 swaks --server "$TARGET" --port 25 --from audit@sender.example --to audit@recipient.example --quit-after RCPT
 ```
 {% endcode %}
-
-
-Replace both addresses with approved external test domains. RCPT acceptance is a relay lead, not proof of final delivery. Complete a controlled delivery only when that is part of the test; a rejection after DATA can change the conclusion. POP3 and IMAP mailbox access are separate protocols.
 
 </details>
 

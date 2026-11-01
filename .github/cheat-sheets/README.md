@@ -1,12 +1,12 @@
 # Cheat sheet maintenance
 
-The catalog contains 98 cheat sheets: 97 pages derived from the owner's Payload Playground site and the original Password Recovery guide. The immutable recovered archive contains 3,149 entries in 553 groups. Of the published derived pages, 91 retain exact source payloads and group order; six contain reviewed editorial changes from the Post Exploitation migration. Password Recovery has independent original examples. Published example totals are reported separately from the archived baseline.
+The catalog retains 98 provenance records: 97 recovered source mappings and the original Password Recovery guide. There are 94 local cheat-sheet pages: 87 exact-source pages, six reviewed editorial editions and Password Recovery. Four source records use `publishedFile` to resolve DNS, SMB, SNMP and Kerberos to their single pages in Ports and Services. Their 185 source examples are consolidated with the newer service workflows; the duplicate Markdown pages are retired. The immutable archive still contains all 3,149 entries in 553 groups. Published totals are reported separately from that baseline.
 
 Run `python .github/scripts/import-payload-playground.py --verify` to verify the pinned archive, exact-source pages, and reviewed editions. The source bundle retains exact decoded payloads and retrieval hashes. Original display conversions use Unicode escapes for one lone UTF-16 surrogate and one NUL character, and logical LF line endings for four source CRLF entries. These checks verify provenance and reviewed content, not runtime correctness. See `source-recovery.md` for the historical recovery details; that original import predates the reviewed editions documented below.
 
 Keep leaf page labels short, and keep icons and file paths stable. Full page titles
 use the catalog's SEO titles; `displayTitle` is the short H1 and `linkTitle` uses
-the same short name for navigation and category cards. Preserve source payloads in the 91 exact-source
+the same short name for navigation and category cards. Preserve source payloads in the 87 exact-source
 pages; maintain the reviewed edition manifest for approved editorial pages. Use an
 original introduction, open details groups and titled GitBook code blocks.
 Commands shown in pages are documentation; validation never runs them.
@@ -172,3 +172,11 @@ immutable source archive and all six editorial content manifests.
 - [JWK symmetric-key encoding](https://www.rfc-editor.org/rfc/rfc7518.html#section-6.4.1)
 - [DOM HTML parsing](https://developer.mozilla.org/en-US/docs/Web/API/Element/innerHTML)
 - [Window name as a data property](https://developer.mozilla.org/en-US/docs/Web/API/Window/name)
+
+## Service consolidation
+
+`service-migration.json` records the four retired cheat-sheet paths, their published service destinations, original source hashes, preserved newer service blocks and final merged page hashes. Keep `publishedFile` on those four historical catalog records; do not restore the removed files or overwrite the merged service pages from a snapshot. The source importer skips retired files during staging and language-only regeneration while still verifying all 97 original source mappings.
+
+Category `pages` arrays contain only local cheat sheets. `linkedServices` arrays contain canonical Ports and Services destinations, rendered as cards with the destination page's title, description, icon and color. These cards are cross-references, not extra SUMMARY entries. `cardDescription` lets a category card keep its concise homepage copy while its own page retains a fuller description.
+
+Run `python .github/scripts/check-service-migration.py` and `python .github/scripts/test-service-migration.py` to check coverage, loss of new commands, archived-source integrity, cross-section cards, aliases and accidental recreation of retired pages. Incomplete source templates remain labeled as reference material; source preservation does not assert that every example works unchanged with every tool version.

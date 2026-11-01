@@ -1,6 +1,6 @@
 ---
-title: "WinRM Cheat Sheet: Enumeration, Access and Attack Paths"
-description: "Connect through WinRM with a password, NT hash or mapped client certificate, then verify the remote identity and session privileges."
+title: "WinRM Cheat Sheet: Passwords, Hashes and Certificates"
+description: "WinRM access over HTTP or HTTPS using passwords, NT hashes and mapped client certificates."
 icon: windows
 layout:
   width: default
@@ -19,22 +19,17 @@ layout:
 ---
 # WinRM
 
-**Default ports:** 5985/TCP HTTP; 5986/TCP HTTPS
+<p><i class="fa-windows" style="color:blue;">:windows:</i> <strong>5985 / 5986 TCP</strong></p>
 
-Connect through WinRM with a password, NT hash or mapped client certificate, then verify the remote identity and session privileges.
+**Port details:** 5985/TCP HTTP; 5986/TCP HTTPS
 
 ## Quick start
 
-{% code title="Bash variables" overflow="wrap" %}
+{% code title="Identify WinRM listeners and the WSMan endpoint" overflow="wrap" %}
 ```bash
 TARGET=192.0.2.10
 USER=analyst
-```
-{% endcode %}
 
-
-{% code title="Identify WinRM listeners and the WSMan endpoint" overflow="wrap" %}
-```bash
 nmap -sV -p 5985,5986 "$TARGET"
 curl -i "http://$TARGET:5985/wsman"
 ```
@@ -46,12 +41,13 @@ A 401 or method-related response can identify an endpoint; it does not grant a s
 
 <summary>Passwords and NT hashes</summary>
 
+Use the correct local/domain identity. Valid SMB credentials do not grant WinRM automatically; endpoint ACLs, groups and local-account filtering matter.
+
 {% code title="Connect over HTTP; password is prompted when omitted" overflow="wrap" %}
 ```bash
 evil-winrm -i "$TARGET" -u "$USER"
 ```
 {% endcode %}
-
 
 {% code title="Connect over HTTPS with its listener selected explicitly" overflow="wrap" %}
 ```bash
@@ -59,21 +55,19 @@ evil-winrm -i "$TARGET" -u "$USER" -S -P 5986
 ```
 {% endcode %}
 
-
 {% code title="Authenticate with an NT hash" overflow="wrap" %}
 ```bash
 evil-winrm -i "$TARGET" -u "$USER" -H 'NT_HASH'
 ```
 {% endcode %}
 
-
-Use a correctly scoped local or domain identity. Valid SMB credentials do not automatically grant WinRM endpoint access; group membership, endpoint ACLs and local-account token filtering can matter.
-
 </details>
 
 <details open>
 
 <summary>Client certificate authentication</summary>
+
+OpenSSL 3 uses -noenc; older versions use -nodes. Protect and remove the extracted unencrypted key. The HTTPS listener must enable certificate authentication and map the certificate to an account; possessing a certificate alone is insufficient.
 
 {% code title="Extract the certificate and private key from a PFX" overflow="wrap" %}
 ```bash
@@ -83,23 +77,19 @@ chmod 600 private-key.pem
 ```
 {% endcode %}
 
-
-The `-noenc` option requires OpenSSL 3; older versions use `-nodes`. It creates an unencrypted private-key file for the client, so keep its permissions restricted and remove it when no longer needed.
-
 {% code title="Connect with the mapped certificate over HTTPS" overflow="wrap" %}
 ```bash
 evil-winrm -i "$TARGET" -S -P 5986 -c certificate.pem -k private-key.pem
 ```
 {% endcode %}
 
-
-Certificate possession alone is insufficient: the WinRM listener must enable certificate authentication and map that certificate to an account. This differs from obtaining Kerberos tickets through AD CS.
-
 </details>
 
 <details open>
 
 <summary>Remote identity and session use</summary>
+
+Confirm the remote identity and token. Evil-WinRM upload/download are client commands, not PowerShell cmdlets.
 
 {% code title="PowerShell: confirm the remote context" overflow="wrap" %}
 ```powershell
@@ -109,9 +99,6 @@ whoami /priv
 $ExecutionContext.SessionState.LanguageMode
 ```
 {% endcode %}
-
-
-Check the actual identity and token before choosing a privilege-escalation path. Use Evil-WinRM `upload` and `download` client commands for selected files; they are not native PowerShell cmdlets.
 
 </details>
 
