@@ -223,7 +223,7 @@
       "file": "hackthebox/academy-htb/web-penetration-tester/sql-injection-fundamentals.md",
       "title": "SQL Injection Fundamentals and Query Payloads | HTB Academy",
       "linkTitle": "SQL Injection Fundamentals",
-      "unchangedContentSha256": "082df0a44321f617cbeccfc49aa7a083c6fa8116d278871ac29c165c041192e8",
+      "unchangedContentSha256": "ca340767ac2693ebad0aa67885b6d90e53e316b38bf2d2c62911c7331519734a",
       "routeAliases": [
         "hack-the-box/htb-academy/web-penetration-testing/sql-injection-fundamentals",
         "hackthebox/academy-htb/web-penetration-tester/sql-injection-fundamentals",
@@ -655,7 +655,7 @@
       "file": "hackthebox/linux-easy/sau-hackthebox-writeup.md",
       "title": "Sau HackTheBox Writeup: Request-Baskets SSRF and systemctl Escape",
       "linkTitle": "Sau",
-      "unchangedContentSha256": "9e6655c06bb0a9fcec2303c25a1ca4665af3b8f276db2c954a7ef092e4c9fd28",
+      "unchangedContentSha256": "02024bde0279dbad4c51625efb0a1c581f9c77a8d1d0e0d7c1a9cf318176d913",
       "routeAliases": [
         "hack-the-box/hack-the-box-linux-easy-writeups/sau-hackthebox-writeup",
         "hackthebox/hack-the-box-linux-easy-writeups/sau-hackthebox-writeup",
@@ -1159,7 +1159,7 @@
       "file": "hackthebox/windows-easy/heist-hackthebox-writeup.md",
       "title": "Heist HackTheBox Writeup: Cisco Credentials and Firefox Memory",
       "linkTitle": "Heist",
-      "unchangedContentSha256": "eaffddcba8fa8ec7ebd2ec61ac3d0cb1c51e8ad18caedf92aad4d041dbf63dc1",
+      "unchangedContentSha256": "b39b1b73c2a50d8513a277a21c56f346fdd5a73e9e2737aa0c678c3a511e90fc",
       "routeAliases": [
         "hack-the-box/hack-the-box-windows-easy-machine-writeups/heist-hackthebox-writeup",
         "hackthebox/hack-the-box-windows-easy-machine-writeups/heist-hackthebox-writeup",
@@ -1315,7 +1315,7 @@
       "file": "hackthebox/windows-medium/README.md",
       "title": "HackTheBox Windows Medium Writeups: AD and Privilege Escalation",
       "linkTitle": "Windows Medium",
-      "unchangedContentSha256": "86c1982489814e013132c00a72ecd3c863c395d4b9ba049b02704d5aa3c66d8e",
+      "unchangedContentSha256": "22af94e0ace99993e68c80fd1ac89dec423f9e39db7c8ef462695bcde0b4903b",
       "routeAliases": [
         "hack-the-box/hack-the-box-windows-medium-writeups",
         "hackthebox/hack-the-box-windows-medium-writeups",
@@ -1358,6 +1358,51 @@
         "hackthebox/windows-medium/sniper-hackthebox-writeup"
       ],
       "displayTitle": "Sniper"
+    },
+    {
+      "file": "hackthebox/windows-medium/cascade.md",
+      "title": "Cascade HackTheBox Writeup: Active Directory Enumeration and Credential Recovery",
+      "linkTitle": "Cascade",
+      "unchangedContentSha256": "b611a6aeb5b43e3596a7f79633e658e0cf3026ed2691b5d8c0887dcd8cd829ef",
+      "routeAliases": [
+        "hackthebox/windows-medium/cascade"
+      ]
+    },
+    {
+      "file": "hackthebox/windows-medium/monteverde-hackthebox-writeup-azure-ad-connect-credential-extraction.md",
+      "title": "Monteverde HackTheBox Writeup: Azure AD Connect Credential Extraction",
+      "linkTitle": "Monteverde",
+      "unchangedContentSha256": "205a764c7ab744611e9e158612bc97c8fc89b7830d545d833a1640bbe7b0d077",
+      "routeAliases": [
+        "hackthebox/windows-medium/monteverde-hackthebox-writeup-azure-ad-connect-credential-extraction"
+      ]
+    },
+    {
+      "file": "hackthebox/windows-medium/intelligence.md",
+      "title": "Intelligence HackTheBox Writeup: Active Directory Delegation",
+      "linkTitle": "Intelligence",
+      "unchangedContentSha256": "cf291e130cc07d2b3635a352491c110ade889ea7bdf5c7c081ace668c1cd6da8",
+      "routeAliases": [
+        "hackthebox/windows-medium/intelligence"
+      ]
+    },
+    {
+      "file": "hackthebox/windows-medium/escape-hackthebox-writeup-mssql-coercion-and-ad-cs-esc1.md",
+      "title": "Escape HackTheBox Writeup: MSSQL Coercion and AD CS ESC1",
+      "linkTitle": "Escape",
+      "unchangedContentSha256": "15debd9fd93dd876b0a24b38dc182213ce8b06a02fe630592f70fd653db1e916",
+      "routeAliases": [
+        "hackthebox/windows-medium/escape-hackthebox-writeup-mssql-coercion-and-ad-cs-esc1"
+      ]
+    },
+    {
+      "file": "hackthebox/windows-medium/manager.md",
+      "title": "Manager HackTheBox Writeup: MSSQL Enumeration and AD CS ESC7",
+      "linkTitle": "Manager",
+      "unchangedContentSha256": "9ead3ba1342666d686881e3ad2c78e0699af2ac245fceae437f1fd19318d5afc",
+      "routeAliases": [
+        "hackthebox/windows-medium/manager"
+      ]
     }
   ],
   "presentation": "The GitBook page title must remain visible. Short navigation and card labels are independent of the full page title; hiding the header also hides the imported first H1."

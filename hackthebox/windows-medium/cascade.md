@@ -1,4 +1,5 @@
 ---
+title: "Cascade HackTheBox Writeup: Active Directory Enumeration and Credential Recovery"
 description: >-
   Cascade HackTheBox Medium writeup covering anonymous LDAP enumeration, VNC
   credential recovery, WinRM access, and Active Directory Recycle Bin

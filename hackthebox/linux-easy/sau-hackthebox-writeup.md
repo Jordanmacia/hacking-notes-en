@@ -1,5 +1,5 @@
 ---
-title: 'Sau HackTheBox Writeup: Request-Baskets SSRF and systemctl Escape'
+title: "Sau HackTheBox Writeup: Request-Baskets SSRF and systemctl Escape"
 description: >-
   Sau HackTheBox writeup covering Request-Baskets SSRF, Maltrail command
   injection and Linux privilege escalation through a systemctl pager.
@@ -26,7 +26,7 @@ layout:
     visible: true
 ---
 
-# Sau HackTheBox Writeup: Request-Baskets SSRF and systemctl Escape
+# Sau
 
 {% embed url="https://app.hackthebox.com/machines/sau" %}
 

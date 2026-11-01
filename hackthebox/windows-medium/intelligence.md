@@ -1,4 +1,5 @@
 ---
+title: "Intelligence HackTheBox Writeup: Active Directory Delegation"
 description: >-
   A HackTheBox Intelligence walkthrough covering PDF enumeration, DNS abuse,
   gMSA password recovery, and Kerberos delegation.

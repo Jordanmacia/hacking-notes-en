@@ -85,7 +85,7 @@ def validate(root=ROOT, section='web'):
     if len(links) != len(pages) or {link['file'] for link in links} != set(files):
         failures.append('SUMMARY must contain exactly one entry per ' + label + ' page')
     config = (root / '.gitbook.yaml').read_text(encoding='utf-8')
-    block = re.search(r'(?m)^redirects:\n((?:[ \t]+[^\n]*\n?)*)', config)
+    block = re.search(r'(?m)^redirects:\n((?:[ \t]+[^\n]*(?:\n|$)|\n)*)', config)
     pairs = re.findall(r'(?m)^  ([a-zA-Z0-9_./-]+): ([a-zA-Z0-9_./-]+\.md)$', block[1] if block else '')
     redirects = dict(pairs)
     if len(redirects) != len(pairs):

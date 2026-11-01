@@ -1,4 +1,5 @@
 ---
+title: "Manager HackTheBox Writeup: MSSQL Enumeration and AD CS ESC7"
 description: >-
   Manager HackTheBox Medium Windows machine writeup covering domain enumeration,
   MSSQL directory discovery, credential recovery, WinRM access, and AD CS ESC7

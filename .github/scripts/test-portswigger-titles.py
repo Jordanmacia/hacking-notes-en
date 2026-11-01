@@ -99,6 +99,15 @@ class TitleChecks(unittest.TestCase):
             self.write(self.config, config)
             self.assertTrue(titles.validate(self.root))
 
+    def test_redirects_after_blank_lines_and_comments_are_checked(self):
+        self.write(self.config, 'redirects:\n  # Earlier migration\n\n'
+                   '  # Current migration\n  web/example: web/example.md\n'
+                   'other: value\n')
+        self.assertEqual(titles.validate(self.root), [])
+        self.write(self.config, self.config.read_text(encoding='utf-8').replace(
+            'web/example.md', 'web/wrong.md'))
+        self.assertIn('Missing or mismatched route alias: web/example', titles.validate(self.root))
+
     def test_missing_extra_and_duplicate_pages_fail(self):
         self.write(self.root / 'web/unlisted.md', self.original)
         self.assertIn('Manifest and PortSwigger Markdown coverage differ', titles.validate(self.root))

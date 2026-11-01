@@ -1,5 +1,5 @@
 ---
-title: SQL Injection Fundamentals and Query Payloads | HTB Academy
+title: "SQL Injection Fundamentals and Query Payloads | HTB Academy"
 description: >-
   Reference page for the HTB Academy SQL Injection Fundamentals module within
   the web penetration testing learning path.
@@ -26,7 +26,7 @@ layout:
     visible: true
 ---
 
-# SQL Injection Fundamentals and Query Payloads | HTB Academy
+# SQL Injection Fundamentals
 
 <details>
 

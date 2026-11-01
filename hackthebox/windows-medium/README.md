@@ -1,5 +1,5 @@
 ---
-title: 'HackTheBox Windows Medium Writeups: AD and Privilege Escalation'
+title: "HackTheBox Windows Medium Writeups: AD and Privilege Escalation"
 description: >-
   Hack The Box Windows Medium machine writeups with Windows enumeration, web
   exploitation, Active Directory attacks, privilege escalation, and
@@ -27,7 +27,7 @@ layout:
     visible: true
 ---
 
-# HackTheBox Windows Medium Writeups: AD and Privilege Escalation
+# Windows Medium
 
 Hack The Box Windows Medium machine writeups for multi-step exploitation, Windows service abuse, and privilege escalation. Each walkthrough covers reconnaissance, enumeration, initial access, footholds, and post-exploitation techniques.
 

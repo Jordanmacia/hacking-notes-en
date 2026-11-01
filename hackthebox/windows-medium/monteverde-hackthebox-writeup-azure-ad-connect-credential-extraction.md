@@ -1,4 +1,5 @@
 ---
+title: "Monteverde HackTheBox Writeup: Azure AD Connect Credential Extraction"
 description: >-
   A Hack The Box Windows Active Directory walkthrough covering RPC enumeration,
   password reuse, SMB discovery, WinRM access, and Azure AD Connect credential

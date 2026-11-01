@@ -1926,3 +1926,8 @@ redirects:
   hacking-wifi/wpa-wpa2-psk-network-attacks/traffic-manipulation/fun-wireless-attacks: hacking-wifi/wpa-wpa2-psk-network-attacks/traffic-manipulation/README.md
   hacking-wifi/wpa-wpa2-psk-network-attacks/traffic-manipulation/replacing-web-images-with-xerosploit: hacking-wifi/wpa-wpa2-psk-network-attacks/traffic-manipulation/README.md
   hacking-wifi/wpa-wpa2-psk-network-attacks/wps/wps-attacks: hacking-wifi/wpa-wpa2-psk-network-attacks/wps/README.md
+  hackthebox/windows-medium/cascade: hackthebox/windows-medium/cascade.md
+  hackthebox/windows-medium/monteverde-hackthebox-writeup-azure-ad-connect-credential-extraction: hackthebox/windows-medium/monteverde-hackthebox-writeup-azure-ad-connect-credential-extraction.md
+  hackthebox/windows-medium/intelligence: hackthebox/windows-medium/intelligence.md
+  hackthebox/windows-medium/escape-hackthebox-writeup-mssql-coercion-and-ad-cs-esc1: hackthebox/windows-medium/escape-hackthebox-writeup-mssql-coercion-and-ad-cs-esc1.md
+  hackthebox/windows-medium/manager: hackthebox/windows-medium/manager.md

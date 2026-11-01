@@ -1,4 +1,5 @@
 ---
+title: "Escape HackTheBox Writeup: MSSQL Coercion and AD CS ESC1"
 description: >-
   Escape HackTheBox Medium Windows machine writeup covering SMB enumeration,
   MSSQL credential discovery, NTLM capture, WinRM access, SQL log credential
