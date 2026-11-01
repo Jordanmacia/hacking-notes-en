@@ -1,0 +1,174 @@
+"""Validate the service handbook and its retired routes without executing examples."""
+
+from html.parser import HTMLParser
+import importlib.util
+import json
+from pathlib import Path
+import posixpath
+import re
+import sys
+from urllib.parse import unquote, urlsplit
+
+
+ROOT = Path(__file__).resolve().parents[2]
+
+
+class PageLinks(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.links = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag == 'a':
+            self.links.extend(value for name, value in attrs if name == 'href' and value)
+
+
+def prose(text):
+    return re.sub(r'(?ms)^```[^\n]*\n.*?^```\s*$', '', text)
+
+
+def links(text):
+    text = prose(text)
+    parser = PageLinks()
+    parser.feed(text)
+    return parser.links + re.findall(r'\[[^\]\n]*\]\(([^\s)]+)(?:\s+"[^"]*")?\)', text)
+
+
+def destination(filename, url):
+    parts = urlsplit(url)
+    if parts.scheme or parts.netloc or not parts.path:
+        return None
+    path = posixpath.normpath(posixpath.join(posixpath.dirname(filename), unquote(parts.path)))
+    if path.endswith('/') or not posixpath.splitext(path)[1]:
+        path = posixpath.join(path, 'README.md')
+    return path
+
+
+def validate(root=ROOT):
+    root = Path(root)
+    catalog = json.loads((root / '.github/ports-and-services/catalog.json').read_text(encoding='utf-8'))
+    migration = json.loads((root / '.github/ports-and-services/migration.json').read_text(encoding='utf-8'))
+    failures = []
+    pages = catalog['pages']
+    expected = ['ports-and-services/README.md'] + [page['file'] for page in pages]
+    actual = {p.relative_to(root).as_posix() for p in (root / 'ports-and-services').rglob('*.md')}
+    if catalog.get('version') != 1 or len(pages) != 16 or len(set(expected)) != 17 or actual != set(expected):
+        failures.append('Expected exactly 16 unique service pages and one landing page')
+    if any(not re.fullmatch(r'ports-and-services/[a-z-]+\.md', page['file']) for page in pages):
+        failures.append('Every service must be a direct child of ports-and-services')
+    if len({page['label'] for page in pages}) != len(pages):
+        failures.append('Duplicate service labels')
+
+    summary = (root / 'SUMMARY.md').read_text(encoding='utf-8')
+    navigation = re.findall(r'(?m)^( *)\* \[([^\]]+)\]\((ports-and-services/[^\s)]+)\)$', summary)
+    expected_nav = [('', 'Ports and Services', expected[0])] + [('  ', page['label'], page['file']) for page in pages]
+    if navigation != expected_nav:
+        failures.append('Service navigation must match catalog order with no nested subpages')
+    home = (root / expected[0]).read_text(encoding='utf-8')
+    cards = re.findall(r'<a href="([a-z-]+\.md)">', home)
+    if cards != [Path(page['file']).name for page in pages]:
+        failures.append('Landing-page cards must match the service catalog exactly')
+
+    for page in pages:
+        filename = page['file']
+        path = root / filename
+        if not path.is_file():
+            continue
+        text = path.read_text(encoding='utf-8')
+        if not text.startswith('---\n') or text.count('\n---\n') != 1:
+            failures.append('Invalid frontmatter: ' + filename)
+            continue
+        front, body = text[4:].split('\n---\n', 1)
+        try:
+            title = json.loads(re.search(r'(?m)^title: (.+)$', front)[1])
+        except (TypeError, ValueError):
+            title = None
+        if title != page['title'] or re.findall(r'(?m)^# (.+)$', prose(body)) != [page['label']]:
+            failures.append('Page title or H1 differs from catalog: ' + filename)
+        if re.search(r'<img\b|<figure\b|!\[', body):
+            failures.append('Screenshots are not part of a service cheat sheet: ' + filename)
+        if not all(section in body for section in ('## Quick start', '## Troubleshooting', '## References and next steps')):
+            failures.append('Missing service workflow section: ' + filename)
+        count = body.count('<details open>')
+        if count < 2 or count != body.count('</details>') or count != body.count('<summary>'):
+            failures.append('Unbalanced service task groups: ' + filename)
+        blocks = re.findall(r'(?ms)^```([a-z]+)\n(.*?)^```\s*$', body)
+        wrappers = re.findall(r'\{% code title="[^"]+" overflow="wrap" %\}', body)
+        if not blocks or len(blocks) != len(wrappers) or len(blocks) != body.count('{% endcode %}'):
+            failures.append('Every example needs a titled code wrapper: ' + filename)
+        if any(language not in {'bash', 'text', 'sql', 'powershell'} or not payload.strip() for language, payload in blocks):
+            failures.append('Invalid or empty command block: ' + filename)
+        if not page['sources'] or not all(url.startswith('https://') and url in body for url in page['sources']):
+            failures.append('Missing upstream references: ' + filename)
+        for url in links(text):
+            target = destination(filename, url)
+            if target and not (root / target).is_file():
+                failures.append('Broken local service link: ' + filename + ' -> ' + target)
+
+    pairs = re.findall(r'(?m)^  ([a-zA-Z0-9_./-]+): ([a-zA-Z0-9_./-]+\.md)\s*$',
+                       (root / '.gitbook.yaml').read_text(encoding='utf-8'))
+    redirects = dict(pairs)
+    if len(redirects) != len(pairs):
+        failures.append('Duplicate GitBook redirect paths')
+    rows = migration['pages']
+    if migration.get('version') != 1 or len(rows) != 53 or len({row['source'] for row in rows}) != 53:
+        failures.append('Migration must account for all 53 original pages')
+    retired = set()
+    for row in rows:
+        source, target = row['source'], row['target']
+        if not (root / target).is_file():
+            failures.append('Missing migration destination: ' + target)
+        if source == target:
+            if row['action'] != 'retained':
+                failures.append('Invalid retained-page action: ' + source)
+            continue
+        retired.add(source)
+        if row['action'] not in {'consolidated', 'retired-to-writeup'}:
+            failures.append('Invalid migration action: ' + source)
+        if (root / source).exists():
+            failures.append('Retired service page still exists: ' + source)
+        alias = source.removesuffix('/README.md').removesuffix('.md')
+        if redirects.get(alias) != target:
+            failures.append('Missing legacy service redirect: ' + alias)
+    for alias, target in pairs:
+        if target in retired or (alias.startswith('ports-and-services/') and not (root / target).is_file()):
+            failures.append('Stale service redirect target: ' + alias)
+
+    # Cross-references must be updated as well as sidebar entries. Exclude private
+    # maintenance manifests and ignored backups, and never interpret fenced code.
+    for top in root.iterdir():
+        if top.name.startswith('.'):
+            continue
+        files = top.rglob('*.md') if top.is_dir() else [top] if top.suffix == '.md' else []
+        for path in files:
+            filename = path.relative_to(root).as_posix()
+            for url in links(path.read_text(encoding='utf-8-sig')):
+                target = destination(filename, url)
+                if target in retired:
+                    failures.append('Incoming link still points to a retired service: ' + filename + ' -> ' + target)
+    # The only changed shared cheat sheet is an already reviewed editorial page.
+    # Check its payload hashes as well as prose, without imposing unrelated source
+    # migrations on this service-only workflow.
+    spec = importlib.util.spec_from_file_location('payload_import', root / '.github/scripts/import-payload-playground.py')
+    payload_import = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(payload_import)
+    reviewed = json.loads((root / '.github/cheat-sheets/editorial-pages.json').read_text(encoding='utf-8'))
+    filename = 'cheat-sheets/pivoting-port-forwarding.md'
+    entries = [page for page in reviewed['pages'] if page['file'] == filename]
+    if len(entries) != 1:
+        failures.append('Missing shared pivoting editorial record')
+    else:
+        try:
+            payload_import.verify_editorial((root / filename).read_text(encoding='utf-8'), entries[0])
+        except ValueError as error:
+            failures.append('Shared pivoting content: ' + str(error))
+    return failures
+
+
+if __name__ == '__main__':
+    errors = validate()
+    for error in errors:
+        print('ERROR: ' + error)
+    if not errors:
+        print('16 service pages, flat navigation, code blocks, local links and 53 migration destinations verified.')
+    sys.exit(bool(errors))

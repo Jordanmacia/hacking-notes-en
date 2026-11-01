@@ -40,7 +40,7 @@
         "4736a0b8077815a4a76715112b165268db65e4d1e76040732ed9b06e77a7fc58",
         "18d37f39217e29e2affc3eb82c702b023352e7c0f73fdb830aa58edb7b04616a"
       ],
-      "contentSha256": "96c243ff05b3e7a8c6cdbea0f6fa4d39a20578580d64a0106cb9b275d92aaf37"
+      "contentSha256": "5ec5e12e25399d2bd346b6db02b429383cba8eb2da11f22bcfd918ee23de9f29"
     },
     {
       "file": "cheat-sheets/linux-privilege-escalation.md",

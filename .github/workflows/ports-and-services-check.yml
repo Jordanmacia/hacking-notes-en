@@ -1,0 +1,40 @@
+name: Check Ports and Services
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'ports-and-services/**'
+      - 'SUMMARY.md'
+      - '.gitbook.yaml'
+      - '.github/ports-and-services/**'
+      - '.github/scripts/check-ports-and-services.py'
+      - '.github/scripts/import-payload-playground.py'
+      - '.github/cheat-sheets/editorial-pages.json'
+      - 'cheat-sheets/pivoting-port-forwarding.md'
+      - '.github/workflows/ports-and-services-check.yml'
+  pull_request:
+    paths:
+      - 'ports-and-services/**'
+      - 'SUMMARY.md'
+      - '.gitbook.yaml'
+      - '.github/ports-and-services/**'
+      - '.github/scripts/check-ports-and-services.py'
+      - '.github/scripts/import-payload-playground.py'
+      - '.github/cheat-sheets/editorial-pages.json'
+      - 'cheat-sheets/pivoting-port-forwarding.md'
+      - '.github/workflows/ports-and-services-check.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Verify flat service pages and legacy links
+        run: python .github/scripts/check-ports-and-services.py

@@ -1931,3 +1931,57 @@ redirects:
   hackthebox/windows-medium/intelligence: hackthebox/windows-medium/intelligence.md
   hackthebox/windows-medium/escape-hackthebox-writeup-mssql-coercion-and-ad-cs-esc1: hackthebox/windows-medium/escape-hackthebox-writeup-mssql-coercion-and-ad-cs-esc1.md
   hackthebox/windows-medium/manager: hackthebox/windows-medium/manager.md
+
+  # Ports and Services: one page per service; retired examples resolve to writeups.
+  ports-and-services/consul-8500: hackthebox/linux-medium/heal-hackthebox-writeup.md
+  ports-and-services/devzat-8443: hackthebox/linux-medium/devzat-hackthebox-writeup.md
+  ports-and-services/distcc-3632: hackthebox/linux-easy/lame-hackthebox-writeup.md
+  ports-and-services/elasticsearch-9200: hackthebox/linux-easy/haystack-hackthebox-writeup.md
+  ports-and-services/ftp-21/ftp-anonymous-attack: ports-and-services/ftp.md
+  ports-and-services/ftp-21/ftp-brute-force-attack: ports-and-services/ftp.md
+  ports-and-services/ftp-21/ftp-reverse-shell-webshell-attack: ports-and-services/ftp.md
+  ports-and-services/ftp-21: ports-and-services/ftp.md
+  ports-and-services/gdbserver-1337: hackthebox/linux-easy/backdoor-hackthebox-writeup.md
+  ports-and-services/hardhatc2-7096: hackthebox/linux-medium/backfire-hackthebox-writeup.md
+  ports-and-services/havoc-c2-40056: hackthebox/linux-medium/backfire-hackthebox-writeup.md
+  ports-and-services/http-and-https-80-443/http-https-heartbleed-vulnerability: ports-and-services/http-tls.md
+  ports-and-services/http-and-https-80-443: ports-and-services/http-tls.md
+  ports-and-services/http-and-https-80-443/web-certificate-analysis-tools: ports-and-services/http-tls.md
+  ports-and-services/ike-ipsec-500: hackthebox/linux-easy/expressway-hackthebox-writeup.md
+  ports-and-services/influxdb-8086: hackthebox/linux-medium/devzat-hackthebox-writeup.md
+  ports-and-services/james-server-4555-119-110: hackthebox/linux-medium/solidstate-hackthebox-writeup.md
+  ports-and-services/kerberos-88/getuserspns-tool: ports-and-services/kerberos.md
+  ports-and-services/kerberos-88/impacket-getnpusers-tool: ports-and-services/kerberos.md
+  ports-and-services/kerberos-88/kerbrute-tool: ports-and-services/kerberos.md
+  ports-and-services/kerberos-88: ports-and-services/kerberos.md
+  ports-and-services/ldap-389-636-3268-3269/ldapsearch-attack: ports-and-services/ldap.md
+  ports-and-services/ldap-389-636-3268-3269: ports-and-services/ldap.md
+  ports-and-services/mongodb-27017: hackthebox/linux-medium/node-hackthebox-writeup.md
+  ports-and-services/mssql-1433/mssql-exploitation-rce: ports-and-services/mssql.md
+  ports-and-services/mssql-1433: ports-and-services/mssql.md
+  ports-and-services/nfs-2049/nfs-service-site_backups: ports-and-services/nfs.md
+  ports-and-services/nfs-2049: ports-and-services/nfs.md
+  ports-and-services/rdp-3389/bluekeep-exploitation: ports-and-services/rdp.md
+  ports-and-services/rdp-3389/rdp-brute-force: ports-and-services/rdp.md
+  ports-and-services/rdp-3389: ports-and-services/rdp.md
+  ports-and-services/smb-445/crackmapexec-smb-tool: ports-and-services/smb-rpc.md
+  ports-and-services/smb-445/eternalblue-exploitation: ports-and-services/smb-rpc.md
+  ports-and-services/smb-445/netexec-smb-tool: ports-and-services/smb-rpc.md
+  ports-and-services/smb-445/psexec-smb-tool: ports-and-services/smb-rpc.md
+  ports-and-services/smb-445: ports-and-services/smb-rpc.md
+  ports-and-services/smb-445/rpcclient-smb-tool: ports-and-services/smb-rpc.md
+  ports-and-services/smb-445/smbclient-smb-tool: ports-and-services/smb-rpc.md
+  ports-and-services/smb-445/smbmap-smb-tool: ports-and-services/smb-rpc.md
+  ports-and-services/smb-445/smbserver-smb-tool: ports-and-services/smb-rpc.md
+  ports-and-services/snmp-161: ports-and-services/snmp.md
+  ports-and-services/snmp-161/snmp-information-leakage-cron-job: ports-and-services/snmp.md
+  ports-and-services/snmp-161/snmp-information-leakage-password: ports-and-services/snmp.md
+  ports-and-services/ssh-22: ports-and-services/ssh.md
+  ports-and-services/ssh-22/ssh-brute-force-attack: ports-and-services/ssh.md
+  ports-and-services/ssh-22/ssh-id-rsa-key-creation: ports-and-services/ssh.md
+  ports-and-services/ssh-22/ssh-user-enumeration-less-than-7.7-attack: ports-and-services/ssh.md
+  ports-and-services/vnc-5800-5801-5900-5901: hackthebox/linux-medium/poison-hackthebox-writeup.md
+  ports-and-services/winrm-5986/evil-winrm-brute-force: ports-and-services/winrm.md
+  ports-and-services/winrm-5986/evil-winrm-credentials: ports-and-services/winrm.md
+  ports-and-services/winrm-5986/evil-winrm-openssl: ports-and-services/winrm.md
+  ports-and-services/winrm-5986: ports-and-services/winrm.md

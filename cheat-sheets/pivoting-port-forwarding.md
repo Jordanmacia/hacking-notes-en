@@ -249,4 +249,4 @@ netsh interface portproxy delete v4tov4 listenaddress=127.0.0.1 listenport=13389
 
 </details>
 
-Chisel tunnels: [Chisel](chisel.md). Connection payloads: [Reverse Shells](reverse-shells.md). WinRM authentication: [WinRM credentials](../ports-and-services/winrm-5986/evil-winrm-credentials.md). References: [OpenSSH](https://man.openbsd.org/ssh), [Ligolo-ng](https://docs.ligolo.ng/Quickstart/).
+Chisel tunnels: [Chisel](chisel.md). Connection payloads: [Reverse Shells](reverse-shells.md). WinRM authentication: [WinRM credentials](../ports-and-services/winrm.md). References: [OpenSSH](https://man.openbsd.org/ssh), [Ligolo-ng](https://docs.ligolo.ng/Quickstart/).

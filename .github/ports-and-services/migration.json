@@ -1,0 +1,270 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "source": "ports-and-services/consul-8500.md",
+      "target": "hackthebox/linux-medium/heal-hackthebox-writeup.md",
+      "action": "retired-to-writeup"
+    },
+    {
+      "source": "ports-and-services/devzat-8443.md",
+      "target": "hackthebox/linux-medium/devzat-hackthebox-writeup.md",
+      "action": "retired-to-writeup"
+    },
+    {
+      "source": "ports-and-services/distcc-3632.md",
+      "target": "hackthebox/linux-easy/lame-hackthebox-writeup.md",
+      "action": "retired-to-writeup"
+    },
+    {
+      "source": "ports-and-services/elasticsearch-9200.md",
+      "target": "hackthebox/linux-easy/haystack-hackthebox-writeup.md",
+      "action": "retired-to-writeup"
+    },
+    {
+      "source": "ports-and-services/ftp-21/ftp-anonymous-attack.md",
+      "target": "ports-and-services/ftp.md",
+      "action": "consolidated"
+    },
+    {
+      "source": "ports-and-services/ftp-21/ftp-brute-force-attack.md",
+      "target": "ports-and-services/ftp.md",
+      "action": "consolidated"
+    },
+    {
+      "source": "ports-and-services/ftp-21/ftp-reverse-shell-webshell-attack.md",
+      "target": "ports-and-services/ftp.md",
+      "action": "consolidated"
+    },
+    {
+      "source": "ports-and-services/ftp-21/README.md",
+      "target": "ports-and-services/ftp.md",
+      "action": "consolidated"
+    },
+    {
+      "source": "ports-and-services/gdbserver-1337.md",
+      "target": "hackthebox/linux-easy/backdoor-hackthebox-writeup.md",
+      "action": "retired-to-writeup"
+    },
+    {
+      "source": "ports-and-services/hardhatc2-7096.md",
+      "target": "hackthebox/linux-medium/backfire-hackthebox-writeup.md",
+      "action": "retired-to-writeup"
+    },
+    {
+      "source": "ports-and-services/havoc-c2-40056.md",
+      "target": "hackthebox/linux-medium/backfire-hackthebox-writeup.md",
+      "action": "retired-to-writeup"
+    },
+    {
+      "source": "ports-and-services/http-and-https-80-443/http-https-heartbleed-vulnerability.md",
+      "target": "ports-and-services/http-tls.md",
+      "action": "consolidated"
+    },
+    {
+      "source": "ports-and-services/http-and-https-80-443/README.md",
+      "target": "ports-and-services/http-tls.md",
+      "action": "consolidated"
+    },
+    {
+      "source": "ports-and-services/http-and-https-80-443/web-certificate-analysis-tools.md",
+      "target": "ports-and-services/http-tls.md",
+      "action": "consolidated"
+    },
+    {
+      "source": "ports-and-services/ike-ipsec-500.md",
+      "target": "hackthebox/linux-easy/expressway-hackthebox-writeup.md",
+      "action": "retired-to-writeup"
+    },
+    {
+      "source": "ports-and-services/influxdb-8086.md",
+      "target": "hackthebox/linux-medium/devzat-hackthebox-writeup.md",
+      "action": "retired-to-writeup"
+    },
+    {
+      "source": "ports-and-services/james-server-4555-119-110.md",
+      "target": "hackthebox/linux-medium/solidstate-hackthebox-writeup.md",
+      "action": "retired-to-writeup"
+    },
+    {
+      "source": "ports-and-services/kerberos-88/getuserspns-tool.md",
+      "target": "ports-and-services/kerberos.md",
+      "action": "consolidated"
+    },
+    {
+      "source": "ports-and-services/kerberos-88/impacket-getnpusers-tool.md",
+      "target": "ports-and-services/kerberos.md",
+      "action": "consolidated"
+    },
+    {
+      "source": "ports-and-services/kerberos-88/kerbrute-tool.md",
+      "target": "ports-and-services/kerberos.md",
+      "action": "consolidated"
+    },
+    {
+      "source": "ports-and-services/kerberos-88/README.md",
+      "target": "ports-and-services/kerberos.md",
+      "action": "consolidated"
+    },
+    {
+      "source": "ports-and-services/ldap-389-636-3268-3269/ldapsearch-attack.md",
+      "target": "ports-and-services/ldap.md",
+      "action": "consolidated"
+    },
+    {
+      "source": "ports-and-services/ldap-389-636-3268-3269/README.md",
+      "target": "ports-and-services/ldap.md",
+      "action": "consolidated"
+    },
+    {
+      "source": "ports-and-services/mongodb-27017.md",
+      "target": "hackthebox/linux-medium/node-hackthebox-writeup.md",
+      "action": "retired-to-writeup"
+    },
+    {
+      "source": "ports-and-services/mssql-1433/mssql-exploitation-rce.md",
+      "target": "ports-and-services/mssql.md",
+      "action": "consolidated"
+    },
+    {
+      "source": "ports-and-services/mssql-1433/README.md",
+      "target": "ports-and-services/mssql.md",
+      "action": "consolidated"
+    },
+    {
+      "source": "ports-and-services/nfs-2049/nfs-service-site_backups.md",
+      "target": "ports-and-services/nfs.md",
+      "action": "consolidated"
+    },
+    {
+      "source": "ports-and-services/nfs-2049/README.md",
+      "target": "ports-and-services/nfs.md",
+      "action": "consolidated"
+    },
+    {
+      "source": "ports-and-services/rdp-3389/bluekeep-exploitation.md",
+      "target": "ports-and-services/rdp.md",
+      "action": "consolidated"
+    },
+    {
+      "source": "ports-and-services/rdp-3389/rdp-brute-force.md",
+      "target": "ports-and-services/rdp.md",
+      "action": "consolidated"
+    },
+    {
+      "source": "ports-and-services/rdp-3389/README.md",
+      "target": "ports-and-services/rdp.md",
+      "action": "consolidated"
+    },
+    {
+      "source": "ports-and-services/README.md",
+      "target": "ports-and-services/README.md",
+      "action": "retained"
+    },
+    {
+      "source": "ports-and-services/smb-445/crackmapexec-smb-tool.md",
+      "target": "ports-and-services/smb-rpc.md",
+      "action": "consolidated"
+    },
+    {
+      "source": "ports-and-services/smb-445/eternalblue-exploitation.md",
+      "target": "ports-and-services/smb-rpc.md",
+      "action": "consolidated"
+    },
+    {
+      "source": "ports-and-services/smb-445/netexec-smb-tool.md",
+      "target": "ports-and-services/smb-rpc.md",
+      "action": "consolidated"
+    },
+    {
+      "source": "ports-and-services/smb-445/psexec-smb-tool.md",
+      "target": "ports-and-services/smb-rpc.md",
+      "action": "consolidated"
+    },
+    {
+      "source": "ports-and-services/smb-445/README.md",
+      "target": "ports-and-services/smb-rpc.md",
+      "action": "consolidated"
+    },
+    {
+      "source": "ports-and-services/smb-445/rpcclient-smb-tool.md",
+      "target": "ports-and-services/smb-rpc.md",
+      "action": "consolidated"
+    },
+    {
+      "source": "ports-and-services/smb-445/smbclient-smb-tool.md",
+      "target": "ports-and-services/smb-rpc.md",
+      "action": "consolidated"
+    },
+    {
+      "source": "ports-and-services/smb-445/smbmap-smb-tool.md",
+      "target": "ports-and-services/smb-rpc.md",
+      "action": "consolidated"
+    },
+    {
+      "source": "ports-and-services/smb-445/smbserver-smb-tool.md",
+      "target": "ports-and-services/smb-rpc.md",
+      "action": "consolidated"
+    },
+    {
+      "source": "ports-and-services/snmp-161/README.md",
+      "target": "ports-and-services/snmp.md",
+      "action": "consolidated"
+    },
+    {
+      "source": "ports-and-services/snmp-161/snmp-information-leakage-cron-job.md",
+      "target": "ports-and-services/snmp.md",
+      "action": "consolidated"
+    },
+    {
+      "source": "ports-and-services/snmp-161/snmp-information-leakage-password.md",
+      "target": "ports-and-services/snmp.md",
+      "action": "consolidated"
+    },
+    {
+      "source": "ports-and-services/ssh-22/README.md",
+      "target": "ports-and-services/ssh.md",
+      "action": "consolidated"
+    },
+    {
+      "source": "ports-and-services/ssh-22/ssh-brute-force-attack.md",
+      "target": "ports-and-services/ssh.md",
+      "action": "consolidated"
+    },
+    {
+      "source": "ports-and-services/ssh-22/ssh-id-rsa-key-creation.md",
+      "target": "ports-and-services/ssh.md",
+      "action": "consolidated"
+    },
+    {
+      "source": "ports-and-services/ssh-22/ssh-user-enumeration-less-than-7.7-attack.md",
+      "target": "ports-and-services/ssh.md",
+      "action": "consolidated"
+    },
+    {
+      "source": "ports-and-services/vnc-5800-5801-5900-5901.md",
+      "target": "hackthebox/linux-medium/poison-hackthebox-writeup.md",
+      "action": "retired-to-writeup"
+    },
+    {
+      "source": "ports-and-services/winrm-5986/evil-winrm-brute-force.md",
+      "target": "ports-and-services/winrm.md",
+      "action": "consolidated"
+    },
+    {
+      "source": "ports-and-services/winrm-5986/evil-winrm-credentials.md",
+      "target": "ports-and-services/winrm.md",
+      "action": "consolidated"
+    },
+    {
+      "source": "ports-and-services/winrm-5986/evil-winrm-openssl.md",
+      "target": "ports-and-services/winrm.md",
+      "action": "consolidated"
+    },
+    {
+      "source": "ports-and-services/winrm-5986/README.md",
+      "target": "ports-and-services/winrm.md",
+      "action": "consolidated"
+    }
+  ]
+}

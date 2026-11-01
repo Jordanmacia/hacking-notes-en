@@ -1,0 +1,266 @@
+{
+  "version": 1,
+  "reviewed": "2026-11-01",
+  "pages": [
+    {
+      "file": "ports-and-services/ftp.md",
+      "title": "FTP Cheat Sheet: Enumeration, Access and Attack Paths",
+      "label": "FTP",
+      "ports": "21/TCP; explicit FTPS on 21, implicit FTPS commonly 990/TCP",
+      "icon": "folder-open",
+      "description": "Identify FTP access, inspect exposed files, and distinguish writable storage from a web-executable directory.",
+      "sources": [
+        "https://nmap.org/nsedoc/scripts/ftp-anon.html",
+        "https://curl.se/docs/manpage.html",
+        "https://github.com/vanhauser-thc/thc-hydra"
+      ],
+      "writeups": [
+        "hackthebox/windows-easy/devel-hackthebox-writeup.md"
+      ]
+    },
+    {
+      "file": "ports-and-services/ssh.md",
+      "title": "SSH Cheat Sheet: Enumeration, Access and Attack Paths",
+      "label": "SSH",
+      "ports": "22/TCP; configurable",
+      "icon": "terminal",
+      "description": "Check the SSH service, use recovered credentials or keys, and reach internal services through a controlled tunnel.",
+      "sources": [
+        "https://man.openbsd.org/ssh",
+        "https://nmap.org/nsedoc/scripts/ssh-auth-methods.html"
+      ],
+      "writeups": [
+        "hackthebox/linux-easy/traverxec-hackthebox-writeup.md"
+      ]
+    },
+    {
+      "file": "ports-and-services/dns.md",
+      "title": "DNS Cheat Sheet: Enumeration, Access and Attack Paths",
+      "label": "DNS",
+      "ports": "53/UDP and TCP",
+      "icon": "globe",
+      "description": "Query the target nameserver for hostnames, mail systems and domain controllers, then check whether it exposes an entire zone.",
+      "sources": [
+        "https://bind9.readthedocs.io/en/latest/manpages.html#dig-dns-lookup-utility",
+        "https://nmap.org/book/scan-methods-udp-scan.html"
+      ],
+      "writeups": [
+        "hackthebox/windows-medium/intelligence.md"
+      ]
+    },
+    {
+      "file": "ports-and-services/http-tls.md",
+      "title": "HTTP & TLS Cheat Sheet: Enumeration, Access and Attack Paths",
+      "label": "HTTP & TLS",
+      "ports": "80/443 TCP; also inspect detected HTTP services on alternate ports",
+      "icon": "globe",
+      "description": "Identify the web service, route requests to the correct virtual host, discover exposed content, and inspect TLS before moving into vulnerability-specific testing.",
+      "sources": [
+        "https://curl.se/docs/manpage.html",
+        "https://github.com/ffuf/ffuf",
+        "https://github.com/rbsec/sslscan",
+        "https://nmap.org/nsedoc/scripts/ssl-heartbleed.html"
+      ],
+      "writeups": [
+        "hackthebox/linux-easy/usage-hackthebox-writeup.md"
+      ]
+    },
+    {
+      "file": "ports-and-services/kerberos.md",
+      "title": "Kerberos Cheat Sheet: Enumeration, Access and Attack Paths",
+      "label": "Kerberos",
+      "ports": "88/TCP and UDP; related password service 464/TCP and UDP",
+      "icon": "ticket",
+      "description": "Find valid domain principals and request roastable material, keeping account discovery, ticket retrieval and password recovery distinct.",
+      "sources": [
+        "https://github.com/ropnop/kerbrute",
+        "https://github.com/fortra/impacket/blob/master/examples/GetNPUsers.py",
+        "https://github.com/fortra/impacket/blob/master/examples/GetUserSPNs.py"
+      ],
+      "writeups": [
+        "hackthebox/windows-easy/forest-hackthebox-writeup.md",
+        "hackthebox/windows-easy/active-hackthebox-writeup.md"
+      ]
+    },
+    {
+      "file": "ports-and-services/snmp.md",
+      "title": "SNMP Cheat Sheet: Enumeration, Access and Attack Paths",
+      "label": "SNMP",
+      "ports": "161/UDP for queries; 162/UDP is commonly used for traps",
+      "icon": "circle-nodes",
+      "description": "Use focused SNMP queries to recover system details, running processes, interfaces and exposed command arguments.",
+      "sources": [
+        "https://www.net-snmp.org/docs/man/snmpwalk.html",
+        "https://www.net-snmp.org/docs/man/snmpcmd.html",
+        "https://nmap.org/nsedoc/scripts/snmp-info.html"
+      ],
+      "writeups": []
+    },
+    {
+      "file": "ports-and-services/ldap.md",
+      "title": "LDAP Cheat Sheet: Enumeration, Access and Attack Paths",
+      "label": "LDAP",
+      "ports": "389/TCP LDAP or STARTTLS; 636/TCP LDAPS; 3268/3269 TCP Global Catalog",
+      "icon": "address-book",
+      "description": "Discover directory naming contexts, bind with the correct identity, and retrieve useful attributes without confusing anonymous RootDSE access with unrestricted directory access.",
+      "sources": [
+        "https://github.com/openldap/openldap/blob/master/doc/man/man1/ldapsearch.1",
+        "https://learn.microsoft.com/en-us/troubleshoot/windows-server/networking/service-overview-and-network-port-requirements"
+      ],
+      "writeups": [
+        "hackthebox/windows-medium/cascade.md",
+        "hackthebox/windows-easy/support-hackthebox-writeup.md"
+      ]
+    },
+    {
+      "file": "ports-and-services/smb-rpc.md",
+      "title": "SMB & RPC Cheat Sheet: Enumeration, Access and Attack Paths",
+      "label": "SMB & RPC",
+      "ports": "445/TCP SMB; 139/TCP legacy transport; 135/TCP RPC endpoint mapper plus dynamic RPC ports",
+      "icon": "network-wired",
+      "description": "Map anonymous and authenticated access, inspect shares and directory data, then evaluate execution or relay prerequisites separately.",
+      "sources": [
+        "https://www.samba.org/samba/docs/current/man-html/smbclient.1.html",
+        "https://www.netexec.wiki/smb-protocol/enumeration/enumerate-shares-and-access",
+        "https://github.com/fortra/impacket/blob/master/examples/psexec.py",
+        "https://nmap.org/nsedoc/scripts/smb2-security-mode.html",
+        "https://nmap.org/nsedoc/scripts/smb-vuln-ms17-010.html"
+      ],
+      "writeups": [
+        "hackthebox/windows-easy/cicada-hackthebox-writeup.md",
+        "hackthebox/windows-easy/active-hackthebox-writeup.md"
+      ]
+    },
+    {
+      "file": "ports-and-services/nfs.md",
+      "title": "NFS Cheat Sheet: Enumeration, Access and Attack Paths",
+      "label": "NFS",
+      "ports": "2049/TCP; NFSv3 often also needs 111/TCP/UDP and mountd ports; NFSv4 can use 2049 directly",
+      "icon": "folder-tree",
+      "description": "Discover exported paths, mount only the required export, and inspect file permissions and UID mapping before considering privilege escalation.",
+      "sources": [
+        "https://nmap.org/nsedoc/scripts/nfs-showmount.html",
+        "https://man7.org/linux/man-pages/man5/exports.5.html",
+        "https://man7.org/linux/man-pages/man8/showmount.8.html"
+      ],
+      "writeups": [
+        "hackthebox/windows-easy/remote-hackthebox-writeup.md"
+      ]
+    },
+    {
+      "file": "ports-and-services/smtp.md",
+      "title": "SMTP Cheat Sheet: Enumeration, Access and Attack Paths",
+      "label": "SMTP",
+      "ports": "25/TCP server delivery; 587/TCP submission/STARTTLS; 465/TCP implicit TLS",
+      "icon": "envelope",
+      "description": "Identify mail capabilities, distinguish mailbox enumeration from relay behavior, and validate authentication without sending unnecessary messages.",
+      "sources": [
+        "https://www.jetmore.org/john/code/swaks/latest/doc/ref.txt",
+        "https://nmap.org/nsedoc/scripts/smtp-open-relay.html",
+        "https://nmap.org/nsedoc/scripts/smtp-commands.html"
+      ],
+      "writeups": [
+        "hackthebox/linux-medium/solidstate-hackthebox-writeup.md"
+      ]
+    },
+    {
+      "file": "ports-and-services/mssql.md",
+      "title": "MSSQL Cheat Sheet: Enumeration, Access and Attack Paths",
+      "label": "MSSQL",
+      "ports": "1433/TCP default instance; 1434/UDP SQL Browser; named instances can use other TCP ports",
+      "icon": "database",
+      "description": "Choose the next step from the actual SQL permissions: inspect data, list directories, read files, trigger outbound authentication, or execute commands.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/sql/relational-databases/system-stored-procedures/xp-cmdshell-transact-sql",
+        "https://learn.microsoft.com/en-us/sql/t-sql/functions/openrowset-bulk-transact-sql?view=sql-server-ver17",
+        "https://learn.microsoft.com/en-us/sql/relational-databases/system-stored-procedures/sp-oacreate-transact-sql",
+        "https://learn.microsoft.com/en-us/sql/database-engine/configure-windows/ole-automation-procedures-server-configuration-option",
+        "https://github.com/fortra/impacket/blob/master/impacket/examples/mssqlshell.py"
+      ],
+      "writeups": [
+        "hackthebox/windows-easy/escapetwo-hackthebox-writeup.md",
+        "hackthebox/windows-medium/manager.md",
+        "hackthebox/windows-medium/escape-hackthebox-writeup-mssql-coercion-and-ad-cs-esc1.md"
+      ]
+    },
+    {
+      "file": "ports-and-services/mysql.md",
+      "title": "MySQL & MariaDB Cheat Sheet: Enumeration, Access and Attack Paths",
+      "label": "MySQL & MariaDB",
+      "ports": "3306/TCP classic protocol; 33060/TCP is a separate MySQL X Protocol endpoint",
+      "icon": "database",
+      "description": "Inspect database access and FILE privileges, then distinguish server-side file reads, file writes and application-dependent code execution.",
+      "sources": [
+        "https://dev.mysql.com/doc/refman/8.4/en/string-functions.html#function_load-file",
+        "https://dev.mysql.com/doc/refman/8.4/en/select-into.html",
+        "https://dev.mysql.com/doc/refman/8.4/en/privileges-provided.html#priv_file"
+      ],
+      "writeups": [
+        "hackthebox/linux-medium/union-hackthebox-writeup.md",
+        "hackthebox/academy-htb/web-penetration-tester/sql-injection-fundamentals.md"
+      ]
+    },
+    {
+      "file": "ports-and-services/postgresql.md",
+      "title": "PostgreSQL Cheat Sheet: Enumeration, Access and Attack Paths",
+      "label": "PostgreSQL",
+      "ports": "5432/TCP; configurable",
+      "icon": "database",
+      "description": "Enumerate PostgreSQL roles and data, then check server-file and server-program privileges before attempting file access or command execution.",
+      "sources": [
+        "https://www.postgresql.org/docs/current/sql-copy.html",
+        "https://www.postgresql.org/docs/current/functions-admin.html#FUNCTIONS-ADMIN-GENFILE",
+        "https://www.postgresql.org/docs/current/app-psql.html"
+      ],
+      "writeups": [
+        "hackthebox/windows-easy/toolbox-hackthebox-writeup.md"
+      ]
+    },
+    {
+      "file": "ports-and-services/rdp.md",
+      "title": "RDP Cheat Sheet: Enumeration, Access and Attack Paths",
+      "label": "RDP",
+      "ports": "3389/TCP and UDP; initial connection typically uses TCP",
+      "icon": "desktop",
+      "description": "Inspect the RDP endpoint, validate a known account and open a desktop with the correct domain and certificate expectations.",
+      "sources": [
+        "https://github.com/FreeRDP/FreeRDP/blob/master/client/common/cmdline.c",
+        "https://nmap.org/nsedoc/scripts/rdp-ntlm-info.html",
+        "https://nmap.org/nsedoc/scripts/rdp-enum-encryption.html"
+      ],
+      "writeups": []
+    },
+    {
+      "file": "ports-and-services/winrm.md",
+      "title": "WinRM Cheat Sheet: Enumeration, Access and Attack Paths",
+      "label": "WinRM",
+      "ports": "5985/TCP HTTP; 5986/TCP HTTPS",
+      "icon": "windows",
+      "description": "Connect through WinRM with a password, NT hash or mapped client certificate, then verify the remote identity and session privileges.",
+      "sources": [
+        "https://github.com/Hackplayers/evil-winrm",
+        "https://learn.microsoft.com/en-us/windows/win32/winrm/installation-and-configuration-for-windows-remote-management",
+        "https://docs.openssl.org/3.0/man1/openssl-pkcs12/"
+      ],
+      "writeups": [
+        "hackthebox/windows-easy/timelapse-hackthebox-writeup.md",
+        "hackthebox/windows-easy/cicada-hackthebox-writeup.md"
+      ]
+    },
+    {
+      "file": "ports-and-services/redis.md",
+      "title": "Redis Cheat Sheet: Enumeration, Access and Attack Paths",
+      "label": "Redis",
+      "ports": "6379/TCP default; TLS and other listeners are configurable",
+      "icon": "database",
+      "description": "Establish the Redis authentication boundary, inspect permitted server information, and read selected keys without confusing data access with OS command execution.",
+      "sources": [
+        "https://redis.io/docs/latest/develop/tools/cli/",
+        "https://redis.io/docs/latest/operate/oss_and_stack/management/security/",
+        "https://redis.io/docs/latest/commands/scan/",
+        "https://redis.io/docs/latest/commands/config-get/"
+      ],
+      "writeups": []
+    }
+  ]
+}

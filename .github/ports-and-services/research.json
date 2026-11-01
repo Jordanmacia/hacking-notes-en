@@ -1,0 +1,206 @@
+{
+  "reviewed": "2026-11-01",
+  "scope": "Keyword audit of every HTB Markdown page, followed by review of relevant techniques; source commands were never executed. New references use upstream documentation. The audit is discovery, not a runtime compatibility guarantee.",
+  "htbMarkdownFilesScanned": 118,
+  "inspiration": "https://payloadplayground.com/tools",
+  "serviceMatches": {
+    "mssql": {
+      "pages": [
+        "hackthebox/academy-htb/web-penetration-tester/sqlmap-essentials.md",
+        "hackthebox/windows-easy/escapetwo-hackthebox-writeup.md",
+        "hackthebox/windows-medium/escape-hackthebox-writeup-mssql-coercion-and-ad-cs-esc1.md",
+        "hackthebox/windows-medium/manager.md",
+        "hackthebox/windows-medium/monteverde-hackthebox-writeup-azure-ad-connect-credential-extraction.md"
+      ],
+      "matchingLines": 24
+    },
+    "ftp": {
+      "pages": [
+        "hackthebox/academy-htb/web-penetration-tester/file-inclusion.md",
+        "hackthebox/academy-htb/web-penetration-tester/login-brute-forcing.md",
+        "hackthebox/windows-easy/access-hackthebox-writeup.md",
+        "hackthebox/windows-easy/devel-hackthebox-writeup.md",
+        "hackthebox/windows-easy/remote-hackthebox-writeup.md",
+        "hackthebox/windows-easy/servmon-hackthebox-writeup.md"
+      ],
+      "matchingLines": 18
+    },
+    "ssh": {
+      "pages": [
+        "hackthebox/linux-easy/haystack-hackthebox-writeup.md",
+        "hackthebox/linux-easy/keeper-hackthebox-writeup.md",
+        "hackthebox/linux-easy/pandora-hackthebox-writeup.md",
+        "hackthebox/linux-easy/paperwork-hackthebox-writeup.md",
+        "hackthebox/linux-easy/sea-hackthebox-writeup.md",
+        "hackthebox/linux-easy/sightless-hackthebox-writeup.md",
+        "hackthebox/linux-easy/traverxec-hackthebox-writeup.md",
+        "hackthebox/linux-easy/usage-hackthebox-writeup.md",
+        "hackthebox/linux-medium/backfire-hackthebox-writeup.md",
+        "hackthebox/linux-medium/cat-hackthebox-writeup.md",
+        "hackthebox/linux-medium/devzat-hackthebox-writeup.md",
+        "hackthebox/linux-medium/hawk-hackthebox-writeup.md",
+        "hackthebox/linux-medium/monitorsthree-hackthebox-writeup.md",
+        "hackthebox/linux-medium/poison-hackthebox-writeup.md",
+        "hackthebox/linux-medium/principal-hackthebox-writeup.md",
+        "hackthebox/linux-medium/waldo-hackthebox-writeup.md",
+        "hackthebox/windows-easy/servmon-hackthebox-writeup.md"
+      ],
+      "matchingLines": 34
+    },
+    "dns": {
+      "pages": [
+        "hackthebox/academy-htb/web-penetration-tester/information-gathering-web-edition.md"
+      ],
+      "matchingLines": 27
+    },
+    "http": {
+      "pages": [
+        "hackthebox/academy-htb/web-penetration-tester/api-attacks.md",
+        "hackthebox/academy-htb/web-penetration-tester/attacking-common-applications.md",
+        "hackthebox/academy-htb/web-penetration-tester/broken-authentication.md",
+        "hackthebox/academy-htb/web-penetration-tester/file-inclusion.md",
+        "hackthebox/academy-htb/web-penetration-tester/information-gathering-web-edition.md",
+        "hackthebox/academy-htb/web-penetration-tester/introduction-to-web-applications.md",
+        "hackthebox/academy-htb/web-penetration-tester/javascript-deobfuscation.md",
+        "hackthebox/academy-htb/web-penetration-tester/login-brute-forcing.md",
+        "hackthebox/academy-htb/web-penetration-tester/server-side-attacks.md",
+        "hackthebox/academy-htb/web-penetration-tester/using-web-proxies.md",
+        "hackthebox/academy-htb/web-penetration-tester/web-attacks.md",
+        "hackthebox/academy-htb/web-penetration-tester/web-fuzzing.md",
+        "hackthebox/academy-htb/web-penetration-tester/web-requests.md",
+        "hackthebox/linux-easy/backdoor-hackthebox-writeup.md",
+        "hackthebox/linux-easy/boardlight-hackthebox-writeup.md",
+        "hackthebox/linux-easy/haystack-hackthebox-writeup.md",
+        "hackthebox/linux-easy/knife-hackthebox-writeup.md",
+        "hackthebox/linux-easy/permx-hackthebox-writeup.md",
+        "hackthebox/linux-easy/sea-hackthebox-writeup.md",
+        "hackthebox/linux-easy/secret-hackthebox-writeup.md",
+        "hackthebox/linux-easy/shocker-hackthebox-writeup.md",
+        "hackthebox/linux-easy/tabby-hackthebox-writeup.md",
+        "hackthebox/linux-easy/titanic-hackthebox-writeup.md",
+        "hackthebox/linux-easy/twomillion-hackthebox-writeup.md",
+        "hackthebox/linux-medium/apocalyst-hackthebox-writeup.md",
+        "hackthebox/linux-medium/cypher-hackthebox-writeup.md",
+        "hackthebox/linux-medium/heal-hackthebox-writeup.md",
+        "hackthebox/linux-medium/principal-hackthebox-writeup.md",
+        "hackthebox/linux-medium/union-hackthebox-writeup.md",
+        "hackthebox/linux-medium/waldo-hackthebox-writeup.md",
+        "hackthebox/windows-easy/servmon-hackthebox-writeup.md"
+      ],
+      "matchingLines": 198
+    },
+    "kerberos": {
+      "pages": [
+        "hackthebox/windows-easy/active-hackthebox-writeup.md",
+        "hackthebox/windows-easy/forest-hackthebox-writeup.md",
+        "hackthebox/windows-easy/sauna-hackthebox-writeup.md",
+        "hackthebox/windows-easy/support-hackthebox-writeup.md",
+        "hackthebox/windows-medium/intelligence.md",
+        "hackthebox/windows-medium/manager.md"
+      ],
+      "matchingLines": 24
+    },
+    "snmp": {
+      "pages": [
+        "hackthebox/linux-easy/antique-hackthebox-writeup.md",
+        "hackthebox/linux-easy/pandora-hackthebox-writeup.md"
+      ],
+      "matchingLines": 3
+    },
+    "ldap": {
+      "pages": [
+        "hackthebox/academy-htb/web-penetration-tester/attacking-common-applications.md",
+        "hackthebox/windows-easy/forest-hackthebox-writeup.md",
+        "hackthebox/windows-easy/sauna-hackthebox-writeup.md",
+        "hackthebox/windows-easy/support-hackthebox-writeup.md",
+        "hackthebox/windows-medium/cascade.md",
+        "hackthebox/windows-medium/monteverde-hackthebox-writeup-azure-ad-connect-credential-extraction.md"
+      ],
+      "matchingLines": 15
+    },
+    "smb": {
+      "pages": [
+        "hackthebox/academy-htb/web-penetration-tester/attacking-common-applications.md",
+        "hackthebox/windows-easy/active-hackthebox-writeup.md",
+        "hackthebox/windows-easy/cicada-hackthebox-writeup.md",
+        "hackthebox/windows-easy/driver-hackthebox-writeup.md",
+        "hackthebox/windows-easy/escapetwo-hackthebox-writeup.md",
+        "hackthebox/windows-easy/forest-hackthebox-writeup.md",
+        "hackthebox/windows-easy/heist-hackthebox-writeup.md",
+        "hackthebox/windows-easy/legacy-hackthebox-writeup.md",
+        "hackthebox/windows-easy/remote-hackthebox-writeup.md",
+        "hackthebox/windows-easy/sauna-hackthebox-writeup.md",
+        "hackthebox/windows-easy/support-hackthebox-writeup.md",
+        "hackthebox/windows-easy/timelapse-hackthebox-writeup.md",
+        "hackthebox/windows-medium/cascade.md",
+        "hackthebox/windows-medium/escape-hackthebox-writeup-mssql-coercion-and-ad-cs-esc1.md",
+        "hackthebox/windows-medium/intelligence.md",
+        "hackthebox/windows-medium/manager.md",
+        "hackthebox/windows-medium/monteverde-hackthebox-writeup-azure-ad-connect-credential-extraction.md",
+        "hackthebox/windows-medium/sniper-hackthebox-writeup.md"
+      ],
+      "matchingLines": 120
+    },
+    "nfs": {
+      "pages": [
+        "hackthebox/windows-easy/remote-hackthebox-writeup.md"
+      ],
+      "matchingLines": 5
+    },
+    "smtp": {
+      "pages": [],
+      "matchingLines": 0
+    },
+    "mysql": {
+      "pages": [
+        "hackthebox/academy-htb/web-penetration-tester/login-brute-forcing.md",
+        "hackthebox/academy-htb/web-penetration-tester/sql-injection-fundamentals.md",
+        "hackthebox/academy-htb/web-penetration-tester/sqlmap-essentials.md",
+        "hackthebox/linux-easy/delivery-hackthebox-writeup.md",
+        "hackthebox/linux-easy/previse-hackthebox-writeup.md",
+        "hackthebox/linux-medium/bolt-hackthebox-writeup.md",
+        "hackthebox/linux-medium/hawk-hackthebox-writeup.md",
+        "hackthebox/linux-medium/stratosphere-hackthebox-writeup.md",
+        "hackthebox/linux-medium/union-hackthebox-writeup.md"
+      ],
+      "matchingLines": 34
+    },
+    "postgresql": {
+      "pages": [
+        "hackthebox/windows-easy/toolbox-hackthebox-writeup.md"
+      ],
+      "matchingLines": 2
+    },
+    "rdp": {
+      "pages": [],
+      "matchingLines": 0
+    },
+    "winrm": {
+      "pages": [
+        "hackthebox/academy-htb/web-penetration-tester/attacking-common-applications.md",
+        "hackthebox/windows-easy/active-hackthebox-writeup.md",
+        "hackthebox/windows-easy/cicada-hackthebox-writeup.md",
+        "hackthebox/windows-easy/driver-hackthebox-writeup.md",
+        "hackthebox/windows-easy/escapetwo-hackthebox-writeup.md",
+        "hackthebox/windows-easy/forest-hackthebox-writeup.md",
+        "hackthebox/windows-easy/heist-hackthebox-writeup.md",
+        "hackthebox/windows-easy/remote-hackthebox-writeup.md",
+        "hackthebox/windows-easy/return-hackthebox-writeup.md",
+        "hackthebox/windows-easy/sauna-hackthebox-writeup.md",
+        "hackthebox/windows-easy/support-hackthebox-writeup.md",
+        "hackthebox/windows-easy/timelapse-hackthebox-writeup.md",
+        "hackthebox/windows-medium/cascade.md",
+        "hackthebox/windows-medium/escape-hackthebox-writeup-mssql-coercion-and-ad-cs-esc1.md",
+        "hackthebox/windows-medium/intelligence.md",
+        "hackthebox/windows-medium/manager.md",
+        "hackthebox/windows-medium/monteverde-hackthebox-writeup-azure-ad-connect-credential-extraction.md",
+        "hackthebox/windows-medium/sniper-hackthebox-writeup.md"
+      ],
+      "matchingLines": 72
+    },
+    "redis": {
+      "pages": [],
+      "matchingLines": 0
+    }
+  }
+}
