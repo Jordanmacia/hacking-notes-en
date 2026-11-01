@@ -212,7 +212,7 @@ A _list.txt_ file containing words is generated
 
 ### **Brute force attack on WordPress**
 
-<table data-full-width="false"><thead><tr><th data-type="content-ref"></th></tr></thead><tbody><tr><td><a href="../../../cms/wordpress-cms-exploitation/manual-brute-force-xmlrpc.php.md">manual-brute-force-xmlrpc.php.md</a></td></tr></tbody></table>
+<table data-full-width="false"><thead><tr><th data-type="content-ref"></th></tr></thead><tbody><tr><td><a href="../../cms/wordpress-cms-exploitation/manual-brute-force-xmlrpc.php.md">manual-brute-force-xmlrpc.php.md</a></td></tr></tbody></table>
 
 <figure><img src="../../../.gitbook/assets/{D6600E64-F085-4894-90B6-1555244867E6}.png" alt=""><figcaption></figcaption></figure>
 

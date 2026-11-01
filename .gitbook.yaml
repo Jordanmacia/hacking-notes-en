@@ -107,7 +107,7 @@ redirects:
   cheat-sheets/steganography: cheat-sheets/steganography.md
   password-attacks: cheat-sheets/password-recovery.md
   password-attacks/brute-force-hashed-password: cheat-sheets/password-recovery.md
-  password-attacks/brute-force-.zip: writeups-ctf/hackthebox/linux-easy/tabby-hackthebox-writeup.md
+  password-attacks/brute-force-.zip: hackthebox/linux-easy/tabby-hackthebox-writeup.md
   password-attacks/brute-force-ssh-key: cheat-sheets/password-recovery.md
   password-attacks/brute-force-web-site-content-cewl: cheat-sheets/content-discovery.md
   password-attacks/brute-force-ftp-hydra: cheat-sheets/hydra.md
@@ -115,11 +115,11 @@ redirects:
   password-attacks/password-variants-hashcat: cheat-sheets/hashcat.md
   password-attacks/brute-force-ssh-hydra: cheat-sheets/hydra.md
   password-attacks/brute-force-keepass-.kdbx: cheat-sheets/password-recovery.md
-  password-attacks/bruteforce-salted-hashes: writeups-ctf/hackthebox/linux-easy/titanic-hackthebox-writeup.md
+  password-attacks/bruteforce-salted-hashes: hackthebox/linux-easy/titanic-hackthebox-writeup.md
   password-attacks/brute-force-message-gpg: cheat-sheets/password-recovery.md
-  password-attacks/brute-force-sucrack-su: writeups-ctf/hackthebox/linux-easy/delivery-hackthebox-writeup.md
+  password-attacks/brute-force-sucrack-su: hackthebox/linux-easy/delivery-hackthebox-writeup.md
   password-attacks/brute-force-.pfx: cheat-sheets/password-recovery.md
-  password-attacks/brute-force-openssh-.enc: writeups-ctf/hackthebox/linux-medium/hawk-hackthebox-writeup.md
+  password-attacks/brute-force-openssh-.enc: hackthebox/linux-medium/hawk-hackthebox-writeup.md
   post-exploitation: cheat-sheets/post-exploitation.md
   post-exploitation/alternate-data-streams-ads: cheat-sheets/digital-forensics.md
   post-exploitation/boot-linux-without-password: cheat-sheets/linux-privilege-escalation.md
