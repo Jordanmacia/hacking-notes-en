@@ -1,47 +1,42 @@
 # Ports and Services maintenance
 
-The public section has one landing page and 16 direct service pages. Keep service
-pages flat: no per-tool pages, per-attack subpages, figures or screenshots.
+The public section has one landing page and 16 direct service pages. Each page
+uses `port - service` for its frontmatter title, H1, card and sidebar label. Sort
+by the first displayed port. Do not create tool or attack subpages.
 
-`catalog.json` defines sidebar/card order, page titles, short H1 labels, port
-notes, upstream references and related local writeups. The pages are original
-editorial references; they are not immutable copies of another cheat-sheet site.
-Keep commands focused on a distinct task and explain prerequisites, observable
-results and cleanup where a check changes state. Label Bash, SQL, PowerShell
-and interactive client commands separately.
+`catalog.json` defines the display order, numbered titles, descriptions, matching
+icons/colors, transport badges and compatibility aliases. Research sources and
+writeup provenance remain in this maintenance catalog; there is no public
+References or next-steps block.
 
-`research.json` records the November 1, 2026 keyword audit of all 118 HTB Markdown
-pages, including Academy material. Matches led to manual review of relevant
-techniques; matching a keyword is not a claim that a writeup demonstrates every
-operation in the final service page. Upstream documentation supplies additional
-techniques such as SQL Server OLE Automation and PostgreSQL file access. Payload
-Playground was consulted for tool discovery; its source archive is unchanged.
+The owner requested the `focused-services-v2` edition: useful commands grouped by
+task, 4–16 blocks per service, with only essential prerequisites. Do not restore
+Quick start, Troubleshooting, shared workflow sections, incomplete templates,
+long lists of equivalent tools, or screenshots. Put required variables in the
+first service command. Label SQL, PowerShell and client-console syntax accurately.
 
-`migration.json` accounts for every original page: one landing page retained,
-40 pages consolidated into service references, and 12 product-specific pages
-retired to related existing writeups. All 52 retired physical routes have GitBook
-aliases. These check local route configuration; verify actual published slugs
-and HTTP behavior after GitBook sync.
+`migration.json` accounts for all 53 original Ports and Services pages. Retired
+routes resolve to their service page or an existing related writeup.
 
-The only revised shared cheat sheet is the WinRM cross-reference in
-`cheat-sheets/pivoting-port-forwarding.md`. Its reviewed prose hash is updated;
-the source archive, provenance hash, code blocks and their hashes are unchanged.
+The four retired Cheat Sheets pages (DNS, SMB, SNMP and Kerberos) still resolve
+to their single service pages. Their 185 raw source examples remain in the
+immutable recovered archive. `service-migration.json` records the source hash
+and editorial decision for every example, alongside hashes of the selected
+published commands. Omitted examples need an explanation; the newer focused
+edition does not require all historical alternatives to remain published.
+
+Cheat Sheets category cards link to those same numbered pages, without duplicate
+SUMMARY entries or filesystem symlinks. Keep their labels, descriptions and icons
+synchronized when changing service metadata.
 
 Run:
 
 ```text
 python .github/scripts/check-ports-and-services.py
+python .github/scripts/test-service-migration.py
 ```
 
-The check validates service coverage, flat navigation, landing cards, titled
-code groups, local references, migration targets, aliases and the reviewed
-pivoting page. It never runs the documented examples or connects to a service.
-The dedicated GitHub workflow runs the same check. Shell examples were also
-parsed with Git Bash `bash -n`; SQL and protocol behavior need matching labs to
-validate execution and permissions.
-
-## Consolidated Cheat Sheets
-
-DNS, SMB, SNMP and Kerberos also include the 185 examples from their retired Cheat Sheets pages, grouped into the existing service workflows and complementary in-page task groups. The prior service commands, visual metadata and short startup examples are retained. Incomplete templates are explicitly labeled and use text fences; Windows command examples may use batch fences.
-
-The four canonical pages remain discoverable through cards in Cheat Sheets. Their provenance records and redirect aliases live in `.github/cheat-sheets/service-migration.json`. The service check also verifies this migration and rejects incoming links to the four retired files. No filesystem symlinks or duplicate sidebar entries are used.
+These checks never run the commands or connect to a service. Shell examples can
+also be parsed with `bash -n`. Actual authentication, SQL permissions and command
+execution require suitable labs. GitBook's published slug/redirect behavior must
+be checked after sync; local validation checks file targets and route mappings.

@@ -263,7 +263,7 @@ def verify_installed():
         raise ValueError("Source total mismatch")
     published_count = sum(len(blocks((ROOT / page.get('publishedFile', page['file'])).read_text(encoding="utf-8"))) for page in catalog["pages"])
     print(f"Archived source verified: 97 pages, {count} payloads; immutable recovered baseline.")
-    print(f"Published content verified: {97 - len(reviewed) - len(SERVICE_FILES)} exact-source pages, {len(reviewed)} reviewed editorial pages, four consolidated services ({migrated_count} migrated examples), {len(catalog['pages']) - 97} original pages; {published_count} current examples.")
+    print(f"Published content verified: {97 - len(reviewed) - len(SERVICE_FILES)} exact-source pages, {len(reviewed)} reviewed editorial pages, four curated services ({migrated_count} reviewed source examples), {len(catalog['pages']) - 97} original pages; {published_count} current examples.")
     print(f"Display-only representations: {bundle['unicodeEscapes']} lone surrogate, {bundle['controlEscapes']} control character, {bundle['crlfEntries']} CRLF entries. Raw values retained in source bundle.")
 
 

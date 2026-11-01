@@ -1985,3 +1985,24 @@ redirects:
   ports-and-services/winrm-5986/evil-winrm-credentials: ports-and-services/winrm.md
   ports-and-services/winrm-5986/evil-winrm-openssl: ports-and-services/winrm.md
   ports-and-services/winrm-5986: ports-and-services/winrm.md
+
+  # Preserve service URLs after numbered display titles.
+  ports-and-services/ftp: ports-and-services/ftp.md
+  ports-and-services/ssh: ports-and-services/ssh.md
+  ports-and-services/smtp: ports-and-services/smtp.md
+  ports-and-services/dns: ports-and-services/dns.md
+  ports-and-services/http-and-tls: ports-and-services/http-tls.md
+  ports-and-services/http-tls: ports-and-services/http-tls.md
+  ports-and-services/kerberos: ports-and-services/kerberos.md
+  ports-and-services/smb-and-rpc: ports-and-services/smb-rpc.md
+  ports-and-services/smb-rpc: ports-and-services/smb-rpc.md
+  ports-and-services/snmp: ports-and-services/snmp.md
+  ports-and-services/ldap: ports-and-services/ldap.md
+  ports-and-services/mssql: ports-and-services/mssql.md
+  ports-and-services/nfs: ports-and-services/nfs.md
+  ports-and-services/mysql: ports-and-services/mysql.md
+  ports-and-services/mysql-and-mariadb: ports-and-services/mysql.md
+  ports-and-services/rdp: ports-and-services/rdp.md
+  ports-and-services/postgresql: ports-and-services/postgresql.md
+  ports-and-services/winrm: ports-and-services/winrm.md
+  ports-and-services/redis: ports-and-services/redis.md

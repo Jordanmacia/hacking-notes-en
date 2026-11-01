@@ -60,6 +60,15 @@ class ServiceMigrationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'duplicate service page'):
             services.verify(self.root)
 
+    def test_removed_examples_need_editorial_reasons(self):
+        path = self.root / '.github/cheat-sheets/service-migration.json'
+        data = json.loads(path.read_text(encoding='utf-8'))
+        block = next(block for entry in data['pages'] for block in entry['sourceBlocks'] if block['disposition'] == 'omitted')
+        block.pop('reason')
+        path.write_text(json.dumps(data), encoding='utf-8')
+        with self.assertRaisesRegex(ValueError, 'editorial reason'):
+            services.verify(self.root)
+
     def test_wrong_alias_and_card_are_rejected(self):
         self.change('.gitbook.yaml', 'cheat-sheets/snmp-enumeration: ports-and-services/snmp.md',
                     'cheat-sheets/snmp-enumeration: ports-and-services/dns.md')

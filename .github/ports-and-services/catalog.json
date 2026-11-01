@@ -4,11 +4,11 @@
   "pages": [
     {
       "file": "ports-and-services/ftp.md",
-      "title": "FTP Cheat Sheet: Anonymous Access, Files and Uploads",
-      "label": "FTP",
+      "title": "21 - FTP",
+      "label": "21 - FTP",
       "ports": "21/TCP; explicit FTPS on 21, implicit FTPS commonly 990/TCP",
       "icon": "folder-open",
-      "description": "FTP enumeration, anonymous access, file transfers, upload permissions and FTPS checks.",
+      "description": "Anonymous access, file transfers, upload permissions and FTP authentication.",
       "sources": [
         "https://nmap.org/nsedoc/scripts/ftp-anon.html",
         "https://curl.se/docs/manpage.html",
@@ -18,15 +18,19 @@
         "hackthebox/windows-easy/devel-hackthebox-writeup.md"
       ],
       "color": "green",
-      "cardPorts": "21/TCP"
+      "cardPorts": "21/TCP",
+      "sortPort": 21,
+      "routeAliases": [
+        "ports-and-services/ftp"
+      ]
     },
     {
       "file": "ports-and-services/ssh.md",
-      "title": "SSH Cheat Sheet: Authentication, Keys and Tunnels",
-      "label": "SSH",
+      "title": "22 - SSH",
+      "label": "22 - SSH",
       "ports": "22/TCP; configurable",
       "icon": "terminal",
-      "description": "SSH authentication, recovered private keys, file transfers and local or SOCKS forwarding.",
+      "description": "SSH authentication, private keys, file access and credential checks.",
       "sources": [
         "https://man.openbsd.org/ssh",
         "https://nmap.org/nsedoc/scripts/ssh-auth-methods.html"
@@ -35,15 +39,19 @@
         "hackthebox/linux-easy/traverxec-hackthebox-writeup.md"
       ],
       "color": "green",
-      "cardPorts": "22/TCP"
+      "cardPorts": "22/TCP",
+      "sortPort": 22,
+      "routeAliases": [
+        "ports-and-services/ssh"
+      ]
     },
     {
       "file": "ports-and-services/smtp.md",
-      "title": "SMTP Cheat Sheet: TLS, Authentication and Relay Checks",
-      "label": "SMTP",
+      "title": "25/465/587 - SMTP",
+      "label": "25/465/587 - SMTP",
       "ports": "25/TCP server delivery; 587/TCP submission/STARTTLS; 465/TCP implicit TLS",
       "icon": "envelope",
-      "description": "SMTP capabilities, TLS, mailbox enumeration, authenticated access and relay checks.",
+      "description": "SMTP capabilities, TLS, authentication, mailbox enumeration and relay checks.",
       "sources": [
         "https://www.jetmore.org/john/code/swaks/latest/doc/ref.txt",
         "https://nmap.org/nsedoc/scripts/smtp-open-relay.html",
@@ -53,15 +61,19 @@
         "hackthebox/linux-medium/solidstate-hackthebox-writeup.md"
       ],
       "color": "orange",
-      "cardPorts": "25 / 465 / 587 TCP"
+      "cardPorts": "25 / 465 / 587 TCP",
+      "sortPort": 25,
+      "routeAliases": [
+        "ports-and-services/smtp"
+      ]
     },
     {
       "file": "ports-and-services/dns.md",
-      "title": "DNS Cheat Sheet: Records, Zone Transfers and AD Discovery",
-      "label": "DNS",
+      "title": "53 - DNS",
+      "label": "53 - DNS",
       "ports": "53/UDP and TCP",
       "icon": "globe",
-      "description": "DNS records, reverse lookups, zone transfers, hostname discovery and Active Directory SRV queries.",
+      "description": "DNS records, zone transfers, hostname discovery and Active Directory service discovery.",
       "sources": [
         "https://bind9.readthedocs.io/en/latest/manpages.html#dig-dns-lookup-utility",
         "https://nmap.org/book/scan-methods-udp-scan.html"
@@ -70,15 +82,19 @@
         "hackthebox/windows-medium/intelligence.md"
       ],
       "color": "blue",
-      "cardPorts": "53/TCP & UDP"
+      "cardPorts": "53/TCP & UDP",
+      "sortPort": 53,
+      "routeAliases": [
+        "ports-and-services/dns"
+      ]
     },
     {
       "file": "ports-and-services/http-tls.md",
-      "title": "HTTP and TLS Cheat Sheet: Virtual Hosts, Content and Certificates",
-      "label": "HTTP & TLS",
+      "title": "80/443 - HTTP & TLS",
+      "label": "80/443 - HTTP & TLS",
       "ports": "80/443 TCP; also inspect detected HTTP services on alternate ports",
       "icon": "shield-halved",
-      "description": "HTTP service discovery, virtual hosts, exposed files, response analysis and TLS configuration.",
+      "description": "Web service identification, virtual hosts, content discovery and TLS inspection.",
       "sources": [
         "https://curl.se/docs/manpage.html",
         "https://github.com/ffuf/ffuf",
@@ -89,15 +105,20 @@
         "hackthebox/linux-easy/usage-hackthebox-writeup.md"
       ],
       "color": "red",
-      "cardPorts": "80 / 443 TCP"
+      "cardPorts": "80 / 443 TCP",
+      "sortPort": 80,
+      "routeAliases": [
+        "ports-and-services/http-and-tls",
+        "ports-and-services/http-tls"
+      ]
     },
     {
       "file": "ports-and-services/kerberos.md",
-      "title": "Kerberos Cheat Sheet: User Discovery, Roasting and Tickets",
-      "label": "Kerberos",
+      "title": "88 - Kerberos",
+      "label": "88 - Kerberos",
       "ports": "88/TCP and UDP; related password service 464/TCP and UDP",
       "icon": "ticket",
-      "description": "Kerberos user discovery, roasting, key-based authentication, forged tickets, delegation and ticket handling.",
+      "description": "User discovery, AS-REP roasting, Kerberoasting and key- or ticket-based authentication.",
       "sources": [
         "https://github.com/ropnop/kerbrute",
         "https://github.com/fortra/impacket/blob/master/examples/GetNPUsers.py",
@@ -108,49 +129,19 @@
         "hackthebox/windows-easy/active-hackthebox-writeup.md"
       ],
       "color": "yellow",
-      "cardPorts": "88/TCP & UDP"
-    },
-    {
-      "file": "ports-and-services/snmp.md",
-      "title": "SNMP Cheat Sheet: Communities, OIDs and Information Disclosure",
-      "label": "SNMP",
-      "ports": "161/UDP for queries; 162/UDP is commonly used for traps",
-      "icon": "circle-nodes",
-      "description": "SNMP discovery, communities, useful OIDs, exposed data, SNMPv3 access and writable-agent checks.",
-      "sources": [
-        "https://www.net-snmp.org/docs/man/snmpwalk.html",
-        "https://www.net-snmp.org/docs/man/snmpcmd.html",
-        "https://nmap.org/nsedoc/scripts/snmp-info.html"
-      ],
-      "writeups": [],
-      "color": "cyan",
-      "cardPorts": "161/UDP"
-    },
-    {
-      "file": "ports-and-services/ldap.md",
-      "title": "LDAP Cheat Sheet: Bind, Users, Groups and Directory Queries",
-      "label": "LDAP",
-      "ports": "389/TCP LDAP or STARTTLS; 636/TCP LDAPS; 3268/3269 TCP Global Catalog",
-      "icon": "address-book",
-      "description": "LDAP naming contexts, anonymous and authenticated queries, user attributes, groups and Global Catalog access.",
-      "sources": [
-        "https://github.com/openldap/openldap/blob/master/doc/man/man1/ldapsearch.1",
-        "https://learn.microsoft.com/en-us/troubleshoot/windows-server/networking/service-overview-and-network-port-requirements"
-      ],
-      "writeups": [
-        "hackthebox/windows-medium/cascade.md",
-        "hackthebox/windows-easy/support-hackthebox-writeup.md"
-      ],
-      "color": "purple",
-      "cardPorts": "389 / 636 / 3268 / 3269 TCP"
+      "cardPorts": "88/TCP & UDP",
+      "sortPort": 88,
+      "routeAliases": [
+        "ports-and-services/kerberos"
+      ]
     },
     {
       "file": "ports-and-services/smb-rpc.md",
-      "title": "SMB and RPC Cheat Sheet: Shares, Permissions and Remote Access",
-      "label": "SMB & RPC",
+      "title": "135/139/445 - SMB & RPC",
+      "label": "135/139/445 - SMB & RPC",
       "ports": "445/TCP SMB; 139/TCP legacy transport; 135/TCP RPC endpoint mapper plus dynamic RPC ports",
       "icon": "network-wired",
-      "description": "SMB shares, guest access, file permissions, RPC enumeration, remote execution and signing checks.",
+      "description": "SMB dialects, share permissions, RPC users and groups, credential access and remote execution.",
       "sources": [
         "https://www.samba.org/samba/docs/current/man-html/smbclient.1.html",
         "https://www.netexec.wiki/smb-protocol/enumeration/enumerate-shares-and-access",
@@ -163,15 +154,62 @@
         "hackthebox/windows-easy/active-hackthebox-writeup.md"
       ],
       "color": "violet",
-      "cardPorts": "135 / 139 / 445 TCP"
+      "cardPorts": "135 / 139 / 445 TCP",
+      "sortPort": 135,
+      "routeAliases": [
+        "ports-and-services/smb-and-rpc",
+        "ports-and-services/smb-rpc"
+      ]
+    },
+    {
+      "file": "ports-and-services/snmp.md",
+      "title": "161 - SNMP",
+      "label": "161 - SNMP",
+      "ports": "161/UDP for queries; 162/UDP is commonly used for traps",
+      "icon": "circle-nodes",
+      "description": "Community discovery, useful OIDs, process information, extend output and SNMPv3 queries.",
+      "sources": [
+        "https://www.net-snmp.org/docs/man/snmpwalk.html",
+        "https://www.net-snmp.org/docs/man/snmpcmd.html",
+        "https://nmap.org/nsedoc/scripts/snmp-info.html"
+      ],
+      "writeups": [],
+      "color": "cyan",
+      "cardPorts": "161/UDP",
+      "sortPort": 161,
+      "routeAliases": [
+        "ports-and-services/snmp"
+      ]
+    },
+    {
+      "file": "ports-and-services/ldap.md",
+      "title": "389/636/3268/3269 - LDAP",
+      "label": "389/636/3268/3269 - LDAP",
+      "ports": "389/TCP LDAP or STARTTLS; 636/TCP LDAPS; 3268/3269 TCP Global Catalog",
+      "icon": "address-book",
+      "description": "Naming contexts, authenticated directory searches, users, groups and service principals.",
+      "sources": [
+        "https://github.com/openldap/openldap/blob/master/doc/man/man1/ldapsearch.1",
+        "https://learn.microsoft.com/en-us/troubleshoot/windows-server/networking/service-overview-and-network-port-requirements"
+      ],
+      "writeups": [
+        "hackthebox/windows-medium/cascade.md",
+        "hackthebox/windows-easy/support-hackthebox-writeup.md"
+      ],
+      "color": "purple",
+      "cardPorts": "389 / 636 / 3268 / 3269 TCP",
+      "sortPort": 389,
+      "routeAliases": [
+        "ports-and-services/ldap"
+      ]
     },
     {
       "file": "ports-and-services/mssql.md",
-      "title": "MSSQL Cheat Sheet: File Access, NTLM and Command Execution",
-      "label": "MSSQL",
+      "title": "1433 - MSSQL",
+      "label": "1433 - MSSQL",
       "ports": "1433/TCP default instance; 1434/UDP SQL Browser; named instances can use other TCP ports",
       "icon": "microsoft",
-      "description": "SQL Server enumeration, directory and file access, NTLM authentication, xp_cmdshell and OLE execution.",
+      "description": "SQL Server permissions, data, directory and file reads, outbound NTLM and command execution.",
       "sources": [
         "https://learn.microsoft.com/en-us/sql/relational-databases/system-stored-procedures/xp-cmdshell-transact-sql",
         "https://learn.microsoft.com/en-us/sql/t-sql/functions/openrowset-bulk-transact-sql?view=sql-server-ver17",
@@ -185,15 +223,19 @@
         "hackthebox/windows-medium/escape-hackthebox-writeup-mssql-coercion-and-ad-cs-esc1.md"
       ],
       "color": "red",
-      "cardPorts": "1433/TCP"
+      "cardPorts": "1433/TCP",
+      "sortPort": 1433,
+      "routeAliases": [
+        "ports-and-services/mssql"
+      ]
     },
     {
       "file": "ports-and-services/nfs.md",
-      "title": "NFS Cheat Sheet: Exports, Mounts and Root Squashing",
-      "label": "NFS",
+      "title": "2049 - NFS",
+      "label": "2049 - NFS",
       "ports": "2049/TCP; NFSv3 often also needs 111/TCP/UDP and mountd ports; NFSv4 can use 2049 directly",
       "icon": "folder-tree",
-      "description": "NFS export discovery, read-only mounts, UID mapping, write permissions and root-squash checks.",
+      "description": "Export discovery, mounted files, numeric identities and root-squash checks.",
       "sources": [
         "https://nmap.org/nsedoc/scripts/nfs-showmount.html",
         "https://man7.org/linux/man-pages/man5/exports.5.html",
@@ -203,15 +245,19 @@
         "hackthebox/windows-easy/remote-hackthebox-writeup.md"
       ],
       "color": "green",
-      "cardPorts": "2049/TCP"
+      "cardPorts": "2049/TCP",
+      "sortPort": 2049,
+      "routeAliases": [
+        "ports-and-services/nfs"
+      ]
     },
     {
       "file": "ports-and-services/mysql.md",
-      "title": "MySQL and MariaDB Cheat Sheet: Grants, File Reads and Writes",
-      "label": "MySQL & MariaDB",
+      "title": "3306 - MySQL & MariaDB",
+      "label": "3306 - MySQL & MariaDB",
       "ports": "3306/TCP classic protocol; 33060/TCP is a separate MySQL X Protocol endpoint",
       "icon": "database",
-      "description": "MySQL and MariaDB enumeration, FILE privileges, LOAD_FILE, INTO OUTFILE and web execution prerequisites.",
+      "description": "Database enumeration, FILE privileges, server-side file reads and writes.",
       "sources": [
         "https://dev.mysql.com/doc/refman/8.4/en/string-functions.html#function_load-file",
         "https://dev.mysql.com/doc/refman/8.4/en/select-into.html",
@@ -222,15 +268,20 @@
         "hackthebox/academy-htb/web-penetration-tester/sql-injection-fundamentals.md"
       ],
       "color": "orange",
-      "cardPorts": "3306/TCP"
+      "cardPorts": "3306/TCP",
+      "sortPort": 3306,
+      "routeAliases": [
+        "ports-and-services/mysql",
+        "ports-and-services/mysql-and-mariadb"
+      ]
     },
     {
       "file": "ports-and-services/rdp.md",
-      "title": "RDP Cheat Sheet: Enumeration, Login and Pass-the-Hash",
-      "label": "RDP",
+      "title": "3389 - RDP",
+      "label": "3389 - RDP",
       "ports": "3389/TCP and UDP; initial connection typically uses TCP",
       "icon": "desktop",
-      "description": "RDP security checks, domain or local login, desktop access and Restricted Admin authentication.",
+      "description": "RDP security metadata, known-account login and Restricted Admin authentication.",
       "sources": [
         "https://github.com/FreeRDP/FreeRDP/blob/master/client/common/cmdline.c",
         "https://nmap.org/nsedoc/scripts/rdp-ntlm-info.html",
@@ -238,15 +289,19 @@
       ],
       "writeups": [],
       "color": "blue",
-      "cardPorts": "3389/TCP & UDP"
+      "cardPorts": "3389/TCP & UDP",
+      "sortPort": 3389,
+      "routeAliases": [
+        "ports-and-services/rdp"
+      ]
     },
     {
       "file": "ports-and-services/postgresql.md",
-      "title": "PostgreSQL Cheat Sheet: Roles, File Access and COPY PROGRAM",
-      "label": "PostgreSQL",
+      "title": "5432 - PostgreSQL",
+      "label": "5432 - PostgreSQL",
       "ports": "5432/TCP; configurable",
       "icon": "database",
-      "description": "PostgreSQL roles, database queries, server-file access and command execution with COPY PROGRAM.",
+      "description": "Roles, database contents, server-file reads and COPY PROGRAM execution.",
       "sources": [
         "https://www.postgresql.org/docs/current/sql-copy.html",
         "https://www.postgresql.org/docs/current/functions-admin.html#FUNCTIONS-ADMIN-GENFILE",
@@ -256,15 +311,19 @@
         "hackthebox/windows-easy/toolbox-hackthebox-writeup.md"
       ],
       "color": "blue",
-      "cardPorts": "5432/TCP"
+      "cardPorts": "5432/TCP",
+      "sortPort": 5432,
+      "routeAliases": [
+        "ports-and-services/postgresql"
+      ]
     },
     {
       "file": "ports-and-services/winrm.md",
-      "title": "WinRM Cheat Sheet: Passwords, Hashes and Certificates",
-      "label": "WinRM",
+      "title": "5985/5986 - WinRM",
+      "label": "5985/5986 - WinRM",
       "ports": "5985/TCP HTTP; 5986/TCP HTTPS",
       "icon": "windows",
-      "description": "WinRM access over HTTP or HTTPS using passwords, NT hashes and mapped client certificates.",
+      "description": "WinRM access using passwords, NT hashes and mapped client certificates.",
       "sources": [
         "https://github.com/Hackplayers/evil-winrm",
         "https://learn.microsoft.com/en-us/windows/win32/winrm/installation-and-configuration-for-windows-remote-management",
@@ -275,15 +334,19 @@
         "hackthebox/windows-easy/cicada-hackthebox-writeup.md"
       ],
       "color": "blue",
-      "cardPorts": "5985 / 5986 TCP"
+      "cardPorts": "5985 / 5986 TCP",
+      "sortPort": 5985,
+      "routeAliases": [
+        "ports-and-services/winrm"
+      ]
     },
     {
       "file": "ports-and-services/redis.md",
-      "title": "Redis Cheat Sheet: Authentication, Keys and Permissions",
-      "label": "Redis",
+      "title": "6379 - Redis",
+      "label": "6379 - Redis",
       "ports": "6379/TCP default; TLS and other listeners are configurable",
       "icon": "layer-group",
-      "description": "Redis authentication, ACLs, key discovery, data access and persistence-related attack prerequisites.",
+      "description": "Redis authentication, permitted commands, key types and selected data reads.",
       "sources": [
         "https://redis.io/docs/latest/develop/tools/cli/",
         "https://redis.io/docs/latest/operate/oss_and_stack/management/security/",
@@ -292,7 +355,12 @@
       ],
       "writeups": [],
       "color": "red",
-      "cardPorts": "6379/TCP"
+      "cardPorts": "6379/TCP",
+      "sortPort": 6379,
+      "routeAliases": [
+        "ports-and-services/redis"
+      ]
     }
-  ]
+  ],
+  "edition": "focused-services-v2"
 }

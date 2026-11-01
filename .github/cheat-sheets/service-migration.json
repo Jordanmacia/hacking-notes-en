@@ -11,392 +11,294 @@
         "cheat-sheets/reconnaissance-enumeration-cheat-sheets/dns-enumeration",
         "cheat-sheets/reconnaissance-enumeration/dns-enumeration"
       ],
-      "originalServiceBlocksSha256": [
-        "18f6e09bb370121adba2e01f79be65f9a10ff5a8f2f3a46d8ed81dc59fb4a146",
-        "6a8bf116216a87aa9eeace4d1532d9eb37ecab78291a858e0a4b0b4bf495640e",
-        "48bbc6e4f441e5f88653f0169d393b515b1a7a469843ce3fb2a8ab615c8e3892",
-        "ff796009419d29c309994099fa60754adb9bd49716e5e85c0a98d4446c688519",
-        "23f7a3d3cca64160235a31223486d61fe1388ff087774c417e53159dd322274a",
-        "5a804db241e910653a0b6f6e69fdbfe9edeeac99d5c40aa1befe40f0e0a5230a"
-      ],
       "sourceBlocks": [
         {
           "sourceGroup": "Record Queries with dig",
-          "targetGroup": "Useful records and reverse lookups",
           "sourcePayloadSha256": "f094bd2b5817759fee9490a64327359aff5ead87de62e1457323da65c2bce072",
-          "publishedPayloadSha256": "f094bd2b5817759fee9490a64327359aff5ead87de62e1457323da65c2bce072",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Record Queries with dig",
-          "targetGroup": "Useful records and reverse lookups",
           "sourcePayloadSha256": "2658b8210c90df1f1fb20d867166400a4687fe90f06a11a05a32d6221877933a",
-          "publishedPayloadSha256": "2658b8210c90df1f1fb20d867166400a4687fe90f06a11a05a32d6221877933a",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Record Queries with dig",
-          "targetGroup": "Useful records and reverse lookups",
           "sourcePayloadSha256": "82309b653dbcc9c892ce895e7ea2f8926ac62e938049c2b911243652d49a043b",
-          "publishedPayloadSha256": "82309b653dbcc9c892ce895e7ea2f8926ac62e938049c2b911243652d49a043b",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Record Queries with dig",
-          "targetGroup": "Useful records and reverse lookups",
           "sourcePayloadSha256": "ff70ca98512c3704aeac7098dd3cbd53179ff2f8b3103015e528a576f293fea3",
-          "publishedPayloadSha256": "ff70ca98512c3704aeac7098dd3cbd53179ff2f8b3103015e528a576f293fea3",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Record Queries with dig",
-          "targetGroup": "Useful records and reverse lookups",
           "sourcePayloadSha256": "1071d0e3e3243a975ad7722439416ec950c1a8acd40ceb9d42cc470ae2149b57",
-          "publishedPayloadSha256": "1071d0e3e3243a975ad7722439416ec950c1a8acd40ceb9d42cc470ae2149b57",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Record Queries with dig",
-          "targetGroup": "Useful records and reverse lookups",
           "sourcePayloadSha256": "74262b2909ce49fda2ef731af265ee2f51567f743e3a953949c606b65e0bd55d",
-          "publishedPayloadSha256": "74262b2909ce49fda2ef731af265ee2f51567f743e3a953949c606b65e0bd55d",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Record Queries with dig",
-          "targetGroup": "Useful records and reverse lookups",
           "sourcePayloadSha256": "a71fb557bb545e35195ec6ef036ff549b99f75a65502856c01105321e292fe01",
-          "publishedPayloadSha256": "a71fb557bb545e35195ec6ef036ff549b99f75a65502856c01105321e292fe01",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Record Queries with dig",
-          "targetGroup": "Useful records and reverse lookups",
           "sourcePayloadSha256": "30e01be7ac9477dcd663836a0710ea013a08ed20b1960bf50625baef059b3857",
-          "publishedPayloadSha256": "30e01be7ac9477dcd663836a0710ea013a08ed20b1960bf50625baef059b3857",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "host & nslookup Quick Lookups",
-          "targetGroup": "Useful records and reverse lookups",
           "sourcePayloadSha256": "32f73ee62f42ba5ce9b89d8e52e325dde25f0323073ab25ef4881bb85b62da11",
-          "publishedPayloadSha256": "32f73ee62f42ba5ce9b89d8e52e325dde25f0323073ab25ef4881bb85b62da11",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "host & nslookup Quick Lookups",
-          "targetGroup": "Useful records and reverse lookups",
           "sourcePayloadSha256": "c05e4d693b3871105401ce1eef7cd4aba7d6e22febdede3b2bee05d825fea6c1",
-          "publishedPayloadSha256": "c05e4d693b3871105401ce1eef7cd4aba7d6e22febdede3b2bee05d825fea6c1",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "host & nslookup Quick Lookups",
-          "targetGroup": "Useful records and reverse lookups",
           "sourcePayloadSha256": "c0b586a416a9b00d6484799b28d89978621e10275f81ffbef1121b5aed8e525d",
-          "publishedPayloadSha256": "c0b586a416a9b00d6484799b28d89978621e10275f81ffbef1121b5aed8e525d",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "host & nslookup Quick Lookups",
-          "targetGroup": "Useful records and reverse lookups",
           "sourcePayloadSha256": "c10caaf9a8400de703619bc88ffd293231bf49944a4209b13c0cda45d3990dd7",
-          "publishedPayloadSha256": "c10caaf9a8400de703619bc88ffd293231bf49944a4209b13c0cda45d3990dd7",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "host & nslookup Quick Lookups",
-          "targetGroup": "Useful records and reverse lookups",
           "sourcePayloadSha256": "01c4e7894cad72bd46b15f329aac0f5f04933a2c1476fe127569e17dd7db546b",
-          "publishedPayloadSha256": "01c4e7894cad72bd46b15f329aac0f5f04933a2c1476fe127569e17dd7db546b",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "host & nslookup Quick Lookups",
-          "targetGroup": "Useful records and reverse lookups",
           "sourcePayloadSha256": "981457703b12dd85d22b33788df50cef7950b727db29f13b90fe74a8c75185bd",
-          "publishedPayloadSha256": "981457703b12dd85d22b33788df50cef7950b727db29f13b90fe74a8c75185bd",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "host & nslookup Quick Lookups",
-          "targetGroup": "Useful records and reverse lookups",
           "sourcePayloadSha256": "e111a730d551d11370a623f23707c3cb1d06246dba5c0bf20fc361c5660a3463",
-          "publishedPayloadSha256": "e111a730d551d11370a623f23707c3cb1d06246dba5c0bf20fc361c5660a3463",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Zone Transfers (AXFR / IXFR)",
-          "targetGroup": "Zone transfers and targeted hostname discovery",
           "sourcePayloadSha256": "cbd96a0f31b3c22cf486a9b4c444827595fe4628e7e27fcec0cf05972881cea2",
-          "publishedPayloadSha256": "cbd96a0f31b3c22cf486a9b4c444827595fe4628e7e27fcec0cf05972881cea2",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Zone Transfers (AXFR / IXFR)",
-          "targetGroup": "Zone transfers and targeted hostname discovery",
           "sourcePayloadSha256": "000aee3ebcdeddd0c713c89e7e5c539c9ea662ba233efd61cc77c4c8ad450a76",
-          "publishedPayloadSha256": "000aee3ebcdeddd0c713c89e7e5c539c9ea662ba233efd61cc77c4c8ad450a76",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Zone Transfers (AXFR / IXFR)",
-          "targetGroup": "Zone transfers and targeted hostname discovery",
           "sourcePayloadSha256": "13fa25fd451ed80c27562cb083564651498d69c253e0dcff0682c2023166031b",
-          "publishedPayloadSha256": "13fa25fd451ed80c27562cb083564651498d69c253e0dcff0682c2023166031b",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Zone Transfers (AXFR / IXFR)",
-          "targetGroup": "Zone transfers and targeted hostname discovery",
           "sourcePayloadSha256": "a34593ff3b9597c4d23558da13d93de1bfe21c76ce162d1c7b22ea2770782dd8",
-          "publishedPayloadSha256": "a34593ff3b9597c4d23558da13d93de1bfe21c76ce162d1c7b22ea2770782dd8",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Zone Transfers (AXFR / IXFR)",
-          "targetGroup": "Zone transfers and targeted hostname discovery",
           "sourcePayloadSha256": "1211b62c19937a18917912d7652055e7b4baf91efa0cd5e3eafd4885e7a66619",
-          "publishedPayloadSha256": "1211b62c19937a18917912d7652055e7b4baf91efa0cd5e3eafd4885e7a66619",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Zone Transfers (AXFR / IXFR)",
-          "targetGroup": "Zone transfers and targeted hostname discovery",
           "sourcePayloadSha256": "6408af3fa58ca2642f727cbf1cd524a49b1cef030f42f1ac5b4303c37b1a1923",
-          "publishedPayloadSha256": "6408af3fa58ca2642f727cbf1cd524a49b1cef030f42f1ac5b4303c37b1a1923",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Subdomain Brute Force",
-          "targetGroup": "Zone transfers and targeted hostname discovery",
           "sourcePayloadSha256": "6a897c620ad4cd8d3b862b11849b4b82c787e018c1e7a9f1ffd1ae4bad344d3b",
-          "publishedPayloadSha256": "6a897c620ad4cd8d3b862b11849b4b82c787e018c1e7a9f1ffd1ae4bad344d3b",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Subdomain Brute Force",
-          "targetGroup": "Zone transfers and targeted hostname discovery",
           "sourcePayloadSha256": "b976225b6650b355121adcd7fd41a619e3b41f257485e5a301130638270ff650",
-          "publishedPayloadSha256": "b976225b6650b355121adcd7fd41a619e3b41f257485e5a301130638270ff650",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Subdomain Brute Force",
-          "targetGroup": "Zone transfers and targeted hostname discovery",
           "sourcePayloadSha256": "6909f1614f2846724442b4be2995ab199eecbf43d4f4801338dcaf1c3f738b60",
-          "publishedPayloadSha256": "6909f1614f2846724442b4be2995ab199eecbf43d4f4801338dcaf1c3f738b60",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Subdomain Brute Force",
-          "targetGroup": "Zone transfers and targeted hostname discovery",
           "sourcePayloadSha256": "8624465adb8b341ed8ccc939ecd23dcb33df2f52549c41863abd4cd4d1485b87",
-          "publishedPayloadSha256": "8624465adb8b341ed8ccc939ecd23dcb33df2f52549c41863abd4cd4d1485b87",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Subdomain Brute Force",
-          "targetGroup": "Zone transfers and targeted hostname discovery",
           "sourcePayloadSha256": "eafd43f6bec216429d26f5d313d000a898bda0afd46d55a389956afcb2df565e",
-          "publishedPayloadSha256": "eafd43f6bec216429d26f5d313d000a898bda0afd46d55a389956afcb2df565e",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Subdomain Brute Force",
-          "targetGroup": "Zone transfers and targeted hostname discovery",
           "sourcePayloadSha256": "5987f950112809da3ff78d7fef260c471a096bcca18174af77f2a9d26d4e3f92",
-          "publishedPayloadSha256": "5987f950112809da3ff78d7fef260c471a096bcca18174af77f2a9d26d4e3f92",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Reverse DNS & Netblock Sweeps",
-          "targetGroup": "Useful records and reverse lookups",
           "sourcePayloadSha256": "4b1830cc8648ec5ed0521efbb71b469905ffbf9cb8bbf65124c257bac393d579",
-          "publishedPayloadSha256": "4b1830cc8648ec5ed0521efbb71b469905ffbf9cb8bbf65124c257bac393d579",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Reverse DNS & Netblock Sweeps",
-          "targetGroup": "Useful records and reverse lookups",
           "sourcePayloadSha256": "70c5b9eddc8e3879d69f45cebf21c7851635886d55213755818206c60cbd2126",
-          "publishedPayloadSha256": "70c5b9eddc8e3879d69f45cebf21c7851635886d55213755818206c60cbd2126",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Reverse DNS & Netblock Sweeps",
-          "targetGroup": "Useful records and reverse lookups",
           "sourcePayloadSha256": "cfb473bb2ad64772b2329fbbc0f7af6fdbeccae6f483b94a0c861a74ad0d2ec1",
-          "publishedPayloadSha256": "cfb473bb2ad64772b2329fbbc0f7af6fdbeccae6f483b94a0c861a74ad0d2ec1",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Reverse DNS & Netblock Sweeps",
-          "targetGroup": "Useful records and reverse lookups",
           "sourcePayloadSha256": "a66d7a3259454da8073a0d7f0d97cbec65e107b1f2cd8c66fb5e870aa97f6c49",
-          "publishedPayloadSha256": "a66d7a3259454da8073a0d7f0d97cbec65e107b1f2cd8c66fb5e870aa97f6c49",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Reverse DNS & Netblock Sweeps",
-          "targetGroup": "Useful records and reverse lookups",
           "sourcePayloadSha256": "a77d76581cef27a849abc0591727d7afb1031388c8c0e9094fd2e7ec54c176a6",
-          "publishedPayloadSha256": "a77d76581cef27a849abc0591727d7afb1031388c8c0e9094fd2e7ec54c176a6",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Reverse DNS & Netblock Sweeps",
-          "targetGroup": "Useful records and reverse lookups",
           "sourcePayloadSha256": "f17cf4ed383913d18986567f26efc22046bcf00c9d688dc542e823d4306f9d2c",
-          "publishedPayloadSha256": "f17cf4ed383913d18986567f26efc22046bcf00c9d688dc542e823d4306f9d2c",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Mail, SPF, DMARC & DKIM",
-          "targetGroup": "Mail records and domain policies",
           "sourcePayloadSha256": "bbde8a928a00f41689a01a1a9d925202cf666dcd24b76a47325a70470654685f",
-          "publishedPayloadSha256": "bbde8a928a00f41689a01a1a9d925202cf666dcd24b76a47325a70470654685f",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Mail, SPF, DMARC & DKIM",
-          "targetGroup": "Mail records and domain policies",
           "sourcePayloadSha256": "26bf0048d9c3b07406270959c7ea47aeb8c7e01b3f7f0439f348a1da92784b62",
-          "publishedPayloadSha256": "26bf0048d9c3b07406270959c7ea47aeb8c7e01b3f7f0439f348a1da92784b62",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Mail, SPF, DMARC & DKIM",
-          "targetGroup": "Mail records and domain policies",
           "sourcePayloadSha256": "2cf1b288ae5aaf5a37d9e90f9620b80867fa2a227d43e7bb20c27e4a6311407c",
-          "publishedPayloadSha256": "2cf1b288ae5aaf5a37d9e90f9620b80867fa2a227d43e7bb20c27e4a6311407c",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Mail, SPF, DMARC & DKIM",
-          "targetGroup": "Mail records and domain policies",
           "sourcePayloadSha256": "42d0a082dd0391d1f28210ff53ace5ea28976676aa302bc1aef4cc3110e49536",
-          "publishedPayloadSha256": "42d0a082dd0391d1f28210ff53ace5ea28976676aa302bc1aef4cc3110e49536",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Mail, SPF, DMARC & DKIM",
-          "targetGroup": "Mail records and domain policies",
           "sourcePayloadSha256": "e8bc20cb808bb13656210ab557dcd1bbff1fcbf48c75f6bf87e1a282d965c086",
-          "publishedPayloadSha256": "e8bc20cb808bb13656210ab557dcd1bbff1fcbf48c75f6bf87e1a282d965c086",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Mail, SPF, DMARC & DKIM",
-          "targetGroup": "Mail records and domain policies",
           "sourcePayloadSha256": "768a6edeeeb60eb32bf1ad642ff05a6ebf92c1f6586614e467b2093157032b28",
-          "publishedPayloadSha256": "768a6edeeeb60eb32bf1ad642ff05a6ebf92c1f6586614e467b2093157032b28",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "DNSSEC, Caching & Zone Walking",
-          "targetGroup": "DNSSEC, caching and zone walking",
           "sourcePayloadSha256": "fd2980c5a2d8e7429b63cbebf8c6e5895ceeaa915799e7f1b712efa93993a9a9",
-          "publishedPayloadSha256": "fd2980c5a2d8e7429b63cbebf8c6e5895ceeaa915799e7f1b712efa93993a9a9",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "DNSSEC, Caching & Zone Walking",
-          "targetGroup": "DNSSEC, caching and zone walking",
           "sourcePayloadSha256": "104bca3c680105f7dbf390434fd796f4142a3f8b0b3c26b90143e2faba41f344",
-          "publishedPayloadSha256": "104bca3c680105f7dbf390434fd796f4142a3f8b0b3c26b90143e2faba41f344",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "DNSSEC, Caching & Zone Walking",
-          "targetGroup": "DNSSEC, caching and zone walking",
           "sourcePayloadSha256": "0a75176e3dd3af14981228767eddbdaaf932afd73fb8e7dde0a3a09306d7f985",
-          "publishedPayloadSha256": "0a75176e3dd3af14981228767eddbdaaf932afd73fb8e7dde0a3a09306d7f985",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "DNSSEC, Caching & Zone Walking",
-          "targetGroup": "DNSSEC, caching and zone walking",
           "sourcePayloadSha256": "f64ecce30c0c799cb57f287eefe04326d90d6d71b333a82776feaad7e8e5279f",
-          "publishedPayloadSha256": "f64ecce30c0c799cb57f287eefe04326d90d6d71b333a82776feaad7e8e5279f",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "DNSSEC, Caching & Zone Walking",
-          "targetGroup": "DNSSEC, caching and zone walking",
           "sourcePayloadSha256": "4145f95168e1d803547d4c089c4abc83d5fb66e01445e6e6b4d37b5879c4be41",
-          "publishedPayloadSha256": "4145f95168e1d803547d4c089c4abc83d5fb66e01445e6e6b4d37b5879c4be41",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "DNSSEC, Caching & Zone Walking",
-          "targetGroup": "DNSSEC, caching and zone walking",
           "sourcePayloadSha256": "c61118eb6c2f2fde45810443e06d2d65ccf56f7e995fd8b141e744222bf4371b",
-          "publishedPayloadSha256": "c61118eb6c2f2fde45810443e06d2d65ccf56f7e995fd8b141e744222bf4371b",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         }
       ],
       "publishedBlocksSha256": [
-        "18f6e09bb370121adba2e01f79be65f9a10ff5a8f2f3a46d8ed81dc59fb4a146",
-        "6a8bf116216a87aa9eeace4d1532d9eb37ecab78291a858e0a4b0b4bf495640e",
-        "48bbc6e4f441e5f88653f0169d393b515b1a7a469843ce3fb2a8ab615c8e3892",
-        "f094bd2b5817759fee9490a64327359aff5ead87de62e1457323da65c2bce072",
-        "2658b8210c90df1f1fb20d867166400a4687fe90f06a11a05a32d6221877933a",
-        "82309b653dbcc9c892ce895e7ea2f8926ac62e938049c2b911243652d49a043b",
-        "ff70ca98512c3704aeac7098dd3cbd53179ff2f8b3103015e528a576f293fea3",
-        "1071d0e3e3243a975ad7722439416ec950c1a8acd40ceb9d42cc470ae2149b57",
-        "74262b2909ce49fda2ef731af265ee2f51567f743e3a953949c606b65e0bd55d",
-        "a71fb557bb545e35195ec6ef036ff549b99f75a65502856c01105321e292fe01",
-        "30e01be7ac9477dcd663836a0710ea013a08ed20b1960bf50625baef059b3857",
-        "32f73ee62f42ba5ce9b89d8e52e325dde25f0323073ab25ef4881bb85b62da11",
-        "c05e4d693b3871105401ce1eef7cd4aba7d6e22febdede3b2bee05d825fea6c1",
-        "c0b586a416a9b00d6484799b28d89978621e10275f81ffbef1121b5aed8e525d",
-        "c10caaf9a8400de703619bc88ffd293231bf49944a4209b13c0cda45d3990dd7",
-        "01c4e7894cad72bd46b15f329aac0f5f04933a2c1476fe127569e17dd7db546b",
-        "981457703b12dd85d22b33788df50cef7950b727db29f13b90fe74a8c75185bd",
-        "e111a730d551d11370a623f23707c3cb1d06246dba5c0bf20fc361c5660a3463",
-        "4b1830cc8648ec5ed0521efbb71b469905ffbf9cb8bbf65124c257bac393d579",
-        "70c5b9eddc8e3879d69f45cebf21c7851635886d55213755818206c60cbd2126",
-        "cfb473bb2ad64772b2329fbbc0f7af6fdbeccae6f483b94a0c861a74ad0d2ec1",
-        "a66d7a3259454da8073a0d7f0d97cbec65e107b1f2cd8c66fb5e870aa97f6c49",
-        "a77d76581cef27a849abc0591727d7afb1031388c8c0e9094fd2e7ec54c176a6",
-        "f17cf4ed383913d18986567f26efc22046bcf00c9d688dc542e823d4306f9d2c",
+        "2544ee5adf8335a6632501c4f6e7ddb94ce8cb7bc834cc66086acebb23345660",
+        "6b35a95b3be8a2fbc0f0916d787cc3fdb33568e9910c3bc2dbf2c67d0b1dad26",
+        "baa776e7ee7021f3ba77503f34c4e87feb46caeec32fab22e221649da43d34fb",
         "ff796009419d29c309994099fa60754adb9bd49716e5e85c0a98d4446c688519",
+        "8afdc27ad5ddbbc7ab21ed220acccaa573fc0019053a9fe43c2520dbd365c43e",
         "23f7a3d3cca64160235a31223486d61fe1388ff087774c417e53159dd322274a",
-        "cbd96a0f31b3c22cf486a9b4c444827595fe4628e7e27fcec0cf05972881cea2",
-        "000aee3ebcdeddd0c713c89e7e5c539c9ea662ba233efd61cc77c4c8ad450a76",
-        "13fa25fd451ed80c27562cb083564651498d69c253e0dcff0682c2023166031b",
-        "a34593ff3b9597c4d23558da13d93de1bfe21c76ce162d1c7b22ea2770782dd8",
-        "1211b62c19937a18917912d7652055e7b4baf91efa0cd5e3eafd4885e7a66619",
-        "6408af3fa58ca2642f727cbf1cd524a49b1cef030f42f1ac5b4303c37b1a1923",
-        "6a897c620ad4cd8d3b862b11849b4b82c787e018c1e7a9f1ffd1ae4bad344d3b",
-        "b976225b6650b355121adcd7fd41a619e3b41f257485e5a301130638270ff650",
-        "6909f1614f2846724442b4be2995ab199eecbf43d4f4801338dcaf1c3f738b60",
-        "8624465adb8b341ed8ccc939ecd23dcb33df2f52549c41863abd4cd4d1485b87",
-        "eafd43f6bec216429d26f5d313d000a898bda0afd46d55a389956afcb2df565e",
-        "5987f950112809da3ff78d7fef260c471a096bcca18174af77f2a9d26d4e3f92",
-        "5a804db241e910653a0b6f6e69fdbfe9edeeac99d5c40aa1befe40f0e0a5230a",
-        "bbde8a928a00f41689a01a1a9d925202cf666dcd24b76a47325a70470654685f",
-        "26bf0048d9c3b07406270959c7ea47aeb8c7e01b3f7f0439f348a1da92784b62",
-        "2cf1b288ae5aaf5a37d9e90f9620b80867fa2a227d43e7bb20c27e4a6311407c",
-        "42d0a082dd0391d1f28210ff53ace5ea28976676aa302bc1aef4cc3110e49536",
-        "e8bc20cb808bb13656210ab557dcd1bbff1fcbf48c75f6bf87e1a282d965c086",
-        "768a6edeeeb60eb32bf1ad642ff05a6ebf92c1f6586614e467b2093157032b28",
-        "fd2980c5a2d8e7429b63cbebf8c6e5895ceeaa915799e7f1b712efa93993a9a9",
-        "104bca3c680105f7dbf390434fd796f4142a3f8b0b3c26b90143e2faba41f344",
-        "0a75176e3dd3af14981228767eddbdaaf932afd73fb8e7dde0a3a09306d7f985",
-        "f64ecce30c0c799cb57f287eefe04326d90d6d71b333a82776feaad7e8e5279f",
-        "4145f95168e1d803547d4c089c4abc83d5fb66e01445e6e6b4d37b5879c4be41",
-        "c61118eb6c2f2fde45810443e06d2d65ccf56f7e995fd8b141e744222bf4371b"
+        "48bbc6e4f441e5f88653f0169d393b515b1a7a469843ce3fb2a8ab615c8e3892",
+        "5a804db241e910653a0b6f6e69fdbfe9edeeac99d5c40aa1befe40f0e0a5230a"
       ],
       "groups": [
-        "Useful records and reverse lookups",
-        "Zone transfers and targeted hostname discovery",
-        "TCP and result interpretation",
-        "Mail records and domain policies",
-        "DNSSEC, caching and zone walking"
+        "Records and reverse lookups",
+        "Zone transfers and hostname discovery",
+        "AD services and TCP queries"
       ],
-      "contentSha256": "3ffa28ec00bb0365ff05df2a15a888e9df7e30ae93a1c828f00306ae9682432c"
+      "contentSha256": "697fbffea7e0266020f9e0a3a2de98db84ddddd41da58aad15bee41ab42182f1"
     },
     {
       "source": "cheat-sheets/smb-enumeration.md",
@@ -407,423 +309,314 @@
         "cheat-sheets/reconnaissance-enumeration/smb-enumeration",
         "cheat-sheets/smb-enumeration"
       ],
-      "originalServiceBlocksSha256": [
-        "bd02cad189fce53ed5c441f3b7a957f61e54f7773fb2e308a650f3c9626dd3a6",
-        "c59ccf3dce6eacae0ddbbbeccbe99b3615af045560410092766ee2fb04dec8fe",
-        "2347e00cbdca66f530544c23e2f229aa4d2ecab0801288cee3a9d8cdea7e1223",
-        "9ca934fb56da14ad03de77d904cb72a12e09b1d3ed52d0d57aed5176cddd6469",
-        "a03715d3fda09a16cf30e02c374341e01c7829a9bb252a8c068a598fcbf84fc1",
-        "f7094a19c61aa0709d59c02acd0c74ab69fcb9ab6040f637a9479661f87e8712",
-        "5fbae7b34fac7413177ef45f63a398016a1afa7b25d7feec30a69eb6d1bb14a8",
-        "07e26483fbbe979371f00c875020b7cb1067eb34e648a2470cadf64713a45f4f",
-        "151093939ce643c6bc90b0006a676ebc11cb3f311da730ec079e0cbdc2fd1c46",
-        "2c266b2ce231275c992b0f290e9a8ae7cbf904fa86d21148579b9762a9f8db79"
-      ],
       "sourceBlocks": [
         {
           "sourceGroup": "Discovery & Version",
-          "targetGroup": "Discovery and protocol compatibility",
           "sourcePayloadSha256": "c100e706ff675eb8a7cfa2e8f15ad29b52db8580e5d20166422b437a524d6d7a",
-          "publishedPayloadSha256": "c100e706ff675eb8a7cfa2e8f15ad29b52db8580e5d20166422b437a524d6d7a",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Discovery & Version",
-          "targetGroup": "Discovery and protocol compatibility",
           "sourcePayloadSha256": "694fa01c647540f5b063fec1629a4c8b7bd6d49318b9ae067d25526ff04b0f09",
-          "publishedPayloadSha256": "694fa01c647540f5b063fec1629a4c8b7bd6d49318b9ae067d25526ff04b0f09",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Discovery & Version",
-          "targetGroup": "Discovery and protocol compatibility",
           "sourcePayloadSha256": "71bde49bdae624f5b0fb3883f6a47aa1cc2e9751e8179178c6d54cf28343d5dc",
-          "publishedPayloadSha256": "71bde49bdae624f5b0fb3883f6a47aa1cc2e9751e8179178c6d54cf28343d5dc",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Discovery & Version",
-          "targetGroup": "Discovery and protocol compatibility",
           "sourcePayloadSha256": "a010c5042ddf671a3f327b560f78f87b1a7e25b5dac1ff7a36df867443e30bee",
-          "publishedPayloadSha256": "a010c5042ddf671a3f327b560f78f87b1a7e25b5dac1ff7a36df867443e30bee",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Discovery & Version",
-          "targetGroup": "Discovery and protocol compatibility",
           "sourcePayloadSha256": "e3338e10eacf0ff90aab520a9a4807b7a40181921457dfdbd1d466490d9a9ef8",
-          "publishedPayloadSha256": "e3338e10eacf0ff90aab520a9a4807b7a40181921457dfdbd1d466490d9a9ef8",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Discovery & Version",
-          "targetGroup": "Discovery and protocol compatibility",
           "sourcePayloadSha256": "46a2ec3884211aa981298ac5b6906a27cecaa4410692c29e2013f0189c3b2395",
-          "publishedPayloadSha256": "46a2ec3884211aa981298ac5b6906a27cecaa4410692c29e2013f0189c3b2395",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Discovery & Version",
-          "targetGroup": "Discovery and protocol compatibility",
           "sourcePayloadSha256": "66f32ced170d24330b6991ed71d88bf827b7ab53b174612ccad368305eee9277",
-          "publishedPayloadSha256": "66f32ced170d24330b6991ed71d88bf827b7ab53b174612ccad368305eee9277",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Discovery & Version",
-          "targetGroup": "Discovery and protocol compatibility",
           "sourcePayloadSha256": "fd4ed168cc960abc0198c1797937d56288434b884f1e02c040f9ef8eefe20708",
-          "publishedPayloadSha256": "fd4ed168cc960abc0198c1797937d56288434b884f1e02c040f9ef8eefe20708",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Null & Guest Sessions",
-          "targetGroup": "Anonymous, guest and authenticated shares",
           "sourcePayloadSha256": "8f223f60fc1794bab28de94fc8088481d8b8792d95a003f5fbe2a4b287247ddb",
-          "publishedPayloadSha256": "8f223f60fc1794bab28de94fc8088481d8b8792d95a003f5fbe2a4b287247ddb",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Null & Guest Sessions",
-          "targetGroup": "Anonymous, guest and authenticated shares",
           "sourcePayloadSha256": "3f7605ee254cf5e5c8880398a29e754e18fa33537d3e687964bc99797ca4d805",
-          "publishedPayloadSha256": "3f7605ee254cf5e5c8880398a29e754e18fa33537d3e687964bc99797ca4d805",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Null & Guest Sessions",
-          "targetGroup": "Anonymous, guest and authenticated shares",
           "sourcePayloadSha256": "6a96f706346e117db8b9a65e4a602c325a53338aee2d54ff64b4c67624b8d8e0",
-          "publishedPayloadSha256": "6a96f706346e117db8b9a65e4a602c325a53338aee2d54ff64b4c67624b8d8e0",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Null & Guest Sessions",
-          "targetGroup": "Anonymous, guest and authenticated shares",
           "sourcePayloadSha256": "30095f4d45a1365b939d28816f4283a065b04dcdff8d356f6f97eaa8eeedfd13",
-          "publishedPayloadSha256": "30095f4d45a1365b939d28816f4283a065b04dcdff8d356f6f97eaa8eeedfd13",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Null & Guest Sessions",
-          "targetGroup": "Anonymous, guest and authenticated shares",
           "sourcePayloadSha256": "e30de48b65312f41d7cfb7e904a614a3011ff173773d54383e64f4fbe1cc36c3",
-          "publishedPayloadSha256": "e30de48b65312f41d7cfb7e904a614a3011ff173773d54383e64f4fbe1cc36c3",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Null & Guest Sessions",
-          "targetGroup": "Anonymous, guest and authenticated shares",
           "sourcePayloadSha256": "70a18f2226a2d46ab4fe6b6c3b06385f6c9a0adb4784ae0460fc0403d4eb8045",
-          "publishedPayloadSha256": "70a18f2226a2d46ab4fe6b6c3b06385f6c9a0adb4784ae0460fc0403d4eb8045",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Null & Guest Sessions",
-          "targetGroup": "Anonymous, guest and authenticated shares",
           "sourcePayloadSha256": "a49bfcca0dcf2e3e7f026b9af98e70432d98f77216aa5394ca3c4074a48e6c18",
-          "publishedPayloadSha256": "a49bfcca0dcf2e3e7f026b9af98e70432d98f77216aa5394ca3c4074a48e6c18",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Null & Guest Sessions",
-          "targetGroup": "Anonymous, guest and authenticated shares",
           "sourcePayloadSha256": "fe86de6d04b394741dc79fab033077bf91ec48accd7aa4cd090e65298d78bbb8",
-          "publishedPayloadSha256": "fe86de6d04b394741dc79fab033077bf91ec48accd7aa4cd090e65298d78bbb8",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Authenticated Enumeration",
-          "targetGroup": "Anonymous, guest and authenticated shares",
           "sourcePayloadSha256": "6af046825c444c2dcb134129ce060c930a4f4b5af8ec8047af34045c472bd5ed",
-          "publishedPayloadSha256": "6af046825c444c2dcb134129ce060c930a4f4b5af8ec8047af34045c472bd5ed",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Authenticated Enumeration",
-          "targetGroup": "Anonymous, guest and authenticated shares",
           "sourcePayloadSha256": "dd333f10b09620d5508b392b6b60ced1ed003cb0308fbe922ff35398018d4c7b",
-          "publishedPayloadSha256": "dd333f10b09620d5508b392b6b60ced1ed003cb0308fbe922ff35398018d4c7b",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Authenticated Enumeration",
-          "targetGroup": "Anonymous, guest and authenticated shares",
           "sourcePayloadSha256": "4ff8be94b838a240c015a74e62a5ac2aa450efa538737b88951438c3f0c7c0a1",
-          "publishedPayloadSha256": "4ff8be94b838a240c015a74e62a5ac2aa450efa538737b88951438c3f0c7c0a1",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Authenticated Enumeration",
-          "targetGroup": "Anonymous, guest and authenticated shares",
           "sourcePayloadSha256": "ea409213b8de49699c915d8291fba3f4404a4c39352fac07c8427edb3bfbc704",
-          "publishedPayloadSha256": "ea409213b8de49699c915d8291fba3f4404a4c39352fac07c8427edb3bfbc704",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Authenticated Enumeration",
-          "targetGroup": "Anonymous, guest and authenticated shares",
           "sourcePayloadSha256": "81de1a7fecbef15e45782e1cd8e13ed0e0b1109e0022bfa5a0f42d229d7edfd4",
-          "publishedPayloadSha256": "81de1a7fecbef15e45782e1cd8e13ed0e0b1109e0022bfa5a0f42d229d7edfd4",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Authenticated Enumeration",
-          "targetGroup": "Anonymous, guest and authenticated shares",
           "sourcePayloadSha256": "1396ddfb87aa5d6145acd46c8f92b98048c48c3ec210b241da20a733bebf85e1",
-          "publishedPayloadSha256": "1396ddfb87aa5d6145acd46c8f92b98048c48c3ec210b241da20a733bebf85e1",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Authenticated Enumeration",
-          "targetGroup": "Anonymous, guest and authenticated shares",
           "sourcePayloadSha256": "196d6da06b719b8a863f7368b57f11e78b0dca2911bedb453be5cbf587ebf07d",
-          "publishedPayloadSha256": "196d6da06b719b8a863f7368b57f11e78b0dca2911bedb453be5cbf587ebf07d",
-          "format": "reference-template"
+          "disposition": "omitted",
+          "reason": "Incomplete or environment-specific template; not a standalone service command."
         },
         {
           "sourceGroup": "Authenticated Enumeration",
-          "targetGroup": "Anonymous, guest and authenticated shares",
           "sourcePayloadSha256": "80fee9fc512573c0b21ba27d632a170db8d2b58fd5194b407f9643f66009872f",
-          "publishedPayloadSha256": "80fee9fc512573c0b21ba27d632a170db8d2b58fd5194b407f9643f66009872f",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "RID Cycling & User Discovery",
-          "targetGroup": "RPC users, groups and password policy",
           "sourcePayloadSha256": "d2c00c1026feb261c37f460c964712b4e507ccf94d362525ee50e9cb5c2f2d93",
-          "publishedPayloadSha256": "d2c00c1026feb261c37f460c964712b4e507ccf94d362525ee50e9cb5c2f2d93",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "RID Cycling & User Discovery",
-          "targetGroup": "RPC users, groups and password policy",
           "sourcePayloadSha256": "cf1a670a1c05ef79265d778812781c49b8780af191c91502a4961d232252837e",
-          "publishedPayloadSha256": "cf1a670a1c05ef79265d778812781c49b8780af191c91502a4961d232252837e",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "RID Cycling & User Discovery",
-          "targetGroup": "RPC users, groups and password policy",
           "sourcePayloadSha256": "71ed36702e23b52a94e0ae5f4271baa57c1ea3d48f754dd235b5ae367fb3d02f",
-          "publishedPayloadSha256": "71ed36702e23b52a94e0ae5f4271baa57c1ea3d48f754dd235b5ae367fb3d02f",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "RID Cycling & User Discovery",
-          "targetGroup": "RPC users, groups and password policy",
           "sourcePayloadSha256": "ca1a0b3d74c232099938ec8838d23081ce196cf0ffe6deee0bcedb41620fd2c8",
-          "publishedPayloadSha256": "ca1a0b3d74c232099938ec8838d23081ce196cf0ffe6deee0bcedb41620fd2c8",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "RID Cycling & User Discovery",
-          "targetGroup": "RPC users, groups and password policy",
           "sourcePayloadSha256": "76767a7200d45a0edc0e12f07c05cc774719fd3f971522563e1916ba978ac3ce",
-          "publishedPayloadSha256": "76767a7200d45a0edc0e12f07c05cc774719fd3f971522563e1916ba978ac3ce",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "RID Cycling & User Discovery",
-          "targetGroup": "RPC users, groups and password policy",
           "sourcePayloadSha256": "7a4fd87d166231afbfd618626b3fc921d6cde2131056d87fdce844c64dc159b4",
-          "publishedPayloadSha256": "7a4fd87d166231afbfd618626b3fc921d6cde2131056d87fdce844c64dc159b4",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "RID Cycling & User Discovery",
-          "targetGroup": "RPC users, groups and password policy",
           "sourcePayloadSha256": "46d36938438b9293dbb5dfa207f6260123898cbda8f91d17446a22e1277ef7e2",
-          "publishedPayloadSha256": "46d36938438b9293dbb5dfa207f6260123898cbda8f91d17446a22e1277ef7e2",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "RID Cycling & User Discovery",
-          "targetGroup": "RPC users, groups and password policy",
           "sourcePayloadSha256": "751c8f761026d1b737350d6a927ce6ecff2d5b0b0cdbf5754601655728caec09",
-          "publishedPayloadSha256": "751c8f761026d1b737350d6a927ce6ecff2d5b0b0cdbf5754601655728caec09",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Share Hunting & File Access",
-          "targetGroup": "Anonymous, guest and authenticated shares",
           "sourcePayloadSha256": "75d63e32eb4f31bb9d11d448d953264a6de5eb2d99036d3bb328dce9e1f4de5a",
-          "publishedPayloadSha256": "75d63e32eb4f31bb9d11d448d953264a6de5eb2d99036d3bb328dce9e1f4de5a",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Share Hunting & File Access",
-          "targetGroup": "Anonymous, guest and authenticated shares",
           "sourcePayloadSha256": "935230692e272db849b53fda3a8cbc3248acd8ac8a7fbfbf40a58f391b2131ed",
-          "publishedPayloadSha256": "935230692e272db849b53fda3a8cbc3248acd8ac8a7fbfbf40a58f391b2131ed",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Share Hunting & File Access",
-          "targetGroup": "Anonymous, guest and authenticated shares",
           "sourcePayloadSha256": "fe3793a9fbd3be87cc8ae8881f1860a53b364b968b295ca270d7e34159bcafb5",
-          "publishedPayloadSha256": "fe3793a9fbd3be87cc8ae8881f1860a53b364b968b295ca270d7e34159bcafb5",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Share Hunting & File Access",
-          "targetGroup": "Anonymous, guest and authenticated shares",
           "sourcePayloadSha256": "56b3bbc57a38acdd9e58187ede69c45e394476dc24a1ebc3e59faccf3656788a",
-          "publishedPayloadSha256": "56b3bbc57a38acdd9e58187ede69c45e394476dc24a1ebc3e59faccf3656788a",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Share Hunting & File Access",
-          "targetGroup": "Anonymous, guest and authenticated shares",
           "sourcePayloadSha256": "a7b6bd320395f5eb72ac57c7d0979928eb2b4d0e56932ed33549a6cc713f7ed0",
-          "publishedPayloadSha256": "a7b6bd320395f5eb72ac57c7d0979928eb2b4d0e56932ed33549a6cc713f7ed0",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Share Hunting & File Access",
-          "targetGroup": "Anonymous, guest and authenticated shares",
           "sourcePayloadSha256": "47f936d5fcf5aa9823a238ed8fa6570db6e49e3d7c5b803fcbe10aa9c820ec85",
-          "publishedPayloadSha256": "47f936d5fcf5aa9823a238ed8fa6570db6e49e3d7c5b803fcbe10aa9c820ec85",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Share Hunting & File Access",
-          "targetGroup": "Anonymous, guest and authenticated shares",
           "sourcePayloadSha256": "1dde63d56a677549ee1dc927400ce4543323a8c07feb748880791f6981f97884",
-          "publishedPayloadSha256": "1dde63d56a677549ee1dc927400ce4543323a8c07feb748880791f6981f97884",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Share Hunting & File Access",
-          "targetGroup": "Anonymous, guest and authenticated shares",
           "sourcePayloadSha256": "8406ce725690f45a90b7c4026a706ed85a3aa1135768458bb8007eecf1e351f1",
-          "publishedPayloadSha256": "8406ce725690f45a90b7c4026a706ed85a3aa1135768458bb8007eecf1e351f1",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Coercion, Relay & Vuln Checks",
-          "targetGroup": "Remote execution and vulnerability prerequisites",
           "sourcePayloadSha256": "72a17ce3c4cf1132eff7dfa33a38d7e12195c07f3ca1170a8779c4f0a4e2d60d",
-          "publishedPayloadSha256": "72a17ce3c4cf1132eff7dfa33a38d7e12195c07f3ca1170a8779c4f0a4e2d60d",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Coercion, Relay & Vuln Checks",
-          "targetGroup": "Remote execution and vulnerability prerequisites",
           "sourcePayloadSha256": "da0ac00e329677fbbf89ccde41354c1309d6da6a5b4efb24669c5a50c42b052e",
-          "publishedPayloadSha256": "da0ac00e329677fbbf89ccde41354c1309d6da6a5b4efb24669c5a50c42b052e",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Coercion, Relay & Vuln Checks",
-          "targetGroup": "Remote execution and vulnerability prerequisites",
           "sourcePayloadSha256": "9e47b9160bf867de0416b7322ad180df766a483d7e34a59a81ec562980457327",
-          "publishedPayloadSha256": "9e47b9160bf867de0416b7322ad180df766a483d7e34a59a81ec562980457327",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Coercion, Relay & Vuln Checks",
-          "targetGroup": "Remote execution and vulnerability prerequisites",
           "sourcePayloadSha256": "c34180d2bf6d5d98d8514af27d11d186350a042998031c594ca4ebc3d773a287",
-          "publishedPayloadSha256": "c34180d2bf6d5d98d8514af27d11d186350a042998031c594ca4ebc3d773a287",
-          "format": "reference-template"
+          "disposition": "omitted",
+          "reason": "Incomplete or environment-specific template; not a standalone service command."
         },
         {
           "sourceGroup": "Coercion, Relay & Vuln Checks",
-          "targetGroup": "Remote execution and vulnerability prerequisites",
           "sourcePayloadSha256": "7e66ee0b17f36c52b766301a1d80f04bce8dec3d8d786f6ab753963ed28a3297",
-          "publishedPayloadSha256": "7e66ee0b17f36c52b766301a1d80f04bce8dec3d8d786f6ab753963ed28a3297",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Coercion, Relay & Vuln Checks",
-          "targetGroup": "Remote execution and vulnerability prerequisites",
           "sourcePayloadSha256": "d43b7d94f750f34dfa02eada1b604d11a4e22e2fb8ba94bddbec55b7c9dda88e",
-          "publishedPayloadSha256": "d43b7d94f750f34dfa02eada1b604d11a4e22e2fb8ba94bddbec55b7c9dda88e",
-          "format": "reference-template"
+          "disposition": "omitted",
+          "reason": "Incomplete or environment-specific template; not a standalone service command."
         },
         {
           "sourceGroup": "Coercion, Relay & Vuln Checks",
-          "targetGroup": "Remote execution and vulnerability prerequisites",
           "sourcePayloadSha256": "7ee30e905d32c014c61c5cc434a37395234f95b3f1cbefa61aeda781e38cf237",
-          "publishedPayloadSha256": "7ee30e905d32c014c61c5cc434a37395234f95b3f1cbefa61aeda781e38cf237",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Coercion, Relay & Vuln Checks",
-          "targetGroup": "Remote execution and vulnerability prerequisites",
           "sourcePayloadSha256": "35ef4e1f4aaaa87454c2a95ae8e75ba1fe0bf7b8f2a79c2bd076c671db2e80b2",
-          "publishedPayloadSha256": "35ef4e1f4aaaa87454c2a95ae8e75ba1fe0bf7b8f2a79c2bd076c671db2e80b2",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         }
       ],
       "publishedBlocksSha256": [
-        "bd02cad189fce53ed5c441f3b7a957f61e54f7773fb2e308a650f3c9626dd3a6",
+        "053ff10b993cab04d0fa2c63ac3b06f41e0271ab20c53e9770830a9413f908a2",
         "c59ccf3dce6eacae0ddbbbeccbe99b3615af045560410092766ee2fb04dec8fe",
         "2347e00cbdca66f530544c23e2f229aa4d2ecab0801288cee3a9d8cdea7e1223",
-        "9ca934fb56da14ad03de77d904cb72a12e09b1d3ed52d0d57aed5176cddd6469",
-        "a03715d3fda09a16cf30e02c374341e01c7829a9bb252a8c068a598fcbf84fc1",
-        "8f223f60fc1794bab28de94fc8088481d8b8792d95a003f5fbe2a4b287247ddb",
-        "3f7605ee254cf5e5c8880398a29e754e18fa33537d3e687964bc99797ca4d805",
-        "6a96f706346e117db8b9a65e4a602c325a53338aee2d54ff64b4c67624b8d8e0",
-        "30095f4d45a1365b939d28816f4283a065b04dcdff8d356f6f97eaa8eeedfd13",
-        "e30de48b65312f41d7cfb7e904a614a3011ff173773d54383e64f4fbe1cc36c3",
-        "70a18f2226a2d46ab4fe6b6c3b06385f6c9a0adb4784ae0460fc0403d4eb8045",
-        "a49bfcca0dcf2e3e7f026b9af98e70432d98f77216aa5394ca3c4074a48e6c18",
-        "fe86de6d04b394741dc79fab033077bf91ec48accd7aa4cd090e65298d78bbb8",
-        "6af046825c444c2dcb134129ce060c930a4f4b5af8ec8047af34045c472bd5ed",
-        "dd333f10b09620d5508b392b6b60ced1ed003cb0308fbe922ff35398018d4c7b",
-        "4ff8be94b838a240c015a74e62a5ac2aa450efa538737b88951438c3f0c7c0a1",
-        "ea409213b8de49699c915d8291fba3f4404a4c39352fac07c8427edb3bfbc704",
-        "81de1a7fecbef15e45782e1cd8e13ed0e0b1109e0022bfa5a0f42d229d7edfd4",
-        "1396ddfb87aa5d6145acd46c8f92b98048c48c3ec210b241da20a733bebf85e1",
-        "196d6da06b719b8a863f7368b57f11e78b0dca2911bedb453be5cbf587ebf07d",
-        "80fee9fc512573c0b21ba27d632a170db8d2b58fd5194b407f9643f66009872f",
-        "75d63e32eb4f31bb9d11d448d953264a6de5eb2d99036d3bb328dce9e1f4de5a",
-        "935230692e272db849b53fda3a8cbc3248acd8ac8a7fbfbf40a58f391b2131ed",
-        "fe3793a9fbd3be87cc8ae8881f1860a53b364b968b295ca270d7e34159bcafb5",
-        "56b3bbc57a38acdd9e58187ede69c45e394476dc24a1ebc3e59faccf3656788a",
-        "a7b6bd320395f5eb72ac57c7d0979928eb2b4d0e56932ed33549a6cc713f7ed0",
-        "47f936d5fcf5aa9823a238ed8fa6570db6e49e3d7c5b803fcbe10aa9c820ec85",
-        "1dde63d56a677549ee1dc927400ce4543323a8c07feb748880791f6981f97884",
-        "8406ce725690f45a90b7c4026a706ed85a3aa1135768458bb8007eecf1e351f1",
+        "5614eda86ae14a36ea8f2fe5a961b8c947e7c59b5b40f697663645cda9fa53b3",
+        "4823d46905ddda13994a63e79d73c12c560da79883e8c1c3587c6ed2de31f7f6",
         "f7094a19c61aa0709d59c02acd0c74ab69fcb9ab6040f637a9479661f87e8712",
-        "5fbae7b34fac7413177ef45f63a398016a1afa7b25d7feec30a69eb6d1bb14a8",
-        "d2c00c1026feb261c37f460c964712b4e507ccf94d362525ee50e9cb5c2f2d93",
-        "cf1a670a1c05ef79265d778812781c49b8780af191c91502a4961d232252837e",
-        "71ed36702e23b52a94e0ae5f4271baa57c1ea3d48f754dd235b5ae367fb3d02f",
-        "ca1a0b3d74c232099938ec8838d23081ce196cf0ffe6deee0bcedb41620fd2c8",
-        "76767a7200d45a0edc0e12f07c05cc774719fd3f971522563e1916ba978ac3ce",
-        "7a4fd87d166231afbfd618626b3fc921d6cde2131056d87fdce844c64dc159b4",
-        "46d36938438b9293dbb5dfa207f6260123898cbda8f91d17446a22e1277ef7e2",
-        "751c8f761026d1b737350d6a927ce6ecff2d5b0b0cdbf5754601655728caec09",
+        "7e2aa2df500b72c7da345d0534895c2737050a7e27468b8b0a8db8fd67e63b73",
         "07e26483fbbe979371f00c875020b7cb1067eb34e648a2470cadf64713a45f4f",
-        "151093939ce643c6bc90b0006a676ebc11cb3f311da730ec079e0cbdc2fd1c46",
-        "2c266b2ce231275c992b0f290e9a8ae7cbf904fa86d21148579b9762a9f8db79",
-        "72a17ce3c4cf1132eff7dfa33a38d7e12195c07f3ca1170a8779c4f0a4e2d60d",
-        "da0ac00e329677fbbf89ccde41354c1309d6da6a5b4efb24669c5a50c42b052e",
-        "9e47b9160bf867de0416b7322ad180df766a483d7e34a59a81ec562980457327",
-        "c34180d2bf6d5d98d8514af27d11d186350a042998031c594ca4ebc3d773a287",
-        "7e66ee0b17f36c52b766301a1d80f04bce8dec3d8d786f6ab753963ed28a3297",
-        "d43b7d94f750f34dfa02eada1b604d11a4e22e2fb8ba94bddbec55b7c9dda88e",
-        "7ee30e905d32c014c61c5cc434a37395234f95b3f1cbefa61aeda781e38cf237",
-        "35ef4e1f4aaaa87454c2a95ae8e75ba1fe0bf7b8f2a79c2bd076c671db2e80b2",
-        "c100e706ff675eb8a7cfa2e8f15ad29b52db8580e5d20166422b437a524d6d7a",
-        "694fa01c647540f5b063fec1629a4c8b7bd6d49318b9ae067d25526ff04b0f09",
-        "71bde49bdae624f5b0fb3883f6a47aa1cc2e9751e8179178c6d54cf28343d5dc",
-        "a010c5042ddf671a3f327b560f78f87b1a7e25b5dac1ff7a36df867443e30bee",
-        "e3338e10eacf0ff90aab520a9a4807b7a40181921457dfdbd1d466490d9a9ef8",
-        "46a2ec3884211aa981298ac5b6906a27cecaa4410692c29e2013f0189c3b2395",
-        "66f32ced170d24330b6991ed71d88bf827b7ab53b174612ccad368305eee9277",
-        "fd4ed168cc960abc0198c1797937d56288434b884f1e02c040f9ef8eefe20708"
+        "151093939ce643c6bc90b0006a676ebc11cb3f311da730ec079e0cbdc2fd1c46"
       ],
       "groups": [
-        "Anonymous, guest and authenticated shares",
-        "RPC users, groups and password policy",
-        "Remote execution and vulnerability prerequisites",
-        "Discovery and protocol compatibility"
+        "Discovery and signing",
+        "Anonymous and authenticated shares",
+        "Users, groups and account policy",
+        "NT hashes and remote execution"
       ],
-      "contentSha256": "58b301758dd0dd14b35fc1a3c68cd6edb066d66acf3de8989dc25f1a1eda92b0"
+      "contentSha256": "7538da6f706c46821c5aa7aa2d5420d99f1562de0f2ee28532193368f4108124"
     },
     {
       "source": "cheat-sheets/snmp-enumeration.md",
@@ -834,349 +627,264 @@
         "cheat-sheets/reconnaissance-enumeration/snmp-enumeration",
         "cheat-sheets/snmp-enumeration"
       ],
-      "originalServiceBlocksSha256": [
-        "7dddb6fceb5bcb978ab1c225262d6c4c66e0a7e2dceba74aab08a50a8c0ff1b9",
-        "44e4ebf8f14153777637025cf5fc281040731a171e6b9046edd3b24f83afefac",
-        "ddcabb781b8cb775b0a99dd9175c66fbf688c5236ae8e06923c5a8e08cc50470",
-        "692df17dd995e71b34ee346ba931770ab3376c66da01a50e1af062f6ddb31580",
-        "3ef3cd7e7f345e42bc9d7c2ad26ae37a63fc97da791ea5d8d6fc9e5187e0f209"
-      ],
       "sourceBlocks": [
         {
           "sourceGroup": "Discovery & Community Strings",
-          "targetGroup": "Discovery, communities and bulk enumeration",
           "sourcePayloadSha256": "6243c0d7d2819b2bb037369126aa51a807144c16f133b7ad0168c2ade18f74fe",
-          "publishedPayloadSha256": "6243c0d7d2819b2bb037369126aa51a807144c16f133b7ad0168c2ade18f74fe",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Discovery & Community Strings",
-          "targetGroup": "Discovery, communities and bulk enumeration",
           "sourcePayloadSha256": "a20326b015179c1baf15b538aa094815fb1a137784a6d8590197c3cdfa9ce8d5",
-          "publishedPayloadSha256": "a20326b015179c1baf15b538aa094815fb1a137784a6d8590197c3cdfa9ce8d5",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Discovery & Community Strings",
-          "targetGroup": "Discovery, communities and bulk enumeration",
           "sourcePayloadSha256": "aa1ffd76a7952d024b077ea9bc10308202f2c5764f2c84f42e6e80cf635a5a1e",
-          "publishedPayloadSha256": "aa1ffd76a7952d024b077ea9bc10308202f2c5764f2c84f42e6e80cf635a5a1e",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Discovery & Community Strings",
-          "targetGroup": "Discovery, communities and bulk enumeration",
           "sourcePayloadSha256": "3435c2cc08d86f668364267584b08d19009e8079f21c3dc3ab995ba1b0ced13c",
-          "publishedPayloadSha256": "3435c2cc08d86f668364267584b08d19009e8079f21c3dc3ab995ba1b0ced13c",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Discovery & Community Strings",
-          "targetGroup": "Discovery, communities and bulk enumeration",
           "sourcePayloadSha256": "e6fc2b73f816018688ea33ed7064a5720d7da3aff4b36b0b4958b781b26fb0bd",
-          "publishedPayloadSha256": "e6fc2b73f816018688ea33ed7064a5720d7da3aff4b36b0b4958b781b26fb0bd",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Discovery & Community Strings",
-          "targetGroup": "Discovery, communities and bulk enumeration",
           "sourcePayloadSha256": "dce5689547d765419137d15c377c89f0eb84bb93a5442633b83cf5ae8e1b9307",
-          "publishedPayloadSha256": "dce5689547d765419137d15c377c89f0eb84bb93a5442633b83cf5ae8e1b9307",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Discovery & Community Strings",
-          "targetGroup": "Discovery, communities and bulk enumeration",
           "sourcePayloadSha256": "09936c81aa5eb631a716d8711a7bae15a500421e076756e70c0ee4491c7b3d39",
-          "publishedPayloadSha256": "09936c81aa5eb631a716d8711a7bae15a500421e076756e70c0ee4491c7b3d39",
-          "format": "reference-template"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Walking the Tree (snmpwalk)",
-          "targetGroup": "Discovery, communities and bulk enumeration",
           "sourcePayloadSha256": "343109eb53b4fd5b45690e5075d81bbe8d4c83e195f42b308a681657aa7a8c4b",
-          "publishedPayloadSha256": "343109eb53b4fd5b45690e5075d81bbe8d4c83e195f42b308a681657aa7a8c4b",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Walking the Tree (snmpwalk)",
-          "targetGroup": "Discovery, communities and bulk enumeration",
           "sourcePayloadSha256": "0ca6d813e6425bb37a6278ebb9c609990745ffacfc016dedc3f54fee8cfd7203",
-          "publishedPayloadSha256": "0ca6d813e6425bb37a6278ebb9c609990745ffacfc016dedc3f54fee8cfd7203",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Walking the Tree (snmpwalk)",
-          "targetGroup": "Discovery, communities and bulk enumeration",
           "sourcePayloadSha256": "e119cd67fd0f2baf8ed3f4f2090fdb4755ae9e553dbf0e009cd4c5be0cf1b21f",
-          "publishedPayloadSha256": "e119cd67fd0f2baf8ed3f4f2090fdb4755ae9e553dbf0e009cd4c5be0cf1b21f",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Walking the Tree (snmpwalk)",
-          "targetGroup": "Discovery, communities and bulk enumeration",
           "sourcePayloadSha256": "2b4a67e3d42e696045dbacef2d550c12c108f31f79c15e2f8e924ac3862eede0",
-          "publishedPayloadSha256": "2b4a67e3d42e696045dbacef2d550c12c108f31f79c15e2f8e924ac3862eede0",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Walking the Tree (snmpwalk)",
-          "targetGroup": "Discovery, communities and bulk enumeration",
           "sourcePayloadSha256": "d447e153e661e543bbaec629faafdf7fa1a08231b42870ac369152ac61c0f199",
-          "publishedPayloadSha256": "d447e153e661e543bbaec629faafdf7fa1a08231b42870ac369152ac61c0f199",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Walking the Tree (snmpwalk)",
-          "targetGroup": "Discovery, communities and bulk enumeration",
           "sourcePayloadSha256": "65eca59ccf97ed57aa33aec87f7ae4f1355fc9902546c5a91a35572b58302076",
-          "publishedPayloadSha256": "65eca59ccf97ed57aa33aec87f7ae4f1355fc9902546c5a91a35572b58302076",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Walking the Tree (snmpwalk)",
-          "targetGroup": "Discovery, communities and bulk enumeration",
           "sourcePayloadSha256": "55d731ee8264cd982d398a1e55b6f6be074de9e620ea5f7e905ec2b66037ef1a",
-          "publishedPayloadSha256": "55d731ee8264cd982d398a1e55b6f6be074de9e620ea5f7e905ec2b66037ef1a",
-          "format": "reference-template"
+          "disposition": "omitted",
+          "reason": "Incomplete or environment-specific template; not a standalone service command."
         },
         {
           "sourceGroup": "Key MIB OIDs",
-          "targetGroup": "Validate a community and query useful subtrees",
           "sourcePayloadSha256": "2a9d1ee11c09868e23c0a974b76ec6ec4f3fce57657509dcff1f8f704614f929",
-          "publishedPayloadSha256": "2a9d1ee11c09868e23c0a974b76ec6ec4f3fce57657509dcff1f8f704614f929",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Key MIB OIDs",
-          "targetGroup": "Validate a community and query useful subtrees",
           "sourcePayloadSha256": "eac9dfc5be91df0a13c342e9addd46a6ec987b1786990f5a695a9377fad65e9e",
-          "publishedPayloadSha256": "eac9dfc5be91df0a13c342e9addd46a6ec987b1786990f5a695a9377fad65e9e",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Key MIB OIDs",
-          "targetGroup": "Validate a community and query useful subtrees",
           "sourcePayloadSha256": "e4de0d309cb1d92f3f99ab796b2ff2d1c844c9ef029ad8eb83b3cc4734337c0f",
-          "publishedPayloadSha256": "e4de0d309cb1d92f3f99ab796b2ff2d1c844c9ef029ad8eb83b3cc4734337c0f",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Key MIB OIDs",
-          "targetGroup": "Validate a community and query useful subtrees",
           "sourcePayloadSha256": "ee0ee85239b44ed022d1b465e3cef0219a54360381b85076022c907fe387566d",
-          "publishedPayloadSha256": "ee0ee85239b44ed022d1b465e3cef0219a54360381b85076022c907fe387566d",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Key MIB OIDs",
-          "targetGroup": "Validate a community and query useful subtrees",
           "sourcePayloadSha256": "a9715d02d5a10a3954f316ea06f13326c67e12af8b8053a1c41fbb9c631c6025",
-          "publishedPayloadSha256": "a9715d02d5a10a3954f316ea06f13326c67e12af8b8053a1c41fbb9c631c6025",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Key MIB OIDs",
-          "targetGroup": "Validate a community and query useful subtrees",
           "sourcePayloadSha256": "7c345d459fa0a7164a4642f0563cc756196103b6f257397fd687d8b5b8f487ff",
-          "publishedPayloadSha256": "7c345d459fa0a7164a4642f0563cc756196103b6f257397fd687d8b5b8f487ff",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Key MIB OIDs",
-          "targetGroup": "Validate a community and query useful subtrees",
           "sourcePayloadSha256": "cea06269570127a21a9d97d7db12365232ba209a60a9b937ecfa91164bf46d33",
-          "publishedPayloadSha256": "cea06269570127a21a9d97d7db12365232ba209a60a9b937ecfa91164bf46d33",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Key MIB OIDs",
-          "targetGroup": "Validate a community and query useful subtrees",
           "sourcePayloadSha256": "a26d20ef3f43487d38b6890c63a459da986812c9df3f6924c824e094a1493946",
-          "publishedPayloadSha256": "a26d20ef3f43487d38b6890c63a459da986812c9df3f6924c824e094a1493946",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Targeted Queries & Reverse Lookups",
-          "targetGroup": "Validate a community and query useful subtrees",
           "sourcePayloadSha256": "188e9b6bbd4de31095b541bd72c069939333b0af6125b324189b20c0519993b3",
-          "publishedPayloadSha256": "188e9b6bbd4de31095b541bd72c069939333b0af6125b324189b20c0519993b3",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Targeted Queries & Reverse Lookups",
-          "targetGroup": "Validate a community and query useful subtrees",
           "sourcePayloadSha256": "c0d1fd6a1067036f79833c78e7cf7b61841939cde059a5cd6044854077000857",
-          "publishedPayloadSha256": "c0d1fd6a1067036f79833c78e7cf7b61841939cde059a5cd6044854077000857",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Targeted Queries & Reverse Lookups",
-          "targetGroup": "Validate a community and query useful subtrees",
           "sourcePayloadSha256": "4776e89af2b554b9d005811dff0239f6d18a20c676050d7cba4f86a479959938",
-          "publishedPayloadSha256": "4776e89af2b554b9d005811dff0239f6d18a20c676050d7cba4f86a479959938",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Targeted Queries & Reverse Lookups",
-          "targetGroup": "Validate a community and query useful subtrees",
           "sourcePayloadSha256": "ac91865ca036932ca25a19e95876a83db3f304fa969de290106b88873183bb1f",
-          "publishedPayloadSha256": "ac91865ca036932ca25a19e95876a83db3f304fa969de290106b88873183bb1f",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Targeted Queries & Reverse Lookups",
-          "targetGroup": "Validate a community and query useful subtrees",
           "sourcePayloadSha256": "e069d341011bd3c9afcb07362272867f9a0fa9f451ad84a5e2c9b42b9af6f3d0",
-          "publishedPayloadSha256": "e069d341011bd3c9afcb07362272867f9a0fa9f451ad84a5e2c9b42b9af6f3d0",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Targeted Queries & Reverse Lookups",
-          "targetGroup": "Validate a community and query useful subtrees",
           "sourcePayloadSha256": "92fafbebcae77d19cedaeebdf42e96a4773cc9c75a0dca2a43c7e1a771f3914f",
-          "publishedPayloadSha256": "92fafbebcae77d19cedaeebdf42e96a4773cc9c75a0dca2a43c7e1a771f3914f",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Automated Enumeration (snmp-check)",
-          "targetGroup": "Discovery, communities and bulk enumeration",
           "sourcePayloadSha256": "d547d567921dd3cf44911074c1ffaa371785d680ebc4ae46cd4f84d974f85d3e",
-          "publishedPayloadSha256": "d547d567921dd3cf44911074c1ffaa371785d680ebc4ae46cd4f84d974f85d3e",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Automated Enumeration (snmp-check)",
-          "targetGroup": "Discovery, communities and bulk enumeration",
           "sourcePayloadSha256": "db9e401d6f1e0de9ebbd130d0f493be21ce7bfbaae44626b26302124a9429be2",
-          "publishedPayloadSha256": "db9e401d6f1e0de9ebbd130d0f493be21ce7bfbaae44626b26302124a9429be2",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Automated Enumeration (snmp-check)",
-          "targetGroup": "Discovery, communities and bulk enumeration",
           "sourcePayloadSha256": "3a69ee5b639f84009e093ccd5dba76552cc8e58c869cfcf873d58c395b900e67",
-          "publishedPayloadSha256": "3a69ee5b639f84009e093ccd5dba76552cc8e58c869cfcf873d58c395b900e67",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Automated Enumeration (snmp-check)",
-          "targetGroup": "Discovery, communities and bulk enumeration",
           "sourcePayloadSha256": "27cef56a47f691fee721e5f3822cf006f59d70e32d6c27e81b40efe1a7e60b13",
-          "publishedPayloadSha256": "27cef56a47f691fee721e5f3822cf006f59d70e32d6c27e81b40efe1a7e60b13",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Automated Enumeration (snmp-check)",
-          "targetGroup": "Discovery, communities and bulk enumeration",
           "sourcePayloadSha256": "c307c9645af58e0cbc5b972aec0ab4698db4c6996bdcbea783dcb8ebb5f714d2",
-          "publishedPayloadSha256": "c307c9645af58e0cbc5b972aec0ab4698db4c6996bdcbea783dcb8ebb5f714d2",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Automated Enumeration (snmp-check)",
-          "targetGroup": "Discovery, communities and bulk enumeration",
           "sourcePayloadSha256": "bb5809e6e1aaa90e3901a6227a76dda691438cbd38e5a17fe0c568b2b246d1a2",
-          "publishedPayloadSha256": "bb5809e6e1aaa90e3901a6227a76dda691438cbd38e5a17fe0c568b2b246d1a2",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Writable Communities & Abuse",
-          "targetGroup": "Writable communities and configuration",
           "sourcePayloadSha256": "a60210422594bd0624f031f007b5101cad6f2afc7da4837a687d2ade2e925af5",
-          "publishedPayloadSha256": "a60210422594bd0624f031f007b5101cad6f2afc7da4837a687d2ade2e925af5",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Writable Communities & Abuse",
-          "targetGroup": "Writable communities and configuration",
           "sourcePayloadSha256": "50d9a18c577219c330c2fc33d0979fbc5a0ac74e17902d227b999ad92b724bfb",
-          "publishedPayloadSha256": "50d9a18c577219c330c2fc33d0979fbc5a0ac74e17902d227b999ad92b724bfb",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Writable Communities & Abuse",
-          "targetGroup": "Writable communities and configuration",
           "sourcePayloadSha256": "081406be514b8b5177046fe9bcca857e8ca65dd54ab9bcdf034a1f4ce999c550",
-          "publishedPayloadSha256": "081406be514b8b5177046fe9bcca857e8ca65dd54ab9bcdf034a1f4ce999c550",
-          "format": "reference-template"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Writable Communities & Abuse",
-          "targetGroup": "Writable communities and configuration",
           "sourcePayloadSha256": "584dc021a868a74bb92b67032e37aa2f1407d60f471d9ad7161fc1b4353283b0",
-          "publishedPayloadSha256": "584dc021a868a74bb92b67032e37aa2f1407d60f471d9ad7161fc1b4353283b0",
-          "format": "reference-template"
+          "disposition": "omitted",
+          "reason": "Incomplete or environment-specific template; not a standalone service command."
         },
         {
           "sourceGroup": "Writable Communities & Abuse",
-          "targetGroup": "Writable communities and configuration",
           "sourcePayloadSha256": "d338f57babbb909702b32744ec9e0576476e4c0616eeff00ad71235447d2f1d8",
-          "publishedPayloadSha256": "d338f57babbb909702b32744ec9e0576476e4c0616eeff00ad71235447d2f1d8",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Writable Communities & Abuse",
-          "targetGroup": "Writable communities and configuration",
           "sourcePayloadSha256": "fe07c30c9a46d5d383c2fd1e13ca90b3420e6e0a313c3c1f9583c73ff0b3c642",
-          "publishedPayloadSha256": "fe07c30c9a46d5d383c2fd1e13ca90b3420e6e0a313c3c1f9583c73ff0b3c642",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         }
       ],
       "publishedBlocksSha256": [
         "7dddb6fceb5bcb978ab1c225262d6c4c66e0a7e2dceba74aab08a50a8c0ff1b9",
+        "ee451c2bd13fff96b5a71fb0bf339e761e22d5b35dd6e2eabbd6ca60841284ab",
         "44e4ebf8f14153777637025cf5fc281040731a171e6b9046edd3b24f83afefac",
         "ddcabb781b8cb775b0a99dd9175c66fbf688c5236ae8e06923c5a8e08cc50470",
-        "692df17dd995e71b34ee346ba931770ab3376c66da01a50e1af062f6ddb31580",
-        "2a9d1ee11c09868e23c0a974b76ec6ec4f3fce57657509dcff1f8f704614f929",
-        "eac9dfc5be91df0a13c342e9addd46a6ec987b1786990f5a695a9377fad65e9e",
-        "e4de0d309cb1d92f3f99ab796b2ff2d1c844c9ef029ad8eb83b3cc4734337c0f",
-        "ee0ee85239b44ed022d1b465e3cef0219a54360381b85076022c907fe387566d",
-        "a9715d02d5a10a3954f316ea06f13326c67e12af8b8053a1c41fbb9c631c6025",
-        "7c345d459fa0a7164a4642f0563cc756196103b6f257397fd687d8b5b8f487ff",
-        "cea06269570127a21a9d97d7db12365232ba209a60a9b937ecfa91164bf46d33",
-        "a26d20ef3f43487d38b6890c63a459da986812c9df3f6924c824e094a1493946",
-        "188e9b6bbd4de31095b541bd72c069939333b0af6125b324189b20c0519993b3",
-        "c0d1fd6a1067036f79833c78e7cf7b61841939cde059a5cd6044854077000857",
-        "4776e89af2b554b9d005811dff0239f6d18a20c676050d7cba4f86a479959938",
-        "ac91865ca036932ca25a19e95876a83db3f304fa969de290106b88873183bb1f",
-        "e069d341011bd3c9afcb07362272867f9a0fa9f451ad84a5e2c9b42b9af6f3d0",
-        "92fafbebcae77d19cedaeebdf42e96a4773cc9c75a0dca2a43c7e1a771f3914f",
-        "3ef3cd7e7f345e42bc9d7c2ad26ae37a63fc97da791ea5d8d6fc9e5187e0f209",
-        "6243c0d7d2819b2bb037369126aa51a807144c16f133b7ad0168c2ade18f74fe",
-        "a20326b015179c1baf15b538aa094815fb1a137784a6d8590197c3cdfa9ce8d5",
-        "aa1ffd76a7952d024b077ea9bc10308202f2c5764f2c84f42e6e80cf635a5a1e",
-        "3435c2cc08d86f668364267584b08d19009e8079f21c3dc3ab995ba1b0ced13c",
-        "e6fc2b73f816018688ea33ed7064a5720d7da3aff4b36b0b4958b781b26fb0bd",
-        "dce5689547d765419137d15c377c89f0eb84bb93a5442633b83cf5ae8e1b9307",
-        "09936c81aa5eb631a716d8711a7bae15a500421e076756e70c0ee4491c7b3d39",
-        "343109eb53b4fd5b45690e5075d81bbe8d4c83e195f42b308a681657aa7a8c4b",
-        "0ca6d813e6425bb37a6278ebb9c609990745ffacfc016dedc3f54fee8cfd7203",
-        "e119cd67fd0f2baf8ed3f4f2090fdb4755ae9e553dbf0e009cd4c5be0cf1b21f",
-        "2b4a67e3d42e696045dbacef2d550c12c108f31f79c15e2f8e924ac3862eede0",
-        "d447e153e661e543bbaec629faafdf7fa1a08231b42870ac369152ac61c0f199",
-        "65eca59ccf97ed57aa33aec87f7ae4f1355fc9902546c5a91a35572b58302076",
-        "55d731ee8264cd982d398a1e55b6f6be074de9e620ea5f7e905ec2b66037ef1a",
-        "d547d567921dd3cf44911074c1ffaa371785d680ebc4ae46cd4f84d974f85d3e",
-        "db9e401d6f1e0de9ebbd130d0f493be21ce7bfbaae44626b26302124a9429be2",
-        "3a69ee5b639f84009e093ccd5dba76552cc8e58c869cfcf873d58c395b900e67",
-        "27cef56a47f691fee721e5f3822cf006f59d70e32d6c27e81b40efe1a7e60b13",
-        "c307c9645af58e0cbc5b972aec0ab4698db4c6996bdcbea783dcb8ebb5f714d2",
-        "bb5809e6e1aaa90e3901a6227a76dda691438cbd38e5a17fe0c568b2b246d1a2",
-        "a60210422594bd0624f031f007b5101cad6f2afc7da4837a687d2ade2e925af5",
-        "50d9a18c577219c330c2fc33d0979fbc5a0ac74e17902d227b999ad92b724bfb",
-        "081406be514b8b5177046fe9bcca857e8ca65dd54ab9bcdf034a1f4ce999c550",
-        "584dc021a868a74bb92b67032e37aa2f1407d60f471d9ad7161fc1b4353283b0",
-        "d338f57babbb909702b32744ec9e0576476e4c0616eeff00ad71235447d2f1d8",
-        "fe07c30c9a46d5d383c2fd1e13ca90b3420e6e0a313c3c1f9583c73ff0b3c642"
+        "4549f21a39469843d6549ac9735056e1c1045b97a15ee42b3ccbe80cffd793fa",
+        "3d6691055a7123b554bc9f94161a72cc99a42cfeb0b70686d357884e2a36ec0f",
+        "c12190dbb15be85d7b3ec687cc0a51a81911855e010945eda594c0ed0868c297",
+        "3ef3cd7e7f345e42bc9d7c2ad26ae37a63fc97da791ea5d8d6fc9e5187e0f209"
       ],
       "groups": [
-        "Validate a community and query useful subtrees",
-        "SNMPv3 and access boundaries",
-        "Discovery, communities and bulk enumeration",
-        "Writable communities and configuration"
+        "Discovery and communities",
+        "Processes, interfaces and exposed output",
+        "Bulk queries and SNMPv3"
       ],
-      "contentSha256": "08d59213bbc38dc26e28f50282ea01ea8c980b77cbc6170697d9e7d6fbcec5d9"
+      "contentSha256": "c7bcc9b1a9c21594b3ebbc1fcd3823653cbba8f6d2d12fdffc001fee5c4b0e17"
     },
     {
       "source": "cheat-sheets/kerberos-attacks.md",
@@ -1187,449 +895,340 @@
         "cheat-sheets/systems-active-directory-cheat-sheets/kerberos-attacks",
         "cheat-sheets/systems-active-directory/kerberos-attacks"
       ],
-      "originalServiceBlocksSha256": [
-        "76df3ca1e0c7c7c1e651bd9fb92e2be9a39b3021bb95308903bfcf4e586df805",
-        "dcfb5a143345e42642371178701f5751138bdd8aab089028f979bf3b06d20204",
-        "86cec6601d76bfcac56f8eb6d9a79729e89f618c121879c0e784488ffd9e9bd9",
-        "d43df9ea4db08a06256aad72973e89d105b7506f3d964e72cc4a1ecc6b90a8ae",
-        "8304c3eeff7fdd3d2b28f0ce7066b3ecb67874e83a149a7cf2a56e7f08df8a53",
-        "7df1b8baf0166ea516b1b4d844c04ee061630d3761447b659b74d8f54685bf3e"
-      ],
       "sourceBlocks": [
         {
           "sourceGroup": "SPN Discovery & Enumeration",
-          "targetGroup": "SPNs and Kerberoasting with an account",
           "sourcePayloadSha256": "d684e89add2bc8800f070d80767e2d36cc0d970a22b0305053482ad0be9612f5",
-          "publishedPayloadSha256": "d684e89add2bc8800f070d80767e2d36cc0d970a22b0305053482ad0be9612f5",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "SPN Discovery & Enumeration",
-          "targetGroup": "SPNs and Kerberoasting with an account",
           "sourcePayloadSha256": "7e225894657cd31fa1e86555376296afe4faa417e4d04df33c513ba3df832018",
-          "publishedPayloadSha256": "7e225894657cd31fa1e86555376296afe4faa417e4d04df33c513ba3df832018",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "SPN Discovery & Enumeration",
-          "targetGroup": "SPNs and Kerberoasting with an account",
           "sourcePayloadSha256": "bc52ef32721652ea78ea7a5836770741561d6279fb239a914dd20fe69d374d9c",
-          "publishedPayloadSha256": "bc52ef32721652ea78ea7a5836770741561d6279fb239a914dd20fe69d374d9c",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "SPN Discovery & Enumeration",
-          "targetGroup": "SPNs and Kerberoasting with an account",
           "sourcePayloadSha256": "67049fc7bab381d0c5682597cffe84107f877284ecc38369c99c3e1707a881b3",
-          "publishedPayloadSha256": "67049fc7bab381d0c5682597cffe84107f877284ecc38369c99c3e1707a881b3",
-          "format": "reference-template"
+          "disposition": "omitted",
+          "reason": "Incomplete or environment-specific template; not a standalone service command."
         },
         {
           "sourceGroup": "SPN Discovery & Enumeration",
-          "targetGroup": "SPNs and Kerberoasting with an account",
           "sourcePayloadSha256": "01a0738f34dcf4a6f311674db80a65fee17433447bcd057600c779bc604d9e0e",
-          "publishedPayloadSha256": "01a0738f34dcf4a6f311674db80a65fee17433447bcd057600c779bc604d9e0e",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "SPN Discovery & Enumeration",
-          "targetGroup": "SPNs and Kerberoasting with an account",
           "sourcePayloadSha256": "f191e9e187d485d235f4621be5368a4993716d0184f7d4ba738fb3f0edb6e8ef",
-          "publishedPayloadSha256": "f191e9e187d485d235f4621be5368a4993716d0184f7d4ba738fb3f0edb6e8ef",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "SPN Discovery & Enumeration",
-          "targetGroup": "SPNs and Kerberoasting with an account",
           "sourcePayloadSha256": "9b38af26e2006e09f8cf2052adf7e69e4788c3a811c96996cebc83dd1add47ed",
-          "publishedPayloadSha256": "9b38af26e2006e09f8cf2052adf7e69e4788c3a811c96996cebc83dd1add47ed",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "SPN Discovery & Enumeration",
-          "targetGroup": "SPNs and Kerberoasting with an account",
           "sourcePayloadSha256": "5bdabe29ac4d1029a8ea9daccffcd07c3d9c3da6caf093ed088c7cd6912e1fa5",
-          "publishedPayloadSha256": "5bdabe29ac4d1029a8ea9daccffcd07c3d9c3da6caf093ed088c7cd6912e1fa5",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Kerberoasting (TGS-REP)",
-          "targetGroup": "SPNs and Kerberoasting with an account",
           "sourcePayloadSha256": "e54e67f6934f8c570fab33b4e42d31801dd2a6017e1b5ae6bdbcfa022587b846",
-          "publishedPayloadSha256": "e54e67f6934f8c570fab33b4e42d31801dd2a6017e1b5ae6bdbcfa022587b846",
-          "format": "reference-template"
+          "disposition": "omitted",
+          "reason": "Incomplete or environment-specific template; not a standalone service command."
         },
         {
           "sourceGroup": "Kerberoasting (TGS-REP)",
-          "targetGroup": "SPNs and Kerberoasting with an account",
           "sourcePayloadSha256": "4c0c643ad053484444417cc26ebb029f968c180c69c445ed8c7ccfb4b82c3e19",
-          "publishedPayloadSha256": "4c0c643ad053484444417cc26ebb029f968c180c69c445ed8c7ccfb4b82c3e19",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Kerberoasting (TGS-REP)",
-          "targetGroup": "SPNs and Kerberoasting with an account",
           "sourcePayloadSha256": "fd0b14c159869857caee1baa1b89d57c9fa435a2ec7306a3692d6df5c64ac968",
-          "publishedPayloadSha256": "fd0b14c159869857caee1baa1b89d57c9fa435a2ec7306a3692d6df5c64ac968",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Kerberoasting (TGS-REP)",
-          "targetGroup": "SPNs and Kerberoasting with an account",
           "sourcePayloadSha256": "f8fc62e96cfea3e3d21b34cd614c3f14f4322c633bc08b20e0e89d01c76024b9",
-          "publishedPayloadSha256": "f8fc62e96cfea3e3d21b34cd614c3f14f4322c633bc08b20e0e89d01c76024b9",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Kerberoasting (TGS-REP)",
-          "targetGroup": "SPNs and Kerberoasting with an account",
           "sourcePayloadSha256": "c08b9316aca5f794b9094ce0b53b53bd6b5b594d4f35fc593262c2e59bf1f133",
-          "publishedPayloadSha256": "c08b9316aca5f794b9094ce0b53b53bd6b5b594d4f35fc593262c2e59bf1f133",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Kerberoasting (TGS-REP)",
-          "targetGroup": "SPNs and Kerberoasting with an account",
           "sourcePayloadSha256": "d15fa627a22ede7dfe940a36ee15584293b1e8a2650a0fa3573ae3c292bc478f",
-          "publishedPayloadSha256": "d15fa627a22ede7dfe940a36ee15584293b1e8a2650a0fa3573ae3c292bc478f",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Kerberoasting (TGS-REP)",
-          "targetGroup": "SPNs and Kerberoasting with an account",
           "sourcePayloadSha256": "7914b3498561586bab7b4f7aabfb6b66aecb46d17ee383f474e049f1deefa70f",
-          "publishedPayloadSha256": "7914b3498561586bab7b4f7aabfb6b66aecb46d17ee383f474e049f1deefa70f",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Kerberoasting (TGS-REP)",
-          "targetGroup": "SPNs and Kerberoasting with an account",
           "sourcePayloadSha256": "ce8a3f76f2b8d535a3191b6765690e3e5f2cf1c06e96af66988c03b38210ead1",
-          "publishedPayloadSha256": "ce8a3f76f2b8d535a3191b6765690e3e5f2cf1c06e96af66988c03b38210ead1",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "AS-REP Roasting",
-          "targetGroup": "User discovery and AS-REP roasting",
           "sourcePayloadSha256": "b935b6f862b2a9cb8b062b400b3881654b49c7ee9629bc0af83958d19bbd5fbd",
-          "publishedPayloadSha256": "b935b6f862b2a9cb8b062b400b3881654b49c7ee9629bc0af83958d19bbd5fbd",
-          "format": "reference-template"
+          "disposition": "omitted",
+          "reason": "Incomplete or environment-specific template; not a standalone service command."
         },
         {
           "sourceGroup": "AS-REP Roasting",
-          "targetGroup": "User discovery and AS-REP roasting",
           "sourcePayloadSha256": "3f6d0e0be297ddf7c1b73aa7412b42168b22bd4e3092085aa76043724c1ee09a",
-          "publishedPayloadSha256": "3f6d0e0be297ddf7c1b73aa7412b42168b22bd4e3092085aa76043724c1ee09a",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "AS-REP Roasting",
-          "targetGroup": "User discovery and AS-REP roasting",
           "sourcePayloadSha256": "866e4c0e2ea105d42e50b8ef20c0fa61184ac73ad6cd767ee93c49faa4f06617",
-          "publishedPayloadSha256": "866e4c0e2ea105d42e50b8ef20c0fa61184ac73ad6cd767ee93c49faa4f06617",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "AS-REP Roasting",
-          "targetGroup": "User discovery and AS-REP roasting",
           "sourcePayloadSha256": "01ddaaf7ceb21ad2c06dbf763a8b13ab5345fda2415b2af8fabf9b1be34d1513",
-          "publishedPayloadSha256": "01ddaaf7ceb21ad2c06dbf763a8b13ab5345fda2415b2af8fabf9b1be34d1513",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "AS-REP Roasting",
-          "targetGroup": "User discovery and AS-REP roasting",
           "sourcePayloadSha256": "c54c656f16ee42c2483dac4f2e79a3b565bed8950f988105f1b33a5be9c2d2ef",
-          "publishedPayloadSha256": "c54c656f16ee42c2483dac4f2e79a3b565bed8950f988105f1b33a5be9c2d2ef",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "AS-REP Roasting",
-          "targetGroup": "User discovery and AS-REP roasting",
           "sourcePayloadSha256": "ccc9865706c037b48d04e330e46e480bbefb17cfc0ea3e7568f6427dacf8175e",
-          "publishedPayloadSha256": "ccc9865706c037b48d04e330e46e480bbefb17cfc0ea3e7568f6427dacf8175e",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Overpass-the-Hash / Pass-the-Key",
-          "targetGroup": "Overpass-the-Hash and Pass-the-Key",
           "sourcePayloadSha256": "cfc2df2e78acfdd1ed0561c3d853e741cc705f2e01e97ade8528c79ba6bff63a",
-          "publishedPayloadSha256": "cfc2df2e78acfdd1ed0561c3d853e741cc705f2e01e97ade8528c79ba6bff63a",
-          "format": "reference-template"
+          "disposition": "omitted",
+          "reason": "Incomplete or environment-specific template; not a standalone service command."
         },
         {
           "sourceGroup": "Overpass-the-Hash / Pass-the-Key",
-          "targetGroup": "Overpass-the-Hash and Pass-the-Key",
           "sourcePayloadSha256": "1cd616ad7f5155e6c507f8025910f1f783ea09c202eef3e34c4de046cd5d32a7",
-          "publishedPayloadSha256": "1cd616ad7f5155e6c507f8025910f1f783ea09c202eef3e34c4de046cd5d32a7",
-          "format": "reference-template"
+          "disposition": "omitted",
+          "reason": "Incomplete or environment-specific template; not a standalone service command."
         },
         {
           "sourceGroup": "Overpass-the-Hash / Pass-the-Key",
-          "targetGroup": "Overpass-the-Hash and Pass-the-Key",
           "sourcePayloadSha256": "127bf6761c5b4d5bacd192bfd51b004f69f67441e468119ac6d1022f1887a15b",
-          "publishedPayloadSha256": "127bf6761c5b4d5bacd192bfd51b004f69f67441e468119ac6d1022f1887a15b",
-          "format": "reference-template"
+          "disposition": "omitted",
+          "reason": "Incomplete or environment-specific template; not a standalone service command."
         },
         {
           "sourceGroup": "Overpass-the-Hash / Pass-the-Key",
-          "targetGroup": "Overpass-the-Hash and Pass-the-Key",
           "sourcePayloadSha256": "9685eedefac2b93f9a55b3a11e45987c9527c47911f387fd76a36175b6a1f2e2",
-          "publishedPayloadSha256": "9685eedefac2b93f9a55b3a11e45987c9527c47911f387fd76a36175b6a1f2e2",
-          "format": "reference-template"
+          "disposition": "omitted",
+          "reason": "Incomplete or environment-specific template; not a standalone service command."
         },
         {
           "sourceGroup": "Overpass-the-Hash / Pass-the-Key",
-          "targetGroup": "Overpass-the-Hash and Pass-the-Key",
           "sourcePayloadSha256": "2dc1ef77dcc3206d65b827315dd9dd829ee4d5e3d0fefdf1bbff26b57f0ac8eb",
-          "publishedPayloadSha256": "2dc1ef77dcc3206d65b827315dd9dd829ee4d5e3d0fefdf1bbff26b57f0ac8eb",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Domain-wide credential or delegation attack; outside the focused service page."
         },
         {
           "sourceGroup": "Overpass-the-Hash / Pass-the-Key",
-          "targetGroup": "Overpass-the-Hash and Pass-the-Key",
           "sourcePayloadSha256": "36ad46b09d3612251fca04e80c3ca1d62e8b3c35b6f571d51f4e68c8ba6c137d",
-          "publishedPayloadSha256": "36ad46b09d3612251fca04e80c3ca1d62e8b3c35b6f571d51f4e68c8ba6c137d",
-          "format": "reference-template"
+          "disposition": "omitted",
+          "reason": "Incomplete or environment-specific template; not a standalone service command."
         },
         {
           "sourceGroup": "Golden & Silver Tickets",
-          "targetGroup": "Forged tickets and key prerequisites",
           "sourcePayloadSha256": "296f7933a3f0343d76cf51c6d3d8628fbbc290683a9c503fd5efc7e4b94a324d",
-          "publishedPayloadSha256": "296f7933a3f0343d76cf51c6d3d8628fbbc290683a9c503fd5efc7e4b94a324d",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Domain-wide credential or delegation attack; outside the focused service page."
         },
         {
           "sourceGroup": "Golden & Silver Tickets",
-          "targetGroup": "Forged tickets and key prerequisites",
           "sourcePayloadSha256": "5763e98e62bbbee06aba076b20e6df8a6c7222fffb706dcb80c551c090370da2",
-          "publishedPayloadSha256": "5763e98e62bbbee06aba076b20e6df8a6c7222fffb706dcb80c551c090370da2",
-          "format": "reference-template"
+          "disposition": "omitted",
+          "reason": "Incomplete or environment-specific template; not a standalone service command."
         },
         {
           "sourceGroup": "Golden & Silver Tickets",
-          "targetGroup": "Forged tickets and key prerequisites",
           "sourcePayloadSha256": "38d4fe5e32783d013768c24421dbda4c1dd1fa3313da9d4e82a28b8fcb456d39",
-          "publishedPayloadSha256": "38d4fe5e32783d013768c24421dbda4c1dd1fa3313da9d4e82a28b8fcb456d39",
-          "format": "reference-template"
+          "disposition": "omitted",
+          "reason": "Incomplete or environment-specific template; not a standalone service command."
         },
         {
           "sourceGroup": "Golden & Silver Tickets",
-          "targetGroup": "Forged tickets and key prerequisites",
           "sourcePayloadSha256": "ac31245f183ccafb1cffc7fc6fa2581ef52ab33159207faec6f35e0707077714",
-          "publishedPayloadSha256": "ac31245f183ccafb1cffc7fc6fa2581ef52ab33159207faec6f35e0707077714",
-          "format": "reference-template"
+          "disposition": "omitted",
+          "reason": "Incomplete or environment-specific template; not a standalone service command."
         },
         {
           "sourceGroup": "Golden & Silver Tickets",
-          "targetGroup": "Forged tickets and key prerequisites",
           "sourcePayloadSha256": "44a87a5fee4c3279fb27fe23ad9a20ca592ab85d17a98cead2484e924560a0ef",
-          "publishedPayloadSha256": "44a87a5fee4c3279fb27fe23ad9a20ca592ab85d17a98cead2484e924560a0ef",
-          "format": "reference-template"
+          "disposition": "omitted",
+          "reason": "Incomplete or environment-specific template; not a standalone service command."
         },
         {
           "sourceGroup": "Golden & Silver Tickets",
-          "targetGroup": "Forged tickets and key prerequisites",
           "sourcePayloadSha256": "048b942b5fd43bb3dc522acb102b458731ae86ed04296d505ccf442c4d0a50dd",
-          "publishedPayloadSha256": "048b942b5fd43bb3dc522acb102b458731ae86ed04296d505ccf442c4d0a50dd",
-          "format": "reference-template"
+          "disposition": "omitted",
+          "reason": "Incomplete or environment-specific template; not a standalone service command."
         },
         {
           "sourceGroup": "Golden & Silver Tickets",
-          "targetGroup": "Forged tickets and key prerequisites",
           "sourcePayloadSha256": "6d8da2f4d70e789f883b2d671167470245a1e7eb3c6bc6150c28e95ecb8713e7",
-          "publishedPayloadSha256": "6d8da2f4d70e789f883b2d671167470245a1e7eb3c6bc6150c28e95ecb8713e7",
-          "format": "reference-template"
+          "disposition": "omitted",
+          "reason": "Incomplete or environment-specific template; not a standalone service command."
         },
         {
           "sourceGroup": "Golden & Silver Tickets",
-          "targetGroup": "Forged tickets and key prerequisites",
           "sourcePayloadSha256": "c944d04d3fe6d9db296d79ff872d7dd825784e33e56fe5201d9ef317a41f4358",
-          "publishedPayloadSha256": "c944d04d3fe6d9db296d79ff872d7dd825784e33e56fe5201d9ef317a41f4358",
-          "format": "reference-template"
+          "disposition": "omitted",
+          "reason": "Incomplete or environment-specific template; not a standalone service command."
         },
         {
           "sourceGroup": "Delegation Abuse",
-          "targetGroup": "Delegation abuse",
           "sourcePayloadSha256": "882e2ea1241eb8556e94de66a942f22e9220c93a88dc6119f92c47200dc8088e",
-          "publishedPayloadSha256": "882e2ea1241eb8556e94de66a942f22e9220c93a88dc6119f92c47200dc8088e",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Domain-wide credential or delegation attack; outside the focused service page."
         },
         {
           "sourceGroup": "Delegation Abuse",
-          "targetGroup": "Delegation abuse",
           "sourcePayloadSha256": "111ce566254c776afd6c526ffd2cb89aaa6afe447b7940f224281201e782f378",
-          "publishedPayloadSha256": "111ce566254c776afd6c526ffd2cb89aaa6afe447b7940f224281201e782f378",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Domain-wide credential or delegation attack; outside the focused service page."
         },
         {
           "sourceGroup": "Delegation Abuse",
-          "targetGroup": "Delegation abuse",
           "sourcePayloadSha256": "302c36db9d3be001bf1283d52ea3f6f1c5c8d78d8e6e8e90fe4fc1df43eaf8ba",
-          "publishedPayloadSha256": "302c36db9d3be001bf1283d52ea3f6f1c5c8d78d8e6e8e90fe4fc1df43eaf8ba",
-          "format": "reference-template"
+          "disposition": "omitted",
+          "reason": "Incomplete or environment-specific template; not a standalone service command."
         },
         {
           "sourceGroup": "Delegation Abuse",
-          "targetGroup": "Delegation abuse",
           "sourcePayloadSha256": "71ee0154f23de7b0407f89b3ed68adeba3fa1b9a0760361b5904cd4f9045dd65",
-          "publishedPayloadSha256": "71ee0154f23de7b0407f89b3ed68adeba3fa1b9a0760361b5904cd4f9045dd65",
-          "format": "reference-template"
+          "disposition": "omitted",
+          "reason": "Incomplete or environment-specific template; not a standalone service command."
         },
         {
           "sourceGroup": "Delegation Abuse",
-          "targetGroup": "Delegation abuse",
           "sourcePayloadSha256": "bc09cfa04d6ee5bc2e476c3be17c698a544a71807a9fa6ed32d07bde105ca40a",
-          "publishedPayloadSha256": "bc09cfa04d6ee5bc2e476c3be17c698a544a71807a9fa6ed32d07bde105ca40a",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Domain-wide credential or delegation attack; outside the focused service page."
         },
         {
           "sourceGroup": "Delegation Abuse",
-          "targetGroup": "Delegation abuse",
           "sourcePayloadSha256": "0e0a6f8e904385fd98a74a6e84ef0d384b2eaef0ba1f952d9e7bf657fd4746f0",
-          "publishedPayloadSha256": "0e0a6f8e904385fd98a74a6e84ef0d384b2eaef0ba1f952d9e7bf657fd4746f0",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Domain-wide credential or delegation attack; outside the focused service page."
         },
         {
           "sourceGroup": "Delegation Abuse",
-          "targetGroup": "Delegation abuse",
           "sourcePayloadSha256": "a194a65eb9df06f995427f432ad95b2184b473c991f5c7c2adca896b383dd3c1",
-          "publishedPayloadSha256": "a194a65eb9df06f995427f432ad95b2184b473c991f5c7c2adca896b383dd3c1",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Domain-wide credential or delegation attack; outside the focused service page."
         },
         {
           "sourceGroup": "Delegation Abuse",
-          "targetGroup": "Delegation abuse",
           "sourcePayloadSha256": "964e3e4d7c3f9c2a7bead57dc31da48e272e74d938181eb4e4dfbf0d4a486c0e",
-          "publishedPayloadSha256": "964e3e4d7c3f9c2a7bead57dc31da48e272e74d938181eb4e4dfbf0d4a486c0e",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Domain-wide credential or delegation attack; outside the focused service page."
         },
         {
           "sourceGroup": "Ticket Handling & Opsec",
-          "targetGroup": "Ticket-based access and next steps",
           "sourcePayloadSha256": "606321324ddc800e12fa6390b2adc2d3c3da20c38c8c9120f21cfe86c46518c5",
-          "publishedPayloadSha256": "606321324ddc800e12fa6390b2adc2d3c3da20c38c8c9120f21cfe86c46518c5",
-          "format": "reference-template"
+          "disposition": "omitted",
+          "reason": "Incomplete or environment-specific template; not a standalone service command."
         },
         {
           "sourceGroup": "Ticket Handling & Opsec",
-          "targetGroup": "Ticket-based access and next steps",
           "sourcePayloadSha256": "91cfebb586dca7d899e5af0896127d06935ed5cd047503a5cfcb26bd266df476",
-          "publishedPayloadSha256": "91cfebb586dca7d899e5af0896127d06935ed5cd047503a5cfcb26bd266df476",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Ticket Handling & Opsec",
-          "targetGroup": "Ticket-based access and next steps",
           "sourcePayloadSha256": "5dd21ae2c4240b0100bab4b6664c52093d74edfe1742a7c0f880abc11f38322e",
-          "publishedPayloadSha256": "5dd21ae2c4240b0100bab4b6664c52093d74edfe1742a7c0f880abc11f38322e",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Ticket Handling & Opsec",
-          "targetGroup": "Ticket-based access and next steps",
           "sourcePayloadSha256": "92e43e4c6053cc3735573b321265535155c8627def602aab0b1131fd609b435a",
-          "publishedPayloadSha256": "92e43e4c6053cc3735573b321265535155c8627def602aab0b1131fd609b435a",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Ticket Handling & Opsec",
-          "targetGroup": "Ticket-based access and next steps",
           "sourcePayloadSha256": "2aad09e2a1439ef567ac87990be875545ad6490db21d597817375998f7c3736d",
-          "publishedPayloadSha256": "2aad09e2a1439ef567ac87990be875545ad6490db21d597817375998f7c3736d",
-          "format": "command"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Ticket Handling & Opsec",
-          "targetGroup": "Ticket-based access and next steps",
           "sourcePayloadSha256": "08050d1463e3de0f0b93ddde0e46fb2dbcc36bb92937d5147178ee74cb65caf9",
-          "publishedPayloadSha256": "08050d1463e3de0f0b93ddde0e46fb2dbcc36bb92937d5147178ee74cb65caf9",
-          "format": "reference-template"
+          "disposition": "omitted",
+          "reason": "Incomplete or environment-specific template; not a standalone service command."
         },
         {
           "sourceGroup": "Ticket Handling & Opsec",
-          "targetGroup": "Ticket-based access and next steps",
           "sourcePayloadSha256": "1925ebeab5563cd67a6dd82e2f392fa42484344f6842dae79e3e84453cbb9519",
-          "publishedPayloadSha256": "1925ebeab5563cd67a6dd82e2f392fa42484344f6842dae79e3e84453cbb9519",
-          "format": "reference-template"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         },
         {
           "sourceGroup": "Ticket Handling & Opsec",
-          "targetGroup": "Ticket-based access and next steps",
           "sourcePayloadSha256": "551c6109aa345130284b8b69313e071292361651dbb7742178b876f32c616f34",
-          "publishedPayloadSha256": "551c6109aa345130284b8b69313e071292361651dbb7742178b876f32c616f34",
-          "format": "reference-template"
+          "disposition": "omitted",
+          "reason": "Redundant, legacy or less-direct alternative; the core service task has a selected command."
         }
       ],
       "publishedBlocksSha256": [
-        "76df3ca1e0c7c7c1e651bd9fb92e2be9a39b3021bb95308903bfcf4e586df805",
+        "ad09c5cb413d67db4171261465c92ef13b28ee6a9ac0e6ce5442a3e9344fdcf2",
         "dcfb5a143345e42642371178701f5751138bdd8aab089028f979bf3b06d20204",
         "86cec6601d76bfcac56f8eb6d9a79729e89f618c121879c0e784488ffd9e9bd9",
-        "b935b6f862b2a9cb8b062b400b3881654b49c7ee9629bc0af83958d19bbd5fbd",
-        "3f6d0e0be297ddf7c1b73aa7412b42168b22bd4e3092085aa76043724c1ee09a",
-        "866e4c0e2ea105d42e50b8ef20c0fa61184ac73ad6cd767ee93c49faa4f06617",
-        "01ddaaf7ceb21ad2c06dbf763a8b13ab5345fda2415b2af8fabf9b1be34d1513",
-        "c54c656f16ee42c2483dac4f2e79a3b565bed8950f988105f1b33a5be9c2d2ef",
-        "ccc9865706c037b48d04e330e46e480bbefb17cfc0ea3e7568f6427dacf8175e",
+        "74d9070d7d2c4cb1530792183d47a99f995a1cb4e89d2d17ef870413c4de1164",
         "d43df9ea4db08a06256aad72973e89d105b7506f3d964e72cc4a1ecc6b90a8ae",
         "8304c3eeff7fdd3d2b28f0ce7066b3ecb67874e83a149a7cf2a56e7f08df8a53",
-        "d684e89add2bc8800f070d80767e2d36cc0d970a22b0305053482ad0be9612f5",
-        "7e225894657cd31fa1e86555376296afe4faa417e4d04df33c513ba3df832018",
-        "bc52ef32721652ea78ea7a5836770741561d6279fb239a914dd20fe69d374d9c",
-        "67049fc7bab381d0c5682597cffe84107f877284ecc38369c99c3e1707a881b3",
-        "01a0738f34dcf4a6f311674db80a65fee17433447bcd057600c779bc604d9e0e",
-        "f191e9e187d485d235f4621be5368a4993716d0184f7d4ba738fb3f0edb6e8ef",
-        "9b38af26e2006e09f8cf2052adf7e69e4788c3a811c96996cebc83dd1add47ed",
-        "5bdabe29ac4d1029a8ea9daccffcd07c3d9c3da6caf093ed088c7cd6912e1fa5",
-        "e54e67f6934f8c570fab33b4e42d31801dd2a6017e1b5ae6bdbcfa022587b846",
-        "4c0c643ad053484444417cc26ebb029f968c180c69c445ed8c7ccfb4b82c3e19",
-        "fd0b14c159869857caee1baa1b89d57c9fa435a2ec7306a3692d6df5c64ac968",
-        "f8fc62e96cfea3e3d21b34cd614c3f14f4322c633bc08b20e0e89d01c76024b9",
-        "c08b9316aca5f794b9094ce0b53b53bd6b5b594d4f35fc593262c2e59bf1f133",
-        "d15fa627a22ede7dfe940a36ee15584293b1e8a2650a0fa3573ae3c292bc478f",
-        "7914b3498561586bab7b4f7aabfb6b66aecb46d17ee383f474e049f1deefa70f",
-        "ce8a3f76f2b8d535a3191b6765690e3e5f2cf1c06e96af66988c03b38210ead1",
-        "7df1b8baf0166ea516b1b4d844c04ee061630d3761447b659b74d8f54685bf3e",
-        "606321324ddc800e12fa6390b2adc2d3c3da20c38c8c9120f21cfe86c46518c5",
-        "91cfebb586dca7d899e5af0896127d06935ed5cd047503a5cfcb26bd266df476",
-        "5dd21ae2c4240b0100bab4b6664c52093d74edfe1742a7c0f880abc11f38322e",
-        "92e43e4c6053cc3735573b321265535155c8627def602aab0b1131fd609b435a",
-        "2aad09e2a1439ef567ac87990be875545ad6490db21d597817375998f7c3736d",
-        "08050d1463e3de0f0b93ddde0e46fb2dbcc36bb92937d5147178ee74cb65caf9",
-        "1925ebeab5563cd67a6dd82e2f392fa42484344f6842dae79e3e84453cbb9519",
-        "551c6109aa345130284b8b69313e071292361651dbb7742178b876f32c616f34",
-        "cfc2df2e78acfdd1ed0561c3d853e741cc705f2e01e97ade8528c79ba6bff63a",
-        "1cd616ad7f5155e6c507f8025910f1f783ea09c202eef3e34c4de046cd5d32a7",
-        "127bf6761c5b4d5bacd192bfd51b004f69f67441e468119ac6d1022f1887a15b",
-        "9685eedefac2b93f9a55b3a11e45987c9527c47911f387fd76a36175b6a1f2e2",
-        "2dc1ef77dcc3206d65b827315dd9dd829ee4d5e3d0fefdf1bbff26b57f0ac8eb",
-        "36ad46b09d3612251fca04e80c3ca1d62e8b3c35b6f571d51f4e68c8ba6c137d",
-        "296f7933a3f0343d76cf51c6d3d8628fbbc290683a9c503fd5efc7e4b94a324d",
-        "5763e98e62bbbee06aba076b20e6df8a6c7222fffb706dcb80c551c090370da2",
-        "38d4fe5e32783d013768c24421dbda4c1dd1fa3313da9d4e82a28b8fcb456d39",
-        "ac31245f183ccafb1cffc7fc6fa2581ef52ab33159207faec6f35e0707077714",
-        "44a87a5fee4c3279fb27fe23ad9a20ca592ab85d17a98cead2484e924560a0ef",
-        "048b942b5fd43bb3dc522acb102b458731ae86ed04296d505ccf442c4d0a50dd",
-        "6d8da2f4d70e789f883b2d671167470245a1e7eb3c6bc6150c28e95ecb8713e7",
-        "c944d04d3fe6d9db296d79ff872d7dd825784e33e56fe5201d9ef317a41f4358",
-        "882e2ea1241eb8556e94de66a942f22e9220c93a88dc6119f92c47200dc8088e",
-        "111ce566254c776afd6c526ffd2cb89aaa6afe447b7940f224281201e782f378",
-        "302c36db9d3be001bf1283d52ea3f6f1c5c8d78d8e6e8e90fe4fc1df43eaf8ba",
-        "71ee0154f23de7b0407f89b3ed68adeba3fa1b9a0760361b5904cd4f9045dd65",
-        "bc09cfa04d6ee5bc2e476c3be17c698a544a71807a9fa6ed32d07bde105ca40a",
-        "0e0a6f8e904385fd98a74a6e84ef0d384b2eaef0ba1f952d9e7bf657fd4746f0",
-        "a194a65eb9df06f995427f432ad95b2184b473c991f5c7c2adca896b383dd3c1",
-        "964e3e4d7c3f9c2a7bead57dc31da48e272e74d938181eb4e4dfbf0d4a486c0e"
+        "37ce3569eee6d044689b53788cceffd11f66926f1ffd2646271da540a5f36b1a",
+        "8f674ef761d2ac789d06d95ca0ba186b75ad06b888a21b25b0baa52b590d240d",
+        "7df1b8baf0166ea516b1b4d844c04ee061630d3761447b659b74d8f54685bf3e"
       ],
       "groups": [
-        "User discovery and AS-REP roasting",
-        "SPNs and Kerberoasting with an account",
-        "Ticket-based access and next steps",
-        "Overpass-the-Hash and Pass-the-Key",
-        "Forged tickets and key prerequisites",
-        "Delegation abuse"
+        "KDC and user discovery",
+        "AS-REP roasting",
+        "Kerberoasting",
+        "Keys and existing tickets"
       ],
-      "contentSha256": "0509b9ec3771fc85e41ba55043bb651de01b49f33e60108a2cc1946e7344fbf7"
+      "contentSha256": "275c3b8cece8e38d2b83b60a88c75f442d5fc9689d36c1df5ab6dd3628338cc8"
     }
-  ]
+  ],
+  "edition": "focused-services-v2",
+  "reviewNote": "Owner requested command-focused pages, without introductory/helper sections, shared workflows or excessive alternatives. Raw archived source is unchanged."
 }

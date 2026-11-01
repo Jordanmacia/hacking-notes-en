@@ -1,6 +1,6 @@
 ---
-title: "Redis Cheat Sheet: Authentication, Keys and Permissions"
-description: "Redis authentication, ACLs, key discovery, data access and persistence-related attack prerequisites."
+title: "6379 - Redis"
+description: "Redis authentication, permitted commands, key types and selected data reads."
 icon: layer-group
 layout:
   width: default
@@ -17,40 +17,40 @@ layout:
   tags:
     visible: false
 ---
-# Redis
+
+# 6379 - Redis
 
 <p><i class="fa-layer-group" style="color:red;">:layer-group:</i> <strong>6379/TCP</strong></p>
 
-**Port details:** 6379/TCP default; TLS and other listeners are configurable
+<details open>
 
-## Quick start
+<summary>Connection and access</summary>
 
-{% code title="Identify Redis and check the unauthenticated response" overflow="wrap" %}
+{% code title="Identify Redis and test PING" overflow="wrap" %}
 ```bash
 TARGET=192.0.2.10
 PORT=6379
-USER=analyst
 
 nmap -sV -p "$PORT" "$TARGET"
 redis-cli -h "$TARGET" -p "$PORT" PING
 ```
 {% endcode %}
 
-PONG proves access to PING only. NOAUTH requires authentication; protected-mode rejection and command ACL denial are different conditions.
-
-<details open>
-
-<summary>Authenticate and inspect capabilities</summary>
-
-For password-only authentication omit `--user`; TLS needs `--tls --cacert lab-ca.pem` and a matching hostname. ACLs can deny individual commands and key patterns. ACL WHOAMI may be unavailable on old versions.
-
-{% code title="Connect with an ACL username and a password prompt" overflow="wrap" %}
+{% code title="Connect with an ACL account and password prompt" overflow="wrap" %}
 ```bash
-redis-cli -h "$TARGET" -p "$PORT" --user "$USER" --askpass
+redis-cli -h "$TARGET" -p "$PORT" --user analyst --askpass
 ```
 {% endcode %}
 
-{% code title="Redis console: inspect allowed identity and server information" overflow="wrap" %}
+Omit --user for legacy password-only authentication. For TLS add --tls --cacert lab-ca.pem and use a certificate-matching hostname.
+
+</details>
+
+<details open>
+
+<summary>Server and key discovery</summary>
+
+{% code title="Inspect allowed server information" overflow="wrap" %}
 ```text
 ACL WHOAMI
 INFO server
@@ -59,22 +59,22 @@ DBSIZE
 ```
 {% endcode %}
 
-</details>
-
-<details open>
-
-<summary>Read relevant data with bounded iteration</summary>
-
-Follow returned SCAN cursors as needed; COUNT is a hint. Avoid KEYS * on busy instances. Match the reader to TYPE: GET for strings, HSCAN for hashes, LRANGE for lists. Inspect relevant configuration, job and session keys.
-
-{% code title="Redis console: scan a small batch and check a discovered key type" overflow="wrap" %}
+{% code title="Scan a batch of keys and inspect one type" overflow="wrap" %}
 ```text
 SCAN 0 MATCH * COUNT 100
 TYPE app:config
 ```
 {% endcode %}
 
-{% code title="Redis console: choose the read operation matching the type" overflow="wrap" %}
+Continue with the returned cursor as needed. COUNT is a hint; avoid KEYS * on busy instances.
+
+</details>
+
+<details open>
+
+<summary>Read data and inspect persistence</summary>
+
+{% code title="Choose the reader matching the key type" overflow="wrap" %}
 ```text
 GET app:config
 HSCAN app:settings 0 COUNT 100
@@ -82,35 +82,13 @@ LRANGE app:jobs 0 9
 ```
 {% endcode %}
 
-</details>
-
-<details open>
-
-<summary>Configuration and execution prerequisites</summary>
-
-File attacks need permitted persistence/configuration commands, a writable path and a consumer of the file. RDB is binary, not a clean text write. Module execution needs an allowed, compatible module. Inspect ACL output locally: it may contain authentication metadata.
-
-{% code title="Redis console: inspect persistence settings if permitted" overflow="wrap" %}
+{% code title="Inspect persistence settings if allowed" overflow="wrap" %}
 ```text
 CONFIG GET dir
 CONFIG GET dbfilename
-ACL GETUSER analyst
 ```
 {% endcode %}
 
+GET, HSCAN and LRANGE are alternatives for string, hash and list keys. ACLs apply per command and key. RDB persistence is binary; configuration access alone does not establish OS execution.
+
 </details>
-
-## Troubleshooting
-
-| Symptom | Check next |
-| --- | --- |
-| NOAUTH Authentication required | Use the correct password and, for ACL deployments, username. |
-| NOPERM for one command | Inspect the account ACL; successful login does not grant every command or key pattern. |
-| WRONGTYPE | Use TYPE first and select a string, hash, list, set or sorted-set reader accordingly. |
-
-## References and next steps
-
-- [Redis CLI authentication and TLS](https://redis.io/docs/latest/develop/tools/cli/)
-- [Redis security model and protected mode](https://redis.io/docs/latest/operate/oss_and_stack/management/security/)
-- [Redis SCAN semantics](https://redis.io/docs/latest/commands/scan/)
-- [Redis configuration inspection](https://redis.io/docs/latest/commands/config-get/)

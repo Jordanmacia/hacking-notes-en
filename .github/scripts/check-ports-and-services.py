@@ -59,6 +59,16 @@ def validate(root=ROOT):
         failures.append('Every service must be a direct child of ports-and-services')
     if len({page['label'] for page in pages}) != len(pages):
         failures.append('Duplicate service labels')
+    if catalog.get('edition') != 'focused-services-v2':
+        failures.append('Missing focused service edition')
+    port_order = [page.get('sortPort', 0) for page in pages]
+    if port_order != sorted(port_order) or len(set(port_order)) != len(pages):
+        failures.append('Services must be ordered by their first displayed port')
+    for page in pages:
+        if (not re.fullmatch(r'\d+(?:/\d+)* - .+', page['label'])
+                or int(page['label'].split('/')[0].split(' - ')[0]) != page.get('sortPort')
+                or page['title'] != page['label']):
+            failures.append('Service title must use port - service: ' + page['file'])
 
     summary = (root / 'SUMMARY.md').read_text(encoding='utf-8')
     navigation = re.findall(r'(?m)^( *)\* \[([^\]]+)\]\((ports-and-services/[^\s)]+)\)$', summary)
@@ -110,8 +120,8 @@ def validate(root=ROOT):
                 failures.append('Landing card title, description, icon, color or ports differ from page: ' + filename)
         if re.search(r'<img\b|<figure\b|!\[', body):
             failures.append('Screenshots are not part of a service cheat sheet: ' + filename)
-        if not all(section in body for section in ('## Quick start', '## Troubleshooting', '## References and next steps')):
-            failures.append('Missing service workflow section: ' + filename)
+        if re.search(r'(?im)^## (?:Quick start|Troubleshooting|References(?: and next steps)?|Continue the assessment)\b', body):
+            failures.append('Service pages must contain task commands rather than helper sections: ' + filename)
         count = body.count('<details open>')
         if count < 2 or count != body.count('</details>') or count != body.count('<summary>'):
             failures.append('Unbalanced service task groups: ' + filename)
@@ -119,10 +129,14 @@ def validate(root=ROOT):
         wrappers = re.findall(r'\{% code title="[^"]+" overflow="wrap" %\}', body)
         if not blocks or len(blocks) != len(wrappers) or len(blocks) != body.count('{% endcode %}'):
             failures.append('Every example needs a titled code wrapper: ' + filename)
+        if not 4 <= len(blocks) <= 16:
+            failures.append('Keep each service focused: expected 4 to 16 useful command blocks: ' + filename)
+        if len({payload.strip() for _, payload in blocks}) != len(blocks):
+            failures.append('Repeated command blocks in service page: ' + filename)
         if any(language not in {'bash', 'text', 'sql', 'powershell', 'batch'} or not payload.strip() for language, payload in blocks):
             failures.append('Invalid or empty command block: ' + filename)
-        if not page['sources'] or not all(url.startswith('https://') and url in body for url in page['sources']):
-            failures.append('Missing upstream references: ' + filename)
+        if not page['sources'] or not all(url.startswith('https://') for url in page['sources']):
+            failures.append('Missing research provenance in service catalog: ' + filename)
         for url in links(text):
             target = destination(filename, url)
             if target and not (root / target).is_file():
@@ -133,6 +147,10 @@ def validate(root=ROOT):
     redirects = dict(pairs)
     if len(redirects) != len(pairs):
         failures.append('Duplicate GitBook redirect paths')
+    for page in pages:
+        aliases = page.get('routeAliases', [])
+        if not aliases or len(aliases) != len(set(aliases)) or any(redirects.get(alias) != page['file'] for alias in aliases):
+            failures.append('Missing compatibility alias for numbered service title: ' + page['file'])
     rows = migration['pages']
     if migration.get('version') != 1 or len(rows) != 53 or len({row['source'] for row in rows}) != 53:
         failures.append('Migration must account for all 53 original pages')
