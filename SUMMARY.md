@@ -628,7 +628,7 @@
     * [Escape HackTheBox Writeup: MSSQL Coercion and AD CS ESC1](hackthebox/windows-medium/escape-hackthebox-writeup-mssql-coercion-and-ad-cs-esc1.md "Escape")
     * [Manager HackTheBox Writeup: MSSQL Enumeration and AD CS ESC7](hackthebox/windows-medium/manager.md "Manager")
     * [Administrator HackTheBox Writeup: AD ACL Abuse and DCSync](hackthebox/windows-medium/administrator-hackthebox-writeup-ad-acl-abuse-and-dcsync.md "Administrator")
-    * [Certified](hackthebox/windows-medium/certified.md)
+    * [Certified HackTheBox Writeup: AD ACL Abuse and AD CS ESC9](hackthebox/windows-medium/certified.md "Certified")
   * [HTB Academy: Penetration Testing and Web Security Modules](hackthebox/academy-htb/README.md "HTB Academy")
     * [Web Penetration Testing Modules and Notes | HTB Academy](hackthebox/academy-htb/web-penetration-tester/README.md "Web Penetration Testing")
       * [Web Requests and HTTP Fundamentals | HTB Academy](hackthebox/academy-htb/web-penetration-tester/web-requests.md "Web Requests")
