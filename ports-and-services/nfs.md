@@ -1,7 +1,7 @@
 ---
-title: "2049 - NFS"
-description: "Export discovery, mounted files, numeric identities and root-squash checks."
-icon: folder-tree
+title: 2049 - NFS
+description: Export discovery, mounted files, numeric identities and root-squash checks.
+icon: mixer
 layout:
   width: default
   title:
@@ -14,13 +14,19 @@ layout:
     visible: true
   pagination:
     visible: true
+  metadata:
+    visible: true
   tags:
     visible: false
+  actions:
+    visible: true
+  anchors:
+    visible: true
 ---
 
-# 2049 - NFS
+# NFS
 
-<p><i class="fa-folder-tree" style="color:green;">:folder-tree:</i> <strong>2049/TCP</strong></p>
+<i class="fa-mixer" style="color:green;">:mixer:</i> **2049/TCP**
 
 <details open>
 
@@ -75,7 +81,7 @@ sudo rm "$MOUNT/.nfs-audit-marker"
 ```
 {% endcode %}
 
-AUTH_SYS uses numeric UID/GID. UID 0 ownership suggests unsquashed root for this export; root_squash maps it to an anonymous identity. Privilege escalation also needs a remote privileged consumer or compatible executable path.
+AUTH\_SYS uses numeric UID/GID. UID 0 ownership suggests unsquashed root for this export; root\_squash maps it to an anonymous identity. Privilege escalation also needs a remote privileged consumer or compatible executable path.
 
 {% code title="Unmount" overflow="wrap" %}
 ```bash
