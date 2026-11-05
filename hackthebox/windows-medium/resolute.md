@@ -223,6 +223,10 @@ Restart the DNS service to load the configured plugin.
 {% code overflow="wrap" %}
 ```bash
 dnscmd Resolute.megabank.local /restart
+
+
+sc.exe stop dns
+sc.exe start dns
 ```
 {% endcode %}
 
