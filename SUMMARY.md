@@ -630,6 +630,7 @@
     * [Administrator HackTheBox Writeup: AD ACL Abuse and DCSync](hackthebox/windows-medium/administrator-hackthebox-writeup-ad-acl-abuse-and-dcsync.md "Administrator")
     * [Certified HackTheBox Writeup: AD ACL Abuse and AD CS ESC9](hackthebox/windows-medium/certified.md "Certified")
     * [Resolute](hackthebox/windows-medium/resolute.md)
+    * [StreamIO](hackthebox/windows-medium/streamio.md)
   * [HackTheBox Windows Hard Writeups: Active Directory and Privilege Escalation](hackthebox/hackthebox-windows-hard-writeups-active-directory-and-privilege-escalation/README.md "Windows Hard")
     * [Blackfield HackTheBox Writeup: Active Directory Backup Operators](hackthebox/hackthebox-windows-hard-writeups-active-directory-and-privilege-escalation/blackfield-hackthebox-writeup-active-directory-backup-operators.md "Blackfield")
   * [HTB Academy: Penetration Testing and Web Security Modules](hackthebox/academy-htb/README.md "HTB Academy")
