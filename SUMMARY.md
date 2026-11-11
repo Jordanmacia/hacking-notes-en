@@ -601,7 +601,7 @@
     * [Access HackTheBox Writeup: FTP, PST Analysis and DPAPI Credentials](hackthebox/windows-easy/access-hackthebox-writeup.md "Access")
     * [Bounty HackTheBox Writeup: IIS Upload Bypass and Juicy Potato](hackthebox/windows-easy/bounty-hackthebox-writeup.md "Bounty")
     * [Heist HackTheBox Writeup: Cisco Credentials and Firefox Memory](hackthebox/windows-easy/heist-hackthebox-writeup.md "Heist")
-    * [Fluffy](hackthebox/windows-easy/fluffy.md)
+    * [Fluffy HackTheBox Writeup: CVE-2025-24071 and AD CS ESC16](hackthebox/windows-easy/fluffy-hackthebox-writeup-cve-2025-24071-and-ad-cs-esc16.md "Fluffy")
   * [HackTheBox Linux Medium Writeups: Web Exploitation and Pivoting](hackthebox/linux-medium/README.md "Linux Medium")
     * [MonitorsThree HackTheBox Writeup: Blind SQL Injection and Cacti RCE](hackthebox/linux-medium/monitorsthree-hackthebox-writeup.md "MonitorsThree")
     * [Devzat HackTheBox Writeup: InfluxDB Exploitation and Chat File Access](hackthebox/linux-medium/devzat-hackthebox-writeup.md "Devzat")
