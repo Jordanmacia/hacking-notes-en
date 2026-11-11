@@ -1,16 +1,32 @@
 ---
-title: "Paperwork HackTheBox Writeup: LPD Injection and JetDirect Traversal"
+title: 'Paperwork HackTheBox Writeup: LPD Injection and JetDirect Traversal'
 description: >-
   Paperwork HackTheBox Linux writeup covering LPD command injection, JetDirect
   path traversal, and Unix socket file descriptor leakage.
-hidden: true
 icon: linux
 layout:
+  width: default
   title:
+    visible: true
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
     visible: true
 ---
 
-# Paperwork
+# Paperwork HackTheBox Writeup: LPD Injection and JetDirect Traversal
 
 {% embed url="https://app.hackthebox.com/machines/Paperwork?" %}
 
@@ -28,13 +44,13 @@ layout:
 
 Set up the workspace by creating three folders to store important content, exploits, and Nmap reconnaissance results.
 
-<figure><img src="../../../.gitbook/assets/image (552).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (552).png" alt="" width="563"><figcaption></figcaption></figure>
 
 **VPN Connectivity Check**
 
 Check VPN connectivity to ensure stable communication with the target machine.
 
-<figure><img src="../../../.gitbook/assets/image (553).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (553).png" alt="" width="563"><figcaption></figcaption></figure>
 
 **Open Port Discovery with Nmap:**
 
@@ -48,7 +64,7 @@ sudo nmap -p- --open -sS --min-rate 5000 -vvv -n -Pn 10.129.248.117 -oG allPorts
 ```
 {% endcode %}
 
-<figure><img src="../../../.gitbook/assets/image (567).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (567).png" alt=""><figcaption></figcaption></figure>
 
 #### Service and version scan
 
@@ -58,7 +74,7 @@ The scan identifies ports `22`, `80`, and `1515`.
 nmap -sCV -p22,80,1515 10.129.248.117 -oN targeted
 ```
 
-<figure><img src="../../../.gitbook/assets/image (580).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (580).png" alt=""><figcaption></figcaption></figure>
 
 Add the target domain to `/etc/hosts`.
 
@@ -74,7 +90,7 @@ Add the target domain to `/etc/hosts`.
 
 The website exposes the Intake Portal.
 
-<figure><img src="../../../.gitbook/assets/image (581).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (581).png" alt=""><figcaption></figcaption></figure>
 
 The portal provides a ZIP archive containing the following service code.
 
@@ -233,7 +249,7 @@ nc -nvlp 4444
 
 The injected command returns a shell as `lp`.
 
-<figure><img src="../../../.gitbook/assets/image (587).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (587).png" alt=""><figcaption></figcaption></figure>
 
 Stabilize the shell with a TTY upgrade.
 
@@ -259,7 +275,7 @@ cat /etc/passwd | grep /bin/bash
 ```
 {% endcode %}
 
-<figure><img src="../../../.gitbook/assets/image (593).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (593).png" alt=""><figcaption></figcaption></figure>
 
 **CVE-2017-2741**
 
@@ -271,7 +287,7 @@ netstat -tuln
 ```
 {% endcode %}
 
-<figure><img src="../../../.gitbook/assets/image (594).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (594).png" alt=""><figcaption></figcaption></figure>
 
 Port `9100` runs HP JetDirect. Forward it to the attacker machine with Chisel.
 
@@ -289,7 +305,7 @@ Run the Chisel server on the attacker machine.
 ```
 {% endcode %}
 
-<figure><img src="../../../.gitbook/assets/image (595).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (595).png" alt=""><figcaption></figcaption></figure>
 
 The following checks confirm JetDirect access.
 
@@ -307,7 +323,7 @@ nmap --script pjl-ready-message --script-args pjl_ready_message="TESTING" -p 910
 
 The response confirms the JetDirect service.
 
-<figure><img src="../../../.gitbook/assets/image (599).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (599).png" alt=""><figcaption></figcaption></figure>
 
 Query the printer status without authentication.
 
@@ -318,7 +334,7 @@ printf '@PJL INFO CONFIG\r\n' | nc 127.0.0.1 9100
 ```
 {% endcode %}
 
-<figure><img src="../../../.gitbook/assets/image (602).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (602).png" alt=""><figcaption></figcaption></figure>
 
 This behavior is tracked as **CVE-2017-2741**.
 
@@ -336,7 +352,7 @@ cat ~/.ssh/paperwork_key.pub
 ```
 {% endcode %}
 
-<figure><img src="../../../.gitbook/assets/image (603).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (603).png" alt=""><figcaption></figcaption></figure>
 
 #### Create the JetDirect exploit script
 
@@ -420,7 +436,7 @@ chmod +x /tmp/jetdirect_exploit.py
 python3 /tmp/jetdirect_exploit.py
 ```
 
-<figure><img src="../../../.gitbook/assets/image (608).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (608).png" alt=""><figcaption></figcaption></figure>
 
 Connect as `archivist` from the attacker machine. Use the private key created earlier.
 
@@ -430,11 +446,11 @@ ssh -i ~/.ssh/paperwork_key archivist@10.129.248.117
 ```
 {% endcode %}
 
-<figure><img src="../../../.gitbook/assets/image (612).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (612).png" alt=""><figcaption></figcaption></figure>
 
 ### Flag user.txt
 
-<figure><img src="../../../.gitbook/assets/image (626).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (626).png" alt=""><figcaption></figcaption></figure>
 
 ### Privilege escalation
 
@@ -446,7 +462,7 @@ ps aux | grep paper
 ```
 {% endcode %}
 
-<figure><img src="../../../.gitbook/assets/image (653).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (653).png" alt=""><figcaption></figcaption></figure>
 
 The daemon runs from `/usr/bin/paperwork-daemon`.
 
@@ -548,7 +564,6 @@ s.send(b'@PJL FSQUERY NAME=\"0:\"\r\n')
 print(s.recv(1024))
 s.close()
 "
-
 ```
 {% endcode %}
 
@@ -561,7 +576,7 @@ Command: @PJL FSQUERY NAME="0:"
 ```
 {% endcode %}
 
-<figure><img src="../../../.gitbook/assets/image (658).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (658).png" alt=""><figcaption></figcaption></figure>
 
 ### The vulnerability
 
@@ -616,7 +631,7 @@ chmod +x /tmp/get_root.py
 ```
 {% endcode %}
 
-<figure><img src="../../../.gitbook/assets/image (680).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (680).png" alt=""><figcaption></figcaption></figure>
 
 The leaked configuration exposes the administrator password:
 
@@ -626,6 +641,6 @@ Use the recovered password to authenticate as `root`.
 
 ### Flag root.txt
 
-<figure><img src="../../../.gitbook/assets/image (688).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (688).png" alt="" width="563"><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/image (689).png" alt="" width="297"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (689).png" alt="" width="297"><figcaption></figcaption></figure>
