@@ -635,6 +635,7 @@
     * [StreamIO](hackthebox/windows-medium/streamio.md)
   * [HackTheBox Windows Hard Writeups: Active Directory and Privilege Escalation](hackthebox/hackthebox-windows-hard-writeups-active-directory-and-privilege-escalation/README.md "Windows Hard")
     * [Blackfield HackTheBox Writeup: Active Directory Backup Operators](hackthebox/hackthebox-windows-hard-writeups-active-directory-and-privilege-escalation/blackfield-hackthebox-writeup-active-directory-backup-operators.md "Blackfield")
+    * [Flight](hackthebox/hackthebox-windows-hard-writeups-active-directory-and-privilege-escalation/flight.md)
   * [HTB Academy: Penetration Testing and Web Security Modules](hackthebox/academy-htb/README.md "HTB Academy")
     * [Web Penetration Testing Modules and Notes | HTB Academy](hackthebox/academy-htb/web-penetration-tester/README.md "Web Penetration Testing")
       * [Web Requests and HTTP Fundamentals | HTB Academy](hackthebox/academy-htb/web-penetration-tester/web-requests.md "Web Requests")
