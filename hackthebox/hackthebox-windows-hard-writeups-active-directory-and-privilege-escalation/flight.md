@@ -599,7 +599,7 @@ netstat -ano -p tcp | findstr "0.0.0.0"
 
 The host exposes an internal service on port `8000`.
 
-<figure><img src="../../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (18).png" alt=""><figcaption></figcaption></figure>
 
 Download Chisel on the attacking host.
 
@@ -611,7 +611,7 @@ unzip chisel_1.12.0_windows_amd64.zip
 ```
 {% endcode %}
 
-<figure><img src="../../.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 Transfer Chisel to the compromised host.
 
@@ -641,7 +641,7 @@ Start the Chisel client on the compromised host.
 
 Browse to `http://127.0.0.1:8081/` to access the forwarded service.
 
-<figure><img src="../../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (2) (1).png" alt=""><figcaption></figcaption></figure>
 
 The exposed application enables the next lateral movement step.
 
@@ -658,7 +658,7 @@ python3 -m http.server 8000
 ```
 {% endcode %}
 
-<figure><img src="../../.gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (3) (1).png" alt=""><figcaption></figcaption></figure>
 
 {% code overflow="wrap" %}
 ```powershell
@@ -684,11 +684,11 @@ Invoke-RunasCs -Username c.bum -Password 'Tikkycoll_431012284' -Command powershe
 ```
 {% endcode %}
 
-<figure><img src="../../.gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (4) (1).png" alt=""><figcaption></figcaption></figure>
 
 The new session runs as `c.bum` and retrieves the user flag.
 
-<figure><img src="../../.gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (5) (1).png" alt=""><figcaption></figcaption></figure>
 
 {% code overflow="wrap" %}
 ```bash
@@ -704,7 +704,7 @@ Upload an ASPX payload to the `development` directory. It runs as `DefaultAppPoo
 ```
 {% endcode %}
 
-<figure><img src="../../.gitbook/assets/image (6).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (6) (1).png" alt=""><figcaption></figcaption></figure>
 
 The `DefaultAppPool` identity has `SeImpersonatePrivilege`.
 
@@ -714,7 +714,7 @@ The `DefaultAppPool` identity has `SeImpersonatePrivilege`.
 ```
 {% endcode %}
 
-<figure><img src="../../.gitbook/assets/image (7).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (7) (1).png" alt=""><figcaption></figcaption></figure>
 
 Start a listener for the next reverse shell.
 

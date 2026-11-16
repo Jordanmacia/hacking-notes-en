@@ -85,7 +85,7 @@ wpapcap2john Capture-01.cap > Hash
 ```
 {% endcode %}
 
-<figure><img src="../../../.gitbook/assets/image (6) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (6) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 View the extracted hashes:
 
@@ -95,7 +95,7 @@ cat Hash
 ```
 {% endcode %}
 
-<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Create the password list <a href="#cracking-with-pyrit-create-the-password-list" id="cracking-with-pyrit-create-the-password-list"></a>
 
@@ -119,7 +119,7 @@ john --format=wpapsk -w=passwords.txt Hash
 
 This takes about 1 minute and 40 seconds.
 
-<figure><img src="../../../.gitbook/assets/image (2) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Test with Pyrit <a href="#cracking-with-pyrit-test-with-pyrit" id="cracking-with-pyrit-test-with-pyrit"></a>
 
@@ -131,7 +131,7 @@ echo -n "$(cat hash.22000 | cut -d'*' -f6)" | xxd -r -p
 ```
 {% endcode %}
 
-<figure><img src="../../../.gitbook/assets/image (3) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (3) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 Pyrit uses `attack_passthrough` to calculate `PMK = PBKDF2(ESSID, password)` for every `passwords.txt` entry. It compares each result with the handshake.
 
@@ -141,7 +141,7 @@ pyrit -r Capture-01.cap -e Jordan -i passwords.txt attack_passthrough
 ```
 {% endcode %}
 
-<figure><img src="../../../.gitbook/assets/image (5) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (5) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 This takes 1 min 29 seconds.
 
@@ -163,7 +163,7 @@ hashcat -m 22000 hash.22000 passwords.txt
 
 This takes about 1 minute and 30 seconds.
 
-<figure><img src="../../../.gitbook/assets/image (4) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (4) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ***
 
@@ -179,7 +179,7 @@ cowpatty
 ```
 {% endcode %}
 
-<figure><img src="../../../.gitbook/assets/image (6) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (6) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Run the test <a href="#cracking-with-cowpatty-run-the-test" id="cracking-with-cowpatty-run-the-test"></a>
 
@@ -193,7 +193,7 @@ cowpatty -r Capture-01.cap -f passwords.txt -s jordan
 
 Cowpatty tests about 10,000 passwords per second in this run.
 
-<figure><img src="../../../.gitbook/assets/image (7) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (7) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ***
 
@@ -211,11 +211,11 @@ airolib-ng password-airolib --import passwd passwords.txt
 ```
 {% endcode %}
 
-<figure><img src="../../../.gitbook/assets/image (8) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (8) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 This creates an SQLite database.
 
-<figure><img src="../../../.gitbook/assets/image (9) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (9) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Import the network name <a href="#cracking-with-airolib-import-the-network-name" id="cracking-with-airolib-import-the-network-name"></a>
 
@@ -235,7 +235,7 @@ airolib-ng password-airolib --import essid essid.lst
 ```
 {% endcode %}
 
-<figure><img src="../../../.gitbook/assets/image (10).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (10) (1).png" alt=""><figcaption></figcaption></figure>
 
 Check the database status:
 
@@ -245,7 +245,7 @@ airolib-ng password-airolib --stats
 ```
 {% endcode %}
 
-<figure><img src="../../../.gitbook/assets/image (11).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (11) (1).png" alt=""><figcaption></figcaption></figure>
 
 Clean the database before generating the values:
 
@@ -265,7 +265,7 @@ airolib-ng password-airolib --batch
 ```
 {% endcode %}
 
-<figure><img src="../../../.gitbook/assets/image (12).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (12) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Test the capture <a href="#cracking-with-airolib-test-the-capture" id="cracking-with-airolib-test-the-capture"></a>
 
@@ -279,7 +279,7 @@ aircrack-ng -r password-airolib Capture-01.cap
 
 This takes less than 1.5 seconds.
 
-<figure><img src="../../../.gitbook/assets/image (13).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (13) (1).png" alt=""><figcaption></figcaption></figure>
 
 ***
 
@@ -297,7 +297,7 @@ genpmk
 ```
 {% endcode %}
 
-<figure><img src="../../../.gitbook/assets/image (14).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (14) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Generate the database <a href="#creating-a-rainbow-table-with-genpmk-generate-the-database" id="creating-a-rainbow-table-with-genpmk-generate-the-database"></a>
 
@@ -317,7 +317,7 @@ The parameters are:
 
 The generated database can be reused for the same ESSID. It avoids calculating the same keys again.
 
-<figure><img src="../../../.gitbook/assets/image (15).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (15) (1).png" alt=""><figcaption></figcaption></figure>
 
 ***
 
@@ -347,7 +347,7 @@ Cowpatty finds the password in less than 0.03 seconds. The lookup rate is 445,10
 
 Precomputed values make the lookup much faster. They avoid recalculating every candidate during this step.
 
-<figure><img src="../../../.gitbook/assets/image (16).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (16) (1).png" alt=""><figcaption></figcaption></figure>
 
 ***
 
@@ -357,7 +357,7 @@ The `dic.genpmk` database can also be used with Pyrit.
 
 Pyrit uses `attack_cowpatty` to check the precomputed values against the captured handshake. The ESSID must match the one used when creating the database.
 
-<figure><img src="../../../.gitbook/assets/image (17).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (17) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Run the lookup <a href="#pyrit-cracking-against-a-rainbow-table-run-the-lookup" id="pyrit-cracking-against-a-rainbow-table-run-the-lookup"></a>
 
@@ -379,7 +379,7 @@ Pyrit finds the password immediately. It checks about 2 million passwords per se
 
 The precomputed database avoids recalculating each candidate during the lookup.
 
-<figure><img src="../../../.gitbook/assets/image (18).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (18) (1).png" alt=""><figcaption></figcaption></figure>
 
 ***
 
