@@ -445,7 +445,7 @@ The `Decrypt` function exposes the AES initialization vector:
 1tdyjCbY1Ix49842
 ```
 
-<figure><img src="../../.gitbook/assets/image (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 The application binary contains the AES key. Extract Unicode strings from `CascAudit.exe`:
 
