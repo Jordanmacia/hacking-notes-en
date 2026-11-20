@@ -635,6 +635,7 @@
     * [StreamIO](hackthebox/windows-medium/streamio.md)
     * [TheFrizz HackTheBox Writeup: Gibbon LMS RCE and GPO Abuse](hackthebox/windows-medium/thefrizz.md "TheFrizz")
     * [Puppy HackTheBox Writeup: Active Directory ACL Abuse and DPAPI](hackthebox/windows-medium/puppy-hackthebox-writeup-active-directory-acl-abuse-and-dpapi.md "Puppy")
+    * [Voleur](hackthebox/windows-medium/voleur.md)
   * [HackTheBox Windows Hard Writeups: Active Directory and Privilege Escalation](hackthebox/hackthebox-windows-hard-writeups-active-directory-and-privilege-escalation/README.md "Windows Hard")
     * [Blackfield HackTheBox Writeup: Active Directory Backup Operators](hackthebox/hackthebox-windows-hard-writeups-active-directory-and-privilege-escalation/blackfield-hackthebox-writeup-active-directory-backup-operators.md "Blackfield")
     * [Flight HackTheBox Writeup: LFI, NTLM Capture and SMB Web Shell](hackthebox/hackthebox-windows-hard-writeups-active-directory-and-privilege-escalation/flight.md "Flight")
