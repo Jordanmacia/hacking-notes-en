@@ -32,7 +32,7 @@ mkdir {nmap, content,script,exploit}
 ping -c 1 10.129.232.168
 ```
 
-<figure><img src="../../.gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (4) (1).png" alt=""><figcaption></figcaption></figure>
 
 #### Scan all TCP ports
 
@@ -44,7 +44,7 @@ The scan exposes the following ports:
 
 > 22,53,80,88,135,139,389,445,464,593,636,3268,3269,9389,49664,49667,49670,50384,50388,50398
 
-<figure><img src="../../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 #### Identify the exposed services
 
@@ -54,7 +54,7 @@ nmap -sCV -p22,53,80,88,135,139,389,445,464,593,636,3268,3269,9389,49664,49667,4
 ```
 {% endcode %}
 
-<figure><img src="../../.gitbook/assets/image (2) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (2) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 The exposed services identify an Active Directory domain. Add its hostnames locally.
 
@@ -66,11 +66,11 @@ echo '10.129.232.168 frizz.htb frizzdc.frizz.htb' >> /etc/hosts
 
 Port `80` serves the `frizzdc.frizz.htb` virtual host.
 
-<figure><img src="../../.gitbook/assets/image (3) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (3) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 The login page identifies [Gibbon](https://gibbonedu.org) version `25.0.00`.
 
-<figure><img src="../../.gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (5) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Initial access — Gibbon LMS arbitrary file write
 
@@ -151,7 +151,7 @@ python3 exploit.py http://frizzdc.frizz.htb
 ```
 {% endcode %}
 
-<figure><img src="../../.gitbook/assets/image (6).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (6) (1).png" alt=""><figcaption></figcaption></figure>
 
 The exploit creates a web shell at the returned location.
 
@@ -623,7 +623,7 @@ The results identify two abuse opportunities:
 \[!] can modify Default Domain Controllers Policy
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (6).png" alt=""><figcaption></figcaption></figure>
 
 Create a new GPO named `localadmin`.
 
@@ -641,7 +641,7 @@ New-GPLink -Name "localadmin" -Target "OU=Domain Controllers,DC=frizz,DC=htb"
 ```
 {% endcode %}
 
-<figure><img src="../../.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 Download SharpGPOAbuse:
 
@@ -663,7 +663,7 @@ gpupdate /force
 ```
 {% endcode %}
 
-<figure><img src="../../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (2) (1).png" alt=""><figcaption></figcaption></figure>
 
 Confirm local Administrators group membership.
 
@@ -673,7 +673,7 @@ net localgroup Administrators
 ```
 {% endcode %}
 
-<figure><img src="../../.gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (3) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Obtain an Administrator shell
 
