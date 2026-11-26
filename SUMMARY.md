@@ -576,7 +576,7 @@
     * [Help HackTheBox Writeup: HelpDeskZ Upload and Kernel Escalation](hackthebox/linux-easy/help-hackthebox-writeup.md "Help")
     * [Sau HackTheBox Writeup: Request-Baskets SSRF and systemctl Escape](hackthebox/linux-easy/sau-hackthebox-writeup.md "Sau")
     * [Busqueda HackTheBox Writeup: Searchor RCE and Relative Path Hijacking](hackthebox/linux-easy/busqueda-hackthebox-writeup-searchor-rce-and-relative-path-hijacking.md "Busqueda")
-    * [Soccer](hackthebox/linux-easy/soccer.md)
+    * [Soccer HackTheBox Writeup: Tiny File Manager, WebSocket SQLi and doas](hackthebox/linux-easy/soccer.md "Soccer")
   * [HackTheBox Windows Easy Writeups: SMB, AD and Privilege Escalation](hackthebox/windows-easy/README.md "Windows Easy")
     * [Active HackTheBox Writeup: SMB Enumeration and Credential Attacks](hackthebox/windows-easy/active-hackthebox-writeup.md "Active")
     * [TimeLapse HackTheBox Writeup: PFX Recovery and WinRM Authentication](hackthebox/windows-easy/timelapse-hackthebox-writeup.md "TimeLapse")
