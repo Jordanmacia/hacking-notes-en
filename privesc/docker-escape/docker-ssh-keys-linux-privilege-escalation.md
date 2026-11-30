@@ -1,14 +1,32 @@
 ---
-title: "Docker Escape Through SSH Keys | Linux Privilege Escalation"
+title: Docker Escape Through SSH Keys | Linux Privilege Escalation
 description: >-
-  Docker Escape (SSH Keys) notes for Linux privilege escalation, with enumeration steps, exploitation examples, and reporting-focused validation.
+  Docker Escape (SSH Keys) notes for Linux privilege escalation, with
+  enumeration steps, exploitation examples, and reporting-focused validation.
 icon: docker
 layout:
+  width: default
   title:
+    visible: true
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
     visible: true
 ---
 
-# Docker SSH Keys
+# Docker Escape Through SSH Keys | Linux Privilege Escalation
 
 ## What It Is
 
@@ -49,7 +67,7 @@ curl -L https://github.com/carlospolop/PEASS-ng/releases/latest/download/linpeas
 
 <figure><img src="../../.gitbook/assets/image (1992).png" alt=""><figcaption></figcaption></figure>
 
-##### We find an unexpected tgz folder in the root directory.
+**We find an unexpected tgz folder in the root directory.**
 
 <figure><img src="../../.gitbook/assets/image (1993).png" alt=""><figcaption></figcaption></figure>
 
