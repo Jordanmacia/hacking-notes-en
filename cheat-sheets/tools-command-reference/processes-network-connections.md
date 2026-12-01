@@ -642,13 +642,3 @@ Test-NetConnection 127.0.0.1 -Port 8080
 For remote port discovery, see [Nmap](../nmap.md). For protocol-specific commands, see [Ports and Services](../../ports-and-services/).
 
 </details>
-
-## References
-
-* [Linux ps manual](https://man7.org/linux/man-pages/man1/ps.1.html)
-* [Linux ss manual](https://man7.org/linux/man-pages/man8/ss.8.html)
-* [Microsoft Tasklist](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/tasklist)
-* [Microsoft Netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
-* [Microsoft Get-Process](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-process)
-* [Microsoft Get-NetTCPConnection](https://learn.microsoft.com/en-us/powershell/module/nettcpip/get-nettcpconnection)
-* [Microsoft Get-NetUDPEndpoint](https://learn.microsoft.com/en-us/powershell/module/nettcpip/get-netudpendpoint)

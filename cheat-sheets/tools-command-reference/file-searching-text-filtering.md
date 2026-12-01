@@ -689,12 +689,3 @@ Get-Content .\app.log -Tail 10 -Wait
 {% endcode %}
 
 </details>
-
-## References
-
-* [GNU Grep manual](https://www.gnu.org/software/grep/manual/grep.html)
-* [GNU Findutils manual](https://www.gnu.org/software/findutils/manual/html_mono/find.html)
-* [ripgrep documentation](https://github.com/BurntSushi/ripgrep/blob/master/GUIDE.md)
-* [Microsoft Findstr](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/findstr)
-* [Microsoft Get-ChildItem](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-childitem)
-* [Microsoft Select-String](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/select-string)
