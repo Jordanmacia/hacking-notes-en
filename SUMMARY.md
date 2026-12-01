@@ -431,6 +431,8 @@
     * [Wireshark Cheat Sheet: Filters, PCAP Analysis and tshark](cheat-sheets/wireshark-pcap.md "Wireshark")
     * [Bash One-Liners Cheat Sheet: Recon, Files and Network Commands](cheat-sheets/bash-one-liners.md "Bash One-Liners")
     * [Security Regex Cheat Sheet: Secret Detection and ReDoS Checks](cheat-sheets/regex-security.md "Security Regex")
+    * [File Searching and Text Filtering Cheat Sheet: Linux and Windows](cheat-sheets/tools-command-reference/file-searching-text-filtering.md "File Searching & Text Filtering")
+    * [Processes and Network Connections Cheat Sheet: Linux and Windows](cheat-sheets/tools-command-reference/processes-network-connections.md "Processes & Network Connections")
   * [Mobile & Wireless Security Cheat Sheets](cheat-sheets/categories/mobile-wireless.md "Mobile & Wireless")
     * [Wi-Fi Security Cheat Sheet: WPA Handshakes, PMKID and WPS](cheat-sheets/wifi-hacking.md "Wi-Fi")
     * [Mobile Security Cheat Sheet: Android, iOS, Frida and Objection](cheat-sheets/mobile-security.md "Mobile Security")
