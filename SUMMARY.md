@@ -625,7 +625,7 @@
     * [Heal HackTheBox Writeup: LFI, LimeSurvey RCE and Credential Cracking](hackthebox/linux-medium/heal-hackthebox-writeup.md "Heal")
     * [Cypher HackTheBox Writeup: Neo4j Injection and Java Code Analysis](hackthebox/linux-medium/cypher-hackthebox-writeup.md "Cypher")
     * [Principal HackTheBox Writeup: pac4j JWE Bypass and SSH CA Escalation](hackthebox/linux-medium/principal-hackthebox-writeup.md "Principal")
-    * [Builder](hackthebox/linux-medium/builder.md)
+    * [Builder HackTheBox Writeup: Jenkins LFI and Credential Decryption](hackthebox/linux-medium/builder-hackthebox-writeup-jenkins-lfi-and-credential-decryption.md "Builder")
   * [HackTheBox Windows Medium Writeups: AD and Privilege Escalation](hackthebox/windows-medium/README.md "Windows Medium")
     * [Hospital HackTheBox Writeup: File Upload RCE and EPS Command Injection](hackthebox/windows-medium/hospital-hackthebox-writeup.md "Hospital")
     * [Sniper HackTheBox Writeup: LFI and Remote File Inclusion over SMB](hackthebox/windows-medium/sniper-hackthebox-writeup.md "Sniper")
