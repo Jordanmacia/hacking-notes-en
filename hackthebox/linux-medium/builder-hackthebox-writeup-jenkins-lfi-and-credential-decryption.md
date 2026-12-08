@@ -30,7 +30,7 @@ ping -c 1 10.129.230.220
 ```
 {% endcode %}
 
-<figure><img src="../../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (12).png" alt=""><figcaption></figcaption></figure>
 
 Run a full Nmap scan.
 
@@ -42,7 +42,7 @@ nmap -p- --open -n -Pn --min-rate 5000 -vvv 10.129.230.220 -oG allPorts
 
 The scan identifies ports `22` and `8080`.
 
-<figure><img src="../../.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 Run targeted service and version detection.
 
@@ -52,15 +52,15 @@ nmap -sCV -p22,8080 10.129.230.220 -oN targeted
 ```
 {% endcode %}
 
-<figure><img src="../../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (2) (1).png" alt=""><figcaption></figcaption></figure>
 
 Port `8080` hosts Jenkins version `2.441`.
 
-<figure><img src="../../.gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (3) (1).png" alt=""><figcaption></figcaption></figure>
 
 This version is vulnerable to local file inclusion (LFI) through CVE-2024-23897.
 
-<figure><img src="../../.gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (4) (1).png" alt=""><figcaption></figcaption></figure>
 
 Use the following Python exploit.
 
@@ -227,7 +227,7 @@ python3 exploit.py -u http://10.129.230.220:8080/
 ```
 {% endcode %}
 
-<figure><img src="../../.gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (5) (1).png" alt=""><figcaption></figcaption></figure>
 
 The Jenkins user's home directory is `/var/jenkins_home`.
 
@@ -241,7 +241,7 @@ Read the user configuration files.
 
 This reveals the `jennifer` user and its directory: `jennifer_12108429903186576833`.
 
-<figure><img src="../../.gitbook/assets/image (6).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (6) (1).png" alt=""><figcaption></figcaption></figure>
 
 Read Jennifer's password hash from `config.xml`.
 
@@ -253,7 +253,7 @@ Read Jennifer's password hash from `config.xml`.
 
 The file contains a hashed password.
 
-<figure><img src="../../.gitbook/assets/image (7).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (7) (1).png" alt=""><figcaption></figcaption></figure>
 
 Crack the following bcrypt hash:
 
@@ -267,15 +267,15 @@ john --wordlist=`fzf-wordlists` hash
 
 The recovered password is `princess`.
 
-<figure><img src="../../.gitbook/assets/image (8).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (8) (1).png" alt=""><figcaption></figcaption></figure>
 
 Sign in to Jenkins with Jennifer's credentials.
 
-<figure><img src="../../.gitbook/assets/image (9).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (9) (1).png" alt=""><figcaption></figcaption></figure>
 
 The account can execute scripts, enabling a reverse shell.
 
-<figure><img src="../../.gitbook/assets/image (11).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (11) (1).png" alt=""><figcaption></figcaption></figure>
 
 Start a listener on the attacking host.
 
@@ -323,7 +323,7 @@ stty rows 44 columns 184
 ```
 {% endcode %}
 
-<figure><img src="../../.gitbook/assets/image (12).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (12) (1).png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/image (13).png" alt=""><figcaption></figcaption></figure>
 
