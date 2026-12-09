@@ -582,6 +582,7 @@
     * [Broker HackTheBox Writeup: ActiveMQ RCE and Nginx Sudo Abuse](hackthebox/linux-easy/broker-hackthebox-writeup-activemq-rce-and-nginx-sudo-abuse.md "Broker")
     * [CozyHosting HackTheBox Writeup: Spring Boot Session Hijacking and SSH Sudo Abuse](hackthebox/linux-easy/cozyhosting-hackthebox-writeup-spring-boot-session-hijacking-and-ssh-sudo-abuse.md "CozyHosting")
     * [Tricks HackTheBox Writeup: DNS Zone Transfer, SQLi and Fail2ban Abuse](hackthebox/linux-easy/tricks-hackthebox-writeup-dns-zone-transfer-sqli-and-fail2ban-abuse.md "Tricks")
+    * [Postman](hackthebox/linux-easy/postman.md)
   * [HackTheBox Windows Easy Writeups: SMB, AD and Privilege Escalation](hackthebox/windows-easy/README.md "Windows Easy")
     * [Active HackTheBox Writeup: SMB Enumeration and Credential Attacks](hackthebox/windows-easy/active-hackthebox-writeup.md "Active")
     * [TimeLapse HackTheBox Writeup: PFX Recovery and WinRM Authentication](hackthebox/windows-easy/timelapse-hackthebox-writeup.md "TimeLapse")
