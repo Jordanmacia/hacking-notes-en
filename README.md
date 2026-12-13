@@ -45,4 +45,4 @@ layout:
 
 <p align="center"><i class="fa-chart-line" style="color:$primary;">:chart-line:</i> <sub>Statistics: <strong>89,135</strong> visitors · <strong>115,128</strong> views · Updated December 13, 2026</sub></p>
 
-<p align="center"><sub>© 2026 Jordan Macia · All rights reserved</sub></p>
+<p align="center"><sub>© 2026 Jordan Macia · Original English documentation is licensed under</sub> <a href="https://creativecommons.org/licenses/by-sa/4.0/"><sub>CC BY-SA 4.0</sub></a><sub>. Third-party material, code and translations are not covered by this notice.</sub></p>
