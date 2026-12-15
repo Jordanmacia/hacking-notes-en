@@ -45,7 +45,7 @@ nmap -p- --open -sS -n -Pn --min-rate 5000 10.129.228.217 -oG allPorts
 ```
 {% endcode %}
 
-<figure><img src="../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Service enumeration
 
@@ -57,7 +57,7 @@ nmap -sCV -p22,80 10.129.228.217 -oN targeted
 ```
 {% endcode %}
 
-<figure><img src="../../.gitbook/assets/image (2) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (2) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 Add the target domain to `/etc/hosts`.
 
@@ -71,11 +71,11 @@ echo '10.129.228.217 searcher.htb' >> /etc/hosts
 
 Port 80 serves a Flask application built with Python.
 
-<figure><img src="../../.gitbook/assets/image (3) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (3) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 The application uses Searchor 2.4.0. Initial testing suggests server-side command injection.
 
-<figure><img src="../../.gitbook/assets/image (4) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (4) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 The linked project demonstrates reverse-shell execution through the Searchor 2.4.0 vulnerability.
 

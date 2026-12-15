@@ -95,7 +95,7 @@ cat Hash
 ```
 {% endcode %}
 
-<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Create the password list <a href="#cracking-with-pyrit-create-the-password-list" id="cracking-with-pyrit-create-the-password-list"></a>
 
@@ -119,7 +119,7 @@ john --format=wpapsk -w=passwords.txt Hash
 
 This takes about 1 minute and 40 seconds.
 
-<figure><img src="../../../.gitbook/assets/image (2) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Test with Pyrit <a href="#cracking-with-pyrit-test-with-pyrit" id="cracking-with-pyrit-test-with-pyrit"></a>
 
@@ -131,7 +131,7 @@ echo -n "$(cat hash.22000 | cut -d'*' -f6)" | xxd -r -p
 ```
 {% endcode %}
 
-<figure><img src="../../../.gitbook/assets/image (3) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (3) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 Pyrit uses `attack_passthrough` to calculate `PMK = PBKDF2(ESSID, password)` for every `passwords.txt` entry. It compares each result with the handshake.
 
@@ -163,7 +163,7 @@ hashcat -m 22000 hash.22000 passwords.txt
 
 This takes about 1 minute and 30 seconds.
 
-<figure><img src="../../../.gitbook/assets/image (4) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (4) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ***
 

@@ -42,7 +42,7 @@ nmap -p- --open -n -Pn --min-rate 5000 -vvv 10.129.230.220 -oG allPorts
 
 The scan identifies ports `22` and `8080`.
 
-<figure><img src="../../.gitbook/assets/image (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 Run targeted service and version detection.
 
@@ -52,15 +52,15 @@ nmap -sCV -p22,8080 10.129.230.220 -oN targeted
 ```
 {% endcode %}
 
-<figure><img src="../../.gitbook/assets/image (2) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (2) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 Port `8080` hosts Jenkins version `2.441`.
 
-<figure><img src="../../.gitbook/assets/image (3) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (3) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 This version is vulnerable to local file inclusion (LFI) through CVE-2024-23897.
 
-<figure><img src="../../.gitbook/assets/image (4) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (4) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 Use the following Python exploit.
 

@@ -30,7 +30,7 @@ mkdir {nmap,content,script,exploit}
 ping -c 1 10.129.2.1
 ```
 
-<figure><img src="../../.gitbook/assets/image (1).png" alt="ICMP connectivity check to the Postman target"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1) (1).png" alt="ICMP connectivity check to the Postman target"><figcaption></figcaption></figure>
 
 ### Port discovery
 
@@ -44,7 +44,7 @@ The scan identifies four open ports:
 
 > 22, 80, 6379, 10000
 
-<figure><img src="../../.gitbook/assets/image (2).png" alt="Nmap port discovery results"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (2) (1).png" alt="Nmap port discovery results"><figcaption></figcaption></figure>
 
 ### Service enumeration
 
@@ -54,7 +54,7 @@ Run version detection and default NSE scripts against the discovered services.
 nmap -sCV -p22,80,6379,10000 10.129.2.1 -oN targeted
 ```
 
-<figure><img src="../../.gitbook/assets/image (3).png" alt="Nmap service enumeration results"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (3) (1).png" alt="Nmap service enumeration results"><figcaption></figcaption></figure>
 
 ## Initial access
 
@@ -70,7 +70,7 @@ Connect with `redis-cli` and use `INFO` to enumerate the instance.
 redis-cli -h "10.129.2.1" -p "6379" --user '' --askpass
 ```
 
-<figure><img src="../../.gitbook/assets/image (4).png" alt="Redis CLI enumeration output"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (4) (1).png" alt="Redis CLI enumeration output"><figcaption></figcaption></figure>
 
 ### SSH key injection through Redis
 
