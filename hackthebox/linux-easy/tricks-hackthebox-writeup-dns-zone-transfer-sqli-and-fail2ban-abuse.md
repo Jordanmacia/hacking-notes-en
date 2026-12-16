@@ -11,7 +11,7 @@ icon: linux
 {% embed url="https://app.hackthebox.com/machines/tricks" %}
 
 {% hint style="warning" %}
-**Skills:**&#x20;
+**Skills:**
 
 * DNS zone transfers
 * SQL injection
@@ -40,7 +40,7 @@ nmap -p- --open -sS -n -Pn -vvv --min-rate 5000 10.129.17.15 -oG allPorts
 
 The scan exposes ports `22`, `25`, `53`, and `80`.
 
-<figure><img src="../../.gitbook/assets/image (1) (1) (1).png" alt="Nmap scan showing the open ports"><figcaption><p>Open services on the target.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1) (1) (1) (1).png" alt="Nmap scan showing the open ports"><figcaption><p>Open services on the target.</p></figcaption></figure>
 
 Enumerate the detected services and versions.
 

@@ -30,7 +30,7 @@ mkdir {nmap,content,script,exploit}
 ping -c 1 10.129.2.1
 ```
 
-<figure><img src="../../.gitbook/assets/image (1) (1).png" alt="ICMP connectivity check to the Postman target"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1) (1) (1).png" alt="ICMP connectivity check to the Postman target"><figcaption></figcaption></figure>
 
 ### Port discovery
 

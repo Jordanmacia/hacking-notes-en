@@ -42,7 +42,7 @@ nmap -p- --open -n -Pn --min-rate 5000 -vvv 10.129.230.220 -oG allPorts
 
 The scan identifies ports `22` and `8080`.
 
-<figure><img src="../../.gitbook/assets/image (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 Run targeted service and version detection.
 
