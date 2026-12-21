@@ -648,6 +648,7 @@
     * [TombWatcher HackTheBox Writeup: AD ACL Abuse and AD CS ESC15](hackthebox/windows-medium/tombwatcher-hackthebox-writeup-ad-acl-abuse-and-ad-cs-esc15.md "TombWatcher")
     * [Authority HackTheBox Writeup: Ansible Vault, PWM and AD CS ESC1](hackthebox/windows-medium/authority-hackthebox-writeup-ansible-vault-pwm-and-ad-cs-esc1.md "Authority")
     * [Media HackTheBox Writeup: NTLM Capture, Upload Abuse and SeTcbPrivilege](hackthebox/windows-medium/media-hackthebox-writeup-ntlm-capture-upload-abuse-and-setcbprivilege.md "Media")
+    * [VulnCicada](hackthebox/windows-medium/vulncicada.md)
   * [HackTheBox Windows Hard Writeups: Active Directory and Privilege Escalation](hackthebox/hackthebox-windows-hard-writeups-active-directory-and-privilege-escalation/README.md "Windows Hard")
     * [Blackfield HackTheBox Writeup: Active Directory Backup Operators](hackthebox/hackthebox-windows-hard-writeups-active-directory-and-privilege-escalation/blackfield-hackthebox-writeup-active-directory-backup-operators.md "Blackfield")
     * [Flight HackTheBox Writeup: LFI, NTLM Capture and SMB Web Shell](hackthebox/hackthebox-windows-hard-writeups-active-directory-and-privilege-escalation/flight.md "Flight")
